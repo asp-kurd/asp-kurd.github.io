@@ -4,9 +4,11 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:zimanpro/data/course_plan.dart';
 import 'package:zimanpro/data/curriculum.dart';
 import 'package:zimanpro/data/distractors.dart';
 import 'package:zimanpro/data/emoji_index.dart';
+import 'package:zimanpro/data/path.dart';
 import 'package:zimanpro/models.dart';
 import 'package:zimanpro/services/progress_service.dart';
 
@@ -68,5 +70,61 @@ void main() {
     for (final k in emoji3d) {
       expect(File('assets/img/emoji/$k.webp').existsSync(), isTrue, reason: k);
     }
+  });
+
+  test('🗺️ پلان: هەر وانەیەک ب پەیڤێن نوو دەستپێدکەت و هەر کۆرس ئێک ئارمانج هەیە', () {
+    expect(pathStages.length, greaterThan(60));
+    final seen = <String>{};
+    for (final l in pathLessons) {
+      final plan = focusPlan(l);
+      expect(plan.length, l.courses, reason: l.id);
+      expect(plan.first, CourseFocus.words);
+      expect(plan.toSet().length, plan.length, reason: 'ئارمانج دووبارەنە: ${l.id}');
+      for (final c in l.concepts) {
+        expect(seen.add(c.id), isTrue, reason: 'پەیڤ دوو جاران د رێکێ دا: ${c.id}');
+      }
+    }
+    // چ پەیڤ ژ رێکێ نەمایە دەر
+    for (final u in appCurriculum) {
+      for (final c in u.concepts) {
+        expect(seen, contains(c.id), reason: '${u.id} ${c.de}');
+      }
+    }
+  });
+
+  test('🎲 جۆرێن پرسیاران: ئێک جۆر گەلەک دووبارە نابیت', () {
+    final r = Random(4);
+    for (final f in CourseFocus.values) {
+      final used = <ExerciseType, int>{};
+      for (var k = 0; k < 12; k++) {
+        final t = pickVaried(f.types, (_) => true, used, r.nextDouble)!;
+        used[t] = (used[t] ?? 0) + 1;
+      }
+      expect(used.length, min(12, f.types.length), reason: f.name);
+      expect(used.values.reduce(max), lessThanOrEqualTo((12 / f.types.length).ceil() + 1), reason: f.name);
+    }
+  });
+
+  test('💬 دیالۆگ: هەر بابەتەک پرسیارەک هەیە و هەلبژارتن وەکی ئێک نینن', () {
+    final items = (jsonDecode(File('assets/replies.json').readAsStringSync()) as Map)['items'] as Map;
+    for (final u in appCurriculum.where((u) => u.section >= 2)) {
+      expect(items.keys, contains(u.id));
+      final de = items[u.id]['de'] as List;
+      expect(de.skip(1).toSet().length, 3);
+    }
+  });
+
+  test('🔤 پیت و ئارتیکل', () {
+    expect(articleOf('der Tisch'), 'der');
+    expect(articleOf('die Eltern'), isNull);
+    expect(articleOf('der Arzt / die Ärztin'), isNull);
+    expect(articleOf('Die Sonne scheint.'), isNull);
+    expect(spellWord('das Mädchen'), 'Mädchen');
+    expect(spellWord('Guten Morgen!'), isNull);
+    final tiles = spellTiles('Tisch', Random(2));
+    for (final ch in 'Tisch'.split('')) {
+      expect(tiles, contains(ch));
+    }
+    expect(tiles.length, 6);
   });
 }

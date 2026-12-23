@@ -56,6 +56,10 @@ flutter:
     - assets/tts/ku/
     - assets/tts/de_f/
     - assets/tts/en_m/
+    - assets/tts/de_w/
+    - assets/tts/de_f_w/
+    - assets/tts/en_w/
+    - assets/tts/en_m_w/
     # پەرتووکا رێزمانێ «A1.1 mit Poya» (ژ book/A1_mit_Poya.md)
     - assets/book.json
     - assets/a1_summary.json
@@ -69,6 +73,7 @@ flutter:
     - assets/jobs.json
     # ✨ رستەیێن نموونە
     - assets/examples.json
+    - assets/replies.json
     # 🖼️ وێنەیێن 3D: پەیڤ، دینار، ئاگر/قەشا
     - assets/img/vocab/
     - assets/img/emoji/

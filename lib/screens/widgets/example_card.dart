@@ -79,8 +79,14 @@ class _KaraokeTextState extends State<KaraokeText> {
       if (_on != -1 && mounted) setState(() => _on = -1);
       return;
     }
-    // دەم ل دویف درێژیا پەیڤان دهێتە دابەشکرن (نێزیکی راستیێ یە)
     final ws = Glossary.wordRe.allMatches(widget.text).toList();
+    // 🐢 پەیڤ ب پەیڤ: جهێ دروست دهێتە زانین
+    if (s.offset != null) {
+      final k = ws.indexWhere((m) => m.start <= s.offset! && s.offset! < m.end);
+      if (k != _on && mounted) setState(() => _on = k);
+      return;
+    }
+    // دەم ل دویف درێژیا پەیڤان دهێتە دابەشکرن (نێزیکی راستیێ یە)
     final w = [for (final m in ws) m.group(0)!.length + 2.0];
     final sum = w.fold<double>(0, (a, b) => a + b);
     if (sum == 0) return;

@@ -117,7 +117,7 @@ class MascotChar {
   }
 }
 
-const _praise = ['دەستخۆش! 👏', 'زۆر باشە! 🌟', 'تو قارەمانی! 💪', 'نایاب! 🎉', 'هەر وەسا بەردەوام بە! 🚀', 'ئافەرین! ✨'];
+const _praise = ['دەستخۆش! 👏', 'گەلەک باشە! 🌟', 'تو قارەمانی! 💪', 'نایاب! 🎉', 'هەر وەسا بەردەوام بە! 🚀', 'ئافەرین! ✨'];
 const _comfort = ['نە خەم، جارا بێت! 💪', 'نێزیک بوو! 🙂', 'هێدی هێدی فێر دبین 🌱', 'دیسا تاقی بکە، تو دشێی!'];
 String randomPraise() => _praise[Random().nextInt(_praise.length)];
 String randomComfort() => _comfort[Random().nextInt(_comfort.length)];

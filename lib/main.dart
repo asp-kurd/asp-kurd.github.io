@@ -8,6 +8,8 @@ import 'data/tr_fixes.dart';
 import 'data/tree.dart';
 import 'services/rewards_service.dart';
 import 'data/examples.dart';
+import 'data/replies.dart';
+import 'data/course_plan.dart';
 import 'data/exams.dart';
 import 'screens/account_screens.dart';
 import 'screens/profile_screen.dart';
@@ -48,6 +50,7 @@ import 'data/links.dart';
 import 'services/theme_service.dart';
 import 'services/voice_service.dart';
 import 'screens/lesson_screen.dart';
+import 'screens/plan_screen.dart';
 import 'screens/quiz_screen.dart';
 import 'screens/widgets/mascot.dart' show MascotChar;
 import 'screens/widgets/piko.dart';
@@ -95,6 +98,7 @@ Future<void> main() async {
     Backend.instance.contentOverride('curriculum', fresh: false).then(loadCurriculum),
     loadClozeBank(),
     TrFixes.load().then((_) => loadExamples()),
+    loadReplies(),
     loadBook(),
     Exams.load(),
     RewardsService.instance.init(),
@@ -259,7 +263,27 @@ class ZimanProApp extends StatelessWidget {
       // ✨ وانەیەکا نوو (کارتێن پەیڤێن نوو + ریزبەندی): ?demo=lesson&u=unit_s3a
       'lesson' => () {
           final u = appCurriculum.firstWhere((u) => u.id == (Uri.base.queryParameters['u'] ?? 'unit_s3a'));
-          return InteractiveLessonScreen(unit: u, concepts: u.concepts.take(4).toList(), countUnit: false);
+          return InteractiveLessonScreen(
+              unit: u,
+              concepts: u.concepts.take(4).toList(),
+              countUnit: false,
+              focus: CourseFocus.values.firstWhere((f) => f.name == Uri.base.queryParameters['f'], orElse: () => CourseFocus.words));
+        }(),
+      // 🧪 ?demo=ex&t=article&c=s4a_1 — هەر جۆرەکێ پرسیاران ب تنێ
+      'ex' => () {
+          final q = Uri.base.queryParameters;
+          final t = ExerciseType.values.firstWhere((x) => x.name == q['t'], orElse: () => ExerciseType.article);
+          final u = appCurriculum.firstWhere((u) => u.id == (q['u'] ?? 'unit_s4a'));
+          final re = replyFor(u.id, ProgressService.instance.targetLang);
+          return InteractiveLessonScreen(
+              unit: null, concepts: t == ExerciseType.reply && re != null ? [replyConcept(re)] : [u.concepts[int.tryParse(q['i'] ?? '') ?? 1]], onlyType: t);
+        }(),
+      'plan' => () {
+          final p = ProgressService.instance;
+          for (final l in pathLessons.take(14)) {
+            p.pathProg[l.id] = [l.courses, 0];
+          }
+          return const PlanScreen();
         }(),
       'intro' => InteractiveLessonScreen(
           unit: null,

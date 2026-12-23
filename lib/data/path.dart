@@ -330,10 +330,16 @@ bool isPronounCourse(PathLesson l, int c) => !l.isAlphabet && l.courses >= 4 && 
 
 /// پەیڤێن کۆرسێ [c] ژ وانەیا [l]: کۆرسا ئێکێ = پەیڤێن نوو؛ پاشان تێکەل دگەل دووبارەکرنێ
 List<WordConcept> courseConcepts(PathLesson l, int c, {bool hard = false}) {
-  final review = <WordConcept>[
+  // 🔁 دووبارەکرنا زیرەک: پەیڤێن لاواز و یێن دەمێ وان هاتی ل پێشیێ، ژ وانەیێن بەرێ
+  final p = ProgressService.instance;
+  final due = {for (final x in p.dueConcepts) x.id};
+  final pool = <WordConcept>[
     for (final x in l.stage.lessons.take(l.index)) ...x.concepts,
-    if (l.stage.gIndex > 0 && l.index < 2) ...pathStages[l.stage.gIndex - 1].lessons.last.concepts,
+    for (final st in pathStages.where((x) => x.section > 0 && x.gIndex < l.stage.gIndex).toList().reversed.take(3))
+      for (final x in st.lessons) ...x.concepts,
   ]..shuffle();
+  int need(WordConcept x) => (p.mistakes[x.id] ?? 0) * 3 + (due.contains(x.id) ? 2 : 0) + (p.srs.containsKey(x.id) ? 0 : -9);
+  final review = pool..sort((a, b) => need(b) - need(a));
   final fresh = [...l.concepts];
   final extra = hard ? 6 : (c == 0 ? (3 - fresh.length).clamp(0, 3) : (c == 1 ? 2 : 4));
   final out = [...fresh, ...review.where((r) => !fresh.contains(r)).take(extra)];

@@ -82,6 +82,7 @@ class LessonResume {
         't': e.type.name,
         if (e.group.isNotEmpty) 'g': [for (final g in e.group) _c(g)],
         if (e.cloze != null) 'z': _cz(e.cloze),
+        if (e.say != null) 'y': [e.say!.$1, e.say!.$2],
       };
 
   static Exercise? exFromJson(dynamic j) {
@@ -90,6 +91,7 @@ class LessonResume {
     final t = ExerciseType.values.where((x) => x.name == j['t']).firstOrNull;
     if (c == null || t == null) return null;
     final g = [for (final x in (j['g'] as List? ?? const [])) _cOf(x)].whereType<WordConcept>().toList();
-    return Exercise(c, t, group: g, cloze: _czOf(j['z']));
+    final y = j['y'];
+    return Exercise(c, t, group: g, cloze: _czOf(j['z']), say: y is List && y.length == 2 ? ('${y[0]}', '${y[1]}') : null);
   }
 }

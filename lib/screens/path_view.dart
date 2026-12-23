@@ -4,6 +4,7 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 
+import '../data/course_plan.dart';
 import '../data/curriculum.dart';
 import '../data/lesson_resume.dart';
 import '../data/path.dart';
@@ -17,6 +18,7 @@ import 'course_screens.dart';
 import 'exam_coin.dart';
 import 'grammar_screen.dart';
 import 'lesson_screen.dart';
+import 'plan_screen.dart';
 import 'widgets/combo.dart' show kuNum;
 import 'widgets/mascot.dart' show MascotChar;
 
@@ -567,15 +569,19 @@ void _openLessonSheet(BuildContext context, PathLesson l) {
                       ? tr(n, '🏅 زێڕ — دووبارەکرن: XP ١ بۆ هەر بەرسڤەکێ', '🏅 Gold – Wiederholen: 1 XP pro Antwort', '🏅 Gold – replay: 1 XP per answer')
                       : done
                           ? tr(n, '✅ تەمام — دووبارە بکە دا ببیتە زێڕ 🏅', '✅ Fertig – wiederhole für Gold 🏅', '✅ Done – replay for gold 🏅')
-                          : tr(n, 'کۆرس ${kuNum(c + 1)} ژ ${kuNum(l.courses)}${isPronounCourse(l, c) ? ' · 👤 جهێناڤ' : ''}',
-                              'Kurs ${c + 1} von ${l.courses}${isPronounCourse(l, c) ? ' · 👤 Pronomen' : ''}',
-                              'Course ${c + 1} of ${l.courses}${isPronounCourse(l, c) ? ' · 👤 Pronouns' : ''}'),
+                          : tr(n, 'کۆرس ${kuNum(c + 1)} ژ ${kuNum(l.courses)}${l.isAlphabet ? '' : ' · ${focusOf(l, c).title(n)}'}',
+                              'Kurs ${c + 1} von ${l.courses}${l.isAlphabet ? '' : ' · ${focusOf(l, c).title(n)}'}',
+                              'Course ${c + 1} of ${l.courses}${l.isAlphabet ? '' : ' · ${focusOf(l, c).title(n)}'}'),
                   style: TextStyle(color: gold || done ? AppColors.goldText : AppColors.fg70, fontWeight: FontWeight.bold),
                 ),
               ]),
             ),
           ]),
-          const SizedBox(height: 12),
+          if (!l.isAlphabet && !gold) ...[
+            const SizedBox(height: 14),
+            _CourseSteps(l, done ? l.courses : c),
+          ],
+          const SizedBox(height: 14),
           Wrap(spacing: 6, runSpacing: 6, children: [
             for (final w in l.concepts.take(5))
               Container(
@@ -615,6 +621,46 @@ void _openLessonSheet(BuildContext context, PathLesson l) {
       ),
     ),
   );
+}
+
+/// 🗺️ پێنگاڤێن وانێ: پەیڤ ➔ گوهداری ➔ رستە ➔ ئاخفتن ➔ نڤیسین ➔ تێکەل
+class _CourseSteps extends StatelessWidget {
+  final PathLesson l;
+  final int done;
+  const _CourseSteps(this.l, this.done);
+  @override
+  Widget build(BuildContext context) {
+    final n = ProgressService.instance.nativeLang;
+    final plan = focusPlan(l);
+    return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      for (var i = 0; i < plan.length; i++)
+        Expanded(
+          child: Column(children: [
+            Stack(clipBehavior: Clip.none, children: [
+              Container(
+                width: 44,
+                height: 44,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: i == done ? l.stage.color.withValues(alpha: 0.22) : AppColors.cardAlt,
+                  shape: BoxShape.circle,
+                  border: Border.all(color: i < done ? AppColors.green : (i == done ? l.stage.color : AppColors.fg12), width: i == done ? 3 : 2),
+                ),
+                child: Opacity(opacity: i > done ? 0.45 : 1, child: EmojiPic(plan[i].emoji, size: 25)),
+              ),
+              if (i < done)
+                const PositionedDirectional(end: -4, bottom: -3, child: CircleAvatar(radius: 9, backgroundColor: AppColors.green, child: Icon(Icons.check_rounded, size: 13, color: Colors.white))),
+            ]),
+            const SizedBox(height: 5),
+            Text(plan[i].title(n),
+                textAlign: TextAlign.center,
+                maxLines: 2,
+                style: TextStyle(
+                    fontSize: 11, height: 1.35, fontWeight: i == done ? FontWeight.w900 : FontWeight.w600, color: i == done ? AppColors.fg : AppColors.fg60)),
+          ]),
+        ),
+    ]);
+  }
 }
 
 void startPathLesson(BuildContext context, PathLesson l) {
@@ -663,6 +709,7 @@ void startPathLesson(BuildContext context, PathLesson l) {
       maxQuestions: done ? goldQuestionCount(l) : 0,
       resumeKey: rkey,
       resume: true,
+      focus: l.isAlphabet || done ? CourseFocus.mix : focusOf(l, c),
     );
   }
   void push() => Navigator.push(context, MaterialPageRoute(builder: (_) => screen));
@@ -1679,7 +1726,22 @@ class _SectionHeader extends StatelessWidget {
           ]),
         ),
         const SizedBox(width: 10),
-        EmojiPic(switch (sec.n) { 0 => '🔤', 1 => '🌱', 2 => '🌿', _ => '🌳' }, size: 56),
+        Column(children: [
+          EmojiPic(switch (sec.n) { 0 => '🔤', 1 => '🌱', 2 => '🌿', _ => '🌳' }, size: 50),
+          const SizedBox(height: 6),
+          Material(
+            color: Colors.white.withValues(alpha: 0.22),
+            borderRadius: BorderRadius.circular(12),
+            child: InkWell(
+              borderRadius: BorderRadius.circular(12),
+              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const PlanScreen())),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                child: Text(tr(n, 'پلان', 'Plan', 'Plan'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 14)),
+              ),
+            ),
+          ),
+        ]),
       ]),
     );
     return gold ? _GoldShine(radius: 22, margin: const EdgeInsets.only(top: 18, bottom: 16), child: card) : card;

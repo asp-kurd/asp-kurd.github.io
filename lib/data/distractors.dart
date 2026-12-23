@@ -104,3 +104,42 @@ List<String> bankDistractors(WordConcept c, Set<String> correct, int n, AppLangu
 
 /// «Kino.» ➔ «Kino» (خالا دوماهیێ جهێ پەیڤێ ئاشکرا نەکەت)
 String cleanTile(String w) => w.replaceAll(RegExp(r'^[„“"«(]+|[.,!?;:“”"»)]+$'), '');
+
+/// «der Tisch» ➔ der (تنێ بۆ ئێک ناڤی؛ کۆ و «der Arzt / die Ärztin» نە)
+String? articleOf(String t) {
+  final x = t.trim();
+  final m = RegExp(r'^(der|die|das) [A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+$').firstMatch(x);
+  const plural = {'die Eltern', 'die Geschwister', 'die Schuhe', 'die Socken', 'die Blumen', 'die Gäste', 'die Zinsen', 'die Leute', 'die Möbel', 'die Ferien'};
+  return m == null || plural.contains(x) ? null : m.group(1);
+}
+
+/// 🔤 پەیڤا ب تنێ بۆ چێکرنێ ژ پیتان (٣–١٠ پیت، بێ ئارتیکل)
+String? spellWord(String t) {
+  final w = t.trim().replaceFirst(RegExp(r'^(der|die|das|the|a|an|to) '), '').replaceAll(RegExp(r'[!.?]$'), '');
+  return RegExp(r'^[A-Za-zÄÖÜäöüß]{3,10}$').hasMatch(w) ? w : null;
+}
+
+/// پیتێن پەیڤێ (تێکەل) + ١–٢ پیتێن خەلەت یێن وەکهەڤ
+List<String> spellTiles(String w, Random r) {
+  const near = {
+    'ä': 'a', 'ö': 'o', 'ü': 'u', 'ß': 's', 'a': 'e', 'e': 'i', 'i': 'e', 'o': 'u', 'u': 'o', 's': 'z', 'z': 's', //
+    'v': 'f', 'f': 'v', 'k': 'c', 'd': 't', 't': 'd', 'b': 'p', 'p': 'b', 'n': 'm', 'm': 'n',
+  };
+  final low = w.toLowerCase();
+  final extra = {for (final c in low.split('')) near[c]}.whereType<String>().where((x) => !low.contains(x)).toList()..shuffle(r);
+  final out = [...w.split(''), ...extra.take(w.length <= 5 ? 1 : 2)];
+  for (var k = 0; k < 5; k++) {
+    out.shuffle(r);
+    if (!out.join().startsWith(w)) break;
+  }
+  return out;
+}
+
+/// هەڕەمەکیا جێگیر (بۆ هەلبژارتنا کاراکتەری)
+int seededIndex(String s, int n) {
+  var h = 7;
+  for (final c in s.codeUnits) {
+    h = (h * 131 + c) % 1000000007;
+  }
+  return n <= 0 ? 0 : h % n;
+}

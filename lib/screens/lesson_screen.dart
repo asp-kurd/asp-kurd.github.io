@@ -5,12 +5,14 @@ import 'package:flutter/material.dart';
 
 import '../data/answer_check.dart';
 import '../data/cloze_bank.dart';
+import '../data/course_plan.dart';
 import '../data/curriculum.dart';
 import '../data/distractors.dart';
 import '../data/examples.dart';
 import '../data/lesson_resume.dart';
 import '../data/pics.dart';
 import '../data/pronouns.dart';
+import '../data/replies.dart';
 import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/sfx.dart';
@@ -65,6 +67,9 @@ class InteractiveLessonScreen extends StatefulWidget {
   /// ⏯️ کلیلا پاراستنا جهـی (null = ناهێتە پاراستن) و [resume] = ژ جهێ پاراستی بەردەوام بە
   final String? resumeKey;
   final bool resume;
+
+  /// 🗺️ ئارمانجا کۆرسێ (پەیڤ / گوهداری / رستە / ئاخفتن / نڤیسین / تێکەل)
+  final CourseFocus focus;
   const InteractiveLessonScreen({
     super.key,
     required this.unit,
@@ -79,6 +84,7 @@ class InteractiveLessonScreen extends StatefulWidget {
     this.maxQuestions = 0,
     this.resumeKey,
     this.resume = false,
+    this.focus = CourseFocus.mix,
   });
 
   @override
@@ -233,35 +239,59 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   /// ریزبەندیا قۆناغێ د لیستێ دا (بۆ «ژ قۆناغا ٢٠ ڤە ٢ جهێن ڤالا»)
   int get _unitNo => widget.unit == null ? 99 : appCurriculum.indexWhere((u) => u.id == widget.unit!.id) + 1;
 
-  /// ئایا ئەڤ جۆرە بۆ ڤێ پەیڤێ دگونجیت؟ ئەگەر نە ➔ نێزیکترین جۆر
-  ExerciseType _fit(WordConcept c, ExerciseType type) {
-    if (type == ExerciseType.listen && (!voice.canSpeak(c, target) || progress.listenPaused)) type = ExerciseType.reverse;
-    if (type == ExerciseType.speak && progress.speakPaused) type = ExerciseType.translate;
-    // 🖼️ پرسیارا وێنەیی تنێ بۆ پەیڤێن بەرچاڤ کو وێنەیێ وان هەیە
-    if (type == ExerciseType.pickPicture && !hasPic(c)) type = ExerciseType.reverse;
-    if (type == ExerciseType.cloze && _clozeFor(c) == null) type = ExerciseType.translate;
-    if (type == ExerciseType.write && !_canWrite(c)) type = ExerciseType.translate;
-    // رستەیێن ٣+ پەیڤی ➔ ئاڤاکرنا رستێ
-    if (type == ExerciseType.translate && _words(c.text(target)).length >= 3) type = ExerciseType.wordBank;
-    return type;
+  /// ئایا ئەڤ جۆرە بۆ ڤێ پەیڤێ دگونجیت؟
+  bool _ok(WordConcept c, ExerciseType t) {
+    final hear = voice.canSpeak(c, target) && !progress.listenPaused;
+    final words = _words(c.text(target)).length;
+    return switch (t) {
+      ExerciseType.pickPicture => hasPic(c),
+      ExerciseType.listenPic => hear && hasPic(c),
+      ExerciseType.listen => hear,
+      ExerciseType.audioPick => hear && c.letter == null && c.text(target).length <= 34,
+      ExerciseType.dictation => hear && _canWrite(c) && words <= 4,
+      ExerciseType.article => target == AppLanguage.german && articleOf(c.text(target)) != null,
+      ExerciseType.spell => spellWord(c.text(target)) != null,
+      ExerciseType.speak => !progress.speakPaused && c.letter == null,
+      ExerciseType.cloze => _clozeFor(c) != null,
+      ExerciseType.write => _canWrite(c),
+      ExerciseType.wordBank => _sentenceFor(c) != null,
+      ExerciseType.listenBank => !progress.listenPaused && _sentenceFor(c, spoken: true) != null,
+      ExerciseType.translate => words < 3,
+      ExerciseType.reply => false,
+      _ => true,
+    };
   }
 
-  /// 📈 زەحمەتیا جۆرێن پرسیاران: ناسین ➔ وەرگێڕان ➔ بکارئینان ➔ نڤیسین
-  static double _rank(ExerciseType t) => switch (t) {
-        ExerciseType.intro => 0,
-        ExerciseType.pickPicture => 1.0,
-        ExerciseType.reverse => 1.3,
-        ExerciseType.listen || ExerciseType.trueFalse => 1.5,
-        ExerciseType.match => 2.5,
-        ExerciseType.translate => 2.6,
-        ExerciseType.cloze => 2.8,
-        ExerciseType.wordBank => 3.0,
-        ExerciseType.speak => 3.2,
-        ExerciseType.write => 3.6,
-      };
+  /// 🧩 رستەیەک بۆ ئاڤاکرنێ: پەیڤ ب خۆ (ئەگەر رستە بیت)، یان نموونەیەکا وێ
+  (String, String)? _sentenceFor(WordConcept c, {bool spoken = false}) {
+    bool fits(String t) {
+      final n = _words(t).length;
+      return n >= 3 && n <= 8 && !RegExp(r'[/–…]|[.?!] ').hasMatch(t) && (!spoken || voice.hasAi(t, target));
+    }
 
-  /// 🧠 ریزبەندیا وانێ (٢.٢٣): پەیڤا نوو ➔ کارتا وێ (وێنە، دەنگ، نموونە) ➔ ناسین ➔ بکارئینان ➔ نڤیسین.
-  /// هەر پەیڤەکا نوو دوو جاران دهێتە تاقیکرن: جارا ئێکێ ب ساناهی، جارا دووێ ب زەحمەتتر.
+    if (fits(c.text(target))) return (c.text(target), c.text(native));
+    if (native != AppLanguage.badini) return null; // نموونە ب کوردی نە
+    final list = [for (final e in examplesFor(c, target)) if (fits(e.text)) (e.text, e.ku)];
+    if (list.isEmpty) return null;
+    list.shuffle(_rng);
+    return list.firstWhere((x) => !_usedSay.contains(x.$1), orElse: () => list.first);
+  }
+
+  final Set<String> _usedSay = {};
+
+  Exercise _make(WordConcept c, ExerciseType t) {
+    if (t == ExerciseType.wordBank || t == ExerciseType.listenBank) {
+      final x = _sentenceFor(c, spoken: t == ExerciseType.listenBank);
+      if (x != null) {
+        _usedSay.add(x.$1);
+        return Exercise(c, t, say: x);
+      }
+    }
+    return Exercise(c, t);
+  }
+
+  /// 🧠 ریزبەندیا وانێ: پەیڤا نوو ➔ کارتا وێ (وێنە، دەنگ، نموونە) ➔ ناسین ➔ بکارئینان ➔ نڤیسین.
+  /// 🎲 جۆرێ هەر پرسیارەکێ ل دویف ئارمانجا کۆرسێ یە، و یێ کێمترین هاتی دهێتە هەلبژارتن ➔ پرسیار وەکی ئێک نابن.
   List<Exercise> _buildQueue() {
     final concepts = [...widget.concepts]..shuffle(_rng);
     if (widget.onlyType == ExerciseType.match && concepts.length >= 2) {
@@ -273,56 +303,73 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           Exercise(concepts.firstWhere((x) => x.id == e.conceptId, orElse: () => concepts.first), ExerciseType.cloze, cloze: e.info),
       ];
     }
-    if (widget.onlyType != null) return [for (final c in concepts) Exercise(c, widget.onlyType!)];
-    if (widget.hard) return _hardQueue(concepts);
+    if (widget.onlyType != null) return [for (final c in concepts) _make(c, widget.onlyType!)];
 
-    const recognize = [ExerciseType.pickPicture, ExerciseType.reverse, ExerciseType.listen, ExerciseType.trueFalse];
-    const produce = [ExerciseType.cloze, ExerciseType.translate, ExerciseType.write, ExerciseType.speak];
-    const mixed = [
-      ExerciseType.listen,
-      ExerciseType.translate,
-      ExerciseType.cloze,
-      ExerciseType.pickPicture,
-      ExerciseType.write,
-      ExerciseType.reverse,
-      ExerciseType.cloze,
-      ExerciseType.speak,
-      ExerciseType.trueFalse,
-    ];
-    bool isNew(WordConcept c) => !c.id.startsWith('pr_') && !progress.srs.containsKey(c.id);
-    final fresh = concepts.where(isNew).toList();
-    final o1 = _rng.nextInt(9), o2 = _rng.nextInt(9);
+    final hard = widget.hard;
+    final used = <ExerciseType, int>{};
     final list = <Exercise>[];
-    for (var i = 0; i < concepts.length; i++) {
-      final c = concepts[i];
-      final k = fresh.indexOf(c);
-      if (k >= 0) {
-        list.add(Exercise(c, _fit(c, recognize[(k + o1) % recognize.length])));
-        if (fresh.length <= 5) list.add(Exercise(c, _fit(c, produce[(k + o2) % produce.length])));
+    bool isNew(WordConcept c) => !c.id.startsWith('pr_') && !progress.srs.containsKey(c.id);
+    final fresh = hard ? const <WordConcept>[] : concepts.where(isNew).toList();
+    final pool = hard ? hardTypes : widget.focus.types;
+    void add(WordConcept c, Iterable<ExerciseType> from, {Set<ExerciseType> avoid = const {}}) {
+      final t = pickVaried(from, (t) => _ok(c, t), used, _rng.nextDouble, avoid: avoid) ??
+          pickVaried(CourseFocus.mix.types, (t) => _ok(c, t), used, _rng.nextDouble, avoid: avoid) ??
+          ExerciseType.reverse;
+      used[t] = (used[t] ?? 0) + 1;
+      list.add(_make(c, t));
+    }
+
+    const recognise = [
+      ExerciseType.pickPicture,
+      ExerciseType.reverse,
+      ExerciseType.listenPic,
+      ExerciseType.listen,
+      ExerciseType.trueFalse,
+      ExerciseType.audioPick,
+    ];
+    for (final c in concepts) {
+      if (fresh.contains(c)) {
+        // جارا ئێکێ: ناسین · جارا دووێ: ژ ئارمانجا کۆرسێ (ب زەحمەتتر)
+        add(c, recognise);
+        if (fresh.length <= 5) {
+          final first = list.last.type;
+          add(c, pool.where((t) => exerciseRank(t) >= 1.8), avoid: {first});
+        }
       } else {
-        list.add(Exercise(c, _fit(c, mixed[(i + o1) % mixed.length])));
+        add(c, pool);
       }
     }
-    // ئەگەر وێنە هەبن و چ پرسیارا وێنەیی نەبیت، ئێکێ زێدە بکە
-    final withPic = concepts.where(hasPic).toList();
-    if (withPic.isNotEmpty && !list.any((e) => e.type == ExerciseType.pickPicture)) {
-      list.add(Exercise(withPic[_rng.nextInt(withPic.length)], ExerciseType.pickPicture));
+    // هەتا وانە تژی ببیت: پەیڤ ب جۆرێن دی دزڤڕن
+    final want = hard ? concepts.length * 2 : 8;
+    for (var k = 0; concepts.isNotEmpty && list.length < want && k < want * 2; k++) {
+      final c = concepts[k % concepts.length];
+      add(c, pool, avoid: {for (final e in list) if (e.concept.id == c.id) e.type});
     }
-    // 📝 رستەیێن جهێ ڤالا یێن زێدە ژ بانکێ — ژ قۆناغا ٢٠ ڤە ب ٢+ جهێن ڤالا ژی
-    if (widget.unit != null) {
-      final multiOk = _unitNo >= 20;
+
+    // 💬 دیالۆگ: ئێک پرسیار بۆ هەر وانەیەکێ (نە د کۆرسا پەیڤێن نوو دا)
+    final unitIds = {if (widget.unit != null) widget.unit!.id else for (final c in concepts.take(2)) unitOfConcept(c.id)?.id};
+    if (hard || widget.focus != CourseFocus.words) {
+      for (final id in unitIds.whereType<String>().take(2)) {
+        final re = replyFor(id, target);
+        if (re != null) list.add(Exercise(replyConcept(re), ExerciseType.reply));
+      }
+    }
+    // 📝 رستەیێن جهێ ڤالا ژ بانکێ — ژ قۆناغا ٢٠ ڤە ب ٢+ جهێن ڤالا ژی
+    if (widget.unit != null && concepts.isNotEmpty) {
+      final multiOk = hard || _unitNo >= 20;
       final bank = clozeBankFor(widget.unit!.id, target).where((e) => multiOk || !e.multi).toList()..shuffle(_rng);
       if (multiOk) bank.sort((a, b) => (b.multi ? 1 : 0) - (a.multi ? 1 : 0)); // ئێک ب ٢ جهان ل پێشیێ
-      for (final e in bank.take(list.length >= 9 ? 2 : 3)) {
+      final n = hard ? 3 : switch (widget.focus) { CourseFocus.sentences => 3, CourseFocus.words || CourseFocus.listen => 1, _ => 2 };
+      for (final e in bank.take(n)) {
         final c = concepts.firstWhere((x) => x.id == e.conceptId, orElse: () => concepts[_rng.nextInt(concepts.length)]);
         list.add(Exercise(c, ExerciseType.cloze, cloze: e.info));
       }
     }
     if (concepts.length >= 4) {
-      list.add(Exercise(concepts.first, ExerciseType.match, group: (concepts.toList()..shuffle(_rng)).take(4).toList()));
+      list.add(Exercise(concepts.first, ExerciseType.match, group: (concepts.toList()..shuffle(_rng)).take(hard ? 5 : 4).toList()));
     }
     // 📈 ژ ساناهی بۆ زەحمەت (ب هندەک هەڕەمەکی دا هەر جار یا جودا بیت)
-    final keyed = [for (final e in list) (e, _rank(e.type) + _rng.nextDouble() * 0.9)]..sort((a, b) => a.$2.compareTo(b.$2));
+    final keyed = [for (final e in list) (e, exerciseRank(e.type) + _rng.nextDouble() * (hard ? 2.4 : 1.1))]..sort((a, b) => a.$2.compareTo(b.$2));
     final out = [for (final k in keyed) k.$1];
     _spread(out);
     // ✨ کارتێن پەیڤێن نوو: دوو ب دوو، بەری ئێکەم پرسیارا وان
@@ -337,58 +384,18 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     return out;
   }
 
-  /// هەمان پەیڤ دوو جاران ل دویف ئێک نەهێت (ئەگەر بشێت)
+  /// هەمان پەیڤ و هەمان جۆر ل دویف ئێک نەهێن (ئەگەر بشێت)
   void _spread(List<Exercise> q) {
+    bool clash(Exercise a, Exercise b) => a.concept.id == b.concept.id || a.type == b.type;
     for (var i = 1; i < q.length; i++) {
-      if (q[i].concept.id != q[i - 1].concept.id && !(i > 1 && q[i].type == q[i - 1].type && q[i].type == q[i - 2].type)) continue;
+      if (!clash(q[i], q[i - 1])) continue;
       for (var j = i + 1; j < q.length; j++) {
-        if (q[j].concept.id != q[i - 1].concept.id && q[j].type != q[i - 1].type) {
+        if (!clash(q[j], q[i - 1])) {
           q.insert(i, q.removeAt(j));
           break;
         }
       }
     }
-  }
-
-  /// 🏅 زێڕ: هەر پەیڤەک دوو جاران ب شێوازێن ب زەحمەت (ئاڤاکرنا رستێ، گوهداری، جهێ ڤالا، ئاخفتن)
-  List<Exercise> _hardQueue(List<WordConcept> concepts) {
-    const hardCycle = [
-      ExerciseType.translate,
-      ExerciseType.listen,
-      ExerciseType.cloze,
-      ExerciseType.reverse,
-      ExerciseType.write,
-      ExerciseType.speak,
-      ExerciseType.cloze,
-    ];
-    final list = <Exercise>[];
-    final off = _rng.nextInt(hardCycle.length);
-    for (var pass = 0; pass < 2; pass++) {
-      final cs = [...concepts]..shuffle(_rng);
-      for (var i = 0; i < cs.length; i++) {
-        final c = cs[i];
-        var type = hardCycle[(i + off + pass * 3) % hardCycle.length];
-        if (type == ExerciseType.listen && (!voice.canSpeak(c, target) || progress.listenPaused)) type = ExerciseType.translate;
-        if (type == ExerciseType.speak && progress.speakPaused) type = ExerciseType.translate;
-        if (type == ExerciseType.cloze && _clozeFor(c) == null) type = ExerciseType.translate;
-        if (type == ExerciseType.write && !_canWrite(c)) type = ExerciseType.translate;
-        if (type == ExerciseType.translate && _words(c.text(target)).length >= 3) type = ExerciseType.wordBank;
-        list.add(Exercise(c, type));
-      }
-    }
-    if (widget.unit != null) {
-      final bank = clozeBankFor(widget.unit!.id, target).toList()..shuffle(_rng);
-      bank.sort((a, b) => (b.multi ? 1 : 0) - (a.multi ? 1 : 0)); // ٢ جهێن ڤالا ل پێشیێ
-      for (final e in bank.take(3)) {
-        final c = concepts.firstWhere((x) => x.id == e.conceptId, orElse: () => concepts[_rng.nextInt(concepts.length)]);
-        list.insert(1 + _rng.nextInt(list.length), Exercise(c, ExerciseType.cloze, cloze: e.info));
-      }
-    }
-    if (concepts.length >= 4) {
-      list.insert(list.length ~/ 2, Exercise(concepts.first, ExerciseType.match, group: (concepts.toList()..shuffle(_rng)).take(5).toList()));
-    }
-    _spread(list);
-    return list;
   }
 
   /// ✂️ هەژمارا پرسیاران بکە [n]: پێشی دووبارەیێن هەمان پەیڤێ دچن (هەر پەیڤەک ئێک جار دمینیت)
@@ -513,15 +520,43 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       options = [];
       return;
     }
-    if (ex.type == ExerciseType.wordBank) {
-      final correctWords = [for (final w in _words(ex.concept.text(target))) cleanTile(w).isEmpty ? w : cleanTile(w)];
+    _listenSoon(ex);
+    if (ex.type == ExerciseType.article) {
+      options = ['der', 'die', 'das'];
+      return;
+    }
+    if (ex.type == ExerciseType.reply) {
+      final re = replyOfConcept(ex.concept, target);
+      options = [ex.concept.text(target), ...?re?.wrong]..shuffle(_rng);
+      return;
+    }
+    if (ex.type == ExerciseType.dictation) {
+      options = [];
+      return;
+    }
+    if (ex.type == ExerciseType.spell) {
+      bankTiles = spellTiles(spellWord(ex.concept.text(target)) ?? ex.concept.text(target), _rng);
+      bankPicked = [];
+      options = [];
+      return;
+    }
+    if (ex.type == ExerciseType.audioPick) {
+      final wrong = [
+        for (final d in smartDistractors(ex.concept, 8, target, native, rng: _rng, prefer: widget.concepts))
+          if (voice.canSpeak(d, target) && d.text(target).length <= 40) d.text(target),
+      ];
+      options = <String>{ex.concept.text(target), ...wrong}.take(3).toList()..shuffle(_rng);
+      return;
+    }
+    if (ex.type == ExerciseType.wordBank || ex.type == ExerciseType.listenBank) {
+      final correctWords = [for (final w in _words(ex.text(target))) cleanTile(w).isEmpty ? w : cleanTile(w)];
       bankTiles = [...correctWords, ...bankDistractors(ex.concept, correctWords.toSet(), correctWords.length <= 3 ? 2 : 3, target, _rng)]
         ..shuffle(_rng);
       bankPicked = [];
       options = [];
       return;
     }
-    if (ex.type == ExerciseType.pickPicture) {
+    if (ex.type == ExerciseType.pickPicture || ex.type == ExerciseType.listenPic) {
       // ٢، ٣، ٤ یان ٦ وێنەیێن 3D — تنێ پەیڤێن بەرچاڤ؛ هەلبژارتن = id یێن پەیڤان
       const counts = [2, 3, 4, 4, 6];
       final n = counts[_rng.nextInt(counts.length)];
@@ -579,19 +614,45 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       for (final d in smartDistractors(ex.concept, n, target, native, rng: _rng, prefer: widget.concepts)) d.text(answerLang),
     }.toList()
       ..shuffle(_rng);
+  }
 
-    if (ex.type == ExerciseType.listen) {
-      final tok = _qToken;
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted && tok == _qToken) voice.speak(ex.concept, target);
-      });
+  static const _heard = {ExerciseType.listen, ExerciseType.listenPic, ExerciseType.listenBank, ExerciseType.dictation, ExerciseType.reply};
+  static const _paused = {ExerciseType.listen, ExerciseType.listenPic, ExerciseType.listenBank, ExerciseType.dictation, ExerciseType.audioPick};
+
+  /// 🔊 پرسیارێن گوهداریێ ب خۆ دهێنە خواندن
+  void _listenSoon(Exercise ex) {
+    if (!_heard.contains(ex.type)) return;
+    final tok = _qToken;
+    Future.delayed(const Duration(milliseconds: 320), () {
+      if (mounted && tok == _qToken) _sayPrompt(ex);
+    });
+  }
+
+  void _sayPrompt(Exercise ex, {double rate = 1}) {
+    if (ex.type == ExerciseType.reply) {
+      final re = replyOfConcept(ex.concept, target);
+      if (re != null) voice.speakText(re.question, target, rate: rate, gender: _partner(ex).gender);
+    } else if (ex.say != null) {
+      voice.speakText(ex.say!.$1, target, rate: rate);
+    } else {
+      voice.speak(ex.concept, target, rate: rate);
     }
+  }
+
+  /// 👥 کەسێ بەرامبەر د دیالۆگێ دا (نە کاراکتەرێ فێرخوازی ب خۆ)
+  MascotChar _partner(Exercise ex) {
+    final all = [for (final c in MascotChar.values) if (c.id != MascotChar.forUser().id && !c.custom) c];
+    return all.isEmpty ? MascotChar.forUser() : all[seededIndex(ex.concept.id, all.length)];
   }
 
   /// ⚡ دەنگێ ٢ پرسیارێن بهێت ژ نوکە بار بکە ➔ بێ چاڤەڕێبوون
   void _preloadNext() {
     for (final e in queue.skip(index).take(3)) {
-      voice.preload(e.concept.text(target), target);
+      voice.preload(e.text(target), target);
+      if (e.type == ExerciseType.reply) {
+        final re = replyOfConcept(e.concept, target);
+        if (re != null) voice.preload(re.question, target, gender: _partner(e).gender);
+      }
       if (e.type == ExerciseType.intro) {
         for (final x in examplesFor(e.concept, target).take(2)) {
           voice.preload(x.text, target);
@@ -610,9 +671,12 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       progress.pauseListen();
     }
     voice.stopPlayback();
-    final replacement = kind == ExerciseType.speak ? ExerciseType.reverse : ExerciseType.translate;
     for (var k = index; k < queue.length; k++) {
-      if (queue[k].type == kind) queue[k] = Exercise(queue[k].concept, replacement);
+      final t = queue[k].type;
+      if (kind == ExerciseType.speak ? t != kind : !_paused.contains(t)) continue;
+      final c = queue[k].concept;
+      const quiet = [ExerciseType.pickPicture, ExerciseType.article, ExerciseType.reverse, ExerciseType.translate, ExerciseType.spell, ExerciseType.wordBank];
+      queue[k] = _make(c, pickVaried(quiet, (x) => _ok(c, x), const {}, _rng.nextDouble) ?? ExerciseType.reverse);
     }
     setState(_prepare);
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(
@@ -640,11 +704,14 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       );
 
   String get _correctAnswer => switch (current.type) {
-        ExerciseType.pickPicture => current.concept.id,
+        ExerciseType.pickPicture || ExerciseType.listenPic => current.concept.id,
+        ExerciseType.article => articleOf(current.concept.text(target)) ?? '',
+        ExerciseType.spell => spellWord(current.concept.text(target)) ?? '',
+        ExerciseType.wordBank || ExerciseType.listenBank => current.text(target),
         ExerciseType.trueFalse => tfCandidate?.id == current.concept.id ? 'yes' : 'no',
         ExerciseType.cloze => cz?.answer ?? '',
         _ => current.concept.text(
-            current.type == ExerciseType.translate || current.type == ExerciseType.wordBank || current.type == ExerciseType.write
+            const {ExerciseType.translate, ExerciseType.write, ExerciseType.dictation, ExerciseType.audioPick, ExerciseType.reply}.contains(current.type)
                 ? target
                 : native),
       };
@@ -661,22 +728,23 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       v = judgeAnswer(selected!, _correctAnswer, target, ui: native);
     }
     // ✍️ نڤیسین: پیت ب پیت + پیتا مەزن (ناڤ) + خەلەتیێن بچووک ب نیشاندانا راستکرنێ
-    if (ex.type == ExerciseType.write) {
+    if (ex.type == ExerciseType.write || ex.type == ExerciseType.dictation) {
       _writeFocus.unfocus();
       v = judgeAnswer(selected ?? '', _correctAnswer, target, typed: true, ui: native);
     }
-    if (ex.type == ExerciseType.wordBank) {
+    if (ex.type == ExerciseType.wordBank || ex.type == ExerciseType.listenBank) {
       final built = bankPicked.map((i) => bankTiles[i]).join(' ');
-      if (built != ex.concept.text(target)) {
-        final j = judgeAnswer(built, ex.concept.text(target), target, ui: native);
+      if (built != ex.text(target)) {
+        final j = judgeAnswer(built, ex.text(target), target, ui: native);
         if (j.verdict == Verdict.exact) v = j; // تنێ خالبەندی جودا بوو
       }
     }
     final ok = switch (ex.type) {
       ExerciseType.speak => true, // 🗣️ ناسینا دەنگی ١٠٠٪ نینە: دل ناچن
       ExerciseType.match => matched.length == ex.group.length,
-      ExerciseType.wordBank => bankPicked.map((i) => bankTiles[i]).join(' ') == ex.concept.text(target) || (v?.accepted ?? false),
-      ExerciseType.write => v?.accepted ?? false,
+      ExerciseType.wordBank || ExerciseType.listenBank => bankPicked.map((i) => bankTiles[i]).join(' ') == ex.text(target) || (v?.accepted ?? false),
+      ExerciseType.spell => bankPicked.map((i) => bankTiles[i]).join() == _correctAnswer,
+      ExerciseType.write || ExerciseType.dictation => v?.accepted ?? false,
       _ => selected == _correctAnswer || (v?.accepted ?? false),
     };
     setState(() {
@@ -719,7 +787,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       });
     } else if (ex.type != ExerciseType.listen && ex.type != ExerciseType.match) {
       Future.delayed(const Duration(milliseconds: 450), () {
-        if (still()) voice.speak(ex.concept, target);
+        if (!still()) return;
+        ex.say != null || ex.type == ExerciseType.reply ? voice.speakText(ex.text(target), target) : voice.speak(ex.concept, target);
       });
     }
 
@@ -731,7 +800,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
         await progress.recordMistake(id);
         final room = widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2;
         if (room && _requeued.add(id)) {
-          queue.add(Exercise(c, _rng.nextBool() ? ExerciseType.translate : ExerciseType.reverse));
+          queue.add(Exercise(c, _rng.nextBool() && _ok(c, ExerciseType.translate) ? ExerciseType.translate : ExerciseType.reverse));
           if (widget.maxQuestions <= 0 && _clozeFor(c) != null) queue.add(Exercise(c, ExerciseType.cloze));
         }
       }
@@ -748,7 +817,12 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       final room = widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2;
       if (room && !_requeued.contains(ex.concept.id)) {
         _requeued.add(ex.concept.id);
-        queue.add(Exercise(ex.concept, ExerciseType.translate));
+        // هەمان پەیڤ دزڤڕیت — ئەرتیکل و دیالۆگ ب هەمان شێوە، یێن دی ب جۆرەکێ جودا
+        const same = {ExerciseType.article, ExerciseType.reply, ExerciseType.spell};
+        final back = same.contains(ex.type)
+            ? ex.type
+            : (pickVaried(widget.focus.types, (t) => t != ex.type && exerciseRank(t) <= 3.2 && _ok(ex.concept, t), const {}, _rng.nextDouble) ?? ExerciseType.reverse);
+        queue.add(_make(ex.concept, back));
       }
     }
   }
@@ -816,6 +890,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
                       redo: widget.redo || !widget.countUnit, // 🛤️ دووبارەکرنا هەمان کۆرسێ ➔ XP ١
                       pronounTier: widget.pronounTier,
                       pronounCount: widget.pronounCount,
+                      focus: widget.focus,
                       onDone: widget.countUnit ? widget.onDone : null))),
         ),
       ),
@@ -834,8 +909,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       ExerciseType.intro => true,
       ExerciseType.speak => hasPracticeRecording,
       ExerciseType.match => checked,
-      ExerciseType.wordBank => bankPicked.isNotEmpty,
-      ExerciseType.write => (selected ?? '').trim().isNotEmpty,
+      ExerciseType.wordBank || ExerciseType.listenBank || ExerciseType.spell => bankPicked.isNotEmpty,
+      ExerciseType.write || ExerciseType.dictation => (selected ?? '').trim().isNotEmpty,
       _ => selected != null,
     };
     final short = MediaQuery.sizeOf(context).height < 740;
@@ -878,7 +953,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
                         MascotSays(
                           mood: !checked
                               ? switch (ex.type) {
-                                  ExerciseType.listen => MascotMood.listen,
+                                  _ when _paused.contains(ex.type) => MascotMood.listen,
                                   ExerciseType.speak => MascotMood.speak,
                                   _ => MascotMood.ask,
                                 }
@@ -896,17 +971,23 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
                           if (ex.type == ExerciseType.speak) ...[
                             _speakArea(ex),
                             _skipButton(ExerciseType.speak),
-                          ] else if (ex.type == ExerciseType.pickPicture)
+                          ] else if (ex.type == ExerciseType.pickPicture || ex.type == ExerciseType.listenPic)
                             _pictureGrid()
+                          else if (ex.type == ExerciseType.article)
+                            Appear(index: 1, child: _articleButtons())
+                          else if (ex.type == ExerciseType.spell)
+                            Appear(index: 1, child: _spellArea(ex))
+                          else if (ex.type == ExerciseType.audioPick)
+                            ..._audioTiles()
                           else if (ex.type == ExerciseType.trueFalse)
                             Appear(index: 1, child: _trueFalseButtons())
-                          else if (ex.type == ExerciseType.wordBank)
+                          else if (ex.type == ExerciseType.wordBank || ex.type == ExerciseType.listenBank)
                             Appear(index: 1, child: _wordBankArea(ex))
-                          else if (ex.type == ExerciseType.write)
+                          else if (ex.type == ExerciseType.write || ex.type == ExerciseType.dictation)
                             Appear(index: 1, child: _writeArea(ex))
                           else
                             ..._optionTiles(),
-                          if (ex.type == ExerciseType.listen) _skipButton(ExerciseType.listen),
+                          if (_paused.contains(ex.type)) _skipButton(ExerciseType.listen),
                         ],
                       ],
                     ],
@@ -1048,6 +1129,13 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
         ExerciseType.pickPicture => tr(native, 'وێنەیێ دروست هەلبژێرە', 'Wähle das richtige Bild', 'Pick the right picture'),
         ExerciseType.trueFalse => tr(native, 'ئەڤە دروستە یان خەلەتە؟', 'Richtig oder falsch?', 'True or false?'),
         ExerciseType.cloze => tr(native, 'جهێ ڤالا پڕ بکە', 'Ergänze die Lücke', 'Fill in the blank'),
+        ExerciseType.article => tr(native, '\u2066der\u2069، \u2066die\u2069 یان \u2066das\u2069؟', 'der, die oder das?', 'der, die or das?'),
+        ExerciseType.spell => tr(native, 'پەیڤێ ژ پیتان چێکە', 'Setze das Wort zusammen', 'Spell the word'),
+        ExerciseType.dictation => tr(native, 'گوهداری بکە و بنڤیسە', 'Hör zu und schreib', 'Listen and type'),
+        ExerciseType.listenBank => tr(native, 'گوهداری بکە و رستێ ئاڤا بکە', 'Hör zu und bilde den Satz', 'Listen and build the sentence'),
+        ExerciseType.listenPic => tr(native, 'گوهداری بکە و وێنەیی هەلبژێرە', 'Hör zu und wähle das Bild', 'Listen and pick the picture'),
+        ExerciseType.audioPick => tr(native, 'کیژ دەنگ یێ دروستە؟', 'Welche Aufnahme passt?', 'Which sound matches?'),
+        ExerciseType.reply => tr(native, 'بەرسڤا گونجای هەلبژێرە', 'Wähle die passende Antwort', 'Pick the best reply'),
         ExerciseType.write => tr(native, 'ب ${target == AppLanguage.german ? 'ئەلمانی' : 'ئینگلیزی'} بنڤیسە', 'Schreib es auf ${target.title}', 'Type it in ${target.title}'),
       };
 
@@ -1060,6 +1148,10 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   Widget _promptCard(Exercise ex) {
     final c = ex.concept;
     if (ex.type == ExerciseType.cloze && cz != null) return _clozeCard(c, cz!);
+    if (ex.type == ExerciseType.reply) return _replyCard(ex);
+    if (ex.type == ExerciseType.article) return _articleCard(c);
+    // 🗨️ رستە: کەسەک دبێژیت (نە هەر جار هەمان کارت)
+    if (ex.type == ExerciseType.reverse && kindOf(c, target) == WordKind.sentence && index.isOdd) return _talker(_partner(ex), ex, ex.text(target));
     if (ex.type == ExerciseType.pickPicture || ex.type == ExerciseType.trueFalse) {
       final shown = ex.type == ExerciseType.trueFalse ? (tfCandidate ?? c) : c;
       final tf = ex.type == ExerciseType.trueFalse;
@@ -1094,8 +1186,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
         ]),
       );
     }
-    final showNative = ex.type == ExerciseType.translate || ex.type == ExerciseType.wordBank || ex.type == ExerciseType.write;
-    final isListen = ex.type == ExerciseType.listen;
+    final showNative = const {ExerciseType.translate, ExerciseType.wordBank, ExerciseType.write, ExerciseType.spell, ExerciseType.audioPick}.contains(ex.type);
+    final isListen = _paused.contains(ex.type) && ex.type != ExerciseType.audioPick;
     final pic = c.emoji.isNotEmpty || hasPic(c);
 
     if (isListen) {
@@ -1104,16 +1196,16 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
         decoration: _cardBox,
         child: Column(children: [
           Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-            _PulseSound(onTap: () => voice.speak(c, target), size: 84),
+            _PulseSound(onTap: () => _sayPrompt(ex), size: 84),
             const SizedBox(width: 18),
-            _turtle(() => voice.speak(c, target, rate: 0.7), 54),
+            _turtle(() => _sayPrompt(ex, rate: 0.7), 54),
           ]),
           if (checked) ...[
             const SizedBox(height: 12),
             Row(mainAxisAlignment: MainAxisAlignment.center, children: [
               if (pic) ...[ConceptPic(c, size: 44), const SizedBox(width: 10)],
               Flexible(
-                child: Text(c.text(target),
+                child: Text(ex.text(target),
                     textDirection: target.direction, textAlign: TextAlign.center, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
               ),
             ]),
@@ -1127,10 +1219,10 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       decoration: _cardBox,
       child: Column(
         children: [
-          if (pic) ...[ConceptPic(c, size: ex.type == ExerciseType.write || ex.type == ExerciseType.wordBank ? 84 : 100), const SizedBox(height: 8)],
+          if (pic) ...[ConceptPic(c, size: showNative ? 88 : 100), const SizedBox(height: 8)],
           if (showNative)
             Text(
-              c.text(native),
+              ex.meaning(native),
               textDirection: native.direction,
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold, color: AppColors.fg, height: 1.4),
@@ -1153,7 +1245,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
             ],
           ],
           // 💡 خواندن: ل پرسیارێن نڤیسین/ئاڤاکرنێ/وەرگێڕانێ تنێ پشتی بەرسڤێ (دا بەرسڤێ ئاشکرا نەکەت)
-          if ((!showNative || checked) && c.hint(target).trim().isNotEmpty)
+          if ((!showNative || checked) && ex.say == null && c.hint(target).trim().isNotEmpty)
             Padding(
               padding: const EdgeInsets.only(top: 6),
               child: Text(c.hint(target), textAlign: TextAlign.center, style: TextStyle(fontSize: 14.5, color: AppColors.accent, height: 1.45)),
@@ -1257,13 +1349,13 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   }
 
   List<Widget> _optionTiles() {
-    final answerLang = current.type == ExerciseType.translate || current.type == ExerciseType.cloze ? target : native;
-    return [
-      for (var k = 0; k < options.length; k++)
-        Appear(
+    final t = current.type;
+    final answerLang = t == ExerciseType.translate || t == ExerciseType.cloze || t == ExerciseType.reply ? target : native;
+    Widget tile(int k, {double h = 0}) => Appear(
           index: k + 1,
           child: OptionTile(
             text: options[k],
+            minHeight: h,
             selected: selected == options[k],
             stateColor: !checked
                 ? null
@@ -1273,8 +1365,257 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
             textDirection: answerLang.direction,
             onTap: checked ? null : () => setState(() => selected = options[k]),
           ),
+        );
+    Widget row(List<int> ks, double h, double gap) => IntrinsicHeight(
+          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            for (var i = 0; i < ks.length; i++) ...[if (i > 0) SizedBox(width: gap), Expanded(child: tile(ks[i], h: h))],
+          ]),
+        );
+    // 🔲 پەیڤێن کورت: ٢×٢ — رستە و یێن درێژ: لیستە
+    if (options.length == 4 && options.every((o) => o.length <= 15)) return [row([0, 1], 72, 12), row([2, 3], 72, 12)];
+    // 📝 جهێ ڤالا ب پەیڤێن کورت: ئێک رێز
+    if (t == ExerciseType.cloze && options.length == 3 && options.every((o) => o.length <= 9)) return [row([0, 1, 2], 62, 10)];
+    return [for (var k = 0; k < options.length; k++) tile(k)];
+  }
+
+  // ───────── 🎨 der / die / das ─────────
+  Widget _articleCard(WordConcept c) {
+    final t = c.text(target);
+    final art = articleOf(t) ?? '';
+    final col = articleTint(t) ?? AppColors.accent;
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: _cardBox,
+      child: Column(children: [
+        if (c.emoji.isNotEmpty || hasPic(c)) ...[ConceptPic(c, size: 112), const SizedBox(height: 10)],
+        Directionality(
+          textDirection: TextDirection.ltr,
+          child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+            AnimatedContainer(
+              duration: const Duration(milliseconds: 220),
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 3),
+              constraints: const BoxConstraints(minWidth: 62),
+              decoration: BoxDecoration(
+                color: checked ? col : Colors.transparent,
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(color: checked ? col : AppColors.fg24, width: 2.5),
+              ),
+              child: Text(checked ? art : '?',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: checked ? Colors.white : AppColors.fg38)),
+            ),
+            const SizedBox(width: 12),
+            Flexible(
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(t.substring(art.length).trim(), style: TextStyle(fontSize: 34, fontWeight: FontWeight.w900, color: AppColors.fg)),
+              ),
+            ),
+          ]),
         ),
-    ];
+        const SizedBox(height: 6),
+        Text(c.text(native), textDirection: native.direction, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: AppColors.fg60)),
+      ]),
+    );
+  }
+
+  Widget _articleButtons() => Directionality(
+        textDirection: TextDirection.ltr,
+        child: Row(children: [
+          for (final (a, col) in const [('der', AppColors.blue), ('die', AppColors.red), ('das', AppColors.green)]) ...[
+            if (a != 'der') const SizedBox(width: 12),
+            Expanded(
+              child: StateFx(
+                state: !checked ? 0 : (a == _correctAnswer ? 1 : (a == selected ? 2 : 0)),
+                child: AnimatedOpacity(
+                  duration: const Duration(milliseconds: 180),
+                  opacity: checked ? (a == _correctAnswer ? 1 : 0.35) : (selected == null || selected == a ? 1 : 0.55),
+                  child: Pressable(
+                    onTap: checked ? null : () => setState(() => selected = a),
+                    face: col,
+                    lip: lipOf(col),
+                    gloss: true,
+                    border: selected == a || (checked && a == _correctAnswer) ? Colors.white : null,
+                    borderWidth: 3,
+                    radius: 20,
+                    depth: 6,
+                    constraints: const BoxConstraints(minHeight: 76),
+                    alignment: Alignment.center,
+                    padding: EdgeInsets.zero,
+                    child: Text(a, style: const TextStyle(color: Colors.white, fontSize: 28, fontWeight: FontWeight.w900)),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ]),
+      );
+
+  // ───────── 🔊 کیژ دەنگ؟ ─────────
+  List<Widget> _audioTiles() => [
+        for (var k = 0; k < options.length; k++)
+          Appear(
+            index: k + 1,
+            child: _AudioTile(
+              text: options[k],
+              reveal: checked,
+              color: checked
+                  ? (options[k] == _correctAnswer ? AppColors.green : (options[k] == selected ? AppColors.red : null))
+                  : (selected == options[k] ? AppColors.accent : null),
+              state: !checked ? 0 : (options[k] == _correctAnswer ? 1 : (options[k] == selected ? 2 : 0)),
+              onTap: () {
+                voice.speakText(options[k], target);
+                if (!checked) setState(() => selected = options[k]);
+              },
+            ),
+          ),
+      ];
+
+  // ───────── 💬 دیالۆگ ─────────
+  Widget _bubble({required Widget child, required Color color, required bool left}) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+        decoration: BoxDecoration(
+          color: Color.alphaBlend(color.withValues(alpha: AppColors.dark ? 0.16 : 0.10), AppColors.card),
+          border: Border.all(color: color.withValues(alpha: 0.5), width: 2),
+          borderRadius: BorderRadius.only(
+            topLeft: const Radius.circular(20),
+            topRight: const Radius.circular(20),
+            bottomLeft: Radius.circular(left ? 5 : 20),
+            bottomRight: Radius.circular(left ? 20 : 5),
+          ),
+        ),
+        child: child,
+      );
+
+  Widget _talker(MascotChar who, Exercise ex, String text, {String? meaning}) => Directionality(
+        textDirection: TextDirection.ltr,
+        child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+          ValueListenableBuilder<bool>(
+            valueListenable: voice.speaking,
+            builder: (_, on, __) => MascotAvatar(char: who, size: 66, talking: on && !checked, ring: AppColors.accent),
+          ),
+          const SizedBox(width: 8),
+          Expanded(
+            child: _bubble(
+              left: true,
+              color: AppColors.accent,
+              child: Row(children: [
+                SoundButton(size: 40, onTap: () => _sayPrompt(ex)),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    TapWords(text, lang: target, chips: _chipWords, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, height: 1.4, color: AppColors.fg)),
+                    if (meaning != null)
+                      Text(meaning,
+                          textDirection: native.direction,
+                          style: TextStyle(fontSize: 15, height: 1.5, color: AppColors.fg60, fontWeight: FontWeight.w600)),
+                  ]),
+                ),
+                const SizedBox(width: 6),
+                InkWell(
+                  borderRadius: BorderRadius.circular(12),
+                  onTap: () => _sayPrompt(ex, rate: 0.7),
+                  child: const Padding(padding: EdgeInsets.all(4), child: EmojiPic('🐢', size: 26)),
+                ),
+              ]),
+            ),
+          ),
+        ]),
+      );
+
+  Widget _replyCard(Exercise ex) {
+    final re = replyOfConcept(ex.concept, target);
+    final mine = checked ? _correctAnswer : selected;
+    final ku = native == AppLanguage.badini;
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      _talker(_partner(ex), ex, re?.question ?? '', meaning: ku && (checked || _showMeaning) ? re?.questionKu : null),
+      if (!checked && ku)
+        Align(
+          alignment: Alignment.centerLeft,
+          child: TextButton.icon(
+            onPressed: () => setState(() => _showMeaning = !_showMeaning),
+            icon: Icon(_showMeaning ? Icons.visibility_rounded : Icons.visibility_off_rounded, size: 19, color: AppColors.fg54),
+            label: Text('رامان', style: TextStyle(color: AppColors.fg54, fontSize: 14)),
+          ),
+        )
+      else
+        const SizedBox(height: 10),
+      Directionality(
+        textDirection: TextDirection.ltr,
+        child: Row(mainAxisAlignment: MainAxisAlignment.end, crossAxisAlignment: CrossAxisAlignment.end, children: [
+          const SizedBox(width: 60),
+          Flexible(
+            child: _bubble(
+              left: false,
+              color: checked ? AppColors.green : AppColors.fg38,
+              child: Text(mine ?? '…',
+                  style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, height: 1.4, color: mine == null ? AppColors.fg38 : AppColors.fg)),
+            ),
+          ),
+          const SizedBox(width: 8),
+          MascotAvatar(char: MascotChar.forUser(), size: 50, ring: checked ? AppColors.green : AppColors.fg24),
+        ]),
+      ),
+    ]);
+  }
+
+  // ───────── 🔤 پەیڤ ژ پیتان ─────────
+  Widget _spellArea(Exercise ex) {
+    final t = ex.concept.text(target);
+    final word = _correctAnswer;
+    final pre = t.substring(0, max(0, t.indexOf(word))).trim();
+    Widget key(int i, {bool ghost = false}) => Padding(
+          padding: const EdgeInsets.all(4),
+          child: Opacity(
+            opacity: ghost ? 0.25 : 1,
+            child: SizedBox(
+              width: 46,
+              height: 52,
+              child: Pressable(
+                onTap: checked || ghost ? null : () => setState(() => bankPicked.add(i)),
+                face: AppColors.card,
+                lip: AppColors.optionLip,
+                border: AppColors.fg12,
+                radius: 13,
+                alignment: Alignment.center,
+                padding: EdgeInsets.zero,
+                child: Text(ghost ? '' : bankTiles[i], style: TextStyle(fontSize: 23, fontWeight: FontWeight.w900, color: AppColors.fg)),
+              ),
+            ),
+          ),
+        );
+    return Directionality(
+      textDirection: TextDirection.ltr,
+      child: Column(children: [
+        // 📏 جهێن پیتان: ب ژمارا پیتێن پەیڤێ — ل پیتێ بدە دا راکەی
+        Wrap(alignment: WrapAlignment.center, crossAxisAlignment: WrapCrossAlignment.center, spacing: 5, runSpacing: 8, children: [
+          if (pre.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(right: 6),
+              child: Text(pre, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: articleTint(t) ?? AppColors.fg60)),
+            ),
+          for (var k = 0; k < max(word.length, bankPicked.length); k++)
+            GestureDetector(
+              onTap: checked || k >= bankPicked.length ? null : () => setState(() => bankPicked.removeAt(k)),
+              child: AnimatedContainer(
+                duration: const Duration(milliseconds: 160),
+                width: word.length > 8 ? 28 : 34,
+                height: 46,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: k < bankPicked.length ? (checked ? _stateColor : AppColors.accent).withValues(alpha: 0.18) : AppColors.cardAlt,
+                  borderRadius: BorderRadius.circular(11),
+                  border: Border.all(color: k < bankPicked.length ? (checked ? _stateColor : AppColors.accent) : AppColors.fg12, width: 2),
+                ),
+                child: Text(k < bankPicked.length ? bankTiles[bankPicked[k]] : '',
+                    style: TextStyle(fontSize: 23, fontWeight: FontWeight.w900, color: AppColors.fg)),
+              ),
+            ),
+        ]),
+        const SizedBox(height: 20),
+        Wrap(alignment: WrapAlignment.center, children: [for (var i = 0; i < bankTiles.length; i++) key(i, ghost: bankPicked.contains(i))]),
+      ]),
+    );
   }
 
   /// 🖼️ تۆڕا وێنەیان (٢ / ٣ / ٤ / ٦)
@@ -1671,10 +2012,10 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     final sel = selected;
     if (sel == null || isCorrect) return null;
     switch (current.type) {
-      case ExerciseType.pickPicture:
+      case ExerciseType.pickPicture || ExerciseType.listenPic:
         final c = _picConcepts[sel];
         return c == null ? null : (c.text(target), c.text(native));
-      case ExerciseType.translate:
+      case ExerciseType.translate || ExerciseType.audioPick:
         final c = allConcepts.where((x) => x.text(target) == sel).firstOrNull;
         return c == null ? null : (sel, c.text(native));
       case ExerciseType.reverse || ExerciseType.listen:
@@ -1695,8 +2036,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     }
     final c = ex.concept;
     final z = ex.type == ExerciseType.cloze ? cz : null;
-    final line = z == null ? c.text(target) : z.filled(z.answer);
-    final mean = z == null ? c.text(native) : z.ku;
+    final line = z == null ? ex.text(target) : z.filled(z.answer);
+    final mean = z == null ? ex.meaning(native) : z.ku;
     final info = _chosenInfo;
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Directionality(
@@ -1705,7 +2046,9 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           SoundButton(
               size: 42,
               color: _stateColor,
-              onTap: () => z == null ? voice.speak(c, target) : voice.speakText(clozeSpeech(z), target)),
+              onTap: () => z != null
+                  ? voice.speakText(clozeSpeech(z), target)
+                  : (ex.say != null || ex.type == ExerciseType.reply ? voice.speakText(line, target) : voice.speak(c, target))),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -1729,7 +2072,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       if ((_verdict?.fixes ?? const []).isNotEmpty) ...[
         const SizedBox(height: 8),
         SpellDiff(_verdict!.fixes),
-      ] else if (!isCorrect && ex.type == ExerciseType.write && looksClose(selected ?? '', _correctAnswer)) ...[
+      ] else if (!isCorrect && (ex.type == ExerciseType.write || ex.type == ExerciseType.dictation) && looksClose(selected ?? '', _correctAnswer)) ...[
         const SizedBox(height: 8),
         SpellDiff([(selected!.trim(), _correctAnswer)]),
       ],
@@ -1746,6 +2089,108 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       ],
     ]);
   }
+}
+
+/// 🔊 هەلبژارتنەکا دەنگی: پێلێن دەنگی دلڤن دەمێ دهێتە خواندن؛ پشتی پشکنینێ پەیڤ دیار دبیت
+class _AudioTile extends StatelessWidget {
+  final String text;
+  final bool reveal;
+  final Color? color;
+  final int state;
+  final VoidCallback onTap;
+  const _AudioTile({required this.text, required this.reveal, required this.color, required this.state, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = color ?? AppColors.fg38;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: StateFx(
+        state: state,
+        child: Pressable(
+          onTap: onTap,
+          sound: false,
+          face: color == null ? AppColors.card : Color.alphaBlend(c.withValues(alpha: AppColors.dark ? 0.2 : 0.12), AppColors.card),
+          lip: color == null ? AppColors.optionLip : lipOf(c, 0.12),
+          border: color ?? AppColors.fg12,
+          radius: 18,
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
+          child: Directionality(
+            textDirection: TextDirection.ltr,
+            child: Row(children: [
+              Icon(Icons.volume_up_rounded, size: 30, color: color ?? AppColors.accent),
+              const SizedBox(width: 14),
+              Expanded(
+                child: reveal
+                    ? Text(text, style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: AppColors.fg))
+                    : ValueListenableBuilder<SpokenNow?>(
+                        valueListenable: VoiceService.instance.now,
+                        builder: (_, now, __) => _Wave(color: color ?? AppColors.fg38, playing: now?.text == text),
+                      ),
+              ),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Wave extends StatefulWidget {
+  final Color color;
+  final bool playing;
+  const _Wave({required this.color, required this.playing});
+  @override
+  State<_Wave> createState() => _WaveState();
+}
+
+class _WaveState extends State<_Wave> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 700));
+
+  @override
+  void didUpdateWidget(_Wave o) {
+    super.didUpdateWidget(o);
+    if (widget.playing && !_c.isAnimating) _c.repeat();
+    if (!widget.playing && _c.isAnimating) _c.stop();
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+        height: 34,
+        child: AnimatedBuilder(
+          animation: _c,
+          builder: (_, __) => CustomPaint(size: const Size(double.infinity, 34), painter: _WavePainter(widget.color, widget.playing ? _c.value : -1)),
+        ),
+      );
+}
+
+class _WavePainter extends CustomPainter {
+  final Color color;
+  final double t; // ‑1 = راوەستیای
+  _WavePainter(this.color, this.t);
+  @override
+  void paint(Canvas canvas, Size s) {
+    final p = Paint()
+      ..color = color
+      ..strokeWidth = 4
+      ..strokeCap = StrokeCap.round;
+    // هەمی دەنگ هەمان شێوە (دا شێوە بەرسڤێ ئاشکرا نەکەت)
+    const h = [0.3, 0.55, 0.85, 0.6, 1.0, 0.7, 0.45, 0.8, 0.95, 0.55, 0.75, 0.4, 0.65, 0.9, 0.5, 0.3];
+    for (var i = 0; i < h.length; i++) {
+      final x = 3 + i * (s.width - 6) / (h.length - 1);
+      final k = t < 0 ? h[i] * 0.55 : h[i] * (0.55 + 0.45 * sin((t + i * 0.13) * 2 * pi).abs());
+      canvas.drawLine(Offset(x, s.height / 2 * (1 - k)), Offset(x, s.height / 2 * (1 + k)), p);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_WavePainter o) => o.t != t || o.color != color;
 }
 
 /// ❤️ ژمارا دلان — دەمێ دلەک دچیت، لێددەت

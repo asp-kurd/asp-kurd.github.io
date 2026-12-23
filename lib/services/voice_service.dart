@@ -22,7 +22,10 @@ class SpokenNow {
   final String text;
   final double seconds;
   final DateTime at;
-  const SpokenNow(this.text, this.seconds, this.at);
+
+  /// 🐢 خواندنا پەیڤ ب پەیڤ: جهێ پەیڤا نوکە د دەقی دا (null = هەمی رستە)
+  final int? offset;
+  const SpokenNow(this.text, this.seconds, this.at, {this.offset});
 }
 
 /// سیستەمێ دەنگی — ل سەر iPhone (Safari/وێب) و Android ژی کار دکەت.
@@ -346,6 +349,7 @@ class VoiceService {
         _talkFor(await _out.play(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), rate: rate, mime: 'audio/mpeg'), exact: true);
         return true;
       case VoiceSource.ai:
+        if (rate < 0.9 && await _playWords(c.text(lang), lang, null)) return true;
         return _playAsset(aiAsset(c.text(lang), lang), rate);
       case VoiceSource.tts:
         try {
@@ -370,6 +374,7 @@ class VoiceService {
     _nowText = text;
     _talkFor(_estimate(text, rate));
     if (hasAi(text, lang)) {
+      if (rate < 0.9 && await _playWords(text, lang, gender)) return;
       await _playAsset(aiAsset(text, lang, gender), rate);
       return;
     }
@@ -483,15 +488,15 @@ class VoiceService {
           throw e;
         });
     _bytes[asset] = f;
-    while (_bytes.length > 40) {
+    while (_bytes.length > 60) {
       _bytes.remove(_bytes.keys.first);
     }
     return f;
   }
 
-  void preload(String text, AppLanguage lang) {
+  void preload(String text, AppLanguage lang, {String? gender}) {
     if (!_ready || !hasAi(text, lang)) return;
-    unawaited(_assetBytes(aiAsset(text, lang)).then((_) {}, onError: (_) {}));
+    unawaited(_assetBytes(aiAsset(text, lang, gender)).then((_) {}, onError: (_) {}));
   }
 
   /// دەنگێن یاریێ ل پشتێ بار بکە دا جارا ئێکێ ژی بێ راوەستیان بن
@@ -502,6 +507,43 @@ class VoiceService {
         _fxCache[n] ??= d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes);
       } catch (_) {}
     }
+  }
+
+  // ───────── 🐢 هێدی: پەیڤ ب پەیڤ ─────────
+  static final tokenRe = RegExp(r"[A-Za-zÄÖÜäöüß]+(?:['’-][A-Za-zÄÖÜäöüß]+)*|\d+(?:[.,:]\d+)*");
+
+  /// هەر پەیڤەک ب تنێ و ب زەلالی دهێتە خواندن، ب بێهنڤەدانەکا کورت د ناڤبەرێ دا.
+  /// false ➔ دەنگێ هەمی پەیڤان نینە (هنگێ رستە ب هێدی دهێتە لێدان)
+  Future<bool> _playWords(String text, AppLanguage lang, String? gender) async {
+    final g = gender ?? aiGender;
+    final folder = '${_baseGender[lang.code] == g ? lang.code : '${lang.code}_$g'}_w';
+    final ws = tokenRe.allMatches(text).toList();
+    if (ws.length < 2 || ws.any((m) => !_aiHas(folder, m.group(0)!))) return false;
+    final gen = _gen;
+    final files = [for (final m in ws) _assetBytes('assets/tts/$folder/${textKey(m.group(0)!)}.mp3')];
+    try {
+      await Future.wait(files);
+    } catch (_) {
+      return false;
+    }
+    for (var k = 0; k < ws.length; k++) {
+      if (gen != _gen) return true;
+      final secs = await _out.play(await files[k], mime: 'audio/mpeg');
+      if (gen != _gen) return true;
+      // پشتی «،» و «.» کەمەکێ پتر رادوەستیت
+      final after = text.substring(ws[k].end, k + 1 < ws.length ? ws[k + 1].start : text.length);
+      final gap = RegExp(r'[.,!?;:–]').hasMatch(after) ? 0.42 : 0.20;
+      final last = k == ws.length - 1;
+      _talkTimer?.cancel();
+      now.value = SpokenNow(text, secs, DateTime.now(), offset: ws[k].start);
+      speaking.value = true;
+      await Future.delayed(Duration(milliseconds: ((secs + (last ? 0 : gap)) * 1000).round()));
+    }
+    if (gen == _gen) {
+      speaking.value = false;
+      now.value = null;
+    }
+    return true;
   }
 
   Future<bool> _playAsset(String asset, double rate) async {

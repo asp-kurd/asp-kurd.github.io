@@ -1,0 +1,100 @@
+# 💬 بەرسڤا گونجای هەلبژێرە: unit | پرسیار | بەرسڤا دروست | خەلەت ١ | خەلەت ٢ | پرسیار کوردی | بەرسڤ کوردی || Q en | A en | w1 | w2
+s1a | Guten Morgen! | Guten Morgen! | Gute Nacht! | Bis später! | سپێدە باش! | سپێدە باش! || Good morning! | Good morning! | Good night! | See you later!
+s1b | Wie heißt du? | Ich heiße Safin. | Freut mich! | Ich komme aus Duhok. | ناڤێ تە چییە؟ | ناڤێ من سەفینە. || What's your name? | My name is Safin. | Nice to meet you! | I'm from Duhok.
+s1c | Woher kommen Sie? | Ich komme aus dem Irak. | Ich spreche Deutsch. | Mein Name ist Dilin. | هوین ژ کیڤەنە؟ | ئەز ژ عیراقێمە. || Where are you from? | I'm from Iraq. | I speak German. | My name is Dilin.
+s1d | Ist Frau Kurt da? | Tut mir leid, sie ist nicht da. | Buchstabieren Sie, bitte. | Das ist die Adresse. | خاتوو کورت ل وێرێیە؟ | ببوورە، ئەو ل ڤێرێ نینە. || Is Mrs Kurt there? | I'm sorry, she isn't here. | Please spell it. | This is the address.
+s2a | Wie geht es dir? | Danke, sehr gut! | Ich bin Safin. | Auf Wiedersehen! | تو چاوانی؟ | سوپاس، گەلەک باشم! || How are you? | Very well, thank you! | I'm Safin. | Goodbye!
+s2b | Wer ist das? | Das ist meine Mutter. | Das ist gut. | Ich bin ledig. | ئەڤە کێیە؟ | ئەڤە دایکا منە. || Who is that? | That's my mother. | That's good. | I'm single.
+s2c | Wie alt bist du? | Ich bin 25 Jahre alt. | Ich wohne in Duhok. | Wir haben zwei Kinder. | تو چەند سالی؟ | ئەز ٢٥ سالیمە. || How old are you? | I'm 25 years old. | I live in Duhok. | We have two children.
+s3a | Ist das ein Apfel? | Nein, das ist eine Tomate. | Ja, ich habe Zeit. | Er kommt aus Berlin. | ئەڤە سێڤە؟ | نەخێر، ئەڤە تەماتەیە. || Is that an apple? | No, it's a tomato. | Yes, I have time. | He is from Berlin.
+s3b | Was kostet das? | Das kostet zwei Euro. | Das ist Wasser. | Ich trinke Tee. | بهایێ ڤێ چەندە؟ | بهایێ ڤێ دوو یۆرۆیە. || How much is it? | It costs two euros. | It's water. | I drink tea.
+s3c | Was isst du gern? | Ich esse gern Reis. | Das macht drei Euro. | Haben Sie Eier? | تو حەز ژ چ خوارنێ دکەی؟ | ئەز حەز ژ برنجی دکەم. || What do you like to eat? | I like rice. | That's three euros. | Do you have eggs?
+s4a | Wo ist das Bad? | Das Bad ist hier. | Das Bad ist blau. | Ich habe zwei Zimmer. | حەمام ل کیڤەیە؟ | حەمام ل ڤێرێیە. || Where is the bathroom? | The bathroom is here. | The bathroom is blue. | I have two rooms.
+s4b | Ist die Wohnung teuer? | Nein, sie ist billig. | Nein, sie ist dunkel. | Ja, sie ist hier. | خانی گرانە؟ | نەخێر، یێ هەرزانە. || Is the flat expensive? | No, it's cheap. | No, it's dark. | Yes, it's here.
+s4c | Welche Farbe hat der Stuhl? | Er ist rot. | Er ist neu. | Das ist ein Bett. | رەنگێ کورسی چییە؟ | یێ سۆرە. || What colour is the chair? | It's red. | It's new. | That's a bed.
+s5a | Was machst du heute? | Ich räume die Wohnung auf. | Es ist acht Uhr. | Das ist mein Bruder. | تو ئەڤرۆ چ دکەی؟ | ئەز خانی پاقژ دکەم. || What are you doing today? | I'm tidying the flat. | It's eight o'clock. | That's my brother.
+s5b | Wie spät ist es? | Es ist halb neun. | Es ist kalt. | Am Montag. | دەمژمێر چەندە؟ | هەشت و نیڤە. || What time is it? | It's half past eight. | It's cold. | On Monday.
+s5c | Wann fängt der Kurs an? | Am Montag um neun Uhr. | Im Zimmer drei. | Mit dem Bus. | خول کەنگی دەستپێدکەت؟ | دووشەمبێ ل دەمژمێر نەه. || When does the course start? | On Monday at nine o'clock. | In room three. | By bus.
+s6a | Wie ist das Wetter? | Es regnet. | Es ist halb zehn. | Es geht mir gut. | کەش و هەوا چاوانە؟ | باران دباریت. || What's the weather like? | It's raining. | It's half past nine. | I'm fine.
+s6b | Möchtest du eine Cola? | Nein danke, ich habe keinen Durst. | Nein danke, ich habe kein Auto. | Ja, das ist meine Schwester. | تە کۆلایەک دڤێت؟ | نەخێر سوپاس، ئەز نە تێهنیمە. || Would you like a cola? | No thanks, I'm not thirsty. | No thanks, I don't have a car. | Yes, that's my sister.
+s6c | Was machst du in der Freizeit? | Ich spiele gern Fußball. | Ich habe Kopfschmerzen. | Um acht Uhr. | تو د دەمێ ڤالا دا چ دکەی؟ | ئەز حەز ژ یاریا تەپێ دکەم. || What do you do in your free time? | I like playing football. | I have a headache. | At eight o'clock.
+s7a | Kannst du schwimmen? | Ja, sehr gut. | Ja, das ist teuer. | Nein, ich bin 20. | تو دشێی مەلەڤانیێ بکەی؟ | بەلێ، گەلەک باش. || Can you swim? | Yes, very well. | Yes, it's expensive. | No, I'm 20.
+s7b | Wie oft lernst du Deutsch? | Jeden Tag. | Seit Montag. | In Berlin. | تو چەند جاران فێری ئەلمانی دبی؟ | هەر رۆژ. || How often do you study English? | Every day. | Since Monday. | In Berlin.
+s7c | Was hast du gestern gemacht? | Ich habe ein Buch gelesen. | Ich lese morgen ein Buch. | Es ist ein Buch. | تە دوهی چ کر؟ | من پەرتووکەک خواند. || What did you do yesterday? | I read a book. | I'll read a book tomorrow. | It's a book.
+s8a | Was macht ein Koch? | Er kocht Essen. | Er fährt einen Bus. | Er ist krank. | ئاشپەز چ دکەت؟ | ئەو خوارنێ چێدکەت. || What does a cook do? | He cooks food. | He drives a bus. | He is ill.
+s8b | Was sind Sie von Beruf? | Ich bin Lehrer. | Ich bin ledig. | Ich bin 30. | کارێ هەوە چییە؟ | ئەز مامۆستامە. || What do you do for a living? | I'm a teacher. | I'm single. | I'm 30.
+s8c | Wo warst du gestern? | Ich war zu Hause. | Ich hatte Hunger. | Ich bin morgen hier. | تو دوهی ل کیڤە بووی؟ | ئەز ل مال بووم. || Where were you yesterday? | I was at home. | I was hungry. | I'll be here tomorrow.
+s9a | Kann man hier mit Karte zahlen? | Nein, nur bar. | Nein, nur morgen. | Ja, das ist mein Pass. | ما دشێین ل ڤێرێ ب کارتێ بدەین؟ | نەخێر، تنێ ب کاش. || Can I pay by card here? | No, cash only. | No, only tomorrow. | Yes, that's my passport.
+s9b | Hilf mir, bitte! | Ja, gern! Was kann ich tun? | Rauchen verboten! | Das ist die Tür. | هیڤییە هاریکاریا من بکە! | بەلێ، ب کەیفخۆشی! ئەز دشێم چ بکەم؟ || Help me, please! | Sure! What can I do? | No smoking! | That's the door.
+s9c | Ist das Frühstück inklusive? | Ja, das Frühstück ist inklusive. | Ja, der Aufzug ist dort. | Nein, ich habe keinen Schlüssel. | تێشت دگەلدایە؟ | بەلێ، تێشت دگەلدایە. || Is breakfast included? | Yes, breakfast is included. | Yes, the lift is over there. | No, I don't have a key.
+s10a | Was tut dir weh? | Mein Zahn tut weh. | Ich habe zwei Hände. | Meine Nase ist klein. | چ یا تە دئێشیت؟ | ددانێ من دئێشیت. || What hurts? | My tooth hurts. | I have two hands. | My nose is small.
+s10b | Was fehlt Ihnen? | Ich habe Fieber. | Ich habe ein Auto. | Ich brauche Zucker. | هوین چ دئێشن؟ | من تا هەیە. || What's wrong? | I have a fever. | I have a car. | I need sugar.
+s10c | Geht es morgen um 10 Uhr? | Ja, das passt gut. | Ja, das schmeckt gut. | Nein, das ist nicht weit. | سوبەهی ل دەمژمێر ١٠ دبیت؟ | بەلێ، ئەڤە باشە بۆ من. || Is tomorrow at 10 okay? | Yes, that suits me. | Yes, it tastes good. | No, it isn't far.
+s11a | Wie komme ich zum Bahnhof? | Gehen Sie geradeaus. | Der Zug ist schön. | Ich komme um acht. | ئەز چاوا دگەهمە وێستگەهێ؟ | راستەوخۆ بچن. || How do I get to the station? | Go straight ahead. | The train is nice. | I'm coming at eight.
+s11b | Wie kommst du zur Arbeit? | Ich fahre mit dem Bus. | Ich arbeite viel. | Ich komme aus Duhok. | تو چاوا دچییە سەر کاری؟ | ئەز ب پاسێ دچم. || How do you get to work? | I go by bus. | I work a lot. | I'm from Duhok.
+s11c | Wo kann ich Brot kaufen? | In der Bäckerei. | In der Apotheke. | An der Tankstelle links. | ئەز ل کیڤە دشێم نانی بکڕم؟ | ل نانەواخانێ. || Where can I buy bread? | At the bakery. | At the pharmacy. | On the left.
+s12a | Wann ist das Auto fertig? | In vier Tagen. | Vor vier Tagen. | Vor dem Haus. | ترومبێل کەنگی ئامادە دبیت؟ | پشتی چار رۆژان. || When will the car be ready? | In four days. | Four days ago. | In front of the house.
+s12b | Könnten Sie mir helfen? | Natürlich, gern! | Natürlich, das ist kaputt! | Danke, gleichfalls! | هوین دشێن هاریکاریا من بکەن؟ | بێگومان، ب کەیفخۆشی! || Could you help me? | Of course, I'd be happy to! | Of course, it's broken! | Thanks, you too!
+s12c | Wann liefern Sie den Schrank? | Wir liefern morgen. | Das ist ein Fehler. | Der Schrank ist groß. | هوین کەنگی دۆلابێ دگەهینن؟ | ئەم سوبەهی دگەهینین. || When will you deliver the wardrobe? | We'll deliver tomorrow. | That's a mistake. | The wardrobe is big.
+s13a | Welche Jacke nimmst du? | Diese hier. | Um drei Uhr. | Mit Milch, bitte. | تو کیژ جاکێتێ دبەی؟ | ئەڤێ. || Which jacket are you taking? | This one. | At three o'clock. | With milk, please.
+s13b | Kann ich das anprobieren? | Ja, die Kabine ist dort. | Ja, der Bus ist dort. | Nein, ich habe Hunger. | ئەز دشێم ڤێ ل بەر خۆ تاقی بکەم؟ | بەلێ، ژوورکا جلگوهۆڕینێ ل وێرێیە. || Can I try this on? | Yes, the fitting room is over there. | Yes, the bus is over there. | No, I'm hungry.
+s13c | Trinkst du lieber Tee oder Kaffee? | Lieber Tee. | Lieber morgen. | Am besten in Berlin. | تو پتر حەز ژ چایێ دکەی یان ژ قەهوێ؟ | پتر حەز ژ چایێ. || Do you prefer tea or coffee? | I prefer tea. | Tomorrow is better. | Berlin is the best.
+s14a | Wann hast du Geburtstag? | Am ersten März. | Seit drei Jahren. | Ich bin 25. | رۆژا ژدایکبوونا تە کەنگییە؟ | ل ئێکێ ئادارێ. || When is your birthday? | On the first of March. | For three years. | I'm 25.
+s14b | Alles Gute zum Geburtstag! | Vielen Dank! | Gute Besserung! | Kein Problem! | ژدایکبوونا تە پیرۆز بیت! | گەلەک سوپاس! || Happy birthday! | Thank you very much! | Get well soon! | No problem!
+s14c | Kommst du zu meiner Party? | Leider nicht, ich bin krank. | Leider nicht, sie ist blau. | Ja, das war gestern. | تو دێ هێیە ئاهەنگا من؟ | مخابن نە، ئەز نەساخم. || Are you coming to my party? | Sorry, I can't, I'm ill. | Sorry, no, it's blue. | Yes, that was yesterday.
+a2_1a | Wie fühlst du dich hier? | Am Anfang war alles neu, jetzt ist es gut. | Ich komme um acht Uhr an. | Der Umzug kostet 500 Euro. | تو ل ڤێرێ خۆ چاوا دبینی؟ | ل دەستپێکێ هەمی تشت نوو بوون، نوکە باشە.
+a2_1b | Wer ist die Frau auf dem Foto? | Das ist meine Tante. | Das ist mein Neffe. | Sie wohnt nicht hier. | ئەو ژنا ل سەر وێنەی کێیە؟ | ئەو مەتا منە.
+a2_1c | Warum lernst du Deutsch? | Weil ich in Deutschland arbeiten möchte. | Weil es heute regnet. | Weil ich gestern müde war. | تو بۆچی ئەلمانی فێر دبی؟ | چونکی من دڤێت ل ئەلمانیا کار بکەم.
+a2_1d | Ich habe meinen Schlüssel verloren. | Oh nein! Wo hast du ihn zuletzt gesehen? | Super, herzlichen Glückwunsch! | Ja, er ist umgezogen. | من کلیلا خۆ بەرزە کر. | ئاخ نە! تە جارا دوماهیێ ل کیڤە دیت؟
+a2_2a | Wo ist mein Handy? | Es liegt auf dem Tisch. | Es kostet 200 Euro. | Ich lege mich ins Bett. | مۆبایلا من ل کیڤەیە؟ | ل سەر مێزێیە.
+a2_2b | Wohin stelle ich die Pflanze? | Stell sie ans Fenster. | Sie steht am Fenster. | Sie ist grün. | گۆلدانێ دانمە کیڤە؟ | دانە نک پەنجەرێ.
+a2_2c | Die Musik ist zu laut! | Entschuldigung, ich mache sie leiser. | Danke, sehr nett! | Der Müll ist schon weg. | مۆسیقا گەلەک ب دەنگە! | ببوورە، ئەز دێ کێم کەم.
+a2_2d | Es klopft. Darf ich reinkommen? | Ja, komm rein! | Ja, geh raus! | Nein, der Keller ist klein. | دەرگەهـ دهێتە قوتان. دشێم بێمە ژوور؟ | بەلێ، وەرە ژوور!
+a2_3a | Womit isst man Suppe? | Mit dem Löffel. | Mit der Gabel. | Mit der Pfanne. | مرۆڤ ب چ شۆربێ دخوت؟ | ب کەڤچکی.
+a2_3b | Zusammen oder getrennt? | Zusammen, bitte. | Mit Reis, bitte. | Es war sehr lecker. | پێکڤە یان جودا؟ | پێکڤە، هیڤییە.
+a2_3c | Möchtest du noch etwas essen? | Nein danke, ich bin satt. | Nein danke, ich bin müde vom Sport. | Ja, ich frühstücke um sieben. | تە هێشتا خوارن دڤێت؟ | نەخێر سوپاس، ئەز تێربووم.
+a2_3d | Brauchst du ein Messer? | Nein, ich habe schon eins. | Nein, ich habe schon einen. | Ja, hier ist keiner. | کێرەک پێدڤی تەیە؟ | نەخێر، ئێک ل نک من هەیە.
+a2_4a | Wann hast du Feierabend? | Um fünf Uhr. | Seit fünf Jahren. | Mit dem Chef. | کارێ تە کەنگی ب دوماهی دهێت؟ | ل دەمژمێر پێنج.
+a2_4b | Kann ich bitte mit Herrn Schulz sprechen? | Einen Moment, ich verbinde Sie. | Einen Moment, ich habe Hunger. | Ja, er spricht Deutsch. | دشێم دگەل کاک شولتس باخڤم؟ | دەمەکێ، ئەز هەوە دگەهینمە وی.
+a2_4c | Was machst du, wenn es regnet? | Dann fahre ich mit dem Bus. | Dann war ich krank. | Weil es kalt ist. | ئەگەر باران باری تو چ دکەی؟ | هنگێ ئەز ب پاسێ دچم.
+a2_4d | Ich bin immer müde. Was soll ich machen? | Du solltest mehr schlafen. | Du solltest pünktlich sein. | Du solltest die E-Mail schreiben. | ئەز هەردەم وەستیایمە. چ بکەم؟ | باشترە تو پتر بنڤی.
+a2_5a | Wer hat das Spiel gewonnen? | Unsere Mannschaft! | Am Samstag um drei. | Im Verein spielen Kinder. | کێ یاری بر؟ | تیپا مە!
+a2_5b | Wie oft trainierst du? | Dreimal pro Woche. | Im Fitnessstudio. | Seit gestern Abend. | تو چەند جاران راهێنانێ دکەی؟ | حەفتیێ سێ جاران.
+a2_5c | Wann treffen wir uns? | Wir treffen uns um sechs. | Ich ziehe mich an. | Er ärgert sich. | ئەم کەنگی ئێک دبینین؟ | دەمژمێر شەش ئێک دبینین.
+a2_5d | Worauf wartest du? | Auf den Bus. | Für den Bus. | Von meinem Haus. | تو ل هیڤیا چ ی؟ | ل هیڤیا پاسێ.
+a2_6a | Was war dein Lieblingsfach? | Mathe. | Eine gute Note. | Die Grundschule. | بابەتێ تە یێ دلخواز چ بوو؟ | بیرکاری.
+a2_6b | Was möchtest du werden? | Ich möchte Krankenpfleger werden. | Ich möchte einen Kaffee. | Ich habe den Lebenslauf vergessen. | تە دڤێت ببییە چ؟ | من دڤێت ببمە پەرستیار.
+a2_6c | Warum bist du nicht gekommen? | Ich musste arbeiten. | Ich wollte kommen und bin da. | Ich kann gut lesen. | تو بۆچی نەهاتی؟ | دڤیا ئەز کار بکەم.
+a2_6d | Glaubst du, dass ich die Prüfung schaffe? | Ja, ich bin sicher, dass du es schaffst. | Ja, die Prüfung ist am Montag. | Nein, ich habe keinen Bruder. | تو هزر دکەی کو ئەز ئەزموونێ دەرباز بکەم؟ | بەلێ، ئەز پشتڕاستم کو تو دێ شێی.
+a2_7a | Wie war die Hochzeit? | Die Stimmung war super. | Das Brautpaar kommt morgen. | Die Einladung ist hier. | داوەت چاوا بوو؟ | کەشێ وێ گەلەک خۆش بوو.
+a2_7b | Hier, ein Geschenk für dich. | Das ist aber nett von dir! | Das ist mir zu weit! | Ja, ich schenke gern. | کەرەم کە، دیاریەک بۆ تە. | تو گەلەک ب رێز و ئەدەبی!
+a2_7c | Was schenkst du deinem Vater? | Ich schenke ihm ein Buch. | Ich schenke ihr eine Tasche. | Er schenkt mir ein Buch. | تو چ دیاری ددەیە بابێ خۆ؟ | ئەز پەرتووکەکێ دیاری ددەمێ.
+a2_7d | Ich habe morgen eine Prüfung. | Viel Glück! | Gute Besserung! | Frohes neues Jahr! | سوبەهی ئەزموونا من هەیە. | ب سەرکەفتن!
+a2_8a | Hast du am Wochenende etwas vor? | Ja, wir machen einen Ausflug. | Ja, es war schön. | Nein, das Konzert ist laut. | دوماهیا حەفتیێ چ پلانێن تە هەنە؟ | بەلێ، ئەم دێ گەشتەکێ کەین.
+a2_8b | Hast du Lust, ins Kino zu gehen? | Gute Idee! Das machen wir. | Das Kino ist alt. | Ich habe es gestern verloren. | حەزا تە هەیە بچینە سینەمایێ؟ | بیرەکا باشە! وێ دکەین.
+a2_8c | Könntest du mir helfen? | Ja, natürlich! | Ja, das wäre gestern. | Nein, ich hätte Hunger. | تو دشێی هاریکاریا من بکەی؟ | بەلێ، بێگومان!
+a2_8d | Es regnet. Bleiben wir zu Hause? | Nein, wir gehen trotzdem spazieren. | Nein, die Sonne ist gelb. | Ja, das Konzert war teuer. | باران دباریت. ئەم ل مال بمینین؟ | نەخێر، دیسا ژی ئەم دچینە گەڕیانێ.
+a2_9a | Es regnet! Hast du etwas dabei? | Ja, einen Regenschirm. | Ja, eine Sonnenbrille. | Ja, ein Ladegerät. | باران دباریت! تشتەک دگەل تە هەیە؟ | بەلێ، سیبەرەک.
+a2_9b | Woraus ist der Tisch? | Aus Holz. | Aus Berlin. | Aus dem Haus. | مێز ژ چ هاتییە چێکرن؟ | ژ دارێ.
+a2_9c | Was für einen Rucksack suchst du? | Einen großen, bitte. | Eine große, bitte. | Ein großes, bitte. | تو ل چ جانتایەکا پشتێ دگەڕێی؟ | ئێکا مەزن، هیڤییە.
+a2_9d | Was gefällt dir besser, die rote oder die blaue Tasche? | Die rote gefällt mir besser. | Die Tasche ist so teuer. | Am liebsten trinke ich Tee. | کیژ پتر ب دلێ تەیە، جانتا سۆر یان یا شین؟ | یا سۆر پتر ب دلێ منە.
+a2_10a | Warum rufst du nicht an? | Mein Akku ist leer. | Mein Passwort ist neu. | Ich rufe dich an. | تو بۆچی تەلەفۆن ناکەی؟ | پاتریا من یا ڤالایە.
+a2_10b | Wie lange dauert ein Brief in den Irak? | Ungefähr zwei Wochen. | Ungefähr zwei Euro. | Bei der Post. | نامەیەک چەند دەم دکێشیت هەتا دگەهیتە عیراقێ؟ | نێزیکی دوو حەفتیان.
+a2_10c | Wann wird das Paket gebracht? | Es wird morgen gebracht. | Es wird repariert. | Es wird Deutsch gesprochen. | پاکەت کەنگی دهێتە ئینان؟ | دێ سبەی هێتە ئینان.
+a2_10d | Wie findest du die rote Jacke? | Sehr schön! Die steht dir gut. | Sehr schnell! Mit dem Bus. | Ich finde meinen Schlüssel nicht. | چاکێتا سۆر ب دیتنا تە چاوانە؟ | گەلەک جوانە! ل تە دهێت.
+a2_11a | Entschuldigung, wo ist die Post? | Gegenüber vom Bahnhof. | Um halb zehn. | Die Post ist gelb. | ببوورە، پۆستە ل کیڤەیە؟ | بەرانبەر وێستگەها شەمەندەفەرێ.
+a2_11b | Warum kommst du so spät? | Es gab einen Stau. | Ich muss tanken gehen. | Der Führerschein ist neu. | تو بۆچی هندە درەنگ هاتی؟ | قەرەباڵغیا ترومبێلان هەبوو.
+a2_11c | Draußen ist Glatteis. | Danke, ich fahre vorsichtig! | Schön, wir gehen schwimmen! | Deshalb ist es heiß. | ل دەرڤە قەشا ل سەر رێکێیە. | سوپاس، ئەز دێ ب هشیاری لێخوڕم!
+a2_11d | Muss ich umsteigen? | Nein, der Zug fährt direkt. | Nein, der Abflug ist um acht. | Ja, ich steige Treppen. | دڤێت ئەز شەمەندەفەرێ بگوهۆڕم؟ | نەخێر، شەمەندەفەر راستەوخۆ دچیت.
+a2_12a | Wohin fahrt ihr im Urlaub? | Wir fahren ans Meer. | Wir sind am Meer. | Wir bleiben seit Montag. | هوین د بێهنڤەدانێ دا دچنە کیڤە؟ | ئەم دچینە بەر دەریایێ.
+a2_12b | Ich möchte ein Zimmer reservieren. | Gern. Für wie viele Nächte? | Gern. Mit Salz oder ohne? | Der Campingplatz ist nass. | ئەز دخوازم ژوورەکێ بگرم. | ب کەیفخۆشی. بۆ چەند شەڤان؟
+a2_12c | Von welchem Gleis fährt der Zug ab? | Von Gleis sieben. | Um sieben Uhr. | Sieben Koffer. | شەمەندەفەر ژ کیژ هێلێ دەردکەڤیت؟ | ژ هێلا حەفت.
+a2_12d | Die Heizung funktioniert nicht. | Das tut mir leid. Ich schicke jemanden. | Das freut mich sehr! | Gute Erholung! | گەرمکەر کار ناکەت. | ببوورە. ئەز دێ کەسەکی هنێرم.
+a2_13a | Meine Karte ist weg! | Rufen Sie sofort die Bank an! | Zahlen Sie bitte mit Karte! | Die Zinsen sind hoch! | کارتا من بەرزە بوو! | دەستبەجێ تەلەفۆنێ بۆ بانکێ بکەن!
+a2_13b | Zahlen Sie bar oder mit Karte? | Mit Karte, bitte. | Mit Rabatt und Milch. | Die Quittung ist weiß. | هوین ب کاش ددەن یان ب کارتێ؟ | ب کارتێ، هیڤییە.
+a2_13c | Wissen Sie, wo die Bank ist? | Ja, gleich hier um die Ecke. | Ja, sie öffnet um neun. | Nein, ich habe kein Geld. | هوین دزانن بانک ل کیڤەیە؟ | بەلێ، هەر ل ڤێ گۆشێیە.
+a2_13d | Reparierst du dein Auto selbst? | Nein, ich lasse es reparieren. | Nein, lass mich in Ruhe. | Ja, ich lasse die Haare schneiden. | تو ب خۆ ترومبێلا خۆ چاک دکەی؟ | نەخێر، ئەز ددەمە چاککرن.
+a2_14a | Wo bist du geboren? | Ich bin in Duhok geboren. | Ich habe geheiratet. | Ich gehe in Rente. | تو ل کیڤە ژ دایک بووی؟ | ئەز ل دهۆکێ ژ دایک بوویمە.
+a2_14b | Wo hast du als Kind gewohnt? | Bei meinen Großeltern. | Mit 18 Jahren. | Jeden Tag draußen. | تو دەمێ زارۆک ل کیڤە دژیای؟ | ل نک باپیر و داپیرا خۆ.
+a2_14c | Was ist dein Traum? | Ein Haus mit Garten. | Ich träume schlecht. | In fünf Jahren. | خەونا تە چییە؟ | خانیەک دگەل باخچەی.
+a2_14d | Möchten Sie ein Brötchen? | Ja, gern, mit Käse. | Ja, es heißt Mimi. | Nein, das ist ein Märchen. | هوین سەموونەکێ دخوازن؟ | بەلێ، ب کەیفخۆشی، دگەل پەنیری.

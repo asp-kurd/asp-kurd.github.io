@@ -181,6 +181,13 @@ enum ExerciseType {
   trueFalse, // ئەڤە دروستە یان نە؟
   cloze, // 📝 جهێ ڤالا د رستێ دا پڕ بکە
   write, // ✍️ ب کیبۆردێ بنڤیسە (نڤیسین پیت ب پیت دهێتە پشکنین)
+  article, // 🎨 der / die / das هەلبژێرە
+  spell, // 🔤 پەیڤێ ژ پیتان چێکە
+  dictation, // 🎧✍️ گوهداری بکە و بنڤیسە
+  listenBank, // 🎧🧩 گوهداری بکە و رستێ ئاڤا بکە
+  listenPic, // 🎧🖼️ گوهداری بکە و وێنەیی هەلبژێرە
+  audioPick, // 🔊 کیژ دەنگ ڤێ رامانێ ددەت؟
+  reply, // 💬 بەرسڤا گونجای د دیالۆگێ دا
   intro, // ✨ پەیڤەکا نوو: وێنە + دەنگ + نموونە (بەری پرسیاران، بێ پلە)
 }
 
@@ -193,7 +200,13 @@ class Exercise {
 
   /// بۆ cloze: رستەکا تایبەت ژ «بانکا رستەیان» (null = یا پەیڤێ ب خۆ)
   final ClozeInfo? cloze;
-  const Exercise(this.concept, this.type, {this.group = const [], this.cloze});
+
+  /// ✨ رستەیەکا نموونە ل جهێ پەیڤێ (بۆ ئاڤاکرنا رستێ): (رستە، رامان)
+  final (String, String)? say;
+  const Exercise(this.concept, this.type, {this.group = const [], this.cloze, this.say});
+
+  String text(AppLanguage l) => say?.$1 ?? concept.text(l);
+  String meaning(AppLanguage l) => say?.$2 ?? concept.text(l);
 }
 
 /// خەلات / دەستکەفت
