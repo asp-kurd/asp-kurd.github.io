@@ -1,0 +1,403 @@
+[
+ {
+  "lang": "de",
+  "voice": "st_M1",
+  "sr": 44100,
+  "f0": 130,
+  "f0_min": 108,
+  "f0_max": 158,
+  "cer_words": 0.0,
+  "cer_sent": 0.0,
+  "sec": 38.2,
+  "bad": []
+ },
+ {
+  "lang": "en",
+  "voice": "st_M1",
+  "sr": 44100,
+  "f0": 140,
+  "f0_min": 106,
+  "f0_max": 214,
+  "cer_words": 0.167,
+  "cer_sent": 0.0,
+  "sec": 36.4,
+  "bad": [
+   "five→5",
+   "two→2"
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "st_M2",
+  "sr": 44100,
+  "f0": 89,
+  "f0_min": 75,
+  "f0_max": 115,
+  "cer_words": 0.083,
+  "cer_sent": 0.0,
+  "sec": 37.1,
+  "bad": [
+   "zwei→2"
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "st_M2",
+  "sr": 44100,
+  "f0": 92,
+  "f0_min": 85,
+  "f0_max": 118,
+  "cer_words": 0.167,
+  "cer_sent": 0.0,
+  "sec": 35.7,
+  "bad": [
+   "five→5",
+   "two→2"
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "st_M3",
+  "sr": 44100,
+  "f0": 93,
+  "f0_min": 83,
+  "f0_max": 176,
+  "cer_words": 0.083,
+  "cer_sent": 0.023,
+  "sec": 33.6,
+  "bad": [
+   "fünf→5."
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "st_M3",
+  "sr": 44100,
+  "f0": 99,
+  "f0_min": 87,
+  "f0_max": 130,
+  "cer_words": 0.333,
+  "cer_sent": 0.0,
+  "sec": 32.1,
+  "bad": [
+   "five→5.",
+   "I→Bye."
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "st_M4",
+  "sr": 44100,
+  "f0": 114,
+  "f0_min": 93,
+  "f0_max": 141,
+  "cer_words": 0.083,
+  "cer_sent": 0.0,
+  "sec": 35.7,
+  "bad": [
+   "zwei→2"
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "st_M4",
+  "sr": 44100,
+  "f0": 116,
+  "f0_min": 100,
+  "f0_max": 140,
+  "cer_words": 0.167,
+  "cer_sent": 0.0,
+  "sec": 34.2,
+  "bad": [
+   "five→5",
+   "two→2"
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "st_M5",
+  "sr": 44100,
+  "f0": 84,
+  "f0_min": 76,
+  "f0_max": 104,
+  "cer_words": 0.083,
+  "cer_sent": 0.0,
+  "sec": 38.0,
+  "bad": [
+   "zwei→2"
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "st_M5",
+  "sr": 44100,
+  "f0": 89,
+  "f0_min": 76,
+  "f0_max": 126,
+  "cer_words": 0.167,
+  "cer_sent": 0.0,
+  "sec": 36.3,
+  "bad": [
+   "five→5.",
+   "two→2"
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "st_F1",
+  "sr": 44100,
+  "f0": 181,
+  "f0_min": 162,
+  "f0_max": 352,
+  "cer_words": 0.083,
+  "cer_sent": 0.0,
+  "sec": 38.2,
+  "bad": [
+   "zwei→2."
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "st_F1",
+  "sr": 44100,
+  "f0": 178,
+  "f0_min": 162,
+  "f0_max": 241,
+  "cer_words": 0.167,
+  "cer_sent": 0.0,
+  "sec": 36.4,
+  "bad": [
+   "five→5",
+   "two→2"
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "st_F2",
+  "sr": 44100,
+  "f0": 184,
+  "f0_min": 152,
+  "f0_max": 322,
+  "cer_words": 0.0,
+  "cer_sent": 0.0,
+  "sec": 36.1,
+  "bad": []
+ },
+ {
+  "lang": "en",
+  "voice": "st_F2",
+  "sr": 44100,
+  "f0": 190,
+  "f0_min": 173,
+  "f0_max": 294,
+  "cer_words": 0.417,
+  "cer_sent": 0.0,
+  "sec": 34.4,
+  "bad": [
+   "five→5.",
+   "I→Bye.",
+   "two→2."
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "st_F3",
+  "sr": 44100,
+  "f0": 166,
+  "f0_min": 137,
+  "f0_max": 185,
+  "cer_words": 0.167,
+  "cer_sent": 0.0,
+  "sec": 39.3,
+  "bad": [
+   "fünf→5.",
+   "zwei→2"
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "st_F3",
+  "sr": 44100,
+  "f0": 167,
+  "f0_min": 141,
+  "f0_max": 207,
+  "cer_words": 0.167,
+  "cer_sent": 0.0,
+  "sec": 37.7,
+  "bad": [
+   "five→5.",
+   "two→2."
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "st_F4",
+  "sr": 44100,
+  "f0": 192,
+  "f0_min": 175,
+  "f0_max": 298,
+  "cer_words": 0.1,
+  "cer_sent": 0.0,
+  "sec": 34.1,
+  "bad": [
+   "schön→Herzschönen."
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "st_F4",
+  "sr": 44100,
+  "f0": 196,
+  "f0_min": 171,
+  "f0_max": 353,
+  "cer_words": 0.0,
+  "cer_sent": 0.0,
+  "sec": 32.8,
+  "bad": []
+ },
+ {
+  "lang": "de",
+  "voice": "st_F5",
+  "sr": 44100,
+  "f0": 159,
+  "f0_min": 140,
+  "f0_max": 187,
+  "cer_words": 0.083,
+  "cer_sent": 0.0,
+  "sec": 36.6,
+  "bad": [
+   "zwei→2"
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "st_F5",
+  "sr": 44100,
+  "f0": 166,
+  "f0_min": 139,
+  "f0_max": 241,
+  "cer_words": 0.083,
+  "cer_sent": 0.0,
+  "sec": 35.0,
+  "bad": [
+   "two→2."
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "pi_thorsten",
+  "sr": 22050,
+  "f0": 114,
+  "f0_min": 96,
+  "f0_max": 140,
+  "cer_words": 0.161,
+  "cer_sent": 0.007,
+  "sec": 21.3,
+  "bad": [
+   "das Mädchen→Kassmütchen.",
+   "fünf→Fun?",
+   "der Schlüssel→Testschlüssel",
+   "zwei→Bye."
+  ]
+ },
+ {
+  "lang": "de",
+  "voice": "pi_karlsson",
+  "sr": 16000,
+  "f0": 111,
+  "f0_min": 80,
+  "f0_max": 254,
+  "cer_words": 0.275,
+  "cer_sent": 0.041,
+  "sec": 23.4,
+  "bad": [
+   "schön→Ton!",
+   "fünf→Hall?",
+   "Tschüss!→Schesse?",
+   "Ich→",
+   "Der Zug fährt um halb neun ab.→Der Zug fährt um halb 9 Uhr."
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "pi_ryan",
+  "sr": 22050,
+  "f0": 182,
+  "f0_min": 127,
+  "f0_max": 219,
+  "cer_words": 0.617,
+  "cer_sent": 0.0,
+  "sec": 16.8,
+  "bad": [
+   "the apartment→The Earth Hurtman.",
+   "the girl→Yo girl!",
+   "beautiful→You the whole.",
+   "five→Bye.",
+   "the key→",
+   "Austria→I'll see you."
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "pi_hfc_male",
+  "sr": 22050,
+  "f0": 118,
+  "f0_min": 90,
+  "f0_max": 223,
+  "cer_words": 0.25,
+  "cer_sent": 0.005,
+  "sec": 29.9,
+  "bad": [
+   "I→Bye!"
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "pi_norman",
+  "sr": 22050,
+  "f0": 92,
+  "f0_min": 79,
+  "f0_max": 141,
+  "cer_words": 2.186,
+  "cer_sent": 0.0,
+  "sec": 28.9,
+  "bad": [
+   "the table→The tear is- is- is it bon?",
+   "the girl→the drill.",
+   "five→B. A. R.",
+   "Goodbye!→to the right.",
+   "the key→but here",
+   "Austria→us three now."
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "pi_john",
+  "sr": 22050,
+  "f0": 108,
+  "f0_min": 76,
+  "f0_max": 140,
+  "cer_words": 0.111,
+  "cer_sent": 0.024,
+  "sec": 27.3,
+  "bad": [
+   "five→5.",
+   "two→to."
+  ]
+ },
+ {
+  "lang": "en",
+  "voice": "pi_lessac",
+  "sr": 22050,
+  "f0": 202,
+  "f0_min": 159,
+  "f0_max": 251,
+  "cer_words": 0.111,
+  "cer_sent": 0.0,
+  "sec": 22.8,
+  "bad": [
+   "five→5",
+   "two→too."
+  ]
+ }
+]
