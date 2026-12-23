@@ -1,4 +1,5 @@
 import '../models.dart';
+import '../ui.dart' show tr;
 import 'path.dart';
 
 /// 🗺️ پلانا کۆرسان: هەر کۆرسەک ئێک ئارمانج هەیە — هەمان پەیڤ، شیانەکا جودا.
