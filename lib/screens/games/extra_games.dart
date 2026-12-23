@@ -168,18 +168,26 @@ class _ArticleGameScreenState extends State<ArticleGameScreen> {
           child: Row(children: [
             for (final a in ['der', 'die', 'das']) ...[
               Expanded(
-                child: GestureDetector(
-                  onTap: () => _pick(a),
-                  child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 150),
-                    height: 86,
-                    alignment: Alignment.center,
-                    decoration: BoxDecoration(
-                      color: _colors[a]!.withValues(alpha: picked == null ? 0.9 : (a == art ? 1 : (a == picked ? 0.35 : 0.2))),
-                      borderRadius: BorderRadius.circular(20),
-                      border: picked != null && a == art ? Border.all(color: Colors.white, width: 3) : null,
+                child: StateFx(
+                  state: picked == null ? 0 : (a == art ? 1 : (a == picked ? 2 : 0)),
+                  child: AnimatedOpacity(
+                    duration: const Duration(milliseconds: 180),
+                    opacity: picked == null || a == art || a == picked ? 1 : 0.28,
+                    child: Pressable(
+                      onTap: () => _pick(a),
+                      sound: false,
+                      face: _colors[a]!,
+                      lip: lipOf(_colors[a]!),
+                      gloss: true,
+                      border: picked != null && a == art ? Colors.white : null,
+                      borderWidth: 3,
+                      radius: 20,
+                      depth: 6,
+                      constraints: const BoxConstraints(minHeight: 80),
+                      alignment: Alignment.center,
+                      padding: EdgeInsets.zero,
+                      child: Text(a, style: const TextStyle(color: Colors.white, fontSize: 30, fontWeight: FontWeight.w900)),
                     ),
-                    child: Text(a, style: const TextStyle(color: Colors.white, fontSize: 30, fontWeight: FontWeight.w900)),
                   ),
                 ),
               ),

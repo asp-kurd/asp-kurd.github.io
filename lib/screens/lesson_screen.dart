@@ -1634,7 +1634,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           if (bankPicked.length >= 2 && !checked)
             Padding(
               padding: const EdgeInsets.only(top: 6),
-              child: Text(tr(native, '↔️ دشێی پەیڤەکێ بکێشی دا جهێ وێ بگوهۆڕی', '↔️ Ziehe ein Wort, um es zu verschieben', '↔️ Drag a word to move it'),
+              child: Text(tr(native, 'دشێی پەیڤەکێ بکێشی دا جهێ وێ بگوهۆڕی', 'Ziehe ein Wort, um es zu verschieben', 'Drag a word to move it'),
                   textAlign: TextAlign.center, textDirection: native.direction, style: TextStyle(color: AppColors.fg54, fontSize: 12)),
             ),
           const SizedBox(height: 18),

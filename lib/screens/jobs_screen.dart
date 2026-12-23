@@ -11,6 +11,7 @@ import '../services/sfx.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
 import 'widgets/example_card.dart';
+import 'widgets/mascot.dart';
 import 'lesson_screen.dart';
 
 /// 💼 پەیڤێن کاری (A1): هەر کارەک ٤ قۆناغ + تاقیکرن ➔ نیشانا 🏅
@@ -495,7 +496,8 @@ class _JobDialogScreenState extends State<JobDialogScreen> {
               for (var k = 0; k < shown && k < lines.length; k++) _bubble(k, lines[k].who == first),
             ]),
           ),
-          Padding(
+          Container(
+            width: double.infinity,
             padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
             child: done
                 ? BigButton(
@@ -528,8 +530,17 @@ class _JobDialogScreenState extends State<JobDialogScreen> {
   Widget _bubble(int k, bool left) {
     final l = lines[k];
     final active = playing == k;
-    return Align(
-      alignment: left ? Alignment.centerLeft : Alignment.centerRight,
+    final cast = MascotChar.castFor(lines.map((x) => x.who).toSet().toList());
+    final face = MascotAvatar(
+        char: cast[l.who] ?? MascotChar.forSpeaker(l.who), talking: active, size: 50, ring: active ? AppColors.gold : (left ? AppColors.accent : widget.color));
+    return Appear(
+      child: Row(
+        textDirection: left ? TextDirection.ltr : TextDirection.rtl,
+        crossAxisAlignment: CrossAxisAlignment.end,
+        children: [
+          Padding(padding: const EdgeInsets.only(bottom: 14), child: face),
+          const SizedBox(width: 8),
+          Flexible(
       child: GestureDetector(
         onTap: () => _play(k),
         child: AnimatedContainer(
@@ -548,10 +559,13 @@ class _JobDialogScreenState extends State<JobDialogScreen> {
             KaraokeText(l.c.de, lang: AppLanguage.german, color: widget.color, style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: AppColors.fg, height: 1.4)),
             if (showKu) ...[
               const SizedBox(height: 6),
-              Text(l.c.ku, textDirection: TextDirection.rtl, style: TextStyle(color: AppColors.fg60)),
+              Text(l.c.ku, textDirection: TextDirection.rtl, style: TextStyle(color: AppColors.fg70, fontSize: 15.5, height: 1.5)),
             ],
           ]),
         ),
+      ),
+          ),
+        ],
       ),
     );
   }

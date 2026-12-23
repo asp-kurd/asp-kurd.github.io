@@ -92,7 +92,16 @@ class _TranslationReviewTabState extends State<TranslationReviewTab> with Automa
     final list = _shown;
     Widget chip(int k, String label) => Padding(
           padding: const EdgeInsetsDirectional.only(end: 8),
-          child: ChoiceChip(label: Text(label), selected: filter == k, onSelected: (_) => setState(() => filter = k)),
+          child: Pressable(
+            onTap: () => setState(() => filter = k),
+            face: filter == k ? AppColors.accent : AppColors.card,
+            lip: filter == k ? lipOf(AppColors.accent) : AppColors.optionLip,
+            border: filter == k ? null : AppColors.fg12,
+            radius: 12,
+            depth: 3,
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+            child: Text(label, style: TextStyle(fontWeight: FontWeight.w800, color: filter == k ? Colors.white : AppColors.fg70)),
+          ),
         );
     return Column(children: [
       Padding(
@@ -111,7 +120,7 @@ class _TranslationReviewTabState extends State<TranslationReviewTab> with Automa
           const SizedBox(height: 8),
           SingleChildScrollView(
             scrollDirection: Axis.horizontal,
-            child: Row(children: [chip(0, '❓ دوودلی ($doubt)'), chip(1, 'نەهاتینە دیتن (${a.length - ok})'), chip(2, '✏️ چاککری'), chip(3, 'هەمی')]),
+            child: Row(children: [chip(0, 'دوودلی \u2066$doubt\u2069'), chip(1, 'نەهاتینە دیتن \u2066${a.length - ok}\u2069'), chip(2, 'چاککری'), chip(3, 'هەمی')]),
           ),
           const SizedBox(height: 6),
           Row(children: [
