@@ -9,6 +9,7 @@ import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/sfx.dart';
 import '../services/voice_service.dart';
+import '../royal.dart';
 import '../ui.dart';
 import 'widgets/example_card.dart';
 import 'widgets/mascot.dart';
@@ -174,28 +175,21 @@ class _JobsScreenState extends State<JobsScreen> {
   Widget _tile(JobInfo j, List<Color> c, AppLanguage n) {
     final done = stagesDone[j.id] ?? 0;
     final badge = badges[j.id] ?? false;
-    return InkWell(
-      borderRadius: BorderRadius.circular(20),
+    return GlowCard(
+      color: badge ? const Color(0xFFF2B630) : c.first,
+      radius: 22,
       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => JobDetailScreen(job: j, colors: c)))
           .then((_) => _load()),
-      child: Container(
-        padding: const EdgeInsets.all(12),
-        decoration: BoxDecoration(
-          gradient: LinearGradient(colors: c, begin: Alignment.topLeft, end: Alignment.bottomRight),
-          borderRadius: BorderRadius.circular(20),
-          border: badge ? Border.all(color: const Color(0xFFFFD54F), width: 3) : null,
-          boxShadow: [BoxShadow(color: c[1].withValues(alpha: 0.35), blurRadius: 10, offset: const Offset(0, 4))],
-        ),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
-            EmojiPic(j.emoji, size: 43),
+            EmojiPic(j.emoji, size: 62),
             const Spacer(),
             if (badge)
               const EmojiPic('🏅', size: 31)
             else if (done > 0)
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.25), borderRadius: BorderRadius.circular(10)),
+                decoration: BoxDecoration(color: c.first, borderRadius: BorderRadius.circular(10)),
                 child: Text('$done/$_stageCount', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 12)),
               ),
           ]),
@@ -203,11 +197,12 @@ class _JobsScreenState extends State<JobsScreen> {
           Text(j.title(n),
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
-              style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 16, height: 1.2)),
+              style: TextStyle(color: AppColors.fg, fontWeight: FontWeight.w900, fontSize: 16.5, height: 1.35)),
           if (n != AppLanguage.german)
-            Text(j.de, textDirection: TextDirection.ltr, style: TextStyle(color: Colors.white.withValues(alpha: 0.85), fontSize: 13)),
+            Text(j.de,
+                textDirection: TextDirection.ltr,
+                style: TextStyle(color: AppColors.dark ? Color.lerp(c.first, Colors.white, .35) : lipOf(c.first, .2), fontSize: 13.5, fontWeight: FontWeight.w800)),
         ]),
-      ),
     );
   }
 }

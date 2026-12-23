@@ -6,6 +6,7 @@ import '../services/progress_service.dart';
 import '../services/sfx.dart';
 import '../services/theme_service.dart';
 import '../services/voice_service.dart';
+import '../royal.dart';
 import '../ui.dart';
 
 /// ⚙️ ڕێکخستن: دەنگ، دەنگێ زەلال، پیتێن کال
@@ -251,10 +252,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
     return opts.reduce((a, b) => (a - r).abs() <= (b - r).abs() ? a : b);
   }
 
-  Widget _header(String t) => Padding(
-        padding: const EdgeInsets.only(top: 6, bottom: 10),
-        child: Text(t, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
-      );
+  Widget _header(String t) => GoldHeading(t, padding: const EdgeInsets.only(top: 6, bottom: 12));
 
   Widget _switch(String emoji, String title, String sub, bool value, void Function(bool) onChanged) {
     return Container(

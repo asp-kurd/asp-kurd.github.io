@@ -185,6 +185,7 @@ class ZimanProApp extends StatelessWidget {
       outlinedButtonTheme: OutlinedButtonThemeData(
           style: OutlinedButton.styleFrom(
               shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)), side: BorderSide(color: AppColors.fg24, width: 2))),
+      badgeTheme: const BadgeThemeData(backgroundColor: Color(0xFFE8202E), textColor: Colors.white),
       snackBarTheme: SnackBarThemeData(
           behavior: SnackBarBehavior.floating, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16))),
       bottomSheetTheme: BottomSheetThemeData(backgroundColor: AppColors.bg),
