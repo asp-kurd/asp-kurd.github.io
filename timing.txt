@@ -1,0 +1,24 @@
+first-frame=7065ms bytes-until-then=3.13MB
+first-frame=6750ms bytes-until-then=3.13MB
+    1568K askit/9cd60c2018612c4602571f959abc20236181c996/chromium/canvaskit.wasm
+    1351K http://127.0.0.1:8080/main.dart.js
+      62K http://127.0.0.1:8080/splash/ring.webp
+      58K http://127.0.0.1:8080/splash/duo.webp
+      25K http://127.0.0.1:8080/splash/intro.mp3
+      24K nvaskit/9cd60c2018612c4602571f959abc20236181c996/chromium/canvaskit.js
+      20K http://127.0.0.1:8080/splash/swoosh.webp
+       6K http://127.0.0.1:8080/flutter_bootstrap.js
+       5K http://127.0.0.1:8080/
+       4K http://127.0.0.1:8080/splash/aspfont.woff
+       1K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       1K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       1K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       1K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K http://127.0.0.1:8080/assets/FontManifest.json
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K http://127.0.0.1:8080/splash/intro.mp3
+       0K http://127.0.0.1:8080/build_id.txt
+       0K http://127.0.0.1:8080/assets/fonts/MaterialIcons-Regular.otf
