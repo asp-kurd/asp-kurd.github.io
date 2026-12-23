@@ -12,6 +12,7 @@ import '../services/progress_service.dart';
 import '../services/sfx.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
+import 'widgets/example_card.dart';
 import 'book_screen.dart' show BookTable;
 import 'widgets/combo.dart' show showXpPop;
 import 'widgets/mascot.dart';
@@ -164,7 +165,7 @@ class GrammarBanner extends StatelessWidget {
           borderRadius: BorderRadius.circular(22),
         ),
         child: Row(children: [
-          const Text('📘', style: TextStyle(fontSize: 34)),
+          const EmojiPic('📘', size: 41),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -341,7 +342,7 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
           child: Padding(
             padding: const EdgeInsets.all(16),
             child: Row(children: [
-              const Text('💬', style: TextStyle(fontSize: 28)),
+              const EmojiPic('💬', size: 34),
               const SizedBox(width: 10),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -417,7 +418,7 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
         Directionality(
           textDirection: TextDirection.ltr,
           child: Row(children: [
-            Text(t.emoji, style: const TextStyle(fontSize: 26)),
+            EmojiPic(t.emoji, size: 31),
             const SizedBox(width: 8),
             Expanded(
               child: Text('${widget.n}.$i  ${t.title.de}',
@@ -451,15 +452,12 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
         if (t.practice.length >= 2)
           Padding(
             padding: const EdgeInsets.only(top: 6, bottom: 4),
-            child: FilledButton.icon(
-              style: FilledButton.styleFrom(
-                  backgroundColor: color, foregroundColor: Colors.white, padding: const EdgeInsets.symmetric(vertical: 14),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14))),
+            child: BigButton(
+              color: color,
+              icon: Icons.fitness_center_rounded,
+              label: ku ? 'راهێنان — نوکە تو بەرسڤێ بدە' : (Grammar.en ? 'Practice – your turn' : 'Üben – jetzt bist du dran'),
               onPressed: () => Navigator.push(context,
                   MaterialPageRoute(builder: (_) => GrammarPracticeScreen(topic: t, color: color, pool: Grammar.byLektion[widget.n] ?? const []))),
-              icon: const Text('🎯', style: TextStyle(fontSize: 18)),
-              label: Text(ku ? 'راهێنان — نوکە تو بەرسڤێ بدە!' : (Grammar.en ? 'Practice – your turn!' : 'Üben – jetzt bist du dran!'),
-                  style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
             ),
           ),
         if (t.tip != null)
@@ -473,31 +471,8 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
     );
   }
 
-  Widget _example(GramText e, Color color) {
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 8),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(14),
-        onTap: () => _say(e.de),
-        child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-          decoration: BoxDecoration(color: color.withValues(alpha: 0.08), borderRadius: BorderRadius.circular(14)),
-          child: Row(textDirection: TextDirection.ltr, children: [
-            Icon(Icons.volume_up_rounded, color: color, size: 22),
-            const SizedBox(width: 10),
-            Expanded(
-              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                Text(e.de, textDirection: TextDirection.ltr,
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.germanText)),
-                const SizedBox(height: 2),
-                Text(e.ku, textDirection: TextDirection.rtl, style: TextStyle(fontSize: 14, color: AppColors.fg60)),
-              ]),
-            ),
-          ]),
-        ),
-      ),
-    );
-  }
+  Widget _example(GramText e, Color color) =>
+      ExampleCard(text: e.de, meaning: e.ku, lang: Grammar.lang, color: color, compact: true);
 }
 
 

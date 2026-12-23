@@ -13,6 +13,10 @@ import '../services/voice_service.dart';
 import '../ui.dart';
 import 'streak_screen.dart';
 import 'widgets/combo.dart';
+import 'widgets/confetti.dart';
+import 'widgets/example_card.dart';
+import 'widgets/feedback_sheet.dart';
+import 'widgets/mascot.dart';
 import 'widgets/reorder_wrap.dart';
 import 'widgets/spell_diff.dart';
 
@@ -163,6 +167,8 @@ class _QuizScreenState extends State<QuizScreen> {
   }
 
   // ─────────────────────────── UI ───────────────────────────
+  Color get _stateColor => ok ? ((verdict?.soft ?? false) ? AppColors.orange : AppColors.green) : AppColors.red;
+
   @override
   Widget build(BuildContext context) {
     final part = i < widget.partTitles.length ? widget.partTitles[i] : '';
@@ -170,50 +176,62 @@ class _QuizScreenState extends State<QuizScreen> {
       textDirection: ui.direction,
       child: Scaffold(
         appBar: AppBar(
-          leading: IconButton(icon: const Icon(Icons.close), onPressed: () => Navigator.pop(context)),
-          title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(widget.title, style: const TextStyle(fontSize: 15)),
-            const SizedBox(height: 6),
-            ListenableBuilder(
-                listenable: progress,
-                builder: (_, __) => Row(children: [
-                  Expanded(
-                    child: ComboBar(
-                        value: (i + (checked ? 1 : 0)) / widget.questions.length, combo: progress.combo, color: AppColors.gold, height: 9),
-                  ),
-                  ComboBadge(combo: progress.combo),
-                ]),
+          leading: IconButton(icon: Icon(Icons.close_rounded, size: 28, color: AppColors.fg70), onPressed: () => Navigator.pop(context)),
+          titleSpacing: 0,
+          title: ListenableBuilder(
+            listenable: progress,
+            builder: (_, __) => Row(children: [
+              Expanded(
+                child: ComboBar(value: (i + (checked ? 1 : 0)) / widget.questions.length, combo: progress.combo, color: AppColors.gold, height: 15),
               ),
-
-          ]),
+              ComboBadge(combo: progress.combo),
+            ]),
+          ),
           actions: [
             Center(
                 child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 14),
-              child: Text('${i + 1}/${widget.questions.length}', style: const TextStyle(fontWeight: FontWeight.bold)),
+              child: Text('\u2066${i + 1}/${widget.questions.length}\u2069', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: AppColors.goldText)),
             )),
           ],
         ),
         body: SafeArea(
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(20, 4, 20, 20),
-            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              if (part.isNotEmpty)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 8),
-                  child: Text(part, style: TextStyle(color: AppColors.goldText, fontWeight: FontWeight.bold)),
+          bottom: false,
+          child: Column(children: [
+            Expanded(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(20, 6, 20, 16),
+                child: KeyedSubtree(
+                  key: ValueKey('q$i'),
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                    Text(part.isNotEmpty ? part : widget.title, style: TextStyle(color: AppColors.goldText, fontWeight: FontWeight.bold, fontSize: 14)),
+                    const SizedBox(height: 4),
+                    Text(_instruction(), style: TextStyle(color: AppColors.fg, fontSize: 21, fontWeight: FontWeight.w900, height: 1.4)),
+                    const SizedBox(height: 14),
+                    Appear(child: _body()),
+                  ]),
                 ),
-              Text(_instruction(), style: TextStyle(color: AppColors.fg70, fontSize: 16, fontWeight: FontWeight.w600)),
-              const SizedBox(height: 14),
-              Expanded(child: SingleChildScrollView(child: _body())),
-              if (checked) _feedback(),
-              BigButton(
-                label: checked ? tr(ui, 'بەردەوام بە', 'Weiter', 'Continue') : tr(ui, 'پشکنین', 'Prüfen', 'Check'),
-                color: checked ? (ok ? ((verdict?.soft ?? false) ? AppColors.orange : AppColors.green) : AppColors.red) : AppColors.accent,
-                onPressed: checked ? _next : (_canCheck ? _check : null),
               ),
-            ]),
-          ),
+            ),
+            if (checked)
+              FeedbackSheet(
+                key: ValueKey('fb$i'),
+                color: _stateColor,
+                ok: ok,
+                soft: verdict?.soft ?? false,
+                title: ok ? tr(ui, 'دروستە!', 'Richtig!', 'Correct!') : tr(ui, 'بەرسڤا دروست', 'Richtige Antwort', 'Correct answer'),
+                body: _feedbackBody(),
+                buttonLabel: tr(ui, 'بەردەوام بە', 'Weiter', 'Continue'),
+                onContinue: _next,
+              )
+            else
+              Container(
+                width: double.infinity,
+                decoration: BoxDecoration(color: AppColors.bg, border: Border(top: BorderSide(color: AppColors.fg10, width: 1.5))),
+                padding: EdgeInsets.fromLTRB(20, 12, 20, 14 + MediaQuery.paddingOf(context).bottom * 0.6),
+                child: BigButton(label: tr(ui, 'پشکنین', 'Prüfen', 'Check'), onPressed: _canCheck ? _check : null),
+              ),
+          ]),
         ),
       ),
     );
@@ -233,31 +251,55 @@ class _QuizScreenState extends State<QuizScreen> {
 
   Widget _card(Widget child) => Container(
         width: double.infinity,
-        padding: const EdgeInsets.all(20),
+        padding: const EdgeInsets.all(18),
         decoration: BoxDecoration(
           color: AppColors.card,
-          borderRadius: BorderRadius.circular(18),
+          borderRadius: BorderRadius.circular(22),
           border: Border.all(color: AppColors.fg12, width: 2),
         ),
         child: child,
       );
 
   Widget _speaker({double size = 64}) => Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-        _round(Icons.volume_up_rounded, size, () => _play()),
-        const SizedBox(width: 14),
-        _round(Icons.slow_motion_video_rounded, size * 0.72, () => _play(0.7)),
+        SoundButton(size: size, onTap: _play),
+        const SizedBox(width: 16),
+        SizedBox(
+          width: size * 0.72,
+          height: size * 0.72 + 4,
+          child: Pressable(
+            onTap: () => _play(0.7),
+            sound: false,
+            face: AppColors.card,
+            lip: AppColors.optionLip,
+            border: AppColors.fg12,
+            radius: size * 0.26,
+            padding: EdgeInsets.zero,
+            alignment: Alignment.center,
+            child: EmojiPic('🐢', size: size * 0.44),
+          ),
+        ),
       ]);
 
-  Widget _round(IconData icon, double size, VoidCallback onTap) => InkWell(
-        customBorder: const CircleBorder(),
-        onTap: onTap,
-        child: Container(
-          width: size,
-          height: size,
-          decoration: BoxDecoration(color: AppColors.accent, shape: BoxShape.circle),
-          child: Icon(icon, color: Colors.white, size: size * 0.55),
-        ),
-      );
+  /// کارتا هەلبژارتنێ یا چوارگۆشە (وێنە / دروست–خەلەت)
+  Widget _tile(int k, Widget child, {EdgeInsets padding = const EdgeInsets.all(8)}) {
+    final st = _state(k);
+    final c = st ?? (picked == k ? AppColors.accent : AppColors.fg12);
+    final on = st != null || picked == k;
+    return StateFx(
+      state: st == AppColors.green ? 1 : (st == AppColors.red ? 2 : 0),
+      child: Pressable(
+        onTap: checked ? null : () => setState(() => picked = k),
+        face: Color.alphaBlend(c.withValues(alpha: on ? 0.2 : 0), AppColors.card),
+        lip: on ? lipOf(c, 0.12) : AppColors.optionLip,
+        border: c,
+        borderWidth: 2.5,
+        radius: 20,
+        padding: padding,
+        alignment: Alignment.center,
+        child: child,
+      ),
+    );
+  }
 
   Color? _state(int k) {
     if (!checked) return null;
@@ -279,30 +321,19 @@ class _QuizScreenState extends State<QuizScreen> {
             else ...[
               Text(q.q, textAlign: TextAlign.center, textDirection: TextDirection.ltr,
                   style: const TextStyle(fontSize: 26, fontWeight: FontWeight.bold)),
-              if (q.audio != null) ...[const SizedBox(height: 10), _round(Icons.volume_up_rounded, 44, () => _play())],
+              if (q.audio != null) ...[const SizedBox(height: 10), SoundButton(size: 44, onTap: _play)],
             ],
           ])),
           const SizedBox(height: 18),
           GridView.count(
             crossAxisCount: cols,
+            childAspectRatio: cols == 3 ? 0.95 : 1.15,
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
             mainAxisSpacing: 12,
             crossAxisSpacing: 12,
             children: [
-              for (var k = 0; k < n; k++)
-                GestureDetector(
-                  onTap: checked ? null : () => setState(() => picked = k),
-                  child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 160),
-                    decoration: BoxDecoration(
-                      color: (_state(k) ?? (picked == k ? AppColors.accent : AppColors.fg24)).withValues(alpha: picked == k || _state(k) != null ? 0.2 : 0.06),
-                      borderRadius: BorderRadius.circular(18),
-                      border: Border.all(color: _state(k) ?? (picked == k ? AppColors.accent : AppColors.fg24), width: 3),
-                    ),
-                    child: Center(child: Text(q.options[k], style: TextStyle(fontSize: cols == 3 ? 46 : 60))),
-                  ),
-                ),
+              for (var k = 0; k < n; k++) Appear(index: k + 1, child: _tile(k, EmojiPic(q.options[k], size: cols == 3 ? 74 : 104))),
             ],
           ),
         ]);
@@ -315,23 +346,20 @@ class _QuizScreenState extends State<QuizScreen> {
             for (var k = 0; k < 2; k++) ...[
               if (k == 1) const SizedBox(width: 14),
               Expanded(
-                child: GestureDetector(
-                  onTap: checked ? null : () => setState(() => picked = k),
-                  child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 160),
-                    padding: const EdgeInsets.symmetric(vertical: 22),
-                    decoration: BoxDecoration(
-                      color: (_state(k) ?? (picked == k ? AppColors.accent : AppColors.card)).withValues(alpha: picked == k || _state(k) != null ? 0.25 : 1),
-                      borderRadius: BorderRadius.circular(18),
-                      border: Border.all(color: _state(k) ?? (picked == k ? AppColors.accent : AppColors.fg24), width: 3),
+                child: _tile(
+                  k,
+                  Column(children: [
+                    Container(
+                      width: 56,
+                      height: 56,
+                      decoration: BoxDecoration(color: k == 0 ? AppColors.green : AppColors.red, borderRadius: BorderRadius.circular(18)),
+                      child: Icon(k == 0 ? Icons.check_rounded : Icons.close_rounded, color: Colors.white, size: 38),
                     ),
-                    child: Column(children: [
-                      Text(k == 0 ? '✅' : '❌', style: const TextStyle(fontSize: 34)),
-                      const SizedBox(height: 6),
-                      Text(k == 0 ? tr(ui, 'دروستە', 'Richtig', 'True') : tr(ui, 'خەلەتە', 'Falsch', 'False'),
-                          style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
-                    ]),
-                  ),
+                    const SizedBox(height: 8),
+                    Text(k == 0 ? tr(ui, 'دروستە', 'Richtig', 'True') : tr(ui, 'خەلەتە', 'Falsch', 'False'),
+                        style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: AppColors.fg)),
+                  ]),
+                  padding: const EdgeInsets.symmetric(vertical: 18),
                 ),
               ),
             ],
@@ -341,7 +369,7 @@ class _QuizScreenState extends State<QuizScreen> {
       case QType.imgchoice:
         return Column(children: [
           _card(Column(children: [
-            Center(child: Text(q.q, style: const TextStyle(fontSize: 96))),
+            Center(child: EmojiPic(q.q, size: 115)),
             if (!checked && q.explain.isNotEmpty) _hintEye(),
           ])),
           const SizedBox(height: 18),
@@ -365,7 +393,7 @@ class _QuizScreenState extends State<QuizScreen> {
       case QType.type:
         return Column(children: [
           _card(Column(children: [
-            if (q.pic != null) Text(q.pic!, style: const TextStyle(fontSize: 64)),
+            if (q.pic != null) ...[EmojiPic(q.pic!, size: 84), const SizedBox(height: 8)],
             Text(q.q, textAlign: TextAlign.center, style: const TextStyle(fontSize: 21, height: 1.5, fontWeight: FontWeight.w600)),
           ])),
           const SizedBox(height: 18),
@@ -380,7 +408,11 @@ class _QuizScreenState extends State<QuizScreen> {
               hintText: 'Deutsch …',
               filled: true,
               fillColor: AppColors.card,
-              border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
+              contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
+              enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(18), borderSide: BorderSide(color: AppColors.fg12, width: 2)),
+              disabledBorder: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(18), borderSide: BorderSide(color: checked ? _stateColor : AppColors.fg12, width: 2)),
+              focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(18), borderSide: BorderSide(color: AppColors.accent, width: 2.5)),
             ),
           ),
           const SizedBox(height: 10),
@@ -403,31 +435,27 @@ class _QuizScreenState extends State<QuizScreen> {
           textDirection: TextDirection.ltr,
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Container(
-              constraints: const BoxConstraints(minHeight: 70),
+              constraints: const BoxConstraints(minHeight: 74),
               padding: const EdgeInsets.all(8),
-              decoration: BoxDecoration(border: Border(bottom: BorderSide(color: AppColors.fg24, width: 2))),
+              decoration: BoxDecoration(
+                color: AppColors.cardAlt,
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(color: checked ? _stateColor : (order.isEmpty ? AppColors.fg12 : AppColors.accent.withValues(alpha: 0.5)), width: 2),
+              ),
               child: ReorderWrap(
-                spacing: 6,
+                spacing: 8,
                 items: order,
                 enabled: !checked,
                 onMove: (f, t) => setState(() => moveItem(order, f, t)),
-                itemBuilder: (k) => ActionChip(
-                  label: Text(tiles[k], style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
-                  onPressed: checked ? null : () => setState(() => order.remove(k)),
-                ),
+                itemBuilder: (k) => WordChip(tiles[k], state: checked ? _stateColor : null, onTap: checked ? null : () => _pickTile(k)),
               ),
             ),
-            const SizedBox(height: 22),
+            const SizedBox(height: 20),
             Wrap(alignment: WrapAlignment.center, spacing: 8, runSpacing: 8, children: [
               for (var k = 0; k < tiles.length; k++)
-                Opacity(
-                  opacity: order.contains(k) ? 0.2 : 1,
-                  child: ActionChip(
-                    backgroundColor: AppColors.card,
-                    label: Text(tiles[k], style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
-                    onPressed: checked || order.contains(k) ? null : () => setState(() => order.add(k)),
-                  ),
-                ),
+                order.contains(k)
+                    ? WordChip(tiles[k], ghost: true)
+                    : WordChip(tiles[k], onTap: checked ? null : () => _pickTile(k)),
             ]),
           ]),
         );
@@ -442,18 +470,26 @@ class _QuizScreenState extends State<QuizScreen> {
     }
   }
 
+  void _pickTile(int k) {
+    Sfx.pick();
+    setState(() => order.contains(k) ? order.remove(k) : order.add(k));
+  }
+
   static final _arabic = RegExp(r'[؀-ۿ]');
   TextDirection _dir(String s) => _arabic.hasMatch(s) ? TextDirection.rtl : TextDirection.ltr;
 
   List<Widget> _textOptions(TextDirection? dir, {bool meanings = false}) => [
         for (var k = 0; k < q.options.length; k++)
-          OptionTile(
-            text: q.options[k],
-            selected: picked == k,
-            stateColor: _state(k),
-            textDirection: dir ?? _dir(q.options[k]),
-            subtitle: meanings ? _kuOf(q.options[k]) : null,
-            onTap: checked ? null : () => setState(() => picked = k),
+          Appear(
+            index: k + 1,
+            child: OptionTile(
+              text: q.options[k],
+              selected: picked == k,
+              stateColor: _state(k),
+              textDirection: dir ?? _dir(q.options[k]),
+              subtitle: meanings ? _kuOf(q.options[k]) : null,
+              onTap: checked ? null : () => setState(() => picked = k),
+            ),
           ),
       ];
 
@@ -533,48 +569,49 @@ class _QuizScreenState extends State<QuizScreen> {
     );
   }
 
-  Widget _feedback() {
+  Widget? _feedbackBody() {
     final soft = ok && (verdict?.soft ?? false);
-    final c = soft ? AppColors.orange : (ok ? AppColors.green : AppColors.red);
-    String correct = '';
-    if (!ok) {
-      correct = switch (q.type) {
-        QType.type || QType.order => q.answer.toString(),
-        QType.truefalse => (q.answer as num).toInt() == 0 ? tr(ui, 'دروستە', 'Richtig', 'True') : tr(ui, 'خەلەتە', 'Falsch', 'False'),
-        _ => q.options[(q.answer as num).toInt()],
-      };
-    }
-    return Container(
-      margin: const EdgeInsets.only(bottom: 12),
-      padding: const EdgeInsets.all(14),
-      decoration: BoxDecoration(
-          color: c.withValues(alpha: 0.16), borderRadius: BorderRadius.circular(14), border: Border.all(color: c)),
-      child: Row(children: [
-        Icon(soft ? Icons.lightbulb_rounded : (ok ? Icons.check_circle : Icons.error), color: c, size: 28),
-        const SizedBox(width: 10),
-        Expanded(
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            if (soft)
-              Text(verdict!.note, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15.5, height: 1.5))
-            else
-              Text(ok ? tr(ui, 'دەستخۆش! 🎉', 'Super! 🎉', 'Great! 🎉') : '${tr(ui, 'بەرسڤا دروست:', 'Richtig:', 'Answer:')} $correct',
-                  style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
-            if (!ok && (verdict?.note.isNotEmpty ?? false))
-              Padding(
-                padding: const EdgeInsets.only(top: 4),
-                child: Text(verdict!.note, style: TextStyle(color: AppColors.fg, fontWeight: FontWeight.w600, height: 1.5)),
+    final correct = switch (q.type) {
+      QType.type || QType.order => q.answer.toString(),
+      QType.truefalse => (q.answer as num).toInt() == 0 ? tr(ui, 'دروستە', 'Richtig', 'True') : tr(ui, 'خەلەتە', 'Falsch', 'False'),
+      _ => q.options[(q.answer as num).toInt()],
+    };
+    final german = _dir(correct) == TextDirection.ltr && q.type != QType.truefalse && q.type != QType.picture;
+    final line = ok && q.type == QType.choice && !german ? '' : correct;
+    final notes = <Widget>[
+      if (!ok || (german && ok && q.type != QType.type))
+        if (q.type == QType.picture)
+          Align(alignment: AlignmentDirectional.centerStart, child: EmojiPic(correct, size: 56))
+        else if (german)
+          Directionality(
+            textDirection: TextDirection.ltr,
+            child: Row(children: [
+              SoundButton(size: 40, color: _stateColor, onTap: () => voice.speakText(q.audio ?? correct, AppLanguage.german)),
+              const SizedBox(width: 12),
+              Expanded(
+                child: KaraokeText(line,
+                    lang: AppLanguage.german,
+                    color: _stateColor,
+                    style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, height: 1.4, color: AppColors.fg)),
               ),
-            // ✍️ پیت ب پیت: یا تە ➔ یا دروست
-            if ((verdict?.fixes ?? const []).isNotEmpty)
-              Padding(padding: const EdgeInsets.only(top: 8), child: SpellDiff(verdict!.fixes))
-            else if (!ok && q.type == QType.type && looksClose(typeCtrl.text, '$correct'))
-              Padding(padding: const EdgeInsets.only(top: 8), child: SpellDiff([(typeCtrl.text.trim(), '$correct')])),
-            if (q.explain.isNotEmpty)
-              Text(q.type == QType.type ? '🔊 ${q.explain}' : '💬 ${q.explain}', style: TextStyle(color: AppColors.fg70, height: 1.5)),
-          ]),
-        ),
-      ]),
-    );
+            ]),
+          )
+        else if (!ok)
+          Text(line, textDirection: _dir(line), style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: AppColors.fg, height: 1.4)),
+      if (soft || (!ok && (verdict?.note.isNotEmpty ?? false)))
+        Text(verdict!.note, style: TextStyle(color: AppColors.fg, fontWeight: FontWeight.w600, fontSize: 15, height: 1.5)),
+      // ✍️ پیت ب پیت: یا تە ➔ یا دروست
+      if ((verdict?.fixes ?? const []).isNotEmpty)
+        SpellDiff(verdict!.fixes)
+      else if (!ok && q.type == QType.type && looksClose(typeCtrl.text, correct))
+        SpellDiff([(typeCtrl.text.trim(), correct)]),
+      if (q.explain.isNotEmpty)
+        Text(q.type == QType.type ? '🔊 ${q.explain}' : q.explain, style: TextStyle(color: AppColors.fg70, fontSize: 15.5, height: 1.55, fontWeight: FontWeight.w600)),
+    ];
+    if (notes.isEmpty) return null;
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      for (var k = 0; k < notes.length; k++) ...[if (k > 0) const SizedBox(height: 8), notes[k]],
+    ]);
   }
 }
 
@@ -593,16 +630,28 @@ class QuizResultScreen extends StatelessWidget {
     return Directionality(
       textDirection: ui.direction,
       child: Scaffold(
-        body: SafeArea(
+        body: Stack(children: [
+          SafeArea(
           child: Padding(
             padding: const EdgeInsets.all(24),
             child: Column(children: [
               const Spacer(),
-              Text(pct >= 90 ? '🏆' : (pass ? '🎉' : '💪'), style: const TextStyle(fontSize: 90)),
+              Appear(
+                child: Row(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
+                  Image(image: MascotChar.forUser().img(pass ? 'happy_full' : 'full'), height: 190),
+                  EmojiPic(pct >= 90 ? '🏆' : (pass ? '🎉' : '💪'), size: 84),
+                ]),
+              ),
               const SizedBox(height: 10),
               Text(title, textAlign: TextAlign.center, style: TextStyle(fontSize: 20, color: AppColors.fg70)),
               const SizedBox(height: 16),
-              Text('$pct%', style: TextStyle(fontSize: 64, fontWeight: FontWeight.bold, color: pass ? AppColors.green : AppColors.orange)),
+              TweenAnimationBuilder<double>(
+                tween: Tween(begin: 0, end: pct / 100),
+                duration: const Duration(milliseconds: 1300),
+                curve: Curves.easeOutCubic,
+                builder: (_, v, __) => Text('\u2066${(v * 100).round()}%\u2069',
+                    style: TextStyle(fontSize: 64, fontWeight: FontWeight.w900, height: 1.2, color: pass ? AppColors.green : AppColors.orange)),
+              ),
               Text('$score / $total', style: const TextStyle(fontSize: 18)),
               const SizedBox(height: 14),
               Text(
@@ -630,6 +679,8 @@ class QuizResultScreen extends StatelessWidget {
             ]),
           ),
         ),
+          if (pass) Positioned.fill(child: Confetti(count: pct >= 90 ? 130 : 70)),
+        ]),
       ),
     );
   }

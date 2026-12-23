@@ -255,7 +255,7 @@ class _LearnPathState extends State<_LearnPath> {
               borderRadius: BorderRadius.circular(18),
             ),
             child: Row(children: [
-              const Text('⏳', style: TextStyle(fontSize: 30)),
+              const EmojiPic('⏳', size: 36),
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
@@ -272,7 +272,7 @@ class _LearnPathState extends State<_LearnPath> {
             color: AppColors.tint,
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: const BorderSide(color: AppColors.gold)),
             child: ListTile(
-              leading: const Text('📬', style: TextStyle(fontSize: 26)),
+              leading: const EmojiPic('📬', size: 31),
               title: Text(Backend.instance.messages.firstWhere((m) => !m.read).title,
                   style: const TextStyle(fontWeight: FontWeight.bold)),
               subtitle: Text(tr(n, 'نامەیەکا نوو ژ ASP', 'Neue Nachricht', 'New message')),
@@ -319,7 +319,7 @@ class _LearnPathState extends State<_LearnPath> {
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(gradient: LinearGradient(colors: colors), borderRadius: BorderRadius.circular(18)),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(emoji, style: const TextStyle(fontSize: 30)),
+                EmojiPic(emoji, size: 36),
                 const SizedBox(height: 6),
                 Text(title, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: Colors.white)),
                 Text(sub, style: TextStyle(fontSize: 12, color: AppColors.fg70)),

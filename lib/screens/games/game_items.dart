@@ -49,7 +49,7 @@ Widget bigPic(String pic, {double size = 92}) => Container(
       height: size * 1.5,
       alignment: Alignment.center,
       decoration: BoxDecoration(color: AppColors.chip, borderRadius: BorderRadius.circular(size * 0.35)),
-      child: Text(pic, style: TextStyle(fontSize: size)),
+      child: EmojiPic(pic, size: (size) * 1.2),
     );
 
 /// وێنەیێ 3D ئەگەر هەبیت، یان ئیمۆجی
@@ -64,16 +64,7 @@ Widget bigConceptPic(WordConcept c, {double size = 92}) => hasPic(c)
     : bigPic(c.pic, size: size);
 
 Widget soundBtn(VoidCallback onTap, {IconData icon = Icons.volume_up_rounded, double size = 56, Color color = AppColors.blue}) =>
-    InkWell(
-      customBorder: const CircleBorder(),
-      onTap: onTap,
-      child: Container(
-        width: size,
-        height: size,
-        decoration: BoxDecoration(color: color, shape: BoxShape.circle),
-        child: Icon(icon, color: Colors.white, size: size * 0.55),
-      ),
-    );
+    SoundButton(onTap: onTap, icon: icon, size: size, color: color);
 
 void say(WordConcept c, AppLanguage l, {double rate = 1.0}) => VoiceService.instance.speak(c, l, rate: rate);
 

@@ -18,6 +18,7 @@ import 'exam_coin.dart';
 import 'grammar_screen.dart';
 import 'lesson_screen.dart';
 import 'widgets/combo.dart' show kuNum;
+import 'widgets/mascot.dart' show MascotChar;
 
 /// 🛤️ رێکا فێربوونێ یا نوو (asp 2.22): شێوە ب ژمارا کۆرسان (٣ ➔ سێگۆشە … ٦ ➔ شەشگۆشە)،
 /// هەر کۆرسەک لایەکێ شێوەی پڕ دکەت، ئەلقەیا پێشکەفتنێ ل دۆر وانەیا نوکە، و زێڕ پشتی دووبارەکرنێ.
@@ -579,8 +580,14 @@ void _openLessonSheet(BuildContext context, PathLesson l) {
             for (final w in l.concepts.take(5))
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                decoration: BoxDecoration(color: AppColors.chip, borderRadius: BorderRadius.circular(12)),
-                child: Text('${w.emoji} ${w.text(p.targetLang)}', textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 13)),
+                decoration: BoxDecoration(color: AppColors.chip, borderRadius: BorderRadius.circular(14)),
+                child: Directionality(
+                  textDirection: TextDirection.ltr,
+                  child: Row(mainAxisSize: MainAxisSize.min, children: [
+                    if (w.emoji.isNotEmpty || hasPic(w)) ...[ConceptPic(w, size: 24), const SizedBox(width: 6)],
+                    Flexible(child: Text(w.text(p.targetLang), style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700))),
+                  ]),
+                ),
               ),
           ]),
           if (done) ...[
@@ -593,23 +600,16 @@ void _openLessonSheet(BuildContext context, PathLesson l) {
             ),
           ],
           const SizedBox(height: 14),
-          FilledButton(
-            style: FilledButton.styleFrom(
-              backgroundColor: color,
-              foregroundColor: Colors.white,
-              padding: const EdgeInsets.symmetric(vertical: 14),
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-            ),
+          BigButton(
+            color: color,
+            icon: done ? (gold ? Icons.replay_rounded : Icons.workspace_premium_rounded) : Icons.play_arrow_rounded,
             onPressed: () {
               Navigator.pop(ctx);
               startPathLesson(context, l);
             },
-            child: Text(
-              done
-                  ? (gold ? tr(n, '🔁 دووبارەکرن', '🔁 Wiederholen', '🔁 Replay') : tr(n, '🏅 بۆ زێڕێ', '🏅 Für Gold', '🏅 Go for gold'))
-                  : (c == 0 ? tr(n, 'دەستپێبکە', 'Start', 'Start') : tr(n, 'بەردەوام بە', 'Weiter', 'Continue')),
-              style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w900),
-            ),
+            label: done
+                ? (gold ? tr(n, 'دووبارەکرن', 'Wiederholen', 'Replay') : tr(n, 'بۆ زێڕێ', 'Für Gold', 'Go for gold'))
+                : (c == 0 ? tr(n, 'دەستپێبکە', 'Start', 'Start') : tr(n, 'بەردەوام بە', 'Weiter', 'Continue')),
           ),
         ]),
       ),
@@ -934,6 +934,53 @@ List<WordConcept> reviewConcepts(PathStage st) {
   return out..shuffle(rnd);
 }
 
+/// 🧍 کاراکتەرێ فێرخوازی ل تەنشت وانەیا نوکە: بێهنێ ددەت و جار جار کەیفا خۆ دیار دکەت
+class _PathBuddy extends StatefulWidget {
+  const _PathBuddy();
+  @override
+  State<_PathBuddy> createState() => _PathBuddyState();
+}
+
+class _PathBuddyState extends State<_PathBuddy> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 5200))..repeat();
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final ch = MascotChar.forUser();
+    final idle = Image(image: ch.img('full'), fit: BoxFit.contain, alignment: Alignment.bottomCenter, gaplessPlayback: true);
+    final joy = Image(image: ch.img('happy_full'), fit: BoxFit.contain, alignment: Alignment.bottomCenter, gaplessPlayback: true);
+    return AnimatedBuilder(
+      animation: _c,
+      builder: (_, __) {
+        final t = _c.value;
+        final cheer = t > 0.74 && t < 0.96;
+        final k = cheer ? sin((t - 0.74) / 0.22 * pi * 2).abs() : 0.0; // دوو بازدان
+        final breathe = 1 + 0.012 * sin(t * 2 * pi * 2);
+        return Stack(alignment: Alignment.bottomCenter, children: [
+          Container(
+            width: 58 - 16 * k,
+            height: 9,
+            decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(20), gradient: RadialGradient(colors: [Colors.black.withValues(alpha: 0.35), Colors.transparent])),
+          ),
+          Padding(
+            padding: const EdgeInsets.only(bottom: 4),
+            child: Transform.translate(
+              offset: Offset(0, -12 * k),
+              child: Transform.scale(scaleY: breathe, alignment: Alignment.bottomCenter, child: cheer ? joy : idle),
+            ),
+          ),
+        ]);
+      },
+    );
+  }
+}
+
 class _StageGrid extends StatelessWidget {
   final PathStage st;
   final GlobalKey currentKey;
@@ -965,7 +1012,9 @@ class _StageGrid extends StatelessWidget {
       final w = cons.maxWidth;
       final size = min(w * 0.40, 150.0);
       final step = size * 0.66;
-      const top = 50.0;
+      // جهێ بالۆنا «دەستپێبکە» تنێ ئەگەر وانەیا ئێکێ یا نوکە بیت
+      final firstCur = items.isNotEmpty && items.first.kind == _Kind.lesson && items.first.lesson == cur;
+      final top = firstCur ? 46.0 : 8.0;
       double cx(int i) => w * ((i.isEven == rtl) ? 0.72 : 0.28);
       double cy(int i) => top + i * step + size / 2 - ShapePainter.lipH / 2;
       final h = top + (items.length - 1) * step + size + 8;
@@ -999,6 +1048,38 @@ class _StageGrid extends StatelessWidget {
           ),
         ),
       ];
+      // 🖼️ خەملاندن: وێنەیێن بابەتی ل لایێ ڤالا یێ رێکێ + کاراکتەر ل تەنشت وانەیا نوکە
+      final curIdx = items.indexWhere((x) => x.kind == _Kind.lesson && x.lesson == cur);
+      final pics = _stagePics(st).skip(1).toList();
+      var pk = 0;
+      for (var i = 0; i < items.length; i++) {
+        final ox = i.isEven == rtl ? 0.17 : 0.83; // لایێ دی
+        final y = cy(i);
+        if (i == curIdx && unlocked) {
+          final hh = size * 0.98;
+          children.add(Positioned(
+            left: w * ox - hh * 0.5 + (ox < 0.5 ? 6 : -6),
+            width: hh,
+            top: y - hh * 0.62,
+            height: hh,
+            child: const IgnorePointer(child: _PathBuddy()),
+          ));
+        } else if (i > 0 && i < items.length - 1 && (i - 1) % 2 == 0 && pk < pics.length && (curIdx < 0 || (i - curIdx).abs() > 1)) {
+          final ps = size * 0.46;
+          children.add(Positioned(
+            left: w * ox - ps / 2,
+            top: y - ps / 2,
+            width: ps,
+            height: ps,
+            child: IgnorePointer(
+              child: Opacity(
+                opacity: unlocked ? 0.95 : 0.30,
+                child: Transform.rotate(angle: i % 4 == 1 ? -0.10 : 0.10, child: ConceptPic(pics[pk++], size: ps)),
+              ),
+            ),
+          ));
+        }
+      }
       for (var i = 0; i < items.length; i++) {
         final it = items[i];
         final left = cx(i) - size / 2, topY = top + i * step;
@@ -1601,7 +1682,7 @@ class _SectionHeader extends StatelessWidget {
           ]),
         ),
         const SizedBox(width: 10),
-        Text(switch (sec.n) { 0 => '🔤', 1 => '🌱', 2 => '🌿', _ => '🌳' }, style: const TextStyle(fontSize: 40)),
+        EmojiPic(switch (sec.n) { 0 => '🔤', 1 => '🌱', 2 => '🌿', _ => '🌳' }, size: 56),
       ]),
     );
     return gold ? _GoldShine(radius: 22, margin: const EdgeInsets.only(top: 18, bottom: 16), child: card) : card;
@@ -1628,6 +1709,22 @@ class _SoonTeaser extends StatelessWidget {
   }
 }
 
+/// 🖼️ وێنەیێن ڤێ قۆناغێ (3D) — بۆ سەرێ قۆناغێ و خەملاندنا رێکێ (بێ دووبارە)
+List<WordConcept> _stagePics(PathStage st) {
+  final seen = <String>{};
+  final out = <WordConcept>[];
+  for (final strict in [true, false]) {
+    for (final l in st.lessons) {
+      for (final c in l.concepts) {
+        final k = picName(c) ?? EmojiPic.assetOf(c.emoji);
+        if (k == null || (strict && !hasPic(c) && !picturable(c)) || !seen.add(k)) continue;
+        out.add(c);
+      }
+    }
+  }
+  return out;
+}
+
 class _StageHeader extends StatelessWidget {
   final PathStage st;
   const _StageHeader(this.st);
@@ -1639,55 +1736,60 @@ class _StageHeader extends StatelessWidget {
     final unlocked = p.stageUnlocked(st);
     final done = p.stageDone(st);
     final g = st.grammarUnit;
-    final pics = [for (final l in st.lessons) ...l.concepts.where(hasPic)].take(5).toList();
+    final pic = _stagePics(st).firstOrNull;
+    final nDone = st.lessons.where(p.lessonDone).length, nAll = st.lessons.length;
+    final titles = st.title(n).split(' · ');
     final box = Container(
-        margin: const EdgeInsets.only(top: 6, bottom: 14),
-        padding: const EdgeInsets.fromLTRB(16, 12, 12, 12),
+        margin: const EdgeInsets.only(top: 10, bottom: 10),
+        padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
         decoration: BoxDecoration(
           gradient: LinearGradient(
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
-            colors: gold ? const [Color(0xFFFFE08A), Color(0xFFF2B630), Color(0xFFC48A12)] : [st.color, _darken(st.color, 0.18)],
+            colors: gold ? const [Color(0xFFFFE08A), Color(0xFFF2B630), Color(0xFFC48A12)] : [_lighten(st.color, 0.06), _darken(st.color, 0.16)],
           ),
-          borderRadius: BorderRadius.circular(18),
-          border: Border(bottom: BorderSide(color: gold ? _goldLip : _darken(st.color, 0.35), width: 4)),
-          boxShadow: gold ? [BoxShadow(color: const Color(0xFFFFC23D).withValues(alpha: 0.45), blurRadius: 18, spreadRadius: 1)] : null,
+          borderRadius: BorderRadius.circular(22),
+          boxShadow: [
+            BoxShadow(color: gold ? _goldLip : _darken(st.color, 0.38), offset: const Offset(0, 5)),
+            if (gold) BoxShadow(color: const Color(0xFFFFC23D).withValues(alpha: 0.45), blurRadius: 18, spreadRadius: 1),
+          ],
         ),
         child: Row(children: [
+          if (pic != null) ...[ConceptPic(pic, size: 62), const SizedBox(width: 12)],
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(
                 st.section == 0
                     ? tr(n, 'ئەلفوبێ · ${kuNum(st.no)}', 'Alphabet · ${st.no}', 'Alphabet · ${st.no}')
                     : '${_secName(st.section, n)} · ${tr(n, 'قۆناغا ${kuNum(st.no)}', 'Stufe ${st.no}', 'Stage ${st.no}')}${gold ? '  🏅' : (done ? '  ✅' : '')}',
-                style: const TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.bold),
+                style: TextStyle(color: Colors.white.withValues(alpha: 0.82), fontSize: 12.5, fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 2),
-              Text(st.title(n), style: const TextStyle(color: Colors.white, fontSize: 17, fontWeight: FontWeight.w900)),
-              if (n != p.targetLang)
-                Text(st.title(p.targetLang),
-                    textDirection: p.targetLang.direction, style: const TextStyle(color: Colors.white70, fontSize: 12)),
-              // 🖼️ پێشچاڤا پەیڤێن ڤێ قۆناغێ (وێنە)
-              if (pics.isNotEmpty) ...[
-                const SizedBox(height: 8),
+              for (final t in titles.take(2))
+                Text(t, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(color: Colors.white, fontSize: 17, fontWeight: FontWeight.w900, height: 1.4)),
+              if (unlocked) ...[
+                const SizedBox(height: 7),
                 Row(children: [
-                  for (final c in pics)
-                    Container(
-                      width: 38,
-                      height: 38,
-                      margin: const EdgeInsetsDirectional.only(end: 6),
-                      padding: const EdgeInsets.all(3),
-                      decoration: BoxDecoration(
-                        color: Colors.white.withValues(alpha: 0.92),
-                        shape: BoxShape.circle,
-                        boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.18), blurRadius: 4, offset: const Offset(0, 2))],
+                  Expanded(
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(8),
+                      child: TweenAnimationBuilder<double>(
+                        tween: Tween(begin: 0, end: nAll == 0 ? 0 : nDone / nAll),
+                        duration: const Duration(milliseconds: 900),
+                        curve: Curves.easeOutCubic,
+                        builder: (_, v, __) =>
+                            LinearProgressIndicator(value: v, minHeight: 9, color: Colors.white, backgroundColor: Colors.black.withValues(alpha: 0.22)),
                       ),
-                      child: ClipOval(child: ConceptPic(c, size: 32)),
                     ),
+                  ),
+                  const SizedBox(width: 8),
+                  Text('\u2066${kuNum(nDone)}/${kuNum(nAll)}\u2069',
+                      style: const TextStyle(color: Colors.white, fontSize: 13, fontWeight: FontWeight.w900)),
                 ]),
               ],
             ]),
           ),
+          const SizedBox(width: 10),
           if (!unlocked && st.section > 0)
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
@@ -1701,7 +1803,7 @@ class _StageHeader extends StatelessWidget {
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
                 decoration: BoxDecoration(color: Colors.black26, borderRadius: BorderRadius.circular(12)),
-                child: const Text('📘', style: TextStyle(fontSize: 18)),
+                child: const EmojiPic('📘', size: 28),
               ),
             )
           else if (st.lessons.first.isAlphabet)
@@ -1711,7 +1813,7 @@ class _StageHeader extends StatelessWidget {
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
                 decoration: BoxDecoration(color: Colors.black26, borderRadius: BorderRadius.circular(12)),
-                child: const Text('🔤', style: TextStyle(fontSize: 18)),
+                child: const EmojiPic('🔤', size: 28),
               ),
             ),
         ]),
@@ -1719,7 +1821,7 @@ class _StageHeader extends StatelessWidget {
     return Opacity(
       opacity: unlocked ? 1 : 0.62,
       // 🏅 قۆناغا زێڕ: بریسکەک ب سەر دا دچیت و چرووسک
-      child: gold ? _GoldShine(radius: 18, margin: const EdgeInsets.only(top: 6, bottom: 14), child: box) : box,
+      child: gold ? _GoldShine(radius: 22, margin: const EdgeInsets.only(top: 10, bottom: 10), child: box) : box,
     );
   }
 }
@@ -1821,7 +1923,7 @@ class _LektionHeader extends StatelessWidget {
       ),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-          Text('📖', style: TextStyle(fontSize: 18, color: lek.color)),
+          const EmojiPic('📖', size: 26),
           const SizedBox(width: 8),
           Expanded(
             child: Text(title, style: TextStyle(fontFamily: 'Sarchia', fontSize: 16, color: AppColors.fg, fontWeight: FontWeight.bold)),
@@ -1829,27 +1931,27 @@ class _LektionHeader extends StatelessWidget {
         ]),
         const SizedBox(height: 8),
         Row(children: [
-          Expanded(
-            child: OutlinedButton.icon(
-              style: OutlinedButton.styleFrom(foregroundColor: AppColors.fg, side: BorderSide(color: AppColors.fg24)),
-              onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => DialogScreen(lektion: lek))),
-              icon: const Text('💬'),
-              label: Text(tr(n, 'دیالۆگ', 'Dialog', 'Dialogue')),
-            ),
-          ),
-          const SizedBox(width: 8),
-          Expanded(
-            child: OutlinedButton.icon(
-              style: OutlinedButton.styleFrom(foregroundColor: AppColors.fg, side: BorderSide(color: AppColors.fg24)),
-              onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarLektionScreen(n: lek.n))),
-              icon: const Text('📘'),
-              label: Text(tr(n, 'رێزمان', 'Grammatik', 'Grammar')),
-            ),
-          ),
+          Expanded(child: _lekBtn('💬', tr(n, 'دیالۆگ', 'Dialog', 'Dialogue'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => DialogScreen(lektion: lek))))),
+          const SizedBox(width: 10),
+          Expanded(child: _lekBtn('📘', tr(n, 'رێزمان', 'Grammatik', 'Grammar'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarLektionScreen(n: lek.n))))),
         ]),
       ]),
     );
   }
+
+  Widget _lekBtn(String emoji, String label, VoidCallback onTap) => Pressable(
+        onTap: onTap,
+        face: AppColors.cardAlt,
+        lip: AppColors.optionLip,
+        border: AppColors.fg12,
+        radius: 14,
+        padding: const EdgeInsets.symmetric(vertical: 9, horizontal: 10),
+        child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+          EmojiPic(emoji, size: 24),
+          const SizedBox(width: 8),
+          Flexible(child: Text(label, style: TextStyle(fontWeight: FontWeight.w800, color: AppColors.fg))),
+        ]),
+      );
 }
 
 /// ⚡ بووست چالاکە ➔ بانەرا سۆرێ مەیی ب دەمژمێرێ
@@ -1889,7 +1991,7 @@ class _BoostBannerState extends State<_BoostBanner> {
         boxShadow: [BoxShadow(color: const Color(0xFFE0405E).withValues(alpha: 0.45), blurRadius: 14)],
       ),
       child: Row(children: [
-        const Text('⚡', style: TextStyle(fontSize: 24)),
+        const EmojiPic('⚡', size: 29),
         const SizedBox(width: 8),
         Expanded(
           child: Text(tr(n, 'XP ×${kuNum(r.xpMultiplier)} چالاکە!', 'XP ×${r.xpMultiplier} aktiv!', 'XP ×${r.xpMultiplier} active!'),

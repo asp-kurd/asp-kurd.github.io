@@ -4,6 +4,8 @@ import 'dart:typed_data';
 
 import 'package:web/web.dart' as web;
 
+import 'time_stretch.dart';
+
 /// لێدانا دەنگی ل سەر وێبێ (Safari / iPhone) ب Web Audio API.
 /// iPhone رێکێ نادەت دەنگ بێ دەستلێدان لێبدەت؛ لەوما ل دەستلێدانێ
 /// AudioContext و speechSynthesis «ڤەدکەین» (unlock)، پاشان هەمی دەنگ کار دکەن.
@@ -129,28 +131,39 @@ class AudioOut {
   }
 
   /// درێژیا دەنگی ب چرکان ددەتە دەر (بۆ لڤینا دەڤێ کاریکاتێری)
-  Future<double> play(Uint8List bytes, {double rate = 1.0, String mime = 'audio/wav'}) async {
+  Future<double> play(Uint8List bytes, {double rate = 1.0, String mime = 'audio/wav', bool keepPitch = true}) async {
     stopSync();
     try {
-      return await _playOn(await _ready(), bytes, rate);
+      return await _playOn(await _ready(), bytes, rate, keepPitch);
     } catch (_) {
       // 🔁 جارەکا دی ب AudioContext ـەکا نوو
       _recreate();
-      return await _playOn(await _ready(), bytes, rate);
+      return await _playOn(await _ready(), bytes, rate, keepPitch);
     }
   }
 
-  Future<double> _playOn(web.AudioContext c, Uint8List bytes, double rate) async {
+  Future<double> _playOn(web.AudioContext c, Uint8List bytes, double rate, bool keepPitch) async {
     // کۆپی: decodeAudioData بافەری دبەت
     final copy = Uint8List.fromList(bytes);
-    final buffer = await c.decodeAudioData(copy.buffer.toJS).toDart;
+    var buffer = await c.decodeAudioData(copy.buffer.toJS).toDart;
+    final slow = keepPitch && (rate - 1).abs() > 0.02;
+    // 🐢 هێدی بێ کو دەنگ ستوور ببیت (WSOLA)
+    if (slow) {
+      try {
+        final x = buffer.getChannelData(0).toDart;
+        final y = stretchAudio(x, buffer.sampleRate.toInt(), rate);
+        final nb = c.createBuffer(1, y.length, buffer.sampleRate);
+        nb.copyToChannel(y.toJS, 0);
+        buffer = nb;
+      } catch (_) {}
+    }
     final src = c.createBufferSource();
     src.buffer = buffer;
-    src.playbackRate.value = rate;
+    if (!slow) src.playbackRate.value = rate;
     src.connect(c.destination);
     src.start();
     _src = src;
-    return buffer.duration / rate;
+    return buffer.duration / (slow ? 1 : rate);
   }
 
   void stopSync() {

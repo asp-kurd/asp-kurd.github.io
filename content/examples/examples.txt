@@ -1,0 +1,242 @@
+ab6|Ich wünsche dir viel Glück!|ئەز هیڤیا بەختەکێ خۆش بۆ تە دخوازم!
+ab10|Die Liebe ist wichtig im Leben.|ڤیان د ژیانێ دا گرنگە.
+ab21|Die Häuser in der Straße sind neu.|خانیێن ل جاددێ نوو نە.
+a1_01|Hallo! Wie geht es dir?|سلاڤ! تو چاوانی؟
+a1_20|Meine Tante wohnt in Deutschland.|مەتا من ل ئەلمانیا دژیت.
+a1_21|Wien ist in Österreich.|ڤیەنا ل نەمسا یە.
+a1_25|Wir lernen heute das Alphabet.|ئەم ئەڤرۆ ئەلفوبێیێ فێر دبین.
+a1_28|Wie ist deine Adresse?|ناڤنیشانا تە چیە؟
+a1_29|Mein Vorname ist Poya.|ناڤێ من یێ ئێکێ پۆیا یە.
+a1_30|Wie ist Ihr Familienname?|ناڤێ بنەمالا هەوە چیە؟
+a1_31|Die Postleitzahl ist 10115.|کۆدێ پۆستێ 10115 ە.
+a2_06|Das Essen ist fertig? Super!|خوارن بەرهەڤە؟ گەلەک باشە!
+a2_09|Mein Vater arbeitet viel.|بابێ من گەلەک کار دکەت.
+a2_10|Meine Mutter kocht sehr gut.|دایکا من گەلەک باش خوارنێ چێدکەت.
+a2_11|Meine Eltern wohnen in Duhok.|دایک و بابێن من ل دهۆکێ دژین.
+a2_12|Unser Sohn ist drei Jahre alt.|کوڕێ مە سێ سالیە.
+a2_13|Ihre Tochter geht in die Schule.|کچا وێ دچیتە قوتابخانێ.
+a2_14|Ich habe zwei Geschwister.|دوو خویشک و برایێن من هەنە.
+a3_01|Ich esse Brot mit Käse.|ئەز نان و پەنیری دخۆم.
+a3_02|Der Käse schmeckt gut.|پەنیر ب تامە.
+a3_03|Zum Frühstück esse ich ein Ei.|بۆ تێشتێ ئەز هێکەکێ دخۆم.
+a3_04|Der Apfel ist rot und süß.|سێڤ سۆر و شرینە.
+a3_05|Die Banane ist gelb.|مۆز زەرە.
+a3_06|Eine Tomate kostet zwanzig Cent.|تەماتەیەک ب بیست سەنتانە.
+a3_07|Wir kochen heute Kartoffeln.|ئەم ئەڤرۆ پەتاتەیان چێدکەین.
+a3_08|Am Freitag essen wir Fisch.|رۆژا ئەینیێ ئەم ماسی دخۆین.
+a3_09|Ich trinke jeden Tag viel Wasser.|ئەز هەر رۆژ گەلەک ئاڤێ ڤەدخۆم.
+a3_10|Die Milch ist im Kühlschrank.|شیر د سەلاجێ دا یە.
+a3_11|Möchten Sie einen Kaffee?|هوین قەهوەیەکێ دخوازن؟
+a3_12|Der Tee ist noch heiß.|چا هێشتا گەرمە.
+a3_13|Die Kinder trinken gern Saft.|زارۆک حەز ژ شەربەتێ دکەن.
+a3_14|Ich nehme ein Kilo Tomaten, bitte.|هیڤییە، ئەز کیلۆیەک تەماتەیان دخوازم.
+a3_15|Wir brauchen einen Liter Milch.|پێدڤیا مە ب لیترەک شیری هە یە.
+a3_19|Auf dem Einkaufszettel steht Brot.|ل سەر لیستا کڕینێ نان نڤیسیا یە.
+a4_01|Unsere Wohnung hat drei Zimmer.|خانیێ مە سێ ژوور هەنە.
+a4_02|Die Mutter ist in der Küche.|دایک ل مەتبەخێ یە.
+a4_03|Das Bad ist klein, aber schön.|حەمام بچووکە، بەلێ جوانە.
+a4_04|Im Schlafzimmer steht ein Bett.|د ژوورا نڤستنێ دا تەختەک هە یە.
+a4_05|Wir sitzen im Wohnzimmer.|ئەم ل دیوەخانێ ڕوینشتینە.
+a4_06|Das Kinderzimmer ist bunt.|ژوورا زارۆکان رەنگاورەنگە.
+a4_07|Auf dem Balkon stehen Blumen.|ل سەر بالکۆنێ گول هەنە.
+a4_09|Das Haus ist sehr groß.|خانی گەلەک مەزنە.
+a4_10|Mein Zimmer ist klein.|ژوورا من بچووکە.
+a4_11|Das Auto ist zu teuer.|ترۆمبێل زێدە گرانە.
+a4_12|Heute ist das Obst billig.|ئەڤرۆ فێقی هەرزانە.
+a4_13|Ich habe ein neues Handy.|مۆبایلەکا نوو یا من هە یە.
+a4_14|Das Sofa ist schon alt.|قەنەفە ئێدی کەڤنە.
+a4_15|Die Küche ist hell.|مەتبەخ رۆهنە.
+a4_16|Im Keller ist es dunkel.|ل ژێرزەمینێ تاریە.
+a4_17|Der Stuhl ist kaputt.|کورسی شکەستیە.
+a4_18|Das Bett ist sehr bequem.|تەخت گەلەک ب رحەتە.
+a4_19|Die Hemden sind im Schrank.|کراس د دۆلابێ دانە.
+a4_20|Der Kühlschrank ist leer.|سەلاجە ڤالا یە.
+a4_21|Die Lampe steht auf dem Tisch.|چرا ل سەر مێزێ یە.
+a4_22|Mein Auto ist rot.|ترۆمبێلا من سۆرە.
+a4_23|Der Himmel ist heute blau.|ئەسمان ئەڤرۆ شینە.
+a5_01|Ich stehe um sechs Uhr auf.|ئەز دەمژمێر شەش رادبم.
+a5_02|Wir frühstücken zusammen.|ئەم پێکڤە تێشتێ دخۆین.
+a5_03|Er räumt sein Zimmer auf.|ئەو ژوورا خۆ پاقژ دکەت.
+a5_04|Am Samstag kaufen wir ein.|رۆژا شەمبیێ ئەم کڕینێ دکەین.
+a5_05|Mein Mann kocht heute Abend.|زەلامێ من ئەڤ ئێڤارە خوارنێ چێدکەت.
+a5_06|Abends sehen wir fern.|ئێڤاران ئەم تەماشەی تەلەفزیۆنێ دکەین.
+a5_07|Ich rufe dich morgen an.|ئەز سوبەهی تەلەفۆنێ بۆ تە دکەم.
+a5_08|Das Baby schläft schon.|ساڤا نڤستیە.
+a5_14|Der Film beginnt um zwei Uhr.|فیلم دەمژمێر دوو دەستپێدکەت.
+a5_15|Am Morgen trinke ich Tee.|سپێدێ ئەز چایێ ڤەدخۆم.
+a5_16|Am Abend lese ich ein Buch.|ئێڤاری ئەز پەرتووکەکێ دخوینم.
+a5_17|Am Montag habe ich Deutschkurs.|رۆژا دووشەمبیێ خولا ئەلمانیا من هە یە.
+a5_18|Am Dienstag arbeite ich nicht.|رۆژا سێشەمبیێ ئەز کار ناکەم.
+a5_19|Am Mittwoch gehe ich schwimmen.|رۆژا چارشەمبیێ ئەز دچمە مەلەڤانیێ.
+a5_20|Am Donnerstag kommt mein Bruder.|رۆژا پێنجشەمبیێ برایێ من دهێت.
+a5_21|Am Freitag haben wir frei.|رۆژا ئەینیێ مە پشوو هەیە.
+a5_22|Am Samstag gehen wir auf den Markt.|رۆژا شەمبیێ ئەم دچینە بازاڕی.
+a5_23|Am Sonntag besuchen wir die Oma.|رۆژا ئێکشەمبیێ ئەم سەرەدانا داپیرێ دکەین.
+a6_11|Zwei Bratwürste mit Brot, bitte.|هیڤییە، دوو سۆسیس دگەل نانی.
+a6_18|Kannst du gut schwimmen?|تو باش دشێی مەلەڤانیێ بکەی؟
+a6_19|Ich fahre gern Fahrrad.|ئەز حەز ژ لێخوڕینا پاسکیلێ دکەم.
+a6_20|Sie fotografiert die Berge.|ئەو وێنەیێن چیایان دگریت.
+a6_21|Mein Freund macht gern Musik.|هەڤالێ من حەز ژ مۆسیقا ژەنینێ دکەت.
+a6_22|Im Sommer wandern wir viel.|هاڤینێ ئەم گەلەک گەشتێن پیادە دکەین.
+a7_04|Die Kinder malen ein Haus.|زارۆک وێنەیێ خانیەکی دکێشن.
+a7_05|Heute backen wir einen Kuchen.|ئەڤرۆ ئەم کێکەکێ چێدکەین.
+a7_06|Mein Opa spielt gern Schach.|باپیرێ من حەز ژ یاریا شەترەنجێ دکەت.
+a7_07|Avin singt sehr schön.|ئاڤین گەلەک جوان ستران دبێژیت.
+a7_08|Ich muss am Computer arbeiten.|دڤێت ئەز ل سەر کۆمپیوتەری کار بکەم.
+a7_11|Der Kurs beginnt am Montag.|خول رۆژا دووشەمبیێ دەستپێدکەت.
+a7_12|Die Prüfung war nicht schwer.|ئەزموون نە ب زەحمەت بوو.
+a7_13|Können Sie das bitte wiederholen?|هیڤییە، هوین دشێن ڤێ دووبارە بکەن؟
+a7_14|Danke für den Tipp!|سوپاس بۆ شیرەتێ!
+a8_04|Mein Bruder ist Ingenieur.|برایێ من ئەندازیارە.
+a8_07|Die Krankenschwester ist nett.|پەرستار گەلەک باشە.
+a8_15|Ich schreibe eine Bewerbung.|ئەز داخوازیەکا کاری دنڤیسم.
+a8_16|Er macht ein Praktikum im Hotel.|ئەو ل هۆتێلێ پراکتیکێ دکەت.
+a9_01|Das Amt ist heute geschlossen.|فەرمانگەه ئەڤرۆ گرتیە.
+a9_02|Bitte füllen Sie den Antrag aus.|هیڤییە داخوازنامێ پڕ بکەن.
+a9_03|Ich brauche einen neuen Pass.|پێدڤیا من ب پاسپۆرتەکا نوو هە یە.
+a9_04|Haben Sie Ihren Ausweis dabei?|ناسناما هەوە دگەل هەوە یە؟
+a9_17|Das Hotel liegt am Meer.|هۆتێل ل نک دەریایێ یە.
+a9_18|Fragen Sie bitte an der Rezeption.|هیڤییە ل پێشوازیێ پرسیار بکەن.
+a9_20|Wo ist mein Schlüssel?|کلیلا من ل کیڤە یە؟
+a10_01|Mein Kopf tut weh.|سەرێ من دئێشیت.
+a10_02|Sie hat braune Augen.|چاڤێن وێ قاوەیی نە.
+a10_03|Das linke Ohr tut weh.|گوهێ چەپێ دئێشیت.
+a10_04|Meine Nase ist rot.|دفنا من سۆرە.
+a10_05|Der Zahn muss raus.|دڤێت ددان بهێتە کێشان.
+a10_06|Gib mir bitte deine Hand.|هیڤییە دەستێ خۆ بدە من.
+a10_07|Er kann das Bein nicht bewegen.|ئەو نەشێت پێیێ خۆ بلڤینیت.
+a10_08|Mein Bauch tut nach dem Essen weh.|پشتی خوارنێ زکێ من دئێشیت.
+a10_12|Ich brauche etwas gegen Husten.|پێدڤیا من ب تشتەکی بۆ کۆخکێ هە یە.
+a10_22|Die Versicherungskarte ist neu.|کارتا بیمەیێ یا نوویە.
+a10_23|Die Praxis öffnet um acht Uhr.|کلینیک دەمژمێر هەشت ڤەدبیت.
+a11_01|Gehen Sie hier links.|ل ڤێرێ هەڕە لایێ چەپێ.
+a11_02|Die Bank ist rechts.|بانک ل لایێ راستێ یە.
+a11_03|Gehen Sie immer geradeaus.|هەر راستەوخۆ هەڕن.
+a11_09|Der Bus kommt in fünf Minuten.|پاس پشتی پێنج خولەکان دهێت.
+a11_10|Der Zug fährt nach Berlin.|شەمەندەفەر دچیتە بەرلینێ.
+a11_11|Wir fahren mit der Straßenbahn.|ئەم ب ترامێ دچین.
+a11_12|Die U-Bahn ist sehr schnell.|مێترۆ گەلەک ب لەزە.
+a11_13|Bitte rufen Sie ein Taxi.|هیڤییە تاکسیەکێ بخوازن.
+a11_14|Das Flugzeug ist pünktlich.|فرۆکە ل دەمێ خۆ یە.
+a11_17|Die Bank schließt um vier Uhr.|بانک دەمژمێر چار دهێتە گرتن.
+a11_18|Wo ist die nächste Apotheke?|نێزیکترین دەرمانخانە ل کیڤە یە؟
+a11_19|Ich bringe das Paket zur Post.|ئەز پاکێتێ دبەمە پۆستێ.
+a11_20|Die Bäckerei hat frisches Brot.|نانێ تازە ل نانەواخانێ هە یە.
+a11_21|Der Supermarkt ist um die Ecke.|سووپەرمارکێت ل پشت گۆشەیێ یە.
+a11_22|An der Tankstelle ist viel los.|ل بەنزینخانێ قەرەبالغە.
+a12_01|In einer Stunde bin ich da.|پشتی دەمژمێرەکێ ئەز ل وێرێمە.
+a12_02|Vor einer Woche war ich krank.|بەری حەفتیەکێ ئەز نەخۆش بووم.
+a12_03|Nach dem Essen trinken wir Tee.|پشتی خوارنێ ئەم چایێ ڤەدخۆین.
+a12_04|Ab morgen lerne ich jeden Tag.|ژ سوبەهی ڤە ئەز هەر رۆژ دخوینم.
+a12_05|Das Geschäft ist bis Freitag zu.|دوکان هەتا ئەینیێ گرتیە.
+a12_12|Die Reparatur dauert zwei Tage.|چاککرن دوو رۆژان ڤەدکێشیت.
+a12_17|Die Rechnung ist sehr hoch.|حسێب گەلەک زێدە یە.
+a12_18|Kann ich die Schuhe umtauschen?|ئەز دشێم پێلاڤان بگوهۆڕم؟
+a12_19|Der Anzug ist in der Reinigung.|قات ل جلشۆرخانێ یە.
+a13_01|Das T-Shirt kostet zehn Euro.|تیشێرت ب دەه یۆرۆیانە.
+a13_02|Die Hose ist zu lang.|پانتۆل زێدە درێژە.
+a13_03|Das Kleid steht dir gut.|فستان ل تە دهێت.
+a13_04|Zieh die Jacke an, es ist kalt.|جاکێتی بکە بەر خۆ، سارە.
+a13_05|Er trägt ein weißes Hemd.|ئەو کراسەکێ سپی ل بەر خۆ دکەت.
+a13_06|Der Pullover ist schön warm.|بلووز گەلەک گەرمە.
+a13_07|Die Schuhe sind zu klein.|پێلاڤ زێدە بچووکن.
+a13_08|Meine Socken sind nass.|گۆرەیێن من تەڕن.
+a13_21|Der Berg ist sehr hoch.|چیا گەلەک بلندە.
+a13_22|Meine Großeltern wohnen im Dorf.|باپیر و داپیرا من ل گوندی دژین.
+a13_23|Im Sommer fahren wir ans Meer.|هاڤینێ ئەم دچینە دەریایێ.
+a14_01|Im Januar schneit es oft.|د کانوونا دووێ دا گەلەک جاران بەفر دباریت.
+a14_02|Im April regnet es viel.|د نیسانێ دا گەلەک باران دباریت.
+a14_03|Im Juli haben die Kinder Ferien.|د تیرمەهێ دا بێهنڤەدانا زارۆکان هەیە.
+a14_04|Im Oktober werden die Blätter gelb.|د چریا ئێکێ دا بەلگ زەر دبن.
+a14_05|Im Dezember ist es kalt.|د کانوونا ئێکێ دا سارە.
+a14_11|Das Geschenk ist für dich.|ئەڤ دیاریە بۆ تە یە.
+a14_14|Die Hochzeit ist im Mai.|داوەت د گولانێ دا یە.
+a14_15|Vielen Dank für die Einladung!|گەلەک سوپاس بۆ بانگهێشتنێ!
+b1_01|Der Umzug war sehr anstrengend.|ڤەگوهاستنا خانی گەلەک ب وەستیان بوو.
+b1_09|Mein Onkel wohnt in Berlin.|مامێ من ل بەرلینێ دژیت.
+b1_10|Meine Tante hat drei Kinder.|سێ زارۆکێن مەتا من هەنە.
+b1_13|Meine Nichte ist fünf Jahre alt.|برازایا من پێنج سالیە.
+b1_15|Mein Schwager hilft uns beim Umzug.|برایێ ژنا من د ڤەگوهاستنێ دا هاریکاریا مە دکەت.
+b2_03|Die Katze schläft unter dem Bett.|پشیک ل بن تەختێ دنڤیت.
+b2_04|Die Lampe steht neben dem Sofa.|چرا ل نک قەنەفێ یە.
+b2_05|Der Tisch steht zwischen den Stühlen.|مێز د ناڤبەرا کورسیان دا یە.
+b2_18|Der Hausmeister repariert die Tür.|سەرپەرشتێ ئاڤاهی دەرگەهی چاک دکەت.
+b2_20|Die Mülltonne ist schon voll.|سەتلا زبلی تژی بوویە.
+b2_30|Sie geht die Treppe hoch.|ئەو ب پەیژەکێ دچیتە سەری.
+b3_03|Die Gabel liegt links vom Teller.|چەتال ل لایێ چەپێ یێ قاپییە.
+b3_05|Das Glas ist noch voll.|پەرداخ هێشتا تژیە.
+b3_07|Die Pfanne ist sehr heiß.|تاوە گەلەک گەرمە.
+b3_10|Als Vorspeise nehme ich eine Suppe.|بۆ خوارنا دەستپێکێ ئەز شۆربێ دخوازم.
+b3_11|Das Hauptgericht kommt gleich.|خوارنا سەرەکی نوکە دهێت.
+b3_22|Man sollte gesund essen.|باشە مرۆڤ خوارنا ساخلەم بخۆت.
+b4_02|Der Kopierer ist wieder kaputt.|ئامیرێ کۆپیێ دیسا خەراب بوویە.
+b4_06|Die Mittagspause dauert eine Stunde.|بێهنڤەدانا نیڤرۆ دەمژمێرەکە.
+b4_23|Heute mache ich zwei Überstunden.|ئەڤرۆ ئەز دوو دەمژمێرێن زێدە کار دکەم.
+b4_30|Ihre Bewerbung gefällt uns.|داخوازناما هەوە ب دلێ مە یە.
+b4_32|Die Weiterbildung ist kostenlos.|خولا پێشکەفتنێ بێ پارە یە.
+b5_02|Am Wochenende gehen wir schwimmen.|دوماهیا حەفتیێ ئەم دچینە مەلەڤانیێ.
+b5_04|Ich jogge jeden Morgen im Park.|هەر سپێدە ئەز ل پارکێ غارا سڤک دکەم.
+b5_05|Spielst du gern Tischtennis?|تو حەز ژ تێنسا سەر مێزێ دکەی؟
+b5_10|Das Fitnessstudio ist um die Ecke.|هۆلا وەرزشێ ل نک گۆشەیێ یە.
+b6_02|Meine Schwester besucht das Gymnasium.|خویشکا من ل ئامادەییێ دخوینیت.
+b6_05|Sein Zeugnis ist sehr gut.|کارناما وی گەلەک باشە.
+b6_07|Ohne Schulabschluss ist es schwer.|بێ بڕوانامەیا قوتابخانێ یا ب زەحمەتە.
+b6_10|Das Studium dauert vier Jahre.|خواندنا زانکۆیێ چار سالن.
+b6_13|Das Vorstellungsgespräch ist morgen.|دیدارا کاری سوبەهیە.
+b7_04|Die Gäste kommen um sieben Uhr.|میڤان دەمژمێر حەفت دهێن.
+b7_06|Das Brautpaar tanzt.|بووک و زاڤا دیلانێ دکەن.
+b7_09|Das Geschenk ist noch nicht eingepackt.|دیاری هێشتا نەهاتیە پێچان.
+b7_11|Er schenkt ihr Blumen.|ئەو گولان ددەتە وێ.
+b7_12|Das Parfüm riecht sehr gut.|بێهنا عەترێ گەلەک خۆشە.
+b7_13|Die Kette ist aus Gold.|گەردەنی ژ زێڕییە.
+b8_03|Das Konzert war fantastisch.|کۆنسێرت گەلەک نایاب بوو.
+b8_06|Am Abend treffe ich Freunde.|ئێڤاری ئەز هەڤالان دبینم.
+b9_01|Mein Rucksack ist zu schwer.|جانتایا من یا پشتێ زێدە گرانە.
+b9_03|Ich habe meinen Schlüsselbund verloren.|من کۆما کلیلێن خۆ بەرزەکرینە.
+b9_05|Die Kamera macht tolle Fotos.|کامێرا وێنەیێن نایاب دگریت.
+b9_07|Vergiss deine Sonnenbrille nicht!|بەرچاڤکا خۆ یا رۆژێ ژ بیر نەکە!
+b9_10|Der Stuhl ist aus Metall.|کورسی ژ ئاسنییە.
+b9_11|Die Flasche ist aus Plastik.|بتل ژ پلاستیکێ یە.
+b9_12|Die Tasche ist aus Leder.|جانتا ژ چەرمییە.
+b10_02|Mein Akku ist fast leer.|پاتریا من نێزیکە خلاس ببیت.
+b10_06|Kannst du mir eine Nachricht schicken?|تو دشێی پەیامەکێ بۆ من بهنێری؟
+b10_09|Der Brief ist vom Amt.|نامە ژ فەرمانگەهێ یە.
+b10_12|Der Absender steht oben links.|ناڤێ هنێرەری ل سەری لایێ چەپێ یە.
+b10_13|Der Empfänger ist nicht zu Hause.|وەرگر نە ل مالە.
+b10_14|Die Adresse ist falsch.|ناڤنیشان خەلەتە.
+b10_24|Die Lieferung kommt am Dienstag.|گەهاندن رۆژا سێشەمبیێ دهێت.
+b11_03|Wir gehen am Fluss entlang.|ئەم ب درێژاهیا رووباری دچین.
+b11_08|Sie kommt gerade aus dem Haus.|ئەو نوکە ژ خانی دەردکەڤیت.
+b11_11|An der Kreuzung gehen Sie links.|ل چوارڕێیانێ هەڕنە لایێ چەپێ.
+b11_13|Ich mache gerade den Führerschein.|ئەز نوکە مۆلەتا لێخوڕینێ وەردگرم.
+b11_14|Du musst jetzt bremsen!|دڤێت نوکە تو رابگری!
+b11_18|Heute Abend gibt es ein Gewitter.|ئەڤ ئێڤارە باران و برووسک دێ هەبن.
+b11_19|Der Sturm war sehr stark.|بڕووبا گەلەک ب هێز بوو.
+b11_25|Das Flugzeug landet um neun Uhr.|فرۆکە دەمژمێر نەهـ دنیشیت.
+b11_27|Die Landung war ruhig.|نیشتن یا ئارام بوو.
+b11_28|Mit sechzehn darf man Moped fahren.|ل شازدە سالیێ مرۆڤ دشێت ماتۆرسکیلا بچووک لێبخوڕیت.
+b12_03|Am Sonntag fahren wir an den See.|رۆژا ئێکشەمبیێ ئەم دچینە گۆلێ.
+b12_05|Im Sommer fahren wir aufs Land.|هاڤینێ ئەم دچینە گوندی.
+b12_06|Sie reisen in die Wüste.|ئەو گەشتا بیابانێ دکەن.
+b12_09|Die Pension hat nur zehn Zimmer.|مێڤانخانە تنێ دەه ژوورن.
+b12_10|Die Jugendherberge ist günstig.|مێڤانخانەیا گەنجان هەرزانە.
+b12_14|Das Zimmer ist mit Frühstück.|ژوور دگەل تێشتێ یە.
+b12_15|Wir haben Halbpension gebucht.|مە تێشت و خوارنا ئێڤارێ گرتیە.
+b12_17|Der Koffer ist zu schwer.|جانتایا گەشتێ زێدە گرانە.
+b12_21|Der Flughafen ist weit weg.|فڕۆکەخانە یا دوورە.
+b12_22|Die Abfahrt ist um acht Uhr.|چوون دەمژمێر هەشتە.
+b12_23|Die Ankunft ist um Mitternacht.|گەهشتن نیڤا شەڤێ یە.
+b13_02|Der Geldautomat ist außer Betrieb.|ئامیرێ پارە دەرێخستنێ کار ناکەت.
+b13_06|Ich brauche einen Kontoauszug.|پێدڤیا من ب کەشفا حسابێ هە یە.
+b13_07|Die Zinsen sind gestiegen.|سوو زێدە بوویە.
+b13_10|Kann ich mit Karte zahlen?|ئەز دشێم ب کارتێ پارەی بدەم؟
+b13_14|Die Garantie gilt zwei Jahre.|گەرەنتی دوو سالانە.
+b14_02|In meiner Jugend war ich sportlich.|د گەنجینیا خۆ دا ئەز وەرزشکار بووم.
+b14_03|Meine Kinder sind schon erwachsen.|زارۆکێن من مەزن بووینە.
+b14_07|Die Schulzeit war schön.|دەمێ قوتابخانێ خۆش بوو.
+b14_08|Das Baby lacht viel.|ساڤا گەلەک دکەنیت.
+b14_22|Mein Ziel ist die B1-Prüfung.|ئارمانجا من ئەزموونا B1 ە.
+b14_23|Die Zukunft beginnt heute.|پاشەڕۆژ ئەڤرۆ دەستپێدکەت.
+b14_26|Das Kätzchen trinkt Milch.|پشیکا بچووک شیری ڤەدخۆت.
+b14_28|Das Mädchen liest ein Buch.|کچ پەرتووکەکێ دخوینیت.
+b14_30|Im Garten steht ein Bäumchen.|د باخچەی دا دارەکا بچووک هە یە.

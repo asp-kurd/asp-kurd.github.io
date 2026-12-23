@@ -81,7 +81,7 @@ class _PronunciationScreenState extends State<PronunciationScreen> {
                     padding: const EdgeInsets.all(20),
                     decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(20)),
                     child: Column(children: [
-                      if (c.emoji.isNotEmpty) Text(c.pic, style: const TextStyle(fontSize: 52)),
+                      if (c.emoji.isNotEmpty) EmojiPic(c.pic, size: 62),
                       Text(c.text(target), textAlign: TextAlign.center, textDirection: target.direction,
                           style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: AppColors.germanText)),
                       const SizedBox(height: 6),

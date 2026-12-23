@@ -108,7 +108,7 @@ class _CastAdminTabState extends State<CastAdminTab> {
           margin: const EdgeInsets.only(bottom: 16),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: BorderSide(color: AppColors.gold, width: 1.5)),
           child: ListTile(
-            leading: const Text('🏆', style: TextStyle(fontSize: 28)),
+            leading: const EmojiPic('🏆', size: 34),
             title: const Text('پێشبینینا لیگا هەفتانە', style: TextStyle(fontWeight: FontWeight.w900)),
             subtitle: const Text('مەدال، نیشان، سەکۆ و ئاهەنگ — هێشتا بۆ فێرخوازان نینە'),
             trailing: const Icon(Icons.chevron_left_rounded),

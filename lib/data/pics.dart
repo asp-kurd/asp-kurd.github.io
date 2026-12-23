@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../models.dart';
+import '../ui.dart';
 
 /// 🖼️ وێنەیێن 3D یێن پەیڤان (assets/img/vocab/<name>.webp)
 /// تنێ بۆ پەیڤێن «بەرچاڤ» (تشتێن دهێنە دیتن) — پرسیارێن وێنەیی تنێ ب ڤان دهێنە کرن.
@@ -76,13 +77,13 @@ class ConceptPic extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final n = picName(concept);
-    if (n == null) return Text(concept.pic, style: TextStyle(fontSize: size * 0.85));
+    if (n == null) return EmojiPic(concept.pic, size: size);
     return Image.asset(picAsset(n),
         width: size,
         height: size,
         fit: BoxFit.contain,
         filterQuality: FilterQuality.medium,
-        errorBuilder: (_, __, ___) => Text(concept.pic, style: TextStyle(fontSize: size * 0.85)));
+        errorBuilder: (_, __, ___) => EmojiPic(concept.pic, size: size));
   }
 }
 

@@ -98,7 +98,7 @@ class _VoiceBackupScreenState extends State<VoiceBackupScreen> {
           decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(18)),
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Row(children: [
-              Text(emoji, style: const TextStyle(fontSize: 30)),
+              EmojiPic(emoji, size: 36),
               const SizedBox(width: 10),
               Expanded(child: Text(title, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900))),
             ]),

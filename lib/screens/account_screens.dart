@@ -116,7 +116,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
             border: Border.all(color: sel ? AppColors.accent : AppColors.fg24, width: sel ? 3 : 1.5),
           ),
           child: Column(children: [
-            Text(emoji, style: const TextStyle(fontSize: 32)),
+            EmojiPic(emoji, size: 38),
             const SizedBox(height: 4),
             Text(label, style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold, color: sel ? AppColors.fg : AppColors.fg70)),
           ]),
@@ -144,7 +144,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
               border: Border.all(color: sel ? AppColors.green : AppColors.fg24, width: sel ? 2.5 : 1.5),
             ),
             child: Column(children: [
-              Text(emoji, style: const TextStyle(fontSize: 26)),
+              EmojiPic(emoji, size: 31),
               const SizedBox(height: 2),
               Text(title, style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: sel ? AppColors.fg : AppColors.fg70)),
               Text(sub, textAlign: TextAlign.center, style: TextStyle(fontSize: 12, color: AppColors.fg54)),
@@ -407,7 +407,7 @@ class _NotifyCardState extends State<NotifyCard> {
         borderRadius: BorderRadius.circular(18),
       ),
       child: Row(children: [
-        const Text('🔔', style: TextStyle(fontSize: 30)),
+        const EmojiPic('🔔', size: 36),
         const SizedBox(width: 12),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -564,7 +564,7 @@ class _SetupScreenState extends State<SetupScreen> {
   }
 
   List<Widget> _pushStep() => [
-        const Center(child: Text('🔔', style: TextStyle(fontSize: 90))),
+        const Center(child: EmojiPic('🔔', size: 108)),
         const SizedBox(height: 14),
         const Text('ئاگەهداریان ڤەکە', textAlign: TextAlign.center,
             style: TextStyle(fontFamily: 'Sarchia', fontSize: 28, fontWeight: FontWeight.bold)),
@@ -591,7 +591,7 @@ class _SetupScreenState extends State<SetupScreen> {
           child: Row(children: [
             CircleAvatar(radius: 16, backgroundColor: AppColors.green, child: Text(n, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold))),
             const SizedBox(width: 12),
-            Text(emoji, style: const TextStyle(fontSize: 28)),
+            EmojiPic(emoji, size: 34),
             const SizedBox(width: 12),
             Expanded(child: Text(text, style: const TextStyle(fontSize: 16, height: 1.5))),
           ]),
@@ -933,7 +933,7 @@ class GuestBanner extends StatelessWidget {
       ),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-          const Text('🔒', style: TextStyle(fontSize: 28)),
+          const EmojiPic('🔒', size: 34),
           const SizedBox(width: 10),
           Expanded(
             child: Text(

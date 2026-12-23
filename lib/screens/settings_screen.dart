@@ -84,7 +84,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               border: Border.all(color: sel ? AppColors.accent : AppColors.fg12, width: sel ? 2.5 : 1.5),
             ),
             child: Column(children: [
-              Text(emoji, style: const TextStyle(fontSize: 34)),
+              EmojiPic(emoji, size: 41),
               const SizedBox(height: 4),
               Text(label, style: TextStyle(fontWeight: FontWeight.bold, color: sel ? AppColors.accent : AppColors.fg)),
               if (!ok)
@@ -123,7 +123,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               border: Border.all(color: sel ? AppColors.accent : AppColors.fg12, width: sel ? 2.5 : 1.5),
             ),
             child: Column(children: [
-              Text(emoji, style: const TextStyle(fontSize: 28)),
+              EmojiPic(emoji, size: 34),
               const SizedBox(height: 4),
               Text(label, textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.bold, color: sel ? AppColors.accent : AppColors.fg)),
             ]),
@@ -261,7 +261,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
       margin: const EdgeInsets.only(bottom: 10),
       decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(16)),
       child: SwitchListTile(
-        secondary: Text(emoji, style: const TextStyle(fontSize: 28)),
+        secondary: EmojiPic(emoji, size: 34),
         title: Text(title, style: TextStyle(color: AppColors.accent, fontWeight: FontWeight.bold, fontSize: 17)),
         subtitle: Text(sub, style: TextStyle(color: AppColors.fg60)),
         value: value,

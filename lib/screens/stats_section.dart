@@ -90,7 +90,7 @@ class _TreeCardState extends State<TreeCard> {
         ),
         const SizedBox(height: 12),
         Row(children: [
-          Text(st.emoji, style: const TextStyle(fontSize: 26)),
+          EmojiPic(st.emoji, size: 31),
           const SizedBox(width: 8),
           Text(tr(n, st.ku, st.de, st.en), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
         ]),
@@ -500,7 +500,7 @@ class StatTiles extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 16),
             decoration: _cardBox(),
             child: Row(children: [
-              Text(emoji, style: const TextStyle(fontSize: 34)),
+              EmojiPic(emoji, size: 41),
               const SizedBox(width: 10),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

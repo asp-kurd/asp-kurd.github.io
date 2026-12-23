@@ -127,7 +127,7 @@ class GamesHubScreen extends StatelessWidget {
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
             for (final c in preview.take(3))
-              Padding(padding: const EdgeInsetsDirectional.only(end: 14), child: Text(c.pic, style: const TextStyle(fontSize: 44))),
+              Padding(padding: const EdgeInsetsDirectional.only(end: 14), child: EmojiPic(c.pic, size: 53)),
             const Spacer(),
             Icon(Icons.chevron_right_rounded, color: AppColors.fg54),
           ]),
@@ -163,7 +163,7 @@ class GamesHubScreen extends StatelessWidget {
         ),
         child: wide
             ? Row(children: [
-                Text(emoji, style: const TextStyle(fontSize: 34)),
+                EmojiPic(emoji, size: 41),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -173,7 +173,7 @@ class GamesHubScreen extends StatelessWidget {
                 ),
               ])
             : Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(emoji, style: const TextStyle(fontSize: 30)),
+                EmojiPic(emoji, size: 36),
                 const SizedBox(height: 6),
                 Text(title, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: color)),
                 Text(sub, maxLines: 2, style: TextStyle(color: AppColors.fg60, fontSize: 12)),
@@ -238,7 +238,7 @@ class GamesHubScreen extends StatelessWidget {
               height: 58,
               alignment: Alignment.center,
               decoration: BoxDecoration(color: g.color.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(16)),
-              child: Text(g.emoji, style: const TextStyle(fontSize: 32)),
+              child: EmojiPic(g.emoji, size: 38),
             ),
             const Spacer(),
             Icon(Icons.chevron_right_rounded, color: AppColors.fg38),
@@ -273,7 +273,7 @@ class GamePathScreen extends StatelessWidget {
       child: Scaffold(
         appBar: AppBar(
           title: Row(children: [
-            Text(kind.emoji, style: const TextStyle(fontSize: 26)),
+            EmojiPic(kind.emoji, size: 31),
             const SizedBox(width: 10),
             Expanded(child: Text(kind.title(n), style: TextStyle(color: kind.color, fontWeight: FontWeight.bold))),
           ]),
@@ -408,7 +408,7 @@ class _SnakePath extends StatelessWidget {
             border: Border.all(color: isCurrent ? kind.color : (stars == 3 ? AppColors.gold : AppColors.fg12), width: 3),
             boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.35), blurRadius: 10, offset: const Offset(0, 5))],
           ),
-          child: Text(pic, style: const TextStyle(fontSize: 48)),
+          child: EmojiPic(pic, size: 58),
         ),
         const SizedBox(height: 6),
         Directionality(

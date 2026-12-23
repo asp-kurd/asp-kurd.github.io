@@ -17,6 +17,14 @@ import 'audio_out_native.dart' if (dart.library.js_interop) 'audio_out_web.dart'
 /// ژێدەرێ دەنگێ پەیڤەکێ
 enum VoiceSource { mine, cloned, pack, ai, tts, none }
 
+/// دەنگێ نوکە دهێتە لێدان
+class SpokenNow {
+  final String text;
+  final double seconds;
+  final DateTime at;
+  const SpokenNow(this.text, this.seconds, this.at);
+}
+
 /// سیستەمێ دەنگی — ل سەر iPhone (Safari/وێب) و Android ژی کار دکەت.
 ///
 /// هەمی دەنگ وەکی bytes د Hive دا (IndexedDB ل وێبێ) پاشەکەفت دبن، نە وەکی فایل.
@@ -41,11 +49,19 @@ class VoiceService {
   /// 🗣️ ئایا نوکە دەنگ دهێتە لێدان؟ (کاریکاتێر دەڤێ خۆ دلڤینیت)
   final ValueNotifier<bool> speaking = ValueNotifier(false);
   Timer? _talkTimer;
-  void _talkFor(double seconds) {
+
+  /// 🎤 (دەق، چرکەیێن دەنگی، دەمێ دەستپێکێ) — بۆ رۆهنکرنا پەیڤان دەمێ دهێنە خواندن
+  final ValueNotifier<SpokenNow?> now = ValueNotifier(null);
+  String _nowText = '';
+  void _talkFor(double seconds, {bool exact = false}) {
     _talkTimer?.cancel();
     if (seconds <= 0) return;
+    if (exact) now.value = SpokenNow(_nowText, seconds, DateTime.now());
     speaking.value = true;
-    _talkTimer = Timer(Duration(milliseconds: (seconds * 1000).round()), () => speaking.value = false);
+    _talkTimer = Timer(Duration(milliseconds: (seconds * 1000).round()), () {
+      speaking.value = false;
+      now.value = null;
+    });
   }
 
   double _estimate(String text, double rate) => (0.5 + text.length * 0.075) / rate;
@@ -303,6 +319,7 @@ class VoiceService {
   Future<bool> speak(WordConcept c, AppLanguage lang, {double rate = 1.0}) async {
     await init();
     await stopPlayback();
+    _nowText = c.text(lang);
     _talkFor(_estimate(c.text(lang), rate));
     switch (sourceFor(c, lang)) {
       case VoiceSource.mine:
@@ -313,7 +330,7 @@ class VoiceService {
         final g = _gen;
         final data = await rootBundle.load(_packAsset(lang, c.id));
         if (g != _gen) return false;
-        _talkFor(await _out.play(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), rate: rate, mime: 'audio/mpeg'));
+        _talkFor(await _out.play(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), rate: rate, mime: 'audio/mpeg'), exact: true);
         return true;
       case VoiceSource.ai:
         return _playAsset(aiAsset(c.text(lang), lang), rate);
@@ -337,6 +354,7 @@ class VoiceService {
     if (text.trim().isEmpty) return;
     await init();
     await stopPlayback();
+    _nowText = text;
     _talkFor(_estimate(text, rate));
     if (hasAi(text, lang)) {
       await _playAsset(aiAsset(text, lang, gender), rate);
@@ -428,8 +446,8 @@ class VoiceService {
   }
 
   // ───────── 🎵 دەنگێن یاریێ ─────────
-  /// [name]: correct, wrong, done, funny, star
-  Future<void> playFx(String name) async {
+  /// [name]: v2_correct, v2_wrong, v2_done, v2_tap, funny, notify …
+  Future<void> playFx(String name, {double rate = 1}) async {
     try {
       await init();
       var b = _fxCache[name];
@@ -438,17 +456,48 @@ class VoiceService {
         b = data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
         _fxCache[name] = b;
       }
-      await _fx.play(b);
+      await _fx.play(b, rate: rate, keepPitch: false);
     } catch (_) {}
+  }
+
+  /// ⚡ دەنگێن بارکری (٤٠ یێن دوماهیێ) + یێن پرسیارا بهێت ➔ دەنگ ئێکسەر دەستپێدکەت
+  final Map<String, Future<Uint8List>> _bytes = {};
+  Future<Uint8List> _assetBytes(String asset) {
+    final hit = _bytes.remove(asset);
+    final f = hit ??
+        rootBundle.load(asset).then((d) => d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes)).catchError((Object e) {
+          _bytes.remove(asset);
+          throw e;
+        });
+    _bytes[asset] = f;
+    while (_bytes.length > 40) {
+      _bytes.remove(_bytes.keys.first);
+    }
+    return f;
+  }
+
+  void preload(String text, AppLanguage lang) {
+    if (!_ready || !hasAi(text, lang)) return;
+    unawaited(_assetBytes(aiAsset(text, lang)).then((_) {}, onError: (_) {}));
+  }
+
+  /// دەنگێن یاریێ ل پشتێ بار بکە دا جارا ئێکێ ژی بێ راوەستیان بن
+  Future<void> warmFx() async {
+    for (final n in const ['v2_tap', 'v2_pick', 'v2_correct', 'v2_wrong', 'v2_pair', 'v2_done']) {
+      try {
+        final d = await rootBundle.load('assets/sfx/$n.wav');
+        _fxCache[n] ??= d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes);
+      } catch (_) {}
+    }
   }
 
   Future<bool> _playAsset(String asset, double rate) async {
     final g = _gen;
     try {
-      final data = await rootBundle.load(asset);
+      final data = await _assetBytes(asset);
       if (g != _gen) return false; // پرسیار هاتە گوهۆڕین
-      final secs = await _out.play(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes), rate: rate, mime: 'audio/mpeg');
-      if (secs > 0) _talkFor(secs);
+      final secs = await _out.play(data, rate: rate, mime: 'audio/mpeg');
+      if (secs > 0) _talkFor(secs, exact: true);
       return true;
     } catch (_) {
       return false;
@@ -461,7 +510,7 @@ class VoiceService {
     if (g != _gen) return false;
     if (b is! Uint8List) return false;
     final secs = await _out.play(b, rate: rate, mime: mime);
-    if (secs > 0) _talkFor(secs);
+    if (secs > 0) _talkFor(secs, exact: true);
     return true;
   }
 
@@ -479,6 +528,7 @@ class VoiceService {
     _gen++;
     _talkTimer?.cancel();
     speaking.value = false;
+    now.value = null;
     await _out.stop();
     try {
       await _tts.stop();

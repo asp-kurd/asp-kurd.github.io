@@ -277,6 +277,8 @@ class _XpPopState extends State<_XpPop> with SingleTickerProviderStateMixin {
                           fontSize: 22,
                           fontWeight: FontWeight.w900,
                           color: color,
+                          decoration: TextDecoration.none,
+                          fontFamily: 'Roboto',
                           shadows: [Shadow(color: color.withValues(alpha: 0.7), blurRadius: 12)],
                         )),
                   ),

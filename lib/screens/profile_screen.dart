@@ -75,7 +75,7 @@ class ProfileScreen extends StatelessWidget {
                     Badge(
                       isLabelVisible: Backend.instance.chatUnread > 0,
                       label: Text('${Backend.instance.chatUnread}'),
-                      child: const Text('💬', style: TextStyle(fontSize: 34)),
+                      child: const EmojiPic('💬', size: 41),
                     ),
                     const SizedBox(width: 12),
                     Expanded(
@@ -161,7 +161,7 @@ class ProfileScreen extends StatelessWidget {
               ),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 const Row(children: [
-                  Text('🌍', style: TextStyle(fontSize: 26)),
+                  EmojiPic('🌍', size: 31),
                   SizedBox(width: 10),
                   Expanded(child: Text('زمانێن دی ژی دێ زوو بەردەست بن!', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900))),
                 ]),
@@ -218,7 +218,7 @@ class ProfileScreen extends StatelessWidget {
                         border: Border.all(color: a.unlocked ? AppColors.gold : AppColors.fg12, width: 2),
                       ),
                       child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-                        Opacity(opacity: a.unlocked ? 1 : 0.25, child: Text(a.emoji, style: const TextStyle(fontSize: 30))),
+                        Opacity(opacity: a.unlocked ? 1 : 0.25, child: EmojiPic(a.emoji, size: 36)),
                         const SizedBox(height: 6),
                         Text(tr(n, a.ku, a.de, a.en),
                             textAlign: TextAlign.center,

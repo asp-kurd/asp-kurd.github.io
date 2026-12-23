@@ -9,7 +9,7 @@ class AudioOut {
   /// تنێ بۆ وێبێ پێدڤییە
   void installUnlock() {}
 
-  Future<double> play(Uint8List bytes, {double rate = 1.0, String mime = 'audio/wav'}) async {
+  Future<double> play(Uint8List bytes, {double rate = 1.0, String mime = 'audio/wav', bool keepPitch = true}) async {
     await _player.stop();
     await _player.setPlaybackRate(rate);
     await _player.play(BytesSource(bytes));

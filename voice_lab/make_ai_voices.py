@@ -197,6 +197,12 @@ def collect():
                 jobs["de"][it["de"]] = it["de"]
                 if it.get("en"):
                     jobs["en"][it["en"]] = it["en"]
+    # ✨ رستەیێن نموونە (assets/examples.json)
+    exf = ROOT / "assets/examples.json"
+    if exf.exists():
+        for lst in json.loads(exf.read_text(encoding="utf-8"))["items"].values():
+            for e in lst:
+                jobs["de"][e["de"]] = e["de"]
     for k, src in SAME_TEXT.items():
         jobs[k] = {**jobs[src], **jobs[k]}
     return jobs

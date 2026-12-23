@@ -1,7 +1,7 @@
 name: zimanpro
 description: ASP - فێربوونا ئەلمانی و ئینگلیزی ب کوردی بادینی.
 publish_to: 'none'
-version: 2.22.0+222
+version: 2.23.0+223
 
 environment:
   sdk: '>=3.4.0 <4.0.0'
@@ -64,8 +64,11 @@ flutter:
     - assets/cloze.json
     - assets/glossary.json
     - assets/jobs.json
+    # ✨ رستەیێن نموونە
+    - assets/examples.json
     # 🖼️ وێنەیێن 3D: پەیڤ، دینار، ئاگر/قەشا
     - assets/img/vocab/
+    - assets/img/emoji/
     - assets/img/fx/
     # دەنگێن یاریێ (دروست، خەلەت، تەمام ...)
     - assets/sfx/

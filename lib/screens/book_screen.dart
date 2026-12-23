@@ -9,6 +9,7 @@ import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
+import 'widgets/example_card.dart';
 import 'grammar_screen.dart';
 import 'summary_screen.dart';
 
@@ -190,7 +191,7 @@ class _BookScreenState extends State<BookScreen> {
       ),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         const Row(children: [
-          Text('📖', style: TextStyle(fontSize: 34)),
+          EmojiPic('📖', size: 41),
           SizedBox(width: 10),
           Expanded(
             child: Text('Deutsch mit Poya',
@@ -346,10 +347,19 @@ class ChapterScreen extends StatelessWidget {
   /// بۆ رستێن «German — کوردی» دوگمەیا دەنگی زێدە دبیت
   Widget _listItem(String s, String marker, Color accent) {
     String? german;
+    var who = '';
     final dash = s.indexOf(' — ');
     if (dash > 0) {
-      final left = plain(s.substring(0, dash)).replaceFirst(RegExp(r'^[^:]{1,20}:\s*'), '');
-      if (isGermanOnly(left)) german = left;
+      final raw = plain(s.substring(0, dash));
+      final left = raw.replaceFirst(RegExp(r'^[^:]{1,20}:\s*'), '');
+      if (isGermanOnly(left)) {
+        german = left;
+        who = raw.substring(0, raw.length - left.length).replaceAll(':', '').trim();
+      }
+    }
+    // ✨ رستە + وەرگێڕان ➔ کارتا نموونەیێ (ناڤێ کەسی ژ دیالۆگێ ل سەری)
+    if (german != null && german.trim().split(RegExp(r'\s+')).length >= 2) {
+      return ExampleCard(text: german, meaning: plain(s.substring(dash + 3)), color: accent, label: who.isEmpty ? null : who, compact: true);
     }
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
@@ -368,6 +378,15 @@ class ChapterScreen extends StatelessWidget {
       ]),
     );
   }
+}
+
+/// راکێشانا ئاسۆیی تنێ ئەگەر پێدڤی بیت
+class _ScrollIf extends StatelessWidget {
+  final bool on;
+  final Widget child;
+  const _ScrollIf({required this.on, required this.child});
+  @override
+  Widget build(BuildContext context) => on ? SingleChildScrollView(scrollDirection: Axis.horizontal, child: child) : child;
 }
 
 // ───────── خشتە (ب ستوونێن ئەلمانی یێن ب دەنگ) ─────────
@@ -404,12 +423,19 @@ class BookTable extends StatelessWidget {
       return InkWell(onTap: () => sayGerman(s), child: child);
     }
 
+    // 📐 خشتەیێن بچووک د ناڤ پانیا شاشێ دا جهێ خۆ دگرن (بێ راکێشان)؛ یێن مەزن ب لایەکی دهێنە راکێشان
+    final longest = [
+      for (var k = 0; k < head.length; k++)
+        [plain(head[k]).length, for (final r in rows) k < r.length ? plain(r[k]).length : 0].fold<int>(0, (a, b) => a > b ? a : b)
+    ];
+    final fits = head.length <= 3 || longest.fold<int>(0, (a, b) => a + b) + head.length * 3 <= 46;
     return ClipRRect(
       borderRadius: BorderRadius.circular(14),
-      child: SingleChildScrollView(
-        scrollDirection: Axis.horizontal,
+      child: _ScrollIf(
+        on: !fits,
         child: Table(
           defaultColumnWidth: const IntrinsicColumnWidth(),
+          columnWidths: fits ? {for (var k = 0; k < head.length; k++) k: FlexColumnWidth(longest[k].clamp(7, 24).toDouble())} : null,
           defaultVerticalAlignment: TableCellVerticalAlignment.middle,
           border: TableBorder.symmetric(inside: BorderSide(color: AppColors.fg10)),
           children: [

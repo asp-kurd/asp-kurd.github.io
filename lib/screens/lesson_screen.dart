@@ -6,6 +6,8 @@ import 'package:flutter/material.dart';
 import '../data/answer_check.dart';
 import '../data/cloze_bank.dart';
 import '../data/curriculum.dart';
+import '../data/distractors.dart';
+import '../data/examples.dart';
 import '../data/lesson_resume.dart';
 import '../data/pics.dart';
 import '../data/pronouns.dart';
@@ -16,6 +18,9 @@ import '../services/voice_service.dart';
 import '../ui.dart';
 import 'streak_screen.dart';
 import 'widgets/combo.dart';
+import 'widgets/confetti.dart';
+import 'widgets/example_card.dart';
+import 'widgets/feedback_sheet.dart';
 import 'widgets/reward_fx.dart';
 import 'widgets/mascot.dart';
 import 'widgets/record_button.dart';
@@ -97,7 +102,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   int correctCount = 0;
   int firstCorrect = 0;
   int answerXp = 0; // XP ژ بەرسڤان (ل دویف کۆمبۆیێ) // بەرسڤێن دروست ژ جارا ئێکێ (بۆ ڕێژا ٪)
-  int totalInitial = 0;
+  int totalInitial = 0; // پرسیارێن ب پلە (بێ کارتێن «پەیڤا نوو»)
+  int _firstRound = 0; // درێژیا لیستێ بەری دووبارەکرنا خەلەتیان
   ClozeInfo? cz; // 📝 بۆ پرسیارا جهێ ڤالا
 
   String? selected;
@@ -162,7 +168,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
         for (final c in [e.concept, ...e.group])
           if (!c.id.startsWith('pr_') && !progress.srs.containsKey(c.id)) c.id,
     };
-    totalInitial = queue.length;
+    totalInitial = queue.where((e) => e.type != ExerciseType.intro).length;
+    _firstRound = queue.length;
     final pend = LessonResume.pending;
     LessonResume.pending = null;
     if (widget.resumeKey != null && widget.resume && pend != null) _applyRestore(pend);
@@ -180,6 +187,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     firstCorrect = (m['fc'] as num?)?.toInt() ?? 0;
     answerXp = (m['xp'] as num?)?.toInt() ?? 0;
     totalInitial = (m['ti'] as num?)?.toInt() ?? queue.length;
+    _firstRound = (m['fr'] as num?)?.toInt() ?? totalInitial;
     _requeued.addAll([for (final x in (m['rq'] as List? ?? const [])) '$x']);
   }
 
@@ -193,6 +201,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       'fc': firstCorrect,
       'xp': answerXp,
       'ti': totalInitial,
+      'fr': _firstRound,
       'rq': _requeued.toList(),
     });
   }
@@ -222,21 +231,36 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   /// ریزبەندیا قۆناغێ د لیستێ دا (بۆ «ژ قۆناغا ٢٠ ڤە ٢ جهێن ڤالا»)
   int get _unitNo => widget.unit == null ? 99 : appCurriculum.indexWhere((u) => u.id == widget.unit!.id) + 1;
 
+  /// ئایا ئەڤ جۆرە بۆ ڤێ پەیڤێ دگونجیت؟ ئەگەر نە ➔ نێزیکترین جۆر
+  ExerciseType _fit(WordConcept c, ExerciseType type) {
+    if (type == ExerciseType.listen && (!voice.canSpeak(c, target) || progress.listenPaused)) type = ExerciseType.reverse;
+    if (type == ExerciseType.speak && progress.speakPaused) type = ExerciseType.translate;
+    // 🖼️ پرسیارا وێنەیی تنێ بۆ پەیڤێن بەرچاڤ کو وێنەیێ وان هەیە
+    if (type == ExerciseType.pickPicture && !hasPic(c)) type = ExerciseType.reverse;
+    if (type == ExerciseType.cloze && _clozeFor(c) == null) type = ExerciseType.translate;
+    if (type == ExerciseType.write && !_canWrite(c)) type = ExerciseType.translate;
+    // رستەیێن ٣+ پەیڤی ➔ ئاڤاکرنا رستێ
+    if (type == ExerciseType.translate && _words(c.text(target)).length >= 3) type = ExerciseType.wordBank;
+    return type;
+  }
+
+  /// 📈 زەحمەتیا جۆرێن پرسیاران: ناسین ➔ وەرگێڕان ➔ بکارئینان ➔ نڤیسین
+  static double _rank(ExerciseType t) => switch (t) {
+        ExerciseType.intro => 0,
+        ExerciseType.pickPicture => 1.0,
+        ExerciseType.reverse => 1.3,
+        ExerciseType.listen || ExerciseType.trueFalse => 1.5,
+        ExerciseType.match => 2.5,
+        ExerciseType.translate => 2.6,
+        ExerciseType.cloze => 2.8,
+        ExerciseType.wordBank => 3.0,
+        ExerciseType.speak => 3.2,
+        ExerciseType.write => 3.6,
+      };
+
+  /// 🧠 ریزبەندیا وانێ (٢.٢٣): پەیڤا نوو ➔ کارتا وێ (وێنە، دەنگ، نموونە) ➔ ناسین ➔ بکارئینان ➔ نڤیسین.
+  /// هەر پەیڤەکا نوو دوو جاران دهێتە تاقیکرن: جارا ئێکێ ب ساناهی، جارا دووێ ب زەحمەتتر.
   List<Exercise> _buildQueue() {
-    // جۆرێن جودا دا هەمی پرسیار وەکی ئێک نەبن
-    const cycle = [
-      ExerciseType.pickPicture,
-      ExerciseType.translate,
-      ExerciseType.cloze,
-      ExerciseType.listen,
-      ExerciseType.trueFalse,
-      ExerciseType.reverse,
-      ExerciseType.write,
-      ExerciseType.cloze,
-      ExerciseType.speak,
-    ];
-    final list = <Exercise>[];
-    // 🎲 ریزبەندی بۆ هەر فێرخوازەکی و هەر جارەکێ یا جودایە (هەمان ناڤەرۆک، جهێن جودا)
     final concepts = [...widget.concepts]..shuffle(_rng);
     if (widget.onlyType == ExerciseType.match && concepts.length >= 2) {
       return [Exercise(concepts.first, ExerciseType.match, group: concepts.take(4).toList())];
@@ -249,42 +273,79 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     }
     if (widget.onlyType != null) return [for (final c in concepts) Exercise(c, widget.onlyType!)];
     if (widget.hard) return _hardQueue(concepts);
-    final offset = _rng.nextInt(cycle.length);
+
+    const recognize = [ExerciseType.pickPicture, ExerciseType.reverse, ExerciseType.listen, ExerciseType.trueFalse];
+    const produce = [ExerciseType.cloze, ExerciseType.translate, ExerciseType.write, ExerciseType.speak];
+    const mixed = [
+      ExerciseType.listen,
+      ExerciseType.translate,
+      ExerciseType.cloze,
+      ExerciseType.pickPicture,
+      ExerciseType.write,
+      ExerciseType.reverse,
+      ExerciseType.cloze,
+      ExerciseType.speak,
+      ExerciseType.trueFalse,
+    ];
+    bool isNew(WordConcept c) => !c.id.startsWith('pr_') && !progress.srs.containsKey(c.id);
+    final fresh = concepts.where(isNew).toList();
+    final o1 = _rng.nextInt(9), o2 = _rng.nextInt(9);
+    final list = <Exercise>[];
     for (var i = 0; i < concepts.length; i++) {
       final c = concepts[i];
-      var type = cycle[(i + offset) % cycle.length];
-      if (type == ExerciseType.listen && (!voice.canSpeak(c, target) || progress.listenPaused)) type = ExerciseType.translate;
-      if (type == ExerciseType.speak && progress.speakPaused) type = ExerciseType.reverse;
-      // 🖼️ پرسیارا وێنەیی تنێ بۆ پەیڤێن بەرچاڤ کو وێنەیێ وان هەیە
-      if (type == ExerciseType.pickPicture && !hasPic(c)) type = ExerciseType.reverse;
-      if (type == ExerciseType.cloze && _clozeFor(c) == null) type = ExerciseType.translate;
-      if (type == ExerciseType.write && !_canWrite(c)) type = ExerciseType.translate;
-      // رستەیێن ٣+ پەیڤی ➔ ئاڤاکرنا رستێ
-      if (type == ExerciseType.translate && _words(c.text(target)).length >= 3) type = ExerciseType.wordBank;
-      list.add(Exercise(c, type));
+      final k = fresh.indexOf(c);
+      if (k >= 0) {
+        list.add(Exercise(c, _fit(c, recognize[(k + o1) % recognize.length])));
+        if (fresh.length <= 5) list.add(Exercise(c, _fit(c, produce[(k + o2) % produce.length])));
+      } else {
+        list.add(Exercise(c, _fit(c, mixed[(i + o1) % mixed.length])));
+      }
     }
     // ئەگەر وێنە هەبن و چ پرسیارا وێنەیی نەبیت، ئێکێ زێدە بکە
     final withPic = concepts.where(hasPic).toList();
     if (withPic.isNotEmpty && !list.any((e) => e.type == ExerciseType.pickPicture)) {
-      list.insert(_rng.nextInt(list.length + 1), Exercise(withPic[_rng.nextInt(withPic.length)], ExerciseType.pickPicture));
+      list.add(Exercise(withPic[_rng.nextInt(withPic.length)], ExerciseType.pickPicture));
     }
     // 📝 رستەیێن جهێ ڤالا یێن زێدە ژ بانکێ — ژ قۆناغا ٢٠ ڤە ب ٢+ جهێن ڤالا ژی
     if (widget.unit != null) {
       final multiOk = _unitNo >= 20;
       final bank = clozeBankFor(widget.unit!.id, target).where((e) => multiOk || !e.multi).toList()..shuffle(_rng);
       if (multiOk) bank.sort((a, b) => (b.multi ? 1 : 0) - (a.multi ? 1 : 0)); // ئێک ب ٢ جهان ل پێشیێ
-      final take = bank.take(3).toList()..shuffle(_rng);
-      for (final e in take) {
+      for (final e in bank.take(list.length >= 9 ? 2 : 3)) {
         final c = concepts.firstWhere((x) => x.id == e.conceptId, orElse: () => concepts[_rng.nextInt(concepts.length)]);
-        list.insert(1 + _rng.nextInt(list.length), Exercise(c, ExerciseType.cloze, cloze: e.info));
+        list.add(Exercise(c, ExerciseType.cloze, cloze: e.info));
       }
     }
-    // 🔗 جووتکرن: نە هەردەم ل دەستپێکێ
     if (concepts.length >= 4) {
-      final pos = _rng.nextInt((list.length / 2).ceil() + 1);
-      list.insert(pos, Exercise(concepts.first, ExerciseType.match, group: (concepts.toList()..shuffle(_rng)).take(4).toList()));
+      list.add(Exercise(concepts.first, ExerciseType.match, group: (concepts.toList()..shuffle(_rng)).take(4).toList()));
     }
-    return list;
+    // 📈 ژ ساناهی بۆ زەحمەت (ب هندەک هەڕەمەکی دا هەر جار یا جودا بیت)
+    final keyed = [for (final e in list) (e, _rank(e.type) + _rng.nextDouble() * 0.9)]..sort((a, b) => a.$2.compareTo(b.$2));
+    final out = [for (final k in keyed) k.$1];
+    _spread(out);
+    // ✨ کارتێن پەیڤێن نوو: دوو ب دوو، بەری ئێکەم پرسیارا وان
+    final order = <WordConcept>[];
+    for (final e in out) {
+      if (e.type != ExerciseType.match && fresh.contains(e.concept) && !order.contains(e.concept)) order.add(e.concept);
+    }
+    for (var k = 0; k < order.length && k < 6; k += 2) {
+      final at = out.indexWhere((e) => e.type != ExerciseType.match && e.type != ExerciseType.intro && e.concept.id == order[k].id);
+      out.insertAll(at, [for (final c in order.skip(k).take(2)) Exercise(c, ExerciseType.intro)]);
+    }
+    return out;
+  }
+
+  /// هەمان پەیڤ دوو جاران ل دویف ئێک نەهێت (ئەگەر بشێت)
+  void _spread(List<Exercise> q) {
+    for (var i = 1; i < q.length; i++) {
+      if (q[i].concept.id != q[i - 1].concept.id && !(i > 1 && q[i].type == q[i - 1].type && q[i].type == q[i - 2].type)) continue;
+      for (var j = i + 1; j < q.length; j++) {
+        if (q[j].concept.id != q[i - 1].concept.id && q[j].type != q[i - 1].type) {
+          q.insert(i, q.removeAt(j));
+          break;
+        }
+      }
+    }
   }
 
   /// 🏅 زێڕ: هەر پەیڤەک دوو جاران ب شێوازێن ب زەحمەت (ئاڤاکرنا رستێ، گوهداری، جهێ ڤالا، ئاخفتن)
@@ -324,6 +385,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     if (concepts.length >= 4) {
       list.insert(list.length ~/ 2, Exercise(concepts.first, ExerciseType.match, group: (concepts.toList()..shuffle(_rng)).take(5).toList()));
     }
+    _spread(list);
     return list;
   }
 
@@ -428,7 +490,16 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     isCorrect = false;
     hasPracticeRecording = false;
     _speechPct = null;
+    _preloadNext();
     final ex = current;
+    if (ex.type == ExerciseType.intro) {
+      options = [];
+      final tok = _qToken;
+      Future.delayed(const Duration(milliseconds: 380), () {
+        if (mounted && tok == _qToken) voice.speak(ex.concept, target);
+      });
+      return;
+    }
     if (ex.type == ExerciseType.match) {
       matchLeft = [...ex.group]..shuffle(_rng);
       matchRight = [...ex.group]..shuffle(_rng);
@@ -441,15 +512,9 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       return;
     }
     if (ex.type == ExerciseType.wordBank) {
-      final correctWords = _words(ex.concept.text(target));
-      final distractors = allConcepts
-          .where((c) => c.id != ex.concept.id)
-          .expand((c) => _words(c.text(target)))
-          .where((w) => !correctWords.contains(w))
-          .toSet()
-          .toList()
+      final correctWords = [for (final w in _words(ex.concept.text(target))) cleanTile(w).isEmpty ? w : cleanTile(w)];
+      bankTiles = [...correctWords, ...bankDistractors(ex.concept, correctWords.toSet(), correctWords.length <= 3 ? 2 : 3, target, _rng)]
         ..shuffle(_rng);
-      bankTiles = [...correctWords, ...distractors.take(3)]..shuffle(_rng);
       bankPicked = [];
       options = [];
       return;
@@ -497,8 +562,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     }
     if (ex.type == ExerciseType.trueFalse) {
       // نیڤا جاران دروستە، نیڤا جاران پەیڤەکا دی
-      final others = widget.concepts.length > 1 ? widget.concepts : allConcepts;
-      final wrong = (others.where((c) => c.id != ex.concept.id).toList()..shuffle(_rng)).firstOrNull;
+      final wrong = smartDistractors(ex.concept, 1, target, native, rng: _rng, prefer: widget.concepts).firstOrNull;
       tfCandidate = (_rng.nextBool() || wrong == null) ? ex.concept : wrong;
       options = ['yes', 'no'];
       return;
@@ -506,17 +570,33 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     // زمانێ بەرسڤان
     final answerLang = ex.type == ExerciseType.translate ? target : native;
     final correct = ex.concept.text(answerLang);
-    final pool = allConcepts.where((c) => c.id != ex.concept.id).map((c) => c.text(answerLang)).toSet().toList()
+    // 🎯 هەلبژارتنێن زیرەک: ژ هەمان جۆر و بابەتی (٣ ل دەستپێکا پەیڤا نوو، پاشان ٤)
+    final n = _newIds.contains(ex.concept.id) && ex.type == ExerciseType.reverse ? 2 : 3;
+    options = <String>{
+      correct,
+      for (final d in smartDistractors(ex.concept, n, target, native, rng: _rng, prefer: widget.concepts)) d.text(answerLang),
+    }.toList()
       ..shuffle(_rng);
-    // ژمارا هەلبژارتنان دگوهۆڕیت: ٢–٤
-    final n = 2 + _rng.nextInt(3);
-    options = [correct, ...pool.take(n - 1)]..shuffle(_rng);
 
     if (ex.type == ExerciseType.listen) {
       final tok = _qToken;
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted && tok == _qToken) voice.speak(ex.concept, target);
       });
+    }
+  }
+
+  /// ⚡ دەنگێ ٢ پرسیارێن بهێت ژ نوکە بار بکە ➔ بێ چاڤەڕێبوون
+  void _preloadNext() {
+    for (final e in queue.skip(index).take(3)) {
+      voice.preload(e.concept.text(target), target);
+      if (e.type == ExerciseType.intro) {
+        for (final x in examplesFor(e.concept, target).take(2)) {
+          voice.preload(x.text, target);
+        }
+      }
+      final z = e.cloze;
+      if (z != null) voice.preload(clozeSpeech(z), target);
     }
   }
 
@@ -604,7 +684,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     });
     if (ok) {
       Sfx.correct();
-    } else {
+    } else if (ex.type != ExerciseType.match) {
       Sfx.wrong();
     }
     // ⚡ کۆمبۆ + XP بۆ ڤێ بەرسڤێ
@@ -616,8 +696,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       Sfx.star();
       showComboToast(context, progress.combo, native);
     }
-    if (ok && index < totalInitial && ex.type != ExerciseType.speak) firstCorrect++;
-    if (ex.type == ExerciseType.speak && index < totalInitial) firstCorrect++;
+    if (ok && index < _firstRound && ex.type != ExerciseType.speak) firstCorrect++;
+    if (ex.type == ExerciseType.speak && index < _firstRound) firstCorrect++;
     // پشتی پشکنینێ دەنگێ دروست لێدە
     // (تنێ ئەگەر بکارهێنەر هێشتا ل سەر هەمان پرسیارێ بیت)
     final tok = _qToken;
@@ -700,7 +780,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     final perfect = percent >= 100;
     await progress.completeLesson(unitId: widget.countUnit ? widget.unit?.id : null, earnedXp: xp, perfect: perfect, percent: percent);
     widget.onDone?.call(percent);
-    Sfx.done();
+    perfect ? Sfx.perfect() : Sfx.done();
     if (!mounted) return;
     final unit = widget.unit, concepts = widget.concepts;
     await Navigator.pushReplacement(
@@ -713,6 +793,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           percent: percent,
           correct: firstCorrect.clamp(0, totalInitial),
           total: totalInitial,
+          time: _watch.elapsed,
           onRetry: (ctx) => Navigator.pushReplacement(
               ctx,
               MaterialPageRoute(
@@ -732,212 +813,339 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
 
   // ───────────────────────── UI ─────────────────────────
 
+  Color get _stateColor => isCorrect ? ((_verdict?.soft ?? false) ? AppColors.orange : AppColors.green) : AppColors.red;
+
   @override
   Widget build(BuildContext context) {
     final ex = current;
+    final intro = ex.type == ExerciseType.intro;
     final canContinue = switch (ex.type) {
+      ExerciseType.intro => true,
       ExerciseType.speak => hasPracticeRecording,
       ExerciseType.match => checked,
       ExerciseType.wordBank => bankPicked.isNotEmpty,
       ExerciseType.write => (selected ?? '').trim().isNotEmpty,
       _ => selected != null,
     };
+    final short = MediaQuery.sizeOf(context).height < 740;
 
     return Directionality(
       textDirection: native.direction,
       child: Scaffold(
         appBar: AppBar(
-          leading: IconButton(icon: Icon(Icons.close, color: AppColors.fg70), onPressed: () => Navigator.pop(context)),
+          leading: IconButton(icon: Icon(Icons.close_rounded, color: AppColors.fg70, size: 28), onPressed: () => Navigator.pop(context)),
+          titleSpacing: 0,
           title: ListenableBuilder(
             listenable: progress,
             builder: (_, __) => Row(children: [
-              Expanded(child: ComboBar(value: (index + (checked ? 1 : 0)) / queue.length, combo: progress.combo)),
+              Expanded(child: ComboBar(value: (index + (checked ? 1 : 0)) / queue.length, combo: progress.combo, height: 15)),
               ComboBadge(combo: progress.combo),
             ]),
           ),
           actions: [
-            const Icon(Icons.favorite, color: AppColors.red),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 12),
-              child: ListenableBuilder(
-                listenable: progress,
-                builder: (_, __) => Text('${progress.hearts}',
-                    style: const TextStyle(color: AppColors.red, fontWeight: FontWeight.bold, fontSize: 16)),
-              ),
-            ),
+            const SizedBox(width: 12),
+            ListenableBuilder(listenable: progress, builder: (_, __) => _HeartCount(progress.hearts)),
+            const SizedBox(width: 14),
           ],
         ),
         body: SafeArea(
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(24, 8, 24, 24),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                MascotSays(
-                  mood: !checked
-                      ? switch (ex.type) {
-                          ExerciseType.listen => MascotMood.listen,
-                          ExerciseType.speak => MascotMood.speak,
-                          _ => MascotMood.ask,
-                        }
-                      : (isCorrect ? MascotMood.happy : MascotMood.sad),
-                  text: !checked ? _instruction(ex.type) : (isCorrect ? _praiseText : _comfortText),
-                  height: 140,
-                  textDirection: native.direction,
-                ),
-                const SizedBox(height: 12),
-                Expanded(
-                  child: SingleChildScrollView(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
+          bottom: false,
+          child: Column(children: [
+            Expanded(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
+                // 🎬 هەر پرسیارەکا نوو ب نەرمی دهێتە ژوور
+                child: KeyedSubtree(
+                  key: ValueKey('q$index'),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (intro)
+                        _introArea(ex)
+                      else ...[
+                        MascotSays(
+                          mood: !checked
+                              ? switch (ex.type) {
+                                  ExerciseType.listen => MascotMood.listen,
+                                  ExerciseType.speak => MascotMood.speak,
+                                  _ => MascotMood.ask,
+                                }
+                              : (isCorrect ? MascotMood.happy : MascotMood.sad),
+                          text: !checked ? _instruction(ex.type) : (isCorrect ? _praiseText : _comfortText),
+                          height: short ? 96 : 122,
+                          textDirection: native.direction,
+                        ),
+                        const SizedBox(height: 8),
                         if (ex.type == ExerciseType.match)
-                          _matchArea(ex)
+                          Appear(child: _matchArea(ex))
                         else ...[
-                          _promptCard(ex),
-                          const SizedBox(height: 24),
+                          Appear(child: _promptCard(ex)),
+                          const SizedBox(height: 16),
                           if (ex.type == ExerciseType.speak) ...[
                             _speakArea(ex),
                             _skipButton(ExerciseType.speak),
-                          ]
-                          else if (ex.type == ExerciseType.pickPicture)
+                          ] else if (ex.type == ExerciseType.pickPicture)
                             _pictureGrid()
                           else if (ex.type == ExerciseType.trueFalse)
-                            _trueFalseButtons()
+                            Appear(index: 1, child: _trueFalseButtons())
                           else if (ex.type == ExerciseType.wordBank)
-                            _wordBankArea(ex)
+                            Appear(index: 1, child: _wordBankArea(ex))
                           else if (ex.type == ExerciseType.write)
-                            _writeArea(ex)
+                            Appear(index: 1, child: _writeArea(ex))
                           else
                             ..._optionTiles(),
                           if (ex.type == ExerciseType.listen) _skipButton(ExerciseType.listen),
                         ],
                       ],
-                    ),
+                    ],
                   ),
                 ),
-                if (checked) _feedback(ex),
-                BigButton(
-                  label: !checked
-                      ? tr(native, 'پشکنین', 'Prüfen', 'CHECK')
-                      : tr(native, 'بەردەوام بە', 'Weiter', 'CONTINUE'),
-                  color: !checked ? AppColors.accent : (isCorrect ? ((_verdict?.soft ?? false) ? AppColors.orange : AppColors.green) : AppColors.red),
-                  onPressed: !canContinue ? null : (checked ? _continue : _check),
-                ),
-              ],
+              ),
             ),
-          ),
+            if (checked)
+              FeedbackSheet(key: ValueKey('fb$index'), color: _stateColor, ok: isCorrect, soft: _verdict?.soft ?? false, title: _feedbackTitle(ex), body: _feedbackBody(ex), buttonLabel: tr(native, 'بەردەوام بە', 'Weiter', 'CONTINUE'), onContinue: _continue)
+            else
+              Container(
+                decoration: BoxDecoration(color: AppColors.bg, border: Border(top: BorderSide(color: AppColors.fg10, width: 1.5))),
+                padding: EdgeInsets.fromLTRB(20, 12, 20, 14 + MediaQuery.paddingOf(context).bottom * 0.6),
+                width: double.infinity,
+                child: BigButton(
+                  label: intro ? tr(native, 'تێگەهشتم 👍', 'Verstanden 👍', 'GOT IT 👍') : tr(native, 'پشکنین', 'Prüfen', 'CHECK'),
+                  color: intro ? AppColors.accent : AppColors.green,
+                  onPressed: !canContinue ? null : (intro ? _continue : _check),
+                ),
+              ),
+          ]),
         ),
       ),
     );
   }
 
+  // ───────── ✨ پەیڤا نوو ─────────
+  Widget _introArea(Exercise ex) {
+    final c = ex.concept;
+    final t = c.text(target);
+    final art = target == AppLanguage.german ? articleTint(t) : null;
+    final col = art ?? AppColors.accent;
+    final exs = examplesFor(c, target).take(2).toList();
+    final keys = KaraokeText.keysOf(t);
+    final long = t.length > 18;
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      Appear(
+        child: Row(children: [
+          const EmojiPic('✨', size: 26),
+          const SizedBox(width: 8),
+          Text(
+              kindOf(c, target) == WordKind.sentence
+                  ? tr(native, 'رستەیەکا نوو', 'Neuer Satz', 'New sentence')
+                  : tr(native, 'پەیڤەکا نوو', 'Neues Wort', 'New word'),
+              style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900, color: col)),
+        ]),
+      ),
+      const SizedBox(height: 12),
+      Appear(
+        index: 1,
+        child: Container(
+          padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(26),
+            gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [
+              Color.alphaBlend(col.withValues(alpha: AppColors.dark ? 0.26 : 0.16), AppColors.card),
+              AppColors.card,
+            ]),
+            border: Border.all(color: col.withValues(alpha: 0.45), width: 2),
+            boxShadow: [BoxShadow(color: Color.alphaBlend(col.withValues(alpha: 0.35), AppColors.optionLip), offset: const Offset(0, 5))],
+          ),
+          child: Column(children: [
+            if (c.emoji.isNotEmpty || hasPic(c)) _Floating(child: ConceptPic(c, size: long ? 104 : 136)),
+            const SizedBox(height: 12),
+            Directionality(
+              textDirection: TextDirection.ltr,
+              child: Wrap(alignment: WrapAlignment.center, crossAxisAlignment: WrapCrossAlignment.center, spacing: 10, runSpacing: 8, children: [
+                if (art != null)
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+                    decoration: BoxDecoration(color: art, borderRadius: BorderRadius.circular(12)),
+                    child: Text(t.split(' ').first, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: Colors.white)),
+                  ),
+                KaraokeText(art != null ? t.substring(4) : t,
+                    lang: target,
+                    color: col,
+                    align: TextAlign.center,
+                    tappable: kindOf(c, target) != WordKind.noun,
+                    style: TextStyle(fontSize: long ? 25 : 34, fontWeight: FontWeight.w900, color: AppColors.fg, height: 1.3)),
+              ]),
+            ),
+            const SizedBox(height: 6),
+            Text(c.text(native),
+                textDirection: native.direction,
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: long ? 20 : 25, fontWeight: FontWeight.bold, color: AppColors.goldText, height: 1.5)),
+            if (c.hint(target).trim().isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: Text(c.hint(target), textAlign: TextAlign.center, style: TextStyle(fontSize: 14.5, color: AppColors.fg60, height: 1.5)),
+              ),
+            const SizedBox(height: 14),
+            Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              SoundButton(size: 60, color: col, onTap: () => voice.speak(c, target)),
+              const SizedBox(width: 14),
+              _turtle(() => voice.speak(c, target, rate: 0.7), 46),
+            ]),
+          ]),
+        ),
+      ),
+      if (exs.isNotEmpty) ...[
+        const SizedBox(height: 18),
+        Appear(
+          index: 3,
+          child: Text(tr(native, 'د رستێ دا', 'Im Satz', 'In a sentence'),
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.fg70)),
+        ),
+        const SizedBox(height: 8),
+        for (var k = 0; k < exs.length; k++)
+          Appear(index: 4 + k * 2, child: ExampleCard(text: exs[k].text, meaning: exs[k].ku, lang: target, highlight: keys, color: col)),
+      ],
+    ]);
+  }
+
+  Widget _turtle(VoidCallback onTap, double size) => SizedBox(
+        width: size,
+        height: size + 4,
+        child: Pressable(
+          onTap: onTap,
+          sound: false,
+          face: AppColors.card,
+          lip: AppColors.optionLip,
+          border: AppColors.fg12,
+          radius: size * 0.36,
+          padding: EdgeInsets.zero,
+          alignment: Alignment.center,
+          child: EmojiPic('🐢', size: size * 0.62),
+        ),
+      );
+
   String _instruction(ExerciseType t) => switch (t) {
-        ExerciseType.translate => tr(native, 'ئەڤێ وەرگێڕە بۆ ${target.title}:', 'Übersetze:', 'Translate this:'),
+        ExerciseType.intro => '',
+        ExerciseType.translate => tr(native, 'ب ${target == AppLanguage.german ? 'ئەلمانی' : 'ئینگلیزی'} چەوا دهێتە گۆتن؟', 'Übersetze:', 'Translate this:'),
         ExerciseType.reverse => tr(native, 'رامانا ڤێ چییە؟', 'Was bedeutet das?', 'What does this mean?'),
-        ExerciseType.listen => tr(native, 'گوهداری بکە و رامانێ هەلبژێرە 🎧', 'Hör zu und wähle die Bedeutung 🎧', 'Listen and pick the meaning 🎧'),
-        ExerciseType.speak => tr(native, 'ب دەنگێ خۆ بێژە 🎤', 'Sprich es laut aus 🎤', 'Say it out loud 🎤'),
-        ExerciseType.match => tr(native, 'جووتان پێکڤە گرێبدە 🔗', 'Finde die Paare 🔗', 'Match the pairs 🔗'),
-        ExerciseType.wordBank => tr(native, 'رستێ ئاڤا بکە 🧩', 'Bilde den Satz 🧩', 'Build the sentence 🧩'),
-        ExerciseType.pickPicture => tr(native, 'وێنەیێ دروست هەلبژێرە 🖼️', 'Wähle das richtige Bild 🖼️', 'Pick the right picture 🖼️'),
+        ExerciseType.listen => tr(native, 'گوهداری بکە و رامانێ هەلبژێرە', 'Hör zu und wähle die Bedeutung', 'Listen and pick the meaning'),
+        ExerciseType.speak => tr(native, 'ب دەنگێ خۆ بێژە', 'Sprich es laut aus', 'Say it out loud'),
+        ExerciseType.match => tr(native, 'جووتان پێکڤە گرێبدە', 'Finde die Paare', 'Match the pairs'),
+        ExerciseType.wordBank => tr(native, 'رستێ ئاڤا بکە', 'Bilde den Satz', 'Build the sentence'),
+        ExerciseType.pickPicture => tr(native, 'وێنەیێ دروست هەلبژێرە', 'Wähle das richtige Bild', 'Pick the right picture'),
         ExerciseType.trueFalse => tr(native, 'ئەڤە دروستە یان خەلەتە؟', 'Richtig oder falsch?', 'True or false?'),
-        ExerciseType.cloze => tr(native, 'جهێ ڤالا پڕ بکە دا رستە تەمام ببیت 📝', 'Ergänze die Lücke 📝', 'Fill in the blank 📝'),
-        ExerciseType.write => tr(native, 'ب ${target.title} بنڤیسە ✍️', 'Schreib es auf ${target.title} ✍️', 'Type it in ${target.title} ✍️'),
+        ExerciseType.cloze => tr(native, 'جهێ ڤالا پڕ بکە', 'Ergänze die Lücke', 'Fill in the blank'),
+        ExerciseType.write => tr(native, 'ب ${target == AppLanguage.german ? 'ئەلمانی' : 'ئینگلیزی'} بنڤیسە', 'Schreib es auf ${target.title}', 'Type it in ${target.title}'),
       };
+
+  BoxDecoration get _cardBox => BoxDecoration(
+        color: AppColors.card,
+        borderRadius: BorderRadius.circular(22),
+        border: Border.all(color: AppColors.fg12, width: 2),
+      );
 
   Widget _promptCard(Exercise ex) {
     final c = ex.concept;
     if (ex.type == ExerciseType.cloze && cz != null) return _clozeCard(c, cz!);
     if (ex.type == ExerciseType.pickPicture || ex.type == ExerciseType.trueFalse) {
       final shown = ex.type == ExerciseType.trueFalse ? (tfCandidate ?? c) : c;
+      final tf = ex.type == ExerciseType.trueFalse;
       return Container(
-        padding: const EdgeInsets.all(22),
-        decoration: BoxDecoration(
-          color: AppColors.card,
-          borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: AppColors.fg12, width: 2),
-        ),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
+        decoration: _cardBox,
         child: Column(children: [
-          if (ex.type == ExerciseType.trueFalse) ...[
-            Text(c.text(native), textDirection: native.direction, textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 20, color: AppColors.fg70)),
-            const SizedBox(height: 6),
-            Text('=', style: TextStyle(fontSize: 26, color: AppColors.goldText, fontWeight: FontWeight.bold)),
-            const SizedBox(height: 6),
-          ],
-          Text(shown.text(target), textDirection: target.direction, textAlign: TextAlign.center,
-              style: const TextStyle(fontSize: 27, fontWeight: FontWeight.bold)),
-          if (checked && ex.type == ExerciseType.pickPicture) ...[
-            const SizedBox(height: 6),
-            Text(c.text(native), textDirection: native.direction, style: TextStyle(color: AppColors.fg60)),
-          ],
-          const SizedBox(height: 10),
-          InkWell(
-            customBorder: const CircleBorder(),
-            onTap: () => voice.speak(shown, target),
-            child: Container(
-              width: 46,
-              height: 46,
-              decoration: BoxDecoration(color: AppColors.accent, shape: BoxShape.circle),
-              child: const Icon(Icons.volume_up_rounded, color: Colors.white, size: 26),
+          if (tf) ...[
+            if (c.emoji.isNotEmpty || hasPic(c)) ...[ConceptPic(c, size: 84), const SizedBox(height: 6)],
+            Text(c.text(native),
+                textDirection: native.direction, textAlign: TextAlign.center, style: TextStyle(fontSize: 21, fontWeight: FontWeight.w700, color: AppColors.fg70)),
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 6),
+              child: Icon(Icons.swap_vert_rounded, size: 28, color: AppColors.goldText),
             ),
+          ],
+          Directionality(
+            textDirection: TextDirection.ltr,
+            child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              SoundButton(onTap: () => voice.speak(shown, target), size: 44),
+              const SizedBox(width: 14),
+              Flexible(
+                child: KaraokeText(shown.text(target),
+                    lang: target, align: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: AppColors.fg, height: 1.35)),
+              ),
+            ]),
           ),
+          if (checked && !tf) ...[
+            const SizedBox(height: 6),
+            Text(c.text(native), textDirection: native.direction, style: TextStyle(color: AppColors.fg60, fontSize: 17)),
+          ],
         ]),
       );
     }
     final showNative = ex.type == ExerciseType.translate || ex.type == ExerciseType.wordBank || ex.type == ExerciseType.write;
     final isListen = ex.type == ExerciseType.listen;
-    final mainLang = showNative ? native : target;
+    final pic = c.emoji.isNotEmpty || hasPic(c);
+
+    if (isListen) {
+      return Container(
+        padding: const EdgeInsets.symmetric(vertical: 18, horizontal: 16),
+        decoration: _cardBox,
+        child: Column(children: [
+          Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+            _PulseSound(onTap: () => voice.speak(c, target), size: 84),
+            const SizedBox(width: 18),
+            _turtle(() => voice.speak(c, target, rate: 0.7), 54),
+          ]),
+          if (checked) ...[
+            const SizedBox(height: 12),
+            Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              if (pic) ...[ConceptPic(c, size: 44), const SizedBox(width: 10)],
+              Flexible(
+                child: Text(c.text(target),
+                    textDirection: target.direction, textAlign: TextAlign.center, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
+              ),
+            ]),
+          ],
+        ]),
+      );
+    }
 
     return Container(
-      padding: const EdgeInsets.all(22),
-      decoration: BoxDecoration(
-        color: AppColors.card,
-        borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: AppColors.fg12, width: 2),
-      ),
+      padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+      decoration: _cardBox,
       child: Column(
         children: [
-          if (isListen) ...[
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                _soundButton(c, Icons.volume_up_rounded, 1.0, 72),
-                const SizedBox(width: 16),
-                _soundButton(c, Icons.slow_motion_video_rounded, 0.7, 52), // هێدی
-              ],
+          if (pic) ...[ConceptPic(c, size: ex.type == ExerciseType.write || ex.type == ExerciseType.wordBank ? 84 : 100), const SizedBox(height: 8)],
+          if (showNative)
+            Text(
+              c.text(native),
+              textDirection: native.direction,
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold, color: AppColors.fg, height: 1.4),
+            )
+          else ...[
+            // 👆 پەیڤێن زمانێ فێربوونێ دهێنە تبلکرن ➔ رامان + ئارتیکل
+            Directionality(
+              textDirection: TextDirection.ltr,
+              child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                if (voice.canSpeak(c, target)) ...[SoundButton(onTap: () => voice.speak(c, target), size: 44), const SizedBox(width: 14)],
+                Flexible(
+                  child: TapWords(c.text(target),
+                      lang: target, chips: _chipWords, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: AppColors.fg, height: 1.35)),
+                ),
+              ]),
             ),
-            if (checked) ...[
-              const SizedBox(height: 12),
-              Text('${c.pic}  ${c.text(target)}', style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
-            ],
-          ] else ...[
-            if (c.emoji.isNotEmpty || hasPic(c)) ...[
-              ConceptPic(c, size: hasPic(c) ? 96 : 72),
-              const SizedBox(height: 8),
-            ],
-            if (mainLang == target)
-              // 👆 پەیڤێن زمانێ فێربوونێ دهێنە تبلکرن ➔ رامان + ئارتیکل
-              TapWords(c.text(mainLang), lang: target, chips: _chipWords, style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold, color: AppColors.fg))
-            else
-              Text(
-                c.text(mainLang),
-                textDirection: mainLang.direction,
-                textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold, color: AppColors.fg),
-              ),
-            const SizedBox(height: 10),
             if (ex.type == ExerciseType.speak) ...[
-              Text(c.text(native), textDirection: native.direction, style: TextStyle(color: AppColors.fg60)),
               const SizedBox(height: 6),
-            ],
-            if ((ex.type != ExerciseType.wordBank && ex.type != ExerciseType.write) || checked)
-              Text('💡 ${c.hint(target)}', textAlign: TextAlign.center, style: TextStyle(fontSize: 14, color: AppColors.accent)),
-            if (!showNative && voice.canSpeak(c, target)) ...[
-              const SizedBox(height: 10),
-              _soundButton(c, Icons.volume_up_rounded, 1.0, 44),
+              Text(c.text(native), textDirection: native.direction, style: TextStyle(color: AppColors.fg60, fontSize: 17)),
             ],
           ],
+          // 💡 خواندن: ل پرسیارێن نڤیسین/ئاڤاکرنێ/وەرگێڕانێ تنێ پشتی بەرسڤێ (دا بەرسڤێ ئاشکرا نەکەت)
+          if ((!showNative || checked) && c.hint(target).trim().isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Text(c.hint(target), textAlign: TextAlign.center, style: TextStyle(fontSize: 14.5, color: AppColors.accent, height: 1.45)),
+            ),
         ],
       ),
     );
@@ -968,7 +1176,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
             decoration: BoxDecoration(
               color: word == null ? Colors.transparent : color.withValues(alpha: 0.18),
               border: Border.all(color: word == null ? AppColors.fg38 : color, width: 2.5),
-              borderRadius: BorderRadius.circular(6),
+              borderRadius: BorderRadius.circular(10),
             ),
             child: Text(word ?? ' ', textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold, color: word == null ? null : color)),
@@ -977,14 +1185,10 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       }
     }
     return Container(
-      padding: const EdgeInsets.all(22),
-      decoration: BoxDecoration(
-        color: AppColors.card,
-        borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: AppColors.fg12, width: 2),
-      ),
+      padding: const EdgeInsets.all(16),
+      decoration: _cardBox,
       child: Column(children: [
-        if (current.cloze == null && (c.emoji.isNotEmpty || hasPic(c))) ConceptPic(c, size: hasPic(c) ? 80 : 60),
+        if (current.cloze == null && (c.emoji.isNotEmpty || hasPic(c))) ConceptPic(c, size: 80),
         const SizedBox(height: 8),
         Text.rich(TextSpan(children: spans),
             textDirection: target.direction,
@@ -1040,33 +1244,25 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     );
   }
 
-  Widget _soundButton(WordConcept c, IconData icon, double rate, double size) {
-    return InkWell(
-      customBorder: const CircleBorder(),
-      onTap: () => voice.speak(c, target, rate: rate),
-      child: Container(
-        width: size,
-        height: size,
-        decoration: BoxDecoration(color: AppColors.accent, shape: BoxShape.circle),
-        child: Icon(icon, color: Colors.white, size: size * 0.55),
-      ),
-    );
-  }
-
   List<Widget> _optionTiles() {
     final answerLang = current.type == ExerciseType.translate || current.type == ExerciseType.cloze ? target : native;
-    return options.map((o) {
-      Color? state;
-      if (checked && o == _correctAnswer) state = AppColors.green;
-      if (checked && o == selected && o != _correctAnswer) state = isCorrect ? AppColors.orange : AppColors.red;
-      return OptionTile(
-        text: o,
-        selected: selected == o,
-        stateColor: state,
-        textDirection: answerLang.direction,
-        onTap: checked ? null : () => setState(() => selected = o),
-      );
-    }).toList();
+    return [
+      for (var k = 0; k < options.length; k++)
+        Appear(
+          index: k + 1,
+          child: OptionTile(
+            text: options[k],
+            selected: selected == options[k],
+            stateColor: !checked
+                ? null
+                : (options[k] == _correctAnswer
+                    ? AppColors.green
+                    : (options[k] == selected ? (isCorrect ? AppColors.orange : AppColors.red) : null)),
+            textDirection: answerLang.direction,
+            onTap: checked ? null : () => setState(() => selected = options[k]),
+          ),
+        ),
+    ];
   }
 
   /// 🖼️ تۆڕا وێنەیان (٢ / ٣ / ٤ / ٦)
@@ -1077,27 +1273,27 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       crossAxisCount: cols,
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
-      mainAxisSpacing: 12,
+      mainAxisSpacing: 10,
       crossAxisSpacing: 12,
-      childAspectRatio: n == 2 ? 1.0 : 1.0,
+      childAspectRatio: cols == 3 ? 0.95 : 1.12,
       children: [
-        for (final o in options)
-          GestureDetector(
-            onTap: checked ? null : () => setState(() => selected = o),
-            child: AnimatedContainer(
-              duration: const Duration(milliseconds: 160),
-              decoration: BoxDecoration(
-                color: _pickColor(o).withValues(alpha: selected == o || (checked && o == _correctAnswer) ? 0.2 : 0.06),
-                borderRadius: BorderRadius.circular(18),
-                border: Border.all(color: _pickColor(o), width: 3),
-              ),
-              child: Padding(
-                padding: const EdgeInsets.all(10),
-                child: Center(
-                  child: _picConcepts[o] == null
-                      ? const SizedBox()
-                      : ConceptPic(_picConcepts[o]!, size: cols == 3 ? 84 : 120),
-                ),
+        for (var k = 0; k < n; k++)
+          Appear(
+            index: k + 1,
+            child: StateFx(
+              state: !checked ? 0 : (options[k] == _correctAnswer ? 1 : (options[k] == selected ? 2 : 0)),
+              child: Pressable(
+                onTap: checked ? null : () => setState(() => selected = options[k]),
+                face: Color.alphaBlend(
+                    _pickColor(options[k]).withValues(alpha: selected == options[k] || (checked && options[k] == _correctAnswer) ? 0.2 : 0),
+                    AppColors.card),
+                lip: selected == options[k] || (checked && options[k] == _correctAnswer) ? lipOf(_pickColor(options[k]), 0.12) : AppColors.optionLip,
+                border: _pickColor(options[k]),
+                borderWidth: 2.5,
+                radius: 20,
+                padding: const EdgeInsets.all(8),
+                alignment: Alignment.center,
+                child: _picConcepts[options[k]] == null ? const SizedBox() : ConceptPic(_picConcepts[options[k]]!, size: cols == 3 ? 84 : 122),
               ),
             ),
           ),
@@ -1108,34 +1304,40 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   Color _pickColor(String o) {
     if (checked && o == _correctAnswer) return AppColors.green;
     if (checked && o == selected) return AppColors.red;
-    return selected == o ? AppColors.accent : AppColors.fg24;
+    return selected == o ? AppColors.accent : AppColors.fg12;
   }
 
   /// ✅ / ❌
   Widget _trueFalseButtons() {
-    Widget btn(String v, String emoji, String label) => Expanded(
-          child: GestureDetector(
-            onTap: checked ? null : () => setState(() => selected = v),
-            child: AnimatedContainer(
-              duration: const Duration(milliseconds: 160),
-              padding: const EdgeInsets.symmetric(vertical: 22),
-              decoration: BoxDecoration(
-                color: _pickColor(v).withValues(alpha: 0.12),
-                borderRadius: BorderRadius.circular(18),
-                border: Border.all(color: _pickColor(v), width: 3),
-              ),
+    Widget btn(String v, IconData icon, Color col, String label) => Expanded(
+          child: StateFx(
+            state: !checked ? 0 : (v == _correctAnswer ? 1 : (v == selected ? 2 : 0)),
+            child: Pressable(
+              onTap: checked ? null : () => setState(() => selected = v),
+              face: Color.alphaBlend(_pickColor(v).withValues(alpha: selected == v || (checked && v == _correctAnswer) ? 0.2 : 0), AppColors.card),
+              lip: selected == v || (checked && v == _correctAnswer) ? lipOf(_pickColor(v), 0.12) : AppColors.optionLip,
+              border: _pickColor(v),
+              borderWidth: 2.5,
+              radius: 20,
+              depth: 5,
+              padding: const EdgeInsets.symmetric(vertical: 18),
               child: Column(children: [
-                Text(emoji, style: const TextStyle(fontSize: 36)),
-                const SizedBox(height: 6),
-                Text(label, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+                Container(
+                  width: 56,
+                  height: 56,
+                  decoration: BoxDecoration(color: col, borderRadius: BorderRadius.circular(18)),
+                  child: Icon(icon, color: Colors.white, size: 38),
+                ),
+                const SizedBox(height: 8),
+                Text(label, style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: AppColors.fg)),
               ]),
             ),
           ),
         );
     return Row(children: [
-      btn('yes', '✅', tr(native, 'دروستە', 'Richtig', 'True')),
+      btn('yes', Icons.check_rounded, AppColors.green, tr(native, 'دروستە', 'Richtig', 'True')),
       const SizedBox(width: 14),
-      btn('no', '❌', tr(native, 'خەلەتە', 'Falsch', 'False')),
+      btn('no', Icons.close_rounded, AppColors.red, tr(native, 'خەلەتە', 'Falsch', 'False')),
     ]);
   }
 
@@ -1193,41 +1395,50 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
 
   // ───────── 🔗 جووتکرن ─────────
   Widget _matchArea(Exercise ex) {
-    Widget tile(WordConcept c, AppLanguage lang, bool left) {
+    Widget tile(WordConcept c, AppLanguage lang, bool left, int k) {
       final id = c.id;
       final isMatched = matched.contains(id);
       final isSel = left ? matchSelLeft == id : matchSelRight == id;
       final isWrong = matchWrong.contains('${left ? 'L' : 'R'}$id');
       final isGreen = matchGreen.contains(id);
-      return OptionTile(
-        text: c.text(lang),
-        selected: isSel,
-        textDirection: lang.direction,
-        stateColor: isGreen ? AppColors.green : (isMatched ? AppColors.fg12 : (isWrong ? AppColors.red : null)),
-        onTap: isMatched || checked || matchWrong.isNotEmpty
-            ? null
-            : () {
-                if (!left) voice.speak(c, target);
-                setState(() {
-                  if (left) {
-                    matchSelLeft = id;
-                  } else {
-                    matchSelRight = id;
-                  }
-                });
-                _tryMatch();
-              },
+      return Appear(
+        index: k,
+        child: OptionTile(
+          text: c.text(lang),
+          minHeight: 64,
+          selected: isSel,
+          dim: isMatched && !isGreen,
+          textDirection: lang.direction,
+          stateColor: isGreen ? AppColors.green : (isWrong ? AppColors.red : null),
+          onTap: isMatched || checked || matchWrong.isNotEmpty
+              ? null
+              : () {
+                  if (!left) voice.speak(c, target);
+                  setState(() {
+                    if (left) {
+                      matchSelLeft = id;
+                    } else {
+                      matchSelRight = id;
+                    }
+                  });
+                  _tryMatch();
+                },
+        ),
       );
     }
 
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Expanded(child: Column(children: [for (final c in matchLeft) tile(c, native, true)])),
-        const SizedBox(width: 12),
-        Expanded(child: Column(children: [for (final c in matchRight) tile(c, target, false)])),
-      ],
-    );
+    // هەر رێزەک ب هەمان بلنداهی (نڤیسینا درێژ ل لایەکی لایێ دی ژی مەزن دکەت)
+    return Column(children: [
+      const SizedBox(height: 6),
+      for (var k = 0; k < matchLeft.length; k++)
+        IntrinsicHeight(
+          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Expanded(child: tile(matchLeft[k], native, true, k)),
+            const SizedBox(width: 14),
+            Expanded(child: tile(matchRight[k], target, false, k)),
+          ]),
+        ),
+    ]);
   }
 
   /// ✅ جووتێ دروست: جارەکێ کەسک دبیت · ❌ خەلەت: هەردوو سۆر دبن (١ و ٢ چ نابیت)،
@@ -1236,7 +1447,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     final l = matchSelLeft, r = matchSelRight;
     if (l == null || r == null) return;
     if (l == r) {
-      Sfx.correct();
+      Sfx.pair(matched.length);
       setState(() {
         matched.add(l);
         matchGreen.add(l);
@@ -1353,19 +1564,21 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   Widget _wordBankArea(Exercise ex) {
     Widget chip(int i, {required bool inAnswer}) => Padding(
           padding: const EdgeInsets.all(4),
-          child: ActionChip(
-            label: Text(bankTiles[i], style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600)),
-            backgroundColor: AppColors.card,
-            side: BorderSide(color: AppColors.fg24, width: 2),
-            onPressed: checked
+          child: WordChip(
+            bankTiles[i],
+            state: !checked || !inAnswer ? null : _stateColor,
+            onTap: checked
                 ? null
-                : () => setState(() {
+                : () {
+                    Sfx.pick();
+                    setState(() {
                       if (inAnswer) {
                         bankPicked.remove(i);
                       } else {
                         bankPicked.add(i);
                       }
-                    }),
+                    });
+                  },
           ),
         );
 
@@ -1375,30 +1588,36 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           // خەتێ بەرسڤێ
-          Container(
-            constraints: const BoxConstraints(minHeight: 64),
-            padding: const EdgeInsets.all(6),
+          AnimatedContainer(
+            duration: const Duration(milliseconds: 180),
+            constraints: const BoxConstraints(minHeight: 74),
+            padding: const EdgeInsets.all(8),
             decoration: BoxDecoration(
-              border: Border(bottom: BorderSide(color: AppColors.fg24, width: 2)),
+              color: AppColors.cardAlt,
+              borderRadius: BorderRadius.circular(18),
+              border: Border.all(color: checked ? _stateColor : (bankPicked.isEmpty ? AppColors.fg12 : AppColors.accent.withValues(alpha: 0.5)), width: 2),
             ),
             // ↔️ پەیڤان بکێشە دا جهێ وان د ریزێ دا بگوهۆڕی (پێدڤی نینە هەمیان راکەی)
-            child: Wrap(children: [
-              for (var k = 0; k < bankPicked.length; k++) _dragChip(k, chip(bankPicked[k], inAnswer: true)),
-              if (bankPicked.isNotEmpty && !checked)
-                DragTarget<int>(
-                  onWillAcceptWithDetails: (d) => d.data != bankPicked.length - 1,
-                  onAcceptWithDetails: (d) => setState(() => bankPicked.add(bankPicked.removeAt(d.data))),
-                  builder: (_, cand, __) => Container(
-                    width: cand.isEmpty ? 30 : 56,
-                    height: 44,
-                    margin: const EdgeInsets.all(4),
-                    decoration: cand.isEmpty
-                        ? null
-                        : BoxDecoration(
-                            border: Border.all(color: AppColors.accent, width: 2), borderRadius: BorderRadius.circular(10)),
-                  ),
-                ),
-            ]),
+            child: bankPicked.isEmpty
+                ? Center(
+                    child: Text(tr(native, 'ل پەیڤان بدە دا رستێ چێکەی', 'Tippe die Wörter an', 'Tap the words'),
+                        textDirection: native.direction, style: TextStyle(color: AppColors.fg38, fontSize: 15)))
+                : Wrap(children: [
+                    for (var k = 0; k < bankPicked.length; k++) _dragChip(k, chip(bankPicked[k], inAnswer: true)),
+                    if (!checked)
+                      DragTarget<int>(
+                        onWillAcceptWithDetails: (d) => d.data != bankPicked.length - 1,
+                        onAcceptWithDetails: (d) => setState(() => bankPicked.add(bankPicked.removeAt(d.data))),
+                        builder: (_, cand, __) => Container(
+                          width: cand.isEmpty ? 26 : 56,
+                          height: 44,
+                          margin: const EdgeInsets.all(4),
+                          decoration: cand.isEmpty
+                              ? null
+                              : BoxDecoration(border: Border.all(color: AppColors.accent, width: 2), borderRadius: BorderRadius.circular(12)),
+                        ),
+                      ),
+                  ]),
           ),
           if (bankPicked.length >= 2 && !checked)
             Padding(
@@ -1406,7 +1625,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
               child: Text(tr(native, '↔️ دشێی پەیڤەکێ بکێشی دا جهێ وێ بگوهۆڕی', '↔️ Ziehe ein Wort, um es zu verschieben', '↔️ Drag a word to move it'),
                   textAlign: TextAlign.center, textDirection: native.direction, style: TextStyle(color: AppColors.fg54, fontSize: 12)),
             ),
-          const SizedBox(height: 24),
+          const SizedBox(height: 18),
           // پارچە
           Wrap(
             alignment: WrapAlignment.center,
@@ -1415,13 +1634,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
                 if (!bankPicked.contains(i))
                   chip(i, inAnswer: false)
                 else
-                  Padding(
-                    padding: const EdgeInsets.all(4),
-                    child: Opacity(
-                      opacity: 0.15,
-                      child: Chip(label: Text(bankTiles[i], style: const TextStyle(fontSize: 17))),
-                    ),
-                  ),
+                  Padding(padding: const EdgeInsets.all(4), child: WordChip(bankTiles[i], ghost: true)),
             ],
           ),
         ],
@@ -1429,64 +1642,230 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     );
   }
 
-  Widget _feedback(Exercise ex) {
+  // ───────── 💬 پەنجەرەیا ئەنجامێ ─────────
+  String _feedbackTitle(Exercise ex) {
+    if (ex.type == ExerciseType.match) {
+      return isCorrect
+          ? (matchHadMistake ? tr(native, 'تەمام بوو!', 'Geschafft!', 'Done!') : tr(native, 'هەمی جووت دروستن!', 'Alle Paare richtig!', 'All pairs correct!'))
+          : tr(native, '٣ خەلەتی', '3 Fehler', '3 mistakes');
+    }
+    if (!isCorrect) return tr(native, 'بەرسڤا دروست', 'Richtige Antwort', 'Correct answer');
+    if (ex.type == ExerciseType.speak) return tr(native, 'دەستخۆش!', 'Super!', 'Nice!');
+    return (_verdict?.soft ?? false) ? tr(native, 'دروستە — بەلێ…', 'Richtig – aber…', 'Correct – but…') : tr(native, 'دروستە!', 'Richtig!', 'Correct!');
+  }
+
+  /// رامانا وێ هەلبژارتنێ یا تە کری (دا بزانی تە چ گۆت) — «der Tisch = مێز»
+  (String, String)? get _chosenInfo {
+    final sel = selected;
+    if (sel == null || isCorrect) return null;
+    switch (current.type) {
+      case ExerciseType.pickPicture:
+        final c = _picConcepts[sel];
+        return c == null ? null : (c.text(target), c.text(native));
+      case ExerciseType.translate:
+        final c = allConcepts.where((x) => x.text(target) == sel).firstOrNull;
+        return c == null ? null : (sel, c.text(native));
+      case ExerciseType.reverse || ExerciseType.listen:
+        final c = [...widget.concepts, ...allConcepts].where((x) => x.text(native) == sel).firstOrNull;
+        return c == null ? null : (c.text(target), sel);
+      default:
+        return null;
+    }
+  }
+
+  Widget? _feedbackBody(Exercise ex) {
     final soft = isCorrect && (_verdict?.soft ?? false);
-    final color = soft ? AppColors.orange : (isCorrect ? AppColors.green : AppColors.red);
-    final msg = ex.type == ExerciseType.match
-        ? (isCorrect
-            ? (matchHadMistake
-                ? tr(native, 'تەمام بوو! ئەو پەیڤێن تە خەلەت کرین ل دویماهیێ دێ زڤڕن 💪', 'Geschafft! Deine Fehler kommen am Ende wieder 💪',
-                    'Done! The ones you missed come back at the end 💪')
-                : tr(native, 'هەمی جووت دروستن! 🔗', 'Alle Paare richtig! 🔗', 'All pairs correct! 🔗'))
-            : tr(native, '٣ خەلەتی — ئەڤ پەیڤە ل دویماهیا قۆناغێ دێ زڤڕن دا باش فێر ببی', '3 Fehler — diese Wörter kommen am Ende wieder',
-                '3 mistakes — these words come back at the end'))
-        : isCorrect
-        ? (ex.type == ExerciseType.speak
-            ? tr(native, 'دەستخۆش! دەنگێ خۆ دگەل نموونەیێ بەراورد بکە.', 'Super! Vergleiche mit der Vorlage.', 'Nice! Compare with the model.')
-            : tr(native, 'دەستخۆش! بەرسڤا تە دروستە.', 'Richtig!', 'Great job! Correct.'))
-        : '${tr(native, 'بەرسڤا دروست:', 'Richtige Antwort:', 'Correct answer:')} ${switch (ex.type) {
-            ExerciseType.trueFalse => '${ex.concept.text(target)} = ${ex.concept.text(native)}',
-            ExerciseType.pickPicture => '${ex.concept.pic}  ${ex.concept.text(target)}',
-            ExerciseType.cloze => cz == null ? _correctAnswer : cz!.filled(cz!.answer),
-            _ => _correctAnswer,
-          }}';
-    return Container(
-      padding: const EdgeInsets.all(14),
-      margin: const EdgeInsets.only(bottom: 14),
-      decoration: BoxDecoration(
-        color: color.withValues(alpha: 0.18),
-        borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: color),
-      ),
-      child: Row(
-        children: [
-          Icon(soft ? Icons.lightbulb_rounded : (isCorrect ? Icons.check_circle : Icons.error), color: color, size: 28),
+    if (ex.type == ExerciseType.match) {
+      if (isCorrect && !matchHadMistake) return null;
+      return Text(
+          tr(native, 'ئەو پەیڤێن تە خەلەت کرین ل دویماهیێ دێ زڤڕن 💪', 'Deine Fehler kommen am Ende wieder 💪', 'The ones you missed come back at the end 💪'),
+          style: TextStyle(fontSize: 16, height: 1.5, color: AppColors.fg));
+    }
+    final c = ex.concept;
+    final z = ex.type == ExerciseType.cloze ? cz : null;
+    final line = z == null ? c.text(target) : z.filled(z.answer);
+    final mean = z == null ? c.text(native) : z.ku;
+    final info = _chosenInfo;
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      Directionality(
+        textDirection: TextDirection.ltr,
+        child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
+          SoundButton(
+              size: 42,
+              color: _stateColor,
+              onTap: () => z == null ? voice.speak(c, target) : voice.speakText(clozeSpeech(z), target)),
           const SizedBox(width: 12),
           Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-              Text(soft ? _verdict!.note : msg, style: TextStyle(fontSize: soft ? 15.5 : 16, fontWeight: FontWeight.bold, height: soft ? 1.5 : null)),
-              // ✍️ پیت ب پیت: یا تە ➔ یا دروست
-              if ((_verdict?.fixes ?? const []).isNotEmpty) ...[
-                const SizedBox(height: 8),
-                SpellDiff(_verdict!.fixes),
-              ] else if (!isCorrect && ex.type == ExerciseType.write && looksClose(selected ?? '', _correctAnswer)) ...[
-                const SizedBox(height: 8),
-                SpellDiff([(selected!.trim(), _correctAnswer)]),
-              ],
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              KaraokeText(z == null ? line : clozeSpeech(z),
+                  lang: target,
+                  color: _stateColor,
+                  highlight: z == null ? const {} : {for (final a in z.answer.split(' … ')) a.toLowerCase()},
+                  style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, height: 1.4, color: AppColors.fg)),
+              Text(mean,
+                  textDirection: native.direction,
+                  style: TextStyle(fontSize: 16, height: 1.5, fontWeight: FontWeight.w600, color: AppColors.fg70)),
             ]),
           ),
-        ],
+        ]),
       ),
-    );
+      if (soft || (!isCorrect && (_verdict?.note.isNotEmpty ?? false))) ...[
+        const SizedBox(height: 8),
+        Text(_verdict!.note, style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, height: 1.5, color: AppColors.fg)),
+      ],
+      // ✍️ پیت ب پیت: یا تە ➔ یا دروست
+      if ((_verdict?.fixes ?? const []).isNotEmpty) ...[
+        const SizedBox(height: 8),
+        SpellDiff(_verdict!.fixes),
+      ] else if (!isCorrect && ex.type == ExerciseType.write && looksClose(selected ?? '', _correctAnswer)) ...[
+        const SizedBox(height: 8),
+        SpellDiff([(selected!.trim(), _correctAnswer)]),
+      ],
+      if (info != null) ...[
+        const SizedBox(height: 8),
+        Text.rich(
+          TextSpan(children: [
+            TextSpan(text: tr(native, 'یا تە هەلبژارتی: ', 'Deine Wahl: ', 'You chose: ')),
+            TextSpan(text: '\u2066${info.$1}\u2069', style: const TextStyle(fontWeight: FontWeight.w800)),
+            TextSpan(text: ' = ${info.$2}'),
+          ]),
+          style: TextStyle(fontSize: 14.5, height: 1.5, color: AppColors.fg60),
+        ),
+      ],
+    ]);
   }
 }
 
-/// شاشەیا ئەنجامێ — ئەگەر بێ خەلەتی بیت: وێنەیێ مامۆستای + کۆنفێتی 🎉
+/// ❤️ ژمارا دلان — دەمێ دلەک دچیت، لێددەت
+class _HeartCount extends StatelessWidget {
+  final int n;
+  const _HeartCount(this.n);
+  @override
+  Widget build(BuildContext context) => Row(children: [
+        TweenAnimationBuilder<double>(
+          key: ValueKey(n),
+          tween: Tween(begin: 1.5, end: 1),
+          duration: const Duration(milliseconds: 600),
+          curve: Curves.elasticOut,
+          builder: (_, v, child) => Transform.scale(scale: v, child: child),
+          child: const Icon(Icons.favorite_rounded, color: AppColors.red, size: 26),
+        ),
+        const SizedBox(width: 5),
+        Text('$n', style: const TextStyle(color: AppColors.red, fontWeight: FontWeight.w900, fontSize: 18)),
+      ]);
+}
+
+/// 🪶 وێنەیێ پەیڤا نوو ب نەرمی دلڤیت + سێبەر
+class _Floating extends StatefulWidget {
+  final Widget child;
+  const _Floating({required this.child});
+  @override
+  State<_Floating> createState() => _FloatingState();
+}
+
+class _FloatingState extends State<_Floating> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 2200))..repeat(reverse: true);
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => TweenAnimationBuilder<double>(
+        tween: Tween(begin: 0.4, end: 1),
+        duration: const Duration(milliseconds: 700),
+        curve: Curves.elasticOut,
+        builder: (_, v, child) => Transform.scale(scale: v, child: child),
+        child: AnimatedBuilder(
+          animation: _c,
+          child: widget.child,
+          builder: (_, child) {
+            final t = Curves.easeInOut.transform(_c.value);
+            return Column(mainAxisSize: MainAxisSize.min, children: [
+              Transform.translate(offset: Offset(0, -6 * t), child: child),
+              Container(
+                width: 74 - 14 * t,
+                height: 9,
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(20),
+                  gradient: RadialGradient(colors: [Colors.black.withValues(alpha: 0.28 - 0.08 * t), Colors.transparent]),
+                ),
+              ),
+            ]);
+          },
+        ),
+      );
+}
+
+/// 🎧 دوگمەیا گوهداریێ کو دەمێ دەنگ دهێت پێل ددەت
+class _PulseSound extends StatefulWidget {
+  final VoidCallback onTap;
+  final double size;
+  const _PulseSound({required this.onTap, required this.size});
+  @override
+  State<_PulseSound> createState() => _PulseSoundState();
+}
+
+class _PulseSoundState extends State<_PulseSound> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 1100));
+  final _sp = VoiceService.instance.speaking;
+
+  void _sync() {
+    if (!mounted) return;
+    _sp.value ? _c.repeat() : _c.reset();
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    _sp.addListener(_sync);
+    if (_sp.value) _c.repeat();
+  }
+
+  @override
+  void dispose() {
+    _sp.removeListener(_sync);
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Stack(alignment: Alignment.center, clipBehavior: Clip.none, children: [
+        AnimatedBuilder(
+          animation: _c,
+          builder: (_, __) => SizedBox(
+            width: widget.size,
+            height: widget.size,
+            child: Stack(clipBehavior: Clip.none, alignment: Alignment.center, children: [
+              if (_c.isAnimating)
+                for (final k in const [0.0, 0.5])
+                  Builder(builder: (_) {
+                    final t = (_c.value + k) % 1;
+                    return Transform.scale(
+                      scale: 1 + 0.42 * t,
+                      child: Container(
+                        decoration: BoxDecoration(
+                          borderRadius: BorderRadius.circular(widget.size * 0.38),
+                          border: Border.all(color: AppColors.accent.withValues(alpha: 0.7 * (1 - t)), width: 3),
+                        ),
+                      ),
+                    );
+                  }),
+            ]),
+          ),
+        ),
+        SoundButton(onTap: widget.onTap, size: widget.size),
+      ]);
+}
+
+/// شاشەیا ئەنجامێ: کاراکتەر + کۆنفێتی 🎊 + سێ کارت (XP · دروستی · دەم)
 class _ResultScreen extends StatefulWidget {
   final int xp;
   final bool perfect;
   final AppLanguage lang;
   final int percent, correct, total;
+  final Duration time;
   final void Function(BuildContext context) onRetry;
   const _ResultScreen({
     required this.xp,
@@ -1495,6 +1874,7 @@ class _ResultScreen extends StatefulWidget {
     required this.percent,
     required this.correct,
     required this.total,
+    required this.time,
     required this.onRetry,
   });
 
@@ -1502,32 +1882,47 @@ class _ResultScreen extends StatefulWidget {
   State<_ResultScreen> createState() => _ResultScreenState();
 }
 
+/// 🧪 ?demo=result&p=1
+class LessonResultDemo extends StatelessWidget {
+  final bool perfect;
+  const LessonResultDemo({super.key, this.perfect = false});
+  @override
+  Widget build(BuildContext context) => _ResultScreen(
+      xp: perfect ? 46 : 31,
+      perfect: perfect,
+      lang: AppLanguage.badini,
+      percent: perfect ? 100 : 79,
+      correct: perfect ? 14 : 11,
+      total: 14,
+      time: const Duration(minutes: 3, seconds: 7),
+      onRetry: (_) {});
+}
+
 class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(seconds: 4))..forward();
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 2600))..forward();
   final _rng = Random();
-  late final _bits = List.generate(28, (_) => (_rng.nextDouble(), _rng.nextDouble() * 0.6, ['🎉', '⭐', '✨', '🎊', '💯', '❤️'][_rng.nextInt(6)]));
 
   static const _perfectKu = [
-    'تە هەمی بەرسڤ بێ خەلەتی دان! 🏆',
-    'نایاب! ئێک خەلەتی ژی نەبوو 🌟',
-    'تو قارەمانی! ١٠٠٪ دروست 💯',
-    'دەستخۆش! مامۆستا شانازیێ ب تە دبەت 🎓',
-    'سەد ژ سەدی! تو دبیە پرۆفیشناڵ 🚀',
+    'تە هەمی بەرسڤ بێ خەلەتی دان!',
+    'نایاب! ئێک خەلەتی ژی نەبوو',
+    'تو قارەمانی! ١٠٠٪ دروست',
+    'دەستخۆش! مامۆستا شانازیێ ب تە دبەت',
+    'سەد ژ سەدی! تو دبیە پرۆفیشناڵ',
   ];
   static const _doneKu = [
-    'وانە تەمام بوو! 🎉 هەر وەسا بەردەوام بە',
-    'دەستخۆش! هندەک خەلەتی هەبوون — جارا بێت بێ خەلەتی 💪',
-    'باشە! ب دووبارەکرنێ دێ بێ خەلەتی بی 🌱',
+    'وانە تەمام بوو! هەر وەسا بەردەوام بە',
+    'دەستخۆش! هندەک خەلەتی هەبوون — جارا بێت بێ خەلەتی',
+    'باشە! ب دووبارەکرنێ دێ بێ خەلەتی بی',
   ];
   late final String _msg = widget.perfect
-      ? (widget.lang == AppLanguage.badini ? _perfectKu[_rng.nextInt(_perfectKu.length)] : tr(widget.lang, '', 'Fehlerfrei! 🏆', 'Perfect — no mistakes! 🏆'))
-      : (widget.lang == AppLanguage.badini ? _doneKu[_rng.nextInt(_doneKu.length)] : tr(widget.lang, '', 'Lektion geschafft! 🎉', 'Lesson complete! 🎉'));
+      ? (widget.lang == AppLanguage.badini ? _perfectKu[_rng.nextInt(_perfectKu.length)] : tr(widget.lang, '', 'Fehlerfrei!', 'Perfect — no mistakes!'))
+      : (widget.lang == AppLanguage.badini ? _doneKu[_rng.nextInt(_doneKu.length)] : tr(widget.lang, '', 'Lektion geschafft!', 'Lesson complete!'));
 
   @override
   void initState() {
     super.initState();
     // 🪙 خەلاتێن ڤێ وانێ (پشتی ئەنیمەیشنا ئەنجامێ)
-    Future.delayed(const Duration(milliseconds: 1600), () {
+    Future.delayed(const Duration(milliseconds: 2300), () {
       if (mounted) showPendingRewards(context);
     });
   }
@@ -1538,81 +1933,97 @@ class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderS
     super.dispose();
   }
 
-  /// ⭕ ڕێژا بەرسڤێن دروست ژ ١٠٠٪
-  Widget _scoreRing(AppLanguage lang) {
-    final p = widget.percent;
-    final color = p >= 100 ? AppColors.gold : (p >= 80 ? AppColors.green : (p >= 50 ? AppColors.orange : AppColors.red));
-    String kn(int n) => lang == AppLanguage.badini
-        ? n.toString().split('').map((d) => '٠١٢٣٤٥٦٧٨٩'[int.parse(d)]).join()
-        : '$n';
-    return Column(children: [
-      TweenAnimationBuilder<double>(
-        tween: Tween(begin: 0, end: p / 100),
-        duration: const Duration(milliseconds: 1200),
-        curve: Curves.easeOutCubic,
-        builder: (_, v, __) => SizedBox(
-          width: 120,
-          height: 120,
-          child: Stack(alignment: Alignment.center, children: [
-            SizedBox.expand(
-              child: CircularProgressIndicator(
-                value: v,
-                strokeWidth: 11,
-                strokeCap: StrokeCap.round,
-                backgroundColor: AppColors.fg12,
-                valueColor: AlwaysStoppedAnimation(color),
+  String _n(int n) => widget.lang == AppLanguage.badini ? kuNum(n) : '$n';
+
+  /// کارتەکا ئەنجامێ: ناڤ ل سەری ب رەنگ، ژمار د ناڤ دا دهێتە هەژمارتن
+  Widget _stat(int k, Color color, String label, IconData icon, String Function(double) value) {
+    final a = CurvedAnimation(parent: _c, curve: Interval(0.22 + k * 0.12, 0.50 + k * 0.12, curve: Curves.easeOutBack));
+    final count = CurvedAnimation(parent: _c, curve: Interval(0.32 + k * 0.12, 0.72 + k * 0.12, curve: Curves.easeOutCubic));
+    return Expanded(
+      child: AnimatedBuilder(
+        animation: _c,
+        builder: (_, __) => Transform.scale(
+          scale: a.value.clamp(0.0, 1.3),
+          child: Container(
+            decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(18), boxShadow: [BoxShadow(color: lipOf(color), offset: const Offset(0, 4))]),
+            padding: const EdgeInsets.fromLTRB(2.5, 0, 2.5, 2.5),
+            child: Column(children: [
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 5),
+                child: Text(label, maxLines: 1, style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w900, color: Colors.white)),
               ),
-            ),
-            Text('${kn((v * 100).round())}٪', style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold, color: color)),
-          ]),
+              Container(
+                height: 62,
+                width: double.infinity,
+                decoration: BoxDecoration(color: AppColors.bg, borderRadius: BorderRadius.circular(15.5)),
+                child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                  Icon(icon, color: color, size: 23),
+                  const SizedBox(width: 4),
+                  Text(value(count.value), style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: color)),
+                ]),
+              ),
+            ]),
+          ),
         ),
       ),
-      const SizedBox(height: 8),
-      Text(
-        tr(lang, '${kn(widget.correct)} ژ ${kn(widget.total)} بەرسڤ دروست بوون', '${widget.correct} von ${widget.total} richtig',
-            '${widget.correct} of ${widget.total} correct'),
-        style: TextStyle(fontSize: 16, color: AppColors.fg70),
-      ),
-    ]);
+    );
   }
 
   @override
   Widget build(BuildContext context) {
     final lang = widget.lang;
+    final p = widget.percent;
+    final pc = p >= 90 ? AppColors.green : (p >= 60 ? AppColors.orange : AppColors.red);
+    final secs = widget.time.inSeconds;
     return Directionality(
       textDirection: lang.direction,
       child: Scaffold(
         body: Stack(children: [
           SafeArea(
             child: Padding(
-              padding: const EdgeInsets.all(24),
+              padding: const EdgeInsets.fromLTRB(22, 16, 22, 18),
               child: Column(
                 children: [
-                  const Spacer(),
+                  const Spacer(flex: 2),
                   ScaleTransition(
-                    scale: CurvedAnimation(parent: _c, curve: const Interval(0, 0.25, curve: Curves.elasticOut)),
-                    child: widget.perfect
-                        ? _PerfectHero(char: MascotChar.forUser())
-                        : MascotView(char: MascotChar.forUser(), mood: MascotMood.happy, height: 190),
-                  ),
-                  const SizedBox(height: 18),
-                  _scoreRing(lang),
-                  const SizedBox(height: 10),
-                  Text(
-                    _msg,
-                    textAlign: TextAlign.center,
-                    style: const TextStyle(fontSize: 25, fontWeight: FontWeight.bold, fontFamily: 'Sarchia', height: 1.4),
+                    scale: CurvedAnimation(parent: _c, curve: const Interval(0, 0.35, curve: Curves.elasticOut)),
+                    child: _PerfectHero(char: MascotChar.forUser(), gold: widget.perfect),
                   ),
                   const SizedBox(height: 22),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      const Icon(Icons.bolt, color: AppColors.gold, size: 36),
-                      Text('+${widget.xp} XP',
-                          style: TextStyle(fontSize: 28, color: AppColors.goldText, fontWeight: FontWeight.bold)),
-                    ],
+                  Appear(
+                    index: 3,
+                    child: Text(
+                      _msg,
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                          fontSize: 25,
+                          fontWeight: FontWeight.bold,
+                          fontFamily: 'Sarchia',
+                          height: 1.45,
+                          color: widget.perfect ? AppColors.goldText : AppColors.fg),
+                    ),
                   ),
-                  const Spacer(),
+                  const SizedBox(height: 6),
+                  Appear(
+                    index: 5,
+                    child: Text(
+                      tr(lang, '${_n(widget.correct)} ژ ${_n(widget.total)} بەرسڤ دروست بوون', '${widget.correct} von ${widget.total} richtig',
+                          '${widget.correct} of ${widget.total} correct'),
+                      style: TextStyle(fontSize: 16, color: AppColors.fg60),
+                    ),
+                  ),
+                  const SizedBox(height: 24),
+                  Row(children: [
+                    _stat(0, const Color(0xFFF5B400), tr(lang, 'خال', 'XP', 'XP'), Icons.bolt_rounded, (v) => '+${_n((widget.xp * v).round())}'),
+                    const SizedBox(width: 10),
+                    _stat(1, pc, tr(lang, 'دروستی', 'Genau', 'Accuracy'), Icons.track_changes_rounded, (v) => '${_n((p * v).round())}٪'),
+                    const SizedBox(width: 10),
+                    _stat(2, AppColors.blue, tr(lang, 'دەم', 'Zeit', 'Time'), Icons.timer_rounded, (v) {
+                      final x = (secs * v).round();
+                      return '${_n(x ~/ 60)}:${x % 60 < 10 ? _n(0) : ''}${_n(x % 60)}';
+                    }),
+                  ]),
+                  const Spacer(flex: 3),
                   SizedBox(
                     width: double.infinity,
                     child: BigButton(
@@ -1625,59 +2036,40 @@ class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderS
                   const SizedBox(height: 10),
                   SizedBox(
                     width: double.infinity,
-                    child: OutlinedButton.icon(
-                      style: OutlinedButton.styleFrom(
-                        padding: const EdgeInsets.symmetric(vertical: 16),
-                        side: BorderSide(color: AppColors.accent, width: 2),
-                        foregroundColor: AppColors.accent,
-                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-                      ),
-                      onPressed: () => widget.onRetry(context),
-                      icon: const Icon(Icons.replay_rounded),
-                      label: Text(
-                        widget.perfect
-                            ? tr(lang, 'جارەکا دی بکە 🔁', 'Nochmal üben 🔁', 'Practice again 🔁')
-                            : tr(lang, 'دووبارە بکە دا بگەهییە ١٠٠٪ 🔁', 'Wiederholen für 100% 🔁', 'Retry for 100% 🔁'),
-                        style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
-                      ),
+                    child: Pressable(
+                      onTap: () => widget.onRetry(context),
+                      face: AppColors.card,
+                      lip: AppColors.optionLip,
+                      border: AppColors.fg12,
+                      radius: 18,
+                      child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                        Icon(Icons.replay_rounded, color: AppColors.accent),
+                        const SizedBox(width: 8),
+                        Flexible(
+                          child: Text(
+                            widget.perfect ? tr(lang, 'جارەکا دی بکە', 'Nochmal üben', 'Practice again') : tr(lang, 'دووبارە بکە دا بگەهییە ١٠٠٪', 'Wiederholen für 100%', 'Retry for 100%'),
+                            style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.accent),
+                          ),
+                        ),
+                      ]),
                     ),
                   ),
                 ],
               ),
             ),
           ),
-          if (widget.perfect)
-            IgnorePointer(
-              child: AnimatedBuilder(
-                animation: _c,
-                builder: (context, _) {
-                  final size = MediaQuery.sizeOf(context);
-                  return Stack(children: [
-                    for (final (x, delay, e) in _bits)
-                      if (_c.value > delay)
-                        Positioned(
-                          left: x * size.width,
-                          top: -40 + (size.height + 80) * ((_c.value - delay) / (1 - delay)),
-                          child: Opacity(
-                            opacity: (1 - _c.value).clamp(0.0, 1.0) * 0.9 + 0.1,
-                            child: Text(e, style: const TextStyle(fontSize: 26)),
-                          ),
-                        ),
-                  ]);
-                },
-              ),
-            ),
+          Positioned.fill(child: Confetti(count: widget.perfect ? 130 : 60)),
         ]),
       ),
     );
   }
 }
 
-
 /// 🏆 وانەیا بێ خەلەتی: کاراکتەر ب کەیف بازددەت (هەمی لەش)
 class _PerfectHero extends StatefulWidget {
   final MascotChar char;
-  const _PerfectHero({required this.char});
+  final bool gold;
+  const _PerfectHero({required this.char, this.gold = true});
   @override
   State<_PerfectHero> createState() => _PerfectHeroState();
 }
@@ -1696,13 +2088,15 @@ class _PerfectHeroState extends State<_PerfectHero> with SingleTickerProviderSta
         builder: (_, child) {
           final j = sin(_c.value * pi);
           return Transform.translate(
-            offset: Offset(0, -30 * j),
+            offset: Offset(0, (widget.gold ? -30 : -14) * j),
             child: Transform.scale(scaleY: 1 + 0.04 * j, scaleX: 1 - 0.03 * j, alignment: Alignment.bottomCenter, child: child),
           );
         },
         child: Container(
-          decoration: BoxDecoration(boxShadow: [BoxShadow(color: AppColors.gold.withValues(alpha: 0.35), blurRadius: 40)]),
-          child: Image(image: widget.char.img('happy_full'), height: 200),
+          decoration: BoxDecoration(
+              gradient: RadialGradient(colors: [(widget.gold ? AppColors.gold : AppColors.accent).withValues(alpha: 0.30), Colors.transparent])),
+          padding: const EdgeInsets.symmetric(horizontal: 24),
+          child: Image(image: widget.char.img('happy_full'), height: 220),
         ),
       );
 }
@@ -1852,7 +2246,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
     final percent = total == 0 ? 100 : (firstTry * 100 / total).round().clamp(0, 100);
     await progress.completeLesson(unitId: widget.countUnit ? widget.unit.id : null, earnedXp: xp, perfect: percent >= 100, percent: percent);
     widget.onDone?.call(percent);
-    Sfx.done();
+    percent >= 100 ? Sfx.perfect() : Sfx.done();
     if (!mounted) return;
     final unit = widget.unit;
     await Navigator.pushReplacement(
@@ -1865,6 +2259,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
           percent: percent,
           correct: firstTry.clamp(0, total),
           total: total,
+          time: _watch.elapsed,
           onRetry: (ctx) => Navigator.pushReplacement(
               ctx, MaterialPageRoute(builder: (_) => LetterLessonScreen(unit: unit, countUnit: widget.countUnit))),
         ),
@@ -1915,7 +2310,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
               // ───── پرسیار ─────
               Container(
                 padding: const EdgeInsets.all(18),
-                decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.fg12, width: 2)),
+                decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(22), border: Border.all(color: AppColors.fg12, width: 2)),
                 child: Column(children: [
                   if (q == _LetterQ.nameToLetter) ...[
                     Text('«${l.name}»', textDirection: TextDirection.rtl, style: TextStyle(fontSize: 38, fontWeight: FontWeight.w900, color: AppColors.goldText)),
@@ -1932,7 +2327,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
                         child: Container(
                           width: 52, height: 52,
                           decoration: BoxDecoration(color: AppColors.accent.withValues(alpha: 0.2), shape: BoxShape.circle),
-                          child: const Center(child: Text('🐢', style: TextStyle(fontSize: 24))),
+                          child: const Center(child: EmojiPic('🐢', size: 32)),
                         ),
                       ),
                     ]),
@@ -1941,7 +2336,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
                         style: const TextStyle(fontFamily: 'Roboto', fontSize: 64, fontWeight: FontWeight.w900, height: 1.1)),
                   ],
                   if (q == _LetterQ.wordToLetter) ...[
-                    Text(c.pic, style: const TextStyle(fontSize: 52)),
+                    ConceptPic(c, size: 84),
                     Text(l.word, textDirection: TextDirection.ltr, style: const TextStyle(fontFamily: 'Roboto', fontSize: 32, fontWeight: FontWeight.bold)),
                     const SizedBox(height: 6),
                     _sound(() => _sayWord(c), 44),
@@ -1972,16 +2367,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
     );
   }
 
-  Widget _sound(VoidCallback onTap, double size) => InkWell(
-        customBorder: const CircleBorder(),
-        onTap: onTap,
-        child: Container(
-          width: size,
-          height: size,
-          decoration: BoxDecoration(color: AppColors.accent, shape: BoxShape.circle),
-          child: Icon(Icons.volume_up_rounded, color: Colors.white, size: size * 0.55),
-        ),
-      );
+  Widget _sound(VoidCallback onTap, double size) => SoundButton(onTap: onTap, size: size);
 
   Widget _option(WordConcept o, _LetterQ q, Color accent) {
     final l = o.letter!;
@@ -1989,22 +2375,26 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
     final isWrong = wrong.contains(o.id);
     final Color border = isWrong ? AppColors.red : (solved && isAnswer ? AppColors.green : AppColors.fg24);
     final main = q == _LetterQ.letterToName ? '«${l.name}»' : '${l.upper} ${l.lower}';
-    return GestureDetector(
-      onTap: () {
-        if (solved) {
-          _sayWord(o); // پشتی بەرسڤێ: گوهداریا نموونەیا هەر پیتەکێ
-        } else {
-          _pick(o);
-        }
-      },
-      child: AnimatedContainer(
-        duration: const Duration(milliseconds: 180),
+    final marked = isWrong || (solved && isAnswer);
+    return StateFx(
+      state: isWrong ? 2 : (solved && isAnswer ? 1 : 0),
+      child: Pressable(
+        sound: solved,
+        onTap: () {
+          if (solved) {
+            _sayWord(o); // پشتی بەرسڤێ: گوهداریا نموونەیا هەر پیتەکێ
+          } else {
+            _pick(o);
+          }
+        },
         padding: const EdgeInsets.all(8),
-        decoration: BoxDecoration(
-          color: border.withValues(alpha: isWrong || (solved && isAnswer) ? 0.16 : 0.04),
-          borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: border, width: 3),
-        ),
+        radius: 20,
+        depth: 5,
+        borderWidth: 2.5,
+        face: marked ? Color.alphaBlend(border.withValues(alpha: 0.2), AppColors.card) : AppColors.card,
+        lip: marked ? lipOf(border, 0.12) : AppColors.optionLip,
+        border: marked ? border : AppColors.fg12,
+        alignment: Alignment.center,
         child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
           Text(main,
               textDirection: q == _LetterQ.letterToName ? TextDirection.rtl : TextDirection.ltr,
@@ -2019,8 +2409,14 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
             Text(q == _LetterQ.letterToName ? '${l.upper} ${l.lower}' : '«${l.name}»',
                 textDirection: q == _LetterQ.letterToName ? TextDirection.ltr : TextDirection.rtl,
                 style: TextStyle(fontSize: 15, color: AppColors.goldText, fontWeight: FontWeight.bold)),
-            Text('${o.pic} ${l.word}', textDirection: TextDirection.ltr, maxLines: 1, overflow: TextOverflow.ellipsis,
-                style: TextStyle(fontSize: 14, color: AppColors.fg70)),
+            Directionality(
+              textDirection: TextDirection.ltr,
+              child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                EmojiPic(o.pic, size: 26),
+                const SizedBox(width: 6),
+                Flexible(child: Text(l.word, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 14.5, fontWeight: FontWeight.w700, color: AppColors.fg70))),
+              ]),
+            ),
           ],
         ]),
       ),

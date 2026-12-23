@@ -143,7 +143,7 @@ class _ArticleGameScreenState extends State<ArticleGameScreen> {
         Text('ئارتیکلێ دروست هەلبژێرە', style: TextStyle(color: AppColors.fg60, fontSize: 16)),
         if (streak >= 3) Text('🔥 ${_ku(streak)} ل دویف ئێک', style: TextStyle(color: AppColors.goldText, fontWeight: FontWeight.bold)),
         const Spacer(),
-        if (c.emoji.isNotEmpty) Text(c.pic, style: const TextStyle(fontSize: 80)),
+        if (c.emoji.isNotEmpty) EmojiPic(c.pic, size: 96),
         const SizedBox(height: 10),
         Directionality(
           textDirection: TextDirection.ltr,

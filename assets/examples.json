@@ -1,0 +1,1457 @@
+{
+"version": 1,
+"items": {
+"ab6": [
+{
+"de": "Ich wünsche dir viel Glück!",
+"ku": "ئەز هیڤیا بەختەکێ خۆش بۆ تە دخوازم!"
+}
+],
+"ab10": [
+{
+"de": "Die Liebe ist wichtig im Leben.",
+"ku": "ڤیان د ژیانێ دا گرنگە."
+}
+],
+"ab21": [
+{
+"de": "Die Häuser in der Straße sind neu.",
+"ku": "خانیێن ل جاددێ نوو نە."
+}
+],
+"a1_01": [
+{
+"de": "Hallo! Wie geht es dir?",
+"ku": "سلاڤ! تو چاوانی؟"
+}
+],
+"a1_20": [
+{
+"de": "Meine Tante wohnt in Deutschland.",
+"ku": "مەتا من ل ئەلمانیا دژیت."
+}
+],
+"a1_21": [
+{
+"de": "Wien ist in Österreich.",
+"ku": "ڤیەنا ل نەمسا یە."
+}
+],
+"a1_25": [
+{
+"de": "Wir lernen heute das Alphabet.",
+"ku": "ئەم ئەڤرۆ ئەلفوبێیێ فێر دبین."
+}
+],
+"a1_28": [
+{
+"de": "Wie ist deine Adresse?",
+"ku": "ناڤنیشانا تە چیە؟"
+}
+],
+"a1_29": [
+{
+"de": "Mein Vorname ist Poya.",
+"ku": "ناڤێ من یێ ئێکێ پۆیا یە."
+}
+],
+"a1_30": [
+{
+"de": "Wie ist Ihr Familienname?",
+"ku": "ناڤێ بنەمالا هەوە چیە؟"
+}
+],
+"a1_31": [
+{
+"de": "Die Postleitzahl ist 10115.",
+"ku": "کۆدێ پۆستێ 10115 ە."
+}
+],
+"a2_06": [
+{
+"de": "Das Essen ist fertig? Super!",
+"ku": "خوارن بەرهەڤە؟ گەلەک باشە!"
+}
+],
+"a2_09": [
+{
+"de": "Mein Vater arbeitet viel.",
+"ku": "بابێ من گەلەک کار دکەت."
+}
+],
+"a2_10": [
+{
+"de": "Meine Mutter kocht sehr gut.",
+"ku": "دایکا من گەلەک باش خوارنێ چێدکەت."
+}
+],
+"a2_11": [
+{
+"de": "Meine Eltern wohnen in Duhok.",
+"ku": "دایک و بابێن من ل دهۆکێ دژین."
+}
+],
+"a2_12": [
+{
+"de": "Unser Sohn ist drei Jahre alt.",
+"ku": "کوڕێ مە سێ سالیە."
+}
+],
+"a2_13": [
+{
+"de": "Ihre Tochter geht in die Schule.",
+"ku": "کچا وێ دچیتە قوتابخانێ."
+}
+],
+"a2_14": [
+{
+"de": "Ich habe zwei Geschwister.",
+"ku": "دوو خویشک و برایێن من هەنە."
+}
+],
+"a3_01": [
+{
+"de": "Ich esse Brot mit Käse.",
+"ku": "ئەز نان و پەنیری دخۆم."
+}
+],
+"a3_02": [
+{
+"de": "Der Käse schmeckt gut.",
+"ku": "پەنیر ب تامە."
+}
+],
+"a3_03": [
+{
+"de": "Zum Frühstück esse ich ein Ei.",
+"ku": "بۆ تێشتێ ئەز هێکەکێ دخۆم."
+}
+],
+"a3_04": [
+{
+"de": "Der Apfel ist rot und süß.",
+"ku": "سێڤ سۆر و شرینە."
+}
+],
+"a3_05": [
+{
+"de": "Die Banane ist gelb.",
+"ku": "مۆز زەرە."
+}
+],
+"a3_06": [
+{
+"de": "Eine Tomate kostet zwanzig Cent.",
+"ku": "تەماتەیەک ب بیست سەنتانە."
+}
+],
+"a3_07": [
+{
+"de": "Wir kochen heute Kartoffeln.",
+"ku": "ئەم ئەڤرۆ پەتاتەیان چێدکەین."
+}
+],
+"a3_08": [
+{
+"de": "Am Freitag essen wir Fisch.",
+"ku": "رۆژا ئەینیێ ئەم ماسی دخۆین."
+}
+],
+"a3_09": [
+{
+"de": "Ich trinke jeden Tag viel Wasser.",
+"ku": "ئەز هەر رۆژ گەلەک ئاڤێ ڤەدخۆم."
+}
+],
+"a3_10": [
+{
+"de": "Die Milch ist im Kühlschrank.",
+"ku": "شیر د سەلاجێ دا یە."
+}
+],
+"a3_11": [
+{
+"de": "Möchten Sie einen Kaffee?",
+"ku": "هوین قەهوەیەکێ دخوازن؟"
+}
+],
+"a3_12": [
+{
+"de": "Der Tee ist noch heiß.",
+"ku": "چا هێشتا گەرمە."
+}
+],
+"a3_13": [
+{
+"de": "Die Kinder trinken gern Saft.",
+"ku": "زارۆک حەز ژ شەربەتێ دکەن."
+}
+],
+"a3_14": [
+{
+"de": "Ich nehme ein Kilo Tomaten, bitte.",
+"ku": "هیڤییە، ئەز کیلۆیەک تەماتەیان دخوازم."
+}
+],
+"a3_15": [
+{
+"de": "Wir brauchen einen Liter Milch.",
+"ku": "پێدڤیا مە ب لیترەک شیری هە یە."
+}
+],
+"a3_19": [
+{
+"de": "Auf dem Einkaufszettel steht Brot.",
+"ku": "ل سەر لیستا کڕینێ نان نڤیسیا یە."
+}
+],
+"a4_01": [
+{
+"de": "Unsere Wohnung hat drei Zimmer.",
+"ku": "خانیێ مە سێ ژوور هەنە."
+}
+],
+"a4_02": [
+{
+"de": "Die Mutter ist in der Küche.",
+"ku": "دایک ل مەتبەخێ یە."
+}
+],
+"a4_03": [
+{
+"de": "Das Bad ist klein, aber schön.",
+"ku": "حەمام بچووکە، بەلێ جوانە."
+}
+],
+"a4_04": [
+{
+"de": "Im Schlafzimmer steht ein Bett.",
+"ku": "د ژوورا نڤستنێ دا تەختەک هە یە."
+}
+],
+"a4_05": [
+{
+"de": "Wir sitzen im Wohnzimmer.",
+"ku": "ئەم ل دیوەخانێ ڕوینشتینە."
+}
+],
+"a4_06": [
+{
+"de": "Das Kinderzimmer ist bunt.",
+"ku": "ژوورا زارۆکان رەنگاورەنگە."
+}
+],
+"a4_07": [
+{
+"de": "Auf dem Balkon stehen Blumen.",
+"ku": "ل سەر بالکۆنێ گول هەنە."
+}
+],
+"a4_09": [
+{
+"de": "Das Haus ist sehr groß.",
+"ku": "خانی گەلەک مەزنە."
+}
+],
+"a4_10": [
+{
+"de": "Mein Zimmer ist klein.",
+"ku": "ژوورا من بچووکە."
+}
+],
+"a4_11": [
+{
+"de": "Das Auto ist zu teuer.",
+"ku": "ترۆمبێل زێدە گرانە."
+}
+],
+"a4_12": [
+{
+"de": "Heute ist das Obst billig.",
+"ku": "ئەڤرۆ فێقی هەرزانە."
+}
+],
+"a4_13": [
+{
+"de": "Ich habe ein neues Handy.",
+"ku": "مۆبایلەکا نوو یا من هە یە."
+}
+],
+"a4_14": [
+{
+"de": "Das Sofa ist schon alt.",
+"ku": "قەنەفە ئێدی کەڤنە."
+}
+],
+"a4_15": [
+{
+"de": "Die Küche ist hell.",
+"ku": "مەتبەخ رۆهنە."
+}
+],
+"a4_16": [
+{
+"de": "Im Keller ist es dunkel.",
+"ku": "ل ژێرزەمینێ تاریە."
+}
+],
+"a4_17": [
+{
+"de": "Der Stuhl ist kaputt.",
+"ku": "کورسی شکەستیە."
+}
+],
+"a4_18": [
+{
+"de": "Das Bett ist sehr bequem.",
+"ku": "تەخت گەلەک ب رحەتە."
+}
+],
+"a4_19": [
+{
+"de": "Die Hemden sind im Schrank.",
+"ku": "کراس د دۆلابێ دانە."
+}
+],
+"a4_20": [
+{
+"de": "Der Kühlschrank ist leer.",
+"ku": "سەلاجە ڤالا یە."
+}
+],
+"a4_21": [
+{
+"de": "Die Lampe steht auf dem Tisch.",
+"ku": "چرا ل سەر مێزێ یە."
+}
+],
+"a4_22": [
+{
+"de": "Mein Auto ist rot.",
+"ku": "ترۆمبێلا من سۆرە."
+}
+],
+"a4_23": [
+{
+"de": "Der Himmel ist heute blau.",
+"ku": "ئەسمان ئەڤرۆ شینە."
+}
+],
+"a5_01": [
+{
+"de": "Ich stehe um sechs Uhr auf.",
+"ku": "ئەز دەمژمێر شەش رادبم."
+}
+],
+"a5_02": [
+{
+"de": "Wir frühstücken zusammen.",
+"ku": "ئەم پێکڤە تێشتێ دخۆین."
+}
+],
+"a5_03": [
+{
+"de": "Er räumt sein Zimmer auf.",
+"ku": "ئەو ژوورا خۆ پاقژ دکەت."
+}
+],
+"a5_04": [
+{
+"de": "Am Samstag kaufen wir ein.",
+"ku": "رۆژا شەمبیێ ئەم کڕینێ دکەین."
+}
+],
+"a5_05": [
+{
+"de": "Mein Mann kocht heute Abend.",
+"ku": "زەلامێ من ئەڤ ئێڤارە خوارنێ چێدکەت."
+}
+],
+"a5_06": [
+{
+"de": "Abends sehen wir fern.",
+"ku": "ئێڤاران ئەم تەماشەی تەلەفزیۆنێ دکەین."
+}
+],
+"a5_07": [
+{
+"de": "Ich rufe dich morgen an.",
+"ku": "ئەز سوبەهی تەلەفۆنێ بۆ تە دکەم."
+}
+],
+"a5_08": [
+{
+"de": "Das Baby schläft schon.",
+"ku": "ساڤا نڤستیە."
+}
+],
+"a5_14": [
+{
+"de": "Der Film beginnt um zwei Uhr.",
+"ku": "فیلم دەمژمێر دوو دەستپێدکەت."
+}
+],
+"a5_15": [
+{
+"de": "Am Morgen trinke ich Tee.",
+"ku": "سپێدێ ئەز چایێ ڤەدخۆم."
+}
+],
+"a5_16": [
+{
+"de": "Am Abend lese ich ein Buch.",
+"ku": "ئێڤاری ئەز پەرتووکەکێ دخوینم."
+}
+],
+"a5_17": [
+{
+"de": "Am Montag habe ich Deutschkurs.",
+"ku": "رۆژا دووشەمبیێ خولا ئەلمانیا من هە یە."
+}
+],
+"a5_18": [
+{
+"de": "Am Dienstag arbeite ich nicht.",
+"ku": "رۆژا سێشەمبیێ ئەز کار ناکەم."
+}
+],
+"a5_19": [
+{
+"de": "Am Mittwoch gehe ich schwimmen.",
+"ku": "رۆژا چارشەمبیێ ئەز دچمە مەلەڤانیێ."
+}
+],
+"a5_20": [
+{
+"de": "Am Donnerstag kommt mein Bruder.",
+"ku": "رۆژا پێنجشەمبیێ برایێ من دهێت."
+}
+],
+"a5_21": [
+{
+"de": "Am Freitag haben wir frei.",
+"ku": "رۆژا ئەینیێ مە پشوو هەیە."
+}
+],
+"a5_22": [
+{
+"de": "Am Samstag gehen wir auf den Markt.",
+"ku": "رۆژا شەمبیێ ئەم دچینە بازاڕی."
+}
+],
+"a5_23": [
+{
+"de": "Am Sonntag besuchen wir die Oma.",
+"ku": "رۆژا ئێکشەمبیێ ئەم سەرەدانا داپیرێ دکەین."
+}
+],
+"a6_11": [
+{
+"de": "Zwei Bratwürste mit Brot, bitte.",
+"ku": "هیڤییە، دوو سۆسیس دگەل نانی."
+}
+],
+"a6_18": [
+{
+"de": "Kannst du gut schwimmen?",
+"ku": "تو باش دشێی مەلەڤانیێ بکەی؟"
+}
+],
+"a6_19": [
+{
+"de": "Ich fahre gern Fahrrad.",
+"ku": "ئەز حەز ژ لێخوڕینا پاسکیلێ دکەم."
+}
+],
+"a6_20": [
+{
+"de": "Sie fotografiert die Berge.",
+"ku": "ئەو وێنەیێن چیایان دگریت."
+}
+],
+"a6_21": [
+{
+"de": "Mein Freund macht gern Musik.",
+"ku": "هەڤالێ من حەز ژ مۆسیقا ژەنینێ دکەت."
+}
+],
+"a6_22": [
+{
+"de": "Im Sommer wandern wir viel.",
+"ku": "هاڤینێ ئەم گەلەک گەشتێن پیادە دکەین."
+}
+],
+"a7_04": [
+{
+"de": "Die Kinder malen ein Haus.",
+"ku": "زارۆک وێنەیێ خانیەکی دکێشن."
+}
+],
+"a7_05": [
+{
+"de": "Heute backen wir einen Kuchen.",
+"ku": "ئەڤرۆ ئەم کێکەکێ چێدکەین."
+}
+],
+"a7_06": [
+{
+"de": "Mein Opa spielt gern Schach.",
+"ku": "باپیرێ من حەز ژ یاریا شەترەنجێ دکەت."
+}
+],
+"a7_07": [
+{
+"de": "Avin singt sehr schön.",
+"ku": "ئاڤین گەلەک جوان ستران دبێژیت."
+}
+],
+"a7_08": [
+{
+"de": "Ich muss am Computer arbeiten.",
+"ku": "دڤێت ئەز ل سەر کۆمپیوتەری کار بکەم."
+}
+],
+"a7_11": [
+{
+"de": "Der Kurs beginnt am Montag.",
+"ku": "خول رۆژا دووشەمبیێ دەستپێدکەت."
+}
+],
+"a7_12": [
+{
+"de": "Die Prüfung war nicht schwer.",
+"ku": "ئەزموون نە ب زەحمەت بوو."
+}
+],
+"a7_13": [
+{
+"de": "Können Sie das bitte wiederholen?",
+"ku": "هیڤییە، هوین دشێن ڤێ دووبارە بکەن؟"
+}
+],
+"a7_14": [
+{
+"de": "Danke für den Tipp!",
+"ku": "سوپاس بۆ شیرەتێ!"
+}
+],
+"a8_04": [
+{
+"de": "Mein Bruder ist Ingenieur.",
+"ku": "برایێ من ئەندازیارە."
+}
+],
+"a8_07": [
+{
+"de": "Die Krankenschwester ist nett.",
+"ku": "پەرستار گەلەک باشە."
+}
+],
+"a8_15": [
+{
+"de": "Ich schreibe eine Bewerbung.",
+"ku": "ئەز داخوازیەکا کاری دنڤیسم."
+}
+],
+"a8_16": [
+{
+"de": "Er macht ein Praktikum im Hotel.",
+"ku": "ئەو ل هۆتێلێ پراکتیکێ دکەت."
+}
+],
+"a9_01": [
+{
+"de": "Das Amt ist heute geschlossen.",
+"ku": "فەرمانگەه ئەڤرۆ گرتیە."
+}
+],
+"a9_02": [
+{
+"de": "Bitte füllen Sie den Antrag aus.",
+"ku": "هیڤییە داخوازنامێ پڕ بکەن."
+}
+],
+"a9_03": [
+{
+"de": "Ich brauche einen neuen Pass.",
+"ku": "پێدڤیا من ب پاسپۆرتەکا نوو هە یە."
+}
+],
+"a9_04": [
+{
+"de": "Haben Sie Ihren Ausweis dabei?",
+"ku": "ناسناما هەوە دگەل هەوە یە؟"
+}
+],
+"a9_17": [
+{
+"de": "Das Hotel liegt am Meer.",
+"ku": "هۆتێل ل نک دەریایێ یە."
+}
+],
+"a9_18": [
+{
+"de": "Fragen Sie bitte an der Rezeption.",
+"ku": "هیڤییە ل پێشوازیێ پرسیار بکەن."
+}
+],
+"a9_20": [
+{
+"de": "Wo ist mein Schlüssel?",
+"ku": "کلیلا من ل کیڤە یە؟"
+}
+],
+"a10_01": [
+{
+"de": "Mein Kopf tut weh.",
+"ku": "سەرێ من دئێشیت."
+}
+],
+"a10_02": [
+{
+"de": "Sie hat braune Augen.",
+"ku": "چاڤێن وێ قاوەیی نە."
+}
+],
+"a10_03": [
+{
+"de": "Das linke Ohr tut weh.",
+"ku": "گوهێ چەپێ دئێشیت."
+}
+],
+"a10_04": [
+{
+"de": "Meine Nase ist rot.",
+"ku": "دفنا من سۆرە."
+}
+],
+"a10_05": [
+{
+"de": "Der Zahn muss raus.",
+"ku": "دڤێت ددان بهێتە کێشان."
+}
+],
+"a10_06": [
+{
+"de": "Gib mir bitte deine Hand.",
+"ku": "هیڤییە دەستێ خۆ بدە من."
+}
+],
+"a10_07": [
+{
+"de": "Er kann das Bein nicht bewegen.",
+"ku": "ئەو نەشێت پێیێ خۆ بلڤینیت."
+}
+],
+"a10_08": [
+{
+"de": "Mein Bauch tut nach dem Essen weh.",
+"ku": "پشتی خوارنێ زکێ من دئێشیت."
+}
+],
+"a10_12": [
+{
+"de": "Ich brauche etwas gegen Husten.",
+"ku": "پێدڤیا من ب تشتەکی بۆ کۆخکێ هە یە."
+}
+],
+"a10_22": [
+{
+"de": "Die Versicherungskarte ist neu.",
+"ku": "کارتا بیمەیێ یا نوویە."
+}
+],
+"a10_23": [
+{
+"de": "Die Praxis öffnet um acht Uhr.",
+"ku": "کلینیک دەمژمێر هەشت ڤەدبیت."
+}
+],
+"a11_01": [
+{
+"de": "Gehen Sie hier links.",
+"ku": "ل ڤێرێ هەڕە لایێ چەپێ."
+}
+],
+"a11_02": [
+{
+"de": "Die Bank ist rechts.",
+"ku": "بانک ل لایێ راستێ یە."
+}
+],
+"a11_03": [
+{
+"de": "Gehen Sie immer geradeaus.",
+"ku": "هەر راستەوخۆ هەڕن."
+}
+],
+"a11_09": [
+{
+"de": "Der Bus kommt in fünf Minuten.",
+"ku": "پاس پشتی پێنج خولەکان دهێت."
+}
+],
+"a11_10": [
+{
+"de": "Der Zug fährt nach Berlin.",
+"ku": "شەمەندەفەر دچیتە بەرلینێ."
+}
+],
+"a11_11": [
+{
+"de": "Wir fahren mit der Straßenbahn.",
+"ku": "ئەم ب ترامێ دچین."
+}
+],
+"a11_12": [
+{
+"de": "Die U-Bahn ist sehr schnell.",
+"ku": "مێترۆ گەلەک ب لەزە."
+}
+],
+"a11_13": [
+{
+"de": "Bitte rufen Sie ein Taxi.",
+"ku": "هیڤییە تاکسیەکێ بخوازن."
+}
+],
+"a11_14": [
+{
+"de": "Das Flugzeug ist pünktlich.",
+"ku": "فرۆکە ل دەمێ خۆ یە."
+}
+],
+"a11_17": [
+{
+"de": "Die Bank schließt um vier Uhr.",
+"ku": "بانک دەمژمێر چار دهێتە گرتن."
+}
+],
+"a11_18": [
+{
+"de": "Wo ist die nächste Apotheke?",
+"ku": "نێزیکترین دەرمانخانە ل کیڤە یە؟"
+}
+],
+"a11_19": [
+{
+"de": "Ich bringe das Paket zur Post.",
+"ku": "ئەز پاکێتێ دبەمە پۆستێ."
+}
+],
+"a11_20": [
+{
+"de": "Die Bäckerei hat frisches Brot.",
+"ku": "نانێ تازە ل نانەواخانێ هە یە."
+}
+],
+"a11_21": [
+{
+"de": "Der Supermarkt ist um die Ecke.",
+"ku": "سووپەرمارکێت ل پشت گۆشەیێ یە."
+}
+],
+"a11_22": [
+{
+"de": "An der Tankstelle ist viel los.",
+"ku": "ل بەنزینخانێ قەرەبالغە."
+}
+],
+"a12_01": [
+{
+"de": "In einer Stunde bin ich da.",
+"ku": "پشتی دەمژمێرەکێ ئەز ل وێرێمە."
+}
+],
+"a12_02": [
+{
+"de": "Vor einer Woche war ich krank.",
+"ku": "بەری حەفتیەکێ ئەز نەخۆش بووم."
+}
+],
+"a12_03": [
+{
+"de": "Nach dem Essen trinken wir Tee.",
+"ku": "پشتی خوارنێ ئەم چایێ ڤەدخۆین."
+}
+],
+"a12_04": [
+{
+"de": "Ab morgen lerne ich jeden Tag.",
+"ku": "ژ سوبەهی ڤە ئەز هەر رۆژ دخوینم."
+}
+],
+"a12_05": [
+{
+"de": "Das Geschäft ist bis Freitag zu.",
+"ku": "دوکان هەتا ئەینیێ گرتیە."
+}
+],
+"a12_12": [
+{
+"de": "Die Reparatur dauert zwei Tage.",
+"ku": "چاککرن دوو رۆژان ڤەدکێشیت."
+}
+],
+"a12_17": [
+{
+"de": "Die Rechnung ist sehr hoch.",
+"ku": "حسێب گەلەک زێدە یە."
+}
+],
+"a12_18": [
+{
+"de": "Kann ich die Schuhe umtauschen?",
+"ku": "ئەز دشێم پێلاڤان بگوهۆڕم؟"
+}
+],
+"a12_19": [
+{
+"de": "Der Anzug ist in der Reinigung.",
+"ku": "قات ل جلشۆرخانێ یە."
+}
+],
+"a13_01": [
+{
+"de": "Das T-Shirt kostet zehn Euro.",
+"ku": "تیشێرت ب دەه یۆرۆیانە."
+}
+],
+"a13_02": [
+{
+"de": "Die Hose ist zu lang.",
+"ku": "پانتۆل زێدە درێژە."
+}
+],
+"a13_03": [
+{
+"de": "Das Kleid steht dir gut.",
+"ku": "فستان ل تە دهێت."
+}
+],
+"a13_04": [
+{
+"de": "Zieh die Jacke an, es ist kalt.",
+"ku": "جاکێتی بکە بەر خۆ، سارە."
+}
+],
+"a13_05": [
+{
+"de": "Er trägt ein weißes Hemd.",
+"ku": "ئەو کراسەکێ سپی ل بەر خۆ دکەت."
+}
+],
+"a13_06": [
+{
+"de": "Der Pullover ist schön warm.",
+"ku": "بلووز گەلەک گەرمە."
+}
+],
+"a13_07": [
+{
+"de": "Die Schuhe sind zu klein.",
+"ku": "پێلاڤ زێدە بچووکن."
+}
+],
+"a13_08": [
+{
+"de": "Meine Socken sind nass.",
+"ku": "گۆرەیێن من تەڕن."
+}
+],
+"a13_21": [
+{
+"de": "Der Berg ist sehr hoch.",
+"ku": "چیا گەلەک بلندە."
+}
+],
+"a13_22": [
+{
+"de": "Meine Großeltern wohnen im Dorf.",
+"ku": "باپیر و داپیرا من ل گوندی دژین."
+}
+],
+"a13_23": [
+{
+"de": "Im Sommer fahren wir ans Meer.",
+"ku": "هاڤینێ ئەم دچینە دەریایێ."
+}
+],
+"a14_01": [
+{
+"de": "Im Januar schneit es oft.",
+"ku": "د کانوونا دووێ دا گەلەک جاران بەفر دباریت."
+}
+],
+"a14_02": [
+{
+"de": "Im April regnet es viel.",
+"ku": "د نیسانێ دا گەلەک باران دباریت."
+}
+],
+"a14_03": [
+{
+"de": "Im Juli haben die Kinder Ferien.",
+"ku": "د تیرمەهێ دا بێهنڤەدانا زارۆکان هەیە."
+}
+],
+"a14_04": [
+{
+"de": "Im Oktober werden die Blätter gelb.",
+"ku": "د چریا ئێکێ دا بەلگ زەر دبن."
+}
+],
+"a14_05": [
+{
+"de": "Im Dezember ist es kalt.",
+"ku": "د کانوونا ئێکێ دا سارە."
+}
+],
+"a14_11": [
+{
+"de": "Das Geschenk ist für dich.",
+"ku": "ئەڤ دیاریە بۆ تە یە."
+}
+],
+"a14_14": [
+{
+"de": "Die Hochzeit ist im Mai.",
+"ku": "داوەت د گولانێ دا یە."
+}
+],
+"a14_15": [
+{
+"de": "Vielen Dank für die Einladung!",
+"ku": "گەلەک سوپاس بۆ بانگهێشتنێ!"
+}
+],
+"b1_01": [
+{
+"de": "Der Umzug war sehr anstrengend.",
+"ku": "ڤەگوهاستنا خانی گەلەک ب وەستیان بوو."
+}
+],
+"b1_09": [
+{
+"de": "Mein Onkel wohnt in Berlin.",
+"ku": "مامێ من ل بەرلینێ دژیت."
+}
+],
+"b1_10": [
+{
+"de": "Meine Tante hat drei Kinder.",
+"ku": "سێ زارۆکێن مەتا من هەنە."
+}
+],
+"b1_13": [
+{
+"de": "Meine Nichte ist fünf Jahre alt.",
+"ku": "برازایا من پێنج سالیە."
+}
+],
+"b1_15": [
+{
+"de": "Mein Schwager hilft uns beim Umzug.",
+"ku": "برایێ ژنا من د ڤەگوهاستنێ دا هاریکاریا مە دکەت."
+}
+],
+"b2_03": [
+{
+"de": "Die Katze schläft unter dem Bett.",
+"ku": "پشیک ل بن تەختێ دنڤیت."
+}
+],
+"b2_04": [
+{
+"de": "Die Lampe steht neben dem Sofa.",
+"ku": "چرا ل نک قەنەفێ یە."
+}
+],
+"b2_05": [
+{
+"de": "Der Tisch steht zwischen den Stühlen.",
+"ku": "مێز د ناڤبەرا کورسیان دا یە."
+}
+],
+"b2_18": [
+{
+"de": "Der Hausmeister repariert die Tür.",
+"ku": "سەرپەرشتێ ئاڤاهی دەرگەهی چاک دکەت."
+}
+],
+"b2_20": [
+{
+"de": "Die Mülltonne ist schon voll.",
+"ku": "سەتلا زبلی تژی بوویە."
+}
+],
+"b2_30": [
+{
+"de": "Sie geht die Treppe hoch.",
+"ku": "ئەو ب پەیژەکێ دچیتە سەری."
+}
+],
+"b3_03": [
+{
+"de": "Die Gabel liegt links vom Teller.",
+"ku": "چەتال ل لایێ چەپێ یێ قاپییە."
+}
+],
+"b3_05": [
+{
+"de": "Das Glas ist noch voll.",
+"ku": "پەرداخ هێشتا تژیە."
+}
+],
+"b3_07": [
+{
+"de": "Die Pfanne ist sehr heiß.",
+"ku": "تاوە گەلەک گەرمە."
+}
+],
+"b3_10": [
+{
+"de": "Als Vorspeise nehme ich eine Suppe.",
+"ku": "بۆ خوارنا دەستپێکێ ئەز شۆربێ دخوازم."
+}
+],
+"b3_11": [
+{
+"de": "Das Hauptgericht kommt gleich.",
+"ku": "خوارنا سەرەکی نوکە دهێت."
+}
+],
+"b3_22": [
+{
+"de": "Man sollte gesund essen.",
+"ku": "باشە مرۆڤ خوارنا ساخلەم بخۆت."
+}
+],
+"b4_02": [
+{
+"de": "Der Kopierer ist wieder kaputt.",
+"ku": "ئامیرێ کۆپیێ دیسا خەراب بوویە."
+}
+],
+"b4_06": [
+{
+"de": "Die Mittagspause dauert eine Stunde.",
+"ku": "بێهنڤەدانا نیڤرۆ دەمژمێرەکە."
+}
+],
+"b4_23": [
+{
+"de": "Heute mache ich zwei Überstunden.",
+"ku": "ئەڤرۆ ئەز دوو دەمژمێرێن زێدە کار دکەم."
+}
+],
+"b4_30": [
+{
+"de": "Ihre Bewerbung gefällt uns.",
+"ku": "داخوازناما هەوە ب دلێ مە یە."
+}
+],
+"b4_32": [
+{
+"de": "Die Weiterbildung ist kostenlos.",
+"ku": "خولا پێشکەفتنێ بێ پارە یە."
+}
+],
+"b5_02": [
+{
+"de": "Am Wochenende gehen wir schwimmen.",
+"ku": "دوماهیا حەفتیێ ئەم دچینە مەلەڤانیێ."
+}
+],
+"b5_04": [
+{
+"de": "Ich jogge jeden Morgen im Park.",
+"ku": "هەر سپێدە ئەز ل پارکێ غارا سڤک دکەم."
+}
+],
+"b5_05": [
+{
+"de": "Spielst du gern Tischtennis?",
+"ku": "تو حەز ژ تێنسا سەر مێزێ دکەی؟"
+}
+],
+"b5_10": [
+{
+"de": "Das Fitnessstudio ist um die Ecke.",
+"ku": "هۆلا وەرزشێ ل نک گۆشەیێ یە."
+}
+],
+"b6_02": [
+{
+"de": "Meine Schwester besucht das Gymnasium.",
+"ku": "خویشکا من ل ئامادەییێ دخوینیت."
+}
+],
+"b6_05": [
+{
+"de": "Sein Zeugnis ist sehr gut.",
+"ku": "کارناما وی گەلەک باشە."
+}
+],
+"b6_07": [
+{
+"de": "Ohne Schulabschluss ist es schwer.",
+"ku": "بێ بڕوانامەیا قوتابخانێ یا ب زەحمەتە."
+}
+],
+"b6_10": [
+{
+"de": "Das Studium dauert vier Jahre.",
+"ku": "خواندنا زانکۆیێ چار سالن."
+}
+],
+"b6_13": [
+{
+"de": "Das Vorstellungsgespräch ist morgen.",
+"ku": "دیدارا کاری سوبەهیە."
+}
+],
+"b7_04": [
+{
+"de": "Die Gäste kommen um sieben Uhr.",
+"ku": "میڤان دەمژمێر حەفت دهێن."
+}
+],
+"b7_06": [
+{
+"de": "Das Brautpaar tanzt.",
+"ku": "بووک و زاڤا دیلانێ دکەن."
+}
+],
+"b7_09": [
+{
+"de": "Das Geschenk ist noch nicht eingepackt.",
+"ku": "دیاری هێشتا نەهاتیە پێچان."
+}
+],
+"b7_11": [
+{
+"de": "Er schenkt ihr Blumen.",
+"ku": "ئەو گولان ددەتە وێ."
+}
+],
+"b7_12": [
+{
+"de": "Das Parfüm riecht sehr gut.",
+"ku": "بێهنا عەترێ گەلەک خۆشە."
+}
+],
+"b7_13": [
+{
+"de": "Die Kette ist aus Gold.",
+"ku": "گەردەنی ژ زێڕییە."
+}
+],
+"b8_03": [
+{
+"de": "Das Konzert war fantastisch.",
+"ku": "کۆنسێرت گەلەک نایاب بوو."
+}
+],
+"b8_06": [
+{
+"de": "Am Abend treffe ich Freunde.",
+"ku": "ئێڤاری ئەز هەڤالان دبینم."
+}
+],
+"b9_01": [
+{
+"de": "Mein Rucksack ist zu schwer.",
+"ku": "جانتایا من یا پشتێ زێدە گرانە."
+}
+],
+"b9_03": [
+{
+"de": "Ich habe meinen Schlüsselbund verloren.",
+"ku": "من کۆما کلیلێن خۆ بەرزەکرینە."
+}
+],
+"b9_05": [
+{
+"de": "Die Kamera macht tolle Fotos.",
+"ku": "کامێرا وێنەیێن نایاب دگریت."
+}
+],
+"b9_07": [
+{
+"de": "Vergiss deine Sonnenbrille nicht!",
+"ku": "بەرچاڤکا خۆ یا رۆژێ ژ بیر نەکە!"
+}
+],
+"b9_10": [
+{
+"de": "Der Stuhl ist aus Metall.",
+"ku": "کورسی ژ ئاسنییە."
+}
+],
+"b9_11": [
+{
+"de": "Die Flasche ist aus Plastik.",
+"ku": "بتل ژ پلاستیکێ یە."
+}
+],
+"b9_12": [
+{
+"de": "Die Tasche ist aus Leder.",
+"ku": "جانتا ژ چەرمییە."
+}
+],
+"b10_02": [
+{
+"de": "Mein Akku ist fast leer.",
+"ku": "پاتریا من نێزیکە خلاس ببیت."
+}
+],
+"b10_06": [
+{
+"de": "Kannst du mir eine Nachricht schicken?",
+"ku": "تو دشێی پەیامەکێ بۆ من بهنێری؟"
+}
+],
+"b10_09": [
+{
+"de": "Der Brief ist vom Amt.",
+"ku": "نامە ژ فەرمانگەهێ یە."
+}
+],
+"b10_12": [
+{
+"de": "Der Absender steht oben links.",
+"ku": "ناڤێ هنێرەری ل سەری لایێ چەپێ یە."
+}
+],
+"b10_13": [
+{
+"de": "Der Empfänger ist nicht zu Hause.",
+"ku": "وەرگر نە ل مالە."
+}
+],
+"b10_14": [
+{
+"de": "Die Adresse ist falsch.",
+"ku": "ناڤنیشان خەلەتە."
+}
+],
+"b10_24": [
+{
+"de": "Die Lieferung kommt am Dienstag.",
+"ku": "گەهاندن رۆژا سێشەمبیێ دهێت."
+}
+],
+"b11_03": [
+{
+"de": "Wir gehen am Fluss entlang.",
+"ku": "ئەم ب درێژاهیا رووباری دچین."
+}
+],
+"b11_08": [
+{
+"de": "Sie kommt gerade aus dem Haus.",
+"ku": "ئەو نوکە ژ خانی دەردکەڤیت."
+}
+],
+"b11_11": [
+{
+"de": "An der Kreuzung gehen Sie links.",
+"ku": "ل چوارڕێیانێ هەڕنە لایێ چەپێ."
+}
+],
+"b11_13": [
+{
+"de": "Ich mache gerade den Führerschein.",
+"ku": "ئەز نوکە مۆلەتا لێخوڕینێ وەردگرم."
+}
+],
+"b11_14": [
+{
+"de": "Du musst jetzt bremsen!",
+"ku": "دڤێت نوکە تو رابگری!"
+}
+],
+"b11_18": [
+{
+"de": "Heute Abend gibt es ein Gewitter.",
+"ku": "ئەڤ ئێڤارە باران و برووسک دێ هەبن."
+}
+],
+"b11_19": [
+{
+"de": "Der Sturm war sehr stark.",
+"ku": "بڕووبا گەلەک ب هێز بوو."
+}
+],
+"b11_25": [
+{
+"de": "Das Flugzeug landet um neun Uhr.",
+"ku": "فرۆکە دەمژمێر نەهـ دنیشیت."
+}
+],
+"b11_27": [
+{
+"de": "Die Landung war ruhig.",
+"ku": "نیشتن یا ئارام بوو."
+}
+],
+"b11_28": [
+{
+"de": "Mit sechzehn darf man Moped fahren.",
+"ku": "ل شازدە سالیێ مرۆڤ دشێت ماتۆرسکیلا بچووک لێبخوڕیت."
+}
+],
+"b12_03": [
+{
+"de": "Am Sonntag fahren wir an den See.",
+"ku": "رۆژا ئێکشەمبیێ ئەم دچینە گۆلێ."
+}
+],
+"b12_05": [
+{
+"de": "Im Sommer fahren wir aufs Land.",
+"ku": "هاڤینێ ئەم دچینە گوندی."
+}
+],
+"b12_06": [
+{
+"de": "Sie reisen in die Wüste.",
+"ku": "ئەو گەشتا بیابانێ دکەن."
+}
+],
+"b12_09": [
+{
+"de": "Die Pension hat nur zehn Zimmer.",
+"ku": "مێڤانخانە تنێ دەه ژوورن."
+}
+],
+"b12_10": [
+{
+"de": "Die Jugendherberge ist günstig.",
+"ku": "مێڤانخانەیا گەنجان هەرزانە."
+}
+],
+"b12_14": [
+{
+"de": "Das Zimmer ist mit Frühstück.",
+"ku": "ژوور دگەل تێشتێ یە."
+}
+],
+"b12_15": [
+{
+"de": "Wir haben Halbpension gebucht.",
+"ku": "مە تێشت و خوارنا ئێڤارێ گرتیە."
+}
+],
+"b12_17": [
+{
+"de": "Der Koffer ist zu schwer.",
+"ku": "جانتایا گەشتێ زێدە گرانە."
+}
+],
+"b12_21": [
+{
+"de": "Der Flughafen ist weit weg.",
+"ku": "فڕۆکەخانە یا دوورە."
+}
+],
+"b12_22": [
+{
+"de": "Die Abfahrt ist um acht Uhr.",
+"ku": "چوون دەمژمێر هەشتە."
+}
+],
+"b12_23": [
+{
+"de": "Die Ankunft ist um Mitternacht.",
+"ku": "گەهشتن نیڤا شەڤێ یە."
+}
+],
+"b13_02": [
+{
+"de": "Der Geldautomat ist außer Betrieb.",
+"ku": "ئامیرێ پارە دەرێخستنێ کار ناکەت."
+}
+],
+"b13_06": [
+{
+"de": "Ich brauche einen Kontoauszug.",
+"ku": "پێدڤیا من ب کەشفا حسابێ هە یە."
+}
+],
+"b13_07": [
+{
+"de": "Die Zinsen sind gestiegen.",
+"ku": "سوو زێدە بوویە."
+}
+],
+"b13_10": [
+{
+"de": "Kann ich mit Karte zahlen?",
+"ku": "ئەز دشێم ب کارتێ پارەی بدەم؟"
+}
+],
+"b13_14": [
+{
+"de": "Die Garantie gilt zwei Jahre.",
+"ku": "گەرەنتی دوو سالانە."
+}
+],
+"b14_02": [
+{
+"de": "In meiner Jugend war ich sportlich.",
+"ku": "د گەنجینیا خۆ دا ئەز وەرزشکار بووم."
+}
+],
+"b14_03": [
+{
+"de": "Meine Kinder sind schon erwachsen.",
+"ku": "زارۆکێن من مەزن بووینە."
+}
+],
+"b14_07": [
+{
+"de": "Die Schulzeit war schön.",
+"ku": "دەمێ قوتابخانێ خۆش بوو."
+}
+],
+"b14_08": [
+{
+"de": "Das Baby lacht viel.",
+"ku": "ساڤا گەلەک دکەنیت."
+}
+],
+"b14_22": [
+{
+"de": "Mein Ziel ist die B1-Prüfung.",
+"ku": "ئارمانجا من ئەزموونا B1 ە."
+}
+],
+"b14_23": [
+{
+"de": "Die Zukunft beginnt heute.",
+"ku": "پاشەڕۆژ ئەڤرۆ دەستپێدکەت."
+}
+],
+"b14_26": [
+{
+"de": "Das Kätzchen trinkt Milch.",
+"ku": "پشیکا بچووک شیری ڤەدخۆت."
+}
+],
+"b14_28": [
+{
+"de": "Das Mädchen liest ein Buch.",
+"ku": "کچ پەرتووکەکێ دخوینیت."
+}
+],
+"b14_30": [
+{
+"de": "Im Garten steht ein Bäumchen.",
+"ku": "د باخچەی دا دارەکا بچووک هە یە."
+}
+]
+}
+}

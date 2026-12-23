@@ -9,6 +9,7 @@ import '../services/progress_service.dart';
 import '../services/sfx.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
+import 'widgets/example_card.dart';
 import 'lesson_screen.dart';
 
 /// 💼 پەیڤێن کاری (A1): هەر کارەک ٤ قۆناغ + تاقیکرن ➔ نیشانا 🏅
@@ -185,10 +186,10 @@ class _JobsScreenState extends State<JobsScreen> {
         ),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
-            Text(j.emoji, style: const TextStyle(fontSize: 36)),
+            EmojiPic(j.emoji, size: 43),
             const Spacer(),
             if (badge)
-              const Text('🏅', style: TextStyle(fontSize: 26))
+              const EmojiPic('🏅', size: 31)
             else if (done > 0)
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
@@ -279,7 +280,7 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
             child: AlertDialog(
               title: Text('🏅 ${tr(n, 'نیشانا کاری!', 'Abzeichen!', 'Badge earned!')}', textAlign: TextAlign.center),
               content: Column(mainAxisSize: MainAxisSize.min, children: [
-                Text(job.emoji, style: const TextStyle(fontSize: 64)),
+                EmojiPic(job.emoji, size: 77),
                 const SizedBox(height: 8),
                 Text(
                   tr(n, 'دەستخۆش! تە نیشانا «${job.ku}» وەرگرت. ل سەر پرۆفایلا تە دیار دبیت.',
@@ -322,7 +323,7 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
                 decoration: BoxDecoration(gradient: LinearGradient(colors: colors)),
                 alignment: AlignmentDirectional.centerEnd,
                 padding: const EdgeInsetsDirectional.only(end: 24, top: 20),
-                child: Text(job.emoji, style: const TextStyle(fontSize: 72)),
+                child: EmojiPic(job.emoji, size: 86),
               ),
             ),
           ),
@@ -370,7 +371,7 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
         leading: CircleAvatar(
           radius: 24,
           backgroundColor: color.withValues(alpha: 0.18),
-          child: Text(emo, style: const TextStyle(fontSize: 24)),
+          child: EmojiPic(emo, size: 32),
         ),
         title: Text('${s + 1}. $title', style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
         subtitle: Text(sub, style: TextStyle(color: AppColors.fg60)),
@@ -398,7 +399,7 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
           borderRadius: BorderRadius.circular(18),
         ),
         child: Row(children: [
-          Text(badge ? '🏅' : '🏆', style: const TextStyle(fontSize: 40)),
+          EmojiPic(badge ? '🏅' : '🏆', size: 48),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -423,20 +424,12 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
         child: Text(t, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
       );
 
-  Widget _row(WordConcept w, AppLanguage n) => Card(
-        color: AppColors.card,
-        margin: const EdgeInsets.only(bottom: 8),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-        child: ListTile(
-          onTap: () => VoiceService.instance.speakText(w.de, AppLanguage.german, rate: 0.9),
-          leading: w.emoji.isEmpty ? null : Text(w.emoji, style: const TextStyle(fontSize: 26)),
-          title: Text(w.de, textDirection: TextDirection.ltr, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
-          subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            if (w.deHint.isNotEmpty && n == AppLanguage.badini) Text(w.deHint, style: TextStyle(color: AppColors.accent, fontSize: 12)),
-            Text(n == AppLanguage.english ? w.en : w.ku, style: TextStyle(color: AppColors.fg70)),
-          ]),
-          trailing: Icon(Icons.volume_up_rounded, color: AppColors.fg54),
-        ),
+  Widget _row(WordConcept w, AppLanguage n) => ExampleCard(
+        text: w.de,
+        meaning: n == AppLanguage.english ? w.en : w.ku,
+        color: articleTint(w.de) ?? widget.colors[0],
+        emoji: w.emoji,
+        compact: true,
       );
 }
 
@@ -551,7 +544,7 @@ class _JobDialogScreenState extends State<JobDialogScreen> {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(l.who, textDirection: TextDirection.ltr, style: TextStyle(color: widget.color, fontWeight: FontWeight.w900)),
             const SizedBox(height: 4),
-            Text(l.c.de, textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold)),
+            KaraokeText(l.c.de, lang: AppLanguage.german, color: widget.color, style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: AppColors.fg, height: 1.4)),
             if (showKu) ...[
               const SizedBox(height: 6),
               Text(l.c.ku, textDirection: TextDirection.rtl, style: TextStyle(color: AppColors.fg60)),
@@ -593,7 +586,7 @@ class JobBadgesRow extends StatelessWidget {
                       gradient: const LinearGradient(colors: [Color(0xFFFFE082), Color(0xFFFFA000)]),
                       boxShadow: [BoxShadow(color: const Color(0xFFFFA000).withValues(alpha: 0.4), blurRadius: 8)],
                     ),
-                    child: Text(j.emoji, style: const TextStyle(fontSize: 26)),
+                    child: EmojiPic(j.emoji, size: 31),
                   ),
                 ),
             ]),

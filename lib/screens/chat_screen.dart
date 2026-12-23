@@ -204,7 +204,7 @@ class _ChatScreenState extends State<ChatScreen> {
                             child: Padding(
                               padding: const EdgeInsets.all(30),
                               child: Column(mainAxisSize: MainAxisSize.min, children: [
-                                const Text('💬', style: TextStyle(fontSize: 54)),
+                                const EmojiPic('💬', size: 65),
                                 const SizedBox(height: 10),
                                 Text(admin ? 'هێشتا چ نامە نینن' : 'پرسیار، پێشنیار یان کێشەیەک هەیە؟\nنامەکێ بۆ ئەدمینی بنڤیسە 👇',
                                     textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg60, height: 1.6)),

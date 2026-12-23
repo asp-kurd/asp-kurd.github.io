@@ -6,6 +6,7 @@ import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
+import 'widgets/example_card.dart';
 import 'quiz_screen.dart';
 import 'widgets/mascot.dart';
 
@@ -40,7 +41,7 @@ Future<void> showGrammarCard(BuildContext context, LessonUnit unit, {VoidCallbac
               Container(
                 padding: const EdgeInsets.all(10),
                 decoration: BoxDecoration(color: unit.color.withValues(alpha: 0.2), borderRadius: BorderRadius.circular(14)),
-                child: const Text('📘', style: TextStyle(fontSize: 28)),
+                child: const EmojiPic('📘', size: 34),
               ),
               const SizedBox(width: 12),
               Expanded(
@@ -261,7 +262,7 @@ class _DialogScreenState extends State<DialogScreen> {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(d.who, textDirection: TextDirection.ltr, style: TextStyle(color: left ? AppColors.accent : AppColors.green, fontWeight: FontWeight.bold)),
             const SizedBox(height: 4),
-            Text(d.de, textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
+            KaraokeText(d.de, lang: AppLanguage.german, color: left ? AppColors.accent : AppColors.green, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.fg, height: 1.4)),
             if (showKu) ...[
               const SizedBox(height: 6),
               Text(d.ku, textDirection: TextDirection.rtl, style: TextStyle(color: AppColors.fg70, fontSize: 15)),
@@ -535,7 +536,7 @@ class _LetterCardsScreenState extends State<LetterCardsScreen> {
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(18)),
           child: Column(children: [
-            Text(c.pic, style: const TextStyle(fontSize: 56)),
+            EmojiPic(c.pic, size: 67),
             const SizedBox(height: 6),
             RichText(
               textDirection: TextDirection.ltr,

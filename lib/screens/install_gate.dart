@@ -403,7 +403,7 @@ class OAuthDoneScreen extends StatelessWidget {
             child: Padding(
               padding: EdgeInsets.all(28),
               child: Column(mainAxisSize: MainAxisSize.min, children: [
-                Text('✅', style: TextStyle(fontSize: 70)),
+                EmojiPic('✅', size: 84),
                 SizedBox(height: 14),
                 Text('تەمام! تو چوویە ژوور', style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
                 SizedBox(height: 10),

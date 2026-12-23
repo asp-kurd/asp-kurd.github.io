@@ -58,7 +58,7 @@ class _VoiceStudioScreenState extends State<VoiceStudioScreen> {
                 ListTile(
                   tileColor: AppColors.card,
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-                  leading: const Text('💾', style: TextStyle(fontSize: 28)),
+                  leading: const EmojiPic('💾', size: 34),
                   title: const Text('پاشەکەفتکرنا دەنگێن من', style: TextStyle(fontWeight: FontWeight.bold)),
                   subtitle: const Text('ل سەر هەژمارێ یان وەکی فایل — دا بەرزە نەبن'),
                   trailing: const Icon(Icons.chevron_left_rounded),
@@ -80,7 +80,7 @@ class _VoiceStudioScreenState extends State<VoiceStudioScreen> {
                       borderRadius: BorderRadius.circular(16),
                     ),
                     child: Row(children: [
-                      const Text('🧬', style: TextStyle(fontSize: 30)),
+                      const EmojiPic('🧬', size: 36),
                       const SizedBox(width: 12),
                       Expanded(
                         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -248,7 +248,7 @@ class _QuickRecordScreenState extends State<QuickRecordScreen> {
           appBar: AppBar(),
           body: Center(
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              const Text('🎉', style: TextStyle(fontSize: 80)),
+              const EmojiPic('🎉', size: 96),
               Text(tr(ui, 'هەمی پەیڤ هاتنە تۆمارکرن!', 'Alles aufgenommen!', 'All words recorded!'),
                   style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
             ]),

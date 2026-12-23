@@ -6,7 +6,9 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import '../data/cast.dart';
 import '../services/sfx.dart';
+import '../models.dart';
 import '../ui.dart';
+import 'widgets/example_card.dart';
 import 'book_screen.dart';
 
 /// ⚡ «Deutsch mit Poya» — پوختەیێن رێزمانێ یێن A1: یاسا، خشتە، و شیکرنا رستان ب رەنگان.
@@ -93,7 +95,7 @@ class SummaryBanner extends StatelessWidget {
           borderRadius: BorderRadius.circular(22),
         ),
         child: const Row(children: [
-          Text('⚡', style: TextStyle(fontSize: 34)),
+          EmojiPic('⚡', size: 41),
           SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -182,7 +184,7 @@ class _SummaryListScreenState extends State<SummaryListScreen> {
                             height: 48,
                             alignment: Alignment.center,
                             decoration: BoxDecoration(color: c.color.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(14)),
-                            child: Text(c.emoji, style: const TextStyle(fontSize: 26)),
+                            child: EmojiPic(c.emoji, size: 31),
                           ),
                           const SizedBox(width: 12),
                           Expanded(
@@ -302,7 +304,7 @@ class _SummaryCardScreenState extends State<SummaryCardScreen> {
           borderRadius: BorderRadius.circular(20),
         ),
         child: Row(children: [
-          Text(c.emoji, style: const TextStyle(fontSize: 36)),
+          EmojiPic(c.emoji, size: 43),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -408,15 +410,18 @@ class _SummaryCardScreenState extends State<SummaryCardScreen> {
       decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(18)),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-          IconButton.filledTonal(
-            onPressed: () => sayGerman(e.de),
-            icon: const Icon(Icons.volume_up_rounded),
-          ),
-          const SizedBox(width: 8),
           Expanded(
-            child: Text(e.de,
-                textDirection: TextDirection.ltr,
-                style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w600)),
+            child: Directionality(
+              textDirection: TextDirection.ltr,
+              child: Row(children: [
+                SoundButton(onTap: () => sayGerman(e.de), size: 42, color: c.color),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: KaraokeText(e.de,
+                      lang: AppLanguage.german, color: c.color, style: TextStyle(fontSize: 21, fontWeight: FontWeight.w700, color: AppColors.fg, height: 1.35)),
+                ),
+              ]),
+            ),
           ),
         ]),
         const SizedBox(height: 10),
@@ -427,7 +432,7 @@ class _SummaryCardScreenState extends State<SummaryCardScreen> {
           ]),
         ),
         const SizedBox(height: 10),
-        Text('💬 ${e.ku}', style: TextStyle(color: AppColors.fg70, fontSize: 15.5)),
+        Text(e.ku, style: TextStyle(color: AppColors.fg70, fontSize: 16, height: 1.5, fontWeight: FontWeight.w600)),
       ]),
     );
   }

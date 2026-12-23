@@ -163,7 +163,7 @@ class _VoiceCloneScreenState extends State<VoiceCloneScreen> {
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(16)),
         child: Row(children: [
-          const Text('🎙️', style: TextStyle(fontSize: 32)),
+          const EmojiPic('🎙️', size: 38),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

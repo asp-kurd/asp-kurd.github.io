@@ -6,6 +6,7 @@ import 'data/cloze_bank.dart';
 import 'data/curriculum.dart';
 import 'data/tree.dart';
 import 'services/rewards_service.dart';
+import 'data/examples.dart';
 import 'data/exams.dart';
 import 'screens/account_screens.dart';
 import 'screens/profile_screen.dart';
@@ -88,6 +89,7 @@ Future<void> main() async {
   await Future.wait<void>([
     Backend.instance.contentOverride('curriculum', fresh: false).then(loadCurriculum),
     loadClozeBank(),
+    loadExamples(),
     loadBook(),
     Exams.load(),
     RewardsService.instance.init(),
@@ -133,6 +135,7 @@ Future<void> main() async {
   if (qt == 'light' || qt == 'dark' || qt == 'red' || qt == 'pink') AppColors.mode = qt!;
   runApp(const ZimanProApp());
   ThemeController.instance.markStarted();
+  unawaited(VoiceService.instance.warmFx());
   // 🔔 نامەکا نوو ➔ ئاوازا ASP
   Backend.onIncoming = Sfx.notify;
   listenPush(() => Backend.instance.loadMessages());
@@ -163,7 +166,16 @@ class ZimanProApp extends StatelessWidget {
       dividerColor: AppColors.fg12,
       appBarTheme: AppBarTheme(backgroundColor: AppColors.bg, foregroundColor: AppColors.fg, elevation: 0, scrolledUnderElevation: 0),
       navigationBarTheme: NavigationBarThemeData(backgroundColor: AppColors.card),
-      dialogTheme: DialogThemeData(backgroundColor: AppColors.card),
+      dialogTheme: DialogThemeData(backgroundColor: AppColors.card, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24))),
+      filledButtonTheme: FilledButtonThemeData(
+          style: FilledButton.styleFrom(
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+              textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, fontFamily: 'Roboto', fontFamilyFallback: ['Shasenem', 'Sarchia']))),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+          style: OutlinedButton.styleFrom(
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)), side: BorderSide(color: AppColors.fg24, width: 2))),
+      snackBarTheme: SnackBarThemeData(
+          behavior: SnackBarBehavior.floating, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16))),
       bottomSheetTheme: BottomSheetThemeData(backgroundColor: AppColors.bg),
     );
   }
@@ -239,6 +251,16 @@ class ZimanProApp extends StatelessWidget {
               const [Reward.dinar(10)]));
           return const HomeScreen();
         }(),
+      // ✨ وانەیەکا نوو (کارتێن پەیڤێن نوو + ریزبەندی): ?demo=lesson&u=unit_s3a
+      'lesson' => () {
+          final u = appCurriculum.firstWhere((u) => u.id == (Uri.base.queryParameters['u'] ?? 'unit_s3a'));
+          return InteractiveLessonScreen(unit: u, concepts: u.concepts.take(4).toList(), countUnit: false);
+        }(),
+      'intro' => InteractiveLessonScreen(
+          unit: null,
+          concepts: [allConcepts.firstWhere((c) => c.id == (Uri.base.queryParameters['c'] ?? 'a3_04'))],
+          onlyType: ExerciseType.intro),
+      'result' => LessonResultDemo(perfect: Uri.base.queryParameters['p'] == '1'),
       'pics' => InteractiveLessonScreen(unit: null, concepts: allConcepts.where(hasPic).skip(20).take(5).toList(), onlyType: ExerciseType.pickPicture),
       'match' => InteractiveLessonScreen(
           unit: null, concepts: appCurriculum.firstWhere((u) => u.id == 'unit_s3a').concepts, onlyType: ExerciseType.match),

@@ -418,7 +418,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
             alignment: Alignment.topLeft,
             child: Text(letter, style: TextStyle(fontWeight: FontWeight.w900, color: sel ? AppColors.accent : AppColors.fg54)),
           ),
-          Text(pic, style: const TextStyle(fontSize: 52)),
+          EmojiPic(pic, size: 62),
           const SizedBox(height: 4),
           Text(label,
               textAlign: TextAlign.center,
