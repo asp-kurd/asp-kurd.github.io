@@ -705,7 +705,7 @@ void startPathLesson(BuildContext context, PathLesson l) {
       onDone: after,
       // 👤 جهێناڤ د هەمی کۆرسان دا؛ کۆرسا جهێناڤان پتر
       pronounTier: l.isAlphabet ? -1 : pronounTier(max(1, stageNumber(l.stage))),
-      pronounCount: pron ? 7 : (done ? 3 : 2),
+      pronounCount: pron ? 5 : (done ? 3 : 2),
       maxQuestions: done ? goldQuestionCount(l) : 0,
       resumeKey: rkey,
       resume: true,

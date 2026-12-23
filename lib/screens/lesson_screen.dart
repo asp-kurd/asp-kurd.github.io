@@ -340,7 +340,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       }
     }
     // هەتا وانە تژی ببیت: پەیڤ ب جۆرێن دی دزڤڕن
-    final want = hard ? concepts.length * 2 : 8;
+    final want = hard ? concepts.length * 2 : (widget.pronounCount >= 5 ? 5 : 8);
     for (var k = 0; concepts.isNotEmpty && list.length < want && k < want * 2; k++) {
       final c = concepts[k % concepts.length];
       add(c, pool, avoid: {for (final e in list) if (e.concept.id == c.id) e.type});
