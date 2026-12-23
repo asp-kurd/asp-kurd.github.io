@@ -38,7 +38,7 @@ jobs:
         run: |
           pip install -q playwright
           python3 -m playwright install --with-deps chromium > /tmp/pw.log 2>&1
-          nohup python3 -m http.server 8080 --bind 127.0.0.1 --directory build/web > /tmp/http.log 2>&1 &
+          nohup python3 .github/scripts/gzip_server.py 8080 build/web > /tmp/http.log 2>&1 &
           for k in $(seq 1 20); do curl -sf http://127.0.0.1:8080/ >/dev/null && break; sleep 1; done
           python3 .github/scripts/preview_shots.py
           (cd build/web && du -a . | sort -rn | head -60) > /tmp/shots/sizes.txt
