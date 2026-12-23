@@ -1,0 +1,50 @@
+# 🧪 branch یا dev: پشکنین + build + وێنە — چ تشت ل سەر سایتی ناهێتە گوهۆڕین
+name: Preview
+on:
+  push:
+    branches: [dev]
+permissions:
+  contents: write
+concurrency:
+  group: preview
+  cancel-in-progress: true
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter create . --platforms=web --project-name zimanpro --org com.zimanpro 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
+      - run: |
+          rm -f test/widget_test.dart
+          python3 .github/scripts/patch_web.py
+          flutter pub get 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
+      - name: Analyze (errors only)
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
+      - name: Tests
+        run: if ls test/*_test.dart >/dev/null 2>&1; then flutter test 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}; fi
+      - name: Build web
+        run: |
+          ID=${GITHUB_SHA::12}
+          flutter build web --release --base-href / --dart-define=BUILD_ID=$ID 2>&1 | tee -a build.log
+          [ ${PIPESTATUS[0]} -eq 0 ] || exit 1
+          python3 .github/scripts/post_build_web.py "$ID"
+      - name: Shots
+        timeout-minutes: 20
+        run: |
+          pip install -q playwright
+          python3 -m playwright install --with-deps chromium > /tmp/pw.log 2>&1
+          nohup python3 -m http.server 8080 --bind 127.0.0.1 --directory build/web > /tmp/http.log 2>&1 &
+          for k in $(seq 1 20); do curl -sf http://127.0.0.1:8080/ >/dev/null && break; sleep 1; done
+          python3 .github/scripts/preview_shots.py
+          (cd build/web && du -a . | sort -rn | head -60) > /tmp/shots/sizes.txt
+          cd /tmp/shots && git init -q && git checkout -q -b dev-shots && git add . \
+            && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "shots ${GITHUB_SHA::7}" \
+            && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dev-shots
+      - name: Report errors
+        if: failure()
+        run: python3 .github/scripts/report_errors.py build.log
