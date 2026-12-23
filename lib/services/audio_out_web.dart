@@ -38,7 +38,7 @@ class AudioOut {
     _src = null;
     _unlocked = false;
     try {
-      old?.close();
+      old?.close().toDart.then((_) {}, onError: (_) {});
     } catch (_) {}
   }
 
@@ -47,7 +47,7 @@ class AudioOut {
     if (_unlocked && _running) return;
     try {
       final c = _context;
-      c.resume();
+      c.resume().toDart.then((_) {}, onError: (_) {}); // گرتی بیت ➔ بێ خەلەتی
       // دەنگەکێ بێدەنگ بۆ ڤەکرنا Audio ل iOS
       final b = c.createBuffer(1, 1, 22050);
       final s = c.createBufferSource();
