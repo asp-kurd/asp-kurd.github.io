@@ -30,9 +30,11 @@ class StatsSection extends StatelessWidget {
 }
 
 BoxDecoration _cardBox() => BoxDecoration(
-      color: AppColors.card,
-      borderRadius: BorderRadius.circular(20),
-      border: Border.all(color: AppColors.fg10),
+      gradient: AppColors.royal
+          ? const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFF12295A), Color(0xFF071230)])
+          : LinearGradient(colors: [AppColors.card, AppColors.card]),
+      borderRadius: BorderRadius.circular(22),
+      border: Border.all(color: AppColors.royal ? const Color(0xFF2E569F) : AppColors.fg10, width: 1.5),
     );
 
 // ───────── 🌳 دارا تە ─────────

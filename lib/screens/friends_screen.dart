@@ -7,6 +7,7 @@ import 'package:share_plus/share_plus.dart';
 
 import '../services/sfx.dart';
 import '../services/social_service.dart';
+import '../royal.dart';
 import '../ui.dart';
 import 'widgets/combo.dart' show kuNum;
 import 'widgets/confetti.dart';
@@ -573,15 +574,12 @@ class FriendsTile extends StatelessWidget {
             if (s.friends.isNotEmpty) '${kuNum(s.friends.length)} هەڤال · ${kuNum(s.studiedToday)} ئەڤرۆ خواندینە',
             if (t != null) '${t.name}: \u2066${t.xp}/${t.goal}\u2069',
           ].join('  ·  ');
-    return Pressable(
+    return GlowCard(
       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => FriendsScreen(tab: s.friends.isEmpty && t != null ? 1 : 0))),
-      face: AppColors.card,
-      lip: AppColors.optionLip,
-      border: AppColors.fg12,
-      radius: 18,
-      padding: const EdgeInsets.fromLTRB(10, 9, 10, 9),
+      color: const Color(0xFF12B5A6),
+      padding: const EdgeInsets.fromLTRB(12, 11, 12, 11),
       child: Row(children: [
-        const EmojiPic('🤝', size: 42),
+        const EmojiPic('🤝', size: 46),
         const SizedBox(width: 10),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

@@ -7,6 +7,7 @@ import '../services/backend.dart';
 import '../services/rewards_service.dart';
 import '../services/progress_service.dart';
 import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart';
+import '../royal.dart';
 import '../ui.dart';
 import 'character_screen.dart';
 import 'onboarding_screen.dart';
@@ -399,20 +400,19 @@ class _NotifyCardState extends State<NotifyCard> {
   @override
   Widget build(BuildContext context) {
     if (!Backend.instance.registered) return const SizedBox.shrink();
-    return Container(
+    return GlowCard(
       margin: const EdgeInsets.only(bottom: 12),
-      padding: const EdgeInsets.all(14),
-      decoration: BoxDecoration(
-        gradient: const LinearGradient(colors: [Color(0xFF8E2DE2), Color(0xFF1CB0F6)]),
-        borderRadius: BorderRadius.circular(18),
-      ),
+      color: const Color(0xFFA43BF0),
+      color2: const Color(0xFF1C62F2),
+      vivid: true,
+      radius: 24,
       child: Row(children: [
-        const EmojiPic('🔔', size: 36),
+        const EmojiPic('🔔', size: 56),
         const SizedBox(width: 12),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            const Text('ئاگەهداریان ڤەکە', style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white, fontSize: 16)),
-            Text(msg ?? 'دا نامە و بیرئینانا Streak بگەهنە تە', style: TextStyle(color: AppColors.fg70, fontSize: 13)),
+            const Text('ئاگەهداریان ڤەکە', style: TextStyle(fontWeight: FontWeight.w900, color: Colors.white, fontSize: 18)),
+            Text(msg ?? 'دا نامە و بیرئینانا Streak بگەهنە تە', style: const TextStyle(color: Color(0xE6FFFFFF), fontSize: 13.5)),
           ]),
         ),
         busy
@@ -874,11 +874,11 @@ class AccountCard extends StatelessWidget {
     if (!b.enabled || !b.registered || b.isAdmin) return const SizedBox.shrink();
     if (b.hasEmail) {
       if (compact) return const SizedBox.shrink();
-      return Container(
-        padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(16)),
+      return GlowCard(
+        glow: .7,
+        radius: 22,
         child: Row(children: [
-          Text(b.provider == 'google' ? '🟢' : b.provider == 'facebook' ? '🔵' : '📧', style: const TextStyle(fontSize: 24)),
+          const EmojiPic('📧', size: 42),
           const SizedBox(width: 10),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

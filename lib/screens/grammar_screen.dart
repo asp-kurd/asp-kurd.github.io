@@ -11,6 +11,7 @@ import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/sfx.dart';
 import '../services/voice_service.dart';
+import '../royal.dart';
 import '../ui.dart';
 import 'widgets/example_card.dart';
 import 'book_screen.dart' show BookTable;
@@ -155,30 +156,26 @@ class GrammarBanner extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return InkWell(
-      borderRadius: BorderRadius.circular(22),
+    return GlowCard(
+      color: const Color(0xFF2FB63A),
+      color2: const Color(0xFF0B7F49),
+      vivid: true,
+      radius: 24,
+      padding: const EdgeInsets.fromLTRB(16, 15, 12, 15),
       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const GrammarListScreen())),
-      child: Container(
-        padding: const EdgeInsets.all(18),
-        decoration: BoxDecoration(
-          gradient: const LinearGradient(colors: [Color(0xFF58CC02), Color(0xFF1CB0F6)]),
-          borderRadius: BorderRadius.circular(22),
+      child: Row(children: [
+        const EmojiPic('📘', size: 62),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(_en ? 'English Grammar' : 'رێزمان', style: const TextStyle(fontSize: 26, height: 1.35, fontWeight: FontWeight.w900, color: Colors.white)),
+            const SizedBox(height: 4),
+            Text(_en ? 'رێزمانا ئینگلیزی ب ئینگلیزی + کوردی + راهێنان' : 'رێزمانا هەر وانەکێ ب ئەلمانی + کوردی',
+                style: const TextStyle(color: Color(0xEEFFFFFF), fontSize: 14.5, height: 1.5, fontWeight: FontWeight.w700)),
+          ]),
         ),
-        child: Row(children: [
-          const EmojiPic('📘', size: 41),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(_en ? 'English Grammar' : 'رێزمان',
-                  style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w900, color: Colors.white)),
-              const SizedBox(height: 4),
-              Text(_en ? 'رێزمانا ئینگلیزی ب ئینگلیزی + کوردی + راهێنان' : 'رێزمانا هەر وانەکێ ب ئەلمانی + کوردی',
-                  style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w600)),
-            ]),
-          ),
-          const Icon(Icons.chevron_left_rounded, color: Colors.white, size: 30),
-        ]),
-      ),
+        const Icon(Icons.chevron_right_rounded, color: Colors.white, size: 34),
+      ]),
     );
   }
 }

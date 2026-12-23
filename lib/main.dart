@@ -7,6 +7,7 @@ import 'data/curriculum.dart';
 import 'data/tr_fixes.dart';
 import 'data/tree.dart';
 import 'services/rewards_service.dart';
+import 'royal.dart';
 import 'data/examples.dart';
 import 'data/replies.dart';
 import 'data/course_plan.dart';
@@ -170,10 +171,11 @@ class ZimanProApp extends StatelessWidget {
       fontFamily: 'Roboto',
       fontFamilyFallback: const ['Shasenem', 'Sarchia'],
       colorScheme: scheme.copyWith(surface: AppColors.bg, onSurface: AppColors.fg),
-      scaffoldBackgroundColor: AppColors.bg,
+      scaffoldBackgroundColor: Colors.transparent,
+      pageTransitionsTheme: RoyalTransitions.theme,
       cardColor: AppColors.card,
       dividerColor: AppColors.fg12,
-      appBarTheme: AppBarTheme(backgroundColor: AppColors.bg, foregroundColor: AppColors.fg, elevation: 0, scrolledUnderElevation: 0),
+      appBarTheme: AppBarTheme(backgroundColor: Colors.transparent, foregroundColor: AppColors.fg, elevation: 0, scrolledUnderElevation: 0),
       navigationBarTheme: NavigationBarThemeData(backgroundColor: AppColors.card),
       dialogTheme: DialogThemeData(backgroundColor: AppColors.card, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24))),
       filledButtonTheme: FilledButtonThemeData(
@@ -524,7 +526,7 @@ class _PikoVideoDemo extends StatefulWidget {
 
 class _PikoVideoDemoState extends State<_PikoVideoDemo> {
   int bg = 0;
-  static const _bgs = [Color(0xFF131F24), Color(0xFFF4F7F8), Color(0xFF1C080C), Color(0xFFFFF6F9)];
+  static const _bgs = [Color(0xFF040C20), Color(0xFFF4F7F8), Color(0xFF1C080C), Color(0xFFFFF6F9)];
   static const _names = ['🌙 تاری', '☀️ رۆهن', '🌹 سۆر', '🌸 پەمبەیی'];
 
   @override

@@ -638,16 +638,18 @@ class DinarChip extends StatelessWidget {
       builder: (_, __) => GestureDetector(
         onTap: onTap,
         child: Container(
-          padding: const EdgeInsets.fromLTRB(4, 3, 10, 3),
+          height: 40,
+          padding: const EdgeInsets.fromLTRB(4, 3, 12, 3),
           decoration: BoxDecoration(
-            color: AppColors.gold.withValues(alpha: 0.15),
-            borderRadius: BorderRadius.circular(20),
-            border: Border.all(color: AppColors.gold.withValues(alpha: 0.6)),
+            color: AppColors.royal ? const Color(0xF0160F02) : AppColors.gold.withValues(alpha: 0.15),
+            borderRadius: BorderRadius.circular(22),
+            border: Border.all(color: AppColors.gold, width: 1.7),
+            boxShadow: [if (AppColors.royal) BoxShadow(color: AppColors.gold.withValues(alpha: .28), blurRadius: 12, spreadRadius: -3)],
           ),
           child: Row(mainAxisSize: MainAxisSize.min, children: [
-            Image.asset('$_fx/coin_s.webp', key: target ? dinarTargetKey : null, width: 24, height: 24),
-            const SizedBox(width: 4),
-            Text('${r.dinar}', style: TextStyle(fontWeight: FontWeight.w900, color: AppColors.goldText)),
+            Image.asset('$_fx/coin_s.webp', key: target ? dinarTargetKey : null, width: 31, height: 31),
+            const SizedBox(width: 6),
+            Text('${r.dinar}', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: AppColors.goldText)),
             if (r.boostActive) ...[
               const SizedBox(width: 4),
               Text('⚡×${r.xpMultiplier}', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: AppColors.accent)),

@@ -8,6 +8,7 @@ import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/voice_service.dart';
 import '../services/backend.dart';
+import '../royal.dart';
 import '../ui.dart';
 import 'account_screens.dart';
 import 'character_screen.dart';
@@ -36,24 +37,54 @@ class ProfileScreen extends StatelessWidget {
               listenable: Backend.instance,
               builder: (_, __) {
                 final nm = Backend.instance.name;
-                return Row(children: [
-                  CircleAvatar(radius: 26, backgroundColor: AppColors.chip, backgroundImage: MascotChar.forUser().img('base')),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(nm, style: const TextStyle(fontFamily: 'Sarchia', fontSize: 24, fontWeight: FontWeight.bold)),
+                // 👑 سەر: ناڤ ل ناڤەڕاستێ، کاراکتەر د بازنەکێ زێڕی دا
+                return Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
+                  GestureDetector(
+                    onTap: () => _editName(context),
+                    child: Stack(clipBehavior: Clip.none, children: [
                       Container(
-                        margin: const EdgeInsets.only(top: 2),
-                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
-                        decoration: BoxDecoration(color: AppColors.gold.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(12)),
-                        child: Text(aspHandle(nm), style: TextStyle(color: AppColors.goldText, fontWeight: FontWeight.bold, fontSize: 13)),
+                        width: 104,
+                        height: 104,
+                        padding: const EdgeInsets.all(4),
+                        decoration: BoxDecoration(shape: BoxShape.circle, gradient: goldGrad, boxShadow: [BoxShadow(color: goldDeep.withValues(alpha: .5), blurRadius: 18, spreadRadius: -2)]),
+                        child: CircleAvatar(backgroundColor: AppColors.chip, backgroundImage: MascotChar.forUser().img('base')),
+                      ),
+                      PositionedDirectional(
+                        end: -4,
+                        bottom: 0,
+                        child: Container(
+                          width: 34,
+                          height: 34,
+                          decoration: BoxDecoration(shape: BoxShape.circle, color: const Color(0xFF0A1430), border: Border.all(color: AppColors.gold, width: 1.8)),
+                          child: const Icon(Icons.edit_rounded, size: 18, color: AppColors.gold),
+                        ),
                       ),
                     ]),
                   ),
-                  IconButton(
-                    tooltip: 'گوهۆڕینا ناڤی',
-                    icon: const Icon(Icons.edit_rounded),
-                    onPressed: () => _editName(context),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(children: [
+                      const EmojiPic('👑', size: 34),
+                      FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(nm, style: TextStyle(fontFamily: 'Sarchia', fontSize: 30, height: 1.25, fontWeight: FontWeight.bold, color: AppColors.fg)),
+                      ),
+                      const SizedBox(height: 6),
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 5),
+                        decoration: BoxDecoration(
+                          color: AppColors.gold.withValues(alpha: 0.12),
+                          borderRadius: BorderRadius.circular(18),
+                          border: Border.all(color: AppColors.goldText, width: 1.6),
+                        ),
+                        child: Text(aspHandle(nm), maxLines: 1, style: TextStyle(color: AppColors.goldText, fontWeight: FontWeight.w900, fontSize: 15.5)),
+                      ),
+                    ]),
+                  ),
+                  const SizedBox(width: 10),
+                  Align(
+                    alignment: Alignment.topCenter,
+                    child: SettingsOrb(onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SettingsScreen()))),
                   ),
                 ]);
               },
@@ -62,25 +93,23 @@ class ProfileScreen extends StatelessWidget {
             // 💬 پەیوەندی ب ئەدمینی (گفتوگۆیا راستەوخۆ)
             ListenableBuilder(
               listenable: Backend.instance,
-              builder: (_, __) => InkWell(
-                borderRadius: BorderRadius.circular(18),
+              builder: (_, __) => GlowCard(
                 onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ChatScreen())),
-                child: Container(
-                  padding: const EdgeInsets.all(16),
-                  decoration: BoxDecoration(
-                    gradient: const LinearGradient(colors: [Color(0xFF1CB0F6), Color(0xFF2B70C9)]),
-                    borderRadius: BorderRadius.circular(18),
-                  ),
+                color: const Color(0xFF1C8CFF),
+                color2: const Color(0xFF0B49D0),
+                vivid: true,
+                radius: 24,
+                padding: const EdgeInsets.all(16),
                   child: Row(children: [
                     Badge(
                       isLabelVisible: Backend.instance.chatUnread > 0,
                       label: Text('${Backend.instance.chatUnread}'),
-                      child: const EmojiPic('💬', size: 41),
+                      child: const EmojiPic('💬', size: 54),
                     ),
                     const SizedBox(width: 12),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        const Text('پەیوەندی ب ئەدمینی', style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.w900)),
+                        const Text('پەیوەندی ب ئەدمینی', style: TextStyle(color: Colors.white, fontSize: 19.5, fontWeight: FontWeight.w900)),
                         const SizedBox(height: 2),
                         Text(
                           Backend.instance.chatUnread > 0
@@ -90,26 +119,22 @@ class ProfileScreen extends StatelessWidget {
                         ),
                       ]),
                     ),
-                    const Icon(Icons.chevron_left_rounded, color: Colors.white, size: 30),
+                    const Icon(Icons.chevron_right_rounded, color: Colors.white, size: 32),
                   ]),
-                ),
               ),
             ),
             // 🔗 لینکێن ASP (Facebook، TikTok … — ئەدمین ددانیت)
             const SocialLinksRow(),
             const JobBadgesRow(), // 🏅 نیشانێن کاری
             const SizedBox(height: 12),
-            ListTile(
-              tileColor: AppColors.card,
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-              leading: CircleAvatar(
-                radius: 24,
-                backgroundColor: AppColors.chip,
-                backgroundImage: MascotChar.forUser().img('base'),
+            RowCard(
+              leading: Container(
+                padding: const EdgeInsets.all(2),
+                decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: AppColors.accent, width: 2)),
+                child: CircleAvatar(radius: 26, backgroundColor: AppColors.chip, backgroundImage: MascotChar.forUser().img('base')),
               ),
-              title: Text('🦸 کاراکتەرێ من: ${MascotChar.forUser().name}', style: const TextStyle(fontWeight: FontWeight.bold)),
-              subtitle: const Text('بگوهۆڕە'),
-              trailing: const Icon(Icons.chevron_left_rounded),
+              title: 'کاراکتەرێ من: ${MascotChar.forUser().name}',
+              subtitle: 'بگوهۆڕە',
               onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const CharacterPickerScreen())),
             ),
             // 📚 بەشێن تەمامکری (ژ رێکێ هاتنە ڤێرێ)
@@ -119,14 +144,11 @@ class ProfileScreen extends StatelessWidget {
                 for (final sec in ProgressService.instance.finishedSections)
                   Padding(
                     padding: const EdgeInsets.only(top: 12),
-                    child: ListTile(
-                      tileColor: AppColors.card,
-                      shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(16), side: BorderSide(color: AppColors.green.withValues(alpha: 0.6), width: 1.5)),
-                      leading: Text(switch (sec.n) { 1 => '🌱', 2 => '🌿', _ => '🌳' }, style: const TextStyle(fontSize: 30)),
-                      title: Text('✅ ${sec.title(ProgressService.instance.nativeLang)}', style: const TextStyle(fontWeight: FontWeight.bold)),
-                      subtitle: const Text('تەمام بوو — دووبارە بکە و زێڕ بکە 🥇'),
-                      trailing: const Icon(Icons.chevron_left_rounded),
+                    child: RowCard(
+                      color: const Color(0xFF2FA84A),
+                      leading: EmojiPic(switch (sec.n) { 0 => '🔤', 1 => '🌱', 2 => '🌿', _ => '🌳' }, size: 46),
+                      title: sec.title(ProgressService.instance.nativeLang),
+                      subtitle: 'تەمام بوو — دووبارە بکە و زێڕ بکە',
                       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => FinishedSectionScreen(sec))),
                     ),
                   ),
@@ -136,34 +158,29 @@ class ProfileScreen extends StatelessWidget {
             // 📬 نامە (ژ سەرێ ماڵێ هاتنە ڤێرێ)
             ListenableBuilder(
               listenable: Backend.instance,
-              builder: (_, __) => ListTile(
-                tileColor: AppColors.card,
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+              builder: (_, __) => RowCard(
                 leading: Badge(
                   isLabelVisible: Backend.instance.unread > 0,
-                  label: Text('${Backend.instance.unread}'),
-                  child: Icon(Icons.mail_rounded, size: 30, color: AppColors.accent),
+                  label: Text('${Backend.instance.unread}', style: const TextStyle(fontWeight: FontWeight.w900)),
+                  child: const EmojiPic('📬', size: 46),
                 ),
-                title: const Text('📬 نامەیێن من', style: TextStyle(fontWeight: FontWeight.bold)),
-                subtitle: Text(Backend.instance.unread > 0 ? '${Backend.instance.unread} نامێن نوو' : 'هەمی نامە ژ ASP'),
-                trailing: const Icon(Icons.chevron_left_rounded),
+                title: 'نامەیێن من',
+                subtitle: Backend.instance.unread > 0 ? '${Backend.instance.unread} نامێن نوو' : 'هەمی نامە ژ ASP',
                 onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const InboxScreen())),
               ),
             ),
             const SizedBox(height: 12),
             // 🌍 زمانێن دی — زوو
-            Container(
+            GlowCard(
               padding: const EdgeInsets.all(16),
-              decoration: BoxDecoration(
-                gradient: LinearGradient(colors: [AppColors.accent.withValues(alpha: 0.18), AppColors.green.withValues(alpha: 0.18)]),
-                borderRadius: BorderRadius.circular(16),
-                border: Border.all(color: AppColors.accent.withValues(alpha: 0.5)),
-              ),
+              radius: 24,
+              color: const Color(0xFF2FB344),
+              color2: const Color(0xFF7ED321),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 const Row(children: [
-                  EmojiPic('🌍', size: 31),
+                  EmojiPic('🌍', size: 48),
                   SizedBox(width: 10),
-                  Expanded(child: Text('زمانێن دی ژی دێ زوو بەردەست بن!', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900))),
+                  Expanded(child: Text('زمانێن دی ژی دێ زوو بەردەست بن!', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900))),
                 ]),
                 const SizedBox(height: 6),
                 Text('نوکە: 🇩🇪 ئەلمانی و 🇬🇧 ئینگلیزی. ل نێزیک: زمانێن دی ب هەمان رێک — ب کوردیا بادینی.',
@@ -173,8 +190,11 @@ class ProfileScreen extends StatelessWidget {
                   for (final l in const ['🇫🇷 Français', '🇹🇷 Türkçe', '🇸🇦 العربية', '🇪🇸 Español', '🇳🇱 Nederlands', '🇸🇪 Svenska'])
                     Container(
                       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                      decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(20)),
-                      child: Text('$l · زوو', style: TextStyle(fontSize: 13, color: AppColors.fg70)),
+                      decoration: BoxDecoration(
+                          color: AppColors.royal ? const Color(0xB3071632) : AppColors.card,
+                          borderRadius: BorderRadius.circular(20),
+                          border: Border.all(color: AppColors.royal ? const Color(0xFF2C5A8F) : AppColors.fg12, width: 1.3)),
+                      child: Text('$l · زوو', style: TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.fg)),
                     ),
                 ]),
               ]),
@@ -184,23 +204,14 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(height: 12),
             const NotifyCard(),
           ],
-          Row(children: [
-            Expanded(
-              child: Text(tr(n, 'ئامار و پرۆفایل', 'Statistik & Profil', 'Statistics & profile'),
-                  style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
+          if (!Backend.instance.registered)
+            Align(
+              alignment: AlignmentDirectional.centerEnd,
+              child: SettingsOrb(onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SettingsScreen()))),
             ),
-            IconButton(
-              icon: const Icon(Icons.settings_rounded),
-              onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SettingsScreen())),
-            ),
-          ]),
-          Text(tr(n, 'ڤێبوونا تە یا راستەقینە', 'Deine echte Übung', 'Your real practice'),
-              style: TextStyle(color: AppColors.fg60)),
-          const SizedBox(height: 14),
+          GoldHeading(tr(n, 'ئامار', 'Statistik', 'Statistics')),
           const StatsSection(),
-          const SizedBox(height: 24),
-          Text(tr(n, '🏅 دەستکەفت', '🏅 Erfolge', '🏅 Achievements'),
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+          GoldHeading(tr(n, 'دەستکەفت', 'Erfolge', 'Achievements')),
           const SizedBox(height: 10),
           GridView.count(
             crossAxisCount: 3,
@@ -213,9 +224,9 @@ class ProfileScreen extends StatelessWidget {
                 .map((a) => Container(
                       padding: const EdgeInsets.all(8),
                       decoration: BoxDecoration(
-                        color: a.unlocked ? AppColors.gold.withValues(alpha: 0.15) : AppColors.card,
-                        borderRadius: BorderRadius.circular(14),
-                        border: Border.all(color: a.unlocked ? AppColors.gold : AppColors.fg12, width: 2),
+                        color: a.unlocked ? AppColors.gold.withValues(alpha: 0.15) : AppColors.card.withValues(alpha: .7),
+                        borderRadius: BorderRadius.circular(18),
+                        border: Border.all(color: a.unlocked ? AppColors.gold : AppColors.fg12, width: 1.6),
                       ),
                       child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
                         Opacity(opacity: a.unlocked ? 1 : 0.25, child: EmojiPic(a.emoji, size: 36)),
@@ -228,9 +239,7 @@ class ProfileScreen extends StatelessWidget {
                     ))
                 .toList(),
           ),
-          const SizedBox(height: 24),
-          Text(tr(n, '☀️ ئارمانجا رۆژانە', '☀️ Tagesziel', '☀️ Daily goal'),
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+          GoldHeading(tr(n, 'ئارمانجا رۆژانە', 'Tagesziel', 'Daily goal')),
           const SizedBox(height: 8),
           ListenableBuilder(
             listenable: p,
@@ -245,9 +254,7 @@ class ProfileScreen extends StatelessWidget {
               onSelectionChanged: (s) => p.setDailyGoal(s.first),
             ),
           ),
-          const SizedBox(height: 24),
-          Text(tr(n, '🎤 تۆمارێن دەنگێ من', '🎤 Meine Aufnahmen', '🎤 My recordings'),
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+          GoldHeading(tr(n, 'تۆمارێن دەنگێ من', 'Meine Aufnahmen', 'My recordings')),
           const SizedBox(height: 8),
           ...AppLanguage.values.map((l) {
             final c = v.countMyVoice(l, allConcepts); // تۆمار + کلۆن
@@ -259,8 +266,8 @@ class ProfileScreen extends StatelessWidget {
           }),
           const SizedBox(height: 16),
           ListTile(
-            tileColor: AppColors.card,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+            tileColor: AppColors.card.withValues(alpha: .8),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18), side: BorderSide(color: AppColors.fg12, width: 1.5)),
             leading: const Icon(Icons.translate_rounded),
             title: Text(tr(n, 'گوهۆڕینا زمانان', 'Sprachen ändern', 'Change languages')),
             subtitle: Text('${p.nativeLang.title} ➔ ${p.targetLang.title}'),
@@ -269,8 +276,8 @@ class ProfileScreen extends StatelessWidget {
           ),
           const SizedBox(height: 10),
           ListTile(
-            tileColor: AppColors.card,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+            tileColor: AppColors.card.withValues(alpha: .8),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18), side: BorderSide(color: AppColors.fg12, width: 1.5)),
             leading: const Icon(Icons.restart_alt_rounded, color: AppColors.red),
             title: Text(tr(n, 'پێشکەفتنێ ژ نوو دەستپێبکە', 'Fortschritt zurücksetzen', 'Reset progress')),
             subtitle: Text(tr(n, 'تۆمارێن دەنگی نائێنە ژێبرن', 'Aufnahmen bleiben erhalten', 'Recordings are kept')),
@@ -294,7 +301,7 @@ class ProfileScreen extends StatelessWidget {
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
               decoration: BoxDecoration(color: AppColors.chip, borderRadius: BorderRadius.circular(20)),
-              child: Text('asp 2.22', textDirection: TextDirection.ltr,
+              child: Text('asp 2.23', textDirection: TextDirection.ltr,
                   style: TextStyle(color: AppColors.fg60, fontWeight: FontWeight.bold, letterSpacing: 0.5)),
             ),
           ),

@@ -7,6 +7,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import '../data/cast.dart';
 import '../services/sfx.dart';
 import '../models.dart';
+import '../royal.dart';
 import '../ui.dart';
 import 'widgets/example_card.dart';
 import 'book_screen.dart';
@@ -85,29 +86,33 @@ class SummaryBanner extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return InkWell(
-      borderRadius: BorderRadius.circular(22),
+    return GlowCard(
+      color: const Color(0xFF7B3FF2),
+      color2: const Color(0xFF3A18B8),
+      vivid: true,
+      radius: 24,
+      padding: const EdgeInsets.fromLTRB(16, 15, 12, 15),
       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SummaryListScreen())),
-      child: Container(
-        padding: const EdgeInsets.all(18),
-        decoration: BoxDecoration(
-          gradient: const LinearGradient(colors: [Color(0xFF1CB0F6), Color(0xFF8E2DE2)]),
-          borderRadius: BorderRadius.circular(22),
+      child: Row(children: [
+        const EmojiPic('⚡', size: 62),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text.rich(
+                TextSpan(children: [TextSpan(text: 'Deutsch mit '), TextSpan(text: 'Poya', style: TextStyle(color: Color(0xFFFFE23D)))]),
+                textDirection: TextDirection.ltr,
+                style: TextStyle(fontSize: 25, fontWeight: FontWeight.w900, color: Colors.white),
+              ),
+            ),
+            const SizedBox(height: 4),
+            const Text('پوختە: هەمی رێزمانا A1 ب کورتی + شیکرنا رستان ب رەنگان',
+                style: TextStyle(color: Color(0xEEFFFFFF), fontSize: 14.5, height: 1.5, fontWeight: FontWeight.w700)),
+          ]),
         ),
-        child: const Row(children: [
-          EmojiPic('⚡', size: 41),
-          SizedBox(width: 12),
-          Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('Deutsch mit Poya — پوختە', style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900, color: Colors.white)),
-              SizedBox(height: 4),
-              Text('هەمی رێزمانا A1 ب کورتی + شیکرنا رستان ب رەنگان',
-                  style: TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w600)),
-            ]),
-          ),
-          Icon(Icons.chevron_left_rounded, color: Colors.white, size: 30),
-        ]),
-      ),
+        const Icon(Icons.chevron_right_rounded, color: Colors.white, size: 34),
+      ]),
     );
   }
 }

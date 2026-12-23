@@ -5,6 +5,7 @@ import '../models.dart';
 import '../services/backend.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
+import '../royal.dart';
 import '../ui.dart';
 import 'lesson_screen.dart';
 
@@ -91,12 +92,13 @@ class TeacherTaskCards extends StatelessWidget {
     if (tasks.isEmpty) return const SizedBox.shrink();
     return Column(children: [
       for (final (m, t) in tasks)
-        Container(
-          margin: const EdgeInsets.only(bottom: 10),
-          decoration: BoxDecoration(
-            gradient: const LinearGradient(colors: [Color(0xFF6A3DE8), Color(0xFF2B70C9)]),
-            borderRadius: BorderRadius.circular(18),
-          ),
+        GlowCard(
+          margin: const EdgeInsets.only(bottom: 12),
+          padding: EdgeInsets.zero,
+          color: const Color(0xFF7440F0),
+          color2: const Color(0xFF1F63E0),
+          vivid: true,
+          radius: 22,
           child: ListTile(
             contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
             leading: Image.asset(t.type == 'quiz' ? 'assets/img/fx/gift.webp' : 'assets/img/vocab/checklist.webp', width: 46, height: 46),

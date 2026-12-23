@@ -12,6 +12,7 @@ import '../data/pics.dart';
 import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
+import '../royal.dart';
 import '../ui.dart';
 import '../data/pronouns.dart';
 import 'course_screens.dart';
@@ -524,7 +525,7 @@ class PathFx {
   static bool goldFailed = false;
 }
 
-void _openLessonSheet(BuildContext context, PathLesson l) {
+void openLessonSheet(BuildContext context, PathLesson l) {
   final p = ProgressService.instance;
   final n = p.nativeLang;
   final done = p.lessonDone(l), gold = p.lessonGold(l);
@@ -1610,7 +1611,7 @@ void _tapLesson(BuildContext context, PathLesson l) {
               onPressed: () async {
                 Navigator.pop(ctx);
                 await p.jumpTo(st);
-                if (context.mounted) _openLessonSheet(context, st.lessons.first);
+                if (context.mounted) openLessonSheet(context, st.lessons.first);
               },
               child: Text(tr(n, 'بەلێ، بازدە', 'Ja, springen', 'Yes, jump')),
             ),
@@ -1625,7 +1626,7 @@ void _tapLesson(BuildContext context, PathLesson l) {
         content: Text(tr(n, 'پێشی وانەیا بەری ڤێ تەمام بکە 🔒', 'Schließe zuerst die vorherige Lektion ab 🔒', 'Finish the previous lesson first 🔒'))));
     return;
   }
-  _openLessonSheet(context, l);
+  openLessonSheet(context, l);
 }
 
 String _secName(int s, AppLanguage n) => tr(n, 'بەشا ${kuNum(s)}', 'Teil $s', 'Section $s');
@@ -1687,20 +1688,13 @@ class _SectionHeader extends StatelessWidget {
     final total = sec.stages.length;
     final done = sec.stages.where(p.stageDone).length;
     final gold = total > 0 && sec.stages.every(p.stageGold);
-    final colors = switch (sec.n) {
-      0 => const [Color(0xFF2E7DB5), Color(0xFF1F5A86)],
-      1 => const [Color(0xFF3F9A4B), Color(0xFF256B33)],
-      2 => const [Color(0xFF3E6FC2), Color(0xFF2A4B8D)],
-      _ => const [Color(0xFF8A4FB8), Color(0xFF5E2F86)],
-    };
-    final card = Container(
+    final color = switch (sec.n) { 0 => const Color(0xFFE9A21B), 1 => const Color(0xFF2FA84A), 2 => const Color(0xFF2B74F0), _ => const Color(0xFF9345E8) };
+    final card = GlowCard(
       margin: const EdgeInsets.only(top: 18, bottom: 16),
       padding: const EdgeInsets.all(16),
-      decoration: BoxDecoration(
-        gradient: LinearGradient(colors: gold ? const [Color(0xFFE9B23A), Color(0xFFB07A10)] : (sec.comingSoon ? [Colors.blueGrey.shade700, Colors.blueGrey.shade900] : colors)),
-        borderRadius: BorderRadius.circular(22),
-        boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.18), blurRadius: 10, offset: const Offset(0, 4))],
-      ),
+      radius: 22,
+      vivid: !AppColors.dark || gold,
+      color: sec.comingSoon ? const Color(0xFF5B6B8C) : (gold ? const Color(0xFFF0B02A) : color),
       child: Row(children: [
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -1714,14 +1708,14 @@ class _SectionHeader extends StatelessWidget {
                 borderRadius: BorderRadius.circular(6),
                 child: LinearProgressIndicator(
                   value: total == 0 ? 0 : done / total,
-                  minHeight: 8,
-                  color: const Color(0xFFFFD54F),
-                  backgroundColor: Colors.white24,
+                  minHeight: 11,
+                  color: const Color(0xFFFFC72E),
+                  backgroundColor: Colors.black.withValues(alpha: .38),
                 ),
               ),
-              const SizedBox(height: 4),
+              const SizedBox(height: 6),
               Text(tr(n, '${kuNum(done)} / ${kuNum(total)} قۆناغ', '$done / $total Stufen', '$done / $total stages'),
-                  style: const TextStyle(color: Colors.white70, fontSize: 12)),
+                  style: const TextStyle(color: Color(0xE6FFFFFF), fontSize: 13, fontWeight: FontWeight.w700)),
             ],
           ]),
         ),
@@ -1798,21 +1792,13 @@ class _StageHeader extends StatelessWidget {
     final pic = _stagePics(st).firstOrNull;
     final nDone = st.lessons.where(p.lessonDone).length, nAll = st.lessons.length;
     final titles = st.title(n).split(' · ');
-    final box = Container(
+    final box = GlowCard(
         margin: const EdgeInsets.only(top: 10, bottom: 10),
-        padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: gold ? const [Color(0xFFFFE08A), Color(0xFFF2B630), Color(0xFFC48A12)] : [_lighten(st.color, 0.06), _darken(st.color, 0.16)],
-          ),
-          borderRadius: BorderRadius.circular(22),
-          boxShadow: [
-            BoxShadow(color: gold ? _goldLip : _darken(st.color, 0.38), offset: const Offset(0, 5)),
-            if (gold) BoxShadow(color: const Color(0xFFFFC23D).withValues(alpha: 0.45), blurRadius: 18, spreadRadius: 1),
-          ],
-        ),
+        padding: const EdgeInsets.fromLTRB(14, 13, 14, 13),
+        radius: 22,
+        vivid: true,
+        glow: unlocked ? 1.3 : .5,
+        color: gold ? const Color(0xFFF2B630) : HSLColor.fromColor(st.color).withSaturation((HSLColor.fromColor(st.color).saturation * 1.35).clamp(0, 1)).toColor(),
         child: Row(children: [
           if (pic != null) ...[ConceptPic(pic, size: 62), const SizedBox(width: 12)],
           Expanded(
@@ -2041,23 +2027,24 @@ class _BoostBannerState extends State<_BoostBanner> {
     final r = RewardsService.instance;
     final n = ProgressService.instance.nativeLang;
     final left = r.boostLeft;
-    return Container(
-      margin: const EdgeInsets.only(bottom: 6, top: 4),
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-      decoration: BoxDecoration(
-        gradient: const LinearGradient(colors: [Color(0xFFB3263E), Color(0xFF5A0F1C)]),
-        borderRadius: BorderRadius.circular(16),
-        boxShadow: [BoxShadow(color: const Color(0xFFE0405E).withValues(alpha: 0.45), blurRadius: 14)],
-      ),
+    return GlowCard(
+      margin: const EdgeInsets.only(bottom: 10, top: 6),
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11),
+      color: const Color(0xFFE01E2B),
+      color2: const Color(0xFF9E0B16),
+      vivid: true,
+      glow: 1.5,
       child: Row(children: [
-        const EmojiPic('⚡', size: 29),
-        const SizedBox(width: 8),
+        const EmojiPic('⚡', size: 38),
+        const SizedBox(width: 10),
         Expanded(
           child: Text(tr(n, 'XP ×${kuNum(r.xpMultiplier)} چالاکە!', 'XP ×${r.xpMultiplier} aktiv!', 'XP ×${r.xpMultiplier} active!'),
-              style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 16)),
+              style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 18)),
         ),
         Text('${left.inMinutes}:${(left.inSeconds % 60).toString().padLeft(2, '0')}',
-            textDirection: TextDirection.ltr, style: const TextStyle(color: Color(0xFFFFD1DC), fontWeight: FontWeight.bold)),
+            textDirection: TextDirection.ltr, style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w900)),
+        const SizedBox(width: 10),
+        const EmojiPic('⏱️', size: 36),
       ]),
     );
   }

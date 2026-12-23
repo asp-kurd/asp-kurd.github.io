@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../models.dart';
 import '../services/progress_service.dart';
+import '../royal.dart';
 import '../ui.dart';
 import '../services/backend.dart';
 import '../services/rewards_service.dart';
@@ -68,7 +69,9 @@ class _HomeScreenState extends State<HomeScreen> {
         }
         return Directionality(
           textDirection: n.direction,
-          child: Scaffold(
+          child: Backdrop(
+            gold: true,
+            child: Scaffold(
             appBar: tab == 0 ? _statsBar(context) : null,
             body: IndexedStack(
               index: tab,
@@ -86,17 +89,13 @@ class _HomeScreenState extends State<HomeScreen> {
                 ProfileScreen(),
               ],
             ),
-            bottomNavigationBar: NavigationBar(
-              backgroundColor: AppColors.card,
-              selectedIndex: tab,
-              onDestinationSelected: (i) => setState(() => tab = i),
-              destinations: [
-                NavigationDestination(icon: const Icon(Icons.home_rounded), label: tr(n, 'فێربوون', 'Lernen', 'Learn')),
-                NavigationDestination(icon: const Icon(Icons.menu_book_rounded), label: tr(n, 'رێزمان', 'Grammatik', 'Grammar')),
-                NavigationDestination(icon: const Icon(Icons.sports_esports_rounded), label: tr(n, 'یاری', 'Spiele', 'Games')),
-                NavigationDestination(icon: const Icon(Icons.mic_rounded), label: tr(n, 'دەنگێ من', 'Meine Stimme', 'My Voice')),
-                NavigationDestination(icon: const Icon(Icons.person_rounded), label: tr(n, 'پرۆفایل', 'Profil', 'Profile')),
-              ],
+            bottomNavigationBar: RoyalNavBar(index: tab, onTap: (i) => setState(() => tab = i), items: [
+              (Icons.home_rounded, tr(n, 'فێربوون', 'Lernen', 'Learn')),
+              (Icons.menu_book_rounded, tr(n, 'رێزمان', 'Grammatik', 'Grammar')),
+              (Icons.sports_esports_rounded, tr(n, 'یاری', 'Spiele', 'Games')),
+              (Icons.mic_rounded, tr(n, 'دەنگێ من', 'Meine Stimme', 'My Voice')),
+              (Icons.person_rounded, tr(n, 'پرۆفایل', 'Profil', 'Profile')),
+            ]),
             ),
           ),
         );
@@ -105,30 +104,48 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   PreferredSizeWidget _statsBar(BuildContext context) {
-    Widget stat(IconData i, String v, Color c) => Row(children: [
-          Icon(i, color: c),
-          const SizedBox(width: 4),
-          Text(v, style: TextStyle(fontWeight: FontWeight.bold, color: c)),
+    void shop() => Navigator.push(context, MaterialPageRoute(builder: (_) => const ShopScreen()));
+    Widget stat(String e, String v, Color c, {Widget? icon}) => Row(mainAxisSize: MainAxisSize.min, children: [
+          icon ?? EmojiPic(e, size: 23),
+          const SizedBox(width: 5),
+          Text(v, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c)),
         ]);
     return AppBar(
       automaticallyImplyLeading: false,
-      title: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceAround,
-        children: [
-          // 🪙 دینار (گوهۆڕینا زمانی نوکە تنێ ل پرۆفایلێ یە)
-          DinarChip(target: true, onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ShopScreen()))),
-          GestureDetector(
-            onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ShopScreen())),
-            child: StreakFlame(streak: progress.streak),
+      titleSpacing: 14,
+      title: Row(children: [
+        // 🪙 دینار (گوهۆڕینا زمانی نوکە تنێ ل پرۆفایلێ یە)
+        DinarChip(target: true, onTap: shop),
+        const SizedBox(width: 10),
+        Expanded(
+          child: GestureDetector(
+            onTap: shop,
+            child: Container(
+              height: 40,
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(22),
+                color: AppColors.royal ? const Color(0xCC081634) : AppColors.card,
+                border: Border.all(color: AppColors.royal ? const Color(0xFF2E569F) : AppColors.fg12, width: 1.5),
+              ),
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
+                  StreakFlame(streak: progress.streak),
+                  const SizedBox(width: 18),
+                  stat('⚡', '${progress.xp}', AppColors.goldText),
+                  const SizedBox(width: 18),
+                  stat('❤️', '${progress.hearts}', const Color(0xFFFF6B6B)),
+                  if (progress.nextHeartIn != null) ...[
+                    const SizedBox(width: 6),
+                    Text(_mmss(progress.nextHeartIn!), style: const TextStyle(fontSize: 11, color: Color(0xFFFF6B6B))),
+                  ],
+                ]),
+              ),
+            ),
           ),
-          stat(Icons.bolt, '${progress.xp}', AppColors.gold),
-          Column(mainAxisSize: MainAxisSize.min, children: [
-            stat(Icons.favorite, '${progress.hearts}', AppColors.red),
-            if (progress.nextHeartIn != null)
-              Text(_mmss(progress.nextHeartIn!), style: const TextStyle(fontSize: 10, color: AppColors.red)),
-          ]),
-        ],
-      ),
+        ),
+      ]),
     );
   }
 }
@@ -144,14 +161,12 @@ class _LearnPath extends StatefulWidget {
 class _LearnPathState extends State<_LearnPath> {
   final _scroll = ScrollController();
   final _curKey = GlobalKey();
-  bool _scrolled = false;
   bool _showJump = false;
 
   @override
   void initState() {
     super.initState();
     _scroll.addListener(_onScroll);
-    WidgetsBinding.instance.addPostFrameCallback((_) => _toCurrent());
     SocialService.instance.addListener(_onSocial);
     _loadSocial();
   }
@@ -211,7 +226,6 @@ class _LearnPathState extends State<_LearnPath> {
       final ctx = _curKey.currentContext;
       if (ctx != null) {
         _seeking = false;
-        _scrolled = true;
         Scrollable.ensureVisible(ctx, alignment: 0.45, duration: Duration(milliseconds: animate ? 450 : 1))
             .then((_) => Future.delayed(const Duration(milliseconds: 120), () {
                   if (mounted) _onScroll();
@@ -222,7 +236,6 @@ class _LearnPathState extends State<_LearnPath> {
       final next = min(pos.pixels + pos.viewportDimension * 0.8, pos.maxScrollExtent);
       if (tries > 120 || next <= pos.pixels) {
         _seeking = false;
-        _scrolled = true;
         return;
       }
       _scroll.jumpTo(next);
@@ -243,20 +256,18 @@ class _LearnPathState extends State<_LearnPath> {
         if (mounted && (ModalRoute.of(context)?.isCurrent ?? false)) maybeCelebratePath(context);
       });
     }
-    if (!_scrolled) {
-      WidgetsBinding.instance.addPostFrameCallback((_) => _toCurrent());
-    }
-
     return Stack(children: [
       ListView(
       controller: _scroll,
       padding: const EdgeInsets.fromLTRB(20, 8, 20, 90),
       children: [
+        const AspHero(),
+        const SizedBox(height: 6),
         if (Backend.instance.registered)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: Text('${tr(n, 'سلاڤ', 'Hallo', 'Hi')} ${aspHandle(Backend.instance.name)} 👋',
-                style: const TextStyle(fontFamily: 'Sarchia', fontSize: 22, fontWeight: FontWeight.bold)),
+                textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Sarchia', fontSize: 23, fontWeight: FontWeight.bold)),
           ),
         // 🔒 هەژمارێن ب ناڤ تنێ: ٣ رۆژ — پاشان دڤێت Google / Facebook / ئیمەیل گرێبدەت
         if (Backend.instance.isGuest &&
@@ -289,18 +300,28 @@ class _LearnPathState extends State<_LearnPath> {
             ]),
           ),
         if (Backend.instance.unread > 0)
-          Card(
-            color: AppColors.tint,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: const BorderSide(color: AppColors.gold)),
-            child: ListTile(
-              leading: const EmojiPic('📬', size: 31),
-              title: Text(Backend.instance.messages.firstWhere((m) => !m.read).title,
-                  style: const TextStyle(fontWeight: FontWeight.bold)),
-              subtitle: Text(tr(n, 'نامەیەکا نوو ژ ASP', 'Neue Nachricht', 'New message')),
-              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const InboxScreen())),
-            ),
+          GlowCard(
+            margin: const EdgeInsets.only(bottom: 12),
+            color: goldDeep,
+            onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const InboxScreen())),
+            child: Row(children: [
+              const EmojiPic('🎁', size: 52),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(children: [
+                  Text(Backend.instance.messages.firstWhere((m) => !m.read).title,
+                      maxLines: 2, textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: AppColors.fg)),
+                  const SizedBox(height: 3),
+                  Text(tr(n, 'نامەیەکا نوو ژ ASP', 'Neue Nachricht', 'New message'),
+                      style: TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5, color: AppColors.goldText)),
+                ]),
+              ),
+              const SizedBox(width: 12),
+              const EmojiPic('💌', size: 40),
+            ]),
           ),
         const TeacherTaskCards(),
+        _continueCard(context, p),
         _quickRow(context, p, weak),
         if (SocialService.instance.available == true) const FriendsTile(),
         const SizedBox(height: 8),
@@ -333,36 +354,78 @@ class _LearnPathState extends State<_LearnPath> {
   Widget _examCards(BuildContext context, ProgressService p) {
     final n = p.nativeLang;
     final best = p.examBest('final');
-    Widget card(String emoji, String title, String sub, List<Color> colors, VoidCallback onTap) => Expanded(
-          child: Pressable(
+    Widget card(String emoji, String title, String sub, Color c, Color c2, VoidCallback onTap) => Expanded(
+          child: GlowCard(
             onTap: onTap,
-            face: colors.last,
-            lip: lipOf(colors.last, 0.3),
-            gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: colors),
-            radius: 20,
-            depth: 5,
-            padding: const EdgeInsets.fromLTRB(12, 11, 12, 11),
-            child: Row(children: [
-              EmojiPic(emoji, size: 42),
-              const SizedBox(width: 9),
-              Expanded(
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 15, color: Colors.white)),
-                  Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, color: Colors.white70, fontWeight: FontWeight.w700)),
-                ]),
-              ),
+            color: c,
+            color2: c2,
+            vivid: true,
+            radius: 22,
+            padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Center(child: EmojiPic(emoji, size: 74)),
+              const SizedBox(height: 8),
+              Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: Colors.white)),
+              const SizedBox(height: 2),
+              Row(children: [
+                Expanded(
+                  child: Text(sub,
+                      maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, color: Color(0xDDFFFFFF), fontWeight: FontWeight.w700)),
+                ),
+                const RoundArrow(),
+              ]),
             ]),
           ),
         );
-    return Row(children: [
-      card('🎯', tr(n, 'تاقیکرنا ئاستی', 'Einstufungstest', 'Placement test'),
-          p.placementDone ? tr(n, 'جارەکا دی تاقی بکە', 'Nochmal', 'Try again') : tr(n, 'تو چەند دزانی؟', 'Was kannst du?', 'What do you know?'),
-          const [Color(0xFF1CB0F6), Color(0xFF2B70C9)], () => openPlacement(context)),
-      const SizedBox(width: 10),
-      card('🏆', tr(n, 'ئەزموونا A1', 'Prüfung A1', 'A1 exam'),
-          best == null ? tr(n, 'وەکی Goethe', 'wie Goethe', 'Goethe style') : '${tr(n, 'باشترین', 'Beste', 'Best')}: $best%',
-          const [Color(0xFFFFC800), Color(0xFFFF9600)], () => openFinalExam(context)),
-    ]);
+    return IntrinsicHeight(
+      child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        card('🎯', tr(n, 'تاقیکرنا ئاستی', 'Einstufungstest', 'Placement test'),
+            p.placementDone ? tr(n, 'جارەکا دی تاقی بکە', 'Nochmal', 'Try again') : tr(n, 'تو چەند دزانی؟', 'Was kannst du?', 'What do you know?'),
+            const Color(0xFF1B8CFF), const Color(0xFF1149C9), () => openPlacement(context)),
+        const SizedBox(width: 12),
+        card('🏆', tr(n, 'ئەزموونا A1', 'Prüfung A1', 'A1 exam'),
+            best == null ? tr(n, 'وەکی Goethe', 'wie Goethe', 'Goethe style') : '${tr(n, 'باشترین', 'Beste', 'Best')}: $best%',
+            const Color(0xFFFFA51F), const Color(0xFFD96A00), () => openFinalExam(context)),
+      ]),
+    );
+  }
+
+  /// ▶️ ژ وێرێ یا تو لێ: وانەیا نوکە
+  Widget _continueCard(BuildContext context, ProgressService p) {
+    final l = p.currentLesson;
+    if (l == null) return const SizedBox.shrink();
+    final n = p.nativeLang;
+    final done = p.coursesDone(l);
+    return GlowCard(
+      margin: const EdgeInsets.only(bottom: 12),
+      color: const Color(0xFF35B53C),
+      color2: const Color(0xFF12873A),
+      vivid: true,
+      radius: 22,
+      onTap: () => openLessonSheet(context, l),
+      child: Row(children: [
+        Container(
+          width: 54,
+          height: 54,
+          decoration: BoxDecoration(shape: BoxShape.circle, color: Colors.white, boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: .25), blurRadius: 8, offset: const Offset(0, 3))]),
+          child: const Icon(Icons.play_arrow_rounded, size: 40, color: Color(0xFF1E9A33)),
+        ),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(done == 0 && l.stage.gIndex == 0 && l.index == 0 ? tr(n, 'دەستپێبکە', 'Los geht’s', 'Start') : tr(n, 'بەردەوام بە', 'Weiterlernen', 'Continue'),
+                style: const TextStyle(color: Color(0xE6FFFFFF), fontSize: 13.5, fontWeight: FontWeight.w800)),
+            Text(l.unit.title(n).replaceFirst(RegExp(r'^(قۆناغا [٠-٩]+: |Einheit \d+: |Unit \d+: )'), ''),
+                maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: Colors.white, fontSize: 18.5, fontWeight: FontWeight.w900, height: 1.4)),
+            const SizedBox(height: 7),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: LinearProgressIndicator(value: l.courses == 0 ? 0 : done / l.courses, minHeight: 8, color: const Color(0xFFFFE066), backgroundColor: Colors.black.withValues(alpha: .28)),
+            ),
+          ]),
+        ),
+      ]),
+    );
   }
 
   /// 🔁 دووبارەکرن · خەلەتی · ڕاهێنانا ئازاد · 💼 کار — کارتێن بچووک، دوو ل ڕەخ ئێک
@@ -370,15 +433,15 @@ class _LearnPathState extends State<_LearnPath> {
     final n = p.nativeLang;
     final tiles = <Widget>[
       if (p.dueConcepts.isNotEmpty)
-        _mini('🔁', AppColors.green, tr(n, 'دووبارەکرن', 'Wiederholen', 'Review'),
+        _mini('🔁', const Color(0xFF2FB344), tr(n, 'دووبارەکرن', 'Wiederholen', 'Review'),
             tr(n, '${p.dueConcepts.length} پەیڤ', '${p.dueConcepts.length} Wörter', '${p.dueConcepts.length} words'),
             () => Navigator.push(context,
                 MaterialPageRoute(builder: (_) => GameSessionScreen(kind: null, concepts: p.dueConcepts.take(10).toList()))),
             highlight: true),
       if (weak.isNotEmpty)
-        _mini('🎯', AppColors.orange, tr(n, 'خەلەتی', 'Fehler', 'Mistakes'),
+        _mini('🏅', const Color(0xFFE8891C), tr(n, 'خەلەتی', 'Fehler', 'Mistakes'),
             tr(n, '${weak.length} پەیڤ', '${weak.length} Wörter', '${weak.length} words'), () => _open(context, null, weak)),
-      _mini('🏋️', AppColors.accent, tr(n, 'ڕاهێنانا ئازاد', 'Freies Training', 'Free practice'),
+      _mini('🏋️', const Color(0xFF1E90FF), tr(n, 'ڕاهێنانا ئازاد', 'Freies Training', 'Free practice'),
           tr(n, '٨ پەیڤ', '8 Wörter', '8 words'), () {
         final pool = [
           for (final l in pathLessons)
@@ -388,7 +451,7 @@ class _LearnPathState extends State<_LearnPath> {
         _open(context, null, pool.take(8).toList());
       }),
       if (p.targetLang == AppLanguage.german)
-        _mini('💼', const Color(0xFFCE82FF), tr(n, 'پەیڤێن کاری', 'Beruf', 'Work words'),
+        _mini('💼', const Color(0xFF9A4DFF), tr(n, 'پەیڤێن کاری', 'Beruf', 'Work words'),
             tr(n, '١٤ کار · A1', '14 Berufe · A1', '14 jobs · A1'),
             () => Navigator.push(context, MaterialPageRoute(builder: (_) => const JobsScreen()))),
     ];
@@ -399,7 +462,7 @@ class _LearnPathState extends State<_LearnPath> {
           child: IntrinsicHeight(
             child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               Expanded(child: tiles[i]),
-              const SizedBox(width: 10),
+              const SizedBox(width: 12),
               Expanded(child: i + 1 < tiles.length ? tiles[i + 1] : const SizedBox()),
             ]),
           ),
@@ -407,21 +470,19 @@ class _LearnPathState extends State<_LearnPath> {
     ]);
   }
 
-  Widget _mini(String emoji, Color color, String title, String sub, VoidCallback onTap, {bool highlight = false}) => Pressable(
+  Widget _mini(String emoji, Color color, String title, String sub, VoidCallback onTap, {bool highlight = false}) => GlowCard(
         onTap: onTap,
-        face: AppColors.card,
-        lip: highlight ? lipOf(color, 0.2) : AppColors.optionLip,
-        border: highlight ? color : AppColors.fg12,
-        radius: 18,
-        padding: const EdgeInsets.fromLTRB(10, 9, 10, 9),
+        color: color,
+        vivid: highlight,
+        padding: const EdgeInsets.fromLTRB(10, 11, 10, 11),
         child: Row(children: [
-          EmojiPic(emoji, size: 38),
+          EmojiPic(emoji, size: 44),
           const SizedBox(width: 9),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
-              Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 14.5, color: AppColors.fg)),
+              Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 15, color: GlowCard.ink(highlight))),
               const SizedBox(height: 1),
-              Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: highlight ? color : AppColors.fg60, fontSize: 12.5, fontWeight: FontWeight.w700)),
+              Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: GlowCard.ink2(highlight), fontSize: 13, fontWeight: FontWeight.w700)),
             ]),
           ),
         ]),

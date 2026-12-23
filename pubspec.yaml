@@ -77,6 +77,7 @@ flutter:
     # 🖼️ وێنەیێن 3D: پەیڤ، دینار، ئاگر/قەشا
     - assets/img/vocab/
     - assets/img/emoji/
+    - assets/img/ui/
     - assets/img/fx/
     # دەنگێن یاریێ (دروست، خەلەت، تەمام ...)
     - assets/sfx/

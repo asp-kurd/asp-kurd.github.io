@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../data/curriculum.dart';
 import '../../models.dart';
 import '../../services/progress_service.dart';
+import '../../royal.dart';
 import '../../ui.dart';
 import '../settings_screen.dart';
 import 'game_kind.dart';
@@ -29,15 +30,24 @@ class GamesHubScreen extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(18, 14, 18, 40),
             children: [
               Row(children: [
-                Expanded(
-                  child: Text(tr(n, 'کێمەکێ ڤێبوون، هەر رۆژ', 'Ein bisschen Übung, jeden Tag', 'A little practice, every day'),
-                      style: TextStyle(color: AppColors.accent, fontWeight: FontWeight.w600)),
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 7),
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(22),
+                    color: AppColors.card.withValues(alpha: .8),
+                    border: Border.all(color: AppColors.accent.withValues(alpha: .6), width: 1.5),
+                  ),
+                  child: Row(mainAxisSize: MainAxisSize.min, children: [
+                    const EmojiPic('📈', size: 22),
+                    const SizedBox(width: 8),
+                    Text(tr(n, 'کێمەکێ ڤێبوون، هەر رۆژ', 'Jeden Tag ein bisschen', 'A little, every day'),
+                        style: TextStyle(color: AppColors.accent, fontWeight: FontWeight.w800, fontSize: 14)),
+                  ]),
                 ),
-                IconButton(
-                  icon: Icon(Icons.settings_rounded, color: AppColors.fg70),
-                  onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SettingsScreen())),
-                ),
+                const Spacer(),
+                SettingsOrb(onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SettingsScreen()))),
               ]),
+              const SizedBox(height: 14),
               Text(tr(n, 'بلا ب پەیڤان یاری بکەین ✨', 'Lass uns mit Wörtern spielen ✨', "Let's play with words ✨"),
                   style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900, height: 1.2)),
               const SizedBox(height: 6),
@@ -92,9 +102,7 @@ class GamesHubScreen extends StatelessWidget {
               if (p.targetLang == AppLanguage.german)
                 _bigTile(context, '🎓', 'Goethe A1 — Modelltest', 'ئەزموونەکا تەمام وەکی یا ڕاستی ب دەمژمێر', const Color(0xFFFF4B4B), const GoetheMockScreen(), wide: true),
               const SizedBox(height: 18),
-              Text(tr(n, 'رێکێن دی یێن یاریێ', 'Mehr Spiele', 'More ways to play'),
-                  style: const TextStyle(fontSize: 21, fontWeight: FontWeight.bold)),
-              const SizedBox(height: 12),
+              GoldHeading(tr(n, 'رێکێن دی یێن یاریێ', 'Mehr Spiele', 'More ways to play'), padding: const EdgeInsets.only(bottom: 12)),
               LayoutBuilder(builder: (context, box) {
                 final w = (box.maxWidth - 12) / 2;
                 return Wrap(spacing: 12, runSpacing: 12, children: [
@@ -114,22 +122,18 @@ class GamesHubScreen extends StatelessWidget {
 
   Widget _heroCard(BuildContext context, AppLanguage n) {
     final preview = allConcepts.where((c) => c.emoji.isNotEmpty).take(40).toList()..shuffle();
-    return InkWell(
-      borderRadius: BorderRadius.circular(20),
+    return GlowCard(
       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const GamePathScreen(kind: GameKind.pickPicture))),
-      child: Container(
-        padding: const EdgeInsets.all(18),
-        decoration: BoxDecoration(
-          color: AppColors.card,
-          borderRadius: BorderRadius.circular(20),
-          border: Border.all(color: AppColors.accent.withValues(alpha: 0.5), width: 1.5),
-        ),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      color: goldDeep,
+      glow: 1.4,
+      radius: 26,
+      padding: const EdgeInsets.all(18),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
             for (final c in preview.take(3))
-              Padding(padding: const EdgeInsetsDirectional.only(end: 14), child: EmojiPic(c.pic, size: 53)),
+              Padding(padding: const EdgeInsetsDirectional.only(end: 14), child: EmojiPic(c.pic, size: 62)),
             const Spacer(),
-            Icon(Icons.chevron_right_rounded, color: AppColors.fg54),
+            const RoundArrow(size: 34),
           ]),
           const SizedBox(height: 10),
           Text(tr(n, 'جهەکێ باش بۆ دەستپێکێ', 'Ein guter Anfang', 'A good place to start'),
@@ -146,39 +150,35 @@ class GamesHubScreen extends StatelessWidget {
           Text(tr(n, 'ئێک وێنە. ئێک پەیڤ. ب لەزا خۆ.', 'Ein Bild. Ein Wort. Dein Tempo.', 'One picture. One word. Your pace.'),
               style: TextStyle(color: AppColors.fg60)),
         ]),
-      ),
     );
   }
 
   Widget _bigTile(BuildContext context, String emoji, String title, String sub, Color color, Widget page, {bool wide = false}) {
-    return InkWell(
-      borderRadius: BorderRadius.circular(18),
+    final ink = AppColors.dark ? Color.lerp(color, Colors.white, .22)! : lipOf(color, .22);
+    final t = Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: ink));
+    final d = Text(sub, maxLines: 2, style: TextStyle(color: AppColors.fg70, fontSize: 13, height: 1.45, fontWeight: FontWeight.w600));
+    return GlowCard(
+      color: color,
+      radius: 22,
       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => page)),
-      child: Container(
-        padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(
-          color: color.withValues(alpha: 0.13),
-          borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: color.withValues(alpha: 0.7), width: 1.5),
-        ),
-        child: wide
-            ? Row(children: [
-                EmojiPic(emoji, size: 41),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(title, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: color)),
-                    Text(sub, style: TextStyle(color: AppColors.fg60, fontSize: 13)),
-                  ]),
-                ),
-              ])
-            : Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                EmojiPic(emoji, size: 36),
-                const SizedBox(height: 6),
-                Text(title, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: color)),
-                Text(sub, maxLines: 2, style: TextStyle(color: AppColors.fg60, fontSize: 12)),
-              ]),
-      ),
+      child: wide
+          ? Row(children: [
+              EmojiPic(emoji, size: 54),
+              const SizedBox(width: 14),
+              Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [t, d])),
+              const SizedBox(width: 8),
+              RoundArrow(size: 30, color: ink),
+            ])
+          : Column(crossAxisAlignment: CrossAxisAlignment.center, children: [
+              EmojiPic(emoji, size: 60),
+              const SizedBox(height: 8),
+              t,
+              const SizedBox(height: 3),
+              SizedBox(
+                height: 38,
+                child: Row(children: [Expanded(child: d), const SizedBox(width: 6), RoundArrow(size: 28, color: ink)]),
+              ),
+            ]),
     );
   }
 
@@ -195,42 +195,41 @@ class GamesHubScreen extends StatelessWidget {
       required String subtitle,
       required int count,
       VoidCallback? onTap}) {
-    return Card(
-      color: AppColors.card,
-      margin: const EdgeInsets.only(bottom: 10),
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16),
-        side: BorderSide(color: count > 0 ? color.withValues(alpha: 0.6) : Colors.transparent),
-      ),
-      child: ListTile(
-        leading: Icon(icon, color: color, size: 30),
-        title: Text(title, style: TextStyle(fontWeight: FontWeight.bold, color: count > 0 ? color : AppColors.fg)),
-        subtitle: Text(subtitle, style: TextStyle(color: AppColors.fg54)),
-        trailing: count > 0
-            ? Container(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(12)),
-                child: Text('$count', style: const TextStyle(fontWeight: FontWeight.bold, color: Colors.white)),
-              )
-            : null,
-        onTap: onTap,
-      ),
+    final on = count > 0;
+    final c = on ? color : const Color(0xFF4A6296);
+    return GlowCard(
+      margin: const EdgeInsets.only(bottom: 12),
+      padding: const EdgeInsets.fromLTRB(14, 13, 14, 13),
+      color: c,
+      glow: on ? 1.1 : .4,
+      onTap: onTap,
+      child: Row(children: [
+        Icon(icon, color: AppColors.dark ? Color.lerp(c, Colors.white, .15) : c, size: 42),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(title,
+                style: TextStyle(fontWeight: FontWeight.w900, fontSize: 18, color: on ? (AppColors.dark ? Color.lerp(c, Colors.white, .25) : lipOf(c, .15)) : AppColors.fg)),
+            Text(subtitle, style: TextStyle(color: AppColors.fg70, fontSize: 13.5, height: 1.5, fontWeight: FontWeight.w600)),
+          ]),
+        ),
+        if (on) ...[
+          Container(width: 1.4, height: 38, margin: const EdgeInsets.symmetric(horizontal: 12), color: c.withValues(alpha: .6)),
+          GlowOrb(color: c, size: 46, child: Text('$count', style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: Colors.white))),
+        ],
+      ]),
     );
   }
 
   Widget _gameCard(BuildContext context, GameKind g, AppLanguage n, ProgressService p) {
     final stars = p.totalStars(g.id);
-    return InkWell(
-      borderRadius: BorderRadius.circular(18),
+    return GlowCard(
       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => GamePathScreen(kind: g))),
-      child: Container(
-        height: 190,
-        padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(
-          color: AppColors.card,
-          borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: AppColors.fg10),
-        ),
+      color: g.color,
+      radius: 22,
+      glow: .7,
+      child: SizedBox(
+        height: 164,
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
             Container(
@@ -241,7 +240,7 @@ class GamesHubScreen extends StatelessWidget {
               child: EmojiPic(g.emoji, size: 38),
             ),
             const Spacer(),
-            Icon(Icons.chevron_right_rounded, color: AppColors.fg38),
+            RoundArrow(size: 26, color: AppColors.dark ? Color.lerp(g.color, Colors.white, .3)! : lipOf(g.color, .15)),
           ]),
           const Spacer(),
           Text(g.title(n), maxLines: 2, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold)),

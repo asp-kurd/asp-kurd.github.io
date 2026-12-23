@@ -8,6 +8,7 @@ import 'widgets/combo.dart' show kuNum;
 import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/voice_service.dart';
+import '../royal.dart';
 import '../ui.dart';
 import 'widgets/example_card.dart';
 import 'grammar_screen.dart';
@@ -179,78 +180,83 @@ class _BookScreenState extends State<BookScreen> {
 
   Widget _cover(int done, AppLanguage n) {
     final total = bookChapters.length;
-    return Container(
-      padding: const EdgeInsets.all(20),
-      decoration: BoxDecoration(
-        gradient: const LinearGradient(
-          begin: Alignment.topRight,
-          end: Alignment.bottomLeft,
-          colors: [Color(0xFFED2024), Color(0xFFFFC800), Color(0xFF278E43)],
-        ),
-        borderRadius: BorderRadius.circular(22),
-      ),
+    return GlowCard(
+      padding: const EdgeInsets.fromLTRB(18, 18, 18, 16),
+      radius: 24,
+      vivid: true,
+      color: const Color(0xFFFF7A12),
+      color2: const Color(0xFFC23A05),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        const Row(children: [
-          EmojiPic('📖', size: 41),
-          SizedBox(width: 10),
+        Row(children: [
+          const EmojiPic('📖', size: 66),
+          const SizedBox(width: 14),
           Expanded(
-            child: Text('Deutsch mit Poya',
-                textDirection: TextDirection.ltr,
-                textAlign: TextAlign.right,
-                style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: Colors.white)),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              const _PoyaTitle(size: 26),
+              const SizedBox(height: 4),
+              Text(tr(n, 'رێبەرا ئەلمانی ب بادینی — ژ سفرێ هەتا A2', 'Deutsch-Grammatik auf Badini — von 0 bis A2', 'German grammar in Badini — from zero to A2'),
+                  style: const TextStyle(color: Colors.white, fontSize: 14.5, height: 1.5, fontWeight: FontWeight.w700)),
+            ]),
           ),
         ]),
-        const SizedBox(height: 6),
-        Text(tr(n, 'رێبەرا ئەلمانی ب بادینی — ژ سفرێ هەتا A2', 'Deutsch-Grammatik auf Badini — von 0 bis A2',
-                'German grammar in Badini — from zero to A2'),
-            style: const TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.w600)),
         const SizedBox(height: 14),
         ClipRRect(
-          borderRadius: BorderRadius.circular(8),
+          borderRadius: BorderRadius.circular(9),
           child: LinearProgressIndicator(
             value: total == 0 ? 0 : done / total,
-            minHeight: 10,
-            backgroundColor: Colors.black26,
-            valueColor: const AlwaysStoppedAnimation(Colors.white),
+            minHeight: 12,
+            backgroundColor: Colors.black.withValues(alpha: .35),
+            valueColor: const AlwaysStoppedAnimation(Color(0xFFFFD23B)),
           ),
         ),
-        const SizedBox(height: 6),
-        Text(tr(n, '$done ژ $total بەشان هاتنە خواندن', '$done von $total Kapiteln gelesen', '$done of $total chapters read'),
-            style: const TextStyle(color: Colors.white)),
+        const SizedBox(height: 7),
+        Text(tr(n, '${kuNum(done)} ژ ${kuNum(total)} بەشان هاتنە خواندن', '$done von $total Kapiteln gelesen', '$done of $total chapters read'),
+            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
       ]),
     );
   }
 
-  Widget _partHeader(String t) => Padding(
-        padding: const EdgeInsets.only(top: 18, bottom: 8),
-        child: Text(t, style: TextStyle(color: AppColors.fg70, fontWeight: FontWeight.bold, fontSize: 15)),
-      );
+  Widget _partHeader(String t) => GoldHeading(t);
 
   Widget _chapterTile(BuildContext context, int i) {
     final c = bookChapters[i];
     final (no, name) = c.split;
     final read = bp.read.contains(c.id);
-    return Card(
-      color: AppColors.card,
-      margin: const EdgeInsets.only(bottom: 10),
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16),
-        side: BorderSide(color: read ? AppColors.green : Colors.transparent, width: 1.5),
-      ),
-      child: ListTile(
-        contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-        leading: CircleAvatar(
-          radius: 22,
-          backgroundColor: c.color,
-          child: Icon(read ? Icons.check_rounded : c.icon, color: Colors.white),
+    return GlowCard(
+      margin: const EdgeInsets.only(bottom: 11),
+      padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+      color: read ? const Color(0xFF2FA84A) : const Color(0xFF2B66D9),
+      glow: .6,
+      onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => ChapterScreen(index: i))),
+      child: Row(children: [
+        GlowOrb(color: c.color, size: 50, child: Icon(read ? Icons.check_rounded : c.icon, color: Colors.white, size: 26)),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(name, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, height: 1.5, color: AppColors.fg)),
+            if (no.isNotEmpty) Text(no, style: TextStyle(color: AppColors.fg60, fontSize: 13.5)),
+          ]),
         ),
-        title: Text(name, style: const TextStyle(fontWeight: FontWeight.bold)),
-        subtitle: no.isEmpty ? null : Text(no, style: TextStyle(color: AppColors.fg54)),
-        trailing: const Icon(Icons.chevron_right_rounded),
-        onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => ChapterScreen(index: i))),
-      ),
+        const SizedBox(width: 8),
+        Icon(Icons.chevron_right_rounded, color: AppColors.fg70, size: 28),
+      ]),
     );
   }
+}
+
+/// «Deutsch mit Poya» — ناڤ ب زەردێ گەش
+class _PoyaTitle extends StatelessWidget {
+  final double size;
+  const _PoyaTitle({required this.size});
+  @override
+  Widget build(BuildContext context) => FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Text.rich(
+          const TextSpan(children: [TextSpan(text: 'Deutsch mit '), TextSpan(text: 'Poya', style: TextStyle(color: Color(0xFFFFE23D)))]),
+          textDirection: TextDirection.ltr,
+          style: TextStyle(fontSize: size, fontWeight: FontWeight.w900, color: Colors.white),
+        ),
+      );
 }
 
 // ───────── خواندنا بەشەکێ ─────────
