@@ -1,0 +1,57 @@
+"""📸 وێنەیێن پشکنینێ بۆ branch یا dev: لیست ل .github/preview.json (بێ وەشاندنێ ل سەر سایتی).
+هەر پەڕەک: [ناڤ, query, [پێنگاڤ…]] — پێنگاڤ: ["click",x,y] ["wait",s] ["shot",پاشگر] ["wheel",dy] ["type",دەق] ["key",Enter] ["burst",n,dt]"""
+import json, os, time
+from playwright.sync_api import sync_playwright
+
+out = "/tmp/shots"
+os.makedirs(out, exist_ok=True)
+pages = json.load(open(".github/preview.json", encoding="utf-8"))
+with sync_playwright() as p:
+    b = p.chromium.launch(args=["--use-gl=swiftshader", "--enable-unsafe-swiftshader"])
+    for name, q, steps in pages:
+        pg = b.new_page(viewport={"width": 402, "height": 874}, device_scale_factor=1.5)
+        logs = []
+        pg.on("console", lambda m: logs.append(f"[{m.type}] {m.text}"))
+        pg.on("pageerror", lambda e: logs.append(f"[pageerror] {e}"))
+        try:
+            pg.goto(f"http://127.0.0.1:8080/?{q}", wait_until="networkidle", timeout=60000)
+            time.sleep(5)
+            pg.screenshot(path=f"{out}/{name}.png")
+            for s in steps:
+                k = s[0]
+                if k == "click": pg.mouse.click(s[1], s[2])
+                elif k == "drag":
+                    pg.mouse.move(s[1], s[2]); pg.mouse.down(); pg.mouse.move(s[3], s[4], steps=12); pg.mouse.up()
+                elif k == "wait": time.sleep(s[1])
+                elif k == "shot": pg.screenshot(path=f"{out}/{name}_{s[1]}.png")
+                elif k == "wheel":
+                    pg.mouse.move(200, 450); pg.mouse.wheel(0, s[1]); time.sleep(0.7)
+                elif k == "type": pg.keyboard.type(s[1], delay=35)
+                elif k == "key": pg.keyboard.press(s[1])
+                elif k == "burst":
+                    for i in range(s[1]):
+                        pg.screenshot(path=f"{out}/{name}_b{i}.png"); time.sleep(s[2])
+        except Exception as e:
+            logs.append(f"[fail] {e}")
+        open(f"{out}/{name}.log", "w").write("\n".join(l for l in logs if "GL Driver" not in l)[:6000])
+        pg.close()
+    # ⏱️ دەمێ دەستپێکێ ب ئینتەرنێتەکا ٤G یا هێدی (٥ Mbps، ٧٠ms) — ٢ جاران
+    res = []
+    for k in range(2):
+        cx = b.new_context(viewport={"width": 402, "height": 874})
+        pg = cx.new_page()
+        cd = cx.new_cdp_session(pg)
+        cd.send("Network.enable")
+        cd.send("Network.emulateNetworkConditions", {"offline": False, "latency": 70, "downloadThroughput": 5e6 / 8, "uploadThroughput": 2e6 / 8})
+        size = [0]
+        cd.on("Network.loadingFinished", lambda e: size.__setitem__(0, size[0] + e.get("encodedDataLength", 0)))
+        pg.add_init_script("window.__t0=performance.now();window.addEventListener('flutter-first-frame',function(){window.__ff=performance.now()-window.__t0;});")
+        pg.goto("http://127.0.0.1:8080/?demo=home&quiet=1", wait_until="domcontentloaded", timeout=90000)
+        for _ in range(400):
+            if pg.evaluate("window.__ff||0"): break
+            time.sleep(0.2)
+        res.append(f"first-frame={pg.evaluate('Math.round(window.__ff||-1)')}ms bytes-until-then={size[0]/1e6:.2f}MB")
+        cx.close()
+    open(f"{out}/timing.txt", "w").write("\n".join(res))
+    b.close()
+print("preview shots ok")
