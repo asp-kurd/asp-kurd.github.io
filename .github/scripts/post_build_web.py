@@ -38,3 +38,10 @@ for ic in man.get("icons", []):
     ic["src"] = "/" + ic["src"].lstrip("/")
 (adm / "manifest.json").write_text(json.dumps(man, ensure_ascii=False, indent=2), encoding="utf-8")
 print("admin page: /asp-d7k2/")
+
+# 🔊 دەنگ ب هەمان لینکی دمینن (assets/assets/tts/…) بەلێ نە د AssetManifest دا ➔ دەستپێکا زووتر
+import shutil
+src, dst = Path("assets/tts"), web / "assets/assets/tts"
+if src.exists() and not dst.exists():
+    shutil.copytree(src, dst)
+    print("tts copied:", sum(1 for _ in dst.rglob("*.mp3")))

@@ -28,6 +28,8 @@ dependencies:
   share_plus: ^10.1.0
   # هەلبژارتنا voice_pack.zip ژ مۆبایلێ (بێ پێدڤی ب کۆمپیوتەری)
   file_picker: ^8.1.2
+  # 🔳 کۆدێ QR (ڤەخواندنا هەڤالان)
+  qr: ^3.0.1
   # ڤەکرنا zip
   archive: ^3.6.1
 
@@ -48,6 +50,7 @@ flutter:
     - assets/piko/anim/
     - assets/mascot/
     # دەنگێ AI (Piper / MMS) — ب GitHub Actions دهێتە دروستکرن
+    - assets/tts_index.bin
     - assets/tts/de/
     - assets/tts/en/
     - assets/tts/ku/

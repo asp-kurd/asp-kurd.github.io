@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'data/book.dart';
 import 'data/cloze_bank.dart';
 import 'data/curriculum.dart';
+import 'data/tr_fixes.dart';
 import 'data/tree.dart';
 import 'services/rewards_service.dart';
 import 'data/examples.dart';
@@ -12,6 +13,7 @@ import 'screens/account_screens.dart';
 import 'screens/profile_screen.dart';
 import 'screens/admin_cast.dart';
 import 'screens/admin_screens.dart';
+import 'screens/admin_translations.dart';
 import 'services/backend.dart';
 import 'services/push_stub.dart' if (dart.library.js_interop) 'services/push_web.dart';
 import 'services/updater_stub.dart' if (dart.library.js_interop) 'services/updater_web.dart';
@@ -20,6 +22,7 @@ import 'screens/book_screen.dart';
 import 'screens/games/extra_games.dart';
 import 'screens/games/games_hub.dart';
 import 'screens/games/goethe_mock.dart';
+import 'screens/friends_screen.dart';
 import 'screens/grammar_screen.dart';
 import 'screens/voice_backup_screen.dart';
 import 'screens/home_screen.dart';
@@ -38,6 +41,7 @@ import 'screens/onboarding_screen.dart';
 import 'services/clone_service.dart';
 import 'services/progress_service.dart';
 import 'services/sfx.dart';
+import 'services/social_service.dart';
 import 'data/cast.dart';
 import 'data/glossary.dart';
 import 'data/links.dart';
@@ -76,6 +80,7 @@ Future<void> main() async {
     runApp(const MaterialApp(debugShowCheckedModeBanner: false, home: OAuthDoneScreen()));
     return;
   }
+  unawaited(SocialService.rememberInvite()); // 🔗 ?f=… / ?t=…
   startAutoUpdate(const String.fromEnvironment('BUILD_ID'));
   await Backend.instance.init();
   // ⚡ هەمی پێکڤە (نە ل دویڤ ئێک) ➔ ئەپ زووتر ڤەدبیت
@@ -89,7 +94,7 @@ Future<void> main() async {
   await Future.wait<void>([
     Backend.instance.contentOverride('curriculum', fresh: false).then(loadCurriculum),
     loadClozeBank(),
-    loadExamples(),
+    TrFixes.load().then((_) => loadExamples()),
     loadBook(),
     Exams.load(),
     RewardsService.instance.init(),
@@ -288,6 +293,13 @@ class ZimanProApp extends StatelessWidget {
           ]))),
       'league' => const LeaguePreviewScreen(),
       'ceremony' => const LeagueCeremony(),
+      'friends' || 'team' || 'noteam' => () {
+          SocialService.instance.demo(withTeam: d != 'noteam');
+          return FriendsScreen(tab: d == 'friends' ? 0 : 1, offline: true);
+        }(),
+      'tradmin' => Directionality(
+          textDirection: TextDirection.rtl,
+          child: Scaffold(appBar: AppBar(title: const Text('✅ وەرگێڕان')), body: const TranslationReviewTab(offline: true))),
       'castadmin' => Directionality(
           textDirection: TextDirection.rtl,
           child: Scaffold(appBar: AppBar(title: const Text('👥 کاراکتەر')), body: const CastAdminTab(offline: true))),

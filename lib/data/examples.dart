@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import '../models.dart';
 import 'cast.dart';
 import 'cloze_bank.dart';
+import 'tr_fixes.dart';
 
 /// ✨ رستەیەکا نموونە بۆ پەیڤەکێ
 class Example {
@@ -19,7 +20,8 @@ Future<void> loadExamples() async {
   try {
     final raw = jsonDecode(CastStore.text(await rootBundle.loadString('assets/examples.json'))) as Map<String, dynamic>;
     for (final e in (raw['items'] as Map<String, dynamic>).entries) {
-      _ex[e.key] = [for (final x in e.value as List) Example('${x['de']}', '${x['ku']}')];
+      final l = e.value as List;
+      _ex[e.key] = [for (var k = 0; k < l.length; k++) Example('${l[k]['de']}', TrFixes.apply('ex_${e.key}_$k', '${l[k]['ku']}'))];
     }
   } catch (_) {}
 }

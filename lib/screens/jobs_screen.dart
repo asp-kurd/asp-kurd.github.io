@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/tr_fixes.dart';
 import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/sfx.dart';
@@ -45,7 +46,7 @@ Future<List<JobInfo>> loadJobs() async {
   WordConcept wc(Map it) => WordConcept(
         '${it['id']}',
         emoji: '${it['emoji'] ?? ''}',
-        ku: '${it['ku']}',
+        ku: TrFixes.apply('${it['id']}', '${it['ku']}'),
         kuLat: '${it['kuLat'] ?? ''}',
         de: '${it['de']}',
         deHint: '${it['deHint'] ?? ''}',

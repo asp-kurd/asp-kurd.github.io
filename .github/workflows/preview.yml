@@ -2,11 +2,11 @@
 name: Preview
 on:
   push:
-    branches: [dev]
+    branches: [dev, dev-base]
 permissions:
   contents: write
 concurrency:
-  group: preview
+  group: preview-${{ github.ref_name }}
   cancel-in-progress: true
 jobs:
   web:
@@ -22,6 +22,7 @@ jobs:
       - run: |
           rm -f test/widget_test.dart
           python3 .github/scripts/patch_web.py
+          python3 .github/scripts/tts_index.py --web
           flutter pub get 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
       - name: Analyze (errors only)
         run: flutter analyze --no-fatal-infos --no-fatal-warnings 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
@@ -42,9 +43,9 @@ jobs:
           for k in $(seq 1 20); do curl -sf http://127.0.0.1:8080/ >/dev/null && break; sleep 1; done
           python3 .github/scripts/preview_shots.py
           (cd build/web && du -a . | sort -rn | head -60) > /tmp/shots/sizes.txt
-          cd /tmp/shots && git init -q && git checkout -q -b dev-shots && git add . \
+          cd /tmp/shots && git init -q && git checkout -q -b shots-${GITHUB_REF_NAME} && git add . \
             && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "shots ${GITHUB_SHA::7}" \
-            && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dev-shots
+            && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" shots-${GITHUB_REF_NAME}
       - name: Report errors
         if: failure()
         run: python3 .github/scripts/report_errors.py build.log

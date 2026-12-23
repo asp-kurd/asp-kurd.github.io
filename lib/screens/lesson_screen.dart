@@ -214,6 +214,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     TapWords.hide();
     _writeCtrl.dispose();
     _writeFocus.dispose();
+    _sc.dispose();
     super.dispose();
   }
 
@@ -227,6 +228,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
 
   final TextEditingController _writeCtrl = TextEditingController();
   final FocusNode _writeFocus = FocusNode();
+  final ScrollController _sc = ScrollController();
 
   /// ریزبەندیا قۆناغێ د لیستێ دا (بۆ «ژ قۆناغا ٢٠ ڤە ٢ جهێن ڤالا»)
   int get _unitNo => widget.unit == null ? 99 : appCurriculum.indexWhere((u) => u.id == widget.unit!.id) + 1;
@@ -682,6 +684,14 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       isCorrect = ok;
       _verdict = v;
     });
+    // 👀 پەنجەرەیا ئەنجامێ جهێ هەلبژارتنان دگریت ➔ بەرسڤا دروست هەردەم دیار بمینیت
+    if (ex.type != ExerciseType.match) {
+      Future.delayed(const Duration(milliseconds: 380), () {
+        if (mounted && checked && _sc.hasClients && _sc.position.maxScrollExtent > 4) {
+          _sc.animateTo(_sc.position.maxScrollExtent, duration: const Duration(milliseconds: 320), curve: Curves.easeOutCubic);
+        }
+      });
+    }
     if (ok) {
       Sfx.correct();
     } else if (ex.type != ExerciseType.match) {
@@ -754,6 +764,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
         _prepare();
         _pickNewChips();
       });
+      if (_sc.hasClients) _sc.jumpTo(0);
       _saveResume(); // ⏯️ ئەگەر نوکە دەرکەڤیت، ژ ڤێرێ بەردەوام دبیت
     } else {
       if (widget.resumeKey != null) await LessonResume.clear(widget.resumeKey!);
@@ -853,6 +864,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           child: Column(children: [
             Expanded(
               child: SingleChildScrollView(
+                controller: _sc,
                 padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
                 // 🎬 هەر پرسیارەکا نوو ب نەرمی دهێتە ژوور
                 child: KeyedSubtree(
@@ -1784,14 +1796,7 @@ class _FloatingState extends State<_Floating> with SingleTickerProviderStateMixi
             final t = Curves.easeInOut.transform(_c.value);
             return Column(mainAxisSize: MainAxisSize.min, children: [
               Transform.translate(offset: Offset(0, -6 * t), child: child),
-              Container(
-                width: 74 - 14 * t,
-                height: 9,
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(20),
-                  gradient: RadialGradient(colors: [Colors.black.withValues(alpha: 0.28 - 0.08 * t), Colors.transparent]),
-                ),
-              ),
+              SoftShadow(width: 78 - 14 * t, height: 9, alpha: 0.34 - 0.10 * t),
             ]);
           },
         ),
@@ -1922,7 +1927,7 @@ class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderS
   void initState() {
     super.initState();
     // 🪙 خەلاتێن ڤێ وانێ (پشتی ئەنیمەیشنا ئەنجامێ)
-    Future.delayed(const Duration(milliseconds: 2300), () {
+    Future.delayed(const Duration(milliseconds: 3400), () {
       if (mounted) showPendingRewards(context);
     });
   }
@@ -2192,14 +2197,6 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
     if (o.id != c.id) {
       Sfx.wrong();
       setState(() => wrong.add(o.id));
-      ScaffoldMessenger.of(context)
-        ..hideCurrentSnackBar()
-        ..showSnackBar(SnackBar(
-          duration: const Duration(milliseconds: 1400),
-          backgroundColor: AppColors.red,
-          content: Text(tr(native, '❌ خەلەتە — دیسا هەول بدە', '❌ Falsch – versuch es nochmal', '❌ Wrong – try again'),
-              textDirection: native.direction, style: const TextStyle(fontWeight: FontWeight.bold)),
-        ));
       if (wrong.length >= 3) {
         // ٣ ژ ٤ خەلەت: چ XP نینە، و ل دوماهیێ دووبارە دبیت
         setState(() => solved = true);

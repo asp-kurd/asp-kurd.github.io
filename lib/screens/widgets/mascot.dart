@@ -313,14 +313,7 @@ class _MascotViewState extends State<MascotView> with TickerProviderStateMixin {
               // سیبەر
               Positioned(
                 bottom: -4,
-                child: Container(
-                  width: h * 0.55 * (1 - 0.25 * (-dy / (h * 0.16)).clamp(0.0, 1.0)),
-                  height: 8,
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(10),
-                    gradient: RadialGradient(colors: [Colors.black.withValues(alpha: 0.35), Colors.transparent]),
-                  ),
-                ),
+                child: SoftShadow(width: h * 0.55 * (1 - 0.25 * (-dy / (h * 0.16)).clamp(0.0, 1.0)), height: 9, alpha: 0.28),
               ),
               Transform.translate(
                 offset: Offset(dx, dy),

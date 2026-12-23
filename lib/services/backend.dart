@@ -591,6 +591,25 @@ class Backend extends ChangeNotifier {
     } catch (_) {}
   }
 
+  /// 🔌 فەنکشنەکا سێرڤەری (JSON) — null = خەلەتی / بێ ئینتەرنێت
+  int lastRpcStatus = 0;
+  Future<Map<String, dynamic>?> rpc(String fn, Map<String, dynamic> args) async {
+    if (!enabled || userId == null) return null;
+    try {
+      await _ensureToken();
+      final r = await http
+          .post(Uri.parse('$_base/rest/v1/rpc/$fn'), headers: _h, body: jsonEncode(args))
+          .timeout(const Duration(seconds: 12));
+      lastRpcStatus = r.statusCode;
+      if (r.statusCode >= 300) return null;
+      final j = jsonDecode(r.body);
+      return j is Map<String, dynamic> ? j : null;
+    } catch (_) {
+      lastRpcStatus = 0;
+      return null;
+    }
+  }
+
   Timer? _syncTimer;
 
   /// نویکرنا ئامارێن فێرخوازی (XP، Streak ...) — ب دواخستن دا داخواز کێم بن

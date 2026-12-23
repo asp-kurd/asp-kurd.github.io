@@ -386,7 +386,19 @@ class _ScrollIf extends StatelessWidget {
   final Widget child;
   const _ScrollIf({required this.on, required this.child});
   @override
-  Widget build(BuildContext context) => on ? SingleChildScrollView(scrollDirection: Axis.horizontal, child: child) : child;
+  Widget build(BuildContext context) => !on
+      ? child
+      : Column(children: [
+          SingleChildScrollView(scrollDirection: Axis.horizontal, child: child),
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              Icon(Icons.swipe_rounded, size: 18, color: AppColors.fg38),
+              const SizedBox(width: 6),
+              Text('خشتەی بۆ لایان بکێشە', textDirection: TextDirection.rtl, style: TextStyle(fontSize: 12.5, color: AppColors.fg38)),
+            ]),
+          ),
+        ]);
 }
 
 // ───────── خشتە (ب ستوونێن ئەلمانی یێن ب دەنگ) ─────────
@@ -428,7 +440,7 @@ class BookTable extends StatelessWidget {
       for (var k = 0; k < head.length; k++)
         [plain(head[k]).length, for (final r in rows) k < r.length ? plain(r[k]).length : 0].fold<int>(0, (a, b) => a > b ? a : b)
     ];
-    final fits = head.length <= 3 || longest.fold<int>(0, (a, b) => a + b) + head.length * 3 <= 46;
+    final fits = head.length <= 3 || longest.fold<int>(0, (a, b) => a + b) + head.length * 3 <= 52;
     return ClipRRect(
       borderRadius: BorderRadius.circular(14),
       child: _ScrollIf(

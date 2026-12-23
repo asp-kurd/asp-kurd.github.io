@@ -35,5 +35,23 @@ with sync_playwright() as p:
             logs.append(f"[fail] {e}")
         open(f"{out}/{name}.log", "w").write("\n".join(l for l in logs if "GL Driver" not in l)[:6000])
         pg.close()
+    # ⏱️ دەمێ دەستپێکێ ب ئینتەرنێتەکا ٤G یا هێدی (٥ Mbps، ٧٠ms) — ٢ جاران
+    res = []
+    for k in range(2):
+        cx = b.new_context(viewport={"width": 402, "height": 874})
+        pg = cx.new_page()
+        cd = cx.new_cdp_session(pg)
+        cd.send("Network.enable")
+        cd.send("Network.emulateNetworkConditions", {"offline": False, "latency": 70, "downloadThroughput": 5e6 / 8, "uploadThroughput": 2e6 / 8})
+        size = [0]
+        cd.on("Network.loadingFinished", lambda e: size.__setitem__(0, size[0] + e.get("encodedDataLength", 0)))
+        pg.add_init_script("window.__t0=performance.now();window.addEventListener('flutter-first-frame',function(){window.__ff=performance.now()-window.__t0;});")
+        pg.goto("http://127.0.0.1:8080/?demo=home&quiet=1", wait_until="domcontentloaded", timeout=90000)
+        for _ in range(400):
+            if pg.evaluate("window.__ff||0"): break
+            time.sleep(0.2)
+        res.append(f"first-frame={pg.evaluate('Math.round(window.__ff||-1)')}ms bytes-until-then={size[0]/1e6:.2f}MB")
+        cx.close()
+    open(f"{out}/timing.txt", "w").write("\n".join(res))
     b.close()
 print("preview shots ok")

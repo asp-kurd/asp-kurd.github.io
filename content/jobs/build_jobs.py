@@ -272,8 +272,9 @@ def rows(block, n):
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from extra import EXTRA  # noqa: E402
+from fixes import DOUBT, TITLES, fix  # noqa: E402
 
-data = {"version": 2, "jobs": []}
+data = {"version": 3, "jobs": []}
 for jid, emo, ku, de, en, words, phrases in JOBS:
     items = []
     for k, (wde, wku, hint, wen, wemo) in enumerate(rows(words, 5)):
@@ -291,6 +292,13 @@ for jid, emo, ku, de, en, words, phrases in JOBS:
     dialog = [{"id": f"job_{jid}_d{k}", "who": who, "de": dde, "ku": dku, "kuLat": "", "deHint": "", "en": "", "emoji": "", "dialog": True}
               for k, (who, dde, dku) in enumerate(rows(xd, 3))]
     assert len(words) == 25 and len(phrases) == 12 and 6 <= len(dialog) <= 8, (jid, len(words), len(phrases), len(dialog))
+    # ✅ پێداچوون: چاککرن + نیشانا «دوودلی» (بۆ شاشا پشکنینێ ل ئەدمینی)
+    for it in words + phrases + dialog:
+        key = it["id"].split("_", 2)[2]
+        it["ku"] = fix(jid, key, it["ku"])
+        if f"{jid}_{key}" in DOUBT:
+            it["q"] = 1
+    ku = TITLES.get(jid, ku)
     data["jobs"].append({"id": jid, "emoji": emo, "ku": ku, "de": de, "en": en, "items": words + phrases + dialog,
                          "stages": [[w["id"] for w in words[:15]], [w["id"] for w in words[15:]], [p["id"] for p in phrases], [d["id"] for d in dialog]]})
 

@@ -10,6 +10,8 @@ import 'book_screen.dart';
 import 'character_screen.dart';
 import 'course_screens.dart';
 import 'streak_screen.dart';
+import '../services/social_service.dart';
+import 'friends_screen.dart';
 import 'games/game_session.dart';
 import 'games/games_hub.dart';
 import 'jobs_screen.dart';
@@ -150,10 +152,29 @@ class _LearnPathState extends State<_LearnPath> {
     super.initState();
     _scroll.addListener(_onScroll);
     WidgetsBinding.instance.addPostFrameCallback((_) => _toCurrent());
+    SocialService.instance.addListener(_onSocial);
+    _loadSocial();
+  }
+
+  void _onSocial() {
+    if (mounted) setState(() {});
+  }
+
+  /// 👥 هەڤال + لینکێ ڤەخواندنێ (?f= / ?t=)
+  Future<void> _loadSocial() async {
+    final so = SocialService.instance;
+    if (!await so.load()) return;
+    final msg = await so.useInvite();
+    if (msg != null && mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+          backgroundColor: AppColors.green,
+          content: Text(msg, textDirection: TextDirection.rtl, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold))));
+    }
   }
 
   @override
   void dispose() {
+    SocialService.instance.removeListener(_onSocial);
     _scroll.dispose();
     super.dispose();
   }
@@ -281,13 +302,14 @@ class _LearnPathState extends State<_LearnPath> {
           ),
         const TeacherTaskCards(),
         _quickRow(context, p, weak),
+        if (SocialService.instance.available == true) const FriendsTile(),
         const SizedBox(height: 8),
         // 🇩🇪 تاقیکرنا ئاستی و ئەزموونا A1 یێن ئەلمانینە
         if (p.targetLang == AppLanguage.german) ...[_examCards(context, p), const SizedBox(height: 12)],
         ...buildPathItems(context, currentKey: _curKey),
         Padding(
           padding: const EdgeInsets.only(top: 18),
-          child: Center(child: Text('asp 2.22', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
+          child: Center(child: Text('asp 2.23', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
         ),
       ],
     ),
@@ -312,19 +334,24 @@ class _LearnPathState extends State<_LearnPath> {
     final n = p.nativeLang;
     final best = p.examBest('final');
     Widget card(String emoji, String title, String sub, List<Color> colors, VoidCallback onTap) => Expanded(
-          child: InkWell(
-            borderRadius: BorderRadius.circular(18),
+          child: Pressable(
             onTap: onTap,
-            child: Container(
-              padding: const EdgeInsets.all(14),
-              decoration: BoxDecoration(gradient: LinearGradient(colors: colors), borderRadius: BorderRadius.circular(18)),
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                EmojiPic(emoji, size: 36),
-                const SizedBox(height: 6),
-                Text(title, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: Colors.white)),
-                Text(sub, style: TextStyle(fontSize: 12, color: AppColors.fg70)),
-              ]),
-            ),
+            face: colors.last,
+            lip: lipOf(colors.last, 0.3),
+            gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: colors),
+            radius: 20,
+            depth: 5,
+            padding: const EdgeInsets.fromLTRB(12, 11, 12, 11),
+            child: Row(children: [
+              EmojiPic(emoji, size: 42),
+              const SizedBox(width: 9),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 15, color: Colors.white)),
+                  Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, color: Colors.white70, fontWeight: FontWeight.w700)),
+                ]),
+              ),
+            ]),
           ),
         );
     return Row(children: [
@@ -343,15 +370,15 @@ class _LearnPathState extends State<_LearnPath> {
     final n = p.nativeLang;
     final tiles = <Widget>[
       if (p.dueConcepts.isNotEmpty)
-        _mini(Icons.autorenew_rounded, AppColors.green, tr(n, 'دووبارەکرن', 'Wiederholen', 'Review'),
+        _mini('🔁', AppColors.green, tr(n, 'دووبارەکرن', 'Wiederholen', 'Review'),
             tr(n, '${p.dueConcepts.length} پەیڤ', '${p.dueConcepts.length} Wörter', '${p.dueConcepts.length} words'),
             () => Navigator.push(context,
                 MaterialPageRoute(builder: (_) => GameSessionScreen(kind: null, concepts: p.dueConcepts.take(10).toList()))),
             highlight: true),
       if (weak.isNotEmpty)
-        _mini(Icons.fitness_center_rounded, AppColors.orange, tr(n, 'خەلەتی', 'Fehler', 'Mistakes'),
+        _mini('🎯', AppColors.orange, tr(n, 'خەلەتی', 'Fehler', 'Mistakes'),
             tr(n, '${weak.length} پەیڤ', '${weak.length} Wörter', '${weak.length} words'), () => _open(context, null, weak)),
-      _mini(Icons.all_inclusive_rounded, AppColors.accent, tr(n, 'ڕاهێنانا ئازاد', 'Freies Training', 'Free practice'),
+      _mini('🏋️', AppColors.accent, tr(n, 'ڕاهێنانا ئازاد', 'Freies Training', 'Free practice'),
           tr(n, '٨ پەیڤ', '8 Wörter', '8 words'), () {
         final pool = [
           for (final l in pathLessons)
@@ -361,7 +388,7 @@ class _LearnPathState extends State<_LearnPath> {
         _open(context, null, pool.take(8).toList());
       }),
       if (p.targetLang == AppLanguage.german)
-        _mini(Icons.work_rounded, const Color(0xFFCE82FF), tr(n, 'پەیڤێن کاری', 'Beruf', 'Work words'),
+        _mini('💼', const Color(0xFFCE82FF), tr(n, 'پەیڤێن کاری', 'Beruf', 'Work words'),
             tr(n, '١٤ کار · A1', '14 Berufe · A1', '14 jobs · A1'),
             () => Navigator.push(context, MaterialPageRoute(builder: (_) => const JobsScreen()))),
     ];
@@ -380,35 +407,24 @@ class _LearnPathState extends State<_LearnPath> {
     ]);
   }
 
-  Widget _mini(IconData icon, Color color, String title, String sub, VoidCallback onTap, {bool highlight = false}) => Material(
-        color: AppColors.card,
-        borderRadius: BorderRadius.circular(16),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(16),
-          onTap: onTap,
-          child: Container(
-            padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: highlight ? color.withValues(alpha: 0.7) : AppColors.fg12, width: highlight ? 1.6 : 1),
-            ),
-            child: Row(children: [
-              Container(
-                padding: const EdgeInsets.all(7),
-                decoration: BoxDecoration(color: color.withValues(alpha: 0.16), borderRadius: BorderRadius.circular(12)),
-                child: Icon(icon, color: color, size: 22),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
-                  Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-                  const SizedBox(height: 2),
-                  Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: AppColors.fg60, fontSize: 12)),
-                ]),
-              ),
+  Widget _mini(String emoji, Color color, String title, String sub, VoidCallback onTap, {bool highlight = false}) => Pressable(
+        onTap: onTap,
+        face: AppColors.card,
+        lip: highlight ? lipOf(color, 0.2) : AppColors.optionLip,
+        border: highlight ? color : AppColors.fg12,
+        radius: 18,
+        padding: const EdgeInsets.fromLTRB(10, 9, 10, 9),
+        child: Row(children: [
+          EmojiPic(emoji, size: 38),
+          const SizedBox(width: 9),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
+              Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 14.5, color: AppColors.fg)),
+              const SizedBox(height: 1),
+              Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: highlight ? color : AppColors.fg60, fontSize: 12.5, fontWeight: FontWeight.w700)),
             ]),
           ),
-        ),
+        ]),
       );
 
   void _open(BuildContext context, LessonUnit? unit, List<WordConcept> concepts) {

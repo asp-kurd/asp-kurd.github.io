@@ -151,11 +151,11 @@ class ShapePainter extends CustomPainter {
     // ── هالەیا بووستێ (سۆرێ مەیی) ──
     if (boost && state != NodeState.locked) {
       final glow = Paint()
-        ..shader = ui.Gradient.radial(c, r * 2.1, [const Color(0xFFE0405E).withValues(alpha: current ? 0.55 : 0.28), Colors.transparent]);
+        ..shader = ui.Gradient.radial(c, r * 2.1, [const Color(0xFFE0405E).withValues(alpha: current ? 0.55 : 0.28), const Color(0x00E0405E)]);
       canvas.drawCircle(c, r * 2.1, glow);
     }
     if (state == NodeState.gold) {
-      final glow = Paint()..shader = ui.Gradient.radial(c, r * 1.9, [const Color(0xFFFFD54F).withValues(alpha: 0.35), Colors.transparent]);
+      final glow = Paint()..shader = ui.Gradient.radial(c, r * 1.9, const [Color(0x59FFD54F), Color(0x00FFD54F)]);
       canvas.drawCircle(c, r * 1.9, glow);
     }
 
@@ -962,12 +962,7 @@ class _PathBuddyState extends State<_PathBuddy> with SingleTickerProviderStateMi
         final k = cheer ? sin((t - 0.74) / 0.22 * pi * 2).abs() : 0.0; // دوو بازدان
         final breathe = 1 + 0.012 * sin(t * 2 * pi * 2);
         return Stack(alignment: Alignment.bottomCenter, children: [
-          Container(
-            width: 58 - 16 * k,
-            height: 9,
-            decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(20), gradient: RadialGradient(colors: [Colors.black.withValues(alpha: 0.35), Colors.transparent])),
-          ),
+          SoftShadow(width: 56 - 16 * k, height: 9),
           Padding(
             padding: const EdgeInsets.only(bottom: 4),
             child: Transform.translate(
@@ -1056,11 +1051,13 @@ class _StageGrid extends StatelessWidget {
         final ox = i.isEven == rtl ? 0.17 : 0.83; // لایێ دی
         final y = cy(i);
         if (i == curIdx && unlocked) {
-          final hh = size * 0.98;
+          // وانەیا ئێکێ: جهـ مەزنە ➔ کاراکتەرێ مەزن؛ یان د ناڤبەرا دوو گرێیان دا یێ بچووکتر
+          final hh = size * (i == 0 ? 0.98 : 0.66);
+          final x = i == 0 ? w * ox : (ox < 0.5 ? hh * 0.34 : w - hh * 0.34);
           children.add(Positioned(
-            left: w * ox - hh * 0.5 + (ox < 0.5 ? 6 : -6),
+            left: x - hh * 0.5,
             width: hh,
-            top: y - hh * 0.62,
+            top: y - hh * (i == 0 ? 0.62 : 0.55),
             height: hh,
             child: const IgnorePointer(child: _PathBuddy()),
           ));

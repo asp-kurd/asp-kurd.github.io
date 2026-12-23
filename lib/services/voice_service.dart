@@ -75,7 +75,9 @@ class VoiceService {
 
   late LazyBox<dynamic> _box;
   Set<String> _packAssets = {};
-  Set<String> _aiAssets = {}; // assets/tts/<lang>/<hash>.mp3 — دەنگێ AI (Piper / MMS)
+  /// assets/tts/<فۆلدەر>/<hash>.mp3 — دەنگێ AI: فۆلدەر ➔ hash ێن هەین (ژ tts_index.bin)
+  final Map<String, Set<int>> _ai = {};
+  bool _aiHas(String folder, String text) => _ai[folder]?.contains(int.parse(textKey(text), radix: 16)) ?? false;
   final Map<String, Uint8List> _refCache = {}; // بۆ Share ا ب لەز (iOS)
   bool _ready = false;
 
@@ -95,11 +97,22 @@ class VoiceService {
       final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
       final all = manifest.listAssets();
       _packAssets = all.where((a) => a.startsWith('assets/voices/')).toSet();
-      _aiAssets = all.where((a) => a.startsWith('assets/tts/')).toSet();
     } catch (_) {
       _packAssets = {};
-      _aiAssets = {};
     }
+    try {
+      final d = await rootBundle.load('assets/tts_index.bin');
+      final b = d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes);
+      final nl = b.indexOf(10);
+      final head = jsonDecode(utf8.decode(b.sublist(0, nl))) as Map<String, dynamic>;
+      final bd = ByteData.sublistView(b, nl + 1);
+      var o = 0;
+      for (final e in head.entries) {
+        final n = (e.value as num).toInt();
+        _ai[e.key] = {for (var i = 0; i < n; i++) bd.getUint32(o + i * 4)};
+        o += n * 4;
+      }
+    } catch (_) {}
     for (final l in AppLanguage.values) {
       final b = await _box.get(referencePath(l));
       if (b is Uint8List) _refCache[referencePath(l)] = b;
@@ -157,17 +170,17 @@ class VoiceService {
 
   /// ئایا دەنگێ AI ب ڤی ڕەگەزی بۆ ڤی زمانی هەیە؟
   bool hasGender(AppLanguage lang, String g) =>
-      _baseGender[lang.code] == g || _aiAssets.any((a) => a.startsWith('assets/tts/${lang.code}_$g/'));
+      _baseGender[lang.code] == g || (_ai['${lang.code}_$g']?.isNotEmpty ?? false);
 
   String aiAsset(String text, AppLanguage lang, [String? gender]) {
     final g = gender ?? aiGender;
     final base = 'assets/tts/${lang.code}/${textKey(text)}.mp3';
     if (_baseGender[lang.code] == g) return base;
     final alt = 'assets/tts/${lang.code}_$g/${textKey(text)}.mp3';
-    return _aiAssets.contains(alt) ? alt : base;
+    return _aiHas('${lang.code}_$g', text) ? alt : base;
   }
 
-  bool hasAi(String text, AppLanguage lang) => _aiAssets.contains(aiAsset(text, lang));
+  bool hasAi(String text, AppLanguage lang) => _aiHas(lang.code, text) || _aiHas('${lang.code}_$aiGender', text);
 
   VoiceSource sourceFor(WordConcept c, AppLanguage lang) {
     if (hasRecording(lang, c.id)) return VoiceSource.mine;

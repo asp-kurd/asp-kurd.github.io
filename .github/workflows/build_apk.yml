@@ -40,12 +40,16 @@ jobs:
         run: |
           rm -f test/widget_test.dart
           python3 .github/scripts/patch_android.py
+          python3 .github/scripts/tts_index.py
 
       - name: Get packages
         run: flutter pub get 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
 
       - name: Analyze (errors only)
         run: flutter analyze --no-fatal-infos --no-fatal-warnings 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
+
+      - name: Tests
+        run: flutter test 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
 
       - name: Build release APK
         run: flutter build apk --release 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
@@ -92,6 +96,7 @@ jobs:
         run: |
           rm -f test/widget_test.dart
           python3 .github/scripts/patch_web.py
+          python3 .github/scripts/tts_index.py --web
 
       - name: Get packages
         run: flutter pub get 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}

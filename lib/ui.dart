@@ -229,6 +229,27 @@ class SoundButton extends StatelessWidget {
   }
 }
 
+/// سێبەرا نەرم ل بن تشتەکێ (هێلکەیی)
+class SoftShadow extends StatelessWidget {
+  final double width, height, alpha;
+  const SoftShadow({super.key, required this.width, this.height = 10, this.alpha = 0.32});
+  @override
+  Widget build(BuildContext context) => CustomPaint(size: Size(width, height), painter: _ShadowPainter(alpha));
+}
+
+class _ShadowPainter extends CustomPainter {
+  final double a;
+  _ShadowPainter(this.a);
+  @override
+  void paint(Canvas canvas, Size s) => canvas.drawOval(
+      Offset.zero & s,
+      Paint()
+        ..color = Colors.black.withValues(alpha: a)
+        ..maskFilter = MaskFilter.blur(BlurStyle.normal, s.height * 0.32));
+  @override
+  bool shouldRepaint(_ShadowPainter o) => o.a != a;
+}
+
 /// ✨ هاتنا نەرم: بلند دبیت و دیار دبیت — ب [index] ئێک ل دویف ئێکێ دهێن
 class Appear extends StatefulWidget {
   final int index;
@@ -400,6 +421,7 @@ class EmojiPic extends StatelessWidget {
   static final _cache = <String, String?>{};
   static String? assetOf(String e) => _cache.putIfAbsent(e, () {
         final k = [for (final r in e.trim().runes) if (r != 0xFE0F) r.toRadixString(16)].join('-');
+        if (k == '1f5e3') return 'assets/img/emoji/1f3a4.webp'; // 🗣️ (سێبەرا رەش) ➔ 🎤
         return emoji3d.contains(k) ? 'assets/img/emoji/$k.webp' : null;
       });
 

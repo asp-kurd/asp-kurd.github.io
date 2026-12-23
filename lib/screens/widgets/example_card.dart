@@ -105,6 +105,7 @@ class _KaraokeTextState extends State<KaraokeText> {
   Widget build(BuildContext context) {
     _clear();
     final c = widget.color ?? AppColors.accent;
+    final base = widget.style.color ?? AppColors.fg;
     final spans = <InlineSpan>[];
     var last = 0, k = 0;
     for (final m in Glossary.wordRe.allMatches(widget.text)) {
@@ -122,16 +123,13 @@ class _KaraokeTextState extends State<KaraokeText> {
       spans.add(TextSpan(
         text: w,
         recognizer: r,
+        // 🎤 یا هاتییە گۆتن رۆهن · یا نوکە رەنگین و هێل ل بن · یا مایی کال
         style: TextStyle(
-          color: on ? Colors.white : (hot ? c : null),
+          color: on ? c : (hot ? c : (_on >= 0 && k > _on ? base.withValues(alpha: 0.42) : null)),
           fontWeight: hot ? FontWeight.w900 : null,
-          background: on
-              ? (Paint()
-                ..color = c
-                ..strokeWidth = 6
-                ..strokeJoin = StrokeJoin.round
-                ..style = PaintingStyle.fill)
-              : null,
+          decoration: on ? TextDecoration.underline : null,
+          decorationColor: c,
+          decorationThickness: 2.4,
         ),
       ));
       last = m.end;
