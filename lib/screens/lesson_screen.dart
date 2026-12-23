@@ -641,7 +641,9 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
 
   /// 👥 کەسێ بەرامبەر د دیالۆگێ دا (نە کاراکتەرێ فێرخوازی ب خۆ)
   MascotChar _partner(Exercise ex) {
-    final all = [for (final c in MascotChar.values) if (c.id != MascotChar.forUser().id && !c.custom) c];
+    final me = MascotChar.forUser().id;
+    // Avîn تنێ دگەل Poya دیار دبیت
+    final all = [for (final c in MascotChar.values) if (c.id != me && !c.custom && (c.id != 'avin' || me == 'poya')) c];
     return all.isEmpty ? MascotChar.forUser() : all[seededIndex(ex.concept.id, all.length)];
   }
 

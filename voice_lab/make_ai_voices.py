@@ -203,6 +203,13 @@ def collect():
         for lst in json.loads(exf.read_text(encoding="utf-8"))["items"].values():
             for e in lst:
                 jobs["de"][e["de"]] = e["de"]
+    # 💬 دیالۆگێن وانەیان (assets/replies.json): پرسیار + بەرسڤا دروست
+    rp = ROOT / "assets/replies.json"
+    if rp.exists():
+        for e in json.loads(rp.read_text(encoding="utf-8"))["items"].values():
+            for lang in ("de", "en"):
+                for t in (e.get(lang) or [])[:2]:
+                    jobs[lang][t] = t
     for k, src in SAME_TEXT.items():
         jobs[k] = {**jobs[src], **jobs[k]}
     return jobs
