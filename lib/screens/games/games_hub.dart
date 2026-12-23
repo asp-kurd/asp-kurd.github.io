@@ -196,7 +196,7 @@ class GamesHubScreen extends StatelessWidget {
       required int count,
       VoidCallback? onTap}) {
     final on = count > 0;
-    final c = on ? color : const Color(0xFF4A6296);
+    final c = on ? color : const Color(0xFF2B66D9);
     return GlowCard(
       margin: const EdgeInsets.only(bottom: 12),
       padding: const EdgeInsets.fromLTRB(14, 13, 14, 13),

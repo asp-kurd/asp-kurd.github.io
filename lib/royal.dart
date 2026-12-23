@@ -139,10 +139,16 @@ class _GlowPainter extends CustomPainter {
     final rr = RRect.fromRectAndRadius(r, Radius.circular(radius));
     Color mix(Color c, Color d, double t) => Color.lerp(c, d, t)!;
     const navy = Color(0xFF030A1E);
+    // رەنگێ کویر: هەمان رەنگ، تاری (زێڕ ➔ قاوەیێ گەرم، نە خۆلەمێشی)
+    Color deep(Color c, double l) {
+      final h = HSLColor.fromColor(c);
+      return h.withLightness(l).withSaturation((h.saturation * .92).clamp(0, 1)).toColor();
+    }
+
     final fill = vivid
         ? [mix(a, Colors.white, 0.10), a, mix(b, navy, 0.42)]
         : dark
-            ? [mix(a, navy, 0.62), mix(a, navy, 0.82), mix(b, navy, 0.70)]
+            ? [deep(a, .185), deep(a, .085), deep(b, .15)]
             : [Color.alphaBlend(a.withValues(alpha: 0.10), base), base, Color.alphaBlend(b.withValues(alpha: 0.14), base)];
     canvas.drawRRect(rr, Paint()..shader = LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: fill, stops: const [0, .5, 1]).createShader(r));
     canvas.save();

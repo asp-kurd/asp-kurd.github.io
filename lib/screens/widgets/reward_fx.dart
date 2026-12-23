@@ -689,7 +689,7 @@ class StreakFlame extends StatelessWidget {
               ),
       ),
       const SizedBox(width: 3),
-      Text('$streak', style: const TextStyle(fontWeight: FontWeight.bold, color: AppColors.orange)),
+      Text('$streak', style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: AppColors.orange)),
     ]);
   }
 }

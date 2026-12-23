@@ -85,7 +85,7 @@ class _ComboBarState extends State<ComboBar> with SingleTickerProviderStateMixin
             // خەت
             Container(
               height: h,
-              decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(h), boxShadow: glow),
+              decoration: BoxDecoration(color: AppColors.royal ? const Color(0xFF1B2F5E) : AppColors.card, borderRadius: BorderRadius.circular(h), boxShadow: glow),
               child: Align(
                 alignment: AlignmentDirectional.centerStart,
                 child: AnimatedFractionallySizedBox(

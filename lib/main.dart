@@ -215,7 +215,24 @@ class ZimanProApp extends StatelessWidget {
       'gram4' => const GrammarLektionScreen(n: 4),
       'grammar' => const GrammarLektionScreen(n: 6),
       'grammarlist' => const GrammarListScreen(),
-      'home' => const HomeScreen(),
+      'home' => () {
+          // 🧪 ?reg=1 — وەکی هەژمارەکا تۆمارکری (ناڤ، نامە، بووست)
+          if (Uri.base.queryParameters['reg'] == '1') {
+            final b = Backend.instance;
+            b.profile = {'name': 'Safin', 'email': 'safin@example.com', 'gender': 'm'};
+            b.messages = [AppMessage(1, 'دیاری ژ مامۆستای', '', 'info', DateTime.now(), true, false)];
+            final p = ProgressService.instance;
+            p.xp = 4824;
+            p.mascotId = 'shaho';
+            for (final c in allConcepts.take(30)) {
+              p.srs[c.id] = (2, 0);
+            }
+            for (final c in allConcepts.take(6)) {
+              p.mistakes[c.id] = 1;
+            }
+          }
+          return const HomeScreen();
+        }(),
       'jobs' => const JobsScreen(),
       'jobdialog' => FutureBuilder<List<JobInfo>>(
           future: loadJobs(),

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
+import '../royal.dart';
 import '../ui.dart';
 import 'widgets/reward_fx.dart';
 
@@ -168,15 +169,16 @@ class _ShopScreenState extends State<ShopScreen> {
       );
 
   Widget _section(String t) => Padding(
-        padding: const EdgeInsets.only(bottom: 8, top: 4),
-        child: Text(t, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
+        padding: EdgeInsets.zero,
+        child: GoldHeading(t, padding: const EdgeInsets.only(bottom: 10, top: 6)),
       );
 
   Widget _item(String img, String title, String sub, int price, VoidCallback onBuy) {
     final can = r.dinar >= price;
-    return Card(
-      color: AppColors.card,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
+    return GlowCard(
+      margin: const EdgeInsets.only(bottom: 10),
+      padding: EdgeInsets.zero,
+      glow: .6,
       child: Padding(
         padding: const EdgeInsets.all(12),
         child: Row(children: [
