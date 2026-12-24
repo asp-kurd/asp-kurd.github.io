@@ -15,30 +15,6 @@
    [
     "shot",
     "a"
-   ],
-   [
-    "wheel",
-    330
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "shot",
-    "b"
-   ],
-   [
-    "wheel",
-    330
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "shot",
-    "c"
    ]
   ]
  ],
@@ -52,8 +28,8 @@
    ],
    [
     "click",
-    60,
-    128
+    78,
+    166
    ],
    [
     "wait",
@@ -66,7 +42,7 @@
    [
     "click",
     200,
-    600
+    560
    ],
    [
     "wait",
@@ -95,9 +71,13 @@
     1
    ],
    [
+    "shot",
+    "0"
+   ],
+   [
     "click",
-    55,
-    430
+    51,
+    770
    ],
    [
     "wait",
@@ -110,92 +90,18 @@
   ]
  ],
  [
-  "duo",
-  "demo=duo&theme=dark&quiet=1",
-  [
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "wait",
-    4
-   ],
-   [
-    "shot",
-    "b"
-   ]
-  ]
- ],
- [
   "ah",
   "demo=adminhome&theme=dark&quiet=1",
-  [
-   [
-    "wheel",
-    420
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "sh",
-  "demo=sethearts&theme=dark&quiet=1",
-  [
-   [
-    "click",
-    60,
-    300
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "sr",
-  "demo=setrewards&theme=dark&quiet=1",
-  []
- ],
- [
-  "sf",
-  "demo=setfriends&theme=dark&quiet=1",
-  []
- ],
- [
-  "pa",
-  "demo=proadmin&theme=dark&quiet=1",
-  [
-   [
-    "wheel",
-    500
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "pro",
-  "demo=pro&theme=dark&quiet=1",
   []
  ],
  [
   "shop",
   "demo=shop&theme=dark&quiet=1",
+  []
+ ],
+ [
+  "lesson",
+  "demo=lesson&theme=dark&quiet=1",
   []
  ],
  [

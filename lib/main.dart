@@ -371,13 +371,13 @@ class ZimanProApp extends StatelessWidget {
           child: Scaffold(
               appBar: AppBar(title: const Text('🛡️ رێڤەبەریا ASP')),
               body: AdminHome(loading: false, stats: [(45, 'هەمی', AppColors.accent), (7, 'ئەڤرۆ', AppColors.green), (18, '٧ رۆژ', AppColors.gold), (5, 'نوو', AppColors.orange)], groups: [
-                ('خەلک', [AdminTile('👥', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () {}), AdminTile('💬', 'گفتوگۆ', '3 نەخواندی', () {}, badge: 3), AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () {})]),
+                ('خەلک', [AdminTile('🎓', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () {}), AdminTile('💬', 'گفتوگۆ', '3 نەخواندی', () {}, badge: 3), AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () {})]),
                 ('ڕێکخستن', [AdminTile('❤️', 'دل', '15 دل · هەر خولەکەکێ ئێک', () {}), AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () {}), AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () {}), AdminTile('⭐', 'ASP Pro', 'گرتییە', () {})]),
-                ('ناڤەرۆک', [AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () {}), AdminTile('🌳', 'دار', 'ناڤێن دارێ', () {}), AdminTile('👤', 'کاراکتەر', 'ناڤ و وێنە', () {}), AdminTile('✅', 'وەرگێڕان', 'پشکنینا وەرگێڕانان', () {}), AdminTile('🔗', 'لینک', 'سۆشیال میدیا و پەیوەندی', () {})]),
+                ('ناڤەرۆک', [AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () {}), AdminTile('🌳', 'دار', 'ناڤێن دارێ', () {}), AdminTile('🎨', 'کاراکتەر', 'ناڤ و وێنە', () {}), AdminTile('✅', 'وەرگێڕان', 'پشکنینا وەرگێڕانان', () {}), AdminTile('🔗', 'لینک', 'سۆشیال میدیا و پەیوەندی', () {})]),
               ]))),
-      'sethearts' => const SettingsPage(title: '❤️ دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts)]),
-      'setrewards' => const SettingsPage(title: '🪙 خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]),
-      'setfriends' => const SettingsPage(title: '🤝 هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]),
+      'sethearts' => const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts)]),
+      'setrewards' => const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]),
+      'setfriends' => const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]),
       'proadmin' => const ProAdminPage(learners: [], demo: true),
       'pro' => () {
           Cfg.instance.raw = {'pro_on': true, 'pro_price': '٥٬٠٠٠ دینار / هەیڤ', 'pro_pay': 'نموونە: ل ڤێرێ دێ ڕێکا پارەدانێ یا تە دیار بیت.'};

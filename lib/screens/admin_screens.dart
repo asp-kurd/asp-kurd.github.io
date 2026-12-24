@@ -162,21 +162,21 @@ class _AdminDashboardState extends State<AdminDashboard> {
           unread: unread,
           groups: [
             ('خەلک', [
-              AdminTile('👥', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () => go(_LearnersPage(this))),
+              AdminTile('🎓', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () => go(_LearnersPage(this))),
               AdminTile('💬', 'گفتوگۆ', unread > 0 ? '$unread نەخواندی' : 'نامەیێن فێرخوازان', () => open('💬 گفتوگۆ', _ChatsTab(learners: learners)), badge: unread),
               AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () => open('📢 نامە بۆ هەمییان', const _BroadcastTab())),
             ]),
             ('ڕێکخستن', [
               AdminTile('❤️', 'دل', Cfg.flag('hearts_free') ? 'بێ سنۆر بۆ هەمییان' : '${Cfg.i('hearts_max')} دل · ${heartEvery()} ئێک',
-                  () => go(const SettingsPage(title: '❤️ دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts)]))),
-              AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () => go(const SettingsPage(title: '🪙 خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]))),
-              AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () => go(const SettingsPage(title: '🤝 هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]))),
+                  () => go(const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts)]))),
+              AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () => go(const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]))),
+              AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () => go(const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]))),
               AdminTile('⭐', 'ASP Pro', Pro.shown ? 'ڤەکرییە' : 'گرتییە', () => go(ProAdminPage(learners: learners))),
             ]),
             ('ناڤەرۆک', [
               AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () => open('✏️ ناڤەرۆک', const ContentEditor())),
               AdminTile('🌳', 'دار', 'ناڤێن دارێ', () => open('🌳 دار', const TreeEditor())),
-              AdminTile('👤', 'کاراکتەر', 'ناڤ و وێنە', () => open('👥 کاراکتەر', const CastAdminTab())),
+              AdminTile('🎨', 'کاراکتەر', 'ناڤ و وێنە', () => open('👥 کاراکتەر', const CastAdminTab())),
               AdminTile('✅', 'وەرگێڕان', 'پشکنینا وەرگێڕانان', () => open('✅ وەرگێڕان', const TranslationReviewTab())),
               AdminTile('🔗', 'لینک', 'سۆشیال میدیا و پەیوەندی', () => go(const SocialLinksEditor())),
             ]),

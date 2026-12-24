@@ -412,7 +412,7 @@ class _ProAdminPageState extends State<ProAdminPage> {
     return Directionality(
       textDirection: TextDirection.rtl,
       child: Scaffold(
-        appBar: AppBar(title: const Text('⭐ ASP Pro')),
+        appBar: AppBar(title: const Text('ASP Pro')),
         bottomNavigationBar: _SaveBar(dirty: dirty, busy: busy, onSave: _save),
         body: ListView(padding: const EdgeInsets.fromLTRB(16, 10, 16, 20), children: [
           _Switch('⭐', 'Pro نیشا فێرخوازان بدە', on ? 'ل دووکانێ دیار دبیت' : 'گرتییە: کەس نابینیت، هەمی تشت بێ پارەیە', on, (x) => ch(() => on = x)),

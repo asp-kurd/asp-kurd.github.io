@@ -41,7 +41,7 @@ extension _ItemsUi on _FriendsScreenState {
             ),
             if (btn != null) ...[
               const SizedBox(width: 8),
-              SizedBox(width: 98, child: BigButton(label: btn, onPressed: busy != null ? null : onTap)),
+              SizedBox(width: 92, child: _Mini(btn, onTap: busy != null ? null : onTap)),
             ],
           ]),
         ),
@@ -194,6 +194,28 @@ extension _ItemsUi on _FriendsScreenState {
     if (l.length < 4) l = allConcepts.where(fit).take(40).toList();
     return (l..shuffle()).take(4).toList();
   }
+}
+
+/// دوگمەیا بچووک یا کارتان
+class _Mini extends StatelessWidget {
+  final String label;
+  final VoidCallback? onTap;
+  final Color color;
+  const _Mini(this.label, {this.onTap, this.color = AppColors.green});
+  @override
+  Widget build(BuildContext context) => Pressable(
+        onTap: onTap,
+        face: onTap == null ? AppColors.lockFace : color,
+        lip: onTap == null ? AppColors.lockLip : lipOf(color),
+        radius: 14,
+        depth: 4,
+        padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 8),
+        alignment: Alignment.center,
+        child: FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(label, maxLines: 1, style: TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: color == AppColors.gold ? const Color(0xFF3A2A00) : Colors.white)),
+        ),
+      );
 }
 
 class _PickWord extends StatelessWidget {

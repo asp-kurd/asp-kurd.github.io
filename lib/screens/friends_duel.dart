@@ -103,11 +103,11 @@ extension _DuelUi on _FriendsScreenState {
         ),
         const SizedBox(width: 8),
         SizedBox(
-          width: 104,
-          child: BigButton(
-            label: 'خەلات 🎁',
+          width: 92,
+          child: _Mini(
+            'خەلات',
             color: AppColors.gold,
-            onPressed: busy != null
+            onTap: busy != null
                 ? null
                 : () async {
                     var n = 0;
