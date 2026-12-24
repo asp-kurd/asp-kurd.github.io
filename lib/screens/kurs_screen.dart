@@ -618,7 +618,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                         _title(x),
                         const SizedBox(height: 12),
                         // ⭐ بێ Pro: دەستپێکا وانێ دهێتە دیتن، یا مای د Pro دا یە
-                        for (final b in free ? x.blocks : x.blocks.take(3)) KursBlock(b),
+                        for (final b in free ? x.blocks : x.blocks.take(x.blocks.length > 3 && x.blocks[2]['k'] == 'h' ? 2 : 3)) KursBlock(b),
                         if (!free) const ProMore('یا مایی یا ڤێ وانێ، راهێنان و مامۆستا د Pro دا نە'),
                       ]),
                     ),
