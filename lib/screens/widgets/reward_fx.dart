@@ -7,6 +7,7 @@ import '../../services/progress_service.dart';
 import '../../services/rewards_service.dart';
 import '../../services/sfx.dart';
 import '../../ui.dart';
+import '../../wide.dart';
 import 'mascot.dart';
 import 'piko.dart';
 
@@ -361,7 +362,7 @@ void flyCoins(BuildContext context, int amount, {Offset? from}) {
   var target = Offset(size.width - 60, 40);
   final box = dinarTargetKey.currentContext?.findRenderObject();
   if (box is RenderBox && box.hasSize && box.attached) {
-    target = box.localToGlobal(box.size.center(Offset.zero));
+    target = toApp(context, box.localToGlobal(box.size.center(Offset.zero)));
   }
   final n = (amount / 5).ceil().clamp(4, 12);
   final rng = Random();

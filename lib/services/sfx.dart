@@ -25,8 +25,8 @@ class Sfx {
     _fx(funny ? 'v3_funny' : 'v3_wrong');
   }
 
-  static void tap() => _fx('v3_tap');
-  static void pick() => _fx('v3_pick');
+  static void tap() => _fx('v4_tap');
+  static void pick() => _fx('v4_pick');
   static void pair([int k = 0]) => _fx('v3_pair', rate: pow(2, min(k, 5) * 2 / 12).toDouble());
   static void whoosh() => _fx('v3_whoosh');
   static void coin() => _fx('v3_coin');

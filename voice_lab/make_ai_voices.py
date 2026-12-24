@@ -210,9 +210,95 @@ def collect():
             for lang in ("de", "en"):
                 for t in (e.get(lang) or [])[:2]:
                     jobs[lang][t] = t
+    # 🧮 رستەیێن کو ئەپ ب خۆ چێدکەت (جهێناڤ، گۆهۆڕینا کاران، خشتێن رێزمانێ، ئەزموون …)
+    for lang, ts in generated(cur).items():
+        for t in ts:
+            jobs[lang].setdefault(t, t)
     for k, src in SAME_TEXT.items():
         jobs[k] = {**jobs[src], **jobs[k]}
     return jobs
+
+
+def _strs(s):
+    return [x.replace("\\'", "'") for x in re.findall(r"'((?:[^'\\\\]|\\\\.)*)'", s)]
+
+
+def cell_speech(row, c):
+    """هەمان cellSpeech د course_screens.dart دا"""
+    a = row[0].split("/")[0].strip()
+    if a in ("ich", "du", "er", "sie", "es", "wir", "ihr", "Sie"):
+        return f"{a} {row[c]}"
+    return " ".join(row) if row[0].strip().endswith(",") else row[c]
+
+
+def generated(cur):
+    """دەقێن کو د JSON ـێ دا نینن بەلێ ئەپ دخوینیت. ئەگەر کۆد هاتە گوهۆڕین و چ نەهاتە دیتن ➔ خەلەتی (نە بێدەنگی)"""
+    de, en = set(), set()
+    cap = lambda x: x[:1].upper() + x[1:]
+    # 👤 lib/data/pronouns.dart
+    src = (ROOT / "lib/data/pronouns.dart").read_text(encoding="utf-8")
+    cut = lambda a: src[src.index(a):src.index("\n];", src.index(a))]
+    subj = [("ich", 0), ("du", 1), ("er", 2), ("sie", 2), ("wir", 3), ("ihr", 4), ("sie", 5), ("Sie", 5)]
+    n0 = 0
+    for _, forms, obj in re.findall(r"_Verb\('([^']+)', \[([^\]]+)\], '([^']+)'", cut("const _verbs = [")):
+        fs = _strs(forms); n0 += 1
+        for p, k in subj:
+            de.add(f"{cap(p)} {fs[k]} {obj}.")
+    nouns = re.findall(r"\('([^']+)', (true|false),", cut("const _nouns = ["))
+    line = lambda a: re.search(re.escape(a) + r" = \{([^}]*)\}", src).group(1)
+    pm, pf = _strs(line("const _possM")), _strs(line("const _possF"))
+    for n, f in nouns:
+        for w in (pf if f == "true" else pm):
+            de.add(f"Das ist {w} {n}.")
+    for objs, ts in (("const _acc = [", "const _accT = ["), ("const _dat = [", "const _datT = [")):
+        os_ = re.findall(r"^  \('([^']+)',", cut(objs), flags=re.M)
+        for t in re.findall(r"^  \('([^']+)',", cut(ts), flags=re.M):
+            for o in os_:
+                de.add(t.replace("___", o))
+    assert n0 >= 15 and len(nouns) >= 10 and len(de) > 200, "pronouns.dart changed"
+    for _, forms, obj in re.findall(r"_EnVerb\('([^']+)', \[([^\]]+)\], '([^']+)'", src):
+        fs = _strs(forms)
+        for p, k in (("I", 0), ("You", 1), ("He", 2), ("She", 2), ("We", 3), ("They", 4)):
+            en.add(f"{p} {fs[k]} {obj}.")
+    for w in ("my", "your", "his", "her", "our", "their"):
+        en.add(f"This is {w} book.")
+    for w in ("me", "you", "him", "her", "us", "them"):
+        en.add(f"Dilin sees {w}.")
+    # 🔤 یاریا Konjugation (de + en)
+    ex = (ROOT / "lib/screens/games/extra_games.dart").read_text(encoding="utf-8")
+    vs = re.findall(r"_Verb\('[^']+', '[^']+', \[([^\]]+)\]\)", ex)
+    qs = re.findall(r"_EnQ\('([^']+)', '[^']+', '([^']+)', \[[^\]]*\], '((?:[^'\\\\]|\\\\.)*)'", ex)
+    assert len(vs) >= 20 and len(qs) >= 10, "extra_games.dart changed"
+    for forms in vs:
+        for p, f in zip(("ich", "du", "er", "wir", "ihr", "sie"), _strs(forms)):
+            de.add(f"{p} {f}")
+    for a, b, c in qs:
+        en.add(f"{a} {b} {c}".replace("\\'", "'"))
+    # 🎙️ نموونەیێن ڕێکخستنان
+    de.add("Hallo! Wie geht es dir heute?"); en.add("Hello! How are you today?")
+    # 📘 کارتێن رێزمانێ: خشتە و دێڕ (هەمان رێکا course_screens.dart)
+    frag = re.compile(r"[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß ,.!?\-|/…]+")
+    for u in cur["units"]:
+        g = u.get("grammar") or {}
+        rows = g.get("table") or []
+        for r in rows[1:]:
+            for c in range(1, len(r)):
+                if german_only(cell_speech(r, c)):
+                    de.add(cell_speech(r, c))
+        for l in g.get("lines") or []:
+            t = ". ".join(m.strip() for m in frag.findall(l) if len(m.strip()) > 2)
+            t = re.sub(r"([.?!])\. ", r"\1 ", t).replace("|", " ")
+            if t:
+                de.add(t)
+    # 📝 ئەزموونێن وانەیان: بەرسڤا دروست ژی دهێتە خواندن
+    e = json.loads((ROOT / "assets/exams.json").read_text(encoding="utf-8"))
+    for q in [q for v in e["lektion"].values() for q in v] + [q for p in e["final"]["parts"] for q in p["items"]] + e["placement"]:
+        if q.get("audio") or q["type"] in ("truefalse", "picture"):
+            continue
+        a = str(q["answer"]) if q["type"] in ("type", "order") else q["options"][int(q["answer"])]
+        if german_only(a):
+            de.add(a)
+    return {"de": de, "en": en}
 
 
 _LATIN = re.compile(r"[A-Za-zÄÖÜäöüß]")

@@ -11,7 +11,9 @@ with sync_playwright() as p:
     try: b = p.chromium.launch(channel="chrome", args=A)  # Chrome ـا ڕاستی: H.264 (پیکۆ)
     except Exception as e: print("no chrome", e); b = p.chromium.launch(args=A)
     for name, q, steps in pages:
-        pg = b.new_page(viewport={"width": 402, "height": 874}, device_scale_factor=1080 / 402 if name.startswith("hd_") else 1.5)
+        # 🖥️ w<پانی>… = شاشەیا کۆمپیوتەری
+        big = {"w1366": (1366, 650), "w1920": (1920, 950), "w1920l": (1920, 950), "w2560": (2560, 1300), "w820": (820, 1100)}.get(name, (1920, 950) if name[0] == "w" else None)
+        pg = b.new_page(viewport={"width": big[0], "height": big[1]}, device_scale_factor=1) if big else b.new_page(viewport={"width": 402, "height": 874}, device_scale_factor=1080 / 402 if name.startswith("hd_") else 1.5)
         logs = []
         pg.on("console", lambda m: logs.append(f"[{m.type}] {m.text}"))
         pg.on("pageerror", lambda e: logs.append(f"[pageerror] {e}"))

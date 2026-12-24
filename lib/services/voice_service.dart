@@ -352,6 +352,7 @@ class VoiceService {
         if (rate < 0.9 && await _playWords(c.text(lang), lang, null)) return true;
         return _playAsset(aiAsset(c.text(lang), lang), rate);
       case VoiceSource.tts:
+        if (await _playWords(c.text(lang), lang, null, gapK: rate < 0.9 ? 1 : 0.3)) return true;
         try {
           await _applyVoice(lang);
           await _tts.setSpeechRate(ttsRate * rate);
@@ -378,6 +379,8 @@ class VoiceService {
       await _playAsset(aiAsset(text, lang, gender), rate);
       return;
     }
+    // 🧩 دەنگێ تەمام نینە ➔ ژ پەیڤێن مە (هەمان دەنگ)؛ دەنگێ ئامیرێ تنێ چارەیا دوماهیێ یە
+    if (await _playWords(text, lang, gender, gapK: rate < 0.9 ? 1 : 0.3)) return;
     if (lang.ttsCode == null) return;
     try {
       await _applyVoice(lang);
@@ -467,7 +470,7 @@ class VoiceService {
   static const _mp3 = {'v3_done', 'v3_perfect', 'v3_star', 'v3_streak', 'v3_gift', 'v3_whoosh'}; // درێژ ➔ سڤک
   static String _fxFile(String n) => 'assets/sfx/$n.${_mp3.contains(n) ? 'mp3' : 'wav'}';
 
-  /// [name]: v3_correct, v3_wrong, v3_done, v3_tap, v3_funny, v3_notify …
+  /// [name]: v3_correct, v3_wrong, v3_done, v4_tap, v3_funny, v3_notify …
   Future<void> playFx(String name, {double rate = 1}) async {
     try {
       await init();
@@ -504,7 +507,7 @@ class VoiceService {
 
   /// دەنگێن یاریێ ل پشتێ بار بکە دا جارا ئێکێ ژی بێ راوەستیان بن
   Future<void> warmFx() async {
-    for (final n in const ['v3_tap', 'v3_pick', 'v3_correct', 'v3_wrong', 'v3_pair', 'v3_done', 'v3_whoosh', 'v3_star', 'v3_coin']) {
+    for (final n in const ['v4_tap', 'v4_pick', 'v3_correct', 'v3_wrong', 'v3_pair', 'v3_done', 'v3_whoosh', 'v3_star', 'v3_coin']) {
       try {
         final d = await rootBundle.load(_fxFile(n));
         _fxCache[n] ??= d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes);
@@ -517,7 +520,7 @@ class VoiceService {
 
   /// هەر پەیڤەک ب تنێ و ب زەلالی دهێتە خواندن، ب بێهنڤەدانەکا کورت د ناڤبەرێ دا.
   /// false ➔ دەنگێ هەمی پەیڤان نینە (هنگێ رستە ب هێدی دهێتە لێدان)
-  Future<bool> _playWords(String text, AppLanguage lang, String? gender) async {
+  Future<bool> _playWords(String text, AppLanguage lang, String? gender, {double gapK = 1}) async {
     final g = gender ?? aiGender;
     final folder = '${_baseGender[lang.code] == g ? lang.code : '${lang.code}_$g'}_w';
     final ws = tokenRe.allMatches(text).toList();
@@ -535,7 +538,7 @@ class VoiceService {
       if (gen != _gen) return true;
       // پشتی «،» و «.» کەمەکێ پتر رادوەستیت
       final after = text.substring(ws[k].end, k + 1 < ws.length ? ws[k + 1].start : text.length);
-      final gap = RegExp(r'[.,!?;:–]').hasMatch(after) ? 0.42 : 0.20;
+      final gap = RegExp(r'[.,!?;:–]').hasMatch(after) ? 0.42 : 0.20 * gapK;
       final last = k == ws.length - 1;
       _talkTimer?.cancel();
       now.value = SpokenNow(text, secs, DateTime.now(), offset: ws[k].start);

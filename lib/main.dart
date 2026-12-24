@@ -69,6 +69,7 @@ import 'screens/streak_screen.dart';
 import 'screens/widgets/combo.dart' show ToastDemo;
 import 'models.dart';
 import 'ui.dart';
+import 'wide.dart';
 
 /// ئیمەیلا هەژمارێ ژ لینکێ ئەپا سەر شاشێ (پاسۆرد پێدڤییە)
 String? handoffEmail;
@@ -430,6 +431,9 @@ class ZimanProApp extends StatelessWidget {
       title: 'ASP',
       debugShowCheckedModeBanner: false,
       theme: _theme(),
+      navigatorObservers: [RouteCounter.instance],
+      scrollBehavior: const AspScroll(),
+      builder: (context, child) => WideShell(child: child ?? const SizedBox.shrink()), // 🖥️ شاشەیێن مەزن
       home: (adminMode ? const AdminEntry() : null) ??
           _demo() ??
           // 📲 بەری هەر تشتەکی: ئەپ ل سەر شاشێ (Home Screen)
