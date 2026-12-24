@@ -220,7 +220,10 @@ class ZimanProApp extends StatelessWidget {
       'backup' => const VoiceBackupScreen(),
       'leader' => const LeaderboardScreen(),
       'conj' => const ConjugationGameScreen(),
-      'goethe' => const GoetheMockScreen(),
+      'goethe' => GoetheMockScreen(
+          test: int.tryParse(Uri.base.queryParameters['t'] ?? '') ?? 0,
+          only: int.tryParse(Uri.base.queryParameters['p'] ?? ''),
+          pos: int.tryParse(Uri.base.queryParameters['i'] ?? '') ?? 0),
       'games' => const Scaffold(body: GamesHubScreen()),
       // 🧪 جووتان: پەیڤێن وانا ئێکێ یا ئەلمانی (سلاڤ + رستە) ➔ دڤێت رستە ب نڤیسین بن نە ب ئیمۆجی
       'matchgame' => GameSessionScreen(
@@ -250,6 +253,15 @@ class ZimanProApp extends StatelessWidget {
           return const HomeScreen();
         }(),
       'jobs' => const JobsScreen(),
+      'jobread' || 'jobtalk' => FutureBuilder<List<JobInfo>>(
+          future: loadJobs(),
+          builder: (_, s) {
+            if (s.data == null) return const SizedBox();
+            final j = s.data!.firstWhere((j) => j.id == (Uri.base.queryParameters['j'] ?? 'supermarkt'));
+            return d == 'jobread'
+                ? JobReadScreen(job: j, color: const Color(0xFF58CC02), onQuiz: (_) {})
+                : JobTalkScreen(job: j, color: const Color(0xFF1CB0F6), onQuiz: (_) {});
+          }),
       'jobdialog' => FutureBuilder<List<JobInfo>>(
           future: loadJobs(),
           builder: (_, s) => s.data == null

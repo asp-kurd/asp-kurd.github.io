@@ -1,0 +1,315 @@
+# supermarkt
+T Dilin arbeitet in einem Supermarkt. | دیلین د سوپەرمارکێتەکێ دا کار دکەت.
+T Sie beginnt um sieben Uhr und räumt zuerst die Regale ein. | ئەو دەمژمێر حەفت دەستپێدکەت و پێشی تشتان دکەتە د رەفان دا.
+T Um zehn Uhr sitzt sie an der Kasse. | دەمژمێر دەه ئەو ل سندووقێ یە.
+T Ein Kunde sucht den Reis, und Dilin zeigt ihm das Regal. | کڕیارەک ل برنجی دگەڕیت، و دیلین رەفی نیشا وی ددەت.
+T Heute sind die Äpfel im Angebot, deshalb ist viel los. | ئەڤرۆ سێڤ ب داشکاندنێ نە، لەوما گەلەک قەرەبالغە.
+Q Was macht Dilin zuerst? | Sie räumt die Regale ein. | Sie sitzt an der Kasse. | Sie kauft Äpfel.
+Q Was sucht der Kunde? | den Reis | die Äpfel | die Kasse
+Q Was ist heute billiger? | die Äpfel | der Reis | die Milch
+S کڕیارەک دبێژیت: «Wo finde ich die Milch?» | Dort hinten, im Kühlregal. | Das macht fünf Euro. | Gern geschehen. | ل وێرێ ل پشتێ، د رەفێ سار دا.
+S کڕیار پارەی ددەت و تە سەرمایە نینە | Haben Sie es vielleicht passend? | Haben Sie eine Tüte? | Was kosten die Eier? | بەلکی هەوە ب دروستی هەبیت؟
+S شویشەیەک شکەست | Vorsicht, hier liegt Glas! Ich mache das gleich sauber. | Einen schönen Tag noch! | Das ist im Angebot. | هشیار بە، ل ڤێرێ جام هەیە! ئەز دێ نوکە پاقژ کەم.
+S کڕیار دخوازیت تشتەکی بزڤڕینیت | Haben Sie noch den Kassenbon? | Möchten Sie eine Tüte? | Die Kasse ist geschlossen. | پسوولە هێشتا ل دەف هەوە هەیە؟
+S کڕیارەک دچیت | Danke für Ihren Einkauf. Auf Wiedersehen! | Wo ist das Regal? | Ich brauche Kleingeld. | سوپاس بۆ کڕینا هەوە. ب خاترا هەوە!
+G Ich sitze heute ___ der Kasse. | an | in | auf
+G Der Kunde bezahlt ___ Karte. | mit | bei | von
+G Kannst du bitte das Regal ___? | einräumen | räumst ein | eingeräumt
+G Die Äpfel ___ zwei Euro. | kosten | kostet | kostest
+I Haben Sie schon im Verkauf gearbeitet? | Ja, ich habe zwei Jahre in einem Laden gearbeitet. | تە بەری نوکە د فرۆشتنێ دا کار کرییە؟ | بەلێ، من دو سالان د دکانەکێ دا کار کرییە.
+I Können Sie auch am Samstag arbeiten? | Ja, am Samstag habe ich Zeit. | تو دشێی رۆژا شەمبی ژی کار بکەی؟ | بەلێ، شەمبی دەمێ من هەیە.
+I Warum möchten Sie hier arbeiten? | Ich arbeite gern mit Menschen. | تو بۆچی دخوازی ل ڤێرێ کار بکەی؟ | ئەز حەز دکەم دگەل خەلکی کار بکەم.
+# hausmeister
+T Samad ist Hausmeister in einem großen Haus. | سەمەد هەستایێ خانیەکێ مەزنە.
+T Am Morgen prüft er die Heizung im Keller. | سپێدێ ئەو گەرمکەرێ ل سەردابێ دپشکنیت.
+T Frau Müller ruft an: Der Wasserhahn in der Küche tropft. | خاتوون مولەر تەلەفۆنێ دکەت: شێرێ ئاڤێ یێ مەتبەخێ دلۆپ دکەت.
+T Samad kommt mit seinem Werkzeug und repariert ihn in zwanzig Minuten. | سەمەد ب ئامیرێن خۆ دهێت و د بیست خولەکان دا چاک دکەت.
+T Danach wechselt er im Flur zwei Lampen. | پاشی ئەو ل راڕەوێ دو گلۆپان دگوهۆڕیت.
+Q Wo ist die Heizung? | im Keller | in der Küche | im Flur
+Q Was ist bei Frau Müller kaputt? | der Wasserhahn | die Lampe | die Tür
+Q Wie lange braucht Samad? | zwanzig Minuten | zwei Stunden | zehn Minuten
+S ئێک تەلەفۆنێ دکەت: «Meine Heizung ist kalt.» | Ich komme heute um zwei und prüfe die Heizung. | Das Fenster ist sauber. | Der Müll kommt in den Container. | ئەز ئەڤرۆ دەمژمێر دو دهێم و گەرمکەرێ دپشکنم.
+S پێدڤییە تو بچیە ناڤ خانیێ کرێدارەکێ | Guten Tag, ich bin der Hausmeister. Darf ich hereinkommen? | Wo ist mein Hammer? | Die Arbeit ist fertig. | رۆژ باش، ئەز هەستامە. دشێم بهێمە ژوور؟
+S کار نەشێت ئەڤرۆ تەمام ببیت | Ich brauche ein Ersatzteil. Ich komme morgen wieder. | Das ist nicht mein Problem. | Bitte streichen Sie die Wand. | پارچەیەک پێدڤییە. ئەز سوبەهی دزڤڕم.
+S کارەبا یا خەرابە و مەترسییە | Bitte nicht anfassen! Das ist gefährlich. | Machen Sie das Fenster auf. | Das kostet nichts. | دەست لێ نەدەن! ئەڤە مەترسیدارە.
+S کار تەمام بوو | So, jetzt funktioniert alles wieder. | Der Keller ist dunkel. | Seit wann ist es kaputt? | ئەها، نوکە هەمی تشت دیسا کار دکەت.
+G Der Wasserhahn ___ kaputt. | ist | hat | sind
+G Ich repariere ___ Lampe. | die | der | den
+G Der Schlüssel hängt ___ der Wand. | an | in | unter
+G Ich ___ morgen um neun kommen. | kann | kannst | können
+I Was können Sie gut reparieren? | Ich kann Türen, Lampen und Wasserhähne reparieren. | تو چ باش چاک دکەی؟ | ئەز دشێم دەرگەهان، گلۆپان و شێرێن ئاڤێ چاک بکەم.
+I Haben Sie einen Führerschein? | Ja, ich habe den Führerschein Klasse B. | مۆلەتا شوفێریێ ل دەف تە هەیە؟ | بەلێ، من مۆلەتا پلا B هەیە.
+I Können Sie auch abends kommen? | Ja, wenn es dringend ist, komme ich sofort. | تو دشێی ئێڤاری ژی بهێی؟ | بەلێ، ئەگەر یا بلەز بیت، ئێکسەر دهێم.
+# krankenhaus
+T Huda ist Krankenpflegerin und arbeitet auf Station drei. | هودا پەرستارە و ل پشکا سێ کار دکەت.
+T Heute hat sie Frühschicht von sechs bis vierzehn Uhr. | ئەڤرۆ شیفتا وێ یا سپێدێ یە، ژ شەش هەتا چاردە.
+T Zuerst misst sie bei allen Patienten Fieber und Blutdruck. | پێشی ئەو تا و پەستانا خوینێ یا هەمی نەخۆشان دپیڤیت.
+T Herr Weber hat starke Schmerzen im Bein. | بەڕێز ڤێبەر ئێشەکا زۆر د لنگی دا هەیە.
+T Huda ruft den Arzt und bringt Herrn Weber eine Tablette. | هودا گازی دکتۆری دکەت و حەبەکێ بۆ بەڕێز ڤێبەر دئینیت.
+Q Wann beginnt Hudas Schicht? | um sechs Uhr | um vierzehn Uhr | um drei Uhr
+Q Was macht Huda zuerst? | Sie misst Fieber. | Sie ruft den Arzt. | Sie geht nach Hause.
+Q Wo hat Herr Weber Schmerzen? | im Bein | im Arm | im Kopf
+S نەخۆش دبێژیت: «Ich habe Schmerzen.» | Wo genau tut es weh? | Haben Sie gut gegessen? | Gute Reise! | ب دروستی ل کیڤە دئێشیت؟
+S تو دڤێت خوینێ ژ نەخۆشی ڤەکێشی | Ich nehme Ihnen jetzt Blut ab. Das piekst ein bisschen. | Sie dürfen nach Hause gehen. | Hier ist Ihr Essen. | ئەز نوکە خوینێ ژ هەوە ڤەدکێشم. پیچەکێ دێ چزینیت.
+S نەخۆش نەشێت رابیت | Bleiben Sie liegen, ich helfe Ihnen. | Stehen Sie schnell auf! | Wo ist Ihre Karte? | درێژکری بمینن، ئەز هاریکاریا هەوە دکەم.
+S سەردان دهێن بەلێ دەم نینە | Die Besuchszeit beginnt erst um fünfzehn Uhr. | Der Verband ist neu. | Sie haben kein Fieber. | دەمێ سەردانێ ژ دەمژمێر پازدە دەستپێدکەت.
+S نەخۆش دچیتە مال | Alles Gute und gute Besserung! | Herzlichen Glückwunsch zum Geburtstag! | Guten Appetit! | هەمی باشی، و ب سلامەتی!
+G Haben Sie Schmerzen ___ Arm? | im | am | um
+G Ich ___ Ihnen eine Tablette. | gebe | gibt | geben
+G Der Patient muss im Bett ___. | bleiben | bleibt | geblieben
+G Wie lange haben Sie ___ Fieber? | schon | nie | gern
+I Haben Sie eine Ausbildung in der Pflege? | Ja, ich habe in Duhok eine Ausbildung gemacht. | تە خواندنا پەرستاریێ هەیە؟ | بەلێ، من ل دهۆکێ خواندییە.
+I Können Sie im Schichtdienst arbeiten? | Ja, Früh- und Nachtdienst sind kein Problem. | تو دشێی ب شیفتان کار بکەی؟ | بەلێ، سپێدە و شەڤ چ کێشە نینن.
+I Was ist Ihnen bei der Arbeit wichtig? | Ich möchte freundlich und genau arbeiten. | د کاری دا چ بۆ تە گرنگە؟ | ئەز دخوازم ب دلۆڤانی و ب دروستی کار بکەم.
+# arztpraxis
+T In der Praxis von Doktor Weber klingelt das Telefon. | ل عەیادەیا دکتۆر ڤێبەر تەلەفۆن لێددەت.
+T Eine Frau möchte einen Termin, weil sie seit drei Tagen Husten hat. | ژنەک ژڤانەکی دخوازیت، چونکی سێ رۆژە کۆخک هەیە.
+T Am Dienstag um neun ist noch ein Termin frei. | سێشەمبی دەمژمێر نەه هێشتا ژڤانەک یێ ڤالایە.
+T Sie soll ihre Versichertenkarte mitbringen. | دڤێت کارتا بیمێ دگەل خۆ بینیت.
+T Der Arzt untersucht sie und schreibt ein Rezept. | دکتۆر وێ دپشکنیت و رەچەتەیەکێ دنڤیسیت.
+Q Warum ruft die Frau an? | Sie hat Husten. | Sie hat Fieber. | Sie sucht Arbeit.
+Q Wann ist der Termin? | am Dienstag um neun | am Montag um neun | in drei Tagen
+Q Was soll sie mitbringen? | die Versichertenkarte | das Rezept | die Tabletten
+S نەخۆشەک بێ ژڤان دهێت | Haben Sie einen Termin? | Wie schmeckt es Ihnen? | Hier ist Ihr Paket. | ژڤانێ هەوە هەیە؟
+S ژڤان هەمی تژی نە | Heute ist leider alles voll. Geht es morgen um zehn? | Nehmen Sie bitte Platz im Auto. | Sie sind gesund. | مخابن ئەڤرۆ هەمی تژییە. سوبەهی دەمژمێر دەه دبیت؟
+S تو پێدڤی ناڤ و رۆژا ژدایکبوونێ یی | Wie ist Ihr Name, und wann sind Sie geboren? | Wo tut es weh? | Wer ist der Nächste? | ناڤێ هەوە چییە، و هەوە کەنگی ژدایکبووینە؟
+S نۆرا نەخۆشی یە | Frau Koçer, bitte in Zimmer zwei. | Die Praxis ist geschlossen. | Bis nächstes Jahr! | خاتوون کۆچەر، ژ کەرەما خۆ ژوورا دو.
+S نەخۆش پرسیارا حەبان دکەت | Eine Tablette morgens und eine abends, nach dem Essen. | Zwei Kilo, bitte. | Um halb neun im Bus. | سپێدێ حەبەک و ئێڤاری حەبەک، پشتی خوارنێ.
+G Ich habe ___ gestern Halsschmerzen. | seit | vor | bis
+G Kommen Sie bitte ___ Montag. | am | im | um
+G Der Arzt ___ Sie jetzt. | untersucht | untersuchst | untersuchen
+G Sie ___ heute nicht arbeiten. | dürfen | darf | darfst
+I Können Sie gut mit dem Computer arbeiten? | Ja, ich schreibe Termine und E-Mails am Computer. | تو دشێی ب کۆمپیوتەری باش کار بکەی؟ | بەلێ، ئەز ژڤان و ئیمەیلان ب کۆمپیوتەری دنڤیسم.
+I Welche Sprachen sprechen Sie? | Ich spreche Kurdisch, Arabisch und Deutsch. | تو ب کیژ زمانان دئاخڤی؟ | ئەز ب کوردی، عەرەبی و ئەلمانی دئاخڤم.
+I Bleiben Sie ruhig, wenn viel los ist? | Ja, ich bleibe ruhig und freundlich. | دەمێ قەرەبالغ بیت، تو هێمن دمینی؟ | بەلێ، ئەز هێمن و دلۆڤان دمینم.
+# kita
+T Lana ist Erzieherin und hat heute zwölf Kinder in der Gruppe. | لانا مامۆستایا باخچەی یە و ئەڤرۆ دوازدە زارۆک د گرووپێ دا هەنە.
+T Um neun Uhr frühstücken alle zusammen. | دەمژمێر نەه هەمی پێکڤە تێشتێ دخۆن.
+T Danach malen die Kinder und singen ein Lied. | پاشی زارۆک وێنەیان دکێشن و سترانەکێ دبێژن.
+T Ein Junge weint, weil sein Knie wehtut. | کوڕەک دگریت، چونکی چۆکا وی دئێشیت.
+T Lana tröstet ihn und klebt ein Pflaster auf das Knie. | لانا دلێ وی خۆش دکەت و لەزگەیەکێ ل سەر چۆکێ ددانیت.
+Q Wie viele Kinder sind heute da? | zwölf | neun | zwanzig
+Q Warum weint der Junge? | Sein Knie tut weh. | Er hat Hunger. | Er möchte malen.
+Q Was machen die Kinder nach dem Frühstück? | Sie malen und singen. | Sie schlafen. | Sie gehen nach Hause.
+S زارۆکەک یێ گریت | Was ist los? Komm, ich helfe dir. | Sei sofort still! | Ihr Termin ist um neun. | چ بوویە؟ وەرە، ئەز هاریکاریا تە دکەم.
+S زارۆک دڤێن دەستێن خۆ بشۆن | Vor dem Essen waschen wir die Hände. | Wir essen heute nichts. | Zieh die Schuhe aus dem Fenster. | بەری خوارنێ ئەم دەستێن خۆ دشۆین.
+S دو زارۆک ل سەر یاریەکێ شەڕ دکەن | Ihr könnt zusammen spielen oder euch abwechseln. | Geht nach Hause! | Der Ball ist rot. | هوین دشێن پێکڤە یاری بکەن یان ب دۆرێ.
+S بابەک پرسیار دکەت: «Hat sie geschlafen?» | Ja, sie hat eine Stunde geschlafen. | Nein, danke. | Sie ist vier Euro. | بەلێ، ئەو دەمژمێرەکێ نڤستییە.
+S زارۆک یێ نەخۆشە | Ihr Kind hat Fieber. Können Sie es bitte abholen? | Ihr Kind hat gewonnen. | Die Kita hat neue Stühle. | زارۆکێ هەوە تا هەیە. دشێن وی ببەن؟
+G Wir gehen ___ den Spielplatz. | auf | in | an
+G Zieh bitte ___ Jacke an. | deine | dein | deinen
+G Die Kinder ___ ein Lied. | singen | singt | singst
+G Der Junge hat gut ___. | geschlafen | schlafen | schläft
+I Warum arbeiten Sie gern mit Kindern? | Kinder sind offen und lustig. | تو بۆچی حەز دکەی دگەل زارۆکان کار بکەی؟ | زارۆک دلڤەکری و کەیفخۆشن.
+I Was machen Sie, wenn ein Kind weint? | Ich spreche ruhig mit dem Kind und tröste es. | دەمێ زارۆک بگریت تو چ دکەی؟ | ئەز ب هێمنی دگەل دئاخڤم و دلێ وی خۆش دکەم.
+I Kennen Sie Spiele und Lieder? | Ja, ich kenne viele Spiele, auch aus Kurdistan. | تو یاری و ستران دزانی؟ | بەلێ، ئەز گەلەک یاریان دزانم، یێن کوردستانێ ژی.
+# altenpflege
+T Metin arbeitet in einem Pflegeheim. | مەتین د مالا پیران دا کار دکەت.
+T Am Morgen hilft er Herrn Schmidt beim Waschen und Anziehen. | سپێدێ ئەو هاریکاریا بەڕێز شمیت دکەت د شۆشتن و جل لبەرکرنێ دا.
+T Herr Schmidt ist neunzig Jahre alt und sitzt im Rollstuhl. | بەڕێز شمیت نۆت سالییە و د کورسیکا ب تایە دا یە.
+T Nach dem Frühstück gehen sie zusammen in den Garten. | پشتی تێشتێ ئەو پێکڤە دچنە باغچەی.
+T Metin schreibt alles in die Dokumentation. | مەتین هەمی تشتان د تۆمارێ دا دنڤیسیت.
+Q Wie alt ist Herr Schmidt? | neunzig | neunzehn | achtzig
+Q Wohin gehen sie nach dem Frühstück? | in den Garten | in die Stadt | ins Bett
+Q Was macht Metin am Ende? | Er schreibt die Dokumentation. | Er kocht das Essen. | Er fährt nach Hause.
+S پیرەمێرەک دبێژیت: «Mir ist kalt.» | Ich hole Ihnen eine warme Decke. | Machen Sie das Fenster auf. | Trinken Sie kein Wasser. | ئەز بەتانیەکا گەرم بۆ هەوە دئینم.
+S پیرەژنەک حەبا خۆ ناخوازیت | Die Tablette ist wichtig für Ihr Herz. Möchten Sie Wasser dazu? | Dann essen Sie nichts. | Das ist mir egal. | حەب بۆ دلێ هەوە گرنگە. ئاڤێ دگەل دخوازن؟
+S ئێک کەفت | Bleiben Sie liegen! Ich hole sofort Hilfe. | Stehen Sie schnell auf. | Gehen Sie spazieren. | درێژکری بمینن! ئەز ئێکسەر هاریکاریێ دئینم.
+S بەری تو هاریکاریێ بکەی | Darf ich Ihnen beim Anziehen helfen? | Beeilen Sie sich! | Wo sind meine Schuhe? | دشێم د جل لبەرکرنێ دا هاریکاریا هەوە بکەم؟
+S ئێڤاری | Schlafen Sie gut! Wenn etwas ist, klingeln Sie bitte. | Guten Appetit! | Herein, bitte! | خەو خۆش! ئەگەر تشتەک هەبیت، زەنگێ لێدەن.
+G Ich helfe ___ beim Aufstehen. | Ihnen | Sie | Ihr
+G Herr Schmidt sitzt ___ Rollstuhl. | im | am | auf
+G Möchten Sie etwas ___? | trinken | trinkt | getrunken
+G Ihre Tochter ___ am Sonntag. | kommt | kommen | kommst
+I Haben Sie Erfahrung in der Pflege? | Ja, ich habe meine Großmutter gepflegt. | تە د چاڤدێریێ دا سەربۆر هەیە؟ | بەلێ، من چاڤدێریا داپیرا خۆ کرییە.
+I Was ist in diesem Beruf wichtig? | Man braucht Geduld und Respekt. | د ڤی کاری دا چ گرنگە؟ | بێهنفرەهی و رێز پێدڤینە.
+I Können Sie am Wochenende arbeiten? | Ja, jedes zweite Wochenende ist möglich. | تو دشێی دووماهیا حەفتیێ کار بکەی؟ | بەلێ، هەر دو حەفتیان جارەکێ دبیت.
+# restaurant
+T Bnar ist Kellner in einem kleinen Restaurant. | بنار گارسۆنە د خوارنگەهەکا بچویک دا.
+T Am Freitagabend sind alle Tische besetzt. | ئەینیا ئێڤاری هەمی مێز گرتینە.
+T Eine Familie hat für acht Uhr reserviert. | خێزانەکێ بۆ دەمژمێر هەشت جه گرتییە.
+T Der Vater bestellt Suppe, die Kinder möchten Pizza. | باب شۆربەیێ دخوازیت، زارۆک پیتزایێ دخوازن.
+T Am Ende bezahlen sie zusammen und geben fünf Euro Trinkgeld. | ل دووماهیێ پێکڤە پارەی ددەن و پێنج یۆرۆ بەخشیش ددەن.
+Q Wann kommt die Familie? | um acht Uhr | um fünf Uhr | am Samstag
+Q Was möchten die Kinder? | Pizza | Suppe | Fisch
+Q Wie bezahlt die Familie? | zusammen | getrennt | gar nicht
+S مێهڤان دهێن ژوور | Guten Abend! Haben Sie reserviert? | Die Küche ist kaputt. | Stimmt so. | ئێڤار باش! هەوە جه گرتییە؟
+S مێهڤان دبێژیت: «Ich esse kein Fleisch.» | Dann empfehle ich Ihnen die Gemüsesuppe. | Das Steak ist sehr gut. | Hier ist die Rechnung. | پا ئەز شۆربەیا کەسکاتیان بۆ هەوە پێشنیار دکەم.
+S خوارن یا سارە و مێهڤان گازندە دکەت | Das tut mir leid. Ich bringe Ihnen sofort ein neues Essen. | Das ist normal. | Essen Sie schneller. | ببوورن. ئەز ئێکسەر خوارنەکا نوو دئینم.
+S مێهڤان حسابێ دخوازیت | Zusammen oder getrennt? | Mit oder ohne Eis? | Drinnen oder draußen? | پێکڤە یان جودا؟
+S مێهڤان بەرهەڤن داخوازێ بکەن | Was darf ich Ihnen bringen? | Wo wohnen Sie? | Wann sind Sie geboren? | ئەز چ بۆ هەوە بینم؟
+G Ich hätte gern ___ Kaffee. | einen | ein | eine
+G Der Tisch ___ Fenster ist frei. | am | im | auf
+G Das Essen ___ sehr gut. | schmeckt | schmecken | schmeckst
+G Möchten Sie zusammen ___ getrennt zahlen? | oder | aber | und
+I Können Sie drei Teller tragen? | Ja, das habe ich schon oft gemacht. | تو دشێی سێ سێنیکان هەلگری؟ | بەلێ، من ئەڤە گەلەک جاران کرییە.
+I Arbeiten Sie gern im Team? | Ja, im Team macht die Arbeit Spaß. | تو حەز دکەی ب گرووپ کار بکەی؟ | بەلێ، ب گرووپ کار خۆشە.
+I Wann können Sie anfangen? | Ich kann nächste Woche anfangen. | تو کەنگی دشێی دەست پێ بکەی؟ | ئەز حەفتیا بهێت دشێم دەست پێ بکەم.
+# lager
+T Sherwan arbeitet im Lager einer großen Firma. | شێروان د کۆگەها کۆمپانیەکا مەزن دا کار دکەت.
+T Um sechs Uhr kommt der erste Lkw mit achtzig Paketen. | دەمژمێر شەش لۆریا ئێکێ ب هەشتێ پاکێتان دهێت.
+T Er scannt jedes Paket und stellt es ins Regal. | ئەو هەر پاکێتەکێ سکان دکەت و دکەتە د رەفی دا.
+T Ein Karton ist kaputt, deshalb ruft er den Chef. | کارتۆنەک یا دڕیایە، لەوما گازی سەرۆکی دکەت.
+T Um zwölf Uhr macht er dreißig Minuten Pause. | دەمژمێر دوازدە ئەو سیه خولەکان بێهنا خۆ ڤەدکەت.
+Q Wie viele Pakete kommen? | achtzig | achtzehn | dreißig
+Q Warum ruft er den Chef? | Ein Karton ist kaputt. | Er hat Pause. | Der Lkw ist weg.
+Q Wie lange ist die Pause? | dreißig Minuten | eine Stunde | zwölf Minuten
+S هەڤکارەک دخوازیت پاکێتەکا گەلەک گران هەلگریت | Warte, das ist zu schwer! Wir tragen es zusammen. | Mach das allein! | Das Paket ist leer. | راوەستە، گەلەک گرانە! ئەم پێکڤە هەلدگرین.
+S پاکێتەک کێمە | Hier fehlt ein Paket. Ich prüfe den Lieferschein. | Alles ist voll. | Ich habe heute frei. | ل ڤێرێ پاکێتەک کێمە. ئەز بەلگا گەهاندنێ دپشکنم.
+S شوفێر دپرسیت: «Wo soll ich das hinstellen?» | Stellen Sie es bitte an die Rampe zwei. | Stellen Sie es auf die Straße. | Morgen vielleicht. | ژ کەرەما خۆ ل رەمپا دو دانە.
+S هەڤکارێ تە کولاڤێ پاراستنێ ل سەر نینە | Setz bitte den Helm auf. Das ist Pflicht. | Dein Hemd ist schön. | Wir haben Feierabend. | ژ کەرەما خۆ کولاڤی بکە سەرێ خۆ. ئەڤە فەرزە.
+S تو نەخۆشی و نەشێی بچیە کاری | Guten Morgen, ich bin krank und kann heute nicht kommen. | Ich komme heute zweimal. | Der Chef ist krank. | سپێدە باش، ئەز یێ نەخۆشم و نەشێم ئەڤرۆ بهێم.
+G Stell das Paket ___ Regal. | ins | im | am
+G Meine Schicht beginnt ___ sechs Uhr. | um | am | im
+G Wir ___ alle Pakete scannen. | müssen | muss | musst
+G Der Karton ist ___ schwer. | zu | sehr viel | kein
+I Können Sie schwer heben? | Ja, bis fünfundzwanzig Kilo ist kein Problem. | تو دشێی تشتێن گران هەلگری؟ | بەلێ، هەتا بیست و پێنج کیلۆیان چ کێشە نینە.
+I Haben Sie einen Staplerschein? | Nein, aber ich möchte ihn gern machen. | مۆلەتا هاژۆتنا گابلشتاپلەری ل دەف تە هەیە؟ | نەخێر، بەلێ ئەز دخوازم وەربگرم.
+I Sind Sie pünktlich? | Ja, ich bin immer zehn Minuten früher da. | تو د دەمێ خۆ دا دهێی؟ | بەلێ، ئەز هەردەم دەه خولەکان زووتر ل وێرێ مە.
+# reinigung
+T Amine putzt am Abend ein Büro mit zehn Zimmern. | ئەمینە ئێڤاری نڤیسینگەهەکا ب دەه ژووران پاقژ دکەت.
+T Zuerst leert sie die Mülleimer, dann saugt sie den Boden. | پێشی گلێشدانان ڤالا دکەت، پاشی عەردی ب مەکینێ پاقژ دکەت.
+T In der Küche spült sie das Geschirr. | ل مەتبەخێ ئامانان دشۆت.
+T Das Putzmittel ist fast leer, deshalb schreibt sie einen Zettel. | ماددێ پاقژکرنێ نێزیکە خلاس ببیت، لەوما کاغەزەکێ دنڤیسیت.
+T Um einundzwanzig Uhr ist sie fertig und schließt die Tür ab. | دەمژمێر بیست و ئێک ئەو تەمام دکەت و دەرگەهی دگریت.
+Q Wann putzt Amine? | am Abend | am Morgen | am Mittag
+Q Was macht sie zuerst? | Sie leert die Mülleimer. | Sie spült das Geschirr. | Sie saugt den Boden.
+Q Was ist fast leer? | das Putzmittel | der Kühlschrank | das Büro
+S عەرد یێ تەڕە و ئێک دهێت | Vorsicht, der Boden ist nass! | Kommen Sie schnell! | Der Boden ist alt. | هشیار بە، عەرد یێ تەڕە!
+S کەسەک هێشتا د ژوورێ دا کار دکەت | Entschuldigung, darf ich hier jetzt putzen? | Gehen Sie nach Hause! | Das ist mein Büro. | ببوورن، دشێم نوکە ل ڤێرێ پاقژ بکەم؟
+S ماددێ پاقژکرنێ خلاس بوویە | Wir brauchen neues Putzmittel, bitte. | Ich brauche einen Termin. | Das Fenster ist offen. | مە ماددەکێ پاقژکرنێ یێ نوو پێدڤییە، ژ کەرەما خۆ.
+S تە کلیلەک ل سەر عەردی دیت | Ich habe einen Schlüssel gefunden. Wem gehört er? | Ich habe meinen Schlüssel verloren. | Der Schlüssel ist billig. | من کلیلەک دیتییە. یا کێ یە؟
+S کڕیار دبێژیت: «Das Bad ist noch schmutzig.» | Entschuldigung, ich putze es sofort noch einmal. | Das stimmt nicht. | Ich bin fertig. | ببوورن، ئەز ئێکسەر جارەکا دی پاقژ دکەم.
+G Ich ___ jeden Tag das Büro. | putze | putzt | putzen
+G Der Eimer steht ___ Tisch. | unter dem | unter den | unter der
+G Zuerst sauge ich, ___ wische ich. | dann | weil | aber
+G Die Fenster ___ wieder sauber. | sind | ist | seid
+I Haben Sie schon in der Reinigung gearbeitet? | Ja, ich habe ein Jahr in einem Hotel geputzt. | تە بەری نوکە د پاقژکرنێ دا کار کرییە؟ | بەلێ، من سالەکێ هۆتێلەک پاقژ کرییە.
+I Können Sie früh am Morgen arbeiten? | Ja, ich stehe gern früh auf. | تو دشێی سپێدێ زوو کار بکەی؟ | بەلێ، ئەز حەز دکەم زوو رابم.
+I Haben Sie eine Allergie gegen Putzmittel? | Nein, ich habe keine Allergie. | تە حەساسیەت ژ ماددێن پاقژکرنێ هەیە؟ | نەخێر، من چ حەساسیەت نینە.
+# friseur
+T Zana ist Friseur und hat heute sechs Termine. | زانا سەرتاشە و ئەڤرۆ شەش ژڤان هەنە.
+T Der erste Kunde möchte die Haare kurz und den Bart rasiert haben. | کڕیارێ ئێکێ دخوازیت پرچ کورت و ریه تراشی بن.
+T Zana wäscht zuerst die Haare und schneidet dann die Seiten. | زانا پێشی پرچێ دشۆت و پاشی لایان دبڕیت.
+T Der Kunde schaut in den Spiegel und ist sehr zufrieden. | کڕیار سەحکەتە خۆدیکێ و گەلەک رازییە.
+T Er bezahlt achtzehn Euro und macht gleich einen neuen Termin. | ئەو هەژدە یۆرۆیان ددەت و ئێکسەر ژڤانەکێ نوو ددانیت.
+Q Wie viele Termine hat Zana heute? | sechs | acht | achtzehn
+Q Was macht Zana zuerst? | Er wäscht die Haare. | Er rasiert den Bart. | Er schneidet die Seiten.
+Q Wie viel bezahlt der Kunde? | achtzehn Euro | achtzig Euro | acht Euro
+S کڕیار روونشت | Wie möchten Sie die Haare haben? | Wo haben Sie geparkt? | Was kostet das Brot? | تو پرچا خۆ چاوا دخوازی؟
+S تو نزانی چەند کورت بکەی | Wie viel soll ich abschneiden? | Wie spät ist es? | Wie weit ist es? | چەند ببڕم؟
+S ئاڤ گەلەک گەرمە | Ist die Temperatur so angenehm? | Ist der Tee fertig? | Haben Sie Hunger? | پلەیا گەرمێ وەسا خۆشە؟
+S دکان تژییە و کڕیارەک دهێت | Sie müssen etwa zwanzig Minuten warten. Ist das in Ordnung? | Wir haben keine Stühle. | Kommen Sie nie wieder. | دڤێت نێزیکی بیست خولەکان ل هیڤیێ بن. باشە؟
+S تە تەمام کر | So, fertig! Gefällt es Ihnen? | Bitte messen Sie Fieber. | Das Auto ist fertig. | ئەها، تەمام! ب دلێ هەوە یە؟
+G Ich schneide Ihnen ___ Haare. | die | der | das
+G Die Seiten bitte ___ kurz. | ganz | viel | keine
+G Der Kunde sitzt ___ dem Spiegel. | vor | in | über
+G Ich habe die Haare schon ___. | gewaschen | waschen | wäscht
+I Welche Haarschnitte können Sie gut? | Ich kann moderne Herrenschnitte und Bärte. | تو کیژ شێوەیان باش دزانی؟ | ئەز شێوەیێن نوو یێن زەلامان و ریهان دزانم.
+I Haben Sie ein Zeugnis? | Ja, ich habe mein Zeugnis übersetzen lassen. | تە باوەرنامە هەیە؟ | بەلێ، من باوەرنامەیا خۆ دایە وەرگێڕان.
+I Können Sie einen Tag zur Probe arbeiten? | Ja, sehr gern. Wann passt es Ihnen? | تو دشێی رۆژەکێ وەک تاقیکرن کار بکەی؟ | بەلێ، ب کەیفخۆشی. کەنگی بۆ هەوە دگونجیت؟
+# fahrer
+T Mohammed ist Paketfahrer in Hamburg. | محەمەد شوفێرێ پاکێتانە ل هامبورگێ.
+T Heute hat er hundertzwanzig Pakete im Auto. | ئەڤرۆ سەد و بیست پاکێت د ترومبێلێ دا هەنە.
+T In der Gartenstraße ist niemand zu Hause. | ل کۆلانا گارتنشتراسە کەس ل مال نینە.
+T Er gibt das Paket dem Nachbarn und wirft eine Karte in den Briefkasten. | ئەو پاکێتێ ددەتە جیرانی و کارتەکێ دهاڤێژیتە د سندووقا نامەیان دا.
+T Auf der Autobahn ist Stau, deshalb kommt er zwanzig Minuten später. | ل رێکا مەزن قەرەبالغییە، لەوما بیست خولەکان درەنگتر دهێت.
+Q Wie viele Pakete hat er? | hundertzwanzig | zwanzig | zweihundert
+Q Wer bekommt das Paket? | der Nachbar | die Polizei | niemand
+Q Warum kommt er später? | Es gibt einen Stau. | Er hat Pause. | Das Auto ist kaputt.
+S تو ل بەر دەرگەهی و پاکێت ل دەف تە | Guten Tag, ich habe ein Paket für Sie. Bitte hier unterschreiben. | Haben Sie Hunger? | Ihr Auto ist fertig. | رۆژ باش، من پاکێتەک بۆ هەوە هەیە. ژ کەرەما خۆ ل ڤێرێ ئیمزا بکەن.
+S تو ناڤونیشانی نابینی | Entschuldigung, wo ist die Hausnummer zwölf? | Entschuldigung, wer sind Sie? | Wo ist mein Paket? | ببوورن، ژمارە دوازدە ل کیڤەیە؟
+S تو دێ درەنگ گەهی | Ich stehe im Stau und komme etwa zwanzig Minuten später. | Ich bin schon weg. | Ich fahre nicht gern. | ئەز یێ د قەرەبالغیێ دا مە و نێزیکی بیست خولەکان درەنگتر دهێم.
+S پۆلیس تە رادوەستینیت | Hier sind mein Führerschein und die Papiere. | Ich habe keine Zeit. | Fahren Sie bitte weiter. | ئەڤە مۆلەتا من و کاغەزن.
+S جیران پاکێتێ وەردگریت | Vielen Dank! Ihr Nachbar holt es heute Abend ab. | Das gehört Ihnen. | Bitte bezahlen Sie das Paket. | گەلەک سوپاس! جیرانێ هەوە ئەڤ ئێڤارە دێ وەرگریت.
+G Biegen Sie an der Ampel links ___. | ab | auf | an
+G Ich fahre ___ Berlin nach Köln. | von | aus | seit
+G Darf ich hier ___? | parken | parke | parkt
+G Das Paket ist ___ Herrn Müller. | für | mit | bei
+I Seit wann haben Sie den Führerschein? | Seit fünf Jahren, und ich fahre jeden Tag. | ژ کەنگی ڤە مۆلەتا تە هەیە؟ | پێنج سالن، و ئەز هەر رۆژ دهاژۆم.
+I Kennen Sie die Stadt gut? | Ja, und ich benutze auch das Navi. | تو باژێڕی باش دناسی؟ | بەلێ، و ئەز ناڤیگەیشنێ ژی ب کار دئینم.
+I Hatten Sie schon einen Unfall? | Nein, ich fahre immer vorsichtig. | تە بەری نوکە روودان هەبوویە؟ | نەخێر، ئەز هەردەم ب هشیاری دهاژۆم.
+# bau
+T Hamid arbeitet auf einer Baustelle in Köln. | حەمید ل جهێ ئاڤاکرنێ ل کۆلنێ کار دکەت.
+T Um sieben Uhr erklärt der Vorarbeiter den Plan. | دەمژمێر حەفت سەرکار پلانێ شرۆڤە دکەت.
+T Heute bauen sie eine Wand im zweiten Stock. | ئەڤرۆ ئەو دیوارەکی ل قاتێ دووێ ئاڤا دکەن.
+T Hamid mischt den Zement und trägt die Ziegel. | حەمید چیمەنتۆیی تێکەل دکەت و ئاجۆران هەلدگریت.
+T Alle tragen einen Helm und Sicherheitsschuhe. | هەمییان کولاڤێ پاراستنێ و پێلاڤێن پاراستنێ لبەرن.
+Q Wo bauen sie heute? | im zweiten Stock | im Keller | im dritten Stock
+Q Was macht Hamid? | Er mischt den Zement. | Er erklärt den Plan. | Er fährt den Kran.
+Q Was tragen alle? | einen Helm | eine Brille | eine Jacke
+S هەڤکارەک ل بن کرێنی رادوەستیت | Achtung! Geh weg, der Kran kommt! | Setz dich hier hin. | Schönes Wetter heute. | هشیار بە! دوور کەڤە، کرێن دهێت!
+S تە فەرمان باش نەزانی | Entschuldigung, können Sie das noch einmal erklären? | Ja, ja, alles klar. | Ich gehe nach Hause. | ببوورن، دشێن جارەکا دی شرۆڤە بکەن؟
+S چیمەنتۆ خلاس بوو | Der Zement ist alle. Wir brauchen zwei Säcke. | Der Zement schmeckt gut. | Die Wand ist blau. | چیمەنتۆ خلاس بوویە. مە دو کیس پێدڤینە.
+S هەڤکارەک بریندار بوو | Ruf schnell den Notarzt! Die Nummer ist 112. | Trink einen Kaffee. | Arbeite weiter. | ب لەز گازی دکتۆرێ فریاکەفتنێ بکە! ژمارە 112 ە.
+S دووماهیا رۆژێ یە | Feierabend! Bitte räumt das Werkzeug auf. | Guten Morgen zusammen! | Wir fangen jetzt an. | کار خلاس بوو! ژ کەرەما خۆ ئامیران کۆم بکەن.
+G Wir bauen ___ Haus. | ein | einen | eine
+G Die Leiter steht ___ der Wand. | an | in | unter
+G Du ___ hier einen Helm tragen. | musst | muss | müssen
+G Bring mir bitte ___ Hammer. | den | der | die
+I Was haben Sie auf dem Bau gemacht? | Ich habe gemauert, gestrichen und Fliesen gelegt. | تە ل ئاڤاکرنێ چ کرییە؟ | من دیوار ئاڤاکرینە، بۆیاغ کرییە و کاشی داناینە.
+I Haben Sie Höhenangst? | Nein, ich arbeite oft auf dem Dach. | تو ژ بلندیێ دترسی؟ | نەخێر، ئەز گەلەک جاران ل سەر بانی کار دکەم.
+I Wie viel möchten Sie verdienen? | Ich möchte den Mindestlohn oder mehr verdienen. | تو چەند مووچە دخوازی؟ | ئەز کێمترین مووچەیێ یاسایی یان پتر دخوازم.
+# baeckerei
+T Die Bäckerei Koçer öffnet um sechs Uhr. | نانپێژخانەیا کۆچەر دەمژمێر شەش ڤەدبیت.
+T Der Bäcker beginnt schon um drei Uhr in der Nacht. | نانپێژ دەمژمێر سێ یێ شەڤێ دەستپێدکەت.
+T Er macht Brot, Brötchen und zwei Torten. | ئەو نان، سەموون و دو کێکان چێدکەت.
+T Dilhin verkauft und fragt: Was darf es sein? | دیلهین دفرۆشیت و دپرسیت: هەوە چ دڤێت؟
+T Ein Kunde bestellt eine Torte für Samstag. | کڕیارەک کێکەکێ بۆ شەمبی داخواز دکەت.
+Q Wann beginnt der Bäcker? | um drei Uhr | um sechs Uhr | um zwei Uhr
+Q Was macht Dilhin? | Sie verkauft. | Sie backt Torten. | Sie bestellt Brot.
+Q Für wann ist die Torte? | für Samstag | für heute | für Sonntag
+S کڕیارەک دهێت | Guten Morgen! Was darf es sein? | Guten Abend! Wer sind Sie? | Ich habe Hunger. | سپێدە باش! هەوە چ دڤێت؟
+S نانێ وی خلاس بوویە | Das Brot ist leider ausverkauft. Möchten Sie ein anderes? | Wir haben nur Fisch. | Backen Sie selbst! | مخابن ئەڤ نانە خلاس بوویە. ئێکێ دی دخوازن؟
+S کڕیار دپرسیت: «Sind da Nüsse drin?» | Einen Moment, ich schaue auf die Liste. | Das weiß niemand. | Nüsse sind teuer. | خولەکەکێ، ئەز سەحدکەمە لیستێ.
+S کڕیار کێکەکێ داخواز دکەت | Für wie viele Personen und für wann? | Wie alt ist das Brot? | Warum essen Sie Torte? | بۆ چەند کەسان و بۆ کەنگی؟
+S تو سەموونان ددەیێ | Hier, bitte. Sonst noch etwas? | Danke, ich auch. | Nein, das geht nicht. | فەرموو. تشتەکێ دی؟
+G Ich möchte ___ Brötchen, bitte. | vier | vierte | viertel
+G Das Brot ist ___ heute. | von | seit | aus
+G Die Torte ___ noch nicht fertig. | ist | sind | hat
+G Schneiden Sie bitte ___ Brot. | das | der | den
+I Können Sie nachts arbeiten? | Ja, ich arbeite gern in der Nacht. | تو دشێی ب شەڤ کار بکەی؟ | بەلێ، ئەز حەز دکەم ب شەڤ کار بکەم.
+I Haben Sie einen Gesundheitsausweis? | Noch nicht, aber ich mache ihn diese Woche. | کارتا ساخلەمیێ ل دەف تە هەیە؟ | هێشتا نە، بەلێ ئەڤ حەفتییە دێ وەرگرم.
+I Was backen Sie gern? | Ich backe gern kurdisches Brot. | تو حەز دکەی چ بپێژی؟ | ئەز حەز دکەم نانێ کوردی بپێژم.
+# werkstatt
+T Metin arbeitet als Mechaniker in einer Autowerkstatt. | مەتین وەکی میکانیک د کارگەها ترومبێلان دا کار دکەت.
+T Eine Kundin bringt ihr Auto, weil die Bremsen laut sind. | کڕیارەک ترومبێلا خۆ دئینیت، چونکی برێک دەنگی ددەن.
+T Metin prüft das Auto und findet das Problem schnell. | مەتین ترومبێلێ دپشکنیت و زوو کێشێ ددۆزیت.
+T Die Bremsen sind alt und müssen neu sein. | برێک کەڤنن و دڤێت نوو بن.
+T Die Reparatur kostet dreihundert Euro und dauert einen Tag. | چاککرن ب سێ سەد یۆرۆیانە و رۆژەکێ دکێشیت.
+Q Was ist das Problem? | die Bremsen | der Motor | das Licht
+Q Was kostet die Reparatur? | dreihundert Euro | dreizehn Euro | dreißig Euro
+Q Wie lange dauert sie? | einen Tag | eine Stunde | eine Woche
+S کڕیار دبێژیت: «Mein Auto macht komische Geräusche.» | Seit wann? Und wann genau hören Sie das? | Das ist schön. | Kaufen Sie ein Fahrrad. | ژ کەنگی ڤە؟ و کەنگی ب دروستی گوهـ لێ دبیت؟
+S بهایێ چاککرنێ گەلەکە | Es kostet etwa dreihundert Euro. Soll ich es machen? | Das bezahle ich. | Das Auto ist weg. | نێزیکی سێ سەد یۆرۆیان دکەت. چێبکەم؟
+S ترومبێل ئامادەیە | Ihr Auto ist fertig. Sie können es ab vier abholen. | Ihr Auto ist zu alt. | Wo ist Ihr Auto? | ترومبێلا هەوە تەمامە. ژ دەمژمێر چار ڤە دشێن ببەن.
+S ترومبێل ناهێتە لێکرن | Ich glaube, die Batterie ist leer. | Ich glaube, das Auto ist rot. | Der Tank ist offen. | ئەز باوەر دکەم پاتری خلاس بوویە.
+S کڕیار دخوازیت بزانیت کەنگی | Morgen Nachmittag ist es fertig. | Gestern war es kalt. | Es ist halb drei. | سوبەهی پشتی نیڤرۆ تەمامە.
+G Wir wechseln ___ Reifen. | den | der | das
+G Das Auto ist seit gestern ___. | kaputt | reparieren | teurer
+G Wann kann ich das Auto ___? | abholen | hole ab | abgeholt
+G Der Motor ___ sehr laut. | ist | sind | hat
+I Welche Autos können Sie reparieren? | Ich kenne deutsche und japanische Autos gut. | تو کیژ ترومبێلان دشێی چاک بکەی؟ | ئەز ترومبێلێن ئەلمانی و یابانی باش دزانم.
+I Wie lange arbeiten Sie schon als Mechaniker? | Seit sechs Jahren, zuerst in Erbil. | چەند سالە تو میکانیکی؟ | شەش سالن، پێشی ل هەولێرێ.
+I Lernen Sie gern neue Technik? | Ja, Elektroautos interessieren mich sehr. | تو حەز دکەی تەکنیکا نوو فێر ببی؟ | بەلێ، ترومبێلێن کارەبایی گەلەک ب دلێ من نە.
+# bewerbung
+T Huda sucht Arbeit und liest jeden Tag die Anzeigen im Internet. | هودا ل کارەکی دگەڕیت و هەر رۆژ ڕیکلامێن کاری ل ئینتەرنێتێ دخوینیت.
+T Ein Hotel sucht eine Mitarbeiterin für die Rezeption. | هوتێلەک ل کارمەندەکێ بۆ پێشوازیێ دگەڕیت.
+T Sie schreibt eine Bewerbung und schickt ihren Lebenslauf per E-Mail. | ئەو داخوازەکا کاری دنڤیسیت و ژیاننامەیا خۆ ب ئیمەیلێ فرێدکەت.
+T Nach einer Woche ruft die Chefin an und lädt sie zum Gespräch ein. | پشتی حەفتیەکێ رێڤەبەر تەلەفۆنێ دکەت و وێ بۆ هەڤپەیڤینێ داخواز دکەت.
+T Huda kommt zehn Minuten früher, und am Ende bekommt sie die Stelle. | هودا دەه خولەکان زویتر دهێت، و ل دووماهیێ جهێ کاری وەردگریت.
+Q Wo findet Huda die Anzeige? | im Internet | in der Zeitung | im Supermarkt
+Q Was schickt sie per E-Mail? | ihren Lebenslauf | ein Foto vom Hotel | den Vertrag
+Q Wann kommt sie zum Gespräch? | zehn Minuten früher | zehn Minuten später | eine Woche später
+S تو تەلەفۆنێ بۆ جهەکێ کاری دکەی | Guten Tag, ist die Stelle als Fahrer noch frei? | Ich habe heute keine Zeit. | Wo ist der Bahnhof? | رۆژ باش، ئەرێ جهێ کاری یێ شۆفێری هێشتا یێ ڤالایە؟
+S رێڤەبەر دبێژیت: «Haben Sie Erfahrung?» | Ja, ich habe ein Jahr als Verkäufer gearbeitet. | Ja, ich habe Hunger. | Nein, heute ist Montag. | بەلێ، من سالەکێ وەکی فرۆشیار کار کرییە.
+S تو دێ ژ هەڤپەیڤینێ گیرۆ بی | Entschuldigung, mein Bus hat Verspätung. Ich komme zehn Minuten später. | Das Gespräch ist langweilig. | Ich möchte Urlaub. | ببورن، باسا من گیرۆیە. ئەز دێ دەه خولەکان درەنگتر هێم.
+S تو دخوازی ل سەر مووچەیی پرسیار بکەی | Darf ich fragen, wie hoch das Gehalt ist? | Geben Sie mir Geld! | Was kostet die Firma? | دشێم پرسیار بکەم کا مووچە چەندە؟
+S هەڤپەیڤین ب دووماهی هات | Vielen Dank für das Gespräch. Ich freue mich auf Ihre Antwort. | Gute Nacht, bis morgen. | Ich gehe jetzt schlafen. | گەلەک سوپاس بۆ هەڤپەیڤینێ. ئەز ل هیڤیا بەرسڤا هەوە مە.
+G Ich ___ mich um die Stelle. | bewerbe | bewirbt | bewerben
+G Ich habe drei Jahre als Koch ___. | gearbeitet | arbeiten | arbeite
+G Ich kann ___ Montag anfangen. | am | im | um
+G Haben Sie morgen Zeit ___ ein Gespräch? | für | mit | von
+I Was sind Ihre Stärken? | Ich bin pünktlich und arbeite gern im Team. | خالێن تە یێن بهێز چنە؟ | ئەز ل دەمێ خۆ دهێم و حەز دکەم دگەل تیمێ کار بکەم.
+I Warum möchten Sie bei uns arbeiten? | Ihre Firma ist modern, und die Arbeit gefällt mir. | تو بۆچی دخوازی ل دەف مە کار بکەی؟ | کۆمپانیا هەوە یا نوویە، و کار ب دلێ منە.
+I Haben Sie noch Fragen? | Ja, wie sind die Arbeitszeiten? | هێشتا پرسیارێن تە هەنە؟ | بەلێ، دەمێن کاری چاوانە؟

@@ -474,7 +474,170 @@
      "job_supermarkt_d4",
      "job_supermarkt_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Dilin arbeitet in einem Supermarkt.",
+      "دیلین د سوپەرمارکێتەکێ دا کار دکەت."
+     ],
+     [
+      "Sie beginnt um sieben Uhr und räumt zuerst die Regale ein.",
+      "ئەو دەمژمێر حەفت دەستپێدکەت و پێشی تشتان دکەتە د رەفان دا."
+     ],
+     [
+      "Um zehn Uhr sitzt sie an der Kasse.",
+      "دەمژمێر دەه ئەو ل سندووقێ یە."
+     ],
+     [
+      "Ein Kunde sucht den Reis, und Dilin zeigt ihm das Regal.",
+      "کڕیارەک ل برنجی دگەڕیت، و دیلین رەفی نیشا وی ددەت."
+     ],
+     [
+      "Heute sind die Äpfel im Angebot, deshalb ist viel los.",
+      "ئەڤرۆ سێڤ ب داشکاندنێ نە، لەوما گەلەک قەرەبالغە."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Was macht Dilin zuerst?",
+      "options": [
+       "Sie kauft Äpfel.",
+       "Sie räumt die Regale ein.",
+       "Sie sitzt an der Kasse."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Was sucht der Kunde?",
+      "options": [
+       "die Kasse",
+       "die Äpfel",
+       "den Reis"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Was ist heute billiger?",
+      "options": [
+       "die Äpfel",
+       "die Milch",
+       "der Reis"
+      ],
+      "answer": 0
+     }
+    ],
+    "say": [
+     {
+      "q": "کڕیارەک دبێژیت: «Wo finde ich die Milch?»",
+      "ku": "ل وێرێ ل پشتێ، د رەفێ سار دا.",
+      "options": [
+       "Das macht fünf Euro.",
+       "Dort hinten, im Kühlregal.",
+       "Gern geschehen."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "کڕیار پارەی ددەت و تە سەرمایە نینە",
+      "ku": "بەلکی هەوە ب دروستی هەبیت؟",
+      "options": [
+       "Haben Sie es vielleicht passend?",
+       "Was kosten die Eier?",
+       "Haben Sie eine Tüte?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "شویشەیەک شکەست",
+      "ku": "هشیار بە، ل ڤێرێ جام هەیە! ئەز دێ نوکە پاقژ کەم.",
+      "options": [
+       "Vorsicht, hier liegt Glas! Ich mache das gleich sauber.",
+       "Das ist im Angebot.",
+       "Einen schönen Tag noch!"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "کڕیار دخوازیت تشتەکی بزڤڕینیت",
+      "ku": "پسوولە هێشتا ل دەف هەوە هەیە؟",
+      "options": [
+       "Haben Sie noch den Kassenbon?",
+       "Die Kasse ist geschlossen.",
+       "Möchten Sie eine Tüte?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "کڕیارەک دچیت",
+      "ku": "سوپاس بۆ کڕینا هەوە. ب خاترا هەوە!",
+      "options": [
+       "Wo ist das Regal?",
+       "Ich brauche Kleingeld.",
+       "Danke für Ihren Einkauf. Auf Wiedersehen!"
+      ],
+      "answer": 2
+     }
+    ],
+    "gap": [
+     {
+      "q": "Ich sitze heute ___ der Kasse.",
+      "options": [
+       "in",
+       "auf",
+       "an"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Der Kunde bezahlt ___ Karte.",
+      "options": [
+       "mit",
+       "von",
+       "bei"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kannst du bitte das Regal ___?",
+      "options": [
+       "einräumen",
+       "räumst ein",
+       "eingeräumt"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Die Äpfel ___ zwei Euro.",
+      "options": [
+       "kostet",
+       "kostest",
+       "kosten"
+      ],
+      "answer": 2
+     }
+    ],
+    "talk": [
+     [
+      "Haben Sie schon im Verkauf gearbeitet?",
+      "Ja, ich habe zwei Jahre in einem Laden gearbeitet.",
+      "تە بەری نوکە د فرۆشتنێ دا کار کرییە؟",
+      "بەلێ، من دو سالان د دکانەکێ دا کار کرییە."
+     ],
+     [
+      "Können Sie auch am Samstag arbeiten?",
+      "Ja, am Samstag habe ich Zeit.",
+      "تو دشێی رۆژا شەمبی ژی کار بکەی؟",
+      "بەلێ، شەمبی دەمێ من هەیە."
+     ],
+     [
+      "Warum möchten Sie hier arbeiten?",
+      "Ich arbeite gern mit Menschen.",
+      "تو بۆچی دخوازی ل ڤێرێ کار بکەی؟",
+      "ئەز حەز دکەم دگەل خەلکی کار بکەم."
+     ]
+    ]
+   }
   },
   {
    "id": "hausmeister",
@@ -951,7 +1114,170 @@
      "job_hausmeister_d4",
      "job_hausmeister_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Samad ist Hausmeister in einem großen Haus.",
+      "سەمەد هەستایێ خانیەکێ مەزنە."
+     ],
+     [
+      "Am Morgen prüft er die Heizung im Keller.",
+      "سپێدێ ئەو گەرمکەرێ ل سەردابێ دپشکنیت."
+     ],
+     [
+      "Frau Müller ruft an: Der Wasserhahn in der Küche tropft.",
+      "خاتوون مولەر تەلەفۆنێ دکەت: شێرێ ئاڤێ یێ مەتبەخێ دلۆپ دکەت."
+     ],
+     [
+      "Samad kommt mit seinem Werkzeug und repariert ihn in zwanzig Minuten.",
+      "سەمەد ب ئامیرێن خۆ دهێت و د بیست خولەکان دا چاک دکەت."
+     ],
+     [
+      "Danach wechselt er im Flur zwei Lampen.",
+      "پاشی ئەو ل راڕەوێ دو گلۆپان دگوهۆڕیت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wo ist die Heizung?",
+      "options": [
+       "in der Küche",
+       "im Flur",
+       "im Keller"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Was ist bei Frau Müller kaputt?",
+      "options": [
+       "die Lampe",
+       "der Wasserhahn",
+       "die Tür"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Wie lange braucht Samad?",
+      "options": [
+       "zwanzig Minuten",
+       "zwei Stunden",
+       "zehn Minuten"
+      ],
+      "answer": 0
+     }
+    ],
+    "say": [
+     {
+      "q": "ئێک تەلەفۆنێ دکەت: «Meine Heizung ist kalt.»",
+      "ku": "ئەز ئەڤرۆ دەمژمێر دو دهێم و گەرمکەرێ دپشکنم.",
+      "options": [
+       "Der Müll kommt in den Container.",
+       "Das Fenster ist sauber.",
+       "Ich komme heute um zwei und prüfe die Heizung."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "پێدڤییە تو بچیە ناڤ خانیێ کرێدارەکێ",
+      "ku": "رۆژ باش، ئەز هەستامە. دشێم بهێمە ژوور؟",
+      "options": [
+       "Wo ist mein Hammer?",
+       "Die Arbeit ist fertig.",
+       "Guten Tag, ich bin der Hausmeister. Darf ich hereinkommen?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "کار نەشێت ئەڤرۆ تەمام ببیت",
+      "ku": "پارچەیەک پێدڤییە. ئەز سوبەهی دزڤڕم.",
+      "options": [
+       "Das ist nicht mein Problem.",
+       "Ich brauche ein Ersatzteil. Ich komme morgen wieder.",
+       "Bitte streichen Sie die Wand."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "کارەبا یا خەرابە و مەترسییە",
+      "ku": "دەست لێ نەدەن! ئەڤە مەترسیدارە.",
+      "options": [
+       "Bitte nicht anfassen! Das ist gefährlich.",
+       "Machen Sie das Fenster auf.",
+       "Das kostet nichts."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "کار تەمام بوو",
+      "ku": "ئەها، نوکە هەمی تشت دیسا کار دکەت.",
+      "options": [
+       "So, jetzt funktioniert alles wieder.",
+       "Der Keller ist dunkel.",
+       "Seit wann ist es kaputt?"
+      ],
+      "answer": 0
+     }
+    ],
+    "gap": [
+     {
+      "q": "Der Wasserhahn ___ kaputt.",
+      "options": [
+       "sind",
+       "ist",
+       "hat"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Ich repariere ___ Lampe.",
+      "options": [
+       "der",
+       "die",
+       "den"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Der Schlüssel hängt ___ der Wand.",
+      "options": [
+       "an",
+       "in",
+       "unter"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Ich ___ morgen um neun kommen.",
+      "options": [
+       "können",
+       "kannst",
+       "kann"
+      ],
+      "answer": 2
+     }
+    ],
+    "talk": [
+     [
+      "Was können Sie gut reparieren?",
+      "Ich kann Türen, Lampen und Wasserhähne reparieren.",
+      "تو چ باش چاک دکەی؟",
+      "ئەز دشێم دەرگەهان، گلۆپان و شێرێن ئاڤێ چاک بکەم."
+     ],
+     [
+      "Haben Sie einen Führerschein?",
+      "Ja, ich habe den Führerschein Klasse B.",
+      "مۆلەتا شوفێریێ ل دەف تە هەیە؟",
+      "بەلێ، من مۆلەتا پلا B هەیە."
+     ],
+     [
+      "Können Sie auch abends kommen?",
+      "Ja, wenn es dringend ist, komme ich sofort.",
+      "تو دشێی ئێڤاری ژی بهێی؟",
+      "بەلێ، ئەگەر یا بلەز بیت، ئێکسەر دهێم."
+     ]
+    ]
+   }
   },
   {
    "id": "krankenhaus",
@@ -1427,7 +1753,170 @@
      "job_krankenhaus_d4",
      "job_krankenhaus_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Huda ist Krankenpflegerin und arbeitet auf Station drei.",
+      "هودا پەرستارە و ل پشکا سێ کار دکەت."
+     ],
+     [
+      "Heute hat sie Frühschicht von sechs bis vierzehn Uhr.",
+      "ئەڤرۆ شیفتا وێ یا سپێدێ یە، ژ شەش هەتا چاردە."
+     ],
+     [
+      "Zuerst misst sie bei allen Patienten Fieber und Blutdruck.",
+      "پێشی ئەو تا و پەستانا خوینێ یا هەمی نەخۆشان دپیڤیت."
+     ],
+     [
+      "Herr Weber hat starke Schmerzen im Bein.",
+      "بەڕێز ڤێبەر ئێشەکا زۆر د لنگی دا هەیە."
+     ],
+     [
+      "Huda ruft den Arzt und bringt Herrn Weber eine Tablette.",
+      "هودا گازی دکتۆری دکەت و حەبەکێ بۆ بەڕێز ڤێبەر دئینیت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wann beginnt Hudas Schicht?",
+      "options": [
+       "um drei Uhr",
+       "um vierzehn Uhr",
+       "um sechs Uhr"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Was macht Huda zuerst?",
+      "options": [
+       "Sie misst Fieber.",
+       "Sie geht nach Hause.",
+       "Sie ruft den Arzt."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Wo hat Herr Weber Schmerzen?",
+      "options": [
+       "im Arm",
+       "im Kopf",
+       "im Bein"
+      ],
+      "answer": 2
+     }
+    ],
+    "say": [
+     {
+      "q": "نەخۆش دبێژیت: «Ich habe Schmerzen.»",
+      "ku": "ب دروستی ل کیڤە دئێشیت؟",
+      "options": [
+       "Gute Reise!",
+       "Wo genau tut es weh?",
+       "Haben Sie gut gegessen?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "تو دڤێت خوینێ ژ نەخۆشی ڤەکێشی",
+      "ku": "ئەز نوکە خوینێ ژ هەوە ڤەدکێشم. پیچەکێ دێ چزینیت.",
+      "options": [
+       "Sie dürfen nach Hause gehen.",
+       "Ich nehme Ihnen jetzt Blut ab. Das piekst ein bisschen.",
+       "Hier ist Ihr Essen."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "نەخۆش نەشێت رابیت",
+      "ku": "درێژکری بمینن، ئەز هاریکاریا هەوە دکەم.",
+      "options": [
+       "Wo ist Ihre Karte?",
+       "Stehen Sie schnell auf!",
+       "Bleiben Sie liegen, ich helfe Ihnen."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "سەردان دهێن بەلێ دەم نینە",
+      "ku": "دەمێ سەردانێ ژ دەمژمێر پازدە دەستپێدکەت.",
+      "options": [
+       "Der Verband ist neu.",
+       "Sie haben kein Fieber.",
+       "Die Besuchszeit beginnt erst um fünfzehn Uhr."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "نەخۆش دچیتە مال",
+      "ku": "هەمی باشی، و ب سلامەتی!",
+      "options": [
+       "Herzlichen Glückwunsch zum Geburtstag!",
+       "Alles Gute und gute Besserung!",
+       "Guten Appetit!"
+      ],
+      "answer": 1
+     }
+    ],
+    "gap": [
+     {
+      "q": "Haben Sie Schmerzen ___ Arm?",
+      "options": [
+       "um",
+       "am",
+       "im"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Ich ___ Ihnen eine Tablette.",
+      "options": [
+       "gibt",
+       "gebe",
+       "geben"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Der Patient muss im Bett ___.",
+      "options": [
+       "bleibt",
+       "geblieben",
+       "bleiben"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Wie lange haben Sie ___ Fieber?",
+      "options": [
+       "schon",
+       "gern",
+       "nie"
+      ],
+      "answer": 0
+     }
+    ],
+    "talk": [
+     [
+      "Haben Sie eine Ausbildung in der Pflege?",
+      "Ja, ich habe in Duhok eine Ausbildung gemacht.",
+      "تە خواندنا پەرستاریێ هەیە؟",
+      "بەلێ، من ل دهۆکێ خواندییە."
+     ],
+     [
+      "Können Sie im Schichtdienst arbeiten?",
+      "Ja, Früh- und Nachtdienst sind kein Problem.",
+      "تو دشێی ب شیفتان کار بکەی؟",
+      "بەلێ، سپێدە و شەڤ چ کێشە نینن."
+     ],
+     [
+      "Was ist Ihnen bei der Arbeit wichtig?",
+      "Ich möchte freundlich und genau arbeiten.",
+      "د کاری دا چ بۆ تە گرنگە؟",
+      "ئەز دخوازم ب دلۆڤانی و ب دروستی کار بکەم."
+     ]
+    ]
+   }
   },
   {
    "id": "arztpraxis",
@@ -1915,7 +2404,170 @@
      "job_arztpraxis_d5",
      "job_arztpraxis_d6"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "In der Praxis von Doktor Weber klingelt das Telefon.",
+      "ل عەیادەیا دکتۆر ڤێبەر تەلەفۆن لێددەت."
+     ],
+     [
+      "Eine Frau möchte einen Termin, weil sie seit drei Tagen Husten hat.",
+      "ژنەک ژڤانەکی دخوازیت، چونکی سێ رۆژە کۆخک هەیە."
+     ],
+     [
+      "Am Dienstag um neun ist noch ein Termin frei.",
+      "سێشەمبی دەمژمێر نەه هێشتا ژڤانەک یێ ڤالایە."
+     ],
+     [
+      "Sie soll ihre Versichertenkarte mitbringen.",
+      "دڤێت کارتا بیمێ دگەل خۆ بینیت."
+     ],
+     [
+      "Der Arzt untersucht sie und schreibt ein Rezept.",
+      "دکتۆر وێ دپشکنیت و رەچەتەیەکێ دنڤیسیت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Warum ruft die Frau an?",
+      "options": [
+       "Sie sucht Arbeit.",
+       "Sie hat Fieber.",
+       "Sie hat Husten."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Wann ist der Termin?",
+      "options": [
+       "in drei Tagen",
+       "am Dienstag um neun",
+       "am Montag um neun"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Was soll sie mitbringen?",
+      "options": [
+       "das Rezept",
+       "die Tabletten",
+       "die Versichertenkarte"
+      ],
+      "answer": 2
+     }
+    ],
+    "say": [
+     {
+      "q": "نەخۆشەک بێ ژڤان دهێت",
+      "ku": "ژڤانێ هەوە هەیە؟",
+      "options": [
+       "Hier ist Ihr Paket.",
+       "Haben Sie einen Termin?",
+       "Wie schmeckt es Ihnen?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "ژڤان هەمی تژی نە",
+      "ku": "مخابن ئەڤرۆ هەمی تژییە. سوبەهی دەمژمێر دەه دبیت؟",
+      "options": [
+       "Nehmen Sie bitte Platz im Auto.",
+       "Heute ist leider alles voll. Geht es morgen um zehn?",
+       "Sie sind gesund."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "تو پێدڤی ناڤ و رۆژا ژدایکبوونێ یی",
+      "ku": "ناڤێ هەوە چییە، و هەوە کەنگی ژدایکبووینە؟",
+      "options": [
+       "Wie ist Ihr Name, und wann sind Sie geboren?",
+       "Wer ist der Nächste?",
+       "Wo tut es weh?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "نۆرا نەخۆشی یە",
+      "ku": "خاتوون کۆچەر، ژ کەرەما خۆ ژوورا دو.",
+      "options": [
+       "Frau Koçer, bitte in Zimmer zwei.",
+       "Bis nächstes Jahr!",
+       "Die Praxis ist geschlossen."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "نەخۆش پرسیارا حەبان دکەت",
+      "ku": "سپێدێ حەبەک و ئێڤاری حەبەک، پشتی خوارنێ.",
+      "options": [
+       "Eine Tablette morgens und eine abends, nach dem Essen.",
+       "Um halb neun im Bus.",
+       "Zwei Kilo, bitte."
+      ],
+      "answer": 0
+     }
+    ],
+    "gap": [
+     {
+      "q": "Ich habe ___ gestern Halsschmerzen.",
+      "options": [
+       "vor",
+       "bis",
+       "seit"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Kommen Sie bitte ___ Montag.",
+      "options": [
+       "um",
+       "im",
+       "am"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Der Arzt ___ Sie jetzt.",
+      "options": [
+       "untersucht",
+       "untersuchen",
+       "untersuchst"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Sie ___ heute nicht arbeiten.",
+      "options": [
+       "dürfen",
+       "darf",
+       "darfst"
+      ],
+      "answer": 0
+     }
+    ],
+    "talk": [
+     [
+      "Können Sie gut mit dem Computer arbeiten?",
+      "Ja, ich schreibe Termine und E-Mails am Computer.",
+      "تو دشێی ب کۆمپیوتەری باش کار بکەی؟",
+      "بەلێ، ئەز ژڤان و ئیمەیلان ب کۆمپیوتەری دنڤیسم."
+     ],
+     [
+      "Welche Sprachen sprechen Sie?",
+      "Ich spreche Kurdisch, Arabisch und Deutsch.",
+      "تو ب کیژ زمانان دئاخڤی؟",
+      "ئەز ب کوردی، عەرەبی و ئەلمانی دئاخڤم."
+     ],
+     [
+      "Bleiben Sie ruhig, wenn viel los ist?",
+      "Ja, ich bleibe ruhig und freundlich.",
+      "دەمێ قەرەبالغ بیت، تو هێمن دمینی؟",
+      "بەلێ، ئەز هێمن و دلۆڤان دمینم."
+     ]
+    ]
+   }
   },
   {
    "id": "kita",
@@ -2390,7 +3042,170 @@
      "job_kita_d4",
      "job_kita_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Lana ist Erzieherin und hat heute zwölf Kinder in der Gruppe.",
+      "لانا مامۆستایا باخچەی یە و ئەڤرۆ دوازدە زارۆک د گرووپێ دا هەنە."
+     ],
+     [
+      "Um neun Uhr frühstücken alle zusammen.",
+      "دەمژمێر نەه هەمی پێکڤە تێشتێ دخۆن."
+     ],
+     [
+      "Danach malen die Kinder und singen ein Lied.",
+      "پاشی زارۆک وێنەیان دکێشن و سترانەکێ دبێژن."
+     ],
+     [
+      "Ein Junge weint, weil sein Knie wehtut.",
+      "کوڕەک دگریت، چونکی چۆکا وی دئێشیت."
+     ],
+     [
+      "Lana tröstet ihn und klebt ein Pflaster auf das Knie.",
+      "لانا دلێ وی خۆش دکەت و لەزگەیەکێ ل سەر چۆکێ ددانیت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wie viele Kinder sind heute da?",
+      "options": [
+       "neun",
+       "zwanzig",
+       "zwölf"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Warum weint der Junge?",
+      "options": [
+       "Sein Knie tut weh.",
+       "Er möchte malen.",
+       "Er hat Hunger."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Was machen die Kinder nach dem Frühstück?",
+      "options": [
+       "Sie malen und singen.",
+       "Sie gehen nach Hause.",
+       "Sie schlafen."
+      ],
+      "answer": 0
+     }
+    ],
+    "say": [
+     {
+      "q": "زارۆکەک یێ گریت",
+      "ku": "چ بوویە؟ وەرە، ئەز هاریکاریا تە دکەم.",
+      "options": [
+       "Sei sofort still!",
+       "Was ist los? Komm, ich helfe dir.",
+       "Ihr Termin ist um neun."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "زارۆک دڤێن دەستێن خۆ بشۆن",
+      "ku": "بەری خوارنێ ئەم دەستێن خۆ دشۆین.",
+      "options": [
+       "Wir essen heute nichts.",
+       "Vor dem Essen waschen wir die Hände.",
+       "Zieh die Schuhe aus dem Fenster."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "دو زارۆک ل سەر یاریەکێ شەڕ دکەن",
+      "ku": "هوین دشێن پێکڤە یاری بکەن یان ب دۆرێ.",
+      "options": [
+       "Ihr könnt zusammen spielen oder euch abwechseln.",
+       "Der Ball ist rot.",
+       "Geht nach Hause!"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "بابەک پرسیار دکەت: «Hat sie geschlafen?»",
+      "ku": "بەلێ، ئەو دەمژمێرەکێ نڤستییە.",
+      "options": [
+       "Sie ist vier Euro.",
+       "Nein, danke.",
+       "Ja, sie hat eine Stunde geschlafen."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "زارۆک یێ نەخۆشە",
+      "ku": "زارۆکێ هەوە تا هەیە. دشێن وی ببەن؟",
+      "options": [
+       "Die Kita hat neue Stühle.",
+       "Ihr Kind hat Fieber. Können Sie es bitte abholen?",
+       "Ihr Kind hat gewonnen."
+      ],
+      "answer": 1
+     }
+    ],
+    "gap": [
+     {
+      "q": "Wir gehen ___ den Spielplatz.",
+      "options": [
+       "auf",
+       "an",
+       "in"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Zieh bitte ___ Jacke an.",
+      "options": [
+       "deinen",
+       "dein",
+       "deine"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Die Kinder ___ ein Lied.",
+      "options": [
+       "singt",
+       "singen",
+       "singst"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Der Junge hat gut ___.",
+      "options": [
+       "schläft",
+       "schlafen",
+       "geschlafen"
+      ],
+      "answer": 2
+     }
+    ],
+    "talk": [
+     [
+      "Warum arbeiten Sie gern mit Kindern?",
+      "Kinder sind offen und lustig.",
+      "تو بۆچی حەز دکەی دگەل زارۆکان کار بکەی؟",
+      "زارۆک دلڤەکری و کەیفخۆشن."
+     ],
+     [
+      "Was machen Sie, wenn ein Kind weint?",
+      "Ich spreche ruhig mit dem Kind und tröste es.",
+      "دەمێ زارۆک بگریت تو چ دکەی؟",
+      "ئەز ب هێمنی دگەل دئاخڤم و دلێ وی خۆش دکەم."
+     ],
+     [
+      "Kennen Sie Spiele und Lieder?",
+      "Ja, ich kenne viele Spiele, auch aus Kurdistan.",
+      "تو یاری و ستران دزانی؟",
+      "بەلێ، ئەز گەلەک یاریان دزانم، یێن کوردستانێ ژی."
+     ]
+    ]
+   }
   },
   {
    "id": "altenpflege",
@@ -2866,7 +3681,170 @@
      "job_altenpflege_d4",
      "job_altenpflege_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Metin arbeitet in einem Pflegeheim.",
+      "مەتین د مالا پیران دا کار دکەت."
+     ],
+     [
+      "Am Morgen hilft er Herrn Schmidt beim Waschen und Anziehen.",
+      "سپێدێ ئەو هاریکاریا بەڕێز شمیت دکەت د شۆشتن و جل لبەرکرنێ دا."
+     ],
+     [
+      "Herr Schmidt ist neunzig Jahre alt und sitzt im Rollstuhl.",
+      "بەڕێز شمیت نۆت سالییە و د کورسیکا ب تایە دا یە."
+     ],
+     [
+      "Nach dem Frühstück gehen sie zusammen in den Garten.",
+      "پشتی تێشتێ ئەو پێکڤە دچنە باغچەی."
+     ],
+     [
+      "Metin schreibt alles in die Dokumentation.",
+      "مەتین هەمی تشتان د تۆمارێ دا دنڤیسیت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wie alt ist Herr Schmidt?",
+      "options": [
+       "neunzig",
+       "achtzig",
+       "neunzehn"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Wohin gehen sie nach dem Frühstück?",
+      "options": [
+       "ins Bett",
+       "in die Stadt",
+       "in den Garten"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Was macht Metin am Ende?",
+      "options": [
+       "Er kocht das Essen.",
+       "Er fährt nach Hause.",
+       "Er schreibt die Dokumentation."
+      ],
+      "answer": 2
+     }
+    ],
+    "say": [
+     {
+      "q": "پیرەمێرەک دبێژیت: «Mir ist kalt.»",
+      "ku": "ئەز بەتانیەکا گەرم بۆ هەوە دئینم.",
+      "options": [
+       "Trinken Sie kein Wasser.",
+       "Ich hole Ihnen eine warme Decke.",
+       "Machen Sie das Fenster auf."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "پیرەژنەک حەبا خۆ ناخوازیت",
+      "ku": "حەب بۆ دلێ هەوە گرنگە. ئاڤێ دگەل دخوازن؟",
+      "options": [
+       "Die Tablette ist wichtig für Ihr Herz. Möchten Sie Wasser dazu?",
+       "Dann essen Sie nichts.",
+       "Das ist mir egal."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ئێک کەفت",
+      "ku": "درێژکری بمینن! ئەز ئێکسەر هاریکاریێ دئینم.",
+      "options": [
+       "Stehen Sie schnell auf.",
+       "Gehen Sie spazieren.",
+       "Bleiben Sie liegen! Ich hole sofort Hilfe."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "بەری تو هاریکاریێ بکەی",
+      "ku": "دشێم د جل لبەرکرنێ دا هاریکاریا هەوە بکەم؟",
+      "options": [
+       "Beeilen Sie sich!",
+       "Darf ich Ihnen beim Anziehen helfen?",
+       "Wo sind meine Schuhe?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "ئێڤاری",
+      "ku": "خەو خۆش! ئەگەر تشتەک هەبیت، زەنگێ لێدەن.",
+      "options": [
+       "Herein, bitte!",
+       "Schlafen Sie gut! Wenn etwas ist, klingeln Sie bitte.",
+       "Guten Appetit!"
+      ],
+      "answer": 1
+     }
+    ],
+    "gap": [
+     {
+      "q": "Ich helfe ___ beim Aufstehen.",
+      "options": [
+       "Sie",
+       "Ihnen",
+       "Ihr"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Herr Schmidt sitzt ___ Rollstuhl.",
+      "options": [
+       "am",
+       "auf",
+       "im"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Möchten Sie etwas ___?",
+      "options": [
+       "trinkt",
+       "trinken",
+       "getrunken"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Ihre Tochter ___ am Sonntag.",
+      "options": [
+       "kommst",
+       "kommen",
+       "kommt"
+      ],
+      "answer": 2
+     }
+    ],
+    "talk": [
+     [
+      "Haben Sie Erfahrung in der Pflege?",
+      "Ja, ich habe meine Großmutter gepflegt.",
+      "تە د چاڤدێریێ دا سەربۆر هەیە؟",
+      "بەلێ، من چاڤدێریا داپیرا خۆ کرییە."
+     ],
+     [
+      "Was ist in diesem Beruf wichtig?",
+      "Man braucht Geduld und Respekt.",
+      "د ڤی کاری دا چ گرنگە؟",
+      "بێهنفرەهی و رێز پێدڤینە."
+     ],
+     [
+      "Können Sie am Wochenende arbeiten?",
+      "Ja, jedes zweite Wochenende ist möglich.",
+      "تو دشێی دووماهیا حەفتیێ کار بکەی؟",
+      "بەلێ، هەر دو حەفتیان جارەکێ دبیت."
+     ]
+    ]
+   }
   },
   {
    "id": "restaurant",
@@ -3343,7 +4321,170 @@
      "job_restaurant_d4",
      "job_restaurant_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Bnar ist Kellner in einem kleinen Restaurant.",
+      "بنار گارسۆنە د خوارنگەهەکا بچویک دا."
+     ],
+     [
+      "Am Freitagabend sind alle Tische besetzt.",
+      "ئەینیا ئێڤاری هەمی مێز گرتینە."
+     ],
+     [
+      "Eine Familie hat für acht Uhr reserviert.",
+      "خێزانەکێ بۆ دەمژمێر هەشت جه گرتییە."
+     ],
+     [
+      "Der Vater bestellt Suppe, die Kinder möchten Pizza.",
+      "باب شۆربەیێ دخوازیت، زارۆک پیتزایێ دخوازن."
+     ],
+     [
+      "Am Ende bezahlen sie zusammen und geben fünf Euro Trinkgeld.",
+      "ل دووماهیێ پێکڤە پارەی ددەن و پێنج یۆرۆ بەخشیش ددەن."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wann kommt die Familie?",
+      "options": [
+       "um acht Uhr",
+       "am Samstag",
+       "um fünf Uhr"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Was möchten die Kinder?",
+      "options": [
+       "Fisch",
+       "Pizza",
+       "Suppe"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Wie bezahlt die Familie?",
+      "options": [
+       "zusammen",
+       "getrennt",
+       "gar nicht"
+      ],
+      "answer": 0
+     }
+    ],
+    "say": [
+     {
+      "q": "مێهڤان دهێن ژوور",
+      "ku": "ئێڤار باش! هەوە جه گرتییە؟",
+      "options": [
+       "Guten Abend! Haben Sie reserviert?",
+       "Die Küche ist kaputt.",
+       "Stimmt so."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "مێهڤان دبێژیت: «Ich esse kein Fleisch.»",
+      "ku": "پا ئەز شۆربەیا کەسکاتیان بۆ هەوە پێشنیار دکەم.",
+      "options": [
+       "Das Steak ist sehr gut.",
+       "Hier ist die Rechnung.",
+       "Dann empfehle ich Ihnen die Gemüsesuppe."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "خوارن یا سارە و مێهڤان گازندە دکەت",
+      "ku": "ببوورن. ئەز ئێکسەر خوارنەکا نوو دئینم.",
+      "options": [
+       "Essen Sie schneller.",
+       "Das ist normal.",
+       "Das tut mir leid. Ich bringe Ihnen sofort ein neues Essen."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "مێهڤان حسابێ دخوازیت",
+      "ku": "پێکڤە یان جودا؟",
+      "options": [
+       "Drinnen oder draußen?",
+       "Mit oder ohne Eis?",
+       "Zusammen oder getrennt?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "مێهڤان بەرهەڤن داخوازێ بکەن",
+      "ku": "ئەز چ بۆ هەوە بینم؟",
+      "options": [
+       "Wo wohnen Sie?",
+       "Wann sind Sie geboren?",
+       "Was darf ich Ihnen bringen?"
+      ],
+      "answer": 2
+     }
+    ],
+    "gap": [
+     {
+      "q": "Ich hätte gern ___ Kaffee.",
+      "options": [
+       "ein",
+       "einen",
+       "eine"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Der Tisch ___ Fenster ist frei.",
+      "options": [
+       "am",
+       "im",
+       "auf"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Das Essen ___ sehr gut.",
+      "options": [
+       "schmecken",
+       "schmeckst",
+       "schmeckt"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Möchten Sie zusammen ___ getrennt zahlen?",
+      "options": [
+       "und",
+       "oder",
+       "aber"
+      ],
+      "answer": 1
+     }
+    ],
+    "talk": [
+     [
+      "Können Sie drei Teller tragen?",
+      "Ja, das habe ich schon oft gemacht.",
+      "تو دشێی سێ سێنیکان هەلگری؟",
+      "بەلێ، من ئەڤە گەلەک جاران کرییە."
+     ],
+     [
+      "Arbeiten Sie gern im Team?",
+      "Ja, im Team macht die Arbeit Spaß.",
+      "تو حەز دکەی ب گرووپ کار بکەی؟",
+      "بەلێ، ب گرووپ کار خۆشە."
+     ],
+     [
+      "Wann können Sie anfangen?",
+      "Ich kann nächste Woche anfangen.",
+      "تو کەنگی دشێی دەست پێ بکەی؟",
+      "ئەز حەفتیا بهێت دشێم دەست پێ بکەم."
+     ]
+    ]
+   }
   },
   {
    "id": "lager",
@@ -3818,7 +4959,170 @@
      "job_lager_d4",
      "job_lager_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Sherwan arbeitet im Lager einer großen Firma.",
+      "شێروان د کۆگەها کۆمپانیەکا مەزن دا کار دکەت."
+     ],
+     [
+      "Um sechs Uhr kommt der erste Lkw mit achtzig Paketen.",
+      "دەمژمێر شەش لۆریا ئێکێ ب هەشتێ پاکێتان دهێت."
+     ],
+     [
+      "Er scannt jedes Paket und stellt es ins Regal.",
+      "ئەو هەر پاکێتەکێ سکان دکەت و دکەتە د رەفی دا."
+     ],
+     [
+      "Ein Karton ist kaputt, deshalb ruft er den Chef.",
+      "کارتۆنەک یا دڕیایە، لەوما گازی سەرۆکی دکەت."
+     ],
+     [
+      "Um zwölf Uhr macht er dreißig Minuten Pause.",
+      "دەمژمێر دوازدە ئەو سیه خولەکان بێهنا خۆ ڤەدکەت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wie viele Pakete kommen?",
+      "options": [
+       "dreißig",
+       "achtzehn",
+       "achtzig"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Warum ruft er den Chef?",
+      "options": [
+       "Ein Karton ist kaputt.",
+       "Er hat Pause.",
+       "Der Lkw ist weg."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Wie lange ist die Pause?",
+      "options": [
+       "dreißig Minuten",
+       "zwölf Minuten",
+       "eine Stunde"
+      ],
+      "answer": 0
+     }
+    ],
+    "say": [
+     {
+      "q": "هەڤکارەک دخوازیت پاکێتەکا گەلەک گران هەلگریت",
+      "ku": "راوەستە، گەلەک گرانە! ئەم پێکڤە هەلدگرین.",
+      "options": [
+       "Warte, das ist zu schwer! Wir tragen es zusammen.",
+       "Mach das allein!",
+       "Das Paket ist leer."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "پاکێتەک کێمە",
+      "ku": "ل ڤێرێ پاکێتەک کێمە. ئەز بەلگا گەهاندنێ دپشکنم.",
+      "options": [
+       "Alles ist voll.",
+       "Hier fehlt ein Paket. Ich prüfe den Lieferschein.",
+       "Ich habe heute frei."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "شوفێر دپرسیت: «Wo soll ich das hinstellen?»",
+      "ku": "ژ کەرەما خۆ ل رەمپا دو دانە.",
+      "options": [
+       "Morgen vielleicht.",
+       "Stellen Sie es bitte an die Rampe zwei.",
+       "Stellen Sie es auf die Straße."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "هەڤکارێ تە کولاڤێ پاراستنێ ل سەر نینە",
+      "ku": "ژ کەرەما خۆ کولاڤی بکە سەرێ خۆ. ئەڤە فەرزە.",
+      "options": [
+       "Wir haben Feierabend.",
+       "Dein Hemd ist schön.",
+       "Setz bitte den Helm auf. Das ist Pflicht."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "تو نەخۆشی و نەشێی بچیە کاری",
+      "ku": "سپێدە باش، ئەز یێ نەخۆشم و نەشێم ئەڤرۆ بهێم.",
+      "options": [
+       "Ich komme heute zweimal.",
+       "Guten Morgen, ich bin krank und kann heute nicht kommen.",
+       "Der Chef ist krank."
+      ],
+      "answer": 1
+     }
+    ],
+    "gap": [
+     {
+      "q": "Stell das Paket ___ Regal.",
+      "options": [
+       "im",
+       "am",
+       "ins"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Meine Schicht beginnt ___ sechs Uhr.",
+      "options": [
+       "um",
+       "am",
+       "im"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Wir ___ alle Pakete scannen.",
+      "options": [
+       "musst",
+       "muss",
+       "müssen"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Der Karton ist ___ schwer.",
+      "options": [
+       "sehr viel",
+       "kein",
+       "zu"
+      ],
+      "answer": 2
+     }
+    ],
+    "talk": [
+     [
+      "Können Sie schwer heben?",
+      "Ja, bis fünfundzwanzig Kilo ist kein Problem.",
+      "تو دشێی تشتێن گران هەلگری؟",
+      "بەلێ، هەتا بیست و پێنج کیلۆیان چ کێشە نینە."
+     ],
+     [
+      "Haben Sie einen Staplerschein?",
+      "Nein, aber ich möchte ihn gern machen.",
+      "مۆلەتا هاژۆتنا گابلشتاپلەری ل دەف تە هەیە؟",
+      "نەخێر، بەلێ ئەز دخوازم وەربگرم."
+     ],
+     [
+      "Sind Sie pünktlich?",
+      "Ja, ich bin immer zehn Minuten früher da.",
+      "تو د دەمێ خۆ دا دهێی؟",
+      "بەلێ، ئەز هەردەم دەه خولەکان زووتر ل وێرێ مە."
+     ]
+    ]
+   }
   },
   {
    "id": "reinigung",
@@ -4294,7 +5598,170 @@
      "job_reinigung_d4",
      "job_reinigung_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Amine putzt am Abend ein Büro mit zehn Zimmern.",
+      "ئەمینە ئێڤاری نڤیسینگەهەکا ب دەه ژووران پاقژ دکەت."
+     ],
+     [
+      "Zuerst leert sie die Mülleimer, dann saugt sie den Boden.",
+      "پێشی گلێشدانان ڤالا دکەت، پاشی عەردی ب مەکینێ پاقژ دکەت."
+     ],
+     [
+      "In der Küche spült sie das Geschirr.",
+      "ل مەتبەخێ ئامانان دشۆت."
+     ],
+     [
+      "Das Putzmittel ist fast leer, deshalb schreibt sie einen Zettel.",
+      "ماددێ پاقژکرنێ نێزیکە خلاس ببیت، لەوما کاغەزەکێ دنڤیسیت."
+     ],
+     [
+      "Um einundzwanzig Uhr ist sie fertig und schließt die Tür ab.",
+      "دەمژمێر بیست و ئێک ئەو تەمام دکەت و دەرگەهی دگریت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wann putzt Amine?",
+      "options": [
+       "am Mittag",
+       "am Abend",
+       "am Morgen"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Was macht sie zuerst?",
+      "options": [
+       "Sie spült das Geschirr.",
+       "Sie saugt den Boden.",
+       "Sie leert die Mülleimer."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Was ist fast leer?",
+      "options": [
+       "das Büro",
+       "der Kühlschrank",
+       "das Putzmittel"
+      ],
+      "answer": 2
+     }
+    ],
+    "say": [
+     {
+      "q": "عەرد یێ تەڕە و ئێک دهێت",
+      "ku": "هشیار بە، عەرد یێ تەڕە!",
+      "options": [
+       "Der Boden ist alt.",
+       "Kommen Sie schnell!",
+       "Vorsicht, der Boden ist nass!"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "کەسەک هێشتا د ژوورێ دا کار دکەت",
+      "ku": "ببوورن، دشێم نوکە ل ڤێرێ پاقژ بکەم؟",
+      "options": [
+       "Gehen Sie nach Hause!",
+       "Das ist mein Büro.",
+       "Entschuldigung, darf ich hier jetzt putzen?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "ماددێ پاقژکرنێ خلاس بوویە",
+      "ku": "مە ماددەکێ پاقژکرنێ یێ نوو پێدڤییە، ژ کەرەما خۆ.",
+      "options": [
+       "Ich brauche einen Termin.",
+       "Das Fenster ist offen.",
+       "Wir brauchen neues Putzmittel, bitte."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "تە کلیلەک ل سەر عەردی دیت",
+      "ku": "من کلیلەک دیتییە. یا کێ یە؟",
+      "options": [
+       "Ich habe meinen Schlüssel verloren.",
+       "Ich habe einen Schlüssel gefunden. Wem gehört er?",
+       "Der Schlüssel ist billig."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "کڕیار دبێژیت: «Das Bad ist noch schmutzig.»",
+      "ku": "ببوورن، ئەز ئێکسەر جارەکا دی پاقژ دکەم.",
+      "options": [
+       "Entschuldigung, ich putze es sofort noch einmal.",
+       "Ich bin fertig.",
+       "Das stimmt nicht."
+      ],
+      "answer": 0
+     }
+    ],
+    "gap": [
+     {
+      "q": "Ich ___ jeden Tag das Büro.",
+      "options": [
+       "putzt",
+       "putzen",
+       "putze"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Der Eimer steht ___ Tisch.",
+      "options": [
+       "unter der",
+       "unter dem",
+       "unter den"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Zuerst sauge ich, ___ wische ich.",
+      "options": [
+       "weil",
+       "aber",
+       "dann"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Die Fenster ___ wieder sauber.",
+      "options": [
+       "sind",
+       "seid",
+       "ist"
+      ],
+      "answer": 0
+     }
+    ],
+    "talk": [
+     [
+      "Haben Sie schon in der Reinigung gearbeitet?",
+      "Ja, ich habe ein Jahr in einem Hotel geputzt.",
+      "تە بەری نوکە د پاقژکرنێ دا کار کرییە؟",
+      "بەلێ، من سالەکێ هۆتێلەک پاقژ کرییە."
+     ],
+     [
+      "Können Sie früh am Morgen arbeiten?",
+      "Ja, ich stehe gern früh auf.",
+      "تو دشێی سپێدێ زوو کار بکەی؟",
+      "بەلێ، ئەز حەز دکەم زوو رابم."
+     ],
+     [
+      "Haben Sie eine Allergie gegen Putzmittel?",
+      "Nein, ich habe keine Allergie.",
+      "تە حەساسیەت ژ ماددێن پاقژکرنێ هەیە؟",
+      "نەخێر، من چ حەساسیەت نینە."
+     ]
+    ]
+   }
   },
   {
    "id": "friseur",
@@ -4770,7 +6237,170 @@
      "job_friseur_d4",
      "job_friseur_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Zana ist Friseur und hat heute sechs Termine.",
+      "زانا سەرتاشە و ئەڤرۆ شەش ژڤان هەنە."
+     ],
+     [
+      "Der erste Kunde möchte die Haare kurz und den Bart rasiert haben.",
+      "کڕیارێ ئێکێ دخوازیت پرچ کورت و ریه تراشی بن."
+     ],
+     [
+      "Zana wäscht zuerst die Haare und schneidet dann die Seiten.",
+      "زانا پێشی پرچێ دشۆت و پاشی لایان دبڕیت."
+     ],
+     [
+      "Der Kunde schaut in den Spiegel und ist sehr zufrieden.",
+      "کڕیار سەحکەتە خۆدیکێ و گەلەک رازییە."
+     ],
+     [
+      "Er bezahlt achtzehn Euro und macht gleich einen neuen Termin.",
+      "ئەو هەژدە یۆرۆیان ددەت و ئێکسەر ژڤانەکێ نوو ددانیت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wie viele Termine hat Zana heute?",
+      "options": [
+       "acht",
+       "sechs",
+       "achtzehn"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Was macht Zana zuerst?",
+      "options": [
+       "Er rasiert den Bart.",
+       "Er wäscht die Haare.",
+       "Er schneidet die Seiten."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Wie viel bezahlt der Kunde?",
+      "options": [
+       "acht Euro",
+       "achtzig Euro",
+       "achtzehn Euro"
+      ],
+      "answer": 2
+     }
+    ],
+    "say": [
+     {
+      "q": "کڕیار روونشت",
+      "ku": "تو پرچا خۆ چاوا دخوازی؟",
+      "options": [
+       "Wie möchten Sie die Haare haben?",
+       "Was kostet das Brot?",
+       "Wo haben Sie geparkt?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تو نزانی چەند کورت بکەی",
+      "ku": "چەند ببڕم؟",
+      "options": [
+       "Wie spät ist es?",
+       "Wie weit ist es?",
+       "Wie viel soll ich abschneiden?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "ئاڤ گەلەک گەرمە",
+      "ku": "پلەیا گەرمێ وەسا خۆشە؟",
+      "options": [
+       "Haben Sie Hunger?",
+       "Ist der Tee fertig?",
+       "Ist die Temperatur so angenehm?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "دکان تژییە و کڕیارەک دهێت",
+      "ku": "دڤێت نێزیکی بیست خولەکان ل هیڤیێ بن. باشە؟",
+      "options": [
+       "Sie müssen etwa zwanzig Minuten warten. Ist das in Ordnung?",
+       "Kommen Sie nie wieder.",
+       "Wir haben keine Stühle."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تە تەمام کر",
+      "ku": "ئەها، تەمام! ب دلێ هەوە یە؟",
+      "options": [
+       "Bitte messen Sie Fieber.",
+       "Das Auto ist fertig.",
+       "So, fertig! Gefällt es Ihnen?"
+      ],
+      "answer": 2
+     }
+    ],
+    "gap": [
+     {
+      "q": "Ich schneide Ihnen ___ Haare.",
+      "options": [
+       "das",
+       "die",
+       "der"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Die Seiten bitte ___ kurz.",
+      "options": [
+       "ganz",
+       "keine",
+       "viel"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Der Kunde sitzt ___ dem Spiegel.",
+      "options": [
+       "in",
+       "über",
+       "vor"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Ich habe die Haare schon ___.",
+      "options": [
+       "waschen",
+       "gewaschen",
+       "wäscht"
+      ],
+      "answer": 1
+     }
+    ],
+    "talk": [
+     [
+      "Welche Haarschnitte können Sie gut?",
+      "Ich kann moderne Herrenschnitte und Bärte.",
+      "تو کیژ شێوەیان باش دزانی؟",
+      "ئەز شێوەیێن نوو یێن زەلامان و ریهان دزانم."
+     ],
+     [
+      "Haben Sie ein Zeugnis?",
+      "Ja, ich habe mein Zeugnis übersetzen lassen.",
+      "تە باوەرنامە هەیە؟",
+      "بەلێ، من باوەرنامەیا خۆ دایە وەرگێڕان."
+     ],
+     [
+      "Können Sie einen Tag zur Probe arbeiten?",
+      "Ja, sehr gern. Wann passt es Ihnen?",
+      "تو دشێی رۆژەکێ وەک تاقیکرن کار بکەی؟",
+      "بەلێ، ب کەیفخۆشی. کەنگی بۆ هەوە دگونجیت؟"
+     ]
+    ]
+   }
   },
   {
    "id": "fahrer",
@@ -5246,7 +6876,170 @@
      "job_fahrer_d4",
      "job_fahrer_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Mohammed ist Paketfahrer in Hamburg.",
+      "محەمەد شوفێرێ پاکێتانە ل هامبورگێ."
+     ],
+     [
+      "Heute hat er hundertzwanzig Pakete im Auto.",
+      "ئەڤرۆ سەد و بیست پاکێت د ترومبێلێ دا هەنە."
+     ],
+     [
+      "In der Gartenstraße ist niemand zu Hause.",
+      "ل کۆلانا گارتنشتراسە کەس ل مال نینە."
+     ],
+     [
+      "Er gibt das Paket dem Nachbarn und wirft eine Karte in den Briefkasten.",
+      "ئەو پاکێتێ ددەتە جیرانی و کارتەکێ دهاڤێژیتە د سندووقا نامەیان دا."
+     ],
+     [
+      "Auf der Autobahn ist Stau, deshalb kommt er zwanzig Minuten später.",
+      "ل رێکا مەزن قەرەبالغییە، لەوما بیست خولەکان درەنگتر دهێت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wie viele Pakete hat er?",
+      "options": [
+       "zweihundert",
+       "hundertzwanzig",
+       "zwanzig"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Wer bekommt das Paket?",
+      "options": [
+       "niemand",
+       "der Nachbar",
+       "die Polizei"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Warum kommt er später?",
+      "options": [
+       "Es gibt einen Stau.",
+       "Er hat Pause.",
+       "Das Auto ist kaputt."
+      ],
+      "answer": 0
+     }
+    ],
+    "say": [
+     {
+      "q": "تو ل بەر دەرگەهی و پاکێت ل دەف تە",
+      "ku": "رۆژ باش، من پاکێتەک بۆ هەوە هەیە. ژ کەرەما خۆ ل ڤێرێ ئیمزا بکەن.",
+      "options": [
+       "Haben Sie Hunger?",
+       "Guten Tag, ich habe ein Paket für Sie. Bitte hier unterschreiben.",
+       "Ihr Auto ist fertig."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "تو ناڤونیشانی نابینی",
+      "ku": "ببوورن، ژمارە دوازدە ل کیڤەیە؟",
+      "options": [
+       "Wo ist mein Paket?",
+       "Entschuldigung, wer sind Sie?",
+       "Entschuldigung, wo ist die Hausnummer zwölf?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "تو دێ درەنگ گەهی",
+      "ku": "ئەز یێ د قەرەبالغیێ دا مە و نێزیکی بیست خولەکان درەنگتر دهێم.",
+      "options": [
+       "Ich bin schon weg.",
+       "Ich fahre nicht gern.",
+       "Ich stehe im Stau und komme etwa zwanzig Minuten später."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "پۆلیس تە رادوەستینیت",
+      "ku": "ئەڤە مۆلەتا من و کاغەزن.",
+      "options": [
+       "Hier sind mein Führerschein und die Papiere.",
+       "Fahren Sie bitte weiter.",
+       "Ich habe keine Zeit."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "جیران پاکێتێ وەردگریت",
+      "ku": "گەلەک سوپاس! جیرانێ هەوە ئەڤ ئێڤارە دێ وەرگریت.",
+      "options": [
+       "Das gehört Ihnen.",
+       "Bitte bezahlen Sie das Paket.",
+       "Vielen Dank! Ihr Nachbar holt es heute Abend ab."
+      ],
+      "answer": 2
+     }
+    ],
+    "gap": [
+     {
+      "q": "Biegen Sie an der Ampel links ___.",
+      "options": [
+       "auf",
+       "ab",
+       "an"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Ich fahre ___ Berlin nach Köln.",
+      "options": [
+       "seit",
+       "von",
+       "aus"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Darf ich hier ___?",
+      "options": [
+       "parken",
+       "parkt",
+       "parke"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Das Paket ist ___ Herrn Müller.",
+      "options": [
+       "mit",
+       "für",
+       "bei"
+      ],
+      "answer": 1
+     }
+    ],
+    "talk": [
+     [
+      "Seit wann haben Sie den Führerschein?",
+      "Seit fünf Jahren, und ich fahre jeden Tag.",
+      "ژ کەنگی ڤە مۆلەتا تە هەیە؟",
+      "پێنج سالن، و ئەز هەر رۆژ دهاژۆم."
+     ],
+     [
+      "Kennen Sie die Stadt gut?",
+      "Ja, und ich benutze auch das Navi.",
+      "تو باژێڕی باش دناسی؟",
+      "بەلێ، و ئەز ناڤیگەیشنێ ژی ب کار دئینم."
+     ],
+     [
+      "Hatten Sie schon einen Unfall?",
+      "Nein, ich fahre immer vorsichtig.",
+      "تە بەری نوکە روودان هەبوویە؟",
+      "نەخێر، ئەز هەردەم ب هشیاری دهاژۆم."
+     ]
+    ]
+   }
   },
   {
    "id": "bau",
@@ -5724,7 +7517,170 @@
      "job_bau_d4",
      "job_bau_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Hamid arbeitet auf einer Baustelle in Köln.",
+      "حەمید ل جهێ ئاڤاکرنێ ل کۆلنێ کار دکەت."
+     ],
+     [
+      "Um sieben Uhr erklärt der Vorarbeiter den Plan.",
+      "دەمژمێر حەفت سەرکار پلانێ شرۆڤە دکەت."
+     ],
+     [
+      "Heute bauen sie eine Wand im zweiten Stock.",
+      "ئەڤرۆ ئەو دیوارەکی ل قاتێ دووێ ئاڤا دکەن."
+     ],
+     [
+      "Hamid mischt den Zement und trägt die Ziegel.",
+      "حەمید چیمەنتۆیی تێکەل دکەت و ئاجۆران هەلدگریت."
+     ],
+     [
+      "Alle tragen einen Helm und Sicherheitsschuhe.",
+      "هەمییان کولاڤێ پاراستنێ و پێلاڤێن پاراستنێ لبەرن."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wo bauen sie heute?",
+      "options": [
+       "im dritten Stock",
+       "im zweiten Stock",
+       "im Keller"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Was macht Hamid?",
+      "options": [
+       "Er erklärt den Plan.",
+       "Er fährt den Kran.",
+       "Er mischt den Zement."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Was tragen alle?",
+      "options": [
+       "eine Brille",
+       "einen Helm",
+       "eine Jacke"
+      ],
+      "answer": 1
+     }
+    ],
+    "say": [
+     {
+      "q": "هەڤکارەک ل بن کرێنی رادوەستیت",
+      "ku": "هشیار بە! دوور کەڤە، کرێن دهێت!",
+      "options": [
+       "Setz dich hier hin.",
+       "Achtung! Geh weg, der Kran kommt!",
+       "Schönes Wetter heute."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "تە فەرمان باش نەزانی",
+      "ku": "ببوورن، دشێن جارەکا دی شرۆڤە بکەن؟",
+      "options": [
+       "Ich gehe nach Hause.",
+       "Entschuldigung, können Sie das noch einmal erklären?",
+       "Ja, ja, alles klar."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "چیمەنتۆ خلاس بوو",
+      "ku": "چیمەنتۆ خلاس بوویە. مە دو کیس پێدڤینە.",
+      "options": [
+       "Der Zement ist alle. Wir brauchen zwei Säcke.",
+       "Der Zement schmeckt gut.",
+       "Die Wand ist blau."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "هەڤکارەک بریندار بوو",
+      "ku": "ب لەز گازی دکتۆرێ فریاکەفتنێ بکە! ژمارە 112 ە.",
+      "options": [
+       "Ruf schnell den Notarzt! Die Nummer ist 112.",
+       "Trink einen Kaffee.",
+       "Arbeite weiter."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "دووماهیا رۆژێ یە",
+      "ku": "کار خلاس بوو! ژ کەرەما خۆ ئامیران کۆم بکەن.",
+      "options": [
+       "Wir fangen jetzt an.",
+       "Guten Morgen zusammen!",
+       "Feierabend! Bitte räumt das Werkzeug auf."
+      ],
+      "answer": 2
+     }
+    ],
+    "gap": [
+     {
+      "q": "Wir bauen ___ Haus.",
+      "options": [
+       "eine",
+       "einen",
+       "ein"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Die Leiter steht ___ der Wand.",
+      "options": [
+       "an",
+       "unter",
+       "in"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Du ___ hier einen Helm tragen.",
+      "options": [
+       "musst",
+       "müssen",
+       "muss"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Bring mir bitte ___ Hammer.",
+      "options": [
+       "den",
+       "die",
+       "der"
+      ],
+      "answer": 0
+     }
+    ],
+    "talk": [
+     [
+      "Was haben Sie auf dem Bau gemacht?",
+      "Ich habe gemauert, gestrichen und Fliesen gelegt.",
+      "تە ل ئاڤاکرنێ چ کرییە؟",
+      "من دیوار ئاڤاکرینە، بۆیاغ کرییە و کاشی داناینە."
+     ],
+     [
+      "Haben Sie Höhenangst?",
+      "Nein, ich arbeite oft auf dem Dach.",
+      "تو ژ بلندیێ دترسی؟",
+      "نەخێر، ئەز گەلەک جاران ل سەر بانی کار دکەم."
+     ],
+     [
+      "Wie viel möchten Sie verdienen?",
+      "Ich möchte den Mindestlohn oder mehr verdienen.",
+      "تو چەند مووچە دخوازی؟",
+      "ئەز کێمترین مووچەیێ یاسایی یان پتر دخوازم."
+     ]
+    ]
+   }
   },
   {
    "id": "baeckerei",
@@ -6213,7 +8169,170 @@
      "job_baeckerei_d5",
      "job_baeckerei_d6"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Die Bäckerei Koçer öffnet um sechs Uhr.",
+      "نانپێژخانەیا کۆچەر دەمژمێر شەش ڤەدبیت."
+     ],
+     [
+      "Der Bäcker beginnt schon um drei Uhr in der Nacht.",
+      "نانپێژ دەمژمێر سێ یێ شەڤێ دەستپێدکەت."
+     ],
+     [
+      "Er macht Brot, Brötchen und zwei Torten.",
+      "ئەو نان، سەموون و دو کێکان چێدکەت."
+     ],
+     [
+      "Dilhin verkauft und fragt: Was darf es sein?",
+      "دیلهین دفرۆشیت و دپرسیت: هەوە چ دڤێت؟"
+     ],
+     [
+      "Ein Kunde bestellt eine Torte für Samstag.",
+      "کڕیارەک کێکەکێ بۆ شەمبی داخواز دکەت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wann beginnt der Bäcker?",
+      "options": [
+       "um sechs Uhr",
+       "um zwei Uhr",
+       "um drei Uhr"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Was macht Dilhin?",
+      "options": [
+       "Sie backt Torten.",
+       "Sie bestellt Brot.",
+       "Sie verkauft."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Für wann ist die Torte?",
+      "options": [
+       "für Sonntag",
+       "für Samstag",
+       "für heute"
+      ],
+      "answer": 1
+     }
+    ],
+    "say": [
+     {
+      "q": "کڕیارەک دهێت",
+      "ku": "سپێدە باش! هەوە چ دڤێت؟",
+      "options": [
+       "Guten Morgen! Was darf es sein?",
+       "Ich habe Hunger.",
+       "Guten Abend! Wer sind Sie?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "نانێ وی خلاس بوویە",
+      "ku": "مخابن ئەڤ نانە خلاس بوویە. ئێکێ دی دخوازن؟",
+      "options": [
+       "Das Brot ist leider ausverkauft. Möchten Sie ein anderes?",
+       "Wir haben nur Fisch.",
+       "Backen Sie selbst!"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "کڕیار دپرسیت: «Sind da Nüsse drin?»",
+      "ku": "خولەکەکێ، ئەز سەحدکەمە لیستێ.",
+      "options": [
+       "Einen Moment, ich schaue auf die Liste.",
+       "Das weiß niemand.",
+       "Nüsse sind teuer."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "کڕیار کێکەکێ داخواز دکەت",
+      "ku": "بۆ چەند کەسان و بۆ کەنگی؟",
+      "options": [
+       "Für wie viele Personen und für wann?",
+       "Warum essen Sie Torte?",
+       "Wie alt ist das Brot?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تو سەموونان ددەیێ",
+      "ku": "فەرموو. تشتەکێ دی؟",
+      "options": [
+       "Danke, ich auch.",
+       "Nein, das geht nicht.",
+       "Hier, bitte. Sonst noch etwas?"
+      ],
+      "answer": 2
+     }
+    ],
+    "gap": [
+     {
+      "q": "Ich möchte ___ Brötchen, bitte.",
+      "options": [
+       "vierte",
+       "viertel",
+       "vier"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Das Brot ist ___ heute.",
+      "options": [
+       "von",
+       "seit",
+       "aus"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Die Torte ___ noch nicht fertig.",
+      "options": [
+       "sind",
+       "hat",
+       "ist"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Schneiden Sie bitte ___ Brot.",
+      "options": [
+       "den",
+       "der",
+       "das"
+      ],
+      "answer": 2
+     }
+    ],
+    "talk": [
+     [
+      "Können Sie nachts arbeiten?",
+      "Ja, ich arbeite gern in der Nacht.",
+      "تو دشێی ب شەڤ کار بکەی؟",
+      "بەلێ، ئەز حەز دکەم ب شەڤ کار بکەم."
+     ],
+     [
+      "Haben Sie einen Gesundheitsausweis?",
+      "Noch nicht, aber ich mache ihn diese Woche.",
+      "کارتا ساخلەمیێ ل دەف تە هەیە؟",
+      "هێشتا نە، بەلێ ئەڤ حەفتییە دێ وەرگرم."
+     ],
+     [
+      "Was backen Sie gern?",
+      "Ich backe gern kurdisches Brot.",
+      "تو حەز دکەی چ بپێژی؟",
+      "ئەز حەز دکەم نانێ کوردی بپێژم."
+     ]
+    ]
+   }
   },
   {
    "id": "werkstatt",
@@ -6690,7 +8809,818 @@
      "job_werkstatt_d4",
      "job_werkstatt_d5"
     ]
-   ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Metin arbeitet als Mechaniker in einer Autowerkstatt.",
+      "مەتین وەکی میکانیک د کارگەها ترومبێلان دا کار دکەت."
+     ],
+     [
+      "Eine Kundin bringt ihr Auto, weil die Bremsen laut sind.",
+      "کڕیارەک ترومبێلا خۆ دئینیت، چونکی برێک دەنگی ددەن."
+     ],
+     [
+      "Metin prüft das Auto und findet das Problem schnell.",
+      "مەتین ترومبێلێ دپشکنیت و زوو کێشێ ددۆزیت."
+     ],
+     [
+      "Die Bremsen sind alt und müssen neu sein.",
+      "برێک کەڤنن و دڤێت نوو بن."
+     ],
+     [
+      "Die Reparatur kostet dreihundert Euro und dauert einen Tag.",
+      "چاککرن ب سێ سەد یۆرۆیانە و رۆژەکێ دکێشیت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Was ist das Problem?",
+      "options": [
+       "die Bremsen",
+       "das Licht",
+       "der Motor"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Was kostet die Reparatur?",
+      "options": [
+       "dreißig Euro",
+       "dreizehn Euro",
+       "dreihundert Euro"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Wie lange dauert sie?",
+      "options": [
+       "eine Stunde",
+       "einen Tag",
+       "eine Woche"
+      ],
+      "answer": 1
+     }
+    ],
+    "say": [
+     {
+      "q": "کڕیار دبێژیت: «Mein Auto macht komische Geräusche.»",
+      "ku": "ژ کەنگی ڤە؟ و کەنگی ب دروستی گوهـ لێ دبیت؟",
+      "options": [
+       "Das ist schön.",
+       "Seit wann? Und wann genau hören Sie das?",
+       "Kaufen Sie ein Fahrrad."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "بهایێ چاککرنێ گەلەکە",
+      "ku": "نێزیکی سێ سەد یۆرۆیان دکەت. چێبکەم؟",
+      "options": [
+       "Das Auto ist weg.",
+       "Das bezahle ich.",
+       "Es kostet etwa dreihundert Euro. Soll ich es machen?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "ترومبێل ئامادەیە",
+      "ku": "ترومبێلا هەوە تەمامە. ژ دەمژمێر چار ڤە دشێن ببەن.",
+      "options": [
+       "Ihr Auto ist fertig. Sie können es ab vier abholen.",
+       "Ihr Auto ist zu alt.",
+       "Wo ist Ihr Auto?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ترومبێل ناهێتە لێکرن",
+      "ku": "ئەز باوەر دکەم پاتری خلاس بوویە.",
+      "options": [
+       "Der Tank ist offen.",
+       "Ich glaube, die Batterie ist leer.",
+       "Ich glaube, das Auto ist rot."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "کڕیار دخوازیت بزانیت کەنگی",
+      "ku": "سوبەهی پشتی نیڤرۆ تەمامە.",
+      "options": [
+       "Gestern war es kalt.",
+       "Morgen Nachmittag ist es fertig.",
+       "Es ist halb drei."
+      ],
+      "answer": 1
+     }
+    ],
+    "gap": [
+     {
+      "q": "Wir wechseln ___ Reifen.",
+      "options": [
+       "den",
+       "das",
+       "der"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Das Auto ist seit gestern ___.",
+      "options": [
+       "teurer",
+       "kaputt",
+       "reparieren"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Wann kann ich das Auto ___?",
+      "options": [
+       "abholen",
+       "hole ab",
+       "abgeholt"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Der Motor ___ sehr laut.",
+      "options": [
+       "ist",
+       "sind",
+       "hat"
+      ],
+      "answer": 0
+     }
+    ],
+    "talk": [
+     [
+      "Welche Autos können Sie reparieren?",
+      "Ich kenne deutsche und japanische Autos gut.",
+      "تو کیژ ترومبێلان دشێی چاک بکەی؟",
+      "ئەز ترومبێلێن ئەلمانی و یابانی باش دزانم."
+     ],
+     [
+      "Wie lange arbeiten Sie schon als Mechaniker?",
+      "Seit sechs Jahren, zuerst in Erbil.",
+      "چەند سالە تو میکانیکی؟",
+      "شەش سالن، پێشی ل هەولێرێ."
+     ],
+     [
+      "Lernen Sie gern neue Technik?",
+      "Ja, Elektroautos interessieren mich sehr.",
+      "تو حەز دکەی تەکنیکا نوو فێر ببی؟",
+      "بەلێ، ترومبێلێن کارەبایی گەلەک ب دلێ من نە."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bewerbung",
+   "emoji": "💼",
+   "ku": "ل کاری دگەڕم",
+   "de": "Arbeit suchen",
+   "en": "Finding a job",
+   "items": [
+    {
+     "id": "job_bewerbung_w0",
+     "de": "die Stelle",
+     "ku": "جهێ کاری",
+     "kuLat": "",
+     "deHint": "دی شتێلە",
+     "en": "the position",
+     "emoji": "📌"
+    },
+    {
+     "id": "job_bewerbung_w1",
+     "de": "die Bewerbung",
+     "ku": "داخوازا کاری",
+     "kuLat": "",
+     "deHint": "دی بێڤێربونگ",
+     "en": "the application",
+     "emoji": "📨"
+    },
+    {
+     "id": "job_bewerbung_w2",
+     "de": "der Lebenslauf",
+     "ku": "ژیاننامە (CV)",
+     "kuLat": "",
+     "deHint": "دێر لێبنسلاوف",
+     "en": "the CV",
+     "emoji": "📄"
+    },
+    {
+     "id": "job_bewerbung_w3",
+     "de": "das Vorstellungsgespräch",
+     "ku": "هەڤپەیڤینا کاری",
+     "kuLat": "",
+     "deHint": "داس فۆرشتێلونگسگەشپرێش",
+     "en": "the job interview",
+     "emoji": "🤝"
+    },
+    {
+     "id": "job_bewerbung_w4",
+     "de": "der Chef",
+     "ku": "رێڤەبەر",
+     "kuLat": "",
+     "deHint": "دێر شێف",
+     "en": "the boss",
+     "emoji": "🧑‍💼"
+    },
+    {
+     "id": "job_bewerbung_w5",
+     "de": "der Vertrag",
+     "ku": "گرێبەست",
+     "kuLat": "",
+     "deHint": "دێر فێرتراگ",
+     "en": "the contract",
+     "emoji": "📝"
+    },
+    {
+     "id": "job_bewerbung_w6",
+     "de": "das Gehalt",
+     "ku": "مووچە",
+     "kuLat": "",
+     "deHint": "داس گەهالت",
+     "en": "the salary",
+     "emoji": "💶"
+    },
+    {
+     "id": "job_bewerbung_w7",
+     "de": "die Erfahrung",
+     "ku": "شارەزایی",
+     "kuLat": "",
+     "deHint": "دی ئێرفارونگ",
+     "en": "the experience",
+     "emoji": "⭐"
+    },
+    {
+     "id": "job_bewerbung_w8",
+     "de": "das Zeugnis",
+     "ku": "باوەرنامە",
+     "kuLat": "",
+     "deHint": "داس تسۆیگنیس",
+     "en": "the certificate",
+     "emoji": "🎓"
+    },
+    {
+     "id": "job_bewerbung_w9",
+     "de": "die Arbeitszeit",
+     "ku": "دەمێ کاری",
+     "kuLat": "",
+     "deHint": "دی ئاربایتستسایت",
+     "en": "the working hours",
+     "emoji": "⏰"
+    },
+    {
+     "id": "job_bewerbung_w10",
+     "de": "die Firma",
+     "ku": "کۆمپانیا",
+     "kuLat": "",
+     "deHint": "دی فیرما",
+     "en": "the company",
+     "emoji": "🏢"
+    },
+    {
+     "id": "job_bewerbung_w11",
+     "de": "der Kollege",
+     "ku": "هەڤکار",
+     "kuLat": "",
+     "deHint": "دێر کۆلێگە",
+     "en": "the colleague",
+     "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+     "id": "job_bewerbung_w12",
+     "de": "der Urlaub",
+     "ku": "مۆلەت",
+     "kuLat": "",
+     "deHint": "دێر ئوورلاوب",
+     "en": "the holiday",
+     "emoji": "🏖️"
+    },
+    {
+     "id": "job_bewerbung_w13",
+     "de": "die Pause",
+     "ku": "بێهنڤەدان",
+     "kuLat": "",
+     "deHint": "دی پاوزە",
+     "en": "the break",
+     "emoji": "☕"
+    },
+    {
+     "id": "job_bewerbung_w14",
+     "de": "die Ausbildung",
+     "ku": "فێربوونا پیشەیی",
+     "kuLat": "",
+     "deHint": "دی ئاوسبیلدونگ",
+     "en": "the vocational training",
+     "emoji": "🛠️"
+    },
+    {
+     "id": "job_bewerbung_w15",
+     "de": "sich bewerben",
+     "ku": "داخوازا کاری کرن",
+     "kuLat": "",
+     "deHint": "زیش بێڤێربن",
+     "en": "to apply",
+     "emoji": "📤"
+    },
+    {
+     "id": "job_bewerbung_w16",
+     "de": "anfangen",
+     "ku": "دەستپێکرن",
+     "kuLat": "",
+     "deHint": "ئانفانگن",
+     "en": "to start",
+     "emoji": "🚀"
+    },
+    {
+     "id": "job_bewerbung_w17",
+     "de": "verdienen",
+     "ku": "پارە ب دەستڤەئینان",
+     "kuLat": "",
+     "deHint": "فێردینن",
+     "en": "to earn",
+     "emoji": "💰"
+    },
+    {
+     "id": "job_bewerbung_w18",
+     "de": "unterschreiben",
+     "ku": "واژۆ کرن",
+     "kuLat": "",
+     "deHint": "ئونتەرشرایبن",
+     "en": "to sign",
+     "emoji": "✍️"
+    },
+    {
+     "id": "job_bewerbung_w19",
+     "de": "anrufen",
+     "ku": "تەلەفۆن کرن",
+     "kuLat": "",
+     "deHint": "ئانڕووفن",
+     "en": "to call",
+     "emoji": "📞"
+    },
+    {
+     "id": "job_bewerbung_w20",
+     "de": "pünktlich",
+     "ku": "ل دەمێ خۆ",
+     "kuLat": "",
+     "deHint": "پوونکتلیش",
+     "en": "on time",
+     "emoji": "⏱️"
+    },
+    {
+     "id": "job_bewerbung_w21",
+     "de": "freundlich",
+     "ku": "دلخۆش و ب رێز",
+     "kuLat": "",
+     "deHint": "فرۆیندلیش",
+     "en": "friendly",
+     "emoji": "😊"
+    },
+    {
+     "id": "job_bewerbung_w22",
+     "de": "fleißig",
+     "ku": "خەباتکەر",
+     "kuLat": "",
+     "deHint": "فلایسیش",
+     "en": "hard-working",
+     "emoji": "💪"
+    },
+    {
+     "id": "job_bewerbung_w23",
+     "de": "wichtig",
+     "ku": "گرنگ",
+     "kuLat": "",
+     "deHint": "ڤیشتیش",
+     "en": "important",
+     "emoji": "❗"
+    },
+    {
+     "id": "job_bewerbung_w24",
+     "de": "frei",
+     "ku": "ڤالا / ئازاد",
+     "kuLat": "",
+     "deHint": "فرای",
+     "en": "free",
+     "emoji": "✅"
+    },
+    {
+     "id": "job_bewerbung_p0",
+     "de": "Ich suche Arbeit.",
+     "ku": "ئەز ل کارەکی دگەڕم.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "I'm looking for work.",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p1",
+     "de": "Ist die Stelle noch frei?",
+     "ku": "ئەرێ جهێ کاری هێشتا یێ ڤالایە؟",
+     "kuLat": "",
+     "deHint": "",
+     "en": "Is the position still open?",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p2",
+     "de": "Ich habe zwei Jahre Erfahrung.",
+     "ku": "شارەزاییا دو سالان ل دەف من هەیە.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "I have two years of experience.",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p3",
+     "de": "Wann kann ich anfangen?",
+     "ku": "کەنگی دشێم دەستپێبکەم؟",
+     "kuLat": "",
+     "deHint": "",
+     "en": "When can I start?",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p4",
+     "de": "Hier ist mein Lebenslauf.",
+     "ku": "ئەڤە ژیاننامەیا منە.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "Here is my CV.",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p5",
+     "de": "Ich rufe wegen der Stelle an.",
+     "ku": "ئەز ژ بەر جهێ کاری تەلەفۆنێ دکەم.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "I'm calling about the position.",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p6",
+     "de": "Ich spreche Kurdisch und ein bisschen Deutsch.",
+     "ku": "ئەز ب کوردی و کێمەک ب ئەلمانی دئاخڤم.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "I speak Kurdish and a little German.",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p7",
+     "de": "Ich möchte Vollzeit arbeiten.",
+     "ku": "ئەز دخوازم ب دەوامەکا تەمام کار بکەم.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "I'd like to work full-time.",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p8",
+     "de": "Wie sind die Arbeitszeiten?",
+     "ku": "دەمێن کاری چاوانە؟",
+     "kuLat": "",
+     "deHint": "",
+     "en": "What are the working hours?",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p9",
+     "de": "Wie viel verdiene ich im Monat?",
+     "ku": "د هەیڤەکێ دا چەند وەردگرم؟",
+     "kuLat": "",
+     "deHint": "",
+     "en": "How much do I earn per month?",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p10",
+     "de": "Ich lerne schnell.",
+     "ku": "ئەز زوی فێر دبم.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "I learn quickly.",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_p11",
+     "de": "Vielen Dank für das Gespräch.",
+     "ku": "گەلەک سوپاس بۆ هەڤپەیڤینێ.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "Thank you for the interview.",
+     "emoji": "",
+     "phrase": true
+    },
+    {
+     "id": "job_bewerbung_d0",
+     "who": "Chefin",
+     "de": "Guten Tag! Bitte nehmen Sie Platz.",
+     "ku": "رۆژ باش! ژ کەرەما خۆ روینن.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "",
+     "emoji": "",
+     "dialog": true
+    },
+    {
+     "id": "job_bewerbung_d1",
+     "who": "Metin",
+     "de": "Guten Tag! Danke für die Einladung.",
+     "ku": "رۆژ باش! سوپاس بۆ داخوازکرنێ.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "",
+     "emoji": "",
+     "dialog": true
+    },
+    {
+     "id": "job_bewerbung_d2",
+     "who": "Chefin",
+     "de": "Erzählen Sie bitte etwas über sich.",
+     "ku": "ژ کەرەما خۆ کێمەک ل سەر خۆ بێژن.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "",
+     "emoji": "",
+     "dialog": true
+    },
+    {
+     "id": "job_bewerbung_d3",
+     "who": "Metin",
+     "de": "Ich heiße Metin und bin 28 Jahre alt. Ich habe drei Jahre als Koch gearbeitet.",
+     "ku": "ناڤێ من مەتینە و ژیێ من ٢٨ سالە. من سێ سالان وەکی ئاشپێژ کار کرییە.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "",
+     "emoji": "",
+     "dialog": true
+    },
+    {
+     "id": "job_bewerbung_d4",
+     "who": "Chefin",
+     "de": "Sehr gut. Wann können Sie anfangen?",
+     "ku": "گەلەک باشە. کەنگی دشێن دەستپێبکەن؟",
+     "kuLat": "",
+     "deHint": "",
+     "en": "",
+     "emoji": "",
+     "dialog": true
+    },
+    {
+     "id": "job_bewerbung_d5",
+     "who": "Metin",
+     "de": "Ich kann am Montag anfangen.",
+     "ku": "ئەز دشێم رۆژا دووشەمبی دەستپێبکەم.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "",
+     "emoji": "",
+     "dialog": true
+    },
+    {
+     "id": "job_bewerbung_d6",
+     "who": "Chefin",
+     "de": "Wunderbar! Dann machen wir einen Probetag.",
+     "ku": "نایاب! پا دێ رۆژەکا تاقیکرنێ چێکەین.",
+     "kuLat": "",
+     "deHint": "",
+     "en": "",
+     "emoji": "",
+     "dialog": true
+    }
+   ],
+   "stages": [
+    [
+     "job_bewerbung_w0",
+     "job_bewerbung_w1",
+     "job_bewerbung_w2",
+     "job_bewerbung_w3",
+     "job_bewerbung_w4",
+     "job_bewerbung_w5",
+     "job_bewerbung_w6",
+     "job_bewerbung_w7",
+     "job_bewerbung_w8",
+     "job_bewerbung_w9",
+     "job_bewerbung_w10",
+     "job_bewerbung_w11",
+     "job_bewerbung_w12",
+     "job_bewerbung_w13",
+     "job_bewerbung_w14"
+    ],
+    [
+     "job_bewerbung_w15",
+     "job_bewerbung_w16",
+     "job_bewerbung_w17",
+     "job_bewerbung_w18",
+     "job_bewerbung_w19",
+     "job_bewerbung_w20",
+     "job_bewerbung_w21",
+     "job_bewerbung_w22",
+     "job_bewerbung_w23",
+     "job_bewerbung_w24"
+    ],
+    [
+     "job_bewerbung_p0",
+     "job_bewerbung_p1",
+     "job_bewerbung_p2",
+     "job_bewerbung_p3",
+     "job_bewerbung_p4",
+     "job_bewerbung_p5",
+     "job_bewerbung_p6",
+     "job_bewerbung_p7",
+     "job_bewerbung_p8",
+     "job_bewerbung_p9",
+     "job_bewerbung_p10",
+     "job_bewerbung_p11"
+    ],
+    [
+     "job_bewerbung_d0",
+     "job_bewerbung_d1",
+     "job_bewerbung_d2",
+     "job_bewerbung_d3",
+     "job_bewerbung_d4",
+     "job_bewerbung_d5",
+     "job_bewerbung_d6"
+    ]
+   ],
+   "learn": {
+    "text": [
+     [
+      "Huda sucht Arbeit und liest jeden Tag die Anzeigen im Internet.",
+      "هودا ل کارەکی دگەڕیت و هەر رۆژ ڕیکلامێن کاری ل ئینتەرنێتێ دخوینیت."
+     ],
+     [
+      "Ein Hotel sucht eine Mitarbeiterin für die Rezeption.",
+      "هوتێلەک ل کارمەندەکێ بۆ پێشوازیێ دگەڕیت."
+     ],
+     [
+      "Sie schreibt eine Bewerbung und schickt ihren Lebenslauf per E-Mail.",
+      "ئەو داخوازەکا کاری دنڤیسیت و ژیاننامەیا خۆ ب ئیمەیلێ فرێدکەت."
+     ],
+     [
+      "Nach einer Woche ruft die Chefin an und lädt sie zum Gespräch ein.",
+      "پشتی حەفتیەکێ رێڤەبەر تەلەفۆنێ دکەت و وێ بۆ هەڤپەیڤینێ داخواز دکەت."
+     ],
+     [
+      "Huda kommt zehn Minuten früher, und am Ende bekommt sie die Stelle.",
+      "هودا دەه خولەکان زویتر دهێت، و ل دووماهیێ جهێ کاری وەردگریت."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Wo findet Huda die Anzeige?",
+      "options": [
+       "im Internet",
+       "im Supermarkt",
+       "in der Zeitung"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Was schickt sie per E-Mail?",
+      "options": [
+       "ihren Lebenslauf",
+       "ein Foto vom Hotel",
+       "den Vertrag"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Wann kommt sie zum Gespräch?",
+      "options": [
+       "zehn Minuten später",
+       "eine Woche später",
+       "zehn Minuten früher"
+      ],
+      "answer": 2
+     }
+    ],
+    "say": [
+     {
+      "q": "تو تەلەفۆنێ بۆ جهەکێ کاری دکەی",
+      "ku": "رۆژ باش، ئەرێ جهێ کاری یێ شۆفێری هێشتا یێ ڤالایە؟",
+      "options": [
+       "Ich habe heute keine Zeit.",
+       "Wo ist der Bahnhof?",
+       "Guten Tag, ist die Stelle als Fahrer noch frei?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "رێڤەبەر دبێژیت: «Haben Sie Erfahrung?»",
+      "ku": "بەلێ، من سالەکێ وەکی فرۆشیار کار کرییە.",
+      "options": [
+       "Nein, heute ist Montag.",
+       "Ja, ich habe Hunger.",
+       "Ja, ich habe ein Jahr als Verkäufer gearbeitet."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "تو دێ ژ هەڤپەیڤینێ گیرۆ بی",
+      "ku": "ببورن، باسا من گیرۆیە. ئەز دێ دەه خولەکان درەنگتر هێم.",
+      "options": [
+       "Ich möchte Urlaub.",
+       "Entschuldigung, mein Bus hat Verspätung. Ich komme zehn Minuten später.",
+       "Das Gespräch ist langweilig."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "تو دخوازی ل سەر مووچەیی پرسیار بکەی",
+      "ku": "دشێم پرسیار بکەم کا مووچە چەندە؟",
+      "options": [
+       "Darf ich fragen, wie hoch das Gehalt ist?",
+       "Geben Sie mir Geld!",
+       "Was kostet die Firma?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "هەڤپەیڤین ب دووماهی هات",
+      "ku": "گەلەک سوپاس بۆ هەڤپەیڤینێ. ئەز ل هیڤیا بەرسڤا هەوە مە.",
+      "options": [
+       "Gute Nacht, bis morgen.",
+       "Ich gehe jetzt schlafen.",
+       "Vielen Dank für das Gespräch. Ich freue mich auf Ihre Antwort."
+      ],
+      "answer": 2
+     }
+    ],
+    "gap": [
+     {
+      "q": "Ich ___ mich um die Stelle.",
+      "options": [
+       "bewerben",
+       "bewirbt",
+       "bewerbe"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Ich habe drei Jahre als Koch ___.",
+      "options": [
+       "arbeiten",
+       "gearbeitet",
+       "arbeite"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Ich kann ___ Montag anfangen.",
+      "options": [
+       "am",
+       "um",
+       "im"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Haben Sie morgen Zeit ___ ein Gespräch?",
+      "options": [
+       "mit",
+       "für",
+       "von"
+      ],
+      "answer": 1
+     }
+    ],
+    "talk": [
+     [
+      "Was sind Ihre Stärken?",
+      "Ich bin pünktlich und arbeite gern im Team.",
+      "خالێن تە یێن بهێز چنە؟",
+      "ئەز ل دەمێ خۆ دهێم و حەز دکەم دگەل تیمێ کار بکەم."
+     ],
+     [
+      "Warum möchten Sie bei uns arbeiten?",
+      "Ihre Firma ist modern, und die Arbeit gefällt mir.",
+      "تو بۆچی دخوازی ل دەف مە کار بکەی؟",
+      "کۆمپانیا هەوە یا نوویە، و کار ب دلێ منە."
+     ],
+     [
+      "Haben Sie noch Fragen?",
+      "Ja, wie sind die Arbeitszeiten?",
+      "هێشتا پرسیارێن تە هەنە؟",
+      "بەلێ، دەمێن کاری چاوانە؟"
+     ]
+    ]
+   }
   }
  ]
 }

@@ -479,7 +479,7 @@ class _LearnPathState extends State<_LearnPath> {
       }),
       if (p.targetLang == AppLanguage.german)
         _mini('💼', const Color(0xFF9A4DFF), tr(n, 'پەیڤێن کاری', 'Beruf', 'Work words'),
-            tr(n, '١٤ کار · A1', '14 Berufe · A1', '14 jobs · A1'),
+            tr(n, '١٥ کار · A1', '15 Berufe · A1', '15 jobs · A1'),
             () => Navigator.push(context, MaterialPageRoute(builder: (_) => const JobsScreen()))),
     ];
     return Column(children: [

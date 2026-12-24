@@ -1,33 +1,66 @@
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/exams.dart';
 import '../data/tr_fixes.dart';
 import '../models.dart';
 import '../services/progress_service.dart';
 import '../services/sfx.dart';
+import '../services/speech_stub.dart' if (dart.library.js_interop) '../services/speech_web.dart' show speechSupported;
 import '../services/voice_service.dart';
 import '../royal.dart';
 import '../ui.dart';
+import 'quiz_screen.dart';
 import 'widgets/example_card.dart';
 import 'widgets/mascot.dart';
+import 'widgets/speak_check.dart';
 import 'lesson_screen.dart';
 
-/// 💼 پەیڤێن کاری (A1): هەر کارەک ٤ قۆناغ + تاقیکرن ➔ نیشانا 🏅
-///   ١ 📚 پەیڤێن سەرەکی (١٥) · ٢ ⚡ کار و ڕەنگدان (١٠) · ٣ 💬 رستە (١٢) · ٤ 🗣️ دیالۆگ · 🏆 تاقیکرن (١٥ پرسیار، ٨٠٪)
+/// 💼 پەیڤێن کاری (A1): هەر کارەک ٧ قۆناغ + تاقیکرن ➔ نیشانا 🏅
+///   ١ 📚 پەیڤێن سەرەکی (١٥) · ٢ ⚡ کار و ڕەنگدان (١٠) · ٣ 💬 رستە (١٢) · ٤ 🗣️ دیالۆگ
+///   ٥ 📖 رۆژەکا کاری (خواندن + پرسیار) · ٦ 💡 چ دبێژی؟ (بارودۆخ) · ٧ 🎤 هەڤپەیڤینا کاری · 🏆 تاقیکرن (٢٠ پرسیار، ٨٠٪)
 class DialogLine {
   final String who;
   final WordConcept c;
   const DialogLine(this.who, this.c);
 }
 
+/// 📖 فێربوونا کوور یا کارەکی: دەق، پرسیار، بارودۆخ، رێزمان، هەڤپەیڤین
+class JobLearn {
+  final List<(String de, String ku)> text;
+  final List<ExamQuestion> read, say, gap;
+  final List<({String qDe, String aDe, String qKu, String aKu})> talk;
+  JobLearn(Map<String, dynamic> j)
+      : text = [for (final t in j['text'] as List) ('${t[0]}', '${t[1]}')],
+        read = [for (final q in j['q'] as List) _q(q as Map)],
+        say = [
+          for (final q in j['say'] as List)
+            _q(q as Map, audio: '${(q['options'] as List)[q['answer'] as int]}', explain: '${(q['options'] as List)[q['answer'] as int]}\n${q['ku']}'),
+        ],
+        gap = [for (final q in j['gap'] as List) _q(q as Map, audio: '${q['q']}'.replaceFirst('___', '${(q['options'] as List)[q['answer'] as int]}'))],
+        talk = [for (final t in j['talk'] as List) (qDe: '${t[0]}', aDe: '${t[1]}', qKu: '${t[2]}', aKu: '${t[3]}')];
+
+  static ExamQuestion _q(Map q, {String? audio, String explain = ''}) =>
+      ExamQuestion(type: QType.choice, q: '${q['q']}', options: [...(q['options'] as List).cast<String>()], answer: q['answer'], audio: audio, explain: explain);
+
+  /// 🧩 بەرسڤێن هەڤپەیڤینێ: پەیڤان رێک بێخە
+  List<ExamQuestion> get talkQuiz => [
+        for (final t in talk)
+          ExamQuestion(
+              type: QType.order, q: t.aDe.replaceAll(RegExp(r'[.!?]$'), '').split(' ').join('|'), options: const [], answer: t.aDe, prompt: '${t.qDe}\n${t.aKu}', audio: t.aDe),
+      ];
+}
+
 class JobInfo {
   final String id, emoji, ku, de, en;
   final List<WordConcept> words, phrases;
   final List<DialogLine> dialog;
-  const JobInfo(this.id, this.emoji, this.ku, this.de, this.en, this.words, this.phrases, this.dialog);
+  final JobLearn? learn;
+  const JobInfo(this.id, this.emoji, this.ku, this.de, this.en, this.words, this.phrases, this.dialog, [this.learn]);
 
   List<WordConcept> get basics => words.take(15).toList();
   List<WordConcept> get actions => words.skip(15).toList();
@@ -66,12 +99,14 @@ Future<List<JobInfo>> loadJobs() async {
         [for (final it in j['items'] as List) if (it['phrase'] != true && it['dialog'] != true) wc(it as Map)],
         [for (final it in j['items'] as List) if (it['phrase'] == true) wc(it as Map)],
         [for (final it in j['items'] as List) if (it['dialog'] == true) DialogLine('${it['who']}', wc(it as Map))],
+        j['learn'] == null ? null : JobLearn(j['learn'] as Map<String, dynamic>),
       ),
   ];
 }
 
 // ───────── پێشکەفتن (ل سەر مۆبایلێ) ─────────
-const _stageCount = 4;
+/// ٤ قۆناغێن بنەڕەت + ٣ قۆناغێن فێربوونا کوور (تنێ بۆ کوردی)
+int get _stageCount => ProgressService.instance.nativeLang == AppLanguage.badini ? 7 : 4;
 
 Future<SharedPreferences> get _p => SharedPreferences.getInstance();
 Future<int> jobStageBest(String id, int stage) async => (await _p).getInt('job_best_${id}_$stage') ?? 0;
@@ -150,7 +185,7 @@ class _JobsScreenState extends State<JobsScreen> {
             ? const Center(child: CircularProgressIndicator())
             : ListView(padding: const EdgeInsets.fromLTRB(14, 6, 14, 30), children: [
                 Text(
-                  tr(n, 'کارێ خۆ هەلبژێرە: هەر کارەک ٤ قۆناغ و تاقیکرنەک هەیە. ب ٨٠٪ ل تاقیکرنێ، نیشانا وی کاری 🏅 وەردگری.',
+                  tr(n, 'کارێ خۆ هەلبژێرە: هەر کارەک ٧ قۆناغ و تاقیکرنەک هەیە: پەیڤ، رستە، رۆژەکا کاری، و هەڤپەیڤینا کاری. ب ٨٠٪ ل تاقیکرنێ، نیشانا وی کاری 🏅 وەردگری.',
                       'Wähle deinen Beruf: 4 Stufen und ein Test. Mit 80 % im Test bekommst du das Abzeichen 🏅.',
                       'Pick your job: 4 stages and a test. Score 80% in the test to earn its badge 🏅.'),
                   style: TextStyle(color: AppColors.fg60, fontSize: 14, height: 1.5),
@@ -217,7 +252,7 @@ class JobDetailScreen extends StatefulWidget {
 }
 
 class _JobDetailScreenState extends State<JobDetailScreen> {
-  List<int> best = List.filled(_stageCount, 0);
+  List<int> best = List.filled(7, 0);
   int testBest = 0;
 
   JobInfo get job => widget.job;
@@ -229,7 +264,7 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
   }
 
   Future<void> _load() async {
-    final b = [for (var s = 0; s < _stageCount; s++) await jobStageBest(job.id, s)];
+    final b = [for (var s = 0; s < 7; s++) await jobStageBest(job.id, s)];
     final t = await jobTestBest(job.id);
     if (mounted) {
       setState(() {
@@ -248,14 +283,75 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
     ).then((_) => _load());
   }
 
+  /// 🧠 پرسیارێن قۆناغەکێ ➔ ئەنجام دهێتە پاراستن
+  void _quiz(int stage, String title, List<ExamQuestion> qs, [BuildContext? from]) {
+    final route = MaterialPageRoute<void>(
+      builder: (_) => QuizScreen(
+        examId: 'job_${job.id}_$stage',
+        title: title,
+        questions: qs,
+        onDone: (ctx, res) async {
+          final ok = res.where((r) => r).length;
+          await _saveStage(job.id, stage, (ok * 100 / res.length).round().clamp(1, 100));
+          if (ctx.mounted) {
+            Navigator.pushReplacement(ctx, MaterialPageRoute(builder: (_) => QuizResultScreen(title: title, score: ok, total: res.length)));
+          }
+        },
+      ),
+    );
+    (from == null ? Navigator.push(context, route) : Navigator.pushReplacement(from, route)).then((_) => _load());
+  }
+
+  /// 🏆 ٢٠ پرسیارێن تێکەل: پەیڤ، گوهداری، رێزمان، خواندن، بارودۆخ، هەڤپەیڤین
+  List<ExamQuestion> _testQuestions(JobLearn l) {
+    final rnd = Random();
+    List<T> some<T>(List<T> x, int k) => ([...x]..shuffle(rnd)).take(k).toList();
+    final words = some(job.words, 9);
+    ExamQuestion pick(WordConcept w, List<WordConcept> pool, {required bool toDe, bool listen = false}) {
+      String f(WordConcept c) => toDe ? c.de : c.ku;
+      final o = <String>[f(w)];
+      for (final c in some(pool, pool.length)) {
+        if (o.length < 4 && !o.contains(f(c)) && c.ku != w.ku) o.add(f(c));
+      }
+      o.shuffle(rnd);
+      return ExamQuestion(
+          type: listen ? QType.listen : QType.choice, q: listen ? '🎧' : (toDe ? w.ku : w.de), options: o, answer: o.indexOf(f(w)), audio: w.de, explain: '${w.de} = ${w.ku}');
+    }
+
+    final text = l.text.map((t) => t.$1).join(' ');
+    return [
+      for (final w in words.take(3)) pick(w, job.words, toDe: false),
+      for (final w in words.skip(3).take(3)) pick(w, job.words, toDe: true),
+      for (final w in words.skip(6).take(1)) pick(w, job.words, toDe: true, listen: true),
+      for (final w in some(job.phrases, 2)) pick(w, job.phrases, toDe: false, listen: true),
+      ...some(l.gap, 3),
+      ...some(l.say, 4),
+      for (final q in some(l.read, 2)) ExamQuestion(type: q.type, q: q.q, options: q.options, answer: q.answer, prompt: text),
+      ...some(l.talkQuiz, 2),
+    ];
+  }
+
   void _test() {
     final n = ProgressService.instance.nativeLang;
+    final l = job.learn;
     final before = testBest;
     final list = [...job.all, ...job.dialog.map((d) => d.c)]..shuffle();
     Navigator.push(
       context,
       MaterialPageRoute(
-        builder: (_) => InteractiveLessonScreen(
+        builder: (_) => l != null && n == AppLanguage.badini ? QuizScreen(
+          examId: 'job_${job.id}_test',
+          title: '🏆 تاقیکرنا کاری · ${job.ku}',
+          questions: _testQuestions(l),
+          onDone: (ctx, res) async {
+            final ok = res.where((r) => r).length, pc = (ok * 100 / res.length).round();
+            final p = await SharedPreferences.getInstance();
+            if (pc > (p.getInt('job_test_${job.id}') ?? 0)) await p.setInt('job_test_${job.id}', pc);
+            if (ctx.mounted) {
+              Navigator.pushReplacement(ctx, MaterialPageRoute(builder: (_) => QuizResultScreen(title: 'تاقیکرنا کاری', score: ok, total: res.length)));
+            }
+          },
+        ) : InteractiveLessonScreen(
           unit: null,
           concepts: list.take(15).toList(),
           maxQuestions: 15,
@@ -339,6 +435,22 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
                           .then((_) => _load())
                       : () => _practice(s, stages[s].$3),
                 ),
+              if (job.learn case final l? when n == AppLanguage.badini) ...[
+                _stageCard(4, '📖', 'رۆژەکا کاری', 'خواندن ب دەنگ · ${l.read.length + l.gap.length} پرسیار', colors[0],
+                    onTap: () => Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                                builder: (_) => JobReadScreen(
+                                    job: job, color: colors[0], onQuiz: (ctx) => _quiz(4, '📖 رۆژەکا کاری', [...l.read, ...l.gap], ctx))))
+                        .then((_) => _load())),
+                _stageCard(5, '💡', 'چ دبێژی؟', '${l.say.length} بارودۆخێن راستەقینە ل سەر کاری', colors[0], onTap: () => _quiz(5, '💡 چ دبێژی؟', [...l.say]..shuffle())),
+                _stageCard(6, '🎤', 'هەڤپەیڤینا کاری', 'رێڤەبەر دپرسیت، تو بەرسڤێ ددەی', colors[0],
+                    onTap: () => Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                                builder: (_) => JobTalkScreen(job: job, color: colors[0], onQuiz: (ctx) => _quiz(6, '🎤 هەڤپەیڤینا کاری', l.talkQuiz, ctx))))
+                        .then((_) => _load())),
+              ],
               const SizedBox(height: 6),
               _testCard(n),
               const SizedBox(height: 22),
@@ -405,7 +517,7 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
               Text(
                 badge
                     ? tr(n, 'نیشان وەرگرت ✅ · $testBest%', 'Abzeichen ✅ · $testBest%', 'Badge earned ✅ · $testBest%')
-                    : tr(n, '١٥ پرسیار · ب ٨٠٪ نیشانا 🏅 وەردگری', '15 Fragen · ab 80 % gibt es 🏅', '15 questions · 80% earns 🏅'),
+                    : tr(n, '${job.learn == null ? '١٥' : '٢٠'} پرسیار · ب ٨٠٪ نیشانا 🏅 وەردگری', '15 Fragen · ab 80 % gibt es 🏅', '15 questions · 80% earns 🏅'),
                 style: TextStyle(color: badge ? Colors.black54 : Colors.white70),
               ),
             ]),
@@ -561,6 +673,217 @@ class _JobDialogScreenState extends State<JobDialogScreen> {
       ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// 📖 رۆژەکا کاری: دەق رستە ب رستە (دەنگ + وەرگێڕان) ➔ پرسیار
+class JobReadScreen extends StatefulWidget {
+  final JobInfo job;
+  final Color color;
+  final void Function(BuildContext) onQuiz;
+  const JobReadScreen({super.key, required this.job, required this.color, required this.onQuiz});
+
+  @override
+  State<JobReadScreen> createState() => _JobReadScreenState();
+}
+
+class _JobReadScreenState extends State<JobReadScreen> {
+  int? now;
+  int run = 0;
+  bool showKu = true;
+  List<(String, String)> get text => widget.job.learn!.text;
+
+  Future<void> _play(int k, {bool on = false}) async {
+    final r = ++run;
+    for (var i = k; i < text.length; i++) {
+      setState(() => now = i);
+      await VoiceService.instance.speakText(text[i].$1, AppLanguage.german);
+      if (!mounted || r != run) return;
+      if (!on) break;
+      await Future.delayed(const Duration(milliseconds: 500));
+      if (!mounted || r != run) return;
+    }
+    setState(() => now = null);
+  }
+
+  void _stop() {
+    run++;
+    VoiceService.instance.stopPlayback();
+    setState(() => now = null);
+  }
+
+  @override
+  void dispose() {
+    run++;
+    VoiceService.instance.stopPlayback();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Directionality(
+      textDirection: TextDirection.rtl,
+      child: Scaffold(
+        appBar: AppBar(title: const Text('📖 رۆژەکا کاری'), actions: [
+          IconButton(
+            tooltip: 'وەرگێڕان',
+            icon: Icon(showKu ? Icons.visibility_rounded : Icons.visibility_off_rounded),
+            onPressed: () => setState(() => showKu = !showKu),
+          ),
+        ]),
+        body: Column(children: [
+          Expanded(
+            child: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 16), children: [
+              Center(child: EmojiPic(widget.job.emoji, size: 92)),
+              const SizedBox(height: 12),
+              Center(
+                child: TextButton.icon(
+                  onPressed: () => now == null ? _play(0, on: true) : _stop(),
+                  icon: Icon(now == null ? Icons.play_circle_fill_rounded : Icons.stop_circle_rounded, size: 30),
+                  label: Text(now == null ? 'گوهداریا هەمی دەقی بکە' : 'راوەستە', style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
+                ),
+              ),
+              const SizedBox(height: 8),
+              for (var k = 0; k < text.length; k++)
+                GestureDetector(
+                  onTap: () => _play(k),
+                  child: AnimatedContainer(
+                    duration: const Duration(milliseconds: 200),
+                    margin: const EdgeInsets.only(bottom: 10),
+                    padding: const EdgeInsets.all(14),
+                    decoration: BoxDecoration(
+                      color: now == k ? widget.color.withValues(alpha: .16) : AppColors.card,
+                      borderRadius: BorderRadius.circular(18),
+                      border: Border.all(color: now == k ? widget.color : AppColors.fg12, width: now == k ? 2.4 : 1),
+                    ),
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                      KaraokeText(text[k].$1,
+                          lang: AppLanguage.german, color: widget.color, style: TextStyle(fontSize: 19, fontWeight: FontWeight.bold, color: AppColors.fg, height: 1.45)),
+                      if (showKu) ...[
+                        const SizedBox(height: 6),
+                        Text(text[k].$2, style: TextStyle(color: AppColors.fg70, fontSize: 16, height: 1.6)),
+                      ],
+                    ]),
+                  ),
+                ),
+            ]),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+            child: BigButton(label: 'تێگەهشتم، پرسیاران بکە', onPressed: () => widget.onQuiz(context)),
+          ),
+        ]),
+      ),
+    );
+  }
+}
+
+/// 🎤 هەڤپەیڤینا کاری: رێڤەبەر دپرسیت (دەنگ) ➔ تو ب دەنگێ بلند بەرسڤێ ددەی ➔ رستان رێک بێخە
+class JobTalkScreen extends StatefulWidget {
+  final JobInfo job;
+  final Color color;
+  final void Function(BuildContext) onQuiz;
+  const JobTalkScreen({super.key, required this.job, required this.color, required this.onQuiz});
+
+  @override
+  State<JobTalkScreen> createState() => _JobTalkScreenState();
+}
+
+class _JobTalkScreenState extends State<JobTalkScreen> {
+  int k = 0;
+  bool help = false, asking = false;
+  ({String qDe, String aDe, String qKu, String aKu}) get _t => widget.job.learn!.talk[k];
+
+  @override
+  void initState() {
+    super.initState();
+    Future.delayed(const Duration(milliseconds: 400), _ask);
+  }
+
+  @override
+  void dispose() {
+    VoiceService.instance.stopPlayback();
+    super.dispose();
+  }
+
+  Future<void> _ask() async {
+    if (!mounted) return;
+    setState(() => asking = true);
+    await VoiceService.instance.speakText(_t.qDe, AppLanguage.german);
+    if (mounted) setState(() => asking = false);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final list = widget.job.learn!.talk, t = list[k];
+    return Directionality(
+      textDirection: TextDirection.rtl,
+      child: Scaffold(
+        appBar: AppBar(title: Text('🎤 هەڤپەیڤینا کاری · \u2066${k + 1}/${list.length}\u2069')),
+        body: Column(children: [
+          Expanded(
+            child: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 16), children: [
+              Center(child: MascotAvatar(char: MascotChar.forSpeaker('Chefin'), talking: asking, size: 118, ring: asking ? AppColors.gold : widget.color)),
+              const SizedBox(height: 14),
+              GestureDetector(
+                onTap: _ask,
+                child: Container(
+                  padding: const EdgeInsets.all(16),
+                  decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(20), border: Border.all(color: widget.color, width: 2)),
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                    KaraokeText(t.qDe, lang: AppLanguage.german, color: widget.color, style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900, color: AppColors.fg, height: 1.4)),
+                    const SizedBox(height: 6),
+                    Text(t.qKu, style: TextStyle(color: AppColors.fg70, fontSize: 16, height: 1.6)),
+                  ]),
+                ),
+              ),
+              const SizedBox(height: 18),
+              Text('نۆرا تە: ب ئەلمانی بەرسڤێ بدە', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 18, color: AppColors.goldText)),
+              const SizedBox(height: 4),
+              Text('رامان: ${t.aKu}', textAlign: TextAlign.center, style: TextStyle(fontSize: 16, height: 1.6, color: AppColors.fg70)),
+              const SizedBox(height: 12),
+              if (!help)
+                Center(
+                  child: TextButton.icon(
+                    onPressed: () {
+                      setState(() => help = true);
+                      VoiceService.instance.speakText(t.aDe, AppLanguage.german);
+                    },
+                    icon: const Icon(Icons.lightbulb_rounded),
+                    label: const Text('بەرسڤەکا باش نیشا من بدە', style: TextStyle(fontWeight: FontWeight.w800)),
+                  ),
+                )
+              else
+                GestureDetector(
+                  onTap: () => VoiceService.instance.speakText(t.aDe, AppLanguage.german),
+                  child: Container(
+                    padding: const EdgeInsets.all(14),
+                    margin: const EdgeInsets.only(bottom: 14),
+                    decoration: BoxDecoration(color: AppColors.green.withValues(alpha: .13), borderRadius: BorderRadius.circular(18)),
+                    child: KaraokeText(t.aDe, lang: AppLanguage.german, color: AppColors.green, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: AppColors.fg, height: 1.45)),
+                  ),
+                ),
+              if (help && speechSupported) SpeakCheck(key: ValueKey('t$k'), target: t.aDe, lang: AppLanguage.german),
+            ]),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+            child: BigButton(
+              label: k + 1 < list.length ? 'پرسیارا دی' : 'رستان رێک بێخە',
+              onPressed: () {
+                VoiceService.instance.stopPlayback();
+                if (k + 1 == list.length) return widget.onQuiz(context);
+                setState(() {
+                  k++;
+                  help = false;
+                });
+                _ask();
+              },
+            ),
+          ),
+        ]),
       ),
     );
   }

@@ -123,7 +123,7 @@ def collect():
     goe = ROOT / "assets/goethe.json"
     if goe.exists():  # 🎓 Goethe Modelltest: دەنگێ گوهداریێ (ب ڕەگەزێ ئاخفتنکەری)
         gd = json.loads(goe.read_text(encoding="utf-8"))
-        for part in gd["parts"] + [p for t in gd.get("tests", []) for p in t["parts"]]:
+        for part in gd["parts"] + [p for t in gd.get("tests", []) + gd.get("osd", []) for p in t["parts"]]:
             for sec in part["sections"]:
                 for it in sec["items"]:
                     for ln in it.get("audio") or []:
@@ -132,6 +132,8 @@ def collect():
                     for c in it.get("cards") or []:
                         if isinstance(c, dict) and c.get("ex"):
                             jobs["de"][c["ex"]] = c["ex"]
+                        if isinstance(c, dict) and c.get("q"):  # ÖSD: پرسیارا مامۆستای
+                            jobs["de_f"][c["q"]] = c["q"]
                     if it.get("example"):
                         jobs["de"][it["example"]] = it["example"]
     kom = ROOT / "assets/kommunikation.json"
@@ -193,6 +195,10 @@ def collect():
     jb = ROOT / "assets/jobs.json"
     if jb.exists():
         for job in json.loads(jb.read_text(encoding="utf-8"))["jobs"]:
+            ln = job.get("learn") or {}  # رۆژەکا کاری، چ دبێژی؟، هەڤپەیڤین
+            for t in ([x[0] for x in ln.get("text", [])] + [q["options"][q["answer"]] for k in ("q", "say") for q in ln.get(k, [])]
+                      + [q["q"].replace("___", q["options"][q["answer"]]) for q in ln.get("gap", [])] + [x for r in ln.get("talk", []) for x in r[:2]]):
+                jobs["de"][t] = t
             for it in job["items"]:
                 jobs["de"][it["de"]] = it["de"]
                 if it.get("en"):

@@ -63,7 +63,7 @@ void main() {
         expect('${i['ku']}'.contains('زۆر باش'), isFalse);
       }
     }
-    expect(ids.length, 604);
+    expect(ids.length, 648);
   });
 
   test('🖼️ هەمی ئیمۆجیێن 3D فایل هەنە', () {

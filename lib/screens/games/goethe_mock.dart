@@ -17,8 +17,11 @@ import '../widgets/mascot.dart';
 
 /// 🎓 Goethe-Zertifikat A1 (Start Deutsch 1) — Modelltest
 /// Hören · Lesen · Schreiben · Sprechen، هەر پشکەک ب دەمژمێر، نمرە ژ ٦٠ (دەرچوون: ٣٦ = ٦٠٪).
+/// 🇦🇹 + ÖSD Zertifikat A1: ژ ١٠٠ (نڤیسکی ٣٨/٧٥ و دەڤکی ١٢/٢٥) — یان تنێ راهێنانا ئێک پشکێ.
 class GoetheMockScreen extends StatefulWidget {
-  const GoetheMockScreen({super.key});
+  final int test, pos; // 🧪 بۆ پشکنینێ: ئێکسەر بچە پرسیارەکێ
+  final int? only;
+  const GoetheMockScreen({super.key, this.test = 0, this.only, this.pos = 0});
   @override
   State<GoetheMockScreen> createState() => _GoetheMockScreenState();
 }
@@ -60,7 +63,17 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
   void initState() {
     super.initState();
     rootBundle.loadString('assets/goethe.json').then(CastStore.text).then((s) {
-      if (mounted) setState(() => data = jsonDecode(s) as Map<String, dynamic>);
+      if (!mounted) return;
+      setState(() {
+        data = jsonDecode(s) as Map<String, dynamic>;
+        test = widget.test;
+      });
+      if (widget.only != null) {
+        only = widget.only;
+        _startPart(only!);
+        _beginTimer();
+        setState(() => pos = widget.pos);
+      }
     });
   }
 
@@ -76,8 +89,14 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
   List<Map<String, dynamic>> get tests => [
         {'id': 't1', 'title': 'Modelltest 1', 'parts': data!['parts']},
         for (final t in (data!['tests'] as List? ?? const [])) t as Map<String, dynamic>,
+        for (final t in (data!['osd'] as List? ?? const [])) t as Map<String, dynamic>,
       ];
   String get _examId => test == 0 ? 'goethe' : 'goethe_${tests[test]['id']}';
+  bool get osd => tests[test]['kind'] == 'osd';
+  int get maxPoints => osd ? 100 : 60;
+
+  /// 🏋️ تنێ ئێک پشک (راهێنان، بێ ئەنجاما ئەزموونێ)
+  int? only;
   List get parts => tests[test]['parts'] as List;
   Map<String, dynamic> get cp => parts[part] as Map<String, dynamic>;
 
@@ -112,7 +131,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
   void _endPart() {
     _timer?.cancel();
     voice.stopPlayback();
-    if (part + 1 < parts.length) {
+    if (only == null && part + 1 < parts.length) {
       _startPart(part + 1);
     } else {
       _finish();
@@ -170,7 +189,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
         return a == it['answer'] ? 1 : 0;
       case 'rf':
         return a == it['answer'] ? 1 : 0;
-      case 'ab':
+      case 'ab' || 'pick':
         return a == it['answer'] ? 1 : 0;
       case 'form':
         final m = (a as Map<int, String>?) ?? {};
@@ -180,16 +199,17 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
           final ok = (fields[k]['answer'] as List).any((x) => _norm(x as String) == _norm(m[k] ?? ''));
           if (ok) p++;
         }
-        return p; // ژ ٥
+        return p; // هەر جهەک ١
       case 'write':
         final txt = _norm((a as String?) ?? '');
         final words = txt.isEmpty ? 0 : txt.split(' ').length;
-        var p = 0.0;
-        for (final pt in it['points'] as List) {
-          if ((pt['kw'] as List).any((k) => txt.contains(_norm(k as String)))) p += 2.5;
-        }
-        if (words >= 20) p += 1.5;
-        if (words >= 30) p += 1;
+        final c = writeCheck(it, (a as String?) ?? '');
+        var p = 2.5 * c.points.where((x) => x).length;
+        if (c.hello) p += 0.5;
+        if (c.bye) p += 0.5;
+        if (words >= 20) p += 0.5;
+        if (words >= 28) p += 1;
+        if (words < 12) p = p.clamp(0, 3); // چەند پەیڤەک نابنە نامە
         return p.clamp(0, 10); // ژ ١٠
       default:
         return scores[f] ?? 0; // ئاخفتن
@@ -207,19 +227,47 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
                 orElse: () => _Flat(k, s, it as Map<String, dynamic>),
               ),
       ];
+      if (osd) {
+        // ÖSD: هەر Aufgabe خالێن خۆ هەنە
+        var sum = 0.0;
+        for (var s = 0; s < (parts[k]['sections'] as List).length; s++) {
+          final sec = parts[k]['sections'][s] as Map<String, dynamic>;
+          final fs = all.where((f) => (sec['items'] as List).any((it) => identical(it, f.item)));
+          final got = fs.fold<double>(0, (a, f) => a + _itemScore(f)), top = fs.fold<double>(0, (a, f) => a + _top(f.item));
+          sum += top == 0 ? 0 : (sec['pts'] as num) * got / top;
+        }
+        out[id] = sum;
+        continue;
+      }
       out[id] = all.fold<double>(0, (a, f) => a + _itemScore(f)).clamp(0, (parts[k]['points'] as int).toDouble());
     }
     return out;
   }
 
+  /// بلندترین خالا پرسیارەکێ
+  static double _top(Map<String, dynamic> it) => switch (it['t']) { 'form' => (it['fields'] as List).length.toDouble(), 'write' => 10, 'speak1' => 3, 'speak2' || 'speak3' || 'speak4' => 6, _ => 1 };
+
+  /// ÖSD: نڤیسکی ≥ ٣٨، Lesen ≥ ٦، Hören ≥ ٦، نامە ≥ ٤ · دەڤکی ≥ ١٢ — Goethe: ≥ ٣٦ ژ ٦٠
+  bool _passed(Map<String, double> pp) {
+    double g(String k) => pp[k] ?? 0;
+    if (!osd) return pp.values.fold<double>(0, (a, b) => a + b) >= 36;
+    final w = parts[2]['sections'][1]['items'][0];
+    final letter = answers.keys.where((f) => identical(f.item, w)).fold<double>(0, (a, f) => a + _itemScore(f));
+    return g('lesen') + g('hoeren') + g('schreiben') >= 38 && g('lesen') >= 6 && g('hoeren') >= 6 && letter >= 4 && g('sprechen') >= 12;
+  }
+
   Future<void> _finish() async {
     _timer?.cancel();
     setState(() => part = parts.length);
+    if (only != null) {
+      await ProgressService.instance.earn(5);
+      return;
+    }
     final pts = _partPoints.values.fold<double>(0, (a, b) => a + b);
-    final pct = (pts * 100 / 60).round();
+    final pct = osd && !_passed(_partPoints) ? (pts * 100 / maxPoints).round().clamp(0, 59) : (pts * 100 / maxPoints).round();
     await ProgressService.instance.saveExam(_examId, pct);
-    if (test != 0) await ProgressService.instance.saveExam('goethe', pct); // باشترین ئەنجاما گشتی
-    Backend.instance.examResult(_examId, pts.round(), 60);
+    if (test != 0 && !osd) await ProgressService.instance.saveExam('goethe', pct); // باشترین ئەنجاما گشتی
+    Backend.instance.examResult(_examId, pts.round(), maxPoints);
     await ProgressService.instance.earn((pts / 2).round());
   }
 
@@ -232,7 +280,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
         appBar: AppBar(
           title: Text(part >= 0 && part < (data == null ? 0 : parts.length)
               ? '🎓 ${cp['title']}'
-              : (data == null ? '🎓 Goethe A1' : '🎓 Goethe A1 — ${tests[test]['title']}')),
+              : (data == null ? '🎓 A1' : '🎓 ${osd ? 'ÖSD' : 'Goethe'} A1 — ${tests[test]['title']}')),
           actions: [
             if (part >= 0 && data != null && part < parts.length && !partIntro)
               Padding(
@@ -261,7 +309,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
   }
 
   Widget _intro() => ListView(padding: const EdgeInsets.all(20), children: [
-        MascotSays(mood: MascotMood.ask, height: 120, text: 'ئەڤە ئەزموونەکا وەکی Goethe A1 یا ڕاستییە. بەرهەڤی؟ 💪'),
+        MascotSays(mood: MascotMood.ask, height: 120, text: osd ? 'ئەڤە ئەزموونەکا وەکی ÖSD A1 یا ڕاستییە (ل نەمسا). بەرهەڤی؟ 💪' : 'ئەڤە ئەزموونەکا وەکی Goethe A1 یا ڕاستییە. بەرهەڤی؟ 💪'),
         const SizedBox(height: 14),
         // 📚 کیژ تاقیکرن؟
         Text('تاقیکرنەکێ هەلبژێرە:', style: TextStyle(color: AppColors.fg60, fontWeight: FontWeight.bold)),
@@ -273,7 +321,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
           ]),
         ),
         const SizedBox(height: 14),
-        for (final p in parts)
+        for (final (k, p) in parts.indexed)
           Card(
             color: AppColors.card,
             margin: const EdgeInsets.only(bottom: 10),
@@ -281,10 +329,23 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
             child: ListTile(
               title: Text('${p['ku']} · ${p['title']}', style: const TextStyle(fontWeight: FontWeight.bold)),
               subtitle: Text('${_ku(p['minutes'])} خولەک · ${_ku(p['points'])} خال'),
+              trailing: TextButton.icon(
+                onPressed: () {
+                  answers.clear();
+                  scores.clear();
+                  plays.clear();
+                  only = k;
+                  _startPart(k);
+                },
+                icon: const Icon(Icons.fitness_center_rounded, size: 19),
+                label: const Text('تنێ ئەڤە'),
+              ),
             ),
           ),
         const SizedBox(height: 6),
-        Text('🏁 کۆی گشتی ٦٠ خالە. بۆ دەرچوونێ ٣٦ خال (٦٠٪) پێدڤینە. دەمێ هەر پشکەکێ ب دوماهی بهێت، پشکا دی دەستپێدکەت.',
+        Text(osd
+                ? '🏁 کۆی گشتی ١٠٠ خالە: نڤیسکی ٧٥ و دەڤکی ٢٥. بۆ دەرچوونێ ٣٨ خال ل نڤیسکی و ١٢ خال ل دەڤکی پێدڤینە. د خواندن و گوهداریێ دا ژی کێم نە ژ ٦ خالان، و د نامەیێ دا ٤.'
+                : '🏁 کۆی گشتی ٦٠ خالە. بۆ دەرچوونێ ٣٦ خال (٦٠٪) پێدڤینە. دەمێ هەر پشکەکێ ب دوماهی بهێت، پشکا دی دەستپێدکەت.',
             style: TextStyle(color: AppColors.fg70, height: 1.5)),
         if (ProgressService.instance.examBest(_examId) != null)
           Padding(
@@ -293,7 +354,10 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
                 style: TextStyle(color: AppColors.goldText, fontWeight: FontWeight.bold)),
           ),
         const SizedBox(height: 18),
-        BigButton(label: 'دەستپێکرن', color: AppColors.red, onPressed: () => _startPart(0)),
+        BigButton(label: 'دەستپێکرنا هەمی ئەزموونێ', color: AppColors.red, onPressed: () {
+          only = null;
+          _startPart(0);
+        }),
       ]);
 
   Widget _testChip(int k) {
@@ -315,7 +379,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
         child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
           Text(best == null ? '📝' : (passed ? '🏅' : '🔁'), style: const TextStyle(fontSize: 24)),
           const SizedBox(height: 2),
-          Text('تاقیکرن ${_ku(k + 1)}', style: const TextStyle(fontWeight: FontWeight.bold)),
+          Text(tests[k]['kind'] == 'osd' ? 'ÖSD ${_ku(k + 1 - tests.indexWhere((t) => t['kind'] == 'osd'))}' : 'Goethe ${_ku(k + 1)}', style: const TextStyle(fontWeight: FontWeight.bold)),
           Text(best == null ? 'نوو' : '${_ku(best)}٪',
               style: TextStyle(fontSize: 12, color: passed ? AppColors.green : AppColors.fg54, fontWeight: FontWeight.bold)),
         ]),
@@ -344,7 +408,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
     final it = f.item;
     final sec = cp['sections'][f.section] as Map<String, dynamic>;
     final ready = switch (it['t']) {
-      'mc' || 'rf' || 'ab' => answers[f] != null,
+      'mc' || 'rf' || 'ab' || 'pick' => answers[f] != null,
       _ => true,
     };
     return Column(children: [
@@ -483,9 +547,9 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
         return [
           _q(it['q'] as String, (it['ku'] ?? '') as String),
           Row(textDirection: TextDirection.ltr, children: [
-            Expanded(child: _choice(f, true, '✅ Richtig')),
+            Expanded(child: _choice(f, true, cp['sections'][f.section]['yn'] == true ? '✅ Ja' : '✅ Richtig')),
             const SizedBox(width: 10),
-            Expanded(child: _choice(f, false, '❌ Falsch')),
+            Expanded(child: _choice(f, false, cp['sections'][f.section]['yn'] == true ? '❌ Nein' : '❌ Falsch')),
           ]),
         ];
       case 'ab':
@@ -493,6 +557,23 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
           _q(it['q'] as String, (it['ku'] ?? '') as String),
           _choice(f, 'a', 'a', sub: it['a'] as String),
           _choice(f, 'b', 'b', sub: it['b'] as String),
+        ];
+      case 'pick':
+        final sec = cp['sections'][f.section] as Map<String, dynamic>;
+        final pics = sec['pics'] as List?, ads = sec['ads'] as List?;
+        return [
+          _q(it['q'] as String, answers[f] == null ? '' : (it['ku'] ?? '') as String),
+          if (pics != null)
+            for (var r = 0; r < pics.length; r += 3)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: Row(textDirection: TextDirection.ltr, children: [
+                  for (var k = r; k < r + 3; k++)
+                    Expanded(child: Padding(padding: EdgeInsets.only(left: k == r ? 0 : 5, right: k == r + 2 ? 0 : 5), child: _picChoice(f, k, '${pics[k]}', '${k + 1}', ''))),
+                ]),
+              ),
+          if (ads != null)
+            for (var k = 0; k < ads.length; k++) _choice(f, k, '${'ABCDEF'[k]}  ${'${ads[k]}'.split('\n').first}', sub: '${ads[k]}'.contains('\n') ? '${ads[k]}'.split('\n').skip(1).join('\n') : null),
         ];
       case 'form':
         return [_FormTask(item: it, onChanged: (m) => answers[f] = m, initial: (answers[f] as Map<int, String>?) ?? {})];
@@ -505,17 +586,19 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
 
   Widget _result() {
     final pp = _partPoints;
-    final total = pp.values.fold<double>(0, (a, b) => a + b);
-    final passed = total >= 36;
+    final total = only == null ? pp.values.fold<double>(0, (a, b) => a + b) : (pp[parts[only!]['id']] ?? 0);
+    final top = only == null ? maxPoints : parts[only!]['points'] as int;
+    final passed = only == null ? _passed(pp) : total >= top * .6;
     return ListView(padding: const EdgeInsets.all(20), children: [
       MascotView(char: MascotChar.forUser(), piko: true, mood: passed ? MascotMood.happy : MascotMood.think, height: 170),
       const SizedBox(height: 10),
       Text(passed ? '🎉 تو دەرچووی!' : '💪 هێشتا نە — دیسا راهێنان بکە', textAlign: TextAlign.center,
           style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: passed ? AppColors.green : AppColors.red)),
-      Text('${_ku(total.round())} / ٦٠ خال · ${_ku((total * 100 / 60).round())}٪', textAlign: TextAlign.center,
+      Text('${_ku(total.round())} / ${_ku(top)} خال · ${_ku((total * 100 / top).round())}٪', textAlign: TextAlign.center,
           style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
       const SizedBox(height: 16),
-      for (final p in parts)
+      for (final (k, p) in parts.indexed)
+        if (only == null || only == k)
         Container(
           margin: const EdgeInsets.only(bottom: 10),
           padding: const EdgeInsets.all(14),
@@ -530,12 +613,15 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
       Text('💡 خالێن نڤیسین و ئاخفتنێ ب نێزیکی ب ئەپی دهێنە حسابکرن، ل ئەزموونا ڕاستی مامۆستا نمرێ ددەت.',
           style: TextStyle(color: AppColors.fg60, fontSize: 13)),
       const SizedBox(height: 16),
+      ..._writeFeedback(),
       ExpansionTile(
+        initiallyExpanded: only != null,
         title: const Text('🔍 بەرسڤێن دروست ببینە', style: TextStyle(fontWeight: FontWeight.bold)),
         children: [for (final w in _review()) w],
       ),
       const SizedBox(height: 16),
-      BigButton(label: 'دیسا ئەزموونێ بکە 🔁', color: AppColors.red, onPressed: () {
+      BigButton(label: 'ل سەرەتایێ بزڤڕە', color: AppColors.red, onPressed: () {
+        only = null;
         answers.clear();
         scores.clear();
         plays.clear();
@@ -544,29 +630,102 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
     ]);
   }
 
+  /// ✍️ راپۆرتا نامەیێ: چ هەیە، چ کێمە، و نموونەیەکا باش
+  List<Widget> _writeFeedback() {
+    if (only != null && only != 2) return const [];
+    final secs = [for (final p in parts) if (p['id'] == 'schreiben') ...(p['sections'] as List)];
+    final it = [for (final s in secs) for (final i in s['items'] as List) if (i['t'] == 'write') i as Map<String, dynamic>].firstOrNull;
+    if (it == null) return const [];
+    final raw = answers.keys.where((f) => identical(f.item, it)).map((f) => '${answers[f] ?? ''}').firstOrNull ?? '';
+    final c = writeCheck(it, raw);
+    Widget row(bool ok, String t) => Padding(
+          padding: const EdgeInsets.only(top: 5),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(ok ? '✅ ' : '❌ '), Expanded(child: Text(t, style: const TextStyle(height: 1.5)))]),
+        );
+    return [
+      Container(
+        margin: const EdgeInsets.only(bottom: 12),
+        padding: const EdgeInsets.all(14),
+        decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(16), border: Border.all(color: AppColors.fg12)),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          const Text('✍️ نامەیا تە', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 17)),
+          row(c.hello, 'سلاڤ ل دەستپێکێ (\u2066Liebe … / Sehr geehrte …\u2069)'),
+          for (final (k, p) in (it['points'] as List).indexed) row(c.points[k], '${p['ku']} (\u2066${p['de']}\u2069)'),
+          row(c.bye, 'سلاڤ ل دووماهیێ (\u2066Viele Grüße …\u2069)'),
+          row(c.words >= 28, '${_ku(c.words)} پەیڤ (پێدڤی: نێزیکی ٣٠)'),
+          if (it['model'] != null) ...[
+            const SizedBox(height: 10),
+            Text('نموونەیەکا باش:', style: TextStyle(fontWeight: FontWeight.w800, color: AppColors.goldText)),
+            const SizedBox(height: 4),
+            Text('${it['model']}', textDirection: TextDirection.ltr, style: const TextStyle(height: 1.55, fontSize: 15.5)),
+          ],
+        ]),
+      ),
+    ];
+  }
+
   List<Widget> _review() {
     final out = <Widget>[];
-    for (var k = 0; k < 2; k++) {
+    for (var k = 0; k < 3; k++) {
+      if (only != null && only != k) continue;
       for (var s = 0; s < (parts[k]['sections'] as List).length; s++) {
-        for (final it in parts[k]['sections'][s]['items'] as List) {
+        final sec = parts[k]['sections'][s] as Map<String, dynamic>;
+        for (final it in sec['items'] as List) {
+          if (it['t'] == 'write') continue;
+          if (it['t'] == 'form') {
+            // هەر جهەک: بەرسڤا تە و یا دروست
+            final fa = answers.keys.where((x) => identical(x.item, it)).map((x) => answers[x]).firstOrNull as Map<int, String>? ?? {};
+            for (final (n, fl) in (it['fields'] as List).indexed) {
+              final good = (fl['answer'] as List).any((x) => _norm('$x') == _norm(fa[n] ?? ''));
+              out.add(ListTile(
+                dense: true,
+                leading: Text(good ? '✅' : '❌'),
+                title: Text('${fl['label']}: ${fa[n] ?? '—'}', textDirection: TextDirection.ltr),
+                subtitle: Text('دروست: \u2066${(fl['answer'] as List).first}\u2069', style: const TextStyle(color: AppColors.green)),
+              ));
+            }
+            continue;
+          }
           final f = answers.keys.firstWhere((x) => identical(x.item, it), orElse: () => _Flat(k, s, it as Map<String, dynamic>));
           final ok = _itemScore(f) >= 1;
           final right = switch (it['t']) {
             'mc' => (it['options'] as List)[it['answer'] as int],
-            'rf' => it['answer'] == true ? 'Richtig' : 'Falsch',
+            'rf' => it['answer'] == true ? (sec['yn'] == true ? 'Ja' : 'Richtig') : (sec['yn'] == true ? 'Nein' : 'Falsch'),
+            'pick' => sec['pics'] != null ? '${(it['answer'] as int) + 1} ${(sec['pics'] as List)[it['answer'] as int]}' : '${'ABCDEF'[it['answer'] as int]} · ${'${(sec['ads'] as List)[it['answer'] as int]}'.split('\n').first}',
             _ => it['answer'],
           };
           out.add(ListTile(
             dense: true,
             leading: Text(ok ? '✅' : '❌'),
             title: Text(it['q'] as String, textDirection: TextDirection.ltr),
-            subtitle: Text('دروست: $right', style: const TextStyle(color: AppColors.green)),
+            // 📜 دەقێ گوهداریێ / خواندنێ ژی، دا بزانیت بۆچی
+            subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('دروست: \u2066$right\u2069', style: const TextStyle(color: AppColors.green, fontWeight: FontWeight.w700)),
+              if (!ok && (it['audio'] != null || it['text'] != null))
+                Padding(
+                  padding: const EdgeInsets.only(top: 3),
+                  child: Text(it['audio'] != null ? [for (final a in it['audio'] as List) '– ${a['t']}'].join('\n') : '${it['text']}',
+                      textDirection: TextDirection.ltr, style: TextStyle(fontSize: 13, height: 1.45, color: AppColors.fg60)),
+                ),
+            ]),
           ));
         }
       }
     }
     return out;
   }
+}
+
+/// ✍️ پشکنینا نامەیێ: خال، سلاڤ ل دەستپێکێ و ل دووماهیێ
+typedef WriteCheck = ({List<bool> points, bool hello, bool bye, int words});
+WriteCheck writeCheck(Map<String, dynamic> it, String raw) {
+  final n = _norm(raw);
+  return (
+    points: [for (final p in it['points'] as List) (p['kw'] as List).any((k) => n.contains(_norm('$k')))],
+    hello: RegExp(r'^(liebe|lieber|hallo|hi|sehr geehrte|sehr geehrter|guten tag)\b').hasMatch(n),
+    bye: RegExp(r'(gruesse|gruessen|gruss|bis bald|bis dann|bis morgen|bis (sams|sonn|mon|diens|donners|frei)tag|tschuess|dein|deine|ihr|ihre) ?\S* ?\S*$').hasMatch(n),
+    words: n.isEmpty ? 0 : n.split(' ').length,
+  );
 }
 
 // ───────── ✍️ Teil 1: فۆرم ─────────
@@ -588,13 +747,13 @@ class _FormTaskState extends State<_FormTask> {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Text(widget.item['ku'] as String, style: TextStyle(color: AppColors.fg60)),
       const SizedBox(height: 8),
-      Container(
+      if (widget.item['text'] != null) Container(
         padding: const EdgeInsets.all(14),
         decoration: BoxDecoration(color: AppColors.cardAlt, borderRadius: BorderRadius.circular(14)),
         child: Text(widget.item['text'] as String, textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 16, height: 1.5)),
       ),
       const SizedBox(height: 14),
-      const Text('Anmeldung – Deutschkurs', textDirection: TextDirection.ltr, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
+      Text('${widget.item['head'] ?? 'Anmeldung'}', textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
       const SizedBox(height: 8),
       for (var k = 0; k < fields.length; k++)
         Padding(
@@ -641,6 +800,13 @@ class _WriteTaskState extends State<_WriteTask> {
   Widget build(BuildContext context) {
     final words = ctrl.text.trim().isEmpty ? 0 : ctrl.text.trim().split(RegExp(r'\s+')).length;
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      if (widget.item['mail'] != null)
+        Container(
+          margin: const EdgeInsets.only(bottom: 12),
+          padding: const EdgeInsets.all(14),
+          decoration: BoxDecoration(color: AppColors.cardAlt, borderRadius: BorderRadius.circular(14), border: Border.all(color: AppColors.fg24)),
+          child: Text('${widget.item['mail']}', textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 16, height: 1.5)),
+        ),
       Text(widget.item['task'] as String, textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold, height: 1.4)),
       const SizedBox(height: 4),
       Text(widget.item['ku'] as String, style: TextStyle(color: AppColors.fg60)),
@@ -654,7 +820,7 @@ class _WriteTaskState extends State<_WriteTask> {
         textDirection: TextDirection.ltr,
         style: const TextStyle(fontSize: 17),
         decoration: InputDecoration(
-          hintText: 'Lieber Tim, …',
+          hintText: 'Liebe … / Lieber … / Sehr geehrte …',
           hintTextDirection: TextDirection.ltr,
           border: const OutlineInputBorder(),
           filled: true,
@@ -709,6 +875,7 @@ class _SpeakTaskState extends State<_SpeakTask> {
       return n.contains(w) && n.split(' ').length >= 3;
     }
     final kws = (cards[k]['kw'] as List).map((e) => _norm(e as String));
+    if (t == 'speak4') return n.split(' ').length >= 2 && kws.any(n.contains); // شرۆڤەکرنا وێنەی / رۆل
     final polite = ['bitte', 'koennen', 'koennten', 'kannst', 'haben sie', 'hast du', 'gib', 'geben sie'].any(n.contains);
     return kws.any(n.contains) && polite;
   }
@@ -718,7 +885,8 @@ class _SpeakTaskState extends State<_SpeakTask> {
     if (t == 'speak1') {
       final all = _norm(heard.values.join(' '));
       final groups = (it['kw'] as List).where((g) => (g as List).any((w) => all.contains(_norm(w as String)))).length;
-      s = 3 * groups / (it['kw'] as List).length;
+      final need = (it['need'] as int?) ?? (it['kw'] as List).length; // ÖSD: ٤ ژ ٦ بابەتان
+      s = 3 * (groups / need).clamp(0, 1).toDouble();
     } else {
       s = 6 * ok.values.where((v) => v).length / cards.length;
     }
@@ -758,6 +926,14 @@ class _SpeakTaskState extends State<_SpeakTask> {
         if ((heard[0] ?? '').isNotEmpty) _heard(heard[0]!, null),
         _example(it['example'] as String),
       ] else ...[
+        if (it['scene'] != null)
+          Container(
+            width: double.infinity,
+            margin: const EdgeInsets.only(bottom: 10),
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(color: AppColors.cardAlt, borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.fg24)),
+            child: Wrap(alignment: WrapAlignment.center, spacing: 12, runSpacing: 8, children: [for (final e in '${it['scene']}'.characters) EmojiPic(e, size: 72)]),
+          ),
         if (t == 'speak2') Text('Thema: ${it['theme']}', textDirection: TextDirection.ltr, style: TextStyle(color: AppColors.goldText, fontWeight: FontWeight.bold)),
         const SizedBox(height: 8),
         for (var k = 0; k < cards.length; k++)
@@ -771,9 +947,15 @@ class _SpeakTaskState extends State<_SpeakTask> {
             ),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               Row(children: [
-                Text(t == 'speak2' ? '🃏 ${cards[k]['w']}' : '${cards[k]['pic']}',
-                    textDirection: TextDirection.ltr, style: TextStyle(fontSize: t == 'speak2' ? 20 : 40, fontWeight: FontWeight.bold)),
-                const Spacer(),
+                if (t == 'speak4') ...[
+                  // 🔊 مامۆستا دپرسیت
+                  IconButton(icon: Icon(Icons.volume_up_rounded, color: AppColors.accent), onPressed: () => VoiceService.instance.speakText('${cards[k]['q']}', AppLanguage.german, gender: 'f')),
+                  Expanded(child: Text('${cards[k]['q']}', textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold, height: 1.35))),
+                ] else ...[
+                  Text(t == 'speak2' ? '🃏 ${cards[k]['w']}' : '${cards[k]['pic']}',
+                      textDirection: TextDirection.ltr, style: TextStyle(fontSize: t == 'speak2' ? 20 : 40, fontWeight: FontWeight.bold)),
+                  const Spacer(),
+                ],
                 if (supported) _mic(k, small: true),
               ]),
               if ((heard[k] ?? '').isNotEmpty) _heard(heard[k]!, ok[k]),
