@@ -14,6 +14,18 @@ if boot.exists():
     boot.write_text(s, encoding="utf-8")
     print("bootstrap mainJsPath patched:", n)
 
+# 🛑 Flutter ژی «flutter_service_worker.js» ل هەمان جهی (/) تۆمار دکەت؛ ئەو خۆ ژێدبەت و پەڕی دووبارە بار دکەت
+# (شاشا دەستپێکێ دووبارە دبوو، ئەپ درەنگ ڤەدبوو و کاشێ asp-sw نەدما). تنێ asp-sw.js دمینیت.
+if boot.exists():
+    s = boot.read_text(encoding="utf-8")
+    s, k = re.subn(r"serviceWorkerSettings\s*:\s*\{[^{}]*\}\s*,?", "", s)
+    boot.write_text(s, encoding="utf-8")
+    print("flutter service worker disabled:", k)
+fsw = web / "flutter_service_worker.js"
+if fsw.exists():
+    print("---- original flutter_service_worker.js ----\n" + fsw.read_text(encoding="utf-8")[:1500])
+fsw.write_text("importScripts('/asp-sw.js');\n", encoding="utf-8")  # تۆمارکرنێن کەڤن ژی دبنە asp-sw
+
 idx = web / "index.html"
 s = idx.read_text(encoding="utf-8")
 s = re.sub(r'src="flutter_bootstrap\.js(\?v=[^"]*)?"', f'src="flutter_bootstrap.js?v={bid}"', s)

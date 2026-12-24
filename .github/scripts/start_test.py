@@ -12,7 +12,8 @@ new MutationObserver(function(){var e=document.getElementById('asp-splash');
  if(!e&&window.__s&&!window.__g){window.__g=1;__ev.push('gone='+T())}}).observe(document,{childList:true,subtree:true});"""
 log = []
 def run(cx, tag, url=U, shots=False, offline=False):
-    pg = cx.new_page(); errs = []
+    pg = cx.new_page(); errs = []; nav = []
+    pg.on("framenavigated", lambda f: nav.append(round(time.time() - t0[0], 2))); t0 = [time.time()]
     pg.on("pageerror", lambda e: errs.append(str(e)[:160])); pg.add_init_script(INIT)
     if offline: cx.set_offline(True)
     t = time.time()
@@ -20,12 +21,18 @@ def run(cx, tag, url=U, shots=False, offline=False):
         pg.goto(url, wait_until="commit", timeout=60000)
         if shots:
             for i in range(6):
-                pg.screenshot(path=f"{out}/start_{tag}_{i}.png"); time.sleep(.12)
+                try: pg.screenshot(path=f"{out}/start_{tag}_{i}.png", timeout=4000)
+                except Exception: pass
+                time.sleep(.12)
         for _ in range(300):
-            if pg.evaluate("!!window.__g"): break
+            try:
+                if pg.evaluate("!!window.__g"): break
+            except Exception: pass
             time.sleep(.1)
-        ev = pg.evaluate("window.__ev.join(' ')"); time.sleep(3)
-        pg.screenshot(path=f"{out}/start_{tag}_end.png")
+        time.sleep(3); ev = pg.evaluate("window.__ev.join(' ')")
+        try: pg.screenshot(path=f"{out}/start_{tag}_end.png", timeout=8000)
+        except Exception: pass
+        ev += " loads=" + str(nav) + " cached=" + str(pg.evaluate("caches.open('asp-shell-v2').then(c=>c.keys()).then(k=>k.length)"))
         log.append(f"{tag:22} {ev} sw={pg.evaluate('!!(navigator.serviceWorker&&navigator.serviceWorker.controller)')} url={pg.url[-40:]} err={errs[:3]}")
     except Exception as e: log.append(f"{tag:22} FAIL {str(e)[:200]} err={errs[:3]}")
     if offline: cx.set_offline(False)
