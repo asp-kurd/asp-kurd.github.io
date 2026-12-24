@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 
+import 'config.dart';
 import 'data/book.dart';
 import 'data/cloze_bank.dart';
 import 'data/curriculum.dart';
@@ -149,6 +150,14 @@ Future<void> main() async {
   // 🔔 نامەکا نوو ➔ ئاوازا ASP
   Backend.onIncoming = Sfx.notify;
   listenPush(() => Backend.instance.loadMessages());
+  // 🔄 پشتی ڤەکرنێ ب ٨ چرکان: ناڤونیشانێ ئاگەهداریێ نوو بکە دا هەردەم بگەهیت
+  if (Uri.base.queryParameters['demo'] == null && !adminMode) {
+    Timer(const Duration(seconds: 8), () async {
+      if (!Backend.instance.registered) return;
+      final sub = await refreshPush(AppConfig.vapidPublicKey);
+      if (sub != null) await Backend.instance.savePushSubscription(sub).catchError((_) {});
+    });
+  }
   onBackOnline(ProgressService.instance.flushNow); // 📶 پێشکەفتنا نەهاتییە ناردن
   // Safari ل iPhone: لینکێ ئامادە بکە دا «Add to Home Screen» هەژمارێ دگەل خۆ ببەت
   if (!adminMode && platformKind == 'ios' && !isStandalone && Backend.instance.registered && !Backend.instance.isAdmin) {
@@ -321,7 +330,6 @@ class ZimanProApp extends StatelessWidget {
       'settings' => const SettingsScreen(),
       'chat' => ChatScreen(demo: Uri.base.queryParameters['e'] == '1' ? const [] : const [('سلاڤ! ئەز چاوا دەنگی هێدی دکەم؟', true), ('سلاڤ! ل 🐢 بدە، دێ پەیڤ ب پەیڤ خوینیت 😊', false), ('گەلەک سوپاس!', true), ('ب خێر بێی، هەر پرسیارەک هەبیت بنڤیسە.', false)]),
       'piko' => const _PikoDemo(),
-      'pikovid' => const _PikoVideoDemo(),
       'bookpractice' => QuizScreen(examId: 'demo', title: '🏋️ demo', questions: bookPractice(bookChapters[int.tryParse(Uri.base.queryParameters['ch'] ?? '') ?? 5], seed: 3)),
       'renametest' => Scaffold(
           body: SafeArea(
@@ -506,7 +514,7 @@ class _GlossDemoState extends State<_GlossDemo> {
 }
 
 
-/// 🧪 ?demo=piko&mood=happy&talk=1 — پیکۆ ب هەمی حالەتان
+/// 🧪 ?demo=piko&clip=jump — هەر ١٤ لڤینێن پیکۆی
 class _PikoDemo extends StatefulWidget {
   const _PikoDemo();
   @override
@@ -514,54 +522,24 @@ class _PikoDemo extends StatefulWidget {
 }
 
 class _PikoDemoState extends State<_PikoDemo> {
-  late PikoMood mood = PikoMood.values.firstWhere((m) => m.name == Uri.base.queryParameters['mood'], orElse: () => PikoMood.idle);
-  late bool talk = Uri.base.queryParameters['talk'] == '1';
+  late PikoClip clip = PikoClip.values.firstWhere((m) => m.name == Uri.base.queryParameters['clip'], orElse: () => PikoClip.wave);
+  int seq = 0;
 
   @override
   Widget build(BuildContext context) => Scaffold(
         body: SafeArea(
           child: Column(children: [
             const SizedBox(height: 20),
-            Expanded(child: Center(child: Piko(size: 380, mood: mood, talking: talk))),
-            Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
-              for (final m in PikoMood.values)
-                ChoiceChip(label: Text(m.name), selected: mood == m, onSelected: (_) => setState(() => mood = m)),
-              FilterChip(label: const Text('💬 talk'), selected: talk, onSelected: (v) => setState(() => talk = v)),
-            ]),
-            const SizedBox(height: 24),
-          ]),
-        ),
-      );
-}
-
-
-/// 🧪 ?demo=pikovid — پیکۆ ژ ڤیدیۆیا AI (پشتا سەوز لاچوویی) ل سەر رەنگێن ئەپێ
-class _PikoVideoDemo extends StatefulWidget {
-  const _PikoVideoDemo();
-  @override
-  State<_PikoVideoDemo> createState() => _PikoVideoDemoState();
-}
-
-class _PikoVideoDemoState extends State<_PikoVideoDemo> {
-  int bg = 0;
-  static const _bgs = [Color(0xFF040C20), Color(0xFFF4F7F8), Color(0xFF1C080C), Color(0xFFFFF6F9)];
-  static const _names = ['🌙 تاری', '☀️ رۆهن', '🌹 سۆر', '🌸 پەمبەیی'];
-
-  @override
-  Widget build(BuildContext context) => Scaffold(
-        backgroundColor: _bgs[bg],
-        body: SafeArea(
-          child: Column(children: [
-            const SizedBox(height: 16),
-            Text('🦜 پیکۆ', style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: bg.isOdd ? Colors.black87 : Colors.white)),
-            Expanded(
-              child: Center(
-                child: Image.asset('assets/piko/anim/wave.webp', height: 440, filterQuality: FilterQuality.medium, gaplessPlayback: true),
-              ),
-            ),
-            Wrap(spacing: 8, children: [
-              for (var i = 0; i < _bgs.length; i++)
-                ChoiceChip(label: Text(_names[i]), selected: bg == i, onSelected: (_) => setState(() => bg = i)),
+            Expanded(child: Center(child: Piko(size: 230, clip: clip, then: clip, seq: seq))),
+            Wrap(spacing: 8, runSpacing: 4, alignment: WrapAlignment.center, children: [
+              for (final m in PikoClip.values)
+                ChoiceChip(
+                    label: Text(m.name),
+                    selected: clip == m,
+                    onSelected: (_) => setState(() {
+                          clip = m;
+                          seq++;
+                        })),
             ]),
             const SizedBox(height: 24),
           ]),

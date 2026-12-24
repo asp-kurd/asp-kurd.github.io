@@ -17,6 +17,7 @@ import 'widgets/confetti.dart';
 import 'widgets/example_card.dart';
 import 'widgets/feedback_sheet.dart';
 import 'widgets/mascot.dart';
+import 'widgets/piko.dart';
 import 'widgets/reorder_wrap.dart';
 import 'widgets/spell_diff.dart';
 
@@ -638,7 +639,13 @@ class QuizResultScreen extends StatelessWidget {
               const Spacer(),
               Appear(
                 child: Row(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
-                  Image(image: MascotChar.forUser().img(pass ? 'happy_full' : 'full'), height: 190),
+                  if (pikoOn)
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(24, 20, 24, 0),
+                      child: Piko(clip: pass ? PikoClip.happy : PikoClip.coach, then: pass ? PikoClip.jump : PikoClip.idle, size: 170),
+                    )
+                  else
+                    Image(image: MascotChar.forUser().img(pass ? 'happy_full' : 'full'), height: 190),
                   EmojiPic(pct >= 90 ? '🏆' : (pass ? '🎉' : '💪'), size: 84),
                 ]),
               ),

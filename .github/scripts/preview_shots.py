@@ -7,7 +7,9 @@ out = "/tmp/shots"
 os.makedirs(out, exist_ok=True)
 pages = json.load(open(".github/preview.json", encoding="utf-8"))
 with sync_playwright() as p:
-    b = p.chromium.launch(args=["--use-gl=swiftshader", "--enable-unsafe-swiftshader"])
+    A = ["--use-gl=swiftshader", "--enable-unsafe-swiftshader"]
+    try: b = p.chromium.launch(channel="chrome", args=A)  # Chrome ـا ڕاستی: H.264 (پیکۆ)
+    except Exception as e: print("no chrome", e); b = p.chromium.launch(args=A)
     for name, q, steps in pages:
         pg = b.new_page(viewport={"width": 402, "height": 874}, device_scale_factor=1080 / 402 if name.startswith("hd_") else 1.5)
         logs = []

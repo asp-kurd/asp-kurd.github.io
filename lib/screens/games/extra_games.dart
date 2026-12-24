@@ -29,7 +29,7 @@ class _GameDone extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.all(24),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
-          MascotView(char: MascotChar.forUser(), mood: good ? MascotMood.happy : MascotMood.think, height: 170),
+          MascotView(char: MascotChar.forUser(), piko: true, mood: good ? MascotMood.happy : MascotMood.think, height: 170),
           const SizedBox(height: 14),
           Text('${_ku(correct)} ژ ${_ku(total)} دروست', style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
           if (xp > 0) Text('+$xp XP', style: TextStyle(fontSize: 20, color: AppColors.goldText, fontWeight: FontWeight.bold)),

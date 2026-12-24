@@ -508,7 +508,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
     final total = pp.values.fold<double>(0, (a, b) => a + b);
     final passed = total >= 36;
     return ListView(padding: const EdgeInsets.all(20), children: [
-      MascotView(char: MascotChar.forUser(), mood: passed ? MascotMood.happy : MascotMood.think, height: 170),
+      MascotView(char: MascotChar.forUser(), piko: true, mood: passed ? MascotMood.happy : MascotMood.think, height: 170),
       const SizedBox(height: 10),
       Text(passed ? '🎉 تو دەرچووی!' : '💪 هێشتا نە — دیسا راهێنان بکە', textAlign: TextAlign.center,
           style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: passed ? AppColors.green : AppColors.red)),

@@ -464,13 +464,16 @@ class VoiceService {
   }
 
   // ───────── 🎵 دەنگێن یاریێ ─────────
-  /// [name]: v2_correct, v2_wrong, v2_done, v2_tap, funny, notify …
+  static const _mp3 = {'v3_done', 'v3_perfect', 'v3_star', 'v3_streak', 'v3_gift', 'v3_whoosh'}; // درێژ ➔ سڤک
+  static String _fxFile(String n) => 'assets/sfx/$n.${_mp3.contains(n) ? 'mp3' : 'wav'}';
+
+  /// [name]: v3_correct, v3_wrong, v3_done, v3_tap, v3_funny, v3_notify …
   Future<void> playFx(String name, {double rate = 1}) async {
     try {
       await init();
       var b = _fxCache[name];
       if (b == null) {
-        final data = await rootBundle.load('assets/sfx/$name.wav');
+        final data = await rootBundle.load(_fxFile(name));
         b = data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
         _fxCache[name] = b;
       }
@@ -501,9 +504,9 @@ class VoiceService {
 
   /// دەنگێن یاریێ ل پشتێ بار بکە دا جارا ئێکێ ژی بێ راوەستیان بن
   Future<void> warmFx() async {
-    for (final n in const ['v2_tap', 'v2_pick', 'v2_correct', 'v2_wrong', 'v2_pair', 'v2_done']) {
+    for (final n in const ['v3_tap', 'v3_pick', 'v3_correct', 'v3_wrong', 'v3_pair', 'v3_done', 'v3_whoosh', 'v3_star', 'v3_coin']) {
       try {
-        final d = await rootBundle.load('assets/sfx/$n.wav');
+        final d = await rootBundle.load(_fxFile(n));
         _fxCache[n] ??= d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes);
       } catch (_) {}
     }

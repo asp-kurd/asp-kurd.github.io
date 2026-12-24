@@ -2,6 +2,7 @@
 bool get pushSupported => false;
 String get pushPermission => 'unsupported';
 Future<Map<String, dynamic>?> subscribePush(String vapidPublicKey) async => null;
+Future<Map<String, dynamic>?> refreshPush(String vapidPublicKey) async => null;
 void listenPush(void Function() onPush) {}
 String get platformKind => 'other';
 bool get isStandalone => true;

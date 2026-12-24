@@ -23,6 +23,7 @@ import '../data/path.dart';
 import 'profile_screen.dart';
 import 'shop_screen.dart';
 import 'teacher_tasks.dart';
+import 'widgets/mascot.dart';
 import 'widgets/reward_fx.dart';
 import 'voice_studio_screen.dart';
 
@@ -263,7 +264,16 @@ class _LearnPathState extends State<_LearnPath> {
       children: [
         const AspHero(),
         const SizedBox(height: 6),
-        if (Backend.instance.registered)
+        if (pikoOn)
+          PikoGreeting(
+            worried: p.streakAtRisk,
+            text: p.streakAtRisk
+                ? tr(n, 'ئاگرێ تە دێ ڤەمریت! 🔥 ئێک وانە بەسە.', 'Dein Feuer geht aus! 🔥 Eine Lektion genügt.', 'Your fire is going out! 🔥 One lesson is enough.')
+                : p.todayXp > 0
+                    ? tr(n, 'دەستخۆش! ئەڤرۆ تە خواند 🎉 وانەیەکا دی؟', 'Super! Heute schon gelernt 🎉 Noch eine?', 'Well done today! 🎉 One more?')
+                    : '${tr(n, 'سلاڤ', 'Hallo', 'Hi')}${Backend.instance.registered ? ' ${aspHandle(Backend.instance.name)}' : ''}! 👋\n${tr(n, 'ئەڤرۆ دێ چ فێر بین؟', 'Was lernen wir heute?', 'What shall we learn today?')}',
+          )
+        else if (Backend.instance.registered)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: Text('${tr(n, 'سلاڤ', 'Hallo', 'Hi')} ${aspHandle(Backend.instance.name)} 👋',

@@ -33,7 +33,7 @@ function kind(url) {
   if (p.startsWith('/asp-sw.js') || p.startsWith('/push-sw.js') || p.includes('/push/')) return null;
   // فۆنتا ئایکۆنان و CanvasKit ـا ناڤخۆیی دگەل هەر وەشانەکێ دگوهۆڕن (هەمان ناڤ) ➔ هەردەم یا نوو
   if (p.includes('MaterialIcons') || p.includes('/canvaskit/')) return 'shell';
-  if (p.includes('/assets/assets/tts/') || p.includes('/assets/assets/sfx/') ||
+  if (p.includes('/assets/assets/tts/') || p.includes('/assets/assets/sfx/') || p.includes('/assets/assets/piko/') ||
       p.includes('/assets/fonts/') || p.includes('/assets/assets/fonts/') || p.includes('/assets/packages/')) return 'media';
   if (p.includes('/assets/assets/') && /\.(webp|png|jpg|jpeg|gif|svg)$/i.test(p)) return 'pics';
   return 'shell';

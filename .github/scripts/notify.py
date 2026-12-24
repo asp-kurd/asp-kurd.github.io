@@ -48,6 +48,15 @@ def post(path, body):
 
 kind = "secret" if KEY.startswith("sb_secret_") else "publishable(WRONG)" if KEY.startswith("sb_publishable_") else "legacy-jwt" if KEY.startswith("eyJ") else f"unknown(len={len(KEY)}, starts={KEY[:3]!r})"
 print(f"::notice title=notify::key_type={kind}")
+
+# 💓 ئەگەر سێرڤەرێ زوو (Supabase: backend/functions/notify) کار بکەت، ئەڤە تنێ یێ پاراستنێ یە ➔ دو جاران ناهنێریت
+try:
+    beat = get("app_secrets?key=eq.notify_beat&select=value")
+    if beat and datetime.now(timezone.utc) - datetime.fromisoformat(beat[0]["value"].replace("Z", "+00:00")) < timedelta(minutes=25):
+        print("::notice title=notify::fast server is alive, nothing to do")
+        sys.exit(0)
+except (KeyError, ValueError, requests.RequestException) as e:
+    print("beat check failed", e)
 secret = get("app_secrets?key=eq.vapid_private&select=value")
 VAPID = secret[0]["value"] if secret else None
 learners = {l["id"]: l for l in get("learners?select=id,name,push_sub,streak,last_study_date,streak_reminded_on")}
@@ -61,7 +70,7 @@ def push(learner, title, body):
         return False
     try:
         webpush(subscription_info=sub, data=json.dumps({"title": title, "body": body}),
-                vapid_private_key=VAPID, vapid_claims={"sub": "mailto:groupkurdish@gmail.com"}, ttl=86400)
+                vapid_private_key=VAPID, vapid_claims={"sub": "https://asp-poya.com"}, ttl=86400, headers={"Urgency": "high"})
         return True
     except WebPushException as e:
         code = getattr(e.response, "status_code", None)
@@ -114,7 +123,15 @@ if due_slots:
                 freezes[r["user_id"]] = int(r.get("fz") or 0)
         except Exception as e:
             print("freezes lookup failed", e)
-    for l in risk:
+    # 🔥 تنێ یێن ئاگرێ وان هێشتا زیندی: دوهی خواندییە، یان قەشا وان ڕۆژێن نەهاتنێ دگریت.
+    # (بەری نوکە کەسێن ٥٠ ڕۆژان نەهاتین ژی هەر ئێڤار دهاتنە ئاگەهدارکرن)
+    def alive(l):
+        try:
+            gap = (now.date() - datetime.fromisoformat(l["last_study_date"]).date()).days
+        except (TypeError, ValueError):
+            return False
+        return gap - 1 <= freezes.get(l["id"], 0)
+    for l in filter(alive, risk):
         k = sent_today.get(l["id"], 0)  # ئەڤە جارا چەندێ یە (0..3)
         name = l.get("name") or ""
         st = l["streak"]

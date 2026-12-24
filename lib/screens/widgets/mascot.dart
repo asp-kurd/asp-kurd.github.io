@@ -8,6 +8,7 @@ import '../../services/progress_service.dart';
 import '../../services/voice_service.dart';
 import '../../data/cast.dart';
 import '../../ui.dart';
+import 'piko.dart';
 
 /// 🧑‍🏫 کاریکاتێرێن ASP — وەکی Duolingo: چاڤان دقوچینن، دەڤێ خۆ دلڤینن دەمێ دئاخڤن،
 /// و ب بازدان / هەژاندنێ بەرسڤێ ددەن.
@@ -123,6 +124,80 @@ String randomPraise() => _praise[Random().nextInt(_praise.length)];
 String randomComfort() => _comfort[Random().nextInt(_comfort.length)];
 
 /// 🎭 کاریکاتێرێ زیندی (تنێ وێنە، بێ بالۆن)
+/// 🦜 پیکۆ د جهێ کاراکتەری دا (وانە، ئەنجام، ئاگر …). ل ڕێکخستنێ دهێتە گرتن/ڤەکرن.
+bool get pikoOn => ProgressService.instance.piko;
+
+/// پیکۆ ل دویف حالەتێ وانێ: پرسیار ➔ هیڤی (٥چ ➔ هزردکەت، ٣٥چ ➔ دنڤیت)، دروست ➔ بازدان، خەلەت ➔ خەمگین (٣ ل دویڤ ئێک ➔ گێژ)
+class PikoMascot extends StatefulWidget {
+  final MascotMood mood;
+  final double height;
+  const PikoMascot({super.key, required this.mood, required this.height});
+  @override
+  State<PikoMascot> createState() => _PikoMascotState();
+}
+
+class _PikoMascotState extends State<PikoMascot> {
+  static int _wrongRun = 0, _n = 0;
+  PikoClip clip = PikoClip.idle, then = PikoClip.idle;
+  int seq = 0;
+  Timer? _think, _sleep;
+
+  @override
+  void initState() {
+    super.initState();
+    _set(first: true);
+    Piko.warm(const [PikoClip.idle, PikoClip.jump, PikoClip.sad, PikoClip.happy, PikoClip.think]);
+  }
+
+  @override
+  void didUpdateWidget(PikoMascot old) {
+    super.didUpdateWidget(old);
+    if (old.mood != widget.mood) _set();
+  }
+
+  void _set({bool first = false}) {
+    _think?.cancel();
+    _sleep?.cancel();
+    seq++;
+    then = PikoClip.idle;
+    switch (widget.mood) {
+      case MascotMood.happy:
+        _wrongRun = 0;
+        final c = ProgressService.instance.combo;
+        clip = c > 0 && c % 10 == 0 ? PikoClip.fire : (_n++ % 3 == 2 ? PikoClip.happy : PikoClip.jump);
+      case MascotMood.sad:
+        clip = ++_wrongRun % 3 == 0 ? PikoClip.dizzy : PikoClip.sad;
+      case MascotMood.think:
+        clip = PikoClip.think;
+      case MascotMood.speak:
+        clip = PikoClip.talk;
+      default:
+        clip = PikoClip.idle;
+        _think = Timer(const Duration(seconds: 6), () => _go(PikoClip.think));
+        _sleep = Timer(const Duration(seconds: 40), () => _go(PikoClip.sleep, PikoClip.sleep));
+    }
+  }
+
+  void _go(PikoClip c, [PikoClip next = PikoClip.idle]) {
+    if (!mounted) return;
+    setState(() {
+      clip = c;
+      then = next;
+      seq++;
+    });
+  }
+
+  @override
+  void dispose() {
+    _think?.cancel();
+    _sleep?.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Piko(clip: clip, then: then, seq: seq, size: widget.height * .94);
+}
+
 class MascotView extends StatefulWidget {
   final MascotChar char;
   final MascotMood mood;
@@ -130,7 +205,10 @@ class MascotView extends StatefulWidget {
 
   /// ئەگەر true بیت، دەمێ دەنگ دهێتە لێدان دەڤێ خۆ دلڤینیت
   final bool lipSync;
-  const MascotView({super.key, required this.char, this.mood = MascotMood.ask, this.height = 150, this.lipSync = true});
+
+  /// 🦜 ئەگەر پیکۆ ڤەکری بیت، ئەو ل جهێ کاراکتەری دهێت
+  final bool piko;
+  const MascotView({super.key, required this.char, this.mood = MascotMood.ask, this.height = 150, this.lipSync = true, this.piko = false});
 
   @override
   State<MascotView> createState() => _MascotViewState();
@@ -277,6 +355,7 @@ class _MascotViewState extends State<MascotView> with TickerProviderStateMixin {
   Widget build(BuildContext context) => _hide ? Opacity(opacity: 0, child: _body(context)) : _body(context);
 
   Widget _body(BuildContext context) {
+    if (widget.piko && pikoOn) return PikoMascot(mood: widget.mood, height: widget.height);
     final h = widget.height;
     final happy = widget.mood == MascotMood.happy;
     final sad = widget.mood == MascotMood.sad;
@@ -393,6 +472,10 @@ class MascotSays extends StatelessWidget {
   final double height;
   final MascotChar char;
   final TextDirection textDirection;
+  final bool _piko;
+
+  /// دا پیکۆ د ناڤبەرا پرسیاران دا نەهێتە بڕین
+  final Key? viewKey;
   MascotSays({
     super.key,
     required this.mood,
@@ -400,7 +483,9 @@ class MascotSays extends StatelessWidget {
     this.height = 150,
     MascotChar? char,
     this.textDirection = TextDirection.rtl,
-  }) : char = char ?? MascotChar.forUser();
+    this.viewKey,
+  })  : _piko = char == null,
+        char = char ?? MascotChar.forUser();
 
   Color get _bubble => switch (mood) {
         MascotMood.happy => AppColors.dark ? const Color(0xFF1F4D1A) : const Color(0xFFE5F7D6),
@@ -418,7 +503,7 @@ class MascotSays extends StatelessWidget {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.end,
       children: [
-        MascotView(char: char, mood: mood, height: height),
+        MascotView(key: viewKey, char: char, mood: mood, height: height, piko: _piko),
         Expanded(
           child: Padding(
             padding: EdgeInsets.only(bottom: height * 0.42),

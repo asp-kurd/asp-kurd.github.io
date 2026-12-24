@@ -2,6 +2,7 @@ import 'package:flutter/cupertino.dart' show CupertinoPageTransitionsBuilder;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import 'screens/widgets/piko.dart';
 import 'services/sfx.dart';
 import 'ui.dart';
 
@@ -394,24 +395,119 @@ class RowCard extends StatelessWidget {
       );
 }
 
-/// 👤 وێنەیێ ئەدمینی (Poya) د بازنەکێ زێڕی دا، لۆگۆیا ASP ل پشت
+/// 🦜 ئەدمینێ ASP = پیکۆ: بازنەکێ زێڕی، لۆگۆ ل پشتێ. یێ مەزن: پیکۆ ژ بازنەی دەردکەڤیت و سلاڤێ دکەت.
 class AdminAvatar extends StatelessWidget {
   final double size;
   const AdminAvatar({super.key, this.size = 56});
   @override
-  Widget build(BuildContext context) => Semantics(
-        label: 'ئەدمینێ ASP',
-        image: true,
-        child: Container(
-          width: size,
-          height: size,
-          padding: EdgeInsets.all((size * .035).clamp(1.6, 4)),
-          decoration: BoxDecoration(
-            shape: BoxShape.circle,
-            gradient: goldGrad,
-            boxShadow: [BoxShadow(color: goldDeep.withValues(alpha: .5), blurRadius: size * .2, spreadRadius: -size * .03)],
+  Widget build(BuildContext context) {
+    final big = size >= 120, edge = (size * .04).clamp(1.8, 5.0);
+    final inside = DecoratedBox(
+      decoration: const BoxDecoration(gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF2B63C9), Color(0xFF0A1E4A)])),
+      child: Stack(clipBehavior: Clip.none, children: [
+        if (size >= 60)
+          Positioned(top: size * .07, left: size * .08, right: size * .08, child: Image.asset('assets/img/ui/hero.webp', filterQuality: FilterQuality.medium)),
+        if (!big)
+          // سەر و سینگێ پیکۆی، نێزیک
+          Positioned(
+            left: (size - edge * 2) / 2 - size * 1.25 * .37,
+            top: size >= 60 ? size * .22 : size * .06,
+            child: SizedBox(width: size * 1.25 * .74, height: size * 1.25, child: _PikoStill(size: size * 1.25)),
           ),
-          child: ClipOval(child: Image.asset('assets/img/ui/admin.webp', fit: BoxFit.cover, filterQuality: FilterQuality.medium)),
-        ),
+      ]),
+    );
+    final ring = Container(
+      width: size,
+      height: size,
+      padding: EdgeInsets.all(edge),
+      decoration: const BoxDecoration(shape: BoxShape.circle, gradient: goldGrad),
+      child: ClipOval(child: SizedBox.expand(child: inside)),
+    );
+    return Semantics(
+      label: 'ئەدمینێ ASP',
+      image: true,
+      child: !big
+          ? ring
+          : SizedBox(
+              width: size,
+              height: size,
+              child: Stack(clipBehavior: Clip.none, alignment: Alignment.bottomCenter, children: [
+                ring,
+                Positioned(bottom: size * .07, child: Piko(clip: PikoClip.wave, size: size * .66)),
+              ]),
+            ),
+    );
+  }
+}
+
+/// وێنەیەکێ ڕاوەستیای یێ پیکۆی (بۆ جهێن بچویک)
+class _PikoStill extends StatelessWidget {
+  final double size;
+  const _PikoStill({required this.size});
+  @override
+  Widget build(BuildContext context) {
+    final k = size / 400;
+    return Stack(clipBehavior: Clip.none, children: [
+      Positioned(
+        left: size * .37 - 302 * k,
+        top: size - 547 * k,
+        width: 608 * k,
+        height: 576 * k,
+        child: Image.asset('assets/piko/idle.webp', fit: BoxFit.fill, filterQuality: FilterQuality.medium),
+      ),
+    ]);
+  }
+}
+
+/// 🦜 پیکۆ ل سەرەکی: دفڕیت و دهێت، سلاڤێ دکەت و ل دویف حالێ فێرخوازی دئاخڤیت. دەستلێدان ➔ یارییەکێ دکەت.
+class PikoGreeting extends StatefulWidget {
+  final String text;
+  final bool worried;
+  const PikoGreeting({super.key, required this.text, this.worried = false});
+  @override
+  State<PikoGreeting> createState() => _PikoGreetingState();
+}
+
+class _PikoGreetingState extends State<PikoGreeting> {
+  static bool _came = false; // ئێک جار د هەر ڤەکرنەکێ دا دفڕیت
+  static const _fun = [PikoClip.happy, PikoClip.jump, PikoClip.coach, PikoClip.dizzy, PikoClip.talk, PikoClip.fly];
+  late PikoClip clip = widget.worried ? PikoClip.sad : (_came ? PikoClip.wave : PikoClip.land);
+  late PikoClip then = _came || widget.worried ? PikoClip.idle : PikoClip.wave;
+  int seq = 0, _k = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _came = true;
+  }
+
+  void _tap() {
+    Sfx.pick();
+    setState(() {
+      clip = _fun[_k++ % _fun.length];
+      then = PikoClip.idle;
+      seq++;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.fromLTRB(4, 14, 18, 2),
+        child: Row(crossAxisAlignment: CrossAxisAlignment.end, textDirection: TextDirection.rtl, children: [
+          GestureDetector(onTap: _tap, behavior: HitTestBehavior.opaque, child: Piko(clip: clip, then: then, seq: seq, size: 118)),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Container(
+              margin: const EdgeInsets.only(bottom: 34),
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+              decoration: BoxDecoration(
+                color: AppColors.card,
+                border: Border.all(color: widget.worried ? AppColors.orange : AppColors.gold, width: 1.6),
+                borderRadius: const BorderRadius.only(topLeft: Radius.circular(18), topRight: Radius.circular(18), bottomLeft: Radius.circular(18), bottomRight: Radius.circular(4)),
+              ),
+              child: Text(widget.text, textAlign: TextAlign.center, style: TextStyle(fontSize: 17.5, height: 1.45, fontWeight: FontWeight.w800, color: AppColors.fg)),
+            ),
+          ),
+        ]),
       );
 }

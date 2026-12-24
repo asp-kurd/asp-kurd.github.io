@@ -3,18 +3,16 @@
 <style>
 #asp-splash{position:fixed;inset:0;z-index:2147483000;background:#061230 radial-gradient(ellipse 95% 62% at 50% 46%,#0d2d5e 0%,#061230 55%,#020717 100%);overflow:hidden;transition:opacity .28s ease;-webkit-user-select:none;user-select:none;direction:ltr}
 #asp-splash.out{opacity:0;pointer-events:none}
-#asp-splash .c{position:absolute;left:50%;top:50%;width:86vw;aspect-ratio:700/868;margin:-53.32vw 0 0 -43vw;will-change:transform}
+#asp-splash .c{position:absolute;left:50%;top:50%;width:min(92vw,48.17vh);aspect-ratio:900/1233;margin:max(-63.02vw,-33vh) 0 0 max(-46vw,-24.09vh)}
 #asp-splash .c img{display:block;width:100%;height:100%}
-#asp-splash .g{position:absolute;left:12%;top:26.6%;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,190,60,0) 52%,rgba(255,196,70,.75) 58%,rgba(255,170,40,.20) 63%,rgba(255,170,40,0) 70%);opacity:0;will-change:opacity;animation:sp-g 1.5s ease-in-out infinite}
-#asp-splash .l{position:absolute;left:32%;bottom:11vh;width:36%;height:1.3vw;border-radius:1vw;background:rgba(255,214,110,.16);overflow:hidden}
+#asp-splash .l{position:absolute;left:32%;bottom:9vh;width:36%;height:1.3vw;border-radius:1vw;background:rgba(255,214,110,.16);overflow:hidden}
 #asp-splash .l i{position:absolute;left:0;top:0;bottom:0;width:45%;border-radius:1vw;background:linear-gradient(90deg,#d98a08,#ffe28a);will-change:transform;animation:sp-l 1s cubic-bezier(.45,.05,.55,.95) infinite}
-@media (min-aspect-ratio:62/100){#asp-splash .c{width:52vh;margin:-32.24vh 0 0 -26vh}#asp-splash .l{left:50%;width:22vh;margin-left:-11vh;height:.8vh;bottom:9vh}}
-@keyframes sp-g{0%,100%{opacity:.15}50%{opacity:1}}
+@media (min-aspect-ratio:62/100){#asp-splash .l{left:50%;width:22vh;margin-left:-11vh;height:.8vh;bottom:9vh}}
 @keyframes sp-l{0%{transform:translateX(-110%)}100%{transform:translateX(240%)}}
-@media (prefers-reduced-motion:reduce){#asp-splash .g,#asp-splash .l i{animation:none}}
+@media (prefers-reduced-motion:reduce){#asp-splash .l i{animation:none}}
 </style>
 <div id="asp-splash" aria-hidden="true">
-  <div class="c"><img src="splash/intro.webp" alt="" decoding="sync" fetchpriority="high"><div class="g"></div></div>
+  <div class="c"><img src="splash/intro.webp" alt="" decoding="sync" fetchpriority="high"></div>
   <div class="l"><i></i></div>
 </div>
 <script>

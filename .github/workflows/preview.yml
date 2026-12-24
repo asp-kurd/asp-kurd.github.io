@@ -28,12 +28,19 @@ jobs:
         run: flutter analyze --no-fatal-infos --no-fatal-warnings 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}
       - name: Tests
         run: if ls test/*_test.dart >/dev/null 2>&1; then flutter test 2>&1 | tee -a build.log; exit ${PIPESTATUS[0]}; fi
+      - name: Notify server tests
+        run: node --experimental-strip-types --no-warnings backend/functions/notify/test.mts
       - name: Build web
         run: |
           ID=${GITHUB_SHA::12}
           flutter build web --release --base-href / --dart-define=BUILD_ID=$ID 2>&1 | tee -a build.log
           [ ${PIPESTATUS[0]} -eq 0 ] || exit 1
           python3 .github/scripts/post_build_web.py "$ID"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web
+          path: build/web
+          retention-days: 1
       - name: Shots
         timeout-minutes: 20
         run: |
@@ -50,3 +57,18 @@ jobs:
       - name: Report errors
         if: failure()
         run: python3 .github/scripts/report_errors.py build.log
+
+  # 📱 Safari ـا ڕاستی یا iOS (Simulator): دەستپێک و لڤینێن پیکۆی
+  ios:
+    needs: web
+    runs-on: macos-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: web
+          path: build/web
+      - run: bash .github/scripts/ios_shots.sh
+        env:
+          GH_TOKEN: ${{ github.token }}

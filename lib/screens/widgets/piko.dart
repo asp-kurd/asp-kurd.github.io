@@ -1,82 +1,44 @@
+import 'dart:async';
 import 'dart:math';
-import 'dart:ui' show lerpDouble;
+import 'dart:typed_data';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
+import 'package:flutter/services.dart' show rootBundle;
 
-/// 🦜 پیکۆ — بغبغایێ ASP. ژ پارچان (سەر، لەش، باسک، چاڤ، دەندوک، پێ) پێکدهێت
-/// و هەر پارچەیەک ب کۆدی دلڤیت (وەکی rig ـا Rive): هەناسە، چاڤ گرتن، ئاخفتن،
-/// کەیف، خەم، هزرکرن، فڕین، سلاڤ و ب ڕێڤە چوون.
-enum PikoMood { idle, talk, happy, sad, think, fly, wave, walk }
+import '../../services/piko_stream_stub.dart' if (dart.library.js_interop) '../../services/piko_stream_web.dart';
 
-/// پارچە: ناڤێ وێنەی، قەبارێ وێ یێ سروشتی (px)
-const _dims = <String, Size>{
-  'head': Size(460, 536),
-  'body': Size(355, 405),
-  'wing_l': Size(208, 388),
-  'wing_r': Size(212, 383),
-  'wing_open': Size(413, 326),
-  'eye': Size(189, 193),
-  'eye_closed': Size(188, 89),
-  'brow': Size(118, 64),
-  'beak_top': Size(232, 207),
-  'beak_bottom': Size(221, 154),
-  'foot_l': Size(313, 201),
-  'foot_r': Size(310, 203),
-};
+/// 🦜 لڤینێن پیکۆی (ژ ڤیدیۆیێن Poya)
+enum PikoClip { idle, wave, talk, happy, jump, sad, dizzy, think, sleep, fly, land, coach, fire, gift }
 
-/// 🎛️ پۆز: هەمی ژمارێن کو لڤینێ دیار دکەن (د کانڤاسەکێ 1000×1000 دا)
-class _Pose {
-  double rootX = 0, rootY = 0, rootRot = 0, rootSx = 1, rootSy = 1;
-  double headRot = 0, headY = 0;
-  double wingL = 0.18, wingR = -0.18; // ڕادیان؛ + = باسکێ چەپێ بەرەڤ دەرڤە
-  double spread = 0; // ٠ = باسکێن نوشتاندی · ١ = باسکێن ڤەکری (فڕین)
-  double tail = 0;
-  double footL = 0, footR = 0; // بلندبوون
-  double eyeOpen = 1, happyEyes = 0, eyeDX = 0, eyeDY = 0;
-  double browRot = 0, browY = 0;
-  double beak = 0; // ٠ گرتی … ١ ڤەکری
-
-  static _Pose lerp(_Pose a, _Pose b, double t) {
-    double l(double x, double y) => lerpDouble(x, y, t)!;
-    return _Pose()
-      ..rootX = l(a.rootX, b.rootX)
-      ..rootY = l(a.rootY, b.rootY)
-      ..rootRot = l(a.rootRot, b.rootRot)
-      ..rootSx = l(a.rootSx, b.rootSx)
-      ..rootSy = l(a.rootSy, b.rootSy)
-      ..headRot = l(a.headRot, b.headRot)
-      ..headY = l(a.headY, b.headY)
-      ..wingL = l(a.wingL, b.wingL)
-      ..wingR = l(a.wingR, b.wingR)
-      ..spread = l(a.spread, b.spread)
-      ..tail = l(a.tail, b.tail)
-      ..footL = l(a.footL, b.footL)
-      ..footR = l(a.footR, b.footR)
-      ..eyeOpen = l(a.eyeOpen, b.eyeOpen)
-      ..happyEyes = l(a.happyEyes, b.happyEyes)
-      ..eyeDX = l(a.eyeDX, b.eyeDX)
-      ..eyeDY = l(a.eyeDY, b.eyeDY)
-      ..browRot = l(a.browRot, b.browRot)
-      ..browY = l(a.browY, b.browY)
-      ..beak = l(a.beak, b.beak);
-  }
-}
-
+/// 🦜 پیکۆ — بغبغایێ ASP.
+/// لڤینەک دهێتە لێدان و پاشی ب نەرمی دزڤڕیتە سەر [then] (بێ وێ: ل هیڤیێ). گوهۆڕینا [clip] یان [seq] ➔ لڤینا نوو.
+/// [size] = بلندیا لەشێ وی؛ باسک دشێن ژ چارچۆڤەی دەرکەڤن.
 class Piko extends StatefulWidget {
+  final PikoClip clip;
+  final PikoClip then;
   final double size;
-  final PikoMood mood;
+  final int seq;
+  final bool shadow;
+  const Piko({super.key, required this.clip, this.then = PikoClip.idle, this.size = 130, this.seq = 0, this.shadow = true});
 
-  /// دەندوک دلڤیت (دەمێ دەنگ لێ ددەت) — ب هەر حالەتەکێ دگەل
-  final bool talking;
-  const Piko({super.key, this.size = 200, this.mood = PikoMood.idle, this.talking = false});
+  static final Map<PikoClip, Future<Uint8List>> _data = {};
+  static Future<Uint8List> _load(PikoClip c) => _data[c] ??= rootBundle.load('assets/piko/${c.name}.bin').then(
+        (b) => b.buffer.asUint8List(b.offsetInBytes, b.lengthInBytes),
+        onError: (Object e) {
+          _data.remove(c);
+          throw e;
+        },
+      );
 
-  static const parts = ['head', 'body', 'wing_l', 'wing_r', 'wing_open', 'eye', 'eye_closed', 'brow', 'beak_top', 'beak_bottom', 'foot_l', 'foot_r'];
-
-  /// وێنەیان پێشوەخت بار بکە (دا ل جارا ئێکێ نەلەرزن)
-  static Future<void> precache(BuildContext context) async {
-    for (final p in parts) {
-      await precacheImage(AssetImage('assets/piko/$p.webp'), context);
+  /// پێشوەخت بار بکە دا لڤین ئێکسەر دەستپێبکەت
+  static Future<void> warm(List<PikoClip> cs) async {
+    if (!PikoStream.supported) return;
+    for (final c in cs) {
+      try {
+        await _load(c);
+      } catch (_) {}
     }
   }
 
@@ -84,243 +46,225 @@ class Piko extends StatefulWidget {
   State<Piko> createState() => _PikoState();
 }
 
+class _Layer {
+  final PikoClip clip;
+  final PikoStream s;
+  double pos = 0;
+  double fade = 0; // ٠ ➔ ١
+  _Layer(this.clip, this.s);
+}
+
 class _PikoState extends State<Piko> with SingleTickerProviderStateMixin {
-  late final Ticker _ticker;
-  final _t = ValueNotifier<double>(0);
-  PikoMood _from = PikoMood.idle;
-  double _switchAt = -10;
-  double _nextBlink = 2.2;
-  final _rng = Random();
+  static const _fps = 48.0, _fadeS = .17;
+  late final Ticker _tick = createTicker(_onTick);
+  final _paint = ValueNotifier<int>(0);
+  final List<_Layer> _layers = []; // یێ دویماهیێ = یێ نوکە
+  Duration _prev = Duration.zero;
+  double _t = 0;
+  bool _static = !PikoStream.supported, _loading = false;
+  int _tok = 0;
 
   @override
   void initState() {
     super.initState();
-    _from = widget.mood;
-    _ticker = createTicker((e) => _t.value = e.inMicroseconds / 1e6)..start();
+    _tick.start();
+    _play(widget.clip);
   }
 
   @override
-  void didUpdateWidget(covariant Piko old) {
+  void didUpdateWidget(Piko old) {
     super.didUpdateWidget(old);
-    if (old.mood != widget.mood) {
-      _from = old.mood;
-      _switchAt = _t.value;
-    }
+    if (old.clip != widget.clip || old.seq != widget.seq) _play(widget.clip);
   }
 
   @override
   void dispose() {
-    _ticker.dispose();
-    _t.dispose();
+    _tok++;
+    _tick.dispose();
+    for (final l in _layers) {
+      l.s.dispose();
+    }
+    _paint.dispose();
     super.dispose();
   }
 
-  // ───────── 🎬 پۆزێن هەر حالەتەکێ ل دەمێ t ─────────
-  _Pose _pose(PikoMood m, double t) {
-    const tau = 2 * pi;
-    final p = _Pose();
-    final breathe = sin(tau * t / 2.6);
-    // بنەڕەت: هەناسە، سەر هێدی دلڤیت، دووڤ دهەژیت
-    p
-      ..rootSy = 1 + 0.014 * breathe
-      ..rootSx = 1 - 0.007 * breathe
-      ..headRot = 0.035 * sin(tau * t / 4.3)
-      ..headY = 4 * breathe
-      ..wingL = 0.16 + 0.03 * sin(tau * t / 2.6)
-      ..wingR = -0.16 - 0.03 * sin(tau * t / 2.6)
-      ..tail = 0.07 * sin(tau * t / 1.8)
-      ..eyeDX = 7 * sin(tau * t / 7.3).clamp(-0.6, 0.6);
-    switch (m) {
-      case PikoMood.idle:
-        break;
-      case PikoMood.talk:
-        p
-          ..headRot = 0.06 * sin(tau * t / 1.4)
-          ..headY = 6 * sin(tau * t / 0.7)
-          ..wingR = -0.2 - 0.5 * max(0.0, sin(tau * t / 1.7));
-      case PikoMood.happy:
-        final ph = (t % 0.72) / 0.72;
-        final up = sin(pi * ph);
-        final land = ph < 0.1 || ph > 0.92;
-        p
-          ..rootY = -85 * up
-          ..rootSy = land ? 0.9 : 1.04
-          ..rootSx = land ? 1.08 : 0.97
-          ..wingL = 1.75 + 0.35 * sin(tau * t * 2.8)
-          ..wingR = -1.75 - 0.35 * sin(tau * t * 2.8)
-          ..happyEyes = 1
-          ..beak = 0.75
-          ..browY = -14
-          ..footL = 10 * up
-          ..footR = 10 * up
-          ..tail = 0.25 * sin(tau * t * 2.8);
-      case PikoMood.sad:
-        p
-          ..headRot = -0.09 + 0.015 * sin(tau * t / 3.5)
-          ..headY = 30
-          ..rootSy = 0.97 + 0.008 * breathe
-          ..wingL = -0.05
-          ..wingR = 0.05
-          ..eyeOpen = 0.72
-          ..eyeDY = 14
-          ..eyeDX = -4
-          ..browRot = -0.38
-          ..browY = 6
-          ..tail = -0.22;
-      case PikoMood.think:
-        p
-          ..headRot = 0.14 + 0.02 * sin(tau * t / 2.4)
-          ..eyeDX = 14
-          ..eyeDY = -16
-          ..browRot = 0.12
-          ..browY = -10
-          ..wingR = -2.25 + 0.06 * sin(tau * t / 1.2);
-      case PikoMood.fly:
-        final f = sin(tau * t * 3.2);
-        p
-          ..rootY = -70 + 18 * sin(tau * t * 1.6)
-          ..rootRot = 0.03 * sin(tau * t * 0.8)
-          ..spread = 1
-          ..wingL = 0.45 * f
-          ..wingR = -0.45 * f
-          ..footL = 28
-          ..footR = 28
-          ..tail = 0.12 * sin(tau * t * 1.6)
-          ..beak = 0.35;
-      case PikoMood.wave:
-        p
-          ..headRot = 0.07
-          ..wingR = -2.35 + 0.38 * sin(tau * t * 2.3)
-          ..beak = 0.45
-          ..browY = -8;
-      case PikoMood.walk:
-        final s = sin(tau * t / 1.0);
-        p
-          ..rootRot = 0.07 * s
-          ..rootX = 10 * s
-          ..rootY = -8 * s.abs()
-          ..footL = 30 * max(0.0, s)
-          ..footR = 30 * max(0.0, -s)
-          ..wingL = 0.22 + 0.1 * s
-          ..wingR = -0.22 + 0.1 * s
-          ..headRot = -0.04 * s
-          ..tail = 0.15 * s;
+  Future<void> _play(PikoClip c) async {
+    if (_static) {
+      if (mounted) setState(() {});
+      return;
     }
-    return p;
+    final k = ++_tok;
+    _loading = true;
+    try {
+      final d = await Piko._load(c);
+      if (!mounted || k != _tok) return;
+      _next?.s.dispose();
+      _next = _Layer(c, PikoStream(d));
+    } catch (_) {
+      // ئینتەرنێت نینە ➔ ئەوا نوکە بەردەوام دبیت
+    }
+    if (k == _tok) _loading = false;
   }
 
-  /// 👄 دەندوک دگەل ئاخفتنێ: ڕیتما «پڕگانە» (نە ب ڕێکی، وەکی ئاخفتنا ڕاستەقینە)
-  double _syllable(double t) {
-    final a = sin(t * 15.0) * 0.55 + sin(t * 23.0 + 1.3) * 0.35 + sin(t * 7.0) * 0.25;
-    return a.clamp(0.0, 1.0);
-  }
+  _Layer? _next; // ل هیڤیا وێنەیێ ئێکێ
 
-  _Pose _current(double t) {
-    final b = ((t - _switchAt) / 0.35).clamp(0.0, 1.0);
-    var p = b >= 1 ? _pose(widget.mood, t) : _Pose.lerp(_pose(_from, t), _pose(widget.mood, t), Curves.easeInOut.transform(b));
-    // 💬 ئاخفتن
-    if (widget.talking || widget.mood == PikoMood.talk) {
-      p.beak = max(p.beak, _syllable(t));
+  void _onTick(Duration now) {
+    final dt = min(.05, (now - _prev).inMicroseconds / 1e6);
+    _prev = now;
+    _t += dt;
+    if (_static) {
+      _paint.value++;
+      return;
     }
-    // 😑 چاڤ گرتن (هەر ٢٫٥–٥ چرکان)
-    if (t >= _nextBlink) {
-      final k = (t - _nextBlink) / 0.16;
-      if (k >= 1) {
-        _nextBlink = t + 2.5 + _rng.nextDouble() * 2.5;
-      } else if (p.happyEyes < 0.5) {
-        p.eyeOpen *= (1 - sin(pi * k)).clamp(0.08, 1.0);
+    final nx = _next;
+    if (nx != null) {
+      if (nx.s.failed) {
+        _toStatic();
+        return;
+      }
+      if (nx.s.ready) {
+        _next = null;
+        if (_layers.isEmpty) nx.fade = 1;
+        _layers.add(nx);
+        while (_layers.length > 2) {
+          _layers.removeAt(0).s.dispose();
+        }
+        if (_layers.length == 1) setState(() {}); // وێنەیێ ڕاوەستیای دچیت
       }
     }
-    return p;
+    if (_layers.isEmpty) {
+      _paint.value++;
+      return;
+    }
+    final cur = _layers.last;
+    if (cur.s.failed) {
+      _toStatic();
+      return;
+    }
+    if (cur.fade < 1) {
+      cur.fade = min(1, cur.fade + dt / _fadeS);
+      if (cur.fade >= 1) {
+        while (_layers.length > 1) {
+          _layers.removeAt(0).s.dispose();
+        }
+      }
+    }
+    for (final l in _layers) {
+      // چ جاران ژ وێنەیێن ئامادە دەرباز نابیت ➔ ل مۆبایلێن هێدی هێدیتر، بەلێ بێ بازدان
+      l.pos = min(l.pos + dt * _fps, min(l.s.last + .99, l.s.count - 1.0));
+    }
+    // نێزیکی دویماهیێ ➔ لڤینا پاشتر (idle دووبارە دبیت)
+    if (cur.pos >= cur.s.count - 1 - _fps * _fadeS && _next == null && !_loading) _play(widget.then);
+    _paint.value++;
   }
 
-  // ───────── 🧩 دانانا پارچان ─────────
-  Widget _part(String name, double cx, double cy, double s, {Matrix4? m, Offset? pivot, bool flip = false, double opacity = 1}) {
-    final d = _dims[name]!;
-    final w = d.width * s, h = d.height * s;
-    final left = cx - w / 2, top = cy - h / 2;
-    Widget img = Image.asset('assets/piko/$name.webp', width: w, height: h, fit: BoxFit.fill, filterQuality: FilterQuality.medium, gaplessPlayback: true);
-    if (flip) img = Transform.flip(flipX: true, child: img);
-    if (m != null) img = Transform(transform: m, origin: (pivot ?? Offset(cx, cy)) - Offset(left, top), child: img);
-    if (opacity < 1) img = Opacity(opacity: opacity.clamp(0.0, 1.0), child: img);
-    return Positioned(left: left, top: top, width: w, height: h, child: img);
-  }
-
-  Matrix4 _rot(double r) => Matrix4.rotationZ(r);
-
-  Widget _group(Matrix4 m, Offset origin, List<Widget> children) => Positioned.fill(
-        child: Transform(transform: m, origin: origin, child: Stack(clipBehavior: Clip.none, children: children)),
-      );
-
-  Widget _build(_Pose p) {
-    final spread = p.spread;
-    final folded = 1 - spread;
-    // 👀 چاڤ: گرتن ب scaleY، و چاڤێن کەیفێ (^ ^) ب ڤەگوهاستنێ
-    Matrix4 eyeM() => Matrix4.identity()
-      ..translate(p.eyeDX, p.eyeDY)
-      ..scale(1.0, p.eyeOpen.clamp(0.06, 1.0));
-    final head = _group(
-      Matrix4.identity()
-        ..translate(0.0, p.headY)
-        ..rotateZ(p.headRot),
-      const Offset(500, 520),
-      [
-        _part('head', 500, 330, 1.0),
-        _part('eye', 400, 335, 0.72, m: eyeM(), opacity: 1 - p.happyEyes),
-        _part('eye', 600, 335, 0.72, m: eyeM(), opacity: 1 - p.happyEyes),
-        if (p.happyEyes > 0.01) ...[
-          _part('eye_closed', 400, 345, 0.62, opacity: p.happyEyes),
-          _part('eye_closed', 600, 345, 0.62, opacity: p.happyEyes),
-        ],
-        _part('brow', 400, 250 + p.browY, 0.66, m: _rot(0.14 + p.browRot)),
-        _part('brow', 600, 250 + p.browY, 0.66, m: _rot(-0.14 - p.browRot), flip: true),
-        // دەندوکا بنی: دچیتە خوار و هندەک دزڤڕیت
-        _part('beak_bottom', 500, 440 + 42 * p.beak, 0.44),
-        _part('beak_top', 500, 398 - 4 * p.beak, 0.68),
-      ],
-    );
-    return Transform(
-      // 🧍 هەمی لەش: هەلبەزین / خوار بوون / فشار (squash & stretch) ل سەر پێیان
-      transform: Matrix4.identity()
-        ..translate(p.rootX, p.rootY)
-        ..rotateZ(p.rootRot)
-        ..scale(p.rootSx, p.rootSy),
-      origin: const Offset(500, 940),
-      child: Stack(clipBehavior: Clip.none, children: [
-        // دووڤ (ل پشت لەشی)
-        _part('wing_open', 320, 805, 0.64, m: _rot(-0.38 + p.tail), pivot: const Offset(430, 770)),
-        // باسکێن ڤەکری بۆ فڕینێ (ل پشت لەشی)
-        if (spread > 0.01) ...[
-          _part('wing_open', 250, 580, 0.78, m: _rot(-0.25 + p.wingL), pivot: const Offset(400, 600), opacity: spread),
-          _part('wing_open', 750, 580, 0.78, m: _rot(0.25 + p.wingR), pivot: const Offset(600, 600), flip: true, opacity: spread),
-        ],
-        _part('foot_l', 405, 905 - p.footL, 0.64),
-        _part('foot_r', 595, 905 - p.footR, 0.64),
-        _part('body', 500, 688, 1.06),
-        if (folded > 0.01) ...[
-          _part('wing_l', 335, 690, 0.86, m: _rot(0.21 - 0.16 + p.wingL), pivot: const Offset(360, 540), opacity: folded),
-          _part('wing_r', 665, 690, 0.86, m: _rot(-0.21 + 0.16 + p.wingR), pivot: const Offset(640, 540), opacity: folded),
-        ],
-        head,
-      ]),
-    );
+  void _toStatic() {
+    _static = true;
+    for (final l in _layers) {
+      l.s.dispose();
+    }
+    _layers.clear();
+    _next?.s.dispose();
+    _next = null;
+    if (mounted) setState(() {});
   }
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      width: widget.size,
-      height: widget.size,
-      child: FittedBox(
-        child: SizedBox(
-          width: 1000,
-          height: 1000,
-          child: ValueListenableBuilder<double>(
-            valueListenable: _t,
-            builder: (_, t, __) => _build(_current(t)),
-          ),
+    // کانڤاسێ وێنەیان: 608×576؛ لەش 400 بلند، پێ ل 547، ناڤەند 302
+    final k = widget.size / 400, w = 608 * k, h = 576 * k;
+    final still = _layers.isEmpty;
+    return Semantics(
+      label: 'پیکۆ',
+      image: true,
+      child: SizedBox(
+        width: widget.size * .74,
+        height: widget.size,
+        child: RepaintBoundary(
+          child: Stack(clipBehavior: Clip.none, children: [
+            Positioned(
+              left: widget.size * .37 - 302 * k,
+              top: widget.size - 547 * k,
+              width: w,
+              height: h,
+              child: AnimatedBuilder(
+                animation: _paint,
+                child: still ? Image.asset('assets/piko/${widget.clip.name}.webp', width: w, height: h, fit: BoxFit.fill, filterQuality: FilterQuality.medium, gaplessPlayback: true) : null,
+                builder: (_, img) => still
+                    ? CustomPaint(
+                        painter: widget.shadow ? _Shadow(k) : null,
+                        child: Transform(
+                          alignment: const Alignment(0, .9),
+                          transform: Matrix4.diagonal3Values(1, _static ? 1 + .010 * sin(_t * 2.6) : 1, 1),
+                          child: img,
+                        ),
+                      )
+                    : CustomPaint(size: Size(w, h), painter: _PikoPainter([for (final l in _layers) (l.s.at(l.pos.floor()), l.fade)], k, widget.shadow)),
+              ),
+            ),
+          ]),
         ),
       ),
     );
   }
+}
+
+void _shadow(Canvas c, double k) => c.drawOval(
+      Rect.fromCenter(center: Offset(302 * k, 549 * k), width: 200 * k, height: 26 * k),
+      Paint()
+        ..color = const Color(0x59000000)
+        ..maskFilter = MaskFilter.blur(BlurStyle.normal, 7 * k),
+    );
+
+class _Shadow extends CustomPainter {
+  final double k;
+  _Shadow(this.k);
+  @override
+  void paint(Canvas c, Size s) => _shadow(c, k);
+  @override
+  bool shouldRepaint(_Shadow o) => o.k != k;
+}
+
+/// هەر وێنەیەک: چەپ = ڕەنگ، ڕاست = ئەلفا (سپی = دیار)
+class _PikoPainter extends CustomPainter {
+  final List<(ui.Image?, double)> layers;
+  final double k;
+  final bool shadow;
+  _PikoPainter(this.layers, this.k, this.shadow);
+
+  static const _luma = ColorFilter.matrix([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    if (shadow) _shadow(canvas, k);
+    final dst = Offset.zero & size;
+    final many = layers.length > 1;
+    if (many) canvas.saveLayer(dst, Paint());
+    for (var i = 0; i < layers.length; i++) {
+      final im = layers[i].$1;
+      if (im == null) continue;
+      // گوهۆڕینا نەرم: یێ کەڤن (١−u) + یێ نوو u
+      final u = !many ? 1.0 : (i == layers.length - 1 ? layers.last.$2 : 1 - layers.last.$2);
+      final hw = im.width / 2, hh = im.height.toDouble();
+      canvas.saveLayer(
+          dst,
+          Paint()
+            ..color = Color.fromRGBO(0, 0, 0, u)
+            ..blendMode = i == 0 ? BlendMode.srcOver : BlendMode.plus);
+      canvas.drawImageRect(im, Rect.fromLTWH(.5, .5, hw - 1, hh - 1), dst, Paint()..filterQuality = FilterQuality.medium);
+      canvas.drawImageRect(
+          im,
+          Rect.fromLTWH(hw + .5, .5, hw - 1, hh - 1),
+          dst,
+          Paint()
+            ..filterQuality = FilterQuality.medium
+            ..colorFilter = _luma
+            ..blendMode = BlendMode.dstIn);
+      canvas.restore();
+    }
+    if (many) canvas.restore();
+  }
+
+  @override
+  bool shouldRepaint(_PikoPainter o) => true;
 }

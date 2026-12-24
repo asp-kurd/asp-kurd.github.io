@@ -39,6 +39,23 @@ Future<Map<String, dynamic>?> subscribePush(String vapidPublicKey) async {
   return jsonDecode(_stringify(sub).toDart) as Map<String, dynamic>;
 }
 
+/// 🔄 iPhone و Chrome جار جار ناڤونیشانێ ئاگەهداریێ دگوهۆڕن ➔ نامە ناگەهن. ل هەر ڤەکرنێ یێ نوو دزڤڕینیت (بێ پرسیار).
+Future<Map<String, dynamic>?> refreshPush(String vapidPublicKey) async {
+  if (!pushSupported || web.Notification.permission != 'granted') return null;
+  try {
+    final reg = await web.window.navigator.serviceWorker
+        .register('push-sw.js'.toJS, web.RegistrationOptions(scope: './push/'))
+        .toDart;
+    var sub = await reg.pushManager.getSubscription().toDart;
+    sub ??= await reg.pushManager
+        .subscribe(web.PushSubscriptionOptionsInit(userVisibleOnly: true, applicationServerKey: _b64url(vapidPublicKey).toJS))
+        .toDart;
+    return jsonDecode(_stringify(sub).toDart) as Map<String, dynamic>;
+  } catch (_) {
+    return null;
+  }
+}
+
 /// 🔔 دەمێ Push دگەهیت و ئەپ ڤەکرییە ➔ [onPush] (ئاواز + نویکرنا نامەیان)
 void listenPush(void Function() onPush) {
   if (!pushSupported) return;

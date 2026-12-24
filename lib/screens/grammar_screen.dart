@@ -882,7 +882,7 @@ class _GrammarPracticeScreenState extends State<GrammarPracticeScreen> {
         child: Padding(
           padding: const EdgeInsets.all(24),
           child: Column(mainAxisSize: MainAxisSize.min, children: [
-            MascotView(char: me, mood: correct == tasks.length ? MascotMood.happy : MascotMood.think, height: 170),
+            MascotView(char: me, piko: true, mood: correct == tasks.length ? MascotMood.happy : MascotMood.think, height: 170),
             const SizedBox(height: 14),
             Text('${kuDigits(correct)} ژ ${kuDigits(tasks.length)} دروست', style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900)),
             if (xp > 0) Text('+$xp XP', style: TextStyle(fontSize: 20, color: AppColors.goldText, fontWeight: FontWeight.bold)),

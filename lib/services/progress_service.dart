@@ -66,6 +66,9 @@ class ProgressService extends ChangeNotifier {
   // ⚙️ ڕێکخستن
   bool gameSounds = true;
   bool funnySounds = true;
+
+  /// 🦜 پیکۆ د وانان دا ل جهێ کاراکتەری
+  bool piko = true;
   bool paleLetters = true;
   String? mascotId; // 🦸 کاراکتەرێ هەلبژارتی
 
@@ -188,6 +191,7 @@ class ProgressService extends ChangeNotifier {
     daySeconds = _intMap(_p.getString('day_sec'));
     gameSounds = _p.getBool('set_sounds') ?? true;
     funnySounds = _p.getBool('set_funny') ?? true;
+    piko = _p.getBool('set_piko') ?? true;
     paleLetters = _p.getBool('set_pale') ?? true;
     mascotId = _p.getString('mascot');
     _loadPair();
@@ -714,6 +718,12 @@ class ProgressService extends ChangeNotifier {
   Future<void> setGameSounds(bool v) async {
     gameSounds = v;
     await _p.setBool('set_sounds', v);
+    notifyListeners();
+  }
+
+  Future<void> setPiko(bool v) async {
+    piko = v;
+    await _p.setBool('set_piko', v);
     notifyListeners();
   }
 

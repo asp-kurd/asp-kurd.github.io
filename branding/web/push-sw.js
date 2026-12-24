@@ -7,7 +7,10 @@ self.addEventListener('push', (e) => {
   e.waitUntil(Promise.all([
     self.registration.showNotification(d.title || 'ASP', {
       body: d.body || '',
-      icon: 'icons/Icon-192.png',
+      // 🦜 پیکۆ ل دویف نامەیێ (Android)؛ iPhone هەردەم ئایکۆنێ ئەپێ نیشان ددەت
+      icon: /^(fire|sad|wave|gift|happy)$/.test(d.icon || '') ? `assets/assets/piko/${d.icon}.webp` : 'icons/Icon-192.png',
+      // هەمان جۆر (وەکی ئاگر): یا نوو ل جهێ یا کەڤن، نە ل سەر ئێک
+      ...(d.tag ? { tag: d.tag, renotify: true } : {}),
       badge: 'icons/Icon-192.png',
       vibrate: [70, 50, 70, 50, 70, 50, 180], // 📳 ریتما ASP (Android)
       data: { url: d.url || '../' },

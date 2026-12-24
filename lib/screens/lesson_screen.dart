@@ -25,6 +25,7 @@ import 'widgets/example_card.dart';
 import 'widgets/feedback_sheet.dart';
 import 'widgets/reward_fx.dart';
 import 'widgets/mascot.dart';
+import 'widgets/piko.dart';
 import 'widgets/record_button.dart';
 import 'widgets/speak_check.dart';
 import 'widgets/spell_diff.dart';
@@ -92,6 +93,7 @@ class InteractiveLessonScreen extends StatefulWidget {
 }
 
 class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
+  final _pikoKey = GlobalKey(); // 🦜 هەمان پیکۆ د هەمی پرسیاران دا
   final progress = ProgressService.instance;
   final voice = VoiceService.instance;
   final _rng = Random();
@@ -953,6 +955,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
                         _introArea(ex)
                       else ...[
                         MascotSays(
+                          viewKey: _pikoKey,
                           mood: !checked
                               ? switch (ex.type) {
                                   _ when _paused.contains(ex.type) => MascotMood.listen,
@@ -2535,7 +2538,15 @@ class _PerfectHeroState extends State<_PerfectHero> with SingleTickerProviderSta
   }
 
   @override
-  Widget build(BuildContext context) => AnimatedBuilder(
+  Widget build(BuildContext context) => pikoOn ? _piko() : _hero();
+
+  /// 🦜 پیکۆ: بێ خەلەتی ➔ کەیف پشتی کەیفێ، ئەگەر نە ➔ جارەکێ و پاشی هیڤی
+  Widget _piko() => Padding(
+        padding: const EdgeInsets.only(top: 26, bottom: 6),
+        child: Piko(clip: widget.gold ? PikoClip.happy : PikoClip.wave, then: widget.gold ? PikoClip.happy : PikoClip.idle, size: 200),
+      );
+
+  Widget _hero() => AnimatedBuilder(
         animation: _c,
         builder: (_, child) {
           final j = sin(_c.value * pi);

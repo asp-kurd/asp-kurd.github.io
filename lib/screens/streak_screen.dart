@@ -8,6 +8,7 @@ import '../services/sfx.dart';
 import '../ui.dart';
 import 'widgets/combo.dart' show kuNum;
 import 'widgets/mascot.dart';
+import 'widgets/piko.dart';
 import 'widgets/reward_fx.dart';
 
 /// 🔥 ئەگەر ستریک ئەڤرۆ زێدە بوو (بۆ نموونە ٣ ➔ ٤)، شاشا ئاهەنگێ نیشان بدە.
@@ -41,7 +42,7 @@ class _StreakScreenState extends State<StreakScreen> with TickerProviderStateMix
   @override
   void initState() {
     super.initState();
-    Future.delayed(const Duration(milliseconds: 1150), Sfx.star);
+    Sfx.streak();
   }
 
   @override
@@ -104,10 +105,12 @@ class _StreakScreenState extends State<StreakScreen> with TickerProviderStateMix
                             ),
                         // ئاگر
                         Transform.scale(
-                          scale: (0.2 + 0.8 * grow) * (1 + 0.05 * f),
+                          scale: (0.2 + 0.8 * grow) * (pikoOn ? 1 : 1 + 0.05 * f),
                           child: Transform.rotate(
-                            angle: (f - 0.5) * 0.06,
-                            child: Transform.translate(offset: const Offset(0, -40), child: const RealFire(size: 230)),
+                            angle: pikoOn ? 0 : (f - 0.5) * 0.06,
+                            child: pikoOn
+                                ? Transform.translate(offset: const Offset(0, -44), child: const Piko(clip: PikoClip.fire, then: PikoClip.fire, size: 190))
+                                : Transform.translate(offset: const Offset(0, -40), child: const RealFire(size: 230)),
                           ),
                         ),
                         // ژمارە: ٣ دچیتە ژۆر، ٤ دهێت
@@ -151,8 +154,10 @@ class _StreakScreenState extends State<StreakScreen> with TickerProviderStateMix
                     _week(t),
                     const Spacer(flex: 3),
                     Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-                      SizedBox(width: 90, height: 110, child: MascotView(char: MascotChar.forUser(), mood: MascotMood.happy, height: 110, lipSync: false)),
-                      const SizedBox(width: 12),
+                      if (!pikoOn) ...[
+                        SizedBox(width: 90, height: 110, child: MascotView(char: MascotChar.forUser(), mood: MascotMood.happy, height: 110, lipSync: false)),
+                        const SizedBox(width: 12),
+                      ],
                       Expanded(
                         child: BigButton(
                           label: tr(n, 'بەردەوام بە', 'Weiter', 'CONTINUE'),
