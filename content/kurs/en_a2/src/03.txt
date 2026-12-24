@@ -1,0 +1,295 @@
+# 15 | because, so, although | چونکی، لەوما، هەرچەندە | think
+> رستان پێکڤە گرێ بدەی؛ هۆکار، ئەنجام و دژواتا بێژی
+== چار پەیڤێن گرێدانێ | Linking words
+t پەیڤ; رامان; نموونە
+ because; چونکی; I stayed at home because I was ill.
+ so; لەوما; I was ill, so I stayed at home.
+ but; بەلێ; I was ill, but I went to work.
+ although; هەرچەندە; Although I was ill, I went to work.
+r because + رستە: because it was raining. because of + ناڤ: because of **the rain**.
+! although و but پێکڤە نابن! Although it was cold, we went out. (نە: Although it was cold, but we went out.)
+b We went out,|*although|it was raining. = ئەم چووینە دەرڤە، هەرچەندە باران دباری.
+s I'm learning English because I want to work abroad. | ئەز فێری ئینگلیزی دبم چونکی من دڤێت ل دەرڤەی وەلاتی کار بکەم.
+s There was a lot of traffic, so I was late. | قەرەبالغی گەلەک بوو، لەوما ئەز درەنگ مام.
+s Although he's rich, he isn't happy. | هەرچەندە ئەو زەنگینە، کەیفخۆش نینە.
+w a reason | هۆکار | e:❓
+w traffic | هاتن و چوون (قەرەبالغی) | v:trafficjam
+w on time | د دەمێ خۆ دا | e:⏰
+w abroad | دەرڤەی وەلاتی | v:plane
+w cancel | هەلوەشاندن | e:❌
+w tired of | بێزار ژ | e:😩
+d
+ Boss: You're late again. What's the reason this time? | دیسا درەنگ هاتی. ڤێ جارێ هۆکار چیە؟
+ Metin: I'm sorry. The train was cancelled because of the snow. | ببوورە. شەمەندەفەر ژ بەر بەفرێ هاتە هەلوەشاندن.
+ Boss: Although it's snowing, everybody else is here. | هەرچەندە بەفر دبارێت، هەمی یێن دی ل ڤێرێنە.
+ Metin: You're right. Tomorrow I'll leave earlier, so I'll be on time. | تو یێ دروستی. سوبەهی ئەز دێ زووتر دەربکەڤم، لەوما دێ د دەمێ خۆ دا گەهم.
+i on time = ب تەمامی د دەمێ خۆ دا. in time = بەری کو درەنگ ببیت: We arrived just in time for the film.
+x sel I was tired, ___ I went to bed. | because | although | *so
+x sel ___ it was late, the shop was open. | Because | *Although | So
+x sel We stayed in because ___ the rain. | *of | for | from
+x sel کیژ دروستە؟ | Although it's cold, but I'm happy. | *Although it's cold, I'm happy. | Although cold it's, I'm happy.
+x gap I didn't go ___ I had no money. = because
+x gap It was hot, ___ we opened the window. = so
+x gap The bus is always on ___. = time
+x gap She passed the test, ___ she didn't study much. (هەرچەندە) = although / though
+x gap Many people from Duhok work ___. (دەرڤەی وەلاتی) = abroad
+x match a reason=هۆکار; cancel=هەلوەشاندن; traffic=هاتن و چوون; on time=د دەمێ خۆ دا
+x ord I|was|ill|,|so|I|stayed|at|home|. | ئەز نەساخ بووم، لەوما مامە ل مال.
+x ord Although|he's|rich|,|he|isn't|happy|. | هەرچەندە زەنگینە، کەیفخۆش نینە.
+x de ئەز درەنگ هاتم چونکی من پاس ژدەستدا. = I was late because I missed the bus.
+x de باران دباری، لەوما ئەم ل مال ماین. = It was raining, so we stayed at home.
+
+# 16 | I Think That … | هزر دکەم کو … | talk
+> هزرا خۆ بێژی و هۆکاری بدەی؛ رازی بی یان نەرازی ب رێز
+== هزر | Giving opinions
+t دەستپێک; رامان
+ I think (that) …; هزر دکەم کو …
+ I believe (that) …; باوەر دکەم کو …
+ In my opinion, …; ب دیتنا من، …
+ I'm sure (that) …; ئەز یێ پشتراستم کو …
+ I hope (that) …; هیڤیدارم کو …
+ I don't think (that) …; هزر ناکەم کو …
+r that = کو، بەلێ د ئاخفتنێ دا پتریا جاران ناهێتە گۆتن: I think (that) it's a good idea.
+! ئینگلیز «نە»یێ ددانیتە بەر think: I **don't think** it's true. (نە: I think it isn't true)
+== رازی یان نەرازی | Agreeing and disagreeing
+t رازی; نەرازی
+ I agree with you.; I don't agree.
+ You're right.; I'm not sure about that.
+ That's true.; That's not always true.
+ So do I. / Me too.; Really? I don't.
+s I think he's right. | هزر دکەم ئەو یێ دروستە.
+s In my opinion, children need more time outside. | ب دیتنا من، زارۆکان پتر دەم ل دەرڤە دڤێت.
+s I agree with you, but it isn't easy. | ئەز دگەل تەمە، بەلێ ب ساناهی نینە.
+w an opinion | بیر و را | e:💭
+w agree | رازیبوون | e:👍
+w true | راست | e:✔
+w useful | ب کێرهاتی | e:🔧
+w dangerous | مەترسیدار | e:⚠
+w a waste of time | دەم ب خۆرایی چوون | e:⏳
+d
+ Bnar: I think social media is a waste of time. | هزر دکەم سۆشیال میدیا دەم ب خۆرایی چوونە.
+ Samad: I'm not sure about that. You can learn a lot there. | ئەز نە یێ پشتراستم. مرۆڤ دشێت گەلەک ل وێرێ فێر ببیت.
+ Bnar: That's true, but many people spend hours on it. | راستە، بەلێ گەلەک خەلک دەمژمێران لێ دبۆرینن.
+ Samad: I agree. In my opinion, thirty minutes a day is enough. | ئەز یێ رازیمە. ب دیتنا من، رۆژێ سیه خولەک بەسن.
+i ئینگلیز کێم جاران ئێکسەر دبێژن No, you're wrong. ئەو دبێژن: I see what you mean, but … (ئەز ژ تە تێدگەهم، بەلێ …).
+x sel I ___ with you. | am agree | *agree | agreeing
+x sel I ___ it's a good idea. (نە) | think not | *don't think | not think
+x sel In my ___, English is easy. | mean | think | *opinion
+x sel How long is enough for Samad? | *thirty minutes a day | two hours a day | thirty hours
+x gap I hope ___ you feel better soon. (کو) = that
+x gap I'm ___ he's at home. (پشتراست) = sure
+x gap You're ___. It's a bad idea. (راست) = right
+x gap I like tea. – ___ do I. = So
+x gap This app is very ___. (ب کێرهاتی) = useful
+x match agree=رازیبوون; true=راست; dangerous=مەترسیدار; an opinion=بیر و را
+x ord I|don't|think|it's|true|. | هزر ناکەم کو راست بیت.
+x ord In|my|opinion|,|it's|too|expensive|. | ب دیتنا من زێدە گرانە.
+x de ئەز دگەل تەمە. (agree) = I agree with you.
+x de هزر دکەم ئەو نەساخە. (نێر) = I think he's ill. / I think he is ill. / I think he's sick.
+
+# 17 | If It Rains … | ئەگەر باران ببارێت: if | think
+> مەرجی ب if بێژی؛ ئەنجامان و سۆزان بدەی
+== دو جۆر | Two kinds of "if"
+t جۆر; نموونە; رامان
+ هەردەم راستە; If you heat ice, it melts.; ئەگەر بەفرێ گەرم بکەی، دبیتە ئاڤ
+ دبیت چێببیت; If it rains, we'll stay at home.; ئەگەر باران ببارێت، دێ ل مال مینین
+b If I|*have|time,|I'll call you. = ئەگەر دەمێ من هەبیت، دێ تەلەفۆنێ بۆ تە کەم.
+r پشتی if کار ب **Present Simple** دهێت، نە will: If it **rains** … (نە: If it will rain). will بتنێ د پارچا دی دا.
+! ئەگەر if ل پێشیێ بیت، فاریزە پێدڤییە: If you're late, call me. = Call me if you're late.
+s If you don't hurry, you'll miss the bus. | ئەگەر لەزێ نەکەی، پاس دێ ژ دەستێ تە چیت.
+s What will you do if you don't pass? | ئەگەر دەرنەچی، دێ چ کەی؟
+s If you need help, ask me! | ئەگەر تە هاریکاری ڤیا، ژ من بپرسە!
+t پەیڤ; رامان; نموونە
+ if; ئەگەر; If I see him, I'll tell him.
+ when; دەمێ (مسۆگەرە); When I get home, I'll cook.
+ unless; ئەگەر نە; I'll go unless it rains.
+ as soon as; هەر کو; I'll call as soon as I arrive.
+w hurry | لەزکرن | e:🏃
+w pass | دەرچوون (ژ ئەزموونێ) | e:✅
+w fail | کەفتن (د ئەزموونێ دا) | e:❌
+w a chance | دەرفەت | e:🍀
+w promise | سۆز | e:🤞
+w probably | ئەگەرەکێ مەزن | e:📊
+z If you want to learn a language, you don't need much money. If you study for only thirty minutes every day, you'll see a big difference after a few months. If you listen to English in the car, you'll learn new words. If you make a mistake, don't worry: everybody does. And if you ever feel tired, remember why you started! | ئەگەر تە بڤێت فێری زمانەکی ببی، گەلەک پارە پێدڤی نینە. ئەگەر هەر رۆژ بتنێ سیه خولەکان بخوینی، پشتی چەند هەیڤەکان دێ جوداهیەکا مەزن بینی. ئەگەر د ترومبێلێ دا گوهداریا ئینگلیزی بکەی، دێ فێری پەیڤێن نوو بی. ئەگەر شاشیەکێ بکەی، خەما نەخۆ: هەمی کەس دکەن. و ئەگەر رۆژەکێ ماندی بووی، بینە بیرا خۆ کا بۆچی تە دەست پێ کر!
+x sel How long should you study every day? | three hours | *thirty minutes | a few months
+x sel If it ___, we'll stay at home. | will rain | rained | *rains
+x sel If you study, you ___ pass. | *'ll | are | do
+x sel I'll go ___ it rains. (ئەگەر نە) | if | *unless | when
+x gap If I ___ time, I'll help you. (have) = have
+x gap If she ___ hurry, she'll be late. (نە) = doesn't
+x gap I'll call you as ___ as I arrive. = soon
+x gap What ___ you do if it snows? = will
+x gap If you ___ tired, go to bed. (be) = are
+x match hurry=لەزکرن; fail=کەفتن; probably=ئەگەرەکێ مەزن; a chance=دەرفەت
+x ord If|it|rains|,|we'll|stay|at|home|. | ئەگەر باران ببارێت، دێ ل مال مینین.
+x ord If|you|need|help|,|ask|me|! | ئەگەر تە هاریکاری ڤیا، ژ من بپرسە!
+x de ئەگەر دەمێ من هەبیت، دێ هێم. = If I have time, I'll come. / If I have time, I will come.
+x de ئەگەر لەزێ نەکەی، دێ درەنگ مینی. = If you don't hurry, you'll be late.
+
+# 18 | Rules: must, have to, mustn't | رێسا: must، have to، mustn't | coach
+> رێسایان بێژی؛ پێدڤییە، قەدەغەیە و نە پێدڤییە ژ ئێک جودا بکەی
+== چار رامان | Four meanings
+t ئینگلیزی; رامان; نموونە
+ must / have to; دڤێت، پێدڤییە; You must wear a seat belt.
+ mustn't; قەدەغەیە; You mustn't smoke here.
+ don't have to; نە پێدڤییە; You don't have to pay.
+ can / may; دەستوورە; You can park here.
+! mustn't و don't have to نە وەکی ئێکن! You **mustn't** come = نابیت بهێی. You **don't have to** come = پێدڤی نینە بهێی (بەلێ دشێی).
+t دەم; نموونە; رامان
+ نوکە (he / she); She has to work on Sunday.; دڤێت ئێکشەمبی کار بکەت
+ بۆری; I had to wait for two hours.; دڤیا دو دەمژمێران بمینمە ل هیڤیێ
+ پرسیار; Do I have to sign here?; دڤێت ل ڤێرێ ئیمزا بکەم؟
+sign House rules|No smoking inside|Quiet hours: 10 pm – 7 am|Please {put rubbish in the bins~put trash in the cans}|Pets are welcome
+w a rule | رێسا | e:📋
+w a {neighbour~neighbor} | جیران | e:👨
+w a seat belt | قایشێ پاراستنێ | v:car
+w noise | دەنگەدەنگ | e:🔊
+w allowed | رێپێدای | e:✅
+w a fine | غەرامە | e:💸
+w {rubbish~trash} | گلێش | v:trashbin
+s You have to be quiet after ten. | پشتی دەمژمێر دەهێ دڤێت بێدەنگ بی.
+s Am I allowed to park here? | دەستوورە ئەز ل ڤێرێ راوەستم؟
+s I'm sorry to bother you, but the music is a bit loud. | ببوورە کو تە تەنگاڤ دکەم، بەلێ موزیک پیچەکێ بلندە.
+d
+ Mr Hill: Good evening. I'm sorry, but your children are very noisy. | ئێڤار باش. ببوورە، بەلێ زارۆکێن هەوە گەلەک دەنگەدەنگێ دکەن.
+ Dilhin: Oh, I'm so sorry! Do you have to get up early? | ئۆ، گەلەک ببوورە! دڤێت هوین زوو رابن؟
+ Mr Hill: Yes, I have to start work at five. | بەلێ، دڤێت دەمژمێر پێنجێ دەست ب کاری بکەم.
+ Dilhin: I'll tell them they mustn't run in the {flat~apartment}. | ئەز دێ بێژمە وان کو نابیت د شوقێ دا ببەزن.
+ Mr Hill: Thank you. That's very kind. | سوپاس. ئەڤە جوانکاریە.
+i {ل بریتانیا ل لایێ چەپێ دهاژۆن، و ژیێ هاژۆتنێ ١٧ سالە~ل ئەمریکا ژیێ هاژۆتنێ ل پتریا ویلایەتان ١٦ سالە، بەلێ بۆ کڕینا ڤەخوارنێن ئەلکۆلی ٢١ سالە}.
+x sel It's free. You ___ pay. | mustn't | *don't have to | must
+x sel No smoking! You ___ smoke here. | don't have to | have to | *mustn't
+x sel She ___ to work today. | have | *has | must
+x sel Can you have a dog in this house? (رێسا) | *yes | no | only at night
+x gap You ___ wear a seat belt. It's the law. = must
+x gap Yesterday I ___ to work late. = had
+x gap ___ I have to pay now? = Do
+x gap You're not ___ to park here. (رێپێدای) = allowed
+x gap He paid a ___ of 50 {pounds~dollars}. (غەرامە) = fine
+x match a rule=رێسا; allowed=رێپێدای; noise=دەنگەدەنگ; a fine=غەرامە
+x ord You|don't|have|to|pay|. | پێدڤی نینە پارەی بدەی.
+x ord Do|I|have|to|sign|here|? | دڤێت ل ڤێرێ ئیمزا بکەم؟
+x de دڤێت ئەز سوبەهی زوو رابم. (have to) = I have to get up early tomorrow.
+x de نابیت ل ڤێرێ جگارێ بکێشی. = You mustn't smoke here. / You can't smoke here.
+
+# 19 | Accidents: I Hurt Myself | رویدان: من خۆ بریندار کر | wave
+> رویدانەکێ ڤەگێڕی؛ تەنگاڤیێ گازی بکەی؛ myself و yourself ب کار بینی
+== خۆ: -self | Reflexive pronouns
+t کەس; خۆ; نموونە
+ I; myself; I cut myself.
+ you; yourself; Look after yourself!
+ he; himself; He hurt himself.
+ she; herself; She burnt herself.
+ it; itself; The door closed itself.
+ we; ourselves; We enjoyed ourselves.
+ you (کۆ); yourselves; Help yourselves!
+ they; themselves; They taught themselves.
+r by myself = ب تنێ: I live **by myself**. د ئینگلیزی دا wash، feel، meet بێ -self ـن: I feel good. (نە: I feel myself good)
+== رویدان | Accidents
+w an accident | رویدان | v:accident
+w an ambulance | ئەمبولانس | e:🚑
+w a fire | ئاگر (رویدان) | e:🔥
+w cut | برین | e:🩹
+w burn | سوتن | e:🔥
+w slip | خشیکین | e:🧊
+w bleed | خوین هاتن | e:🩸
+w broken | شکەستی | e:🦴
+w an emergency | تەنگاڤی | e:🆘
+s He slipped on the ice and broke his leg. | ئەو ل سەر بەفرێ خشیکی و پێ وی شکەست.
+s I burnt my hand while I was cooking. | من دەستێ خۆ سوت دەمێ من خوارن چێدکر.
+s Is anybody hurt? | کەس بریندارە؟
+d
+ Operator: Emergency. Which service do you need? | تەنگاڤی. کیژ خزمەت دڤێت؟
+ Huda: An ambulance, please! My {neighbour~neighbor} fell down the stairs. | ئەمبولانس، ژ کەرەما خۆ! جیرانا من ژ دەرەجکان کەفتە خوارێ.
+ Operator: Is she breathing? | ئەو بێهنێ ددەت؟
+ Huda: Yes, but she can't move her leg and she's bleeding. | بەلێ، بەس نەشێت پێ خۆ بلڤینیت و خوین ژێ دهێت.
+ Operator: What's the address? | ناڤ و نیشان چیە؟
+ Huda: 12 Park Road, second floor. | پارک رۆد ١٢، قاتێ دووێ.
+ Operator: Stay with her. The ambulance is on its way. | ل دەف بمینە. ئەمبولانس ب رێڤەیە.
+i ژمارا تەنگاڤیێ: {ل بریتانیا **٩٩٩** یان ١١٢~ل ئەمریکا **٩١١**}. ب هێمنی بێژە: چ قەومی، ل کیڤە، چەند بریندار. تەلەفۆنێ نەگرە هەتا ئەو نەبێژن.
+x sel She cut ___ with a knife. | himself | *herself | itself
+x sel Help ___ to coffee! (تو) | you | *yourself | myself
+x sel Where did the {neighbour~neighbor} fall? | on the ice | in the street | *down the stairs
+x sel I live by ___. (ب تنێ) | me | *myself | my
+x gap He hurt ___ while he was playing football. = himself
+x gap Call an ___! (🚑) = ambulance
+x gap We really enjoyed ___ at the party. = ourselves
+x gap I fell and ___ my arm. (break) = broke
+x gap The ambulance is on its ___. = way
+x match slip=خشیکین; bleed=خوین هاتن; burn=سوتن; an emergency=تەنگاڤی
+x ord He|slipped|on|the|ice|. | ئەو ل سەر بەفرێ خشیکی.
+x ord Is|anybody|hurt|? | کەس بریندارە؟
+x de من تبلا خۆ بری. = I cut my finger.
+x de ئەز ب تنێ دژیم. = I live by myself. / I live alone.
+
+# 20 | Enjoy Cooking, Want to Cook | حەز ژ چێکرنێ: -ing یان to؟ | think
+> پشتی کاران -ing یان to دروست دانی؛ کاران ب پێشناڤێن خۆ بێژی
+== -ing یان to؟ | Verb patterns
+t پشتی ڤان -ing; پشتی ڤان to
+ enjoy (حەز ژێ کرن); want (ڤیان)
+ finish (خلاسکرن); need (پێدڤیبوون)
+ stop (راوەستاندن); decide (بڕیاردان)
+ mind (ئاریشە نەبوون); hope (هیڤیکرن)
+ don't mind; plan (پلان دانان)
+ {practise~practice} (راهێنان); learn (فێربوون)
+ پشتی پێشناڤان: good at …; would like (ب رێز ڤیان)
+r like، love، hate، start هەردوو دروستن: I like **cooking** = I like **to cook**.
+s I enjoy reading in the evening. | ئێڤاران ئەز حەز ژ خواندنێ دکەم.
+s We decided to stay at home. | مە بڕیار دا ل مال بمینین.
+s Do you mind opening the window? | بۆ تە ئاریشە نینە پەنجەرێ ڤەکەی؟
+s She's good at drawing. | ئەو د وێنەکێشانێ دا یا باشە.
+== کار و پێشناڤ | Verb + preposition
+t کار; نموونە; رامان
+ wait for; I'm waiting for the bus.; ل هیڤیێ مان
+ listen to; Listen to me!; گوهداریکرن
+ look at; Look at this picture!; سەحکرن
+ look for; I'm looking for a job.; گەڕیان ل
+ look after; She looks after her mother.; چاڤدێریکرن
+ think about; What are you thinking about?; هزرکرن ل
+ talk to / about; We talked about work.; ئاخفتن دگەل / ل سەر
+ interested in; I'm interested in history.; گرنگیدان ب
+ afraid of; He's afraid of dogs.; ترسیان ژ
+ good at; I'm good at {maths~math}.; باش بوون د … دا
+! د پرسیارێ دا پێشناڤ دچیتە **دووماهیێ**: What are you waiting **for**? Who are you talking **to**?
+d
+ Avin: What are you interested in, Poya? | تو گرنگیێ ددەیە چ، پۆیا؟
+ Poya: Photography. I'd like to buy a better camera. | وێنەگرتنێ. من دڤێت کامیرەیەکا باشتر بکڕم.
+ Avin: You're really good at taking photos of people. | تو ب راستی د گرتنا وێنەیێن خەلکی دا یێ باشی.
+ Poya: Thanks! I enjoy talking to them, too. | سوپاس! ئەز حەز ژ ئاخفتنا دگەل وان ژی دکەم.
+x sel I enjoy ___ to music. | listen | to listen | *listening
+x sel She wants ___ a doctor. | being | *to be | be
+x sel What are you looking ___? – My keys. | at | after | *for
+x sel He's good ___ football. | in | *at | on
+x gap We decided ___ go by train. = to
+x gap I finished ___ my homework. (do) = doing
+x gap Are you interested ___ art? = in
+x gap Who are you waiting ___? = for
+x gap Can you look ___ my cat this weekend? (چاڤدێری) = after
+x match look for=گەڕیان ل; look after=چاڤدێریکرن; wait for=ل هیڤیێ مان; look at=سەحکرن
+x ord What|are|you|thinking|about|? | تو هزرا خۆ د چ دا دکەی؟
+x ord She|enjoys|playing|the|guitar|. | ئەو حەز ژ گیتارێ دکەت.
+x de من دڤێت فێری ئینگلیزی ببم. = I want to learn English.
+x de ئەز ل کارەکی دگەڕم. = I'm looking for a job.
+
+# 21 | Review 3 | پێداچوونا ٣: وانێن ١٥–٢٠ | happy
+> وانێن ١٥ هەتا ٢٠ تاقی بکەی؛ رستێن درێژ ب if، because و although چێکەی
+== ئەز دشێم … | I can …
+rev 15 هۆکاری ب because و so بێژم; 16 هزرا خۆ ب رێز بێژم; 17 ب if ل سەر پاشەرۆژێ بئاخڤم; 18 mustn't و don't have to ژ ئێک جودا بکەم; 19 رویدانەکێ بێژم و تەنگاڤیێ گازی بکەم; 20 پشتی کاران -ing یان to دروست دانم
+== پێکڤە بخوینە | Reading
+z Question: I work a lot and in the evening I'm so tired that I just lie on the sofa. I know I should do more sport, but I don't enjoy doing it by myself. What do you do when you don't have any energy? Bnar | پرسیار: ئەز گەلەک کار دکەم و ئێڤاران هند ماندیمە کو بتنێ ل سەر قەنەفێ درێژ دبم. دزانم باشترە پتر وەرزشێ بکەم، بەلێ حەز ناکەم ب تنێ بکەم. هوین چ دکەن دەمێ وزەیا هەوە نەبیت؟ بنار
+z Answer: Hi Bnar, I had the same problem! I think it's easier if you do it with a friend. You don't have to run ten {kilometres~kilometers}. If you walk for only twenty minutes a day, you'll feel better after two weeks. I go swimming with my {neighbour~neighbor} every Monday. Although I'm sometimes tired, I always go because she's waiting for me! Good luck, Dilhin | بەرسڤ: سلاڤ بنار، من ژی هەمان ئاریشە هەبوو! هزر دکەم ب ساناهیترە ئەگەر دگەل هەڤالەکی بکەی. پێدڤی نینە دەه کیلۆمەتران ببەزی. ئەگەر رۆژێ بتنێ بیست خولەکان ب پێیان بچی، پشتی دو حەفتیان دێ باشتر بی. ئەز هەر دوشەمبی دگەل جیرانا خۆ دچمە مەلەڤانیێ. هەرچەندە هندەک جاران ئەز یا ماندیمە، هەردەم دچم چونکی ئەو ل هیڤیا منە! سەرکەفتن، دلهین
+x sel What is Bnar's problem? | She has too much time. | *She doesn't like doing sport alone. | She can't swim.
+x sel What does Dilhin do on Mondays? | She runs. | She works. | *She goes swimming.
+x sel Why does Dilhin always go? | *Her {neighbour~neighbor} is waiting. | She's never tired. | It's free.
+x sel You ___ to run. Walking is enough. | mustn't | *don't have | shouldn't
+x gap If you ___ every day, you'll feel better. (walk) = walk
+x gap I went to work ___ I was ill. (هەرچەندە) = although / though
+x gap I enjoy ___ new people. (meet) = meeting
+x gap He taught ___ to play the guitar. = himself
+x gap I don't ___ it's a good idea. = think
+x gap You ___ use your phone in the exam! (قەدەغە) = mustn't / can't
+x ord If|you|don't|hurry|,|you'll|miss|the|bus|. | ئەگەر لەزێ نەکەی، پاس دێ ژ دەستێ تە چیت.
+x ord We|decided|to|stay|at|home|. | مە بڕیار دا ل مال بمینین.
+x match useful=ب کێرهاتی; promise=سۆز; an ambulance=ئەمبولانس; abroad=دەرڤەی وەلاتی
+x de تو یێ دروستی. = You're right. / You are right.
+x de ئەو ل دایکا خۆ چاڤدێریێ دکەت. (مێ، look after) = She looks after her mother.

@@ -1,0 +1,308 @@
+# 29 | Eine Reise planen | پلانا گەشتێ | jump
+> گەشتەکێ پلان بکەی و بلیتێ بکڕی؛ nach، in، an دروست بێژی
+== بۆ کیڤە؟ | Wohin?
+t Wohin?; Wo?; رامان
+ nach Berlin / nach Italien; in Berlin / in Italien; باژێڕ و وەلات (بێ ئارتیکل)
+ in die Türkei / in die Schweiz; in der Türkei / in der Schweiz; وەلات ب ئارتیکل
+ ans Meer; am Meer; دەریا
+ in die Berge; in den Bergen; چیا
+ an den See; am See; گۆل (دەریاچە)
+ aufs Land; auf dem Land; گوندنشینی
+ nach Hause; zu Hause; مال
+r nach بۆ باژێڕان و پتریا وەلاتان. ئەگەر وەلات ئارتیکل هەبیت (die Türkei, die Schweiz, der Irak, die USA)، **in** دهێت: in **den** Irak، in **die** USA.
+s Im Sommer fahren wir ans Meer. | هاڤینێ ئەم دچینە دەریایێ.
+s Ich war noch nie in den Bergen. | ئەز چ جاران نەبوویمە چیایان.
+== ل نڤیسینگەها گەشتان | Im Reisebüro
+w die Reise, -n | گەشت | v:suitcase
+w die Hinfahrt | چوون | v:train
+w die Rückfahrt | زڤڕین | e:↩
+w hin und zurück | چوون و زڤڕین | e:🔄
+w die Unterkunft, ¨-e | جهێ مانێ | v:hotel
+w die Halbpension | نیڤ خوارن (تێشت + شیڤ) | e:🍽
+w der Reiseführer, - | رێبەرێ گەشتێ | e:📖
+w die Fähre, -n | عەبارە (پاپۆر) | v:sea
+w buchen | حجزکرن | e:📅
+w stornieren | هەلوەشاندن (حجز) | e:❌
+w das Gepäck | جانتە و بار | v:suitcase
+s Ich möchte eine Reise nach Wien buchen. | من دڤێت گەشتەکێ بۆ ڤیەنایێ حجز بکەم.
+s Einmal nach München, hin und zurück, bitte. | بلیتەک بۆ میونخێ، چوون و زڤڕین، ژ کەرەما خۆ.
+s Muss ich umsteigen? – Ja, in Köln. | دڤێت بگوهۆڕم؟ – بەلێ، ل کۆلنێ.
+d
+ Frau Meier: Guten Tag. Wohin möchten Sie reisen? | رۆژ باش. هوین دخوازن گەشتێ بکەنە کیڤە؟
+ Samad: In die Türkei, ans Meer. Für zwei Personen. | تورکیایێ، بۆ دەریایێ. بۆ دو کەسان.
+ Frau Meier: Wann und wie lange? | کەنگی و چەند؟
+ Samad: Im Juli, für zehn Tage. Was kostet das ungefähr? | ل تیرمەهێ، بۆ دەه رۆژان. نێزیکی چەند دبیت؟
+ Frau Meier: Mit Flug und Halbpension 780 Euro pro Person. | دگەل فرۆکێ و نیڤ خوارنێ ٧٨٠ یۆرۆ بۆ هەر کەسەکی.
+ Samad: Gut, das buchen wir. | باشە، ئەم وێ حجز دکەین.
+i ل ئەلمانیا دەمێ تو بلیتا شەمەندەفەرێ زوو دکڕی (Sparpreis)، گەلەک هەرزانترە. بەلێ هنگێ تو دشێی بتنێ ب وێ شەمەندەفەرێ بچی.
+x sel Wir fahren ___ Italien. | in | *nach | an
+x sel Ich fliege ___ Türkei. | nach der | nach | *in die
+x sel Im Urlaub waren wir ___ Meer. | ans | *am | im
+x sel چوون و زڤڕین: | umsteigen | Halbpension | *hin und zurück
+x gap Am Wochenende fahren wir in ___ Berge. = die
+x gap Er wohnt auf dem ___, nicht in der Stadt. = Land
+x gap Ich möchte ein Zimmer ___. (حجز) = buchen
+x gap Ich gehe jetzt ___ Hause. = nach
+x gap Muss ich in Köln ___? (گوهۆڕین) = umsteigen
+x match stornieren=هەلوەشاندن; das Gepäck=جانتە و بار; die Unterkunft=جهێ مانێ; die Reise=گەشت
+x ord Im|Sommer|fahren|wir|ans|Meer|. | هاڤینێ ئەم دچینە دەریایێ.
+x ord Ich|möchte|eine|Reise|buchen|. | من دڤێت گەشتەکێ حجز بکەم.
+x de ئەم دچینە چیایان. = Wir fahren in die Berge.
+x de ئەز چ جاران ل بەرلینێ نەبوویمە. (noch nie) = Ich war noch nie in Berlin.
+
+# 30 | Essen aus aller Welt: frisches Brot | خوارنا جیهانێ: frisches Brot | gift
+> خوارنان وەسف بکەی بێ ئارتیکل؛ چێژ و تامێ بێژی؛ ل بازاری بکڕی
+== رەوش بێ ئارتیکل | Adjektive ohne Artikel
+p بێ ئارتیکل، رەوش دووماهیا ئارتیکلی وەردگریت:
+t رەگەز; ئارتیکل; بێ ئارتیکل; دگەل mit (Dativ)
+ نێر; d**er** Käse; frisch**er** Käse; mit frisch**em** Käse
+ مێ; di**e** Milch; frisch**e** Milch; mit frisch**er** Milch
+ بێلایەن; da**s** Brot; frisch**es** Brot; mit frisch**em** Brot
+ کۆ; di**e** Eier; frisch**e** Eier; mit frisch**en** Eiern
+r ئەگەر تو ئارتیکلی بزانی، تو دووماهیێ ژی دزانی: de**r** ➔ -e**r**، da**s** ➔ -e**s**، di**e** ➔ -**e**. د Akkusativ دا نێر -en: Ich kaufe frisch**en** Käse.
+== تام و خوارن | Geschmack
+w süß | شیرین | e:🍭
+w sauer | ترش | e:🍇
+w salzig | سوێر | e:🧂
+w scharf | تیژ | e:🌶
+w bitter | تەحل | v:coffee
+w frisch | تازە | e:🥦
+w roh | خاڤ | e:🍖
+w gebraten | قەلاندی | v:pan
+w das Rindfleisch | گۆشتێ گای | e:🍖
+w das Lammfleisch | گۆشتێ بەرخی | e:🍖
+w das Gewürz, -e | بهارات | e:🌿
+w das Getreide | دەخل | e:🌾
+s Ich hätte gern 200 Gramm schwarze Oliven. | ٢٠٠ گرام زەیتوونێن رەش، ژ کەرەما خۆ.
+s Isst du gern scharfes Essen? | تو حەز ژ خوارنا تیژ دکەی؟
+s Tee mit frischer Minze schmeckt am besten. | چای دگەل نەعنا تازە ژ هەمییان ب تامترە.
+d
+ Verkäufer: Was darf es sein? | چ دڤێت؟
+ Huda: Ein Kilo rote Äpfel und frischen Spinat, bitte. | کیلۆیەکا سێڤێن سۆر و سپیناخا تازە، ژ کەرەما خۆ.
+ Verkäufer: Gern. Möchten Sie unseren Käse probieren? | ب کەیف. هوین دخوازن پەنیرێ مە تاقی بکەن؟
+ Huda: Hm, lecker! Der ist ein bisschen salzig, aber gut. | هم، ب تامە! پیچەکێ سوێرە، بەلێ باشە.
+i Was darf es sein? پرسیارا فرۆشیارییە ل بازاری و نانپێژخانێ. بەرسڤ: Ich hätte gern … یان Ich nehme …
+x sel Ich trinke gern ___ Milch. | kaltes | *kalte | kalter
+x sel Das ist ___ Brot. | *frisches | frischer | frische
+x sel Zitronen sind ___. | süß | *sauer | salzig
+x sel Ich esse Brot mit ___ Käse. | frischer | frisches | *frischem
+x gap Ich kaufe grün___ Tee. = en
+x gap Das ist gut___ Fleisch. = es
+x gap Wir brauchen frisch___ Eier. = e
+x gap Chili ist sehr ___. (تیژ) = scharf
+x gap Der Salat mit rot___ Zwiebeln schmeckt gut. = en
+x match bitter=تەحل; salzig=سوێر; roh=خاڤ; das Gewürz=بهارات
+x ord Isst|du|gern|scharfes|Essen|? | تو حەز ژ خوارنا تیژ دکەی؟
+x ord Ich|hätte|gern|frisches|Brot|. | من نانێ تازە دڤێت، ژ کەرەما خۆ.
+x de ئەز حەز ژ چایا رەش دکەم. = Ich trinke gern schwarzen Tee. / Ich mag schwarzen Tee.
+x de ئەڤە گەلەک شیرینە. = Das ist sehr süß.
+
+# 31 | An der Ampel vorbei: In der Stadt | رێک د باژێڕی دا | coach
+> رێکێ ب هویری نیشا بدەی: durch، über، entlang، vorbei، gegenüber
+== پێشناڤێن رێکێ | Wegbeschreibung
+t پێشناڤ; حالەت; نموونە; رامان
+ durch; Akk.; durch den Park; د ناڤ پارکێ را
+ über; Akk.; über die Brücke; د سەر پرێ را
+ … entlang; Akk.; den Fluss entlang; ب درێژاهیا رووباری
+ um … (herum); Akk.; um die Ecke; ل دۆر گۆشەی
+ gegen; Akk.; gegen einen Baum; ل دارەکێ (دان)
+ an … vorbei; Dat.; an der Schule vorbei; د بەر قوتابخانێ را
+ gegenüber (von); Dat.; gegenüber vom Rathaus; بەرامبەر شارەوانیێ
+ bis zu; Dat.; bis zur Kreuzung; هەتا چارڕێ
+ von … aus; Dat.; vom Bahnhof aus; ژ وێستگەهێ
+r Dativ یێ ژبەرکرنێ: **aus, bei, mit, nach, seit, von, zu, gegenüber**. Akkusativ: **durch, für, gegen, ohne, um**.
+== ل باژێڕی | In der Stadt
+w die Kreuzung, -en | چارڕێ | v:road
+w die Brücke, -n | پر | v:bridge
+w das Rathaus, ¨-er | شارەوانی | e:🏛
+w die Ampel, -n | ترافیک لایت | v:trafficlight
+w der Kreisverkehr | فلکە | e:🔄
+w der Zebrastreifen, - | رێکا پەیایان | e:🚸
+w der Fluss, ¨-e | رووبار | e:🌊
+w die Ecke, -n | گۆشە | e:📐
+w der Fußgänger, - | پەیا | e:🚶
+s Gehen Sie über die Brücke und dann den Fluss entlang. | د سەر پرێ را هەرن و پاشی ب درێژاهیا رووباری.
+s Die Bank ist gleich um die Ecke. | بانک هەر ل پشت گۆشەییە.
+s Fahren Sie im Kreisverkehr die zweite Ausfahrt raus. | ل فلکێ، دەرکەفتنا دووێ دەربکەڤن.
+d
+ Bnar: Entschuldigung, wie komme ich zum Rathaus? | ببوورە، چاوا بچمە شارەوانیێ؟
+ Mann: Gehen Sie durch den Park bis zur Kreuzung. | د ناڤ پارکێ را هەرن هەتا چارڕێ.
+ Bnar: Durch den Park, gut. Und dann? | د ناڤ پارکێ را، باشە. و پاشی؟
+ Mann: Dann links, an der Apotheke vorbei. Das Rathaus ist gegenüber von der Post. | پاشی چەپێ، د بەر دەرمانخانێ را. شارەوانی بەرامبەر پۆستێیە.
+ Bnar: Ist das weit? | دوورە؟
+ Mann: Nein, zu Fuß zehn Minuten. | نەخێر، ب پێیان دەه خولەک.
+i ل ئەلمانیا چوون ب سۆر د سەر رێکێ را، ب تایبەت ل پێش چاڤێن زارۆکان، ب بێ رێزی دهێتە دیتن، و ٥ یۆرۆ غەرامەیە.
+x sel Gehen Sie ___ den Park. | über | an | *durch
+x sel Gehen Sie an ___ Schule vorbei. | die | *der | den
+x sel Die Post ist ___ von der Bank. | entlang | vorbei | *gegenüber
+x sel Wo ist das Rathaus? | im Park | *gegenüber von der Post | an der Kreuzung
+x gap Gehen Sie die Straße ___! (ب درێژاهی) = entlang
+x gap Fahren Sie bis ___ Kreuzung. (zu + der) = zur
+x gap Gehen Sie ___ die Brücke. = über
+x gap Die Bäckerei ist gleich ___ die Ecke. = um
+x gap Das Auto ist gegen ___ Baum gefahren. (ein) = einen
+x match die Brücke=پر; die Ampel=ترافیک لایت; das Rathaus=شارەوانی; der Fluss=رووبار
+x ord Gehen|Sie|an|der|Apotheke|vorbei|. | د بەر دەرمانخانێ را هەرن.
+x ord Die|Bank|ist|um|die|Ecke|. | بانک ل پشت گۆشەییە.
+x de د ناڤ پارکێ را هەرە! (du) = Geh durch den Park!
+x de چاوا بچمە وێستگەهێ؟ (Bahnhof) = Wie komme ich zum Bahnhof?
+
+# 32 | Als ich klein war … | دەمێ ئەز بچویک: als یان wenn؟ | think
+> چیرۆکا ژیانا خۆ ڤەگێڕی؛ als، wenn، seit، bis و bevor ب کار بینی
+== als یان wenn؟ | Eine Mal oder jedes Mal
+t پەیڤ; کەنگی؟; نموونە; رامان
+ als; بۆری، جارەکێ; Als ich 18 war, bin ich nach Köln gezogen.; دەمێ ئەز ١٨ سالی بووم …
+ wenn; بۆری، گەلەک جاران; (Immer) wenn es geregnet hat, haben wir gelesen.; هەر دەمێ …
+ wenn; نوکە و بهێت; Wenn ich Zeit habe, rufe ich an.; دەمێ / ئەگەر …
+r جارەکێ د بۆری دا = **als**. هەمی یێن دی = **wenn**.
+b 1 Als ich klein war,|2* haben|wir auf dem Land|gewohnt. = دەمێ ئەز بچویک، ئەم ل گوندی دژیاین.
+== پەیڤێن دەمی | Zeitangaben
+t ئەلمانی; رامان; نموونە
+ seit (+ Dat.); ژ … وەرە (هێشتا); Ich lebe seit einem Jahr hier.
+ vor (+ Dat.); بەری; Ich bin vor einem Jahr gekommen.
+ bis; هەتا; Ich bleibe bis Sonntag.
+ ab / von … an; ژ … پێڤە; Ab Montag arbeite ich.
+ über (+ Akk.); پتر ژ; Ich warte schon über eine Stunde.
+ damals; وی دەمی; Damals gab es kein Internet.
+ bevor; بەری کو; Bevor ich schlafe, lese ich.
+! seit + Präsens! Ich **wohne** seit zwei Jahren hier. (نە: habe gewohnt) چونکی هێشتا بەردەوامە.
+w die Jugend | گەنجی | e:👦
+w umziehen | مال ڤەگوهاستن | v:movebox
+w heiraten | زەواج کرن | v:weddingrings
+w geboren | ژدایکبووی | v:baby
+w die Heimat | وەلات / نیشتیمان | e:🏡
+w vermissen | بیرکرن (بیرا … کرن) | e:💔
+s Wo bist du geboren? – Ich bin in Zaxo geboren. | تو ل کیڤە ژدایکبووی؟ – ئەز ل زاخۆ ژدایک بوویمە.
+s Ich vermisse meine Heimat. | ئەز بیرا وەلاتێ خۆ دکەم.
+z Mein Großvater ist 1950 in einem kleinen Dorf in den Bergen geboren. Als er ein Kind war, gab es dort keine Schule. Wenn es im Winter geschneit hat, konnte niemand das Dorf verlassen. Mit zwanzig ist er in die Stadt gezogen und hat eine Bäckerei aufgemacht. Als er meine Großmutter getroffen hat, war er 24. Sie sind seit fünfzig Jahren verheiratet und trinken jeden Morgen zusammen Tee. | باپیرێ من سالا ١٩٥٠ ل گوندەکێ بچویک ل چیایان ژدایک بوویە. دەمێ ئەو زارۆک، ل وێرێ قوتابخانە نەبوو. هەر دەمێ زڤستانێ بەفر دباری، کەسێ نەدشیا ژ گوندی دەربکەڤیت. د بیست سالیێ دا ئەو چوو باژێڕی و نانپێژخانەک ڤەکر. دەمێ وی داپیرا من دیتی، ئەو ٢٤ سالی بوو. ئەو ژ پێنجی سالان وەرە زەواجکرینە و هەر سپێدە پێکڤە چایێ ڤەدخۆن.
+x sel Was hat der Großvater in der Stadt gemacht? | eine Schule | *eine Bäckerei aufgemacht | ein Café gekauft
+x sel Wie alt war er, als er die Großmutter getroffen hat? | 20 | *24 | 50
+x sel ___ ich sechs war, bin ich in die Schule gekommen. | Wenn | *Als | Bevor
+x sel Ich wohne ___ drei Jahren in Bonn. | vor | bis | *seit
+x gap Immer ___ ich bei Oma war, gab es Kuchen. = wenn
+x gap Wir haben ___ zehn Jahren geheiratet. (بەری) = vor
+x gap Ich bin 1998 in Duhok ___. = geboren
+x gap ___ ich schlafe, putze ich die Zähne. (بەری کو) = Bevor
+x gap Ich bleibe noch ___ Sonntag. (هەتا) = bis
+x match damals=وی دەمی; die Heimat=وەلات / نیشتیمان; heiraten=زەواج کرن; vermissen=بیرکرن
+x ord Als|ich|klein|war|,|haben|wir|auf|dem|Land|gewohnt|. | دەمێ ئەز بچویک، ئەم ل گوندی دژیاین.
+x ord Ich|wohne|seit|zwei|Jahren|hier|. | ئەز ژ دو سالان وەرە ل ڤێرێ دژیم.
+x de دەمێ ئەز زارۆک، مە چ مۆبایل نەبوون. (Handys) = Als ich ein Kind war, hatten wir keine Handys. / Als ich Kind war, hatten wir keine Handys.
+x de ئەز ل هەولێرێ ژدایک بوویمە. = Ich bin in Erbil geboren.
+
+# 33 | Bank, Post und Amt: lassen | بانک، پۆست و دائیرە: lassen | coach
+> ل بانکێ و دائیرێ کارێ خۆ بکەی؛ بێژی کەسەکێ دی کارەکی بۆ تە دکەت: lassen
+== lassen: ب کەسەکی دانە کرن | etwas machen lassen
+b 1 Ich|2* lasse|mein Auto|reparieren. = ئەز ترومبێلا خۆ ددەمە چاککرن. (کەسەکێ دی چاک دکەت)
+t کەس; lassen; کەس; lassen
+ ich; lasse; wir; lassen
+ du; lässt; ihr; lasst
+ er / sie; lässt; sie / Sie; lassen
+s Ich lasse mir die Haare schneiden. | ئەز پرچا خۆ ددەمە برین.
+s Lass mich mal sehen! | بهێلە ببینم!
+s Lass uns gehen! | دا بچین!
+r lassen + کار (Infinitiv) ل دووماهیێ: Er **lässt** die Heizung **reparieren**.
+== ل بانکێ | Auf der Bank
+w das Konto, die Konten | حیسابێ بانکێ | v:bank
+w die Überweisung, -en | حەوالە | e:💸
+w die EC-Karte, -n | کارتا بانکێ | v:bankcard
+w der Geldautomat, -en | ATM | v:atm
+w die Gebühr, -en | کرێ (رەسم) | e:💶
+w die Geheimzahl, -en | ژمارا نهێنی (PIN) | e:🔐
+w abheben | پارە دەرئینان | v:money
+w einzahlen | پارە دانان | v:piggybank
+w unterschreiben | ئیمزاکرن | v:pen
+s Ich möchte ein Konto eröffnen. | من دڤێت حیسابەکێ ڤەکەم.
+s Könnten Sie bitte hier unterschreiben? | دشێن ل ڤێرێ ئیمزا بکەن؟
+== ل دائیرێ | Auf dem Amt
+w der Ausweis, -e | ناسنامە | v:idcard
+w die Anmeldung, -en | خۆتۆمارکرن | v:checklist
+w verlängern | درێژکرن (دەمی) | e:📅
+w ausfüllen | تژیکرن (فۆرم) | e:✍
+w gültig | دروست (دەم نەبۆری) | e:✅
+d
+ Beamtin: Was kann ich für Sie tun? | چ دشێم بۆ هەوە بکەم؟
+ Metin: Ich möchte meinen Ausweis verlängern lassen. | من دڤێت دەمێ ناسناما خۆ بدەمە درێژکرن.
+ Beamtin: Haben Sie ein Foto dabei? | وێنەیەک دگەل هەوەیە؟
+ Metin: Ja, hier. Wie lange dauert das? | بەلێ، فەرموو. چەند ڤەدکێشیت؟
+ Beamtin: Etwa drei Wochen. Bitte füllen Sie dieses Formular aus. | نێزیکی سێ حەفتیان. ژ کەرەما خۆ ڤێ فۆرمێ تژی بکەن.
+i دەمێ ل ئەلمانیا مال ڤەدگوهێزی، دڤێت د ناڤ دو حەفتیان دا خۆ ل باژێڕی تۆمار بکەی (Anmeldung). بێ وێ حیسابێ بانکێ و گەلەک تشتێن دی زەحمەت دبن.
+x sel Ich ___ mein Fahrrad reparieren. | lässt | *lasse | lassen
+x sel پارە دەرئینان ژ ATM: | einzahlen | *abheben | überweisen
+x sel Er lässt sich die Haare ___. | geschnitten | schneidet | *schneiden
+x sel Mein Ausweis ist nicht mehr ___. | *gültig | kaputt | offen
+x gap Bitte ___ Sie hier. (ئیمزا) = unterschreiben
+x gap Ich möchte ein ___ eröffnen. = Konto
+x gap Wo ___ du deine Haare schneiden? = lässt
+x gap ___ uns ins Kino gehen! (du) = Lass
+x gap Bitte füllen Sie das Formular ___. = aus
+x match die Gebühr=کرێ (رەسم); die Überweisung=حەوالە; verlängern=درێژکرن; der Ausweis=ناسنامە
+x ord Ich|lasse|mein|Auto|reparieren|. | ئەز ترومبێلا خۆ ددەمە چاککرن.
+x ord Bitte|füllen|Sie|dieses|Formular|aus|. | ژ کەرەما خۆ ڤێ فۆرمێ تژی بکەن.
+x de من دڤێت حیسابەکێ ڤەکەم. = Ich möchte ein Konto eröffnen.
+x de دا بچین! (du) = Lass uns gehen!
+
+# 34 | Medien und Internet: trotzdem | میدیا و ئینتەرنێت: trotzdem | talk
+> ل سەر مۆبایل و ئینتەرنێتێ بئاخڤی؛ دگەل هندێ ژی: trotzdem
+== trotzdem: دگەل هندێ ژی | Gegensatz
+b 1 Es ist spät,|1 trotzdem|2* sieht|Zana|fern. = درەنگە، دگەل هندێ ژی زانا تەلەڤزیۆنێ دبینیت.
+t پەیڤ; رامان; نموونە
+ deshalb; لەوما; Ich bin müde, deshalb gehe ich ins Bett.
+ trotzdem; دگەل هندێ ژی; Ich bin müde, trotzdem lerne ich noch.
+ aber; بەلێ; Ich bin müde, aber ich lerne noch.
+r trotzdem و deshalb جهێ ئێکێ دگرن، لەوما **کار ئێکسەر** پشتی وان دهێت. aber جهـ ناگریت.
+== میدیا | Medien
+w die Nachricht, -en | نامە / نوچە | e:💬
+w die Zeitung, -en | رۆژنامە | e:📰
+w die Sendung, -en | بەرنامە (TV) | e:📺
+w das Passwort, ¨-er | پەیڤا نهێنی | e:🔑
+w die Datei, -en | فایل | e:📁
+w das Netz | تۆر / ئینتەرنێت | e:📶
+w der Akku, -s | پاتری | e:🔋
+w herunterladen | داونلۆدکرن | e:📥
+w hochladen | ئەپلۆدکرن | e:📤
+w löschen | ژێبرن | e:🗑
+w speichern | پاراستن (فایل) | e:💾
+w aufladen | شەحنکرن | v:charger
+s Ich habe kein Netz. | تۆر ل دەف من نینە.
+s Kannst du mir das Foto schicken? | دشێی وێنەی بۆ من بهنێری؟
+s Ich habe die App heruntergeladen. | من ئەپ داونلۆد کر.
+s Mein Akku ist leer. Hast du ein Ladekabel? | پاتریا من ڤالایە. تە وایەرێ شەحنێ هەیە؟
+z Viele Menschen schauen über hundertmal am Tag auf ihr Handy. Sie wissen, dass das nicht gesund ist, trotzdem machen sie es. Metin hat im letzten Monat etwas Neues probiert: Ab 21 Uhr liegt sein Handy in der Küche. Zuerst war es schwer, weil er immer seine Nachrichten lesen wollte. Jetzt schläft er besser und hat in vier Wochen zwei Bücher gelesen. | گەلەک مرۆڤ رۆژێ پتر ژ سەد جاران سەحدکەنە مۆبایلا خۆ. ئەو دزانن کو ئەڤە نە یا ساخلەمە، دگەل هندێ ژی دکەن. مەتینی هەیڤا بۆری تشتەکێ نوو تاقی کر: ژ دەمژمێر ٢١ێ پێڤە مۆبایلا وی ل مەتبەخێیە. پێشی زەحمەت بوو، چونکی هەردەم دڤیا نامێن خۆ بخوینیت. نوکە باشتر دنڤیت و د چار حەفتیان دا دو پەرتووک خواندن.
+i ل ئەلمانیا پاراستنا داتایان (Datenschutz) گەلەک گرنگە. بەری تو وێنەیێ کەسەکی بەلاڤ بکەی، دڤێت دەستووریێ ژێ وەرگری.
+x sel Wo liegt Metins Handy am Abend? | im Schlafzimmer | *in der Küche | im Büro
+x sel Warum war es zuerst schwer? | Er hatte keine Bücher. | *Er wollte Nachrichten lesen. | Er war krank.
+x sel Es regnet, ___ gehen wir spazieren. | deshalb | *trotzdem | weil
+x sel Der Akku ist leer. Ich muss das Handy ___. | löschen | hochladen | *aufladen
+x gap Ich bin krank, ___ gehe ich zur Arbeit. (دگەل هندێ ژی) = trotzdem
+x gap Ich habe mein ___ vergessen. (پەیڤا نهێنی) = Passwort
+x gap Du solltest die Datei ___, sonst ist sie weg. (پاراستن) = speichern
+x gap Hast du die App schon ___? (herunterladen) = heruntergeladen
+x gap Hier gibt es kein ___. (📶) = Netz
+x match löschen=ژێبرن; die Zeitung=رۆژنامە; hochladen=ئەپلۆدکرن; die Datei=فایل
+x ord Ich|bin|müde|,|trotzdem|lerne|ich|noch|. | ئەز یێ ماندیمە، دگەل هندێ ژی هێشتا دخوینم.
+x ord Kannst|du|mir|das|Foto|schicken|? | دشێی وێنەی بۆ من بهنێری؟
+x de پاتریا من ڤالایە. = Mein Akku ist leer.
+x de سارە، دگەل هندێ ژی ئەم دچینە دەرڤە. (raus) = Es ist kalt, trotzdem gehen wir raus.
+
+# 35 | Wiederholung 5 | پێداچوونا ٥: وانێن ٢٩–٣٤ | happy
+> وانێن ٢٩ هەتا ٣٤ تاقی بکەی؛ گەشت، رێک، چیرۆک و دائیرە
+== ئەز دشێم … | Ich kann …
+rev 29 گەشتەکێ پلان بکەم; 30 خوارنان بێ ئارتیکل وەسف بکەم; 31 رێکێ ب هویری نیشا بدەم; 32 ب als و wenn چیرۆکا خۆ بێژم; 33 ل بانکێ و دائیرێ بئاخڤم; 34 trotzdem و deshalb ژ ئێک جودا بکەم
+== پێکڤە بخوینە | Lesen
+z Hallo Safin, viele Grüße aus der Schweiz! Wir sind seit fünf Tagen in den Bergen. Am ersten Tag hat es stark geregnet, trotzdem sind wir gewandert. Als wir oben waren, ist die Sonne herausgekommen. Das war wunderschön! Gestern sind wir den See entlang bis zu einem kleinen Dorf gelaufen. Dort haben wir frisches Brot mit warmem Käse gegessen. Leider ist mein Handy ins Wasser gefallen. Ich lasse es zu Hause reparieren. Bis bald, dein Hamid | سلاڤ سەفین، گەلەک سلاڤ ژ سویسرایێ! ئەم ژ پێنج رۆژان وەرە ل چیایاینە. رۆژا ئێکێ گەلەک باران باری، دگەل هندێ ژی ئەم ب پێیان گەڕیاین. دەمێ ئەم گەهشتینە سەری، رۆژ دەرکەفت. گەلەک جوان بوو! دوهی ئەم ب درێژاهیا گۆلێ چووین هەتا گوندەکێ بچویک. ل وێرێ مە نانێ تازە دگەل پەنیرێ گەرم خوار. مخابن مۆبایلا من کەفتە د ئاڤێ دا. ئەز دێ ل مال وێ دەمە چاککرن. هەتا نێزیک، حەمیدێ تە
+x sel Wo ist Hamid? | am Meer | *in den Bergen | in der Türkei
+x sel Wie war das Wetter am ersten Tag? | *Es hat geregnet. | Die Sonne hat geschienen. | Es hat geschneit.
+x sel Was macht Hamid mit dem Handy? | Er kauft ein neues. | *Er lässt es reparieren. | Er verkauft es.
+x sel Wir fliegen ___ die USA. | nach | *in | an
+x gap ___ ich zehn war, hatte ich einen Hund. = Als
+x gap Ich trinke gern heiß___ Tee. = en
+x gap Gehen Sie an ___ Post vorbei. (die) = der
+x gap Ich lerne ___ einem Jahr Deutsch. (ژ … وەرە) = seit
+x gap Das Restaurant ist teuer, ___ ist es immer voll. = trotzdem
+x gap Er ___ sein Auto waschen. (lassen) = lässt
+x ord Wir|waren|noch|nie|in|der|Schweiz|. | ئەم چ جاران ل سویسرایێ نەبووینە.
+x ord Gehen|Sie|durch|den|Park|bis|zur|Kreuzung|. | د ناڤ پارکێ را هەرن هەتا چارڕێ.
+x match die Kreuzung=چارڕێ; unterschreiben=ئیمزاکرن; sauer=ترش; die Rückfahrt=زڤڕین
+x de ئەم ژ سێ سالان وەرە ل ڤێرێ دژین. = Wir wohnen seit drei Jahren hier.
+x de نانێ تازە گەلەک ب تامە. = Frisches Brot schmeckt sehr gut. / Frisches Brot ist sehr lecker.

@@ -1,0 +1,301 @@
+# 8 | Küche und Geschirr: einer, eine, eins | ئامانێن مەتبەخێ: einer، eine، eins | gift
+> ئامانێن مەتبەخێ بێژی؛ ناڤی دووبارە نەکەی: einer، keine، welche
+== د مەتبەخێ دا | In der Küche
+w der Teller, - | ئامان | v:plate
+w die Tasse, -n | فنجان | v:coffee
+w das Glas, ¨-er | پەرداخ | v:glass
+w die Gabel, -n | چەتەل | v:fork
+w das Messer, - | کێر | v:knife
+w der Löffel, - | کەڤچک | v:spoon
+w die Pfanne, -n | تاوە | v:pan
+w der Topf, ¨-e | مەنجەل | v:pot
+w die Schüssel, -n | کاسە | e:🥣
+w der Schrank, ¨-e | دۆلاب | v:wardrobe
+== ناڤی دووبارە نەکە | Indefinitpronomen
+p دەمێ هەردوو دزانن بەحسێ چ دهێتە کرن، ناڤ پێدڤی ناکەت: Brauchst du ein Messer? – Ja, ich brauche eins.
+t رەگەز; Nominativ; Akkusativ; نەرێنی
+ نێر; einer; einen; keiner / keinen
+ مێ; eine; eine; keine
+ بێلایەن; eins; eins; keins
+ کۆ; welche; welche; keine
+s Ich habe keinen Löffel. Ist hier einer? | کەڤچک ل دەف من نینە. ل ڤێرێ ئێک هەیە؟
+s Brauchst du Gläser? – Nein, hier sind schon welche. | تو پێدڤی پەرداخانی؟ – نەخێر، ل ڤێرێ هەنە.
+s Haben wir noch Milch? – Nein, wir haben keine mehr. | هێشتا شیر مایە؟ – نەخێر، نەمایە.
+r جوداهی: ein Löffel (دگەل ناڤی) بەلێ einer (بێ ناڤ). ein Messer ➔ eins.
+d
+ Dilhin: Kannst du bitte den Tisch decken? | دشێی سفرێ بەرهەڤ بکەی؟
+ Hamid: Ja. Wo sind die Teller? | بەلێ. ئامان ل کیڤەنە؟
+ Dilhin: Im Schrank oben links. Haben wir genug Messer? | د دۆلابێ دا، سەری لایێ چەپێ. کێر بەسن؟
+ Hamid: Nein, hier ist nur eins. | نەخێر، ل ڤێرێ بتنێ ئێک هەیە.
+ Dilhin: In der Schublade sind noch welche. | د چەکمەجێ دا هێشتا هەنە.
+i den Tisch decken = سفرێ بەرهەڤکرن. ل ئەلمانیا چەتەل ل لایێ چەپێ و کێر ل لایێ راستێ یا ئامانییە.
+x sel Ist hier ein Löffel? – Ja, hier ist ___. | ein | *einer | eins
+x sel Brauchst du ein Glas? – Ja, ich brauche ___. | einen | ein | *eins
+x sel Haben wir Tassen? – Ja, hier sind ___. | eine | *welche | keine
+x sel Ich habe keinen Teller. Hast du ___? | einer | *einen | eins
+x gap Suppe isst man mit einem ___. = Löffel
+x gap Kaffee trinkt man aus einer ___. = Tasse
+x gap Hast du eine Gabel? – Nein, ich habe ___. (نە) = keine
+x gap Kannst du bitte den Tisch ___? (سفرە) = decken
+x gap Ich brauche ein Messer. Hier ist ___. = eins
+x match die Pfanne=تاوە; der Topf=مەنجەل; der Teller=ئامان; die Schüssel=کاسە
+x ord Hier|ist|nur|eins|. | ل ڤێرێ بتنێ ئێک هەیە.
+x ord Wo|sind|die|Teller|? | ئامان ل کیڤەنە؟
+x de مە چ شیر نەمایە. = Wir haben keine Milch mehr.
+x de پەرداخ د دۆلابێ دانە. = Die Gläser sind im Schrank.
+
+# 9 | Zu Gast und im Restaurant | مێڤانی و رێستۆران | wave
+> ل مالا مێڤانداری ب رێز بئاخڤی؛ ل رێستۆرانێ گازندە بکەی و پێکڤە یان جودا پارە بدەی
+== مێڤانی | Zu Gast
+s Schön, dass du da bist! Komm rein. | گەلەک خۆشە کو تو هاتی! وەرە ژوور.
+s Danke für die Einladung! Das ist für dich. | سوپاس بۆ داخوازێ! ئەڤە بۆ تەیە.
+s Setz dich doch! Was möchtest du trinken? | فەرموو روونە! تو دێ چ ڤەخۆی؟
+s Möchtest du noch etwas? – Nein danke, ich bin satt. | تە هێشتا تشتەک دڤێت؟ – نەخێر سوپاس، ئەز یێ تێرم.
+s Es schmeckt wunderbar! | گەلەک ب تامە!
+! ل ئەلمانیا دەمێ تو دبێژی Nein, danke ئێک جار بەسە، دووبارە پێشکێش ناکەن. ئەگەر تە بڤێت، ئێکسەر Ja, gern بێژە!
+== ل رێستۆرانێ | Im Restaurant
+w das Lokal, -e | رێستۆران / کافێ | v:menu
+w bestellen | داخوازکرن | e:📝
+w die Vorspeise, -n | خوارنا دەستپێکێ | e:🥗
+w die Hauptspeise, -n | خوارنا سەرەکی | v:plate
+w die Nachspeise, -n | شیرینیا پشتی خوارنێ | e:🍨
+w das Trinkgeld | بەخشیش | v:cash
+w satt | تێر | e:😋
+w lecker | ب تام | e:😍
+s Ist hier noch frei? – Ja, bitte. / Nein, hier ist besetzt. | ئەڤ جهە ڤالایە؟ – بەلێ، فەرموو. / نەخێر، گرتییە.
+s Wir möchten bitte zahlen. – Zusammen oder getrennt? | مە دڤێت حیسابێ بدەین. – پێکڤە یان جودا؟
+s Stimmt so! | یا مای بۆ هەوەیە! (بەخشیش)
+== گازندەکرن ب رێز | Höflich reklamieren
+s Entschuldigung, die Suppe ist leider kalt. | ببوورە، مخابن شۆربە سارە.
+s Ich habe keinen Fisch bestellt, sondern Huhn. | من ماسی داخواز نەکربوو، بەلکی مریشک.
+s Könnte ich bitte ein sauberes Glas haben? | دشێم پەرداخەکێ پاقژ وەرگرم، ژ کەرەما خۆ؟
+r nicht A, sondern B = نە A، بەلکی B: Das ist nicht mein Mantel, sondern deiner.
+d
+ Kellner: Hat es Ihnen geschmeckt? | ب دلێ هەوە بوو؟
+ Poya: Ja, sehr gut, danke. Die Rechnung, bitte. | بەلێ، گەلەک باش، سوپاس. حیساب، ژ کەرەما خۆ.
+ Kellner: Zusammen oder getrennt? | پێکڤە یان جودا؟
+ Poya: Zusammen. | پێکڤە.
+ Kellner: Das macht 27,50 Euro. | دبیتە ٢٧ یۆرۆ و ٥٠.
+ Poya: Dreißig. Stimmt so. | سیه. یا مای بۆ هەوەیە.
+i ل ئەلمانیا گەلەک ئاساییە هەر کەس پارێ خوارنا خۆ بدەت (getrennt). بەخشیش ٥ هەتا ١٠٪ە، و تو وێ دەمێ پارەدانێ دبێژی، ل سەر مێزێ ناهێلی.
+x sel کەسەک دبێژیتە تە: Möchtest du noch Reis? تو تێری: | Ja, gern! | *Nein danke, ich bin satt. | Stimmt so!
+x sel Ist hier noch ___? | satt | lecker | *frei
+x sel Das ist nicht mein Bier, ___ dein Bier. | aber | *sondern | denn
+x sel بەخشیش دان: | *Stimmt so! | Getrennt! | Besetzt!
+x gap Zusammen oder ___? = getrennt
+x gap Danke ___ die Einladung! = für
+x gap Die Suppe ist leider ___. (سار) = kalt
+x gap Hat es Ihnen ___? (schmecken) = geschmeckt
+x gap Wir möchten bitte ___. (پارەدان) = zahlen
+x match lecker=ب تام; satt=تێر; das Trinkgeld=بەخشیش; bestellen=داخوازکرن
+x ord Schön|, dass|du|da|bist|! | گەلەک خۆشە کو تو هاتی!
+x ord Wir|möchten|bitte|zahlen|. | مە دڤێت حیسابێ بدەین.
+x de سوپاس، ئەز یێ تێرم. = Danke, ich bin satt.
+x de ئەڤ جهە ڤالایە؟ = Ist hier noch frei? / Ist hier frei?
+
+# 10 | Ein großer Tisch: Adjektive 1 | رەوش پشتی ein: ein großer Tisch | think
+> تشتان وەسف بکەی ب ein + رەوش + ناڤ؛ دووماهیێن دروست بنیاسی
+== رەوش کەنگی دگوهۆڕیت؟ | Wann ändert sich das Adjektiv?
+p پشتی ناڤی رەوش ناگوهۆڕیت: Der Tisch ist groß. **بەری** ناڤی دووماهیەکێ وەردگریت: ein großer Tisch.
+t حالەت; نێر; مێ; بێلایەن; کۆ
+ Nominativ; ein groß**er** Tisch; eine groß**e** Lampe; ein groß**es** Bett; groß**e** Stühle
+ Akkusativ; einen groß**en** Tisch; eine groß**e** Lampe; ein groß**es** Bett; groß**e** Stühle
+ Dativ; einem groß**en** Tisch; einer groß**en** Lampe; einem groß**en** Bett; groß**en** Stühlen
+r کلیل: ein نابێژیت کا نێرە یان بێلایەنە، لەوما رەوش وێ دبێژیت: (d)er ➔ großer، (da)s ➔ großes. د Dativ دا هەمی -en.
+== وەسفکرن | Beschreiben
+w bequem | راحەت | v:sofa
+w praktisch | ب کێرهاتی | v:tools
+w hübsch | جوان | e:🌸
+w hässlich | کرێت | e:🙁
+w günstig | هەرزان / گونجای | v:cash
+w gebraucht | بکارهاتی | e:📦
+w modern | نوی، مۆدێرن | e:✨
+w rund | گرۆڤەر | v:clock
+w leicht | سڤک / ب ساناهی | e:🪶
+w schwer | گران / زەحمەت | v:dumbbells
+s Ich suche einen gebrauchten Schrank. | ئەز ل دۆلابەکا بکارهاتی دگەڕم.
+s Das ist ein bequemes Sofa! | ئەڤە قەنەفەیەکا راحەتە!
+s Wir haben eine moderne Küche. | مە مەتبەخەکا مۆدێرن هەیە.
+s kein / mein / dein وەکی ein: Das ist mein neuer Computer. | ئەڤە کۆمپیوتەرێ منێ نوویە.
+! پشتی kein و mein د کۆ دا -en: keine groß**en** Zimmer، meine neu**en** Schuhe.
+d
+ Zana: Schau mal, eine schöne Lampe! | بنێڕە، چرایەکا جوان!
+ Dilin: Ja, aber ich brauche einen kleinen Tisch. | بەلێ، بەس من مێزەکا بچویک دڤێت.
+ Zana: Hier ist ein runder Tisch. Nur zwanzig Euro. | ل ڤێرێ مێزەکا گرۆڤەر هەیە. بتنێ بیست یۆرۆ.
+ Dilin: Das ist ein guter Preis! Den nehme ich. | ئەڤە بهایەکێ باشە! ئەز وێ دبەم.
+i ل ئەلمانیا Flohmarkt (بازارێ تشتێن کەڤن) گەلەک بەربەلاڤە. ل وێرێ مرۆڤ دشێت ل سەر بهای بئاخڤیت: Geht es auch für 15 Euro?
+x sel Das ist ein ___ Tisch. | große | *großer | großes
+x sel Das ist ein ___ Sofa. | bequemer | bequeme | *bequemes
+x sel Ich kaufe einen ___ Computer. | neuer | *neuen | neues
+x sel Das ist eine ___ Lampe. | *schöne | schöner | schönen
+x gap Wir haben ein klein___ Haus. = es
+x gap Er hat einen alt___ Wagen. = en
+x gap Ich wohne in einer groß___ Stadt. = en
+x gap Das sind neu___ Schuhe. = e
+x gap Mein neu___ Lehrer heißt Weber. = er
+x match bequem=راحەت; günstig=هەرزان; gebraucht=بکارهاتی; schwer=گران / زەحمەت
+x ord Ich|suche|einen|gebrauchten|Schrank|. | ئەز ل دۆلابەکا بکارهاتی دگەڕم.
+x ord Das|ist|ein|guter|Preis|. | ئەڤە بهایەکێ باشە.
+x de مە خانیەکێ بچویک هەیە. = Wir haben ein kleines Haus.
+x de ئەز ل ترومبێلەکا نوو دگەڕم. = Ich suche ein neues Auto.
+
+# 11 | Der rote Pullover: Adjektive 2 | رەوش پشتی der، die، das | coach
+> ب der، die، das + رەوش بئاخڤی؛ ل سەر جلکان و ب دلی بوونێ بئاخڤی
+== پشتی der / die / das: بتنێ e یان en | Nur -e oder -en
+t حالەت; نێر; مێ; بێلایەن; کۆ
+ Nominativ; der rot**e** Rock; die rot**e** Jacke; das rot**e** Kleid; die rot**en** Schuhe
+ Akkusativ; den rot**en** Rock; die rot**e** Jacke; das rot**e** Kleid; die rot**en** Schuhe
+ Dativ; dem rot**en** Rock; der rot**en** Jacke; dem rot**en** Kleid; den rot**en** Schuhen
+r مزگینی: پشتی der، die، das یا ب ساناهیترە: پێنج جاران -e، یێن دی هەمی -en.
+== Welcher? – Dieser! | کیژ؟ – ئەڤە!
+t پرسیار; بەرسڤ; رامان
+ Welcher Mantel?; Der blaue.; کیژ قاپووت؟ – یێ شین.
+ Welche Hose?; Die schwarze.; کیژ پانتۆل؟ – یا رەش.
+ Welches Hemd?; Das weiße.; کیژ کراس؟ – یێ سپی.
+s Welches Kleid gefällt dir besser? | کیژ فیستان پتر ب دلێ تەیە؟
+s Mir gefällt das grüne Kleid. | فیستانێ کەسک ب دلێ منە.
+w die Bluse, -n | بلوزا ژنان | e:👚
+w der Anzug, ¨-e | قات (بەدلە) | e:👔
+w der Gürtel, - | قایش | e:👖
+w der Stiefel, - | جەزمە | e:🥾
+w die Größe, -n | قیاس | e:📏
+w eng | تەنگ | e:↔
+w weit | بەرفرەهـ / دوور | e:↔
+w gestreift | خێزکری | e:👕
+s Der blaue Anzug steht dir gut! | قاتێ شین ل تە دهێت!
+s Die Hose ist mir zu eng. | پانتۆل بۆ من گەلەک تەنگە.
+s Haben Sie das auch in Größe 40? | هەوە ئەڤە ب قیاسێ ٤٠ هەیە؟
+r gefallen, stehen, passen هەمی Dativ دخوازن: Das Kleid gefällt **mir**, steht **dir**, passt **ihr**.
+d
+ Avin: Wie findest du den roten Mantel? | تو قاپووتێ سۆر چاوا دبینی؟
+ Bnar: Der schwarze steht dir besser. | یێ رەش پتر ل تە دهێت.
+ Avin: Aber er ist mir zu groß. | بەلێ بۆ من گەلەک مەزنە.
+ Bnar: Frag die Verkäuferin nach einer kleineren Größe. | ژ فرۆشیارێ قیاسەکێ بچویکتر بپرسە.
+x sel ___ Hose nimmst du? | Welcher | *Welche | Welches
+x sel Der ___ Rock ist schön. | roter | *rote | roten
+x sel Ich nehme den ___ Mantel. | blaue | blauer | *blauen
+x sel Die Schuhe passen ___. | mich | *mir | ich
+x gap Das weiß___ Hemd ist teuer. = e
+x gap Ich trage heute die neu___ Schuhe. = en
+x gap Mit dem alt___ Auto fahre ich nicht. = en
+x gap Welches Kleid ___ dir? (ب دلی بوون) = gefällt
+x gap Der Anzug ___ dir gut! (لێ هاتن) = steht
+x match eng=تەنگ; der Gürtel=قایش; die Größe=قیاس; der Anzug=قات (بەدلە)
+x ord Der|blaue|Anzug|steht|dir|gut|. | قاتێ شین ل تە دهێت.
+x ord Mir|gefällt|das|grüne|Kleid|. | فیستانێ کەسک ب دلێ منە.
+x de کیژ پانتۆل ب دلێ تەیە؟ = Welche Hose gefällt dir?
+x de ئەز یێ رەش دبەم. (Mantel) = Ich nehme den schwarzen.
+
+# 12 | Größer, schneller, am besten | مەزنتر، ب لەزتر، باشترین | think
+> تشتان هەڤبەر بکەی؛ als و so … wie ب کار بینی؛ یێ هەرە … بێژی
+== Komparativ: -er | Vergleichen
+t رەوش; -er; am -sten; رامان
+ schnell; schneller; am schnellsten; ب لەز
+ klein; kleiner; am kleinsten; بچویک
+ groß; größer; am größten; مەزن
+ alt; älter; am ältesten; کەڤن / مەزن
+ warm; wärmer; am wärmsten; گەرم
+ teuer; teurer; am teuersten; گران
+r پەیڤێن کورت ب a، o، u پتریا جاران Umlaut وەردگرن: alt ➔ älter، groß ➔ größer، jung ➔ jünger، lang ➔ länger، kurz ➔ kürzer.
+== یێن تایبەت: ژبەر بکە | Unregelmäßig
+t رەوش; -er; am -sten; رامان
+ gut; besser; am besten; باش
+ viel; mehr; am meisten; گەلەک
+ gern; lieber; am liebsten; حەز ژێ کرن
+ hoch; höher; am höchsten; بلند
+ nah; näher; am nächsten; نێزیک
+== als یان wie؟ | als oder wie
+b 1 Der Zug|2* ist|schneller|als der Bus. = شەمەندەفەر ژ پاسێ ب لەزترە.
+s Deutsch ist schwerer als Englisch. | ئەلمانی ژ ئینگلیزی زەحمەتترە.
+s Ich bin so groß wie mein Bruder. | ئەز وەکی برایێ خۆ درێژم.
+s Der Bus ist nicht so schnell wie der Zug. | پاس وەکی شەمەندەفەرێ ب لەز نینە.
+! -er + als (ژ … تر)، so … wie (وەکی). نەبێژە größer wie، و نەبێژە mehr schnell.
+s Was isst du am liebsten? – Am liebsten esse ich Dolma. | تو ژ هەمییان پتر حەز ژ چ خوارنێ دکەی؟ – دۆلمە.
+s Berlin ist die größte Stadt in Deutschland. | بەرلین مەزنترین باژێڕێ ئەلمانیایە.
+z Drei Freunde vergleichen ihre Wohnungen. Metins Wohnung ist am größten, sie hat vier Zimmer. Aber sie ist auch am teuersten. Hudas Wohnung ist kleiner und liegt näher am Zentrum. Samad wohnt am weitesten weg, dafür hat er den schönsten Garten. Huda ist am zufriedensten: Sie geht zu Fuß zur Arbeit! | سێ هەڤال خانیێن خۆ هەڤبەر دکەن. خانیێ مەتینی ژ هەمییان مەزنترە، چار ژوور هەنە. بەلێ ژ هەمییان گرانترە ژی. خانیێ هودایێ بچویکترە و نێزیکتری سەنتەرییە. سەمەد ژ هەمییان دوورتر دژیت، بەلێ جوانترین باخچە یێ وییە. هودا ژ هەمییان رازیترە: ئەو ب پێیان دچیتە سەر کاری!
+x sel Wer hat die teuerste Wohnung? | Huda | *Metin | Samad
+x sel Wer wohnt näher am Zentrum? | *Huda | Samad | niemand
+x sel Mein Bruder ist älter ___ ich. | wie | *als | so
+x sel gut – besser – ___ | am gutsten | am bessersten | *am besten
+x gap Ein Flugzeug ist ___ als ein Zug. (schnell) = schneller
+x gap Im Sommer ist es ___ als im Frühling. (warm) = wärmer
+x gap Ich trinke ___ Tee als Kaffee. (gern) = lieber
+x gap Er ist so groß ___ sein Vater. = wie
+x gap Zana arbeitet am ___. (viel) = meisten
+x match mehr=پتر; höher=بلندتر; jünger=گەنجتر; kürzer=کورتتر
+x ord Der|Zug|ist|schneller|als|der|Bus|. | شەمەندەفەر ژ پاسێ ب لەزترە.
+x ord Was|isst|du|am|liebsten|? | تو ژ هەمییان پتر حەز ژ چ خوارنێ دکەی؟
+x de دهۆک ژ هەولێرێ بچویکترە. = Duhok ist kleiner als Erbil.
+x de ئەڤە باشترە. = Das ist besser.
+
+# 13 | Einkaufen und Reklamieren | کڕین و زڤڕاندن | fire
+> بێژی تشتەک ژ چ هاتییە چێکرن؛ تشتەکێ خراب بزڤڕینی یان بگوهۆڕی
+== ژ چ چێکرییە؟ | Woraus ist das?
+t ماددە; رامان; نموونە
+ aus Holz; ژ داری; ein Tisch aus Holz
+ aus Metall; ژ مەعدەنی; ein Löffel aus Metall
+ aus Glas; ژ شویشەی; eine Vase aus Glas
+ aus Kunststoff / Plastik; ژ پلاستیکی; ein Stuhl aus Kunststoff
+ aus Leder; ژ چەرمی; eine Tasche aus Leder
+ aus Wolle / Baumwolle; ژ هری / پەمبی; ein Pullover aus Wolle
+== تشت خرابە! | Etwas ist kaputt
+w der Kassenzettel, - | پسوولە | v:receipt
+w die Garantie, -n | زەمانەت | v:checklist
+w umtauschen | گوهۆڕین (تشتێ کڕی) | e:🔄
+w zurückgeben | زڤڕاندن | e:↩
+w kaputt | خراب، شکەستی | e:💔
+w der Fehler, - | خەلەتی | e:❌
+w das Angebot, -e | پێشنیار / داشکاندن | e:🏷
+w die Tüte, -n | کیس | e:🛍
+s Ich habe diese Kaffeemaschine letzte Woche gekauft. Sie funktioniert nicht. | من ئەڤ مەکینا قەهوێ حەفتیا بۆری کڕی. کار ناکەت.
+s Haben Sie den Kassenzettel noch? | پسوولە هێشتا ل دەف هەوەیە؟
+s Ich möchte sie umtauschen. / Ich möchte mein Geld zurück. | من دڤێت وێ بگوهۆڕم. / من پارێ خۆ دڤێت.
+s Sie haben zwei Jahre Garantie. | هەوە دو سال زەمانەت هەیە.
+== ب رێز ب können | Höflich mit könnte
+s Könnten Sie mir bitte helfen? | هوین دشێن هاریکاریا من بکەن؟ (ب رێز)
+s Könnten Sie das bitte reparieren? | هوین دشێن وێ چاک بکەن؟
+r könnte ژ kann ب رێزترە: Kann ich …? ➔ Könnte ich …?
+d
+ Samad: Guten Tag. Ich habe hier ein Problem mit dem Handy. | رۆژ باش. من ئاریشەیەک ب مۆبایلێ هەیە.
+ Verkäuferin: Was ist denn kaputt? | چ خرابە؟
+ Samad: Der Akku ist nach einer Stunde leer. | پاتری پشتی دەمژمێرەکێ ڤالا دبیت.
+ Verkäuferin: Haben Sie den Kassenzettel? | پسوولە ل دەف هەوەیە؟
+ Samad: Ja, hier bitte. Ich habe es vor drei Wochen gekauft. | بەلێ، فەرموو. من بەری سێ حەفتیان کڕی.
+ Verkäuferin: Dann bekommen Sie ein neues. | کەواتە دێ ئێکا نوو وەرگرن.
+i ئەگەر تە تشتەک ل ئینتەرنێتێ کڕی، ل ئەلمانیا تو دشێی د ناڤ ١٤ رۆژان دا بێ هۆکار بزڤڕینی (Widerrufsrecht). ل دکانێ ئەڤە بتنێ ب رازیبوونا وان دبیت.
+x sel ein Tisch ___ Holz | von | *aus | mit
+x sel Das Radio ist kaputt. Ich möchte es ___. | bestellen | *umtauschen | anziehen
+x sel ب رێزترە: | Hilf mir! | Können Sie helfen? | *Könnten Sie mir bitte helfen?
+x sel Wie lange hat man Garantie? (د رستێن وانێ دا) | ein Jahr | *zwei Jahre | drei Wochen
+x gap Haben Sie den ___ noch? (پسوولە) = Kassenzettel
+x gap Der Fernseher ___ nicht. (کارکرن) = funktioniert
+x gap Ich habe das Handy ___ drei Wochen gekauft. (بەری) = vor
+x gap eine Tasche aus ___ (چەرم) = Leder
+x gap Ich möchte mein Geld ___. = zurück
+x match kaputt=خراب، شکەستی; das Angebot=پێشنیار; der Fehler=خەلەتی; die Garantie=زەمانەت
+x ord Könnten|Sie|mir|bitte|helfen|? | هوین دشێن هاریکاریا من بکەن؟
+x ord Ich|möchte|die|Hose|umtauschen|. | من دڤێت پانتۆلی بگوهۆڕم.
+x de مەکینە کار ناکەت. = Die Maschine funktioniert nicht.
+x de من پارێ خۆ دڤێت. = Ich möchte mein Geld zurück.
+
+# 14 | Wiederholung 2 | پێداچوونا ٢: وانێن ٨–١٣ | happy
+> وانێن ٨ هەتا ١٣ تاقی بکەی؛ رەوشان ب دووماهیێن دروست بێژی
+== ئەز دشێم … | Ich kann …
+rev 8 einer، eins و welche ب کار بینم; 9 ل مێڤانیێ و رێستۆرانێ بئاخڤم; 10 رەوشێ پشتی ein دروست بێژم; 11 رەوشێ پشتی der دروست بێژم; 12 تشتان هەڤبەر بکەم; 13 تشتەکێ خراب بزڤڕینم
+== پێکڤە بخوینە | Lesen
+z Zu verkaufen! Wir ziehen um und brauchen nicht mehr alles. Ein großer Esstisch aus Holz mit sechs bequemen Stühlen: 120 Euro. Ein kleiner Kühlschrank, zwei Jahre alt, funktioniert sehr gut: 80 Euro. Eine schöne Lampe aus Glas: 15 Euro. Der Tisch ist schwerer als er aussieht, bitte bringen Sie einen Freund mit! Abholung am Samstag ab 10 Uhr. Rufen Sie uns an: Familie Koçer, 0170 – 22 33 44. | بۆ فرۆتنێ! ئەم مالێ ڤەدگوهێزین و ئێدی پێدڤی هەمی تشتان نینین. مێزەکا مەزن یا خوارنێ ژ داری دگەل شەش کورسیێن راحەت: ١٢٠ یۆرۆ. سەلاجەیەکا بچویک، دو سالی، گەلەک باش کار دکەت: ٨٠ یۆرۆ. چرایەکا جوان ژ شویشەی: ١٥ یۆرۆ. مێز ژ دیتنێ گرانترە، ژ کەرەما خۆ هەڤالەکی دگەل خۆ بینن! وەرگرتن رۆژا شەمبی ژ دەمژمێر ١٠ێ. تەلەفۆنێ بۆ مە بکەن: مالا کۆچەر.
+x sel Warum verkauft die Familie die Sachen? | Sie sind kaputt. | *Sie zieht um. | Sie braucht Geld.
+x sel Was ist am billigsten? | der Tisch | der Kühlschrank | *die Lampe
+x sel Wie ist der Tisch? | *schwer | leicht | kaputt
+x sel Wann kann man die Sachen holen? | am Freitag | *am Samstag | jeden Tag
+x gap Ich brauche ein Glas. Hast du ___? = eins
+x gap Das ist ein schön___ Kleid. = es
+x gap Ich nehme die schwarz___ Schuhe. = en
+x gap Mein Bruder ist ___ als ich. (jung) = jünger
+x gap Das ist nicht mein Buch, ___ dein Buch. = sondern
+x gap eine Bluse ___ Baumwolle = aus
+x ord Der|kleine|Kühlschrank|funktioniert|sehr|gut|. | سەلاجەیا بچویک گەلەک باش کار دکەت.
+x ord Zusammen|oder|getrennt|? | پێکڤە یان جودا؟
+x match das Messer=کێر; hässlich=کرێت; umtauschen=گوهۆڕین; am besten=باشترین
+x de ئەز ل مێزەکا بچویک دگەڕم. = Ich suche einen kleinen Tisch.
+x de ئەڤ چاکێتە ژ یێ دی گرانترە. = Diese Jacke ist teurer als die andere.

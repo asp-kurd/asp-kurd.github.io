@@ -8,7 +8,7 @@ L=parse.load(); E=html.escape
 KD=str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'); kn=lambda n:str(n).translate(KD)
 URL=cfg.URL
 LAT=r"A-Za-zÀ-ÖØ-öø-ÿÄÖÜäöüßî"
-run=re.compile(rf"(?:[\x01„“\"(]*[+\-–]?)(?:[{LAT}][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()·\x01]*[{LAT}\x01!?.…\-“)]|[{LAT}])")
+run=re.compile(rf"(?:[\x01„“\"(]*[+\-–]?)(?:[{LAT}][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()·\x01]*[{LAT}\x01!?.…\-“)]|[{LAT}]\d(?!\d)|[{LAT}])")
 def mix(t):
     t=t.replace('...','…').replace('**','\x01')
     def f(m):

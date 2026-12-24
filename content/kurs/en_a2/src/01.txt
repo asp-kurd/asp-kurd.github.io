@@ -1,0 +1,297 @@
+# 1 | What Happened? | چ قەومی؟ دەمێ بۆری | wave
+> بێژی دوهی چ قەومی؛ کارێن رێکوپێک و نەرێکوپێک د بۆری دا ب کار بینی
+== ب خێر بێی بۆ ئاستا A2 | Welcome
+p تە A1 تەمام کر، دەستخۆش! د A2 دا تو دێ پتر ئاخڤی: ل سەر بۆری، ئەزموونان، کاری و پلانان. ئەم ب چیرۆکان دەست پێ دکەین، ئانکو ب Past Simple.
+b Last weekend|we|*visited|my grandparents. = دووماهیا حەفتیا بۆری ئەم چووینە سەرەدانا داپیر و باپیرێن من.
+r د بۆری دا کار بۆ هەمی کەسان ئێکە: I went، she went، they went. دگەل did و didn't کار دزڤڕیتە شێوازێ نوکە: Did you **go**? I didn't **go**.
+== کارێن نەرێکوپێک | Irregular verbs
+t نوکە; بۆری; رامان
+ lose; lost; بەرزەکرن
+ find; found; دیتن
+ fall; fell; کەفتن
+ break; broke; شکاندن
+ forget; forgot; ژبیرکرن
+ catch; caught; گرتن
+ think; thought; هزرکرن
+ leave; left; ژێ چوون
+w miss | ژدەستدان (پاس) | v:bus
+w lose | بەرزەکرن | e:🔍
+w fall | کەفتن | e:🍂
+w break | شکاندن | e:💔
+w forget | ژبیرکرن | e:🤔
+w happen | قەومین | e:❗
+s What did you do last weekend? | تە دووماهیا حەفتیا بۆری چ کر؟
+s I met some friends and we went to the {cinema~movies}. | من هندەک هەڤال دیتن و ئەم چووینە سینەمایێ.
+s I lost my keys! | من کلیلێن خۆ بەرزە کرن!
+d
+ Zana: You look tired. What happened? | تو ماندی دیار دکەی. چ قەومی؟
+ Dilin: I missed the bus and I walked home. | پاس ژ دەستێ من چوو و ئەز ب پێیان چوومە مال.
+ Zana: Oh no! How long did it take? | ئۆ نا! چەند ڤەکێشا؟
+ Dilin: An hour. And then it started to rain! | دەمژمێرەک. و پاشی باران دەستپێکر!
+i ed- سێ دەنگ هەنە: worked (ت)، played (د)، wanted (ئد). بتنێ پشتی t و d وەکی «ئد» دهێتە خواندن.
+x sel I ___ my phone yesterday. | lose | *lost | losed
+x sel She didn't ___ the bus. | caught | catched | *catch
+x sel What ___? | did happened | *happened | was happen
+x sel think ➔ | thinked | *thought | taught
+x gap We ___ some friends last night. (meet) = met
+x gap He ___ his arm. (break) = broke
+x gap Did you ___ my message? (get) = get
+x gap I ___ go to work yesterday. (نە) = didn't
+x gap They ___ at eight o'clock. (leave) = left
+x match lose=بەرزەکرن; find=دیتن; happen=قەومین; forget=ژبیرکرن
+x ord What|did|you|do|last|weekend|? | تە دووماهیا حەفتیا بۆری چ کر؟
+x ord I|missed|the|bus|. | پاس ژ دەستێ من چوو.
+x de من کلیلێن خۆ بەرزە کرن. = I lost my keys.
+x de تو دوهی ل کیڤە بووی؟ = Where were you yesterday?
+
+# 2 | Telling a Story | چیرۆکەکێ ڤەگێڕە: then، after that | talk
+> رویدانان ل دویف ئێک ڤەگێڕی؛ ب first، then، after that و finally گرێ بدەی
+== رێزا چیرۆکێ | Putting things in order
+t پەیڤ; رامان
+ first; پێشی
+ then; پاشی
+ after that; پشتی وێ
+ later; پاشتر
+ suddenly; ژ نشکەکێ ڤە
+ finally / in the end; ل دووماهیێ
+t before / after; نموونە; رامان
+ before + ing; Before going to bed, I read.; بەری بچمە نڤستنێ
+ after + ing; After eating, we went out.; پشتی مە خوار
+ … ago; I met her two years ago.; بەری دو سالان
+r ago هەردەم **پشتی** دەمی دهێت: two years **ago**. (نە: ago two years)
+z Last summer we wanted to go to the sea. First, we got up at five o'clock. Then we put all the bags in the car. After that, we drove for three hours. Suddenly, my father stopped the car and looked at us. "Where are the tickets?" he asked. They were on the kitchen table! In the end we drove back home, and we had a picnic in our garden. It was the best day of the holiday! | هاڤینا بۆری مە دڤیا بچینە دەریایێ. پێشی، ئەم دەمژمێر پێنج رابووین. پاشی مە هەمی چەنتە کرنە د ترومبێلێ دا. پشتی وێ، مە سێ دەمژمێران هاژۆت. ژ نشکەکێ ڤە بابێ من ترومبێل راوەستاند و سەحکرە مە. گۆت: «بلیت ل کیڤەنە؟» ئەو ل سەر مێزا مەتبەخێ بوون! ل دووماهیێ ئەم زڤڕینە مال، و مە د باخچەیێ خۆ دا سەیران کر. ئەو خۆشترین رۆژا بێهنڤەدانێ بوو!
+w a story | چیرۆک | e:📖
+w suddenly | ژ نشکەکێ ڤە | e:⚡
+w a trip | گەشتەکا کورت | v:suitcase
+w a mistake | خەلەتی | e:❌
+w funny | پێکەنینئینەر | e:😂
+w worried | ب خەم | e:😟
+s Tell me what happened! | بۆ من بێژە چ قەومی!
+s At first I was worried, but in the end it was funny. | ل دەستپێکێ ئەز ب خەم بووم، بەلێ ل دووماهیێ پێکەنینئینەر بوو.
+i دەمێ کەسەک چیرۆکەکێ بۆ تە دبێژیت، بێژە: Really? (ب راستی؟)، Oh no! (ئۆ نا!)، What did you do then? (پاشی تە چ کر؟). ئەڤە ئاخفتنێ زیندی دکەت.
+x sel Why did the family drive back? | The car broke down. | *They forgot the tickets. | It rained.
+x sel Where were the tickets? | in the car | in a bag | *on the kitchen table
+x sel I started this job two months ___. | before | *ago | last
+x sel ل دووماهیێ: | *in the end | at first | suddenly
+x gap After ___, we watched a film. (eat) = eating
+x gap ___, the lights went out! (ژ نشکەکێ ڤە) = Suddenly
+x gap ___ I got up, then I had breakfast. (پێشی) = First
+x gap We moved here five years ___. = ago
+x gap Before ___ to bed, I brush my teeth. (go) = going
+x match suddenly=ژ نشکەکێ ڤە; worried=ب خەم; funny=پێکەنینئینەر; a mistake=خەلەتی
+x ord After|that|,|we|drove|for|three|hours|. | پشتی وێ، مە سێ دەمژمێران هاژۆت.
+x ord I|met|her|two|years|ago|. | من بەری دو سالان ئەو دیت.
+x de بۆ من بێژە چ قەومی! = Tell me what happened!
+x de ل دووماهیێ ئەم چووینە مال. = In the end we went home. / Finally, we went home.
+
+# 3 | What Were You Doing? | تو چ دکر؟ Past Continuous | think
+> بێژی تشتەک د وی دەمی دا بەردەوام بوو؛ while و when ب کار بینی
+== was / were + ing | Past Continuous
+b I|*was cooking|when|you called. = من خوارن چێدکر دەمێ تە تەلەفۆن کری.
+t کەس; نموونە; رامان
+ I / he / she / it; She was sleeping.; ئەو نڤستی بوو
+ you / we / they; They were working.; وان کار دکر
+ نە; I wasn't listening.; من گوهداری نەدکر
+ پرسیار; Were you driving?; تە دهاژۆت؟
+r رویدانا **درێژ** ب was / were + ing، یا **کورت** ب Past Simple: I **was walking** home when it **started** to rain.
+== when و while | when and while
+t پەیڤ; نموونە; رامان
+ when + کورت; I was reading when the phone rang.; دەمێ تەلەفۆن لێدا
+ while + درێژ; The phone rang while I was reading.; دەمێ من دخواند
+s What were you doing at eight o'clock last night? | دوهی شەڤ دەمژمێر هەشت تە چ دکر؟
+s I was having a shower when you called. | ئەز د خۆشویشتنێ دا بووم دەمێ تە تەلەفۆن کری.
+s He fell while he was playing football. | ئەو کەفت دەمێ یاریا تەپێ دکر.
+w ring | زەنگ لێدان | v:phone
+w a shower | دووش | e:🚿
+w a noise | دەنگەک | e:🔊
+w the police | پۆلیس | e:👮
+w steal | دزین | e:💰
+w see | دیتن | e:👀
+d
+ Officer: What were you doing at nine o'clock? | دەمژمێر نەه هەوە چ دکر؟
+ Metin: I was watching TV with my wife. | من دگەل هەڤژینا خۆ سەحدکرە تەلەڤزیۆنێ.
+ Officer: Did you hear anything? | هەوە چ دەنگ بهیست؟
+ Metin: Yes, while we were watching TV, we heard a loud noise. | بەلێ، دەمێ مە سەحدکرە تەلەڤزیۆنێ، مە دەنگەکێ بلند بهیست.
+ Officer: What did you see? | هەوە چ دیت؟
+ Metin: Two men were running down the street. | دو زەلام ب جادێ دا دبەزین.
+! کارێن وەکی know، like، want، need د Continuous دا ناهێن: I **knew** him. (نە: I was knowing)
+x sel I ___ dinner when he arrived. | cooked | *was cooking | am cooking
+x sel They ___ playing in the garden. | was | did | *were
+x sel The phone rang ___ I was sleeping. | *while | before | then
+x sel What did Metin hear? | a phone | *a loud noise | music
+x gap She ___ reading a book at ten o'clock. = was
+x gap What ___ you doing last night? = were
+x gap I was driving home when I ___ an accident. (see) = saw
+x gap He ___ listening to the teacher. (نە) = wasn't
+x gap We were ___ TV when the lights went out. (watch) = watching
+x match a noise=دەنگەک; steal=دزین; a shower=دووش; ring=زەنگ لێدان
+x ord I|was|sleeping|when|the|phone|rang|. | ئەز نڤستی بووم دەمێ تەلەفۆنێ لێدا.
+x ord What|were|you|doing|? | تە چ دکر؟
+x de من خوارن چێدکر. = I was cooking.
+x de باران دباری دەمێ ئەم گەهشتین. (arrive) = It was raining when we arrived.
+
+# 4 | I Used to Live in a Village | بەرێ من …: used to | think
+> ل سەر زارۆکینیا خۆ بئاخڤی؛ بێژی چ تشت بەرێ هەبوون و نوکە نە
+== used to: بەرێ، بەلێ نوکە نە | Past habits
+b I|*used to|live|in a village. = بەرێ ئەز ل گوندەکی دژیام.
+t ; نموونە; رامان
+ بەلێ; We used to play outside.; بەرێ مە ل دەرڤە یاری دکرن
+ نە; I didn't use to like fish.; بەرێ من حەز ژ ماسی نەدکر
+ پرسیار; Did you use to walk to school?; بەرێ تو ب پێیان دچوویە قوتابخانێ؟
+r دگەل did / didn't پیتا d ناهێت: I **used** to … بەلێ I didn't **use** to …
+! used to بتنێ بۆ بۆرییە. بۆ نوکە بێژە: I **usually** get up at six.
+w childhood | زارۆکینی | e:🧒
+w a village | گوند | v:village
+w strict | توند (دایک و باب، مامۆستا) | e:😠
+w a toy | یاریکا زارۆکان | v:teddy
+w climb | هەلچوون (ب دارێ، چیای) | e:🌳
+w afraid of | ترسیان ژ | e:😱
+s When I was a child, I was afraid of dogs. | دەمێ ئەز زارۆک بووم، ئەز ژ سەیان دترسیام.
+s My father used to tell us stories every night. | بابێ من بەرێ هەر شەڤ چیرۆک بۆ مە دگۆتن.
+s Things are different now. | نوکە تشت د جودانە.
+d
+ Avin: Where did you use to play as a child, Poya? | دەمێ زارۆک بووی تە ل کیڤە یاری دکرن، پۆیا؟
+ Poya: Outside, all day! We used to climb trees. And you? | ل دەرڤە، هەمی رۆژێ! بەرێ ئەم ب داران هەلدچووین. و تو؟
+ Avin: I used to help my grandmother in the garden. | بەرێ من د باخچەی دا هاریکاریا داپیرا خۆ دکر.
+ Poya: Did you use to have a {favourite~favorite} toy? | تە یاریکەکا هەرە خۆشتڤی هەبوو؟
+ Avin: Yes, an old teddy bear. I still have it! | بەلێ، ورچەکێ کەڤن. هێشتا ل دەف منە!
+z My grandfather didn't have a phone when he was young. People used to write letters, and a letter took two weeks. In the evening the whole village used to sit together and listen to stories. Winters used to be very cold, and there was a lot of snow. "We didn't use to have much," he says, "but we were happy." | دەمێ باپیرێ من گەنج بوو، تەلەفۆن ل دەف نەبوو. خەلکێ بەرێ نامە دنڤیسین، و نامەیەک دو حەفتی ڤەدکێشا. ئێڤاران هەمی گوند پێکڤە دروونشت و گوهداریا چیرۆکان دکر. زڤستان بەرێ گەلەک سار بوون، و بەفرەکا زۆر دباری. ئەو دبێژیت: «بەرێ گەلەک تشت ل دەف مە نەبوون، بەلێ ئەم کەیفخۆش بووین.»
+x sel I ___ play the piano, but now I don't. | use to | *used to | am used
+x sel Did you ___ have long hair? | used to | *use to | using to
+x sel How long did a letter take? | two days | *two weeks | two months
+x sel What did people do in the evening? | They wrote letters. | They watched TV. | *They listened to stories.
+x gap We ___ to live in Zakho. = used
+x gap She didn't ___ to like coffee. = use
+x gap I'm afraid ___ snakes. = of
+x gap When I ___ a child, I had a dog. (be) = was
+x gap Things are ___ now. (جودا) = different
+x match childhood=زارۆکینی; strict=توند; climb=هەلچوون; a toy=یاریکا زارۆکان
+x ord We|used|to|play|outside|. | بەرێ مە ل دەرڤە یاری دکرن.
+x ord Did|you|use|to|walk|to|school|? | بەرێ تو ب پێیان دچوویە قوتابخانێ؟
+x de بەرێ ئەز ل دهۆکێ دژیام. = I used to live in Duhok.
+x de بەرێ من حەز ژ چایێ نەدکر. = I didn't use to like tea.
+
+# 5 | What Is She Like? | ئەو چاوانە؟ وەسفکرنا کەسان | gift
+> شێوە و خوویێ کەسان وەسف بکەی؛ look like و be like ژ ئێک جودا بکەی
+== سێ پرسیار | Three questions
+t پرسیار; بۆ چ؟; بەرسڤ
+ What does he look like?; شێوە; He's tall and he has a beard.
+ What is he like?; خوو; He's kind and funny.
+ What does he like?; حەز; He likes football.
+! like د ئێکێ و دووێ دا نە «حەز»ـە! What's he like? = ئەو چاوانە؟
+== شێوە | Appearance
+w tall | بەژن بلند | e:🧍
+w slim | زراڤ | e:🧍‍♂
+w curly hair | پرچا لوولکی | e:👩
+w straight hair | پرچا راست | e:👧
+w bald | بێ پرچ (سەرێ کەچەل) | e:👨
+w a beard | رە | e:🧔
+w a moustache | سمبێل | e:👨
+w good-looking | جوان | e:😍
+== خوو | Personality
+w kind | دلۆڤان | e:❤
+w shy | شەرمین | e:🙈
+w friendly | هەڤالپەروەر | e:🤗
+w lazy | تەمبەل | e:😴
+w hard-working | خۆماندیکەر | e:💪
+w clever | زیرەک | e:🧠
+w quiet | بێدەنگ | e:🤫
+w honest | راستگۆ | e:🤝
+r رێزا رەوشان: قەبارە ➔ شێوە ➔ رەنگ: She has **long curly black** hair.
+s She has long curly hair and brown eyes. | پرچا وێ درێژ و لوولکییە و چاڤێن وێ قەهوەیینە.
+s My brother is clever, but a bit lazy. | برایێ من زیرەکە، بەلێ پیچەکێ تەمبەلە.
+s Who do you look like? – I look like my mother. | تو وەکی کێیی؟ – ئەز وەکی دایکا خۆمە.
+d
+ Dilin: I'm meeting your cousin at the station. What does she look like? | ئەز دێ دۆتماما تە ل وێستگەهێ بینم. ئەو ب چ شێوەیە؟
+ Zana: She's tall and slim, with short dark hair. | ئەو بەژن بلند و زراڤە، پرچا وێ کورت و رەشە.
+ Dilin: And what's she like? | و خوویێ وێ چاوانە؟
+ Zana: She's very friendly, but a bit shy at first. | ئەو گەلەک هەڤالپەروەرە، بەلێ ل دەستپێکێ پیچەکێ شەرمینە.
+i بۆ رێزێ، نەبێژە fat (قەلەو) یان old. ئینگلیز دبێژن: He's quite big / She's an older lady.
+x sel What does he look like? | *He's tall and slim. | He's very kind. | He likes music.
+x sel What's she like? | She has brown eyes. | *She's friendly. | She likes tea.
+x sel She has ___ hair. | black long curly | curly black long | *long curly black
+x sel کەسەکێ راستیێ دبێژیت: | shy | *honest | lazy
+x gap What does your sister ___ like? = look
+x gap He never works. He's very ___. (تەمبەل) = lazy
+x gap My grandfather has a white ___. (رە) = beard
+x gap She doesn't talk much. She's ___. (شەرمین) = shy
+x gap I look ___ my father. = like
+x match kind=دلۆڤان; clever=زیرەک; quiet=بێدەنگ; bald=بێ پرچ
+x ord What|does|she|look|like|? | ئەو ب چ شێوەیە؟
+x ord He|has|short|dark|hair|. | پرچا وی کورت و رەشە.
+x de ئەو گەلەک دلۆڤانە. (نێر) = He's very kind. / He is very kind.
+x de ئەز وەکی دایکا خۆمە. = I look like my mother.
+
+# 6 | Quickly and Well | چاوا دکەی؟ quickly، well | coach
+> بێژی کارەک چاوا دهێتە کرن؛ رەوش و هەڤالکاری ژ ئێک جودا بکەی
+== رەوش یان چاوایی؟ | Adjective or adverb
+t رەوش (بۆ ناڤی); چاوا؟ (بۆ کاری); رامان
+ quick; quickly; ب لەز
+ slow; slowly; هێدی
+ careful; carefully; ب هشیاری
+ easy; easily; ب ساناهی
+ quiet; quietly; ب بێدەنگی
+ good; well; باش
+ fast; fast; ب لەز
+ hard; hard; ب زەحمەت، گەلەک
+ late; late; درەنگ
+r رەوش + **ly**: She's a careful driver. ➔ She drives careful**ly**. بەلێ good ➔ **well**، و fast، hard، late ناگوهۆڕن.
+! hardly = هەما نە! He works **hard** (گەلەک کار دکەت). He **hardly** works (هەما کار ناکەت).
+b She|*speaks|English|very well. = ئەو گەلەک باش ب ئینگلیزی دئاخڤیت.
+s Can you speak more slowly, please? | دشێی هێدیتر بئاخڤی، ژ کەرەما خۆ؟
+s He drives too fast. | ئەو گەلەک ب لەز دهاژۆت.
+s She did the job perfectly. | وێ کار ب تەمامی کر.
+t کەمتر یان پتر; نموونە
+ very / really; She sings really well.
+ quite; It's quite easy.
+ too (زێدە ژ پێدڤی); You're driving too fast!
+ a bit; I'm a bit tired.
+w careful | هشیار | e:👀
+w loudly | ب دەنگێ بلند | e:📢
+w quietly | ب بێدەنگی | e:🤫
+w badly | ب خرابی | e:👎
+w perfectly | ب تەمامی | e:💯
+w together | پێکڤە | e:🤝
+d
+ Teacher: You speak English very well, Huda! | تو گەلەک باش ب ئینگلیزی دئاخڤی، هودا!
+ Huda: Thank you! But I still write slowly. | سوپاس! بەلێ هێشتا هێدی دنڤیسم.
+ Teacher: That's OK. Write slowly and carefully. | ئاساییە. هێدی و ب هشیاری بنڤیسە.
+ Huda: And I speak too quietly on the phone. | و ئەز ب تەلەفۆنێ گەلەک ب بێدەنگی دئاخڤم.
+ Teacher: Then {practise~practice} loudly at home! | کەواتە ل مال ب دەنگێ بلند راهێنانێ بکە!
+i پشتی be، look، feel، sound، taste رەوش دهێت، نە ly: The soup tastes **good**. You look **tired**.
+x sel She sings very ___. | good | *well | nice
+x sel He's a ___ driver. | *careful | carefully | care
+x sel The food smells ___. | well | goodly | *good
+x sel He works very ___. (گەلەک) | hardly | *hard | hardy
+x gap Please speak ___. (slow) = slowly
+x gap The children are playing ___. (quiet) = quietly
+x gap He can run very ___. (fast) = fast
+x gap They play football ___. (good) = well
+x gap I passed the test ___. (easy) = easily
+x match careful=هشیار; badly=ب خرابی; together=پێکڤە; perfectly=ب تەمامی
+x ord Can|you|speak|more|slowly|,|please|? | دشێی هێدیتر بئاخڤی، ژ کەرەما خۆ؟
+x ord He|drives|too|fast|. | ئەو گەلەک ب لەز دهاژۆت.
+x de ئەو گەلەک باش خوارنێ چێدکەت. (مێ) = She cooks very well.
+x de ب هشیاری بهاژۆ! = Drive carefully!
+
+# 7 | Review 1 | پێداچوونا ١: وانێن ١–٦ | happy
+> وانێن ١ هەتا ٦ تاقی بکەی؛ بۆری ب سێ شێوازان بێژی
+== ئەز دشێم … | I can …
+rev 1 ب Past Simple بێژم چ قەومی; 2 چیرۆکەکێ ب first و then ڤەگێڕم; 3 was doing و did ژ ئێک جودا بکەم; 4 ب used to ل سەر زارۆکینیا خۆ بئاخڤم; 5 شێوە و خوویێ کەسان وەسف بکەم; 6 ب slowly و well بێژم کارەک چاوا دهێتە کرن
+== پێکڤە بخوینە | Reading
+z I met my best friend Hamid ten years ago. I was waiting for the bus when a tall boy with curly hair sat down next to me. He was reading the same book as me! We started to talk and we both missed the bus. Hamid used to be very quiet, but he was always kind and honest. We used to play chess every Friday. Then he moved to {London~Chicago}, and now we talk on the phone. Last month he visited me. He looks different now: he's bald and he has a beard. But he still plays chess very well! | من هەڤالێ خۆ یێ هەرە باش، حەمید، بەری دەه سالان ناسکر. ئەز ل هیڤیا پاسێ بووم دەمێ کورەکێ بەژن بلند ب پرچەکا لوولکی ل تەنشت من روونشتی. وی هەمان پەرتووکا من دخواند! مە دەست ب ئاخفتنێ کر و پاس ژ دەستێ مە هەردووکان چوو. حەمید بەرێ گەلەک بێدەنگ بوو، بەلێ هەردەم دلۆڤان و راستگۆ بوو. بەرێ هەر ئەینی مە شەترەنج دکر. پاشی ئەو چوو {لەندەنێ~شیکاگۆیێ}، و نوکە ئەم ب تەلەفۆنێ دئاخڤین. هەیڤا بۆری وی سەرەدانا من کر. نوکە یێ جودایە: بێ پرچە و رە هەیە. بەلێ هێشتا گەلەک باش شەترەنجێ دکەت!
+x sel Where did they meet? | at school | *at a bus stop | in a library
+x sel What was Hamid doing? | He was playing chess. | He was sleeping. | *He was reading.
+x sel What does Hamid look like now? | He has curly hair. | *He's bald with a beard. | He's quiet.
+x sel What did they use to do on Fridays? | *play chess | read books | wait for the bus
+x gap I ___ sleeping when you called. = was
+x gap He ___ to be very shy. = used
+x gap We met three years ___. = ago
+x gap She plays the piano very ___. (good) = well
+x gap What does your teacher ___ like? (شێوە) = look
+x gap I ___ my wallet yesterday. (lose) = lost
+x ord He|was|reading|the|same|book|. | وی هەمان پەرتووک دخواند.
+x ord We|used|to|play|chess|every|Friday|. | بەرێ مە هەر ئەینی شەترەنج دکر.
+x match honest=راستگۆ; suddenly=ژ نشکەکێ ڤە; fall=کەفتن; carefully=ب هشیاری
+x de چ قەومی؟ = What happened?
+x de بەرێ من گەلەک کار دکر. = I used to work a lot.

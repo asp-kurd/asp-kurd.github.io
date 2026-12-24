@@ -1,0 +1,295 @@
+# 1 | Es war einmal … Präteritum | هەبوو نەبوو …: Präteritum | wave
+> چیرۆک و رۆژنامەیان بخوینی و تێبگەهی؛ ging، kam و sagte ب کار بینی
+== ب خێر بێی بۆ ئاستا B1 | Willkommen
+p د B1 دا تو سەربەخۆ دبی: دێ چیرۆکان ڤەگێڕی، بیر و رایێن خۆ بپارێزی و دەقێن رۆژنامان تێبگەهی. ئەم ب بۆریا نڤیسینێ دەست پێ دکەین: Präteritum.
+t د ئاخفتنێ دا: Perfekt; د نڤیسینێ دا: Präteritum; رامان
+ Ich bin nach Hause gegangen.; Ich ging nach Hause.; ئەز چوومە مال.
+ Er hat nichts gesagt.; Er sagte nichts.; وی چ نەگۆت.
+ Sie ist zu spät gekommen.; Sie kam zu spät.; ئەو درەنگ هات.
+== چاوا دهێتە چێکرن؟ | Formen
+t کەس; رێکوپێک: -te; نەرێکوپێک
+ ich / er / sie; machte; ging
+ du; machtest; gingst
+ wir / sie / Sie; machten; gingen
+ ihr; machtet; gingt
+r ل نەرێکوپێکان، ich و er **چ دووماهی** نینن: ich ging، er ging (نە: er gingt).
+t کار; Präteritum; رامان
+ gehen; ging; چوون
+ kommen; kam; هاتن
+ sehen; sah; دیتن
+ geben; gab; دان
+ finden; fand; دیتن (تشتێ بەرزە)
+ schreiben; schrieb; نڤیسین
+ fahren; fuhr; چوون ب ترومبێلێ
+ bleiben; blieb; مان
+ denken; dachte; هزرکرن
+ wissen; wusste; زانین
+w die Geschichte, -n | چیرۆک / دیرۆک | e:📖
+w plötzlich | ژ نشکەکێ ڤە | e:⚡
+w der Wald, ¨-er | دارستان | e:🌲
+w arm | هەژار | e:😔
+w reich | زەنگین | e:💰
+w der Brunnen, - | بیرا ئاڤێ | e:💧
+z Es war einmal ein armer Bauer, der in einem kleinen Dorf in den Bergen lebte. Eines Tages fand er im Wald eine alte Lampe. Er nahm sie mit nach Hause und putzte sie. Plötzlich hörte er eine Stimme: „Du hast drei Wünsche!“ Der Bauer dachte lange nach. Dann sagte er: „Ich habe eine gute Frau, gesunde Kinder und genug Brot. Gib die Wünsche meinem Nachbarn, der ist immer traurig.“ Am nächsten Morgen stand vor seinem Haus ein Brunnen mit klarem Wasser, und das ganze Dorf freute sich. | هەبوو نەبوو، جۆتیارەکێ هەژار هەبوو، ل گوندەکێ بچویک ل چیایان دژیا. رۆژەکێ وی ل دارستانێ چرایەکا کەڤن دیت. وی برە مال و پاقژ کر. ژ نشکەکێ ڤە دەنگەک بهیست: «تە سێ داخواز هەنە!» جۆتیاری گەلەک هزرا خۆ کر. پاشی گۆت: «من ژنەکا باش، زارۆکێن ساخلەم و نانێ تێر هەیە. داخوازان بدە جیرانێ من، ئەو هەردەم خەمگینە.» سپێدا پاشتر ل بەر مالا وی بیرەکا ئاڤا زەلال هەبوو، و هەمی گوند کەیفخۆش بوو.
+s Als wir ankamen, war niemand da. | دەمێ ئەم گەهشتین، کەس ل وێرێ نەبوو.
+s Sie gab mir die Hand und ging. | وێ دەستێ خۆ دا من و چوو.
+i چیرۆکێن ئەلمانی ب Es war einmal … (هەبوو نەبوو) دەست پێ دکەن و ب Und wenn sie nicht gestorben sind, dann leben sie noch heute خلاس دبن.
+x sel Was fand der Bauer im Wald? | einen Brunnen | *eine Lampe | Brot
+x sel Wem gab er die Wünsche? | seiner Frau | den Kindern | *dem Nachbarn
+x sel gehen ➔ | gehte | *ging | gang
+x sel Er ___ gestern zu Hause. | bleibte | *blieb | bliebt
+x gap Sie ___ einen langen Brief. (schreiben) = schrieb
+x gap Wir ___ mit dem Zug nach Wien. (fahren) = fuhren
+x gap Ich ___ das nicht. (wissen) = wusste
+x gap ___ hörte er eine Stimme. (ژ نشکەکێ ڤە) = Plötzlich
+x gap Es war ___ ein König. = einmal
+x match der Wald=دارستان; arm=هەژار; reich=زەنگین; der Brunnen=بیرا ئاڤێ
+x ord Eines|Tages|fand|er|eine|alte|Lampe|. | رۆژەکێ وی چرایەکا کەڤن دیت.
+x ord Sie|kam|zu|spät|nach|Hause|. | ئەو درەنگ هاتە مال.
+x de وی چ نەگۆت. (Präteritum) = Er sagte nichts.
+x de ئەم چووینە دارستانێ. (Präteritum) = Wir gingen in den Wald.
+
+# 2 | Nachdem ich gegessen hatte … | پشتی من خواری: Plusquamperfekt | think
+> بێژی کیژ رویدان بەری یا دی قەومییە؛ nachdem ب کار بینی
+== بۆریا بۆری | Plusquamperfekt
+p دەمێ دو تشت د بۆری دا هەبن، یێ **بەری** ب Plusquamperfekt دهێت: hatte / war + Partizip.
+b 1 Nachdem wir gegessen hatten,|2* gingen|wir|spazieren. = پشتی مە خواری، ئەم چووینە گەڕیانێ.
+t بەری; پاشی
+ Er **hatte** den Schlüssel **vergessen**.; Er konnte nicht ins Haus.
+ Der Zug **war** schon **abgefahren**.; Wir kamen zu spät.
+ Sie **hatte** viel **gelernt**.; Sie bestand die Prüfung.
+r sein یان haben هەمان رێسایا Perfekt ـێ یە: ist gefahren ➔ **war** gefahren، hat gegessen ➔ **hatte** gegessen.
+t nachdem; رێز
+ بۆری; Nachdem ich **gegessen hatte**, **ging** ich.
+ نوکە; Nachdem ich **gegessen habe**, **gehe** ich immer spazieren.
+s Als ich ankam, hatte der Film schon begonnen. | دەمێ ئەز گەهشتم، فیلمی هەر نوکە دەست پێ کربوو.
+s Vorher hatte ich noch nie Schnee gesehen. | بەری وێ من چ جاران بەفر نەدیتبوو.
+w nachdem | پشتی کو | e:➡
+w vorher | بەری وێ | e:⏪
+w nachher | پشتی وێ | e:⏩
+w der Einbrecher, - | دز (یێ مالان) | e:🕵
+w bemerken | هشیاربوون / پێ حەسیان | e:👀
+w die Überraschung, -en | سۆپرایز | v:gift
+d
+ Zana: Warum warst du gestern so aufgeregt? | بۆچی دوهی تو هند یێ شەرەزە بووی؟
+ Dilin: Als ich nach Hause kam, stand die Tür offen! | دەمێ ئەز هاتیمە مال، دەرگەهـ ڤەکری بوو!
+ Zana: Ein Einbrecher? | دزەک؟
+ Dilin: Das dachte ich auch. Aber mein Bruder war früher nach Hause gekommen und hatte vergessen, sie zuzumachen. | من ژی هۆسا هزر کر. بەلێ برایێ من زووتر هاتبوو مال و ژ بیر کربوو بگریت.
+ Zana: Was für eine Aufregung! | چ شەرەزەییەک!
+i د ئاخفتنا رۆژانە دا گەلەک ئەلمان بتنێ Perfekt دبێژن و رێزێ ب zuerst … dann نیشا ددەن. بەلێ د نڤیسینێ و د ئەزموونا B1 دا Plusquamperfekt خالان دئینیت.
+x sel Nachdem sie das Haus ___ hatte, rief sie ihre Mutter an. | putzen | *geputzt | putzte
+x sel Der Bus ___ schon abgefahren. | hatte | *war | wurde
+x sel Warum stand die Tür offen? | Ein Einbrecher war da. | *Der Bruder hatte sie nicht zugemacht. | Dilin hatte sie vergessen.
+x sel کیژ بەری قەومی؟ Als ich kam, hatten sie schon gegessen. | هاتنا من | *خوارنا وان | هەردوو پێکڤە
+x gap Nachdem er gefrühstückt ___, ging er zur Arbeit. = hatte
+x gap Ich ___ noch nie in Berlin gewesen. (بەری وێ) = war
+x gap Als wir ankamen, hatte der Film schon ___. (beginnen) = begonnen
+x gap ___ wir gegessen hatten, tranken wir Tee. (پشتی کو) = Nachdem
+x gap Sie war müde, weil sie schlecht geschlafen ___. = hatte
+x match vorher=بەری وێ; nachher=پشتی وێ; bemerken=پێ حەسیان; die Überraschung=سۆپرایز
+x ord Der|Zug|war|schon|abgefahren|. | شەمەندەفەر هەر نوکە رێکەفتبوو.
+x ord Nachdem|wir|gegessen|hatten|,|gingen|wir|spazieren|. | پشتی مە خواری، ئەم چووینە گەڕیانێ.
+x de من کلیل ژ بیر کربوو. = Ich hatte den Schlüssel vergessen.
+x de بەری وێ من چ جاران بەفر نەدیتبوو. = Vorher hatte ich noch nie Schnee gesehen.
+
+# 3 | Der Mann, der dort steht | زەلامێ ل وێرێ راوەستیای: Relativsätze | think
+> کەس و تشتان ب رستەکا درێژ وەسف بکەی: der، die، das، den
+== رستا گرێدانێ | Relativsatz
+p د کوردی دا دبێژین «زەلامێ **کو** …». ئەلمانی ئارتیکلی دووبارە دکەت: der Mann, **der** …
+t حالەت; نێر; مێ; بێلایەن; کۆ
+ Nominativ; der; die; das; die
+ Akkusativ; den; die; das; die
+r رەگەز ژ ناڤی دهێت، حالەت ژ رستا گرێدانێ. کار دچیتە **دووماهیێ** و فاریزە هەردەم هەیە.
+t نموونە; بۆچی؟
+ Der Mann, **der** dort steht, ist mein Chef.; ئەو راوەستیایە ➔ Nominativ
+ Der Mann, **den** ich gestern traf, ist Arzt.; من ئەو دیت ➔ Akkusativ
+ Die Frau, **die** nebenan wohnt, kommt aus Polen.; ئەو دژیت ➔ Nominativ
+ Das Buch, **das** ich lese, ist spannend.; ئەز وێ دخوینم ➔ Akkusativ
+s Kennst du jemanden, der gut kochen kann? | تو کەسەکی دنیاسی یێ باش بشێت خوارنێ چێکەت؟
+s Die Schuhe, die ich gekauft habe, sind zu klein. | پێلاڤێن من کڕین زێدە بچویکن.
+s Ich suche eine Wohnung, die nicht so teuer ist. | ئەز ل خانیەکی دگەڕم یێ هند گران نەبیت.
+== پەیڤان شرۆڤە بکە | Wörter erklären
+t پەیڤ; شرۆڤە
+ ein Vegetarier; Das ist jemand, der kein Fleisch isst.
+ ein Schraubenzieher; Das ist ein Werkzeug, das man für Schrauben braucht.
+ eine Nachbarin; Das ist eine Frau, die nebenan wohnt.
+w jemand | کەسەک | e:👤
+w niemand | چ کەس | e:🚫
+w spannend | سەرنجراکێش (فیلم، پەرتووک) | e:🤩
+w nebenan | ل تەنشت | e:🚪
+w das Werkzeug, -e | ئامرازێ کاری | v:tools
+w zuverlässig | جهێ باوەریێ | e:🤝
+d
+ Avin: Wer ist die Frau, die mit Samad spricht? | ئەو ژنا دگەل سەمەدی دئاخڤیت کییە؟
+ Poya: Das ist die Kollegin, die er letzte Woche kennengelernt hat. | ئەوە هەڤکارا کو وی حەفتیا بۆری نیاسی.
+ Avin: Und der Mann, den sie mitgebracht hat? | و ئەو زەلامێ وێ دگەل خۆ ئینای؟
+ Poya: Den kenne ich auch nicht. Komm, wir fragen ihn! | ئەز ژی وی نانیاسم. وەرە، دێ ژ وی پرسین!
+x sel Das ist der Film, ___ ich dreimal gesehen habe. | der | das | *den
+x sel Die Frau, ___ hier arbeitet, heißt Huda. | der | *die | den
+x sel Das Kind, ___ dort spielt, ist mein Neffe. | *das | der | den
+x sel کیژ دروستە؟ | Der Mann, der wohnt nebenan, ist nett. | *Der Mann, der nebenan wohnt, ist nett. | Der Mann, den nebenan wohnt, ist nett.
+x gap Der Kuchen, ___ du gebacken hast, schmeckt wunderbar. = den
+x gap Die Leute, ___ oben wohnen, sind sehr laut. = die
+x gap Das Auto, ___ er gekauft hat, ist rot. = das
+x gap Ich suche jemanden, ___ mir helfen kann. = der
+x gap Ein Bäcker ist jemand, der Brot ___. (backen) = backt / bäckt
+x match jemand=کەسەک; spannend=سەرنجراکێش; zuverlässig=جهێ باوەریێ; nebenan=ل تەنشت
+x ord Der|Mann|,|der|dort|steht|,|ist|mein|Chef|. | زەلامێ ل وێرێ راوەستیای رێڤەبەرێ منە.
+x ord Das|Buch|,|das|ich|lese|,|ist|spannend|. | پەرتووکا ئەز دخوینم سەرنجراکێشە.
+x de ژنا ل تەنشت دژیت مامۆستایە. = Die Frau, die nebenan wohnt, ist Lehrerin.
+x de ئەو فیلمێ مە دیتی گەلەک باش بوو. = Der Film, den wir gesehen haben, war sehr gut.
+
+# 4 | Relativsätze mit Dativ und Präposition | هەڤالا ئەز دگەل دئاخڤم: mit der | coach
+> رستێن گرێدانێ ب Dativ، پێشناڤ، wo و was چێکەی
+== Dativ: dem, der, dem, denen | Relativpronomen im Dativ
+t رەگەز; Dativ; نموونە
+ نێر; dem; Der Freund, **dem** ich helfe, …
+ مێ; der; Die Frau, **der** das Auto gehört, …
+ بێلایەن; dem; Das Kind, **dem** ich das Buch gebe, …
+ کۆ; denen; Die Leute, **denen** wir geholfen haben, …
+! بتنێ د کۆ دا جودایە: **denen** (نە den).
+== پێشناڤ دکەڤیتە پێشیێ | mit Präposition
+r پێشناڤ دگەل جێناڤی دچیت و حالەتی دیار دکەت: Der Kollege, **mit dem** ich arbeite. Die Firma, **für die** ich arbeite.
+t نموونە; رامان
+ Das ist die Freundin, mit der ich telefoniert habe.; ئەو هەڤالا من دگەل ئاخڤتی
+ Der Bus, auf den ich warte, kommt nicht.; ئەو پاسا ئەز ل هیڤیا وێ
+ Das Thema, über das wir sprechen, ist wichtig.; ئەو بابەتێ ئەم ل سەر دئاخڤین
+ Die Kinder, um die sie sich kümmert, sind klein.; ئەو زارۆکێن ئەو چاڤدێریێ لێ دکەت
+== wo و was | wo und was
+t پەیڤ; پشتی چ؟; نموونە
+ wo; جهـ; Die Stadt, wo ich geboren bin, ist klein.
+ was; alles, etwas, nichts; Alles, was er sagt, ist wahr.
+ was; هەمی رستە; Er hat angerufen, was mich sehr freute.
+s Das ist genau das, was ich gesucht habe. | ئەڤە هەر ئەوە یا ئەز لێ دگەڕیام.
+s Es gibt nichts, was ich lieber mache. | چ تشت نینە کو ئەز پتر حەز ژێ بکەم.
+w gehören | یێ کەسەکی بوون | e:🔑
+w das Thema, die Themen | بابەت | e:💬
+w wahr | راست | e:✔
+w vertrauen | باوەری پێ ئینان | e:🤝
+w verschieden | جودا جودا | e:🎨
+d
+ Bnar: Wem gehört die Jacke, die hier liegt? | ئەو چاکێتێ ل ڤێرێ یێ کێیە؟
+ Hamid: Dem Mann, mit dem ich vorhin gesprochen habe. | یێ وی زەلامی یە یێ بەری نوکە ئەز دگەل ئاخڤتیم.
+ Bnar: Und wo ist er jetzt? | و نوکە ئەو ل کیڤەیە؟
+ Hamid: In dem Café, wo wir gestern waren. Ich bringe sie ihm. | ل وێ کافێیا ئەم دوهی لێ بووین. ئەز دێ بۆ وی بەم.
+x sel Die Kollegin, mit ___ ich arbeite, ist nett. | die | *der | dem
+x sel Die Leute, ___ wir geholfen haben, waren dankbar. | den | die | *denen
+x sel Alles, ___ du brauchst, ist im Schrank. | das | *was | wo
+x sel Der Zug, auf ___ wir warten, hat Verspätung. | *den | dem | der
+x gap Der Freund, ___ ich helfe, heißt Safin. = dem
+x gap Das ist das Haus, in ___ ich geboren bin. = dem
+x gap Die Firma, für ___ er arbeitet, ist groß. = die
+x gap Das Dorf, ___ meine Oma wohnt, ist sehr klein. = wo
+x gap Es gibt nichts, ___ er nicht weiß. = was
+x match gehören=یێ کەسەکی بوون; vertrauen=باوەری پێ ئینان; das Thema=بابەت; wahr=راست
+x ord Alles|,|was|er|sagt|,|ist|wahr|. | هەر تشتێ ئەو دبێژیت راستە.
+x ord Der|Kollege|,|mit|dem|ich|arbeite|,|ist|nett|. | هەڤکارێ ئەز دگەل کار دکەم یێ خۆشە.
+x de ئەو هەڤالا من دگەل ئاخڤتی ل کۆلنێ دژیت. (sprechen, Perfekt) = Die Freundin, mit der ich gesprochen habe, wohnt in Köln.
+x de ئەڤە باژێڕێ ئەز لێ دژیم. (wo) = Das ist die Stadt, wo ich wohne.
+
+# 5 | Persönlichkeit und Beziehungen | کەسایەتی و پەیوەندی | gift
+> خوویێ کەسان ب هویری وەسف بکەی؛ ل سەر هەڤالینی و خێزانێ بئاخڤی
+== خوو | Charakter
+t باش; رامان; بەروڤاژی; رامان
+ großzügig; دەستڤەکری; geizig; دەستگرتی
+ geduldig; بێهنفرەهـ; ungeduldig; بێهنتەنگ
+ mutig; ب جەرگ; ängstlich; ترسنۆک
+ ehrlich; راستگۆ; unehrlich; نەراستگۆ
+ fleißig; خۆماندیکەر; faul; تەمبەل
+ höflich; ب رێز; unhöflich; بێ رێز
+ bescheiden; خۆ مەزن ناکەت; stolz; سەربلند / خۆمەزن
+s Er ist einer der ehrlichsten Menschen, die ich kenne. | ئەو ئێک ژ راستگۆترین مرۆڤانە یێن ئەز دنیاسم.
+s Auf sie kann man sich immer verlassen. | مرۆڤ هەردەم دشێت پشتا خۆ ب وێ گرێدەت.
+== پەیوەندی | Beziehungen
+w die Beziehung, -en | پەیوەندی | e:👫
+w sich verlieben in | ئەڤینداربوون | e:❤
+w sich trennen | ژێکڤەبوون | e:💔
+w sich streiten | هەڤڕکی / شەڕێ دەڤی | e:😤
+w sich versöhnen | پێکهاتن | e:🤝
+w sich verlassen auf | پشت پێ گرێدان | e:💪
+w unterstützen | پشتەڤانیکرن | e:🤲
+w das Verständnis | تێگەهشتن | e:💡
+w eifersüchtig auf | ب چاڤکێشی (حەسویدی) | e:😒
+z Was macht eine gute Freundschaft aus? Wir haben drei Menschen gefragt. Huda, 24: „Eine gute Freundin hört zu, ohne sofort Ratschläge zu geben.“ Metin, 41: „Für mich ist Ehrlichkeit am wichtigsten. Mein bester Freund sagt mir auch Dinge, die ich nicht hören will.“ Samad, 67: „Ich kenne meinen Freund Hamid seit fünfzig Jahren. Wir haben uns oft gestritten, aber wir haben uns immer wieder versöhnt. Das ist das Geheimnis.“ | هەڤالینیەکا باش ب چ دهێتە نیاسین؟ مە ژ سێ کەسان پرسی. هودا، ٢٤ سالی: «هەڤالەکا باش گوهداریێ دکەت بێی کو ئێکسەر شیرەتان بدەت.» مەتین، ٤١ سالی: «بۆ من راستگۆیی ژ هەمییان گرنگترە. هەڤالێ من یێ هەرە باش تشتێن من نەڤێن ببهیزم ژی دبێژیتە من.» سەمەد، ٦٧ سالی: «ئەز هەڤالێ خۆ حەمیدی ژ پێنجی سالان وەرە دنیاسم. گەلەک جاران مە شەڕێ دەڤی کرییە، بەلێ هەردەم ئەم پێکهاتینە. ئەڤەیە نهێنی.»
+i د ئەلمانی دا Freund / Freundin دشێت «هەڤال» یان «یار» بیت. دا رۆهن ببیت: ein Freund **von mir** = هەڤالەکێ من. **mein** Freund = پتریا جاران یار.
+x sel Was ist für Metin am wichtigsten? | Geduld | *Ehrlichkeit | Geld
+x sel Was ist das Geheimnis von Samad und Hamid? | Sie streiten sich nie. | *Sie versöhnen sich immer. | Sie sehen sich selten.
+x sel Er gibt nie Geld aus. Er ist ___. | großzügig | mutig | *geizig
+x sel Sie kann lange warten. Sie ist ___. | *geduldig | stolz | faul
+x gap Ich kann mich immer ___ dich verlassen. = auf
+x gap Meine Familie hat mich immer ___. (پشتەڤانی) = unterstützt
+x gap Sie haben sich im Kurs kennengelernt und sich ___. (❤) = verliebt
+x gap Er sagt immer die Wahrheit. Er ist sehr ___. = ehrlich
+x gap Nach dem Streit haben sie sich wieder ___. (پێکهاتن) = versöhnt
+x match höflich=ب رێز; bescheiden=خۆ مەزن ناکەت; mutig=ب جەرگ; geizig=دەستگرتی
+x ord Auf|ihn|kann|man|sich|immer|verlassen|. | مرۆڤ هەردەم دشێت پشتا خۆ ب وی گرێدەت.
+x ord Wir|haben|uns|oft|gestritten|. | گەلەک جاران مە شەڕێ دەڤی کرییە.
+x de راستگۆیی بۆ من گەلەک گرنگە. = Ehrlichkeit ist für mich sehr wichtig. / Ehrlichkeit ist mir sehr wichtig.
+x de ئەز ژ پێنج سالان وەرە وێ دنیاسم. = Ich kenne sie seit fünf Jahren.
+
+# 6 | Obwohl es regnet … | هەرچەندە باران دبارێت: obwohl | think
+> دژواتان بێژی ب obwohl، trotzdem و dagegen؛ ل سەر ئاریشەیان ب هێمنی بئاخڤی
+== obwohl و trotzdem | Gegensätze
+b 1 Obwohl es regnet,|2* gehen|wir|spazieren. = هەرچەندە باران دبارێت، ئەم دچینە گەڕیانێ.
+t پەیڤ; جهێ کاری; نموونە
+ obwohl; دووماهی; Er kommt, obwohl er krank ist.
+ trotzdem; ئێکسەر پشتی; Er ist krank, trotzdem kommt er.
+ aber / doch; ناگوهۆڕیت; Er ist krank, aber er kommt.
+ zwar … aber; ٢ + ٢; Er ist zwar krank, aber er kommt.
+ während; دووماهی; Ich mag Tee, während sie lieber Kaffee trinkt.
+r obwohl بەرسڤا «بۆچی نە؟» ددەت، weil بەرسڤا «بۆچی؟»: Ich gehe, **weil** ich will. Ich gehe, **obwohl** ich nicht will.
+== ب هێمنی بئاخڤە | Konflikte lösen
+t نە هۆسا; بەلکی هۆسا
+ Du hörst nie zu!; Ich habe das Gefühl, dass du mir nicht zuhörst.
+ Das ist deine Schuld!; Wie können wir das Problem lösen?
+ Du bist immer zu spät!; Es ärgert mich, wenn ich lange warten muss.
+w die Schuld | گونەهـ / خەتا | e:👉
+w das Gefühl, -e | هەست | e:❤
+w recht haben | ل سەر هەقیێ بوون | e:✅
+w nachgeben | ملدان | e:🤲
+w beleidigen | دلئێشاندن (ب پەیڤان) | e:😠
+w sich entschuldigen | داخوازا لێبۆرینێ کرن | e:🙏
+w der Streit | هەڤڕکی، شەڕێ دەڤی | e:💥
+w das Missverständnis, -se | تێنەگەهشتن | e:🤷
+d
+ Dilhin: Obwohl ich dich dreimal gebeten habe, hast du den Müll nicht rausgebracht. | هەرچەندە من سێ جاران داخواز ژ تە کرییە، تە گلێش نەبرە دەرڤە.
+ Metin: Es tut mir leid, ich habe es wirklich vergessen. | ببوورە، ب راستی من ژ بیر کر.
+ Dilhin: Ich habe das Gefühl, dass ich hier alles allein mache. | هەستا من ئەوە کو ئەز ل ڤێرێ هەمی تشتان ب تنێ دکەم.
+ Metin: Du hast recht. Wollen wir einen Plan machen? | تو ل سەر هەقیێی. دا پلانەکێ دانین؟
+ Dilhin: Gute Idee. Du übernimmst den Müll und das Bad. | هزرەکا باش. گلێش و سەرشویک ل سەر تە بن.
+x sel ___ er müde war, hat er weitergearbeitet. | Weil | *Obwohl | Trotzdem
+x sel Es war teuer, ___ habe ich es gekauft. | obwohl | *trotzdem | während
+x sel Was schlägt Metin vor? | mehr Geld | *einen Plan | eine Pause
+x sel ب هێمنیتر: | Du bist schuld! | *Ich habe das Gefühl, dass … | Immer machst du das!
+x gap Er geht zur Arbeit, ___ er Fieber hat. = obwohl
+x gap Das Restaurant ist ___ teuer, aber sehr gut. = zwar
+x gap Es ärgert mich, wenn ich warten ___. (müssen) = muss
+x gap Er hat sich bei mir ___. (لێبۆرین) = entschuldigt
+x gap Du hast ___, das war mein Fehler. = recht
+x match der Streit=هەڤڕکی; das Gefühl=هەست; nachgeben=ملدان; das Missverständnis=تێنەگەهشتن
+x ord Obwohl|es|regnet|,|gehen|wir|spazieren|. | هەرچەندە باران دبارێت، ئەم دچینە گەڕیانێ.
+x ord Es|war|nur|ein|Missverständnis|. | بتنێ تێنەگەهشتنەک بوو.
+x de هەرچەندە ئەز ماندیمە، ئەز فێر دبم. (lernen) = Obwohl ich müde bin, lerne ich.
+x de ئەڤە خەتا من نەبوو. = Das war nicht meine Schuld.
+
+# 7 | Wiederholung 1 | پێداچوونا ١: وانێن ١–٦ | happy
+> وانێن ١ هەتا ٦ تاقی بکەی؛ چیرۆکەکێ ب Präteritum و رستێن گرێدانێ تێبگەهی
+== ئەز دشێم … | Ich kann …
+rev 1 چیرۆکان ب Präteritum بخوینم; 2 ب nachdem رێزا رویدانان بێژم; 3 کەسان ب Relativsatz وەسف بکەم; 4 mit dem، auf den و was ب کار بینم; 5 خوویێ کەسان ب هویری بێژم; 6 ب obwohl دژواتان بێژم
+== پێکڤە بخوینە | Lesen
+z Der Brief. Als Frau Aslan im März den Keller aufräumte, fand sie einen Brief, der vierzig Jahre alt war. Ihr Mann hatte ihn geschrieben, bevor sie sich verlobt hatten, aber er hatte ihn nie abgeschickt. „Liebe Bnar“, stand dort, „obwohl ich dich jeden Tag im Bus sehe, habe ich nicht den Mut, mit dir zu sprechen.“ Frau Aslan lachte und ging in die Küche, wo ihr Mann gerade Tee kochte. „Die Antwort ist Ja“, sagte sie und gab ihm den Brief. Er wurde rot wie ein Junge von zwanzig Jahren. | نامە. دەمێ خاتوون ئەسلانێ ل ئادارێ ژێرزەمین پاقژ دکر، وێ نامەیەک دیت کو چل سالی بوو. زەلامێ وێ نڤیسیبوو بەری دەستگرتی ببن، بەلێ چ جاران نەهنارتبوو. تێدا نڤیسی بوو: «بنارا هێژا، هەرچەندە ئەز هەر رۆژ تە د پاسێ دا دبینم، جەرگێ من نینە دگەل تە بئاخڤم.» خاتوون ئەسلان کەنی و چوو مەتبەخێ، جهێ زەلامێ وێ چای لێ دکەلاند. گۆت: «بەرسڤ بەلێیە» و نامە دا وی. ئەو وەکی کوڕەکێ بیست سالی سۆر بوو.
+x sel Wo fand Frau Aslan den Brief? | im Bus | in der Küche | *im Keller
+x sel Warum hatte ihr Mann den Brief nie abgeschickt? | Er hatte keine Adresse. | *Er hatte keinen Mut. | Er hatte ihn vergessen.
+x sel Wo hatte er sie früher jeden Tag gesehen? | *im Bus | im Café | bei der Arbeit
+x sel Der Brief, ___ sie fand, war alt. | der | *den | dem
+x gap ___ er sie jeden Tag sah, sprach er nicht mit ihr. = Obwohl
+x gap Nachdem sie den Brief gelesen ___, lachte sie. = hatte
+x gap Sie ___ in die Küche. (gehen, Präteritum) = ging
+x gap Die Leute, mit ___ ich arbeite, sind nett. = denen
+x gap Das ist etwas, ___ ich nie vergessen werde. = was
+x gap Er hilft jedem und gibt gern. Er ist sehr ___. (دەستڤەکری) = großzügig
+x ord Sie|fand|einen|Brief|,|der|sehr|alt|war|. | وێ نامەیەک دیت یا گەلەک کەڤن بوو.
+x ord Nachdem|er|gegessen|hatte|,|ging|er|schlafen|. | پشتی وی خواری، چوو نڤستنێ.
+x match geduldig=بێهنفرەهـ; unterstützen=پشتەڤانیکرن; plötzlich=ژ نشکەکێ ڤە; der Einbrecher=دز (یێ مالان)
+x de ژنا من دیتی جیرانا مەیە. (sehen, Perfekt) = Die Frau, die ich gesehen habe, ist unsere Nachbarin.
+x de هەرچەندە درەنگ بوو، ئەم ماین. (Präteritum) = Obwohl es spät war, blieben wir.

@@ -1,0 +1,310 @@
+# 29 | At the Airport and Booking a Trip | فرۆکەخانە و حجزکرنا گەشتێ | jump
+> گەشتەکێ حجز بکەی؛ ل فرۆکەخانێ و هۆتێلێ ب ساناهی بئاخڤی
+== حجزکرن | Booking
+w a flight | گەشتا فرۆکێ | v:plane
+w a passport | پاسپۆرت | v:passport
+w luggage | جانتە و بار | v:suitcase
+w a boarding pass | کارتا سیاربوونێ | v:ticket
+w a gate | دەروازە | e:🚪
+w a delay | درەنگکەفتن | e:⏳
+w land | نیشتن (فرۆکە) | e:🛬
+w take off | رابوون (فرۆکە) | e:🛫
+w abroad | دەرڤەی وەلاتی | e:🌍
+w a single room | ژوورا ئێک کەسی | v:hotel
+w a double room | ژوورا دو کەسی | v:bed
+s I'd like to book a flight to Istanbul. | من دڤێت فرۆکەکێ بۆ ستەنبۆلێ حجز بکەم.
+s A {return ticket~round-trip ticket} to {Leeds~Chicago}, please. | بلیتەکا چوون و زڤڕینێ بۆ {لیدزێ~شیکاگۆیێ}، ژ کەرەما خۆ.
+s Do I have to change? – Yes, in {York~Detroit}. | دڤێت بگوهۆڕم؟ – بەلێ، ل {یۆرکێ~دیترۆیتێ}.
+== ل فرۆکەخانێ | At the airport
+t تو دبهیزی; رامان
+ May I see your passport, please?; دشێم پاسپۆرتا هەوە ببینم؟
+ Did you pack your bags yourself?; تە ب خۆ چەنتێن خۆ گرێدانە؟
+ Window or aisle?; ل بەر پەنجەرێ یان رێڕەوی؟
+ Boarding starts at 9:40.; سیاربوون دەمژمێر ٩:٤٠ دەست پێ دکەت
+ The flight is delayed.; فرۆکە درەنگ کەفتییە
+ Anything to declare?; تشتەک هەیە بۆ گومرکێ؟
+d
+ Agent: Good morning. How many bags are you checking in? | سپێدە باش. هوین چەند چەنتان رادەست دکەن؟
+ Samad: Just one. And this is my hand luggage. | بتنێ ئێک. و ئەڤە چەنتێ منێ دەستییە.
+ Agent: Would you like a window seat? | هەوە جهەکێ ل بەر پەنجەرێ دڤێت؟
+ Samad: Yes, please. Is the flight on time? | بەلێ، ژ کەرەما خۆ. فرۆکە د دەمێ خۆ دایە؟
+ Agent: There's a short delay of twenty minutes. Gate 12. | بیست خولەکان درەنگە. دەروازا ١٢.
+ Samad: Thank you. Have a nice day! | سوپاس. رۆژەکا خۆش!
+i arrive **in** + باژێڕ / وەلات: arrive in London. arrive **at** + جهەکێ بچویک: arrive at the airport. و get **to**: get to the hotel.
+x sel You need this to get on the plane: | a delay | *a boarding pass | a double room
+x sel How long is the delay? | twelve minutes | *twenty minutes | two hours
+x sel We arrived ___ {London~New York} at six. | at | to | *in
+x sel The plane ___ at 10 and lands at 12. | takes on | *takes off | gets up
+x gap I'd like to ___ a flight to Rome. (حجز) = book
+x gap Would you like a window ___? = seat
+x gap We arrived ___ the airport early. = at
+x gap The flight is ___. (درەنگ) = delayed / late
+x gap A ___ room for one person, please. = single
+x match luggage=جانتە و بار; a flight=گەشتا فرۆکێ; land=نیشتن; a gate=دەروازە
+x ord I'd|like|to|book|a|double|room|. | من دڤێت ژوورەکا دو کەسی حجز بکەم.
+x ord What|time|does|boarding|start|? | سیاربوون دەمژمێر چەند دەست پێ دکەت؟
+x de پاسپۆرتا من ل کیڤەیە؟ = Where is my passport? / Where's my passport?
+x de ئەم دەمژمێر پێنج گەهشتینە هۆتێلێ. (arrive) = We arrived at the hotel at five. / We arrived at the hotel at five o'clock.
+
+# 30 | Finding Your Way | رێک د باژێڕی دا: past، through، along | coach
+> رێکێ ب هویری بپرسی و نیشا بدەی؛ پەیڤێن لڤینێ ب کار بینی
+== پەیڤێن لڤینێ | Prepositions of movement
+t پەیڤ; نموونە; رامان
+ along; Go along this street.; ب درێژاهیا
+ past; Walk past the bank.; د بەر … را
+ through; Go through the park.; د ناڤ … را
+ across / over; Go across the bridge.; د سەر … را
+ around; It's around the corner.; ل دۆر
+ up / down; Walk up the hill.; سەری / خوارێ
+ into / out of; She went into the shop.; ژوور / دەرڤە
+ towards; Go towards the river.; بەرەڤ
+ as far as; Go as far as the lights.; هەتا
+== ل باژێڕی | In town
+w a {crossroads~intersection} | چارڕێ | v:road
+w a bridge | پر | v:bridge
+w {a pavement~a sidewalk} | پەیارێ | e:🚶
+w {a roundabout~a traffic circle} | فلکە | e:🔄
+w traffic lights | ترافیک لایت | v:trafficlight
+w a corner | گۆشە | e:📐
+w a {car park~parking lot} | جهێ راوەستانا ترومبێلان | e:🅿
+w a {town hall~city hall} | شارەوانی | e:🏛
+s Turn left at the traffic lights. | ل ترافیک لایتێ چەپێ بزڤڕە.
+s Take the second street on the right. | جادا دووێ ل لایێ راستێ بگرە.
+s You can't miss it! | ناشێی نەبینی! (ئێکسەر دێ بینی)
+s I'm lost. Can you help me? | من رێک بەرزە کرییە. دشێی هاریکاریا من بکەی؟
+d
+ Bnar: Excuse me, how do I get to the {town hall~city hall}? | ببوورە، چاوا بچمە شارەوانیێ؟
+ Man: Go through the park and across the bridge. | د ناڤ پارکێ را و د سەر پرێ را هەرە.
+ Bnar: Through the park, across the bridge. And then? | د ناڤ پارکێ را، د سەر پرێ را. و پاشی؟
+ Man: Go past the {chemist's~pharmacy} and turn right. It's opposite the post office. | د بەر دەرمانخانێ را هەرە و راستێ بزڤڕە. بەرامبەر پۆستێیە.
+ Bnar: Is it far? | دوورە؟
+ Man: No, it's about ten minutes on foot. | نەخێر، نێزیکی دەه خولەکانە ب پێیان.
+i د رێنیشادانێ دا دووبارە بکە یا تو دبهیزی: «Past the bank, then left?» هۆسا خەلەتی کێم دبن.
+x sel Go ___ the bridge. | through | *across | past
+x sel Where is the {town hall~city hall}? | next to the bank | in the park | *opposite the post office
+x sel Go ___ the park. (د ناڤ دا را) | *through | along | up
+x sel Turn left ___ the traffic lights. | in | on | *at
+x gap Walk ___ the school and then turn left. (د بەر را) = past
+x gap It's just around the ___. (گۆشە) = corner
+x gap Take the second street ___ the right. = on
+x gap Excuse me, how do I ___ to the station? = get
+x gap It's ten minutes on ___. (ب پێیان) = foot
+x match along=ب درێژاهیا; towards=بەرەڤ; a bridge=پر; traffic lights=ترافیک لایت
+x ord Turn|left|at|the|traffic|lights|. | ل ترافیک لایتێ چەپێ بزڤڕە.
+x ord Go|past|the|bank|and|turn|right|. | د بەر بانکێ را هەرە و راستێ بزڤڕە.
+x de چاوا بچمە وێستگەهێ؟ (get) = How do I get to the station?
+x de من رێک بەرزە کرییە. = I'm lost. / I am lost.
+
+# 31 | Future: Three Ways | پاشەرۆژ ب سێ رێکان | think
+> going to، will و Present Continuous بۆ پاشەرۆژێ ژ ئێک جودا بکەی
+== کیژ کەنگی؟ | Which one?
+t شێواز; بۆ چ؟; نموونە
+ am / is / are + ing; ژڤان، یێ ئامادە کری; I'm meeting Zana at six.
+ going to; پلان، نیەت; I'm going to learn to drive.
+ going to; نیشان هەنە; Look at the clouds! It's going to rain.
+ will; بڕیارا نوکە; It's hot. I'll open the window.
+ will; پێشبینی، هزر; I think it'll be fine.
+ will; سۆز; I'll always love you.
+r پرسیارا بڕیارێ: تە دەفتەرا ژڤانان ڤەکریە؟ ➔ **I'm meeting**. تە پلانەک د سەری دا هەیە؟ ➔ **going to**. تە نوکە هزر کر؟ ➔ **will**.
+s What are you doing on Saturday? – I'm working. | رۆژا شەمبی تو دێ چ کەی؟ – ئەز کار دکەم.
+s We're going to buy a house next year. | ئەم سالا بهێت دێ خانیەکی کڕین.
+s Don't worry, I won't tell anybody. | خەما نەخۆ، ئەز نابێژمە کەسێ.
+s Maybe I'll come later. | بەلکی پاشی بهێم.
+== پێشنیار و ژڤان | Making arrangements
+t پێشنیار; بەرسڤ
+ Shall we go for a walk?; Yes, good idea!
+ How about Friday?; Friday's fine.
+ Are you free on Sunday?; I'm afraid I'm busy.
+ Let's meet at seven.; OK, see you then!
+w busy | مژوول | v:clock
+w free | ڤالا، بێ کار | e:🙆
+w an arrangement | ژڤان، رێککەفتن | e:📅
+w maybe | بەلکی | e:🤷
+w next week | حەفتیا بهێت | e:📆
+w tonight | ئەڤ شەڤە | e:🌙
+d
+ Avin: What are you doing this weekend, Poya? | تو ڤێ دووماهیا حەفتیێ دێ چ کەی، پۆیا؟
+ Poya: On Saturday I'm playing football. On Sunday I'm going to clean the car. | رۆژا شەمبی یاریا تەپێ دکەم. رۆژا ئێکشەمبی دێ ترومبێلێ پاقژ کەم.
+ Avin: My parents are coming for dinner on Sunday! | دایک و بابێن من ئێکشەمبی بۆ شیڤێ دهێن!
+ Poya: Oh, I forgot! Then I'll clean the car tonight. | ئۆ، من ژ بیر کر! کەواتە ئەڤ شەڤە دێ ترومبێلێ پاقژ کەم.
+x sel I can't come. I ___ the dentist at four. | will see | *'m seeing | see to
+x sel Look at the sky! It ___ rain. | will to | *'s going to | is
+x sel The phone's ringing. – I ___ get it! | 'm going to | *'ll | 'm
+x sel When will Poya clean the car? | on Saturday | on Sunday | *tonight
+x gap ___ we go for a walk? (پێشنیار) = Shall
+x gap I ___ tell anybody. I promise. (نە، will) = won't
+x gap What ___ you doing tomorrow evening? = are
+x gap She's going ___ study medicine. = to
+x gap How ___ Friday at six? = about
+x match busy=مژوول; maybe=بەلکی; tonight=ئەڤ شەڤە; free=ڤالا، بێ کار
+x ord What|are|you|doing|on|Saturday|? | رۆژا شەمبی تو دێ چ کەی؟
+x ord I'm|meeting|Zana|at|six|. | ئەز دەمژمێر شەش دێ زانای بینم.
+x de بەلکی پاشی بهێم. = Maybe I'll come later.
+x de ئەم سالا بهێت دێ مالێ گوهێزین. (going to) = We're going to move next year. / We are going to move next year.
+
+# 32 | Weather, Nature and the Environment | کەش، سروشت و ژینگەهـ | gift
+> ل سەر کەش و سروشتی بئاخڤی؛ بێژی چاوا ژینگەهێ بپارێزی
+== کەش | Weather
+t ناڤ; رەوش; نموونە
+ rain; rainy; It's been rainy all week.
+ snow; snowy; It was a snowy day.
+ wind; windy; It's very windy today.
+ fog; foggy; Drive slowly, it's foggy.
+ storm; stormy; The sea was stormy.
+ ice; icy; The road is icy.
+s What's the weather going to be like tomorrow? | سوبەهی کەش دێ چاوا بیت؟
+s It'll be warm, with a chance of rain. | دێ گەرم بیت، و دبیت باران ببارێت.
+== سروشت | Nature
+w a mountain | چیا | v:mountain
+w a river | رووبار | e:🌊
+w a lake | گۆل | v:lake
+w a forest | دارستان | e:🌲
+w a beach | کنارێ دەریایێ | e:🏖
+w an island | گزیرە | v:island
+w a waterfall | سیڤاند (سۆلاڤ) | e:💦
+== ژینگەهـ | The environment
+w the environment | ژینگەهـ | e:🌍
+w pollution | پیسبوون | e:🏭
+w recycle | دووبارە ب کار ئینان | e:♻
+w protect | پاراستن | e:🛡
+w waste | ئیسرافکرن | e:🚰
+w plastic | پلاستیک | v:trashbin
+w save energy | وزە پاشەکەوتکرن | e:💡
+z Everybody can help the environment. If you have a shower and not a bath, you'll save a lot of water. Turn off the lights when you leave the room. Take your own bag to the shops, because plastic bags stay in nature for hundreds of years. Don't throw away old clothes: give them to somebody. And if the shop is near, why don't you walk? It's good for you and for the planet. | هەر کەس دشێت هاریکاریا ژینگەهێ بکەت. ئەگەر دووشێ بگری نە کو حەوزێ تژی بکەی، دێ گەلەک ئاڤێ پاشەکەوت کەی. دەمێ ژ ژوورێ دەردکەڤی چرایان ڤەمرینە. چەنتێ خۆ دگەل خۆ ببە بۆ دکانان، چونکی کیسێن پلاستیکی سەدان سالان د سروشتی دا دمینن. جلێن کەڤن نەهاڤێژە: بدە کەسەکی. و ئەگەر دکان یا نێزیک بیت، بۆچی ب پێیان ناچی؟ بۆ تە و بۆ هەسارێ باشە.
+i د زمانێ ئینگلیزی دا کەش باشترین دەستپێکا ئاخفتنێ یە: Lovely day, isn't it? (رۆژەکا خۆشە، نە؟) بەرسڤ: Yes, it is!
+x sel What saves water? | a bath | *a shower | a plastic bag
+x sel What should you do with old clothes? | throw them away | wash them | *give them to somebody
+x sel It's very ___ today. Hold your hat! | wind | *windy | foggy
+x sel جهەکێ گەلەک دار لێ هەنە: | *a forest | a beach | a lake
+x gap Turn ___ the lights when you go out. = off
+x gap The road is ___. Be careful! (ice) = icy
+x gap We should protect the ___. (🌍) = environment
+x gap Don't ___ water! (ئیسراف) = waste
+x gap What's the weather going to be ___? = like
+x match a river=رووبار; an island=گزیرە; pollution=پیسبوون; protect=پاراستن
+x ord It'll|be|warm|tomorrow|. | سوبەهی دێ گەرم بیت.
+x ord We|should|save|water|and|energy|. | باشترە ئەم ئاڤێ و وزەیێ پاشەکەوت بکەین.
+x de دڤێت ئەم ژینگەهێ بپارێزین. (must) = We must protect the environment.
+x de سوبەهی کەش دێ چاوا بیت؟ (be like) = What will the weather be like tomorrow? / What's the weather going to be like tomorrow?
+
+# 33 | How Is It Made? The Passive | چاوا دهێتە چێکرن؟ Passive | think
+> بێژی تشتەک چاوا، ل کیڤە و ژ چ دهێتە چێکرن
+== is made / was made | Passive
+b Tea|*is grown|in many countries. = چای ل گەلەک وەلاتان دهێتە چاندن.
+t دەم; نموونە; رامان
+ نوکە (ئێک); This cheese is made in Kurdistan.; دهێتە چێکرن
+ نوکە (کۆ); These cars are made in Germany.; دهێنە چێکرن
+ بۆری (ئێک); The bridge was built in 1950.; هاتە ئاڤاکرن
+ بۆری (کۆ); The letters were sent yesterday.; هاتنە هنارتن
+r Passive = **be** + شێوازێ سێیێ (made, built, sent). دەمێ گرنگ نەبیت کێ کرییە. ئەگەر گرنگ بیت: **by**: This book was written **by** a teacher.
+t نوکە; سێیێ; رامان
+ make; made; چێکرن
+ build; built; ئاڤاکرن
+ grow; grown; چاندن، مەزنبوون
+ speak; spoken; ئاخفتن
+ steal; stolen; دزین
+ invent; invented; داهێنان
+ use; used; ب کار ئینان
+ clean; cleaned; پاقژکرن
+== ژ چ چێکرییە؟ | What is it made of?
+t ماددە; رامان; نموونە
+ made of wood; ژ داری; The table is made of wood.
+ made of metal; ژ مەعدەنی; The key is made of metal.
+ made of glass; ژ شویشەی; The vase is made of glass.
+ made of leather; ژ چەرمی; My shoes are made of leather.
+ made of cotton; ژ پەمبی; This shirt is made of cotton.
+w deliver | گەهاندن (کەلوپەل) | e:🚚
+w repair | چاککرن | v:tools
+w a factory | کارگەهـ | e:🏭
+w wool | هری | e:🧶
+w an invention | داهێنان | e:💡
+w produce | بەرهەم ئینان | e:⚙
+s English is spoken all over the world. | ئینگلیزی ل هەمی جیهانێ دهێتە ئاخفتن.
+s My bike was stolen last night. | پایسکلا من دوهی شەڤ هاتە دزین.
+s Your parcel will be delivered tomorrow. | پاکێتا تە سوبەهی دێ هێتە گەهاندن.
+z How is tea made? First, the leaves are picked by hand. Then they are dried in the sun or in a warm room. After that, they are cut and put into boxes. The boxes are sent to shops all over the world. In Britain, tea is usually drunk with milk. In Kurdistan, it is served in small glasses with a lot of sugar! | چای چاوا دهێتە چێکرن؟ پێشی، بەلگ ب دەستی دهێنە چنین. پاشی ل بەر رۆژێ یان ل ژوورەکا گەرم دهێنە هشککرن. پشتی وێ، دهێنە برین و کرن د قوتیان دا. قوتی بۆ دکانێن هەمی جیهانێ دهێنە هنارتن. ل بریتانیا، چای پتریا جاران دگەل شیری دهێتە ڤەخوارن. ل کوردستانێ، د پیالێن بچویک دا دگەل گەلەک شەکرێ دهێتە پێشکێشکرن!
+x sel What happens first? | The leaves are dried. | *The leaves are picked. | The leaves are cut.
+x sel This bridge ___ in 1950. | is built | built | *was built
+x sel These shoes ___ of leather. | *are made | is made | make
+x sel The letter was written ___ my father. | from | of | *by
+x gap English ___ spoken here. = is
+x gap My phone was ___ yesterday. (steal) = stolen
+x gap The chairs are ___ of wood. (make) = made
+x gap The rooms ___ cleaned every day. = are
+x gap This shirt is made ___ cotton. = of
+x match deliver=گەهاندن; repair=چاککرن; a factory=کارگەهـ; wool=هری
+x ord English|is|spoken|all|over|the|world|. | ئینگلیزی ل هەمی جیهانێ دهێتە ئاخفتن.
+x ord My|bike|was|stolen|last|night|. | پایسکلا من دوهی شەڤ هاتە دزین.
+x de ئەڤ مێزە ژ داری هاتییە چێکرن. = This table is made of wood.
+x de ئەڤ خانیە سالا ١٩٩٠ هاتە ئاڤاکرن. (1990) = This house was built in 1990.
+
+# 34 | Phones, Apps and Phrasal Verbs | مۆبایل و کارێن دو پەیڤی: turn on | talk
+> ل سەر مۆبایل و ئینتەرنێتێ بئاخڤی؛ کارێن وەکی turn off و look up ب کار بینی
+== کارێن دو پەیڤی | Phrasal verbs
+t کار; رامان; نموونە
+ turn on; هەلکرن; Turn on the TV.
+ turn off; ڤەمراندن; Turn off your phone.
+ turn up / down; بلندکرن / نزمکرن (دەنگ); Turn the music down!
+ log in / out; چوونە ژوور / دەرڤە (حیساب); I can't log in.
+ look up; گەڕیان ل (رامانێ); Look up the word online.
+ find out; زانین (پشتی گەڕیانێ); I found out the answer.
+ give up; دەست ژێ بەردان; Never give up!
+ set up; دانان، ئامادەکرن; I set up a new account.
+r جێناڤ (it, them) دکەڤیتە **ناڤدا**: Turn **it** off! (نە: Turn off it). ناڤ دشێت ل هەردوو جهان بیت: Turn off **the light**. = Turn **the light** off.
+== مۆبایل | Technology
+w a password | پەیڤا نهێنی | e:🔑
+w a charger | شەحنکەر | v:charger
+w download | داونلۆدکرن | e:📥
+w delete | ژێبرن | e:🗑
+w an attachment | پێڤەکری (فایل) | e:📤
+w a screen | شاشە | v:laptop
+w a link | لینک | e:🔗
+w print | چاپکرن | v:printer
+s My battery is dead. Can I borrow your charger? | پاتریا من ڤالایە. دشێم شەحنکەرێ تە ب ئەمانەت وەرگرم؟
+s I've forgotten my password. | من پەیڤا نهێنی ژ بیر کرییە.
+s The Wi-Fi isn't working. | وای‌فای کار ناکەت.
+s Can you send me the link? | دشێی لینکێ بۆ من بهنێری؟
+r borrow = ب ئەمانەت **وەرگرتن**: Can I borrow your pen? lend = ب ئەمانەت **دان**: Can you lend me your pen?
+d
+ Grandmother: This phone doesn't work, Zana! | ئەڤ مۆبایلە کار ناکەت، زانا!
+ Zana: Have you turned it on, Grandma? | تە هەلکرییە، داپیرێ؟
+ Grandmother: Yes, but the screen is black. | بەلێ، بەس شاشە یا رەشە.
+ Zana: Maybe the battery is dead. Let me see … You've turned the brightness down! | بەلکی پاتری ڤالا بوویە. بهێلە ببینم … تە روناهی کێم کرییە!
+ Grandmother: Oh! Can you show me how to send a photo? | ئۆ! دشێی نیشا من بدەی کا چاوا وێنەیەکی بهنێرم؟
+i چ جاران پەیڤا نهێنی یان کۆدێ SMS ـێ نەدە کەسێ، تا کو ئەگەر بێژن ئەم بانکین. بانکا راستی چ جاران پەیڤا نهێنی ناپرسیت.
+x sel It's too loud. ___! | Turn it up | *Turn it down | Turn it on
+x sel What was the problem with the phone? | It was broken. | The battery was dead. | *The screen was too dark.
+x sel Can I ___ your pen? (وەرگرتن) | lend | *borrow | give
+x sel کیژ دروستە؟ | Turn off it! | *Turn it off! | Off turn it!
+x gap I don't know this word. I'll look it ___. = up
+x gap Don't give ___! You can do it! = up
+x gap I can't log in. I've forgotten my ___. = password
+x gap Can you ___ me some money? (دان) = lend
+x gap Please turn ___ your phone in the cinema. (ڤەمراندن) = off
+x match delete=ژێبرن; a screen=شاشە; print=چاپکرن; find out=زانین
+x ord Can|you|send|me|the|link|? | دشێی لینکێ بۆ من بهنێری؟
+x ord Turn|the|music|down|,|please|. | موزیکێ نزم بکە، ژ کەرەما خۆ.
+x de وای‌فای کار ناکەت. = The Wi-Fi isn't working. / The Wi-Fi doesn't work.
+x de چ جاران دەست ژێ بەرنەدە! = Never give up!
+
+# 35 | Review 5 | پێداچوونا ٥: وانێن ٢٩–٣٤ | happy
+> وانێن ٢٩ هەتا ٣٤ تاقی بکەی؛ گەشت، رێک، پاشەرۆژ و Passive
+== ئەز دشێم … | I can …
+rev 29 گەشتەکێ حجز بکەم; 30 رێکێ ب past و through نیشا بدەم; 31 سێ شێوازێن پاشەرۆژێ ب کار بینم; 32 ل سەر کەش و ژینگەهێ بئاخڤم; 33 ب Passive بێژم تشتەک چاوا دهێتە چێکرن; 34 turn on و look up ب کار بینم
+== پێکڤە بخوینە | Reading
+z Hi Safin, greetings from {Scotland~Colorado}! We arrived on Monday, although our flight was delayed for four hours. We're staying in a small hotel near a lake. It was built in 1890 and it's really beautiful. Yesterday we walked along the river and through a forest as far as a waterfall. While we were having lunch, it started to rain, but we didn't mind. My phone fell into the water and I couldn't turn it on, so I'm writing this postcard! Tomorrow we're visiting an old castle. We're coming home on Sunday. See you soon, Hamid | سلاڤ سەفین، سلاڤ ژ {سکۆتلاندێ~کۆلۆرادۆیێ}! ئەم دوشەمبی گەهشتین، هەرچەندە فرۆکا مە چار دەمژمێران درەنگ کەفت. ئەم ل هۆتێلەکا بچویک ل نێزیکی گۆلەکێ دمینین. سالا ١٨٩٠ هاتییە ئاڤاکرن و ب راستی جوانە. دوهی ئەم ب درێژاهیا رووباری و د ناڤ دارستانەکێ را چووین هەتا سۆلاڤەکێ. دەمێ مە فراڤین دخوار، باران دەستپێکر، بەلێ بۆ مە ئاریشە نەبوو. مۆبایلا من کەفتە د ئاڤێ دا و من نەشیا هەلکەم، لەوما ئەز ڤێ کارتێ دنڤیسم! سوبەهی ئەم دێ چینە کەلەهەکا کەڤن. ئێکشەمبی دێ زڤڕین. هەتا نێزیک، حەمید
+x sel Why did they arrive late? | It was raining. | *Their flight was delayed. | They got lost.
+x sel How old is the hotel? | new | about 50 years old | *more than 100 years old
+x sel Why is Hamid writing a postcard? | He likes writing. | *His phone doesn't work. | There's no Wi-Fi.
+x sel Tomorrow they ___ a castle. | visited | *'re visiting | visit to
+x gap The hotel ___ built in 1890. = was
+x gap Go ___ the forest. (د ناڤ دا را) = through
+x gap I'm cold. – I ___ close the window. ('ll) = will / 'll
+x gap Turn ___ the light, please. It's dark. (هەلکرن) = on
+x gap These bags are made ___ leather. = of
+x gap We're flying to {Dublin~Miami}. The ___ is at nine. (✈) = flight
+x ord The|flight|was|delayed|for|four|hours|. | فرۆکە چار دەمژمێران درەنگ کەفت.
+x ord We're|coming|home|on|Sunday|. | ئەم ئێکشەمبی دێ زڤڕینە مال.
+x match a forest=دارستان; a password=پەیڤا نهێنی; a delay=درەنگکەفتن; a corner=گۆشە
+x de ئەز نەشێم هەلکەم. (it) = I can't turn it on.
+x de ترومبێلا من ل ئەلمانیا هاتییە چێکرن. = My car was made in Germany. / My car is made in Germany.

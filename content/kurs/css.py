@@ -2,7 +2,7 @@ import os as _o; HERE=_o.path.dirname(_o.path.abspath(__file__))+'/'; REPO=_o.pa
 R=REPO+'assets/fonts/'; U=R
 import cfg
 def css(names):
-    return (_css(names)+EXTRA).replace('@TITLE@',cfg.TITLE+(' · A1' if cfg.EN else ''))
+    return (_css(names)+EXTRA).replace('@TITLE@',cfg.TITLE+(' · '+cfg.LEVEL if cfg.EN or cfg.LEVEL!='A1' else ''))
 def _css(names):
     pages=''.join(f'@page p{n}{{@top-right{{direction:rtl;content:"{t}"}}}}.l{n}{{page:p{n}}}' for n,t in names)
     return '''

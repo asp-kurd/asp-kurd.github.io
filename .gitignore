@@ -14,3 +14,4 @@ content/kurs/**/*.html
 content/kurs/**/*.pdf
 content/kurs/**/__pycache__/
 content/kurs/en/work_*/
+content/kurs/*_*/work_*/

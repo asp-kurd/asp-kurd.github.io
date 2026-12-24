@@ -6,7 +6,9 @@ names=[(l['n'],f"وانە {kn(l['n'])} · {re.sub('[“„\"]','',l['ku'])}") fo
 sel=L if which=='all' else [l for l in L if str(l['n']) in which.split(',')]
 body=''.join(lesson(l) for l in sel)
 if which=='all':
-    if EN:
+    if cfg.LEVEL!='A1':
+        import stufe; body=stufe.start(L)+body+stufe.end(L,ans)
+    elif EN:
         import en_front as F; body=F.start(L)+body+F.end(L,ans)
     else:
         import front; body=front.start(L)+body+front.end(L,ans)

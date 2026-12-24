@@ -1,0 +1,232 @@
+# 36 | Nachbarn und Regeln | جیران و رێسا | talk
+> ل سەر رێسایێن خانی بئاخڤی؛ گازندەیان ب رێز بکەی؛ چارەسەریێ ببینی
+== دەستوور هەیە یان نە؟ | Regeln
+t ئەلمانی; رامان
+ Man **darf** hier parken.; ل ڤێرێ راوەستان دەستوورە.
+ Man **darf** hier **nicht** rauchen.; ل ڤێرێ جگارە قەدەغەیە.
+ Man **muss** leise sein.; دڤێت بێ دەنگ بیت.
+ Man **muss nicht** bezahlen.; نە پێدڤییە پارەی بدەی.
+! nicht dürfen = قەدەغەیە. nicht müssen = پێدڤی ناکەت (بەلێ دەستوورە). ئەڤ دووە نە وەکی ئێکن!
+sign Hausordnung|Ruhezeiten: 13 – 15 Uhr und 22 – 7 Uhr|Müll bitte trennen!|Fahrräder nur im Keller|Grillen auf dem Balkon verboten
+w der Nachbar, -n | جیران (نێر) | e:👨
+w der Lärm | دەنگەدەنگ | e:🔊
+w die Ruhe | بێدەنگی / ئارامی | e:🤫
+w der Vermieter, - | خودان خانی | e:🔑
+w die Miete, -n | کرێ | e:💶
+w der Müll | گلێش | v:trashbin
+w sich beschweren | گازندەکرن | e:😤
+w stören | ئاریشە کرن (تەنگاڤکرن) | e:🔊
+w die Lösung, -en | چارەسەری | e:💡
+== گازندە ب رێز | Höflich sprechen
+s Entschuldigen Sie bitte, die Musik ist etwas laut. | ببوورن، موزیک پیچەکێ بلندە.
+s Könnten Sie sie bitte leiser machen? | دشێن کێمتر بکەن؟
+s Das tut mir leid. Ich wusste nicht, dass das stört. | ببوورە. من نەدزانی کو ئەڤە ئاریشەیێ چێدکەت.
+s Kein Problem, danke für Ihr Verständnis! | چ ئاریشە نینە، سوپاس بۆ تێگەهشتنا هەوە!
+d
+ Herr Schulz: Guten Abend, Frau Aslan. Ihre Kinder spielen Ball in der Wohnung. | ئێڤار باش، خاتوون ئەسلان. زارۆکێن هەوە د خانی دا یاریا تەپێ دکەن.
+ Dilhin: Oh, Entschuldigung! Ist es sehr laut? | ئۆ، ببوورە! گەلەک دەنگ هەیە؟
+ Herr Schulz: Ja, ich muss morgen früh aufstehen. | بەلێ، دڤێت ئەز سوبەهی زوو رابم.
+ Dilhin: Ich sage ihnen sofort, dass sie aufhören sollen. | ئەز ئێکسەر دێ بێژمە وان کو راوەستن.
+ Herr Schulz: Danke, das ist nett. | سوپاس، ئەڤە جوانکاریە.
+i Ruhezeit: پشتی دەمژمێر ٢٢ێ و رۆژا ئێکشەمبی دڤێت بێدەنگی بیت. مەکینا شویشتنێ و دریل وی دەمی قەدەغەنە. جیران دشێن گازندە بکەن!
+x sel Rauchen verboten! = Man ___ hier nicht rauchen. | muss | *darf | kann
+x sel Der Eintritt ist frei. Man ___ nicht bezahlen. | darf | soll | *muss
+x sel Wo dürfen die Fahrräder stehen? | vor der Tür | *im Keller | auf dem Balkon
+x sel Darf man um 23 Uhr laute Musik hören? | ja | *nein | nur am Balkon
+x gap Bitte machen Sie die Musik ___! (بێدەنگتر) = leiser
+x gap Die ___ kostet 700 Euro im Monat. (کرێ) = Miete
+x gap Ich habe mich beim Vermieter ___. (sich beschweren) = beschwert
+x gap Man muss den ___ trennen. (گلێش) = Müll
+x gap Es tut mir ___. = leid
+x match der Lärm=دەنگەدەنگ; die Ruhe=بێدەنگی / ئارامی; der Vermieter=خودان خانی; die Lösung=چارەسەری
+x ord Man|darf|hier|nicht|rauchen|. | ل ڤێرێ جگارە قەدەغەیە.
+x ord Könnten|Sie|bitte|leiser|sein|? | دشێن ژ کەرەما خۆ بێدەنگتر بن؟
+x de ل ڤێرێ راوەستان قەدەغەیە. (parken) = Man darf hier nicht parken. / Hier darf man nicht parken.
+x de موزیک گەلەک بلندە. = Die Musik ist sehr laut. / Die Musik ist zu laut.
+
+# 37 | Wörter bauen | پەیڤان ئاڤا بکە | think
+> ژ پەیڤەکێ دەه پەیڤان چێکەی؛ ئارتیکلی ژ دووماهیێ بزانی
+== ژ کاری بۆ ناڤی | Vom Verb zum Nomen
+t دووماهی; ئارتیکل; نموونە; رامان
+ -er; der; lehren ➔ der Lehrer; کەسێ کاری دکەت
+ -erin; die; fahren ➔ die Fahrerin; ژنا کاری دکەت
+ -ung; die; wohnen ➔ die Wohnung; کار / ئەنجام
+ -heit / -keit; die; gesund ➔ die Gesundheit; رەوش وەک ناڤ
+ -chen; das; der Hund ➔ das Hündchen; بچویککرن
+ Infinitiv; das; essen ➔ das Essen; کار وەک ناڤ
+r ئەڤ دووماهیە هەردەم **die** ـنە: -ung، -heit، -keit، -schaft، -tion، -ei. و -chen هەردەم **das**.
+== رەوش و دژواتا | Adjektive
+t پارچە; رامان; نموونە
+ un-; نە-; glücklich ➔ unglücklich (نەبەختەوەر)
+ -los; بێ; arbeitslos (بێکار)، kostenlos (بێ بەرامبەر)
+ -bar; دشێت بهێتە; essbar (دشێت بهێتە خوارن)
+ -ig / -lich; ب; sonnig (ب رۆژ)، freundlich (ب خۆشی)
+== پەیڤێن درێژ | Zusammengesetzte Nomen
+p د پەیڤا درێژ دا پەیڤا **دووماهیێ** ئارتیکلی ددەت: **die** Hand + **der** Schuh ➔ **der** Handschuh (دەستکێش).
+t پارچە; پەیڤ; رامان
+ der Kranke + das Haus; das Krankenhaus; نەخۆشخانە
+ die Kinder + der Garten; der Kindergarten; باخچێ زارۆکان
+ das Haus + die Tür + der Schlüssel; der Haustürschlüssel; کلیلا دەرگەهێ مالێ
+w die Freundschaft, -en | هەڤالینی | e:🤝
+w die Möglichkeit, -en | دەرفەت | e:🚪
+w die Entschuldigung, -en | داخوازا لێبۆرینێ | e:🙏
+w kostenlos | بێ بەرامبەر | e:🎁
+w arbeitslos | بێکار | e:😔
+w unmöglich | نەگونجای (مەحال) | e:🚫
+w ungesund | نەساخلەم | e:🍟
+s Das ist leider unmöglich. | مخابن ئەڤە نابیت.
+s Der Eintritt ist für Kinder kostenlos. | چوونەژوور بۆ زارۆکان بێ بەرامبەرە.
+z Mark Twain, ein Schriftsteller aus Amerika, hat vor über hundert Jahren Deutsch gelernt. Er hat geschrieben, dass manche deutschen Wörter so lang sind, dass man sie nur aus der Ferne ganz sehen kann. Aber keine Angst! Wenn man die Teile kennt, versteht man auch lange Wörter: Geschwindigkeitsbegrenzung ist nur die Geschwindigkeit (wie schnell) plus die Begrenzung (nicht mehr als). | مارک توەین، نڤیسەرەکێ ئەمریکی، بەری پتر ژ سەد سالان فێری ئەلمانی بوو. وی نڤیسی کو هندەک پەیڤێن ئەلمانی هند درێژن کو مرۆڤ بتنێ ژ دوور دشێت هەمییێ ببینیت. بەلێ نەترسە! ئەگەر مرۆڤ پارچان بزانیت، پەیڤێن درێژ ژی تێدگەهیت: Geschwindigkeitsbegrenzung بتنێ لەزاتی (چەند ب لەز) + سنووردانان (نە پتر ژ) ـە.
+i د ئەلمانی دا هەمی ناڤ ب پیتا مەزن دهێنە نڤیسین، تا کو Essen (خوارن، ناڤ) ژ essen (خوارن، کار) جودا ببیت.
+x sel ___ Wohnung | der | *die | das
+x sel ___ Mädchen | die | der | *das
+x sel ___ Handschuh (die Hand + der Schuh) | die | *der | das
+x sel بێ بەرامبەر: | *kostenlos | arbeitslos | kostbar
+x gap glücklich ➔ ___ (نە) = unglücklich
+x gap Jemand, der verkauft, ist ein ___. = Verkäufer
+x gap Er hat keine Arbeit. Er ist ___. = arbeitslos
+x gap entschuldigen ➔ die ___ = Entschuldigung
+x gap Die Sonne scheint. Es ist ___. = sonnig
+x match die Freundschaft=هەڤالینی; unmöglich=نەگونجای; die Möglichkeit=دەرفەت; ungesund=نەساخلەم
+x ord Das|ist|leider|unmöglich|. | مخابن ئەڤە نابیت.
+x ord Der|Eintritt|ist|heute|kostenlos|. | چوونەژوور ئەڤرۆ بێ بەرامبەرە.
+x de ساخلەمی گرنگە. = Die Gesundheit ist wichtig. / Gesundheit ist wichtig.
+x de ئەڤە نەگونجایە. = Das ist unmöglich.
+
+# 38 | Zukunft und Umwelt: werden | پاشەرۆژ و ژینگەهـ: werden | jump
+> ل سەر پاشەرۆژێ ب werden بئاخڤی؛ سۆز بدەی؛ ل سەر ژینگەهێ بئاخڤی
+== werden + Infinitiv | Futur
+b 1 Ich|2* werde|ab morgen mehr|lernen. = ژ سوبەهی پێڤە ئەز دێ پتر خوینم.
+t کەس; werden; کەس; werden
+ ich; werde; wir; werden
+ du; wirst; ihr; werdet
+ er / sie; wird; sie / Sie; werden
+p ئەلمان گەلەک جاران بۆ پاشەرۆژێ بتنێ Präsens دبێژن: Morgen fahre ich nach Bonn. ب werden پتر **سۆز، پلان** یان **پێشبینی** دهێنە گۆتن.
+s Ich werde dich nie vergessen. | ئەز چ جاران تە ژ بیر ناکەم.
+s Morgen wird es wahrscheinlich schneien. | سوبەهی بەلکی بەفر ببارێت.
+== سێ رامانێن werden | Drei Bedeutungen
+t رامان; نموونە; ب کوردی
+ بوون (گوهۆڕین); Ich werde Lehrer.; ئەز دێ بمە مامۆستا.
+ پاشەرۆژ; Ich werde kommen.; ئەز دێ هێم.
+ Passiv; Das Haus wird gebaut.; خانی دهێتە ئاڤاکرن.
+== ژینگەهـ | Umwelt
+w die Umwelt | ژینگەهـ | e:🌍
+w die Zukunft | پاشەرۆژ | e:🔮
+w die Energie | وزە | e:⚡
+w der Strom | کارەبا | e:🔌
+w sparen | پاشەکەوتکرن | v:piggybank
+w trennen | جوداکرن | e:♻
+w die Pfandflasche, -n | شویشێ ب پارێ زڤڕاندنێ | e:♻
+w verschwenden | ئیسرافکرن | e:🚰
+w schützen | پاراستن | e:🛡
+t تەنەکە; چ دچیتە تێدا؟
+ Papier (blau); کاغەز، کارتۆن
+ Bio (braun); خوارن، شینکاتی
+ Gelber Sack; پلاستیک، قوتی
+ Glas; شویشە (سپی، کەسک، قەهوەیی)
+ Restmüll (schwarz); هەمی یێن دی
+d
+ Bnar: Wirft man das in den Papiermüll? | ئەڤە دهێتە هاڤێتن د تەنەکا کاغەزێ دا؟
+ Zana: Nein, das ist Plastik. Das kommt in den Gelben Sack. | نەخێر، ئەڤە پلاستیکە. ئەو دچیتە د کیسێ زەر دا.
+ Bnar: Und die Flasche? | و شویشە؟
+ Zana: Die bringen wir zurück. Dafür bekommen wir 25 Cent. | ئەم وێ دزڤڕینین. بۆ وێ ٢٥ سێنتان وەردگرین.
+i Pfand: بۆ پتریا شویشێن پلاستیکی و قوتیان تو ٢٥ سێنت زێدە ددەی، و دەمێ دزڤڕینیە سوپەرمارکێتێ (Pfandautomat) پارێ خۆ وەردگری.
+x sel Ich ___ dir helfen, versprochen! | wirst | *werde | würde
+x sel Morgen ___ es regnen. | *wird | werden | wirst
+x sel Eine Zeitung kommt in ... | den Biomüll | den Gelben Sack | *den Papiermüll
+x sel Das Haus wird gebaut. = | ئەز دێ خانی کڕم | خانی دێ مەزن بیت | *خانی دهێتە ئاڤاکرن
+x gap Wir ___ nächstes Jahr heiraten. = werden
+x gap ___ du mich anrufen? = Wirst
+x gap Mach das Licht aus! Wir müssen Strom ___. = sparen
+x gap Wir müssen die ___ schützen. (🌍) = Umwelt
+x gap Meine Tochter möchte Ärztin ___. = werden
+x match der Strom=کارەبا; verschwenden=ئیسرافکرن; schützen=پاراستن; die Zukunft=پاشەرۆژ
+x ord Ich|werde|dich|nie|vergessen|. | ئەز چ جاران تە ژ بیر ناکەم.
+x ord Morgen|wird|es|wahrscheinlich|schneien|. | سوبەهی بەلکی بەفر ببارێت.
+x de ئەز دێ هاریکاریا تە کەم. = Ich werde dir helfen.
+x de دڤێت ئەم ئاڤێ پاشەکەوت بکەین. = Wir müssen Wasser sparen.
+
+# 39 | Briefe und Nachrichten schreiben | نامە و ئیمەیل نڤیسین | coach
+> نامەیا هەڤالی و یا فەرمی بنڤیسی؛ بۆ ئەزموونا نڤیسینێ بەرهەڤ ببی
+== دەستپێک و دووماهی | Anrede und Gruß
+t ; بۆ هەڤالان; فەرمی
+ دەستپێک; Liebe Avin, / Lieber Zana, / Hallo Metin,; Sehr geehrte Frau Klein, / Sehr geehrter Herr Weber,
+ نەنیاس; Hallo zusammen,; Sehr geehrte Damen und Herren,
+ جێناڤ; du, dir, dein; Sie, Ihnen, Ihr
+ دووماهی; Viele Grüße / Liebe Grüße / Bis bald!; Mit freundlichen Grüßen
+r پشتی دەستپێکێ فاریزە (,) دهێت، و رستا ئێکێ ب پیتا **بچویک** دەست پێ دکەت: Liebe Avin, **v**ielen Dank …
+== رستێن ئامادە | Nützliche Sätze
+t بۆ چ؟; رستە
+ سوپاسی; Vielen Dank für deine Einladung.
+ لێبۆرین; Leider kann ich nicht kommen, weil …
+ داخواز; Könnten Sie mir bitte … schicken?
+ پرسیار; Ich möchte gern wissen, ob …
+ پێشنیار; Wir könnten uns am Samstag treffen.
+ دووماهی; Ich freue mich auf deine Antwort.
+z Liebe Dilin, vielen Dank für deine Einladung zum Geburtstag! Leider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Das ist sehr schade. Hättest du am Sonntag Zeit? Wir könnten zusammen frühstücken. Ich habe auch schon ein kleines Geschenk für dich. Liebe Grüße, Bnar | دلینا هێژا، گەلەک سوپاس بۆ داخوازا تە بۆ رۆژبوونێ! مخابن رۆژا شەمبی نەشێم بهێم، چونکی دڤێت کار بکەم. گەلەک مخابنە. رۆژا ئێکشەمبی دەمێ تە هەیە؟ ئەم دشێین پێکڤە تێشتێ بخۆین. من هەر نوکە دیاریەکا بچویک بۆ تە هەیە. سلاڤێن گەرم، بنار
+z Sehr geehrte Damen und Herren, ich interessiere mich für Ihren Deutschkurs B1. Ich möchte gern wissen, wann der nächste Kurs beginnt und was er kostet. Könnten Sie mir bitte auch sagen, ob es Abendkurse gibt? Ich arbeite nämlich bis 17 Uhr. Vielen Dank im Voraus. Mit freundlichen Grüßen, Samad Koçer | بەڕێزان، ئەز گرنگیێ ددەمە کۆرسا هەوە یا ئەلمانی B1. من دڤێت بزانم کەنگی کۆرسا بهێت دەست پێ دکەت و بهایێ وێ چەندە. دشێن بێژنە من ژی کا کۆرسێن ئێڤاران هەنە؟ چونکی ئەز هەتا دەمژمێر ١٧ێ کار دکەم. پێشوەخت گەلەک سوپاس. ب رێزڤە، سەمەد کۆچەر
+w leider | مخابن | e:😔
+w schade | حەیف / مخابن | e:😞
+w die Antwort, -en | بەرسڤ | e:💬
+w der Betreff | بابەتێ ئیمەیلێ | v:envelope
+w der Anhang, ¨-e | پێڤەکری (فایل) | e:🗂
+i د ئەزموونا A2 دا دو دەق: ئێک کورت بۆ هەڤالەکی (٢٠–٣٠ پەیڤ) و ئێک نیڤ‌فەرمی (٣٠–٤٠ پەیڤ). هەر سێ خالێن داخوازکری دڤێت بهێنە نڤیسین؛ ئەگەر ئێک کێم بیت، خال دچن!
+x sel بۆ دائیرەکێ: | Liebe Leute, | *Sehr geehrte Damen und Herren, | Hallo zusammen,
+x sel دووماهیا فەرمی: | Bis bald! | Liebe Grüße | *Mit freundlichen Grüßen
+x sel Warum kann Bnar nicht kommen? | Sie ist krank. | *Sie muss arbeiten. | Sie hat kein Geschenk.
+x sel Was möchte Samad wissen? | *ob es Abendkurse gibt | wo die Schule ist | wie lange der Kurs dauert
+x gap ___ Zana, wie geht es dir? (نێر، هەڤال) = Lieber
+x gap Sehr ___ Frau Klein, … = geehrte
+x gap Vielen Dank ___ Ihre Antwort. = für
+x gap ___ kann ich nicht kommen. (مخابن) = Leider
+x gap Ich freue mich ___ deine Antwort. = auf
+wr بۆ هەڤالەکێ خۆ بنڤیسە (٢٠–٣٠ پەیڤ): سوپاس بۆ داخوازێ؛ نەشێی بهێی، بۆچی؟؛ دەمەکێ دی پێشنیار بکە. = Lieber Zana,#vielen Dank für deine Einladung! Leider kann ich am Freitag nicht kommen, weil ich arbeiten muss. Wir könnten uns am Sonntag treffen. Hast du da Zeit?#Viele Grüße#…
+x ord Leider|kann|ich|nicht|kommen|. | مخابن ئەز نەشێم بهێم.
+x ord Ich|freue|mich|auf|deine|Antwort|. | ئەز ل هیڤیا بەرسڤا تەمە.
+x match schade=حەیف / مخابن; die Antwort=بەرسڤ; der Anhang=پێڤەکری; der Betreff=بابەتێ ئیمەیلێ
+x de گەلەک سوپاس بۆ داخوازا تە! = Vielen Dank für deine Einladung!
+
+# 40 | Modelltest A2 | ئەزموونا دووماهیێ یا A2 | fire
+> ئەزموونەکا نموونەیی یا A2 ب هەر چار بەشان تەمام بکەی
+p ئەڤ ئەزموونە ب شێوازێ ئەزموونێن A2 هاتییە چێکرن: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە (نێزیکی ٧٥ خولەکان) و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
+== بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Hören
+p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
+h Achtung an Gleis 3! Der Zug nach Dresden hat heute dreißig Minuten Verspätung, weil es einen Unfall gab. Reisende nach Leipzig nehmen bitte den Bus vor dem Bahnhof.
+h Hallo Huda, hier ist Dilin. Ich kann morgen leider nicht mit dir schwimmen gehen, weil meine Tochter Fieber hat. Hättest du am Donnerstag Zeit? Ruf mich bitte an!
+h Praxis Doktor Weber, guten Tag. Wir haben vom ersten bis zum fünfzehnten August Urlaub. In dringenden Fällen gehen Sie bitte zu Frau Doktor Klein in der Parkstraße.
+h Und jetzt das Wetter für das Wochenende: Am Samstag wird es sonnig und warm. Am Sonntag kommen Wolken, und am Abend wird es im Süden regnen.
+h Liebe Kundinnen und Kunden, heute im Angebot: Alle Winterjacken kosten nur die Hälfte! Sie finden sie im zweiten Stock, neben den Schuhen.
+x sel 1. Warum hat der Zug Verspätung? | Es schneit. | *Es gab einen Unfall. | Der Zug ist kaputt.
+x sel 2. Wann möchte Dilin schwimmen gehen? | morgen | am Mittwoch | *am Donnerstag
+x sel 3. Was macht Doktor Weber im August? | *Er macht Urlaub. | Er arbeitet in der Parkstraße. | Er zieht um.
+x sel 4. Wie wird das Wetter am Samstag? | Es regnet. | *Es ist sonnig. | Es ist bewölkt.
+x sel 5. Wo sind die Winterjacken? | im ersten Stock | *im zweiten Stock | an der Kasse
+== بەشێ ٢: خواندن (٢٥ خال، ٥ بۆ هەر ئێکێ) | Lesen
+sign Sprachschule Linde|Büro: Mo – Do 9 – 17 Uhr, Fr 9 – 13 Uhr|Anmeldung nur mit Ausweis|Prüfung A2: jeden ersten Samstag im Monat
+sign Zu vermieten ab 1. Mai|3 Zimmer, 75 m², 4. Stock ohne Aufzug|720 € + 150 € Nebenkosten|Haustiere sind erlaubt
+z Liebe Nachbarn, am Samstag feiere ich meinen dreißigsten Geburtstag. Es wird vielleicht ein bisschen laut, weil wir Musik machen. Um 23 Uhr hören wir aber auf. Wenn es Sie trotzdem stört, rufen Sie mich bitte an. Oder noch besser: Kommen Sie vorbei und feiern Sie mit! Ihr Metin Aslan, 2. Stock | -
+x sel 6. Am Freitag um 15 Uhr ist das Büro der Sprachschule offen. | richtig | *falsch
+x sel 7. In der Wohnung im 4. Stock darf man einen Hund haben. | *richtig | falsch
+x sel 8. Metin wird dreißig Jahre alt. | *richtig | falsch
+x sel 9. Die Musik geht bis ein Uhr. | richtig | *falsch
+x sel 10. Die Nachbarn dürfen auch zur Party kommen. | *richtig | falsch
+== بەشێ ٣: نڤیسین (٢٥ خال) | Schreiben
+p **ئا) نامەیەکا کورت (٢٠–٣٠ پەیڤ).** تو نەشێی ئەڤرۆ بچیە کۆرسێ. بۆ مامۆستایا خۆ Frau Klein بنڤیسە: ١) لێبۆرین. ٢) بۆچی؟ ٣) ئەرکێ مالێ (Hausaufgaben) بپرسە.
+wr نامەیا ئێکێ: = Liebe Frau Klein,#ich kann heute leider nicht zum Kurs kommen, weil ich krank bin. Können Sie mir bitte die Hausaufgaben schicken? Vielen Dank!#Viele Grüße#…
+p **ب) ئیمەیلەکا نیڤ‌فەرمی (٣٠–٤٠ پەیڤ).** جیرانا تە Frau Berger تە داخوازی شیڤێ دکەت. بەرسڤێ بدە: ١) سوپاس بکە و بێژە تو دێ هێی. ٢) بپرسە کا تو دشێی کەسەکی دگەل خۆ بینی. ٣) بپرسە تو چ دگەل خۆ بینی.
+wr نامەیا دووێ: = Sehr geehrte Frau Berger,#vielen Dank für die Einladung zum Abendessen. Ich komme sehr gern. Darf ich meine Frau mitbringen? Bitte sagen Sie mir auch, was ich mitbringen kann. Ich könnte zum Beispiel einen Salat machen.#Mit freundlichen Grüßen#…
+t خالدان; خال
+ هەر دو نامە، سێ خال هاتینە نڤیسین; ٦ × ٢ = ١٢
+ دەستپێک و دووماهی دروستن; ٥
+ رستە دروستن (weil، ob، جهێ کاری); ٨
+== بەشێ ٤: ئاخفتن (٢٥ خال) | Sprechen
+p **ئا) پرسیار و بەرسڤ.** ب هەر کارتەکێ پرسیارەکێ بکە و بەرسڤێ بدە (٨ خال): Beruf · Wohnort · Freizeit · Geburtstag.
+p **ب) ل سەر خۆ بئاخڤە (٢–٣ خولەک).** Was machen Sie mit Ihrem Geld? پشتەڤانیا خۆ: einkaufen · sparen · reisen · Familie (٩ خال).
+p **پ) پێکڤە پلان بکەن.** هوین دو هەڤالن و دخوازن دیاریەکێ بۆ هەڤالەکێ بکڕن. دەمەکی ببینن: پێشنیار بکە، رازی ببە یان نە (٨ خال).
+t بەش; نموونە
+ ئا; Was machst du in deiner Freizeit? – Ich treffe mich gern mit Freunden.
+ ب; Ich gebe viel Geld für Essen aus, weil ich eine große Familie habe.
+ ب; Jeden Monat spare ich etwas, denn ich möchte in die Türkei reisen.
+ پ; Hättest du am Samstagvormittag Zeit?
+ پ; Da kann ich leider nicht. Wir könnten uns am Nachmittag treffen.
+ پ; Gute Idee! Dann treffen wir uns um drei vor dem Kaufhaus.

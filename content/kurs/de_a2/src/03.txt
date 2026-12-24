@@ -1,0 +1,300 @@
+# 15 | weil, deshalb, denn | چونکی و لەوما: weil، deshalb، denn | think
+> هۆکاری بێژی ب سێ رێکان و جهێ کاری دروست دانی
+== سێ پەیڤ، سێ رێز | Drei Wörter
+t پەیڤ; جهێ کاری; نموونە; رامان
+ weil; دووماهی; Ich bleibe zu Hause, weil ich krank bin.; چونکی نەساخم
+ denn; ٢ (وەکی هەردەم); Ich bleibe zu Hause, denn ich bin krank.; چونکی نەساخم
+ deshalb; ئێکسەر پشتی وێ; Ich bin krank, deshalb bleibe ich zu Hause.; لەوما ل مال دمینم
+r weil کاری دهاڤێتە دووماهیێ. denn چ ناگوهۆڕیت. deshalb جهێ ئێکێ دگریت، لەوما کار ئێکسەر پشتی وێ دهێت.
+b 1 Ich|2* lerne|Deutsch,|weil ich in Berlin|arbeite. = ئەز فێری ئەلمانی دبم، چونکی ل بەرلینێ کار دکەم.
+== weil دگەل دو کاران | weil mit zwei Verben
+t رستا ئاسایی; پشتی weil
+ Ich **muss** arbeiten.; …, weil ich arbeiten **muss**.
+ Ich **habe** verschlafen.; …, weil ich verschlafen **habe**.
+ Der Bus **kommt** nicht **an**.; …, weil der Bus nicht **ankommt**.
+s Warum kommst du nicht? – Weil ich keine Zeit habe. | بۆچی ناهێی؟ – چونکی دەمێ من نینە.
+s Ich bin zu spät, weil ich den Bus verpasst habe. | ئەز درەنگ هاتم، چونکی پاس ژ دەستێ من چوو.
+s Es regnet, deshalb nehme ich einen Schirm mit. | باران دبارێت، لەوما ئەز شەمسیەکێ دگەل خۆ دبەم.
+w der Grund, ¨-e | هۆکار | e:❓
+w verschlafen | نڤستیمان (ژ دەمی) | v:clock
+w pünktlich | د دەمێ خۆ دا | e:⏰
+w der Stau, -s | قەرەبالغیا رێکێ | v:trafficjam
+w traurig | خەمگین | e:😢
+w froh | دلخۆش | e:😊
+d
+ Chefin: Warum kommen Sie schon wieder zu spät? | بۆچی دیسا درەنگ دهێن؟
+ Metin: Es tut mir leid. Ich stand im Stau, weil es einen Unfall gab. | ببوورە. ئەز د قەرەبالغیێ دا مام، چونکی رویدانەک هەبوو.
+ Chefin: Dann fahren Sie bitte früher los! | کەواتە ژ کەرەما خۆ زووتر ب رێ بکەڤن!
+ Metin: Ja, ab morgen nehme ich die U-Bahn. | بەلێ، ژ سوبەهی ئەز دێ ب مترۆیێ هێم.
+i د ئاخفتنێ دا هەردوو دروستن: بەرسڤا Warum? دشێت ب weil ب تنێ بیت: Weil ich müde bin!
+x sel Ich bleibe zu Hause, weil ich krank ___. | *bin | habe | krank
+x sel Ich bin müde, ___ gehe ich ins Bett. | weil | denn | *deshalb
+x sel Er lernt viel, ___ er hat bald eine Prüfung. | weil | *denn | deshalb
+x sel کیژ دروستە؟ | Ich komme nicht, weil ich muss arbeiten. | *Ich komme nicht, weil ich arbeiten muss. | Ich komme nicht, weil arbeiten ich muss.
+x gap Sie ist froh, ___ sie die Prüfung bestanden hat. = weil
+x gap Es ist kalt, ___ ziehe ich eine Jacke an. = deshalb
+x gap Ich bin zu spät, weil ich im ___ stand. (قەرەبالغی) = Stau
+x gap Der Zug ist nie zu spät. Er ist immer ___. = pünktlich
+x gap ___ lernst du Deutsch? – Weil ich in Köln arbeiten will. = Warum
+x match der Grund=هۆکار; traurig=خەمگین; verschlafen=نڤستیمان; der Stau=قەرەبالغیا رێکێ
+x ord Ich|lerne|Deutsch|,|weil|ich|in|Berlin|arbeite|. | ئەز فێری ئەلمانی دبم، چونکی ل بەرلینێ کار دکەم.
+x ord Ich|bin|krank|,|deshalb|bleibe|ich|zu|Hause|. | ئەز نەساخم، لەوما ل مال دمینم.
+x de ئەز ناهێم، چونکی دەمێ من نینە. = Ich komme nicht, weil ich keine Zeit habe.
+x de باران دبارێت، لەوما ئەم ل مال دمینین. = Es regnet, deshalb bleiben wir zu Hause.
+
+# 16 | Ich glaube, dass … | هزر دکەم کو …: dass | talk
+> هزرا خۆ بێژی؛ ب dass رستان پێکڤە گرێ بدەی؛ رازی بی یان نەرازی
+== dass: کو | Nebensatz
+b 1 Ich|2* glaube,|dass du recht|hast. = هزر دکەم کو تو یێ دروستی.
+r dass وەکی weil ـە: کار دچیتە **دووماهیێ**. بەری dass هەردەم فاریزە (,) هەیە.
+t دەستپێک; رامان
+ Ich glaube, dass …; هزر دکەم (باوەر دکەم) کو …
+ Ich denke, dass …; هزر دکەم کو …
+ Ich finde, dass …; ب دیتنا من …
+ Ich bin sicher, dass …; ئەز یێ پشتراستم کو …
+ Ich hoffe, dass …; هیڤیدارم کو …
+ Es tut mir leid, dass …; ببوورە کو …
+ Schön, dass …!; خۆشە کو …!
+s Ich finde, dass Deutsch nicht so schwer ist. | ب دیتنا من ئەلمانی هند زەحمەت نینە.
+s Ich hoffe, dass du bald gesund wirst. | هیڤیدارم کو تو زوو ساخ ببی.
+s Ich weiß, dass er morgen kommt. | ئەز دزانم کو ئەو سوبەهی دهێت.
+! das یان dass؟ das = ئەو (ئارتیکل): das Haus. dass = کو. ئەگەر بشێی «کو» بێژی، ب دو s بنڤیسە.
+== رازی یان نەرازی؟ | Zustimmen und widersprechen
+t رازی; نەرازی
+ Das stimmt!; Das stimmt nicht.
+ Du hast recht.; Das finde ich nicht.
+ Ich bin deiner Meinung.; Ich bin anderer Meinung.
+ Genau!; Auf keinen Fall!
+w die Meinung, -en | بیر و را | e:💭
+w glauben | باوەرکرن / هزرکرن | e:🙏
+w hoffen | هیڤیکرن | e:🤞
+w sicher | پشتراست / ئارام | e:🛡
+w wahrscheinlich | ئەگەرەکێ مەزن | e:📊
+w wichtig | گرنگ | e:❗
+d
+ Dilin: Ich finde, dass Kinder kein Handy brauchen. | ب دیتنا من زارۆک پێدڤی مۆبایلێ نینن.
+ Samad: Da bin ich anderer Meinung. Ich denke, dass sie damit viel lernen können. | ئەز نە د وێ باوەرێ دامە. هزر دکەم ئەو دشێن گەلەک پێ فێر ببن.
+ Dilin: Vielleicht. Aber nicht den ganzen Tag! | بەلکی. بەس نە هەمی رۆژێ!
+ Samad: Da hast du recht. | د ڤێ دا تو یێ دروستی.
+i ئەلمان ب ئاشکرایی دبێژن کو ئەو نەرازینە. ئەڤە بێ رێزی نینە. بتنێ هۆکارەکی بێژە: …, weil …
+x sel Ich glaube, ___ er heute kommt. | das | *dass | weil
+x sel ___ Haus ist teuer. | Dass | *Das | Deshalb
+x sel Ich hoffe, dass das Wetter schön ___. | werden | *wird | wirst
+x sel نەرازی: | Genau! | Das stimmt! | *Ich bin anderer Meinung.
+x gap Ich finde, ___ der Film langweilig ist. = dass
+x gap Es tut mir leid, dass ich zu spät ___. (kommen) = komme
+x gap Du hast ___. (راست) = recht
+x gap Ich bin deiner ___. = Meinung
+x gap Ich bin ___, dass sie die Prüfung schafft. (پشتراست) = sicher
+x match hoffen=هیڤیکرن; wichtig=گرنگ; glauben=باوەرکرن; die Meinung=بیر و را
+x ord Ich|weiß|,|dass|er|morgen|kommt|. | ئەز دزانم کو ئەو سوبەهی دهێت.
+x ord Schön|, dass|du|da|bist|! | گەلەک خۆشە کو تو ل ڤێرێیی!
+x de هیڤیدارم کو تو سوبەهی بهێی. = Ich hoffe, dass du morgen kommst.
+x de ب دیتنا من ئەڤە گرنگە. (dass) = Ich finde, dass das wichtig ist.
+
+# 17 | Wenn du krank bist, solltest du … | ئەگەر و دەمێ: wenn، شیرەت: sollte | coach
+> مەرجی ب wenn بێژی؛ شیرەتان ب sollte بدەی
+== wenn: ئەگەر / دەمێ | Bedingung
+b 1 Wenn ich Zeit habe,|2* gehe|ich schwimmen. = ئەگەر دەمێ من هەبیت، دچمە مەلەڤانیێ.
+r دەمێ رستا wenn ل پێشیێ بیت، هەمی پێکڤە جهێ **ئێکێ** دگرن. لەوما دو کار دکەڤنە تەنشت ئێکدو: …habe, gehe ich…
+t رێز; نموونە
+ wenn ل پێشیێ; Wenn es regnet, bleiben wir zu Hause.
+ wenn ل پاشیێ; Wir bleiben zu Hause, wenn es regnet.
+s Wenn du willst, können wir ins Kino gehen. | ئەگەر تە بڤێت، دشێین بچینە سینەمایێ.
+s Ruf mich an, wenn du ankommst! | دەمێ تو دگەهی، تەلەفۆنێ بۆ من بکە!
+== sollte: شیرەت | Ratschläge
+t کەس; sollte; رامان
+ ich / er / sie; sollte; باشترە …
+ du; solltest; باشترە تو …
+ wir / sie / Sie; sollten; باشترە …
+ ihr; solltet; باشترە هوین …
+s Du solltest mehr schlafen. | باشترە تو پتر بنڤی.
+s Sie sollten zum Arzt gehen. | باشترە هوین بچنە دەف دکتۆری.
+s An deiner Stelle würde ich zu Hause bleiben. | ئەگەر ئەز ل جهێ تە بام، دا ل مال مینم.
+w der Husten | کوخک | e:🤧
+w der Schnupfen | پەرسیڤ | e:🤧
+w das Fieber | تا | e:🤒
+w die Grippe | ئەنفلوەنزا | e:🤒
+w sich ausruhen | بێهنا خۆ دان | v:sofa
+w das Rezept, -e | نوسخە / رەچەتە | v:receipt
+d
+ Zana: Ich habe Husten und Fieber. Was soll ich machen? | من کوخک و تا هەیە. چ بکەم؟
+ Dilin: Du solltest viel Tee trinken und dich ausruhen. | باشترە تو گەلەک چایێ ڤەخۆی و بێهنا خۆ بدەی.
+ Zana: Und wenn es nicht besser wird? | و ئەگەر باشتر نەبیت؟
+ Dilin: Wenn du morgen noch Fieber hast, solltest du zum Arzt gehen. | ئەگەر سوبەهی هێشتا تا هەبیت، باشترە بچیە دەف دکتۆری.
+i ل ئەلمانیا دەمێ تو نەساخ دبی، دڤێت ئێکسەر رۆژا ئێکێ تەلەفۆنێ بۆ کاری بکەی (sich krankmelden). ئەگەر ژ سێ رۆژان پتر بیت، راپۆرتا دکتۆری پێدڤییە.
+x sel Wenn ich müde bin, ___ ich ins Bett. | ich gehe | *gehe | gegangen
+x sel Du ___ weniger rauchen. | *solltest | sollte | solltet
+x sel Wir gehen spazieren, wenn die Sonne ___. | *scheint | scheinen | geschienen
+x sel کیژ دروستە؟ | Wenn es regnet, ich bleibe zu Hause. | *Wenn es regnet, bleibe ich zu Hause. | Wenn regnet es, bleibe ich zu Hause.
+x gap ___ du Hunger hast, koche ich etwas. = Wenn
+x gap Ihr ___ mehr Wasser trinken. (sollte) = solltet
+x gap Er hat 39 Grad ___. = Fieber
+x gap Ruf mich an, wenn du Hilfe ___. (brauchen) = brauchst
+x gap Mit diesem ___ gehen Sie bitte in die Apotheke. = Rezept
+x match der Husten=کوخک; der Schnupfen=پەرسیڤ; das Fieber=تا; das Rezept=نوسخە
+x ord Wenn|ich|Zeit|habe|,|gehe|ich|schwimmen|. | ئەگەر دەمێ من هەبیت، دچمە مەلەڤانیێ.
+x ord Du|solltest|mehr|schlafen|. | باشترە تو پتر بنڤی.
+x de باشترە تو بچیە دەف دکتۆری. = Du solltest zum Arzt gehen.
+x de ئەگەر باران ببارێت، ئەم ل مال دمینین. = Wenn es regnet, bleiben wir zu Hause.
+
+# 18 | Unfall und Krankenhaus | رویدان و نەخۆشخانە | wave
+> رویدانەکێ ڤەگێڕی؛ ئەمبولانسێ گازی بکەی؛ ل نەخۆشخانێ بئاخڤی
+== چ لێ هاتییە؟ | Was ist los?
+w der Unfall, ¨-e | رویدان | v:accident
+w der Krankenwagen, - | ئەمبولانس | e:🚑
+w die Notaufnahme, -n | بەشێ تەنگاڤیێ | v:hospital
+w die Wunde, -n | برین | e:🩹
+w die Untersuchung, -en | پشکنین | e:🩺
+w die Operation, -en | نەشتەرگەری | e:🏥
+w die Salbe, -n | مەرهەم | e:🧴
+w die Versicherung, -en | بیمە | v:idcard
+w bluten | خوین هاتن | e:🩸
+w stürzen | کەفتن | v:stairs
+w sich verletzen | بریندار بوون | e:🤕
+w gebrochen | شکەستی | e:🦴
+s Ich bin vom Fahrrad gefallen. Mein Arm tut sehr weh. | ئەز ژ پایسکلێ کەفتم. دەستێ من گەلەک دئێشیت.
+s Er hat sich in den Finger geschnitten. | وی تبلا خۆ بری.
+s Ist das Bein gebrochen? – Wir müssen es röntgen. | پێ شکەستییە؟ – دڤێت ئەم ب ئەشعە سەحکەینێ.
+== تەلەفۆنا ١١٢ | Notruf
+p ئەڤ پێنج پرسیارە (W-Fragen) د تەلەفۆنێ دا پێدڤینە:
+t پرسیار; رامان; نموونە
+ Wo?; ل کیڤە؟; In der Gartenstraße 5.
+ Was?; چ قەومی؟; Ein Mann ist gestürzt.
+ Wie viele?; چەند بریندار؟; Eine Person.
+ Welche?; چ برین؟; Er blutet am Kopf.
+ Warten!; تەلەفۆنێ نەگرە!; Haben Sie noch Fragen?
+d
+ Notruf: Notruf, was ist passiert? | تەنگاڤی، چ قەومی؟
+ Huda: Meine Nachbarin ist die Treppe hinuntergestürzt. | جیرانا من ژ دەرەجکان کەفتییە خوارێ.
+ Notruf: Wo sind Sie? | هوین ل کیڤەنە؟
+ Huda: In der Bergstraße 12, im zweiten Stock. | ل بێرگ شتراسە ١٢، قاتێ دووێ.
+ Notruf: Ist sie verletzt? | ئەو بریندارە؟
+ Huda: Ja, sie kann das Bein nicht bewegen. | بەلێ، نەشێت پێ خۆ بلڤینیت.
+ Notruf: Bleiben Sie bei ihr. Der Krankenwagen kommt sofort. | ل دەف بمینن. ئەمبولانس ئێکسەر دهێت.
+i ژمارا ١١٢ ل هەمی ئۆرۆپا بێ بەرامبەرە، بۆ ئەمبولانس و ئاگرڤەمراندنێ. پۆلیس ل ئەلمانیا: ١١٠.
+x sel Sie hat sich am Knie ___. | gestürzt | *verletzt | geblutet
+x sel Der Arm ist ___. | geschnitten | *gebrochen | gefallen
+x sel ژمارا ئەمبولانسێ: | 110 | *112 | 911
+x sel Wo ist die Nachbarin? | im Krankenhaus | *im zweiten Stock | im Garten
+x gap Er ist vom Fahrrad ___. (fallen) = gefallen
+x gap Rufen Sie einen ___! (🚑) = Krankenwagen
+x gap Mein Kopf tut ___. = weh
+x gap Haben Sie eine ___? – Ja, hier ist meine Karte. (بیمە) = Versicherung
+x gap Der Arzt macht eine ___. (پشکنین) = Untersuchung
+x match die Wunde=برین; die Salbe=مەرهەم; bluten=خوین هاتن; der Unfall=رویدان
+x ord Der|Krankenwagen|kommt|sofort|. | ئەمبولانس ئێکسەر دهێت.
+x ord Ich|bin|vom|Fahrrad|gefallen|. | ئەز ژ پایسکلێ کەفتم.
+x de رویدانەک قەومی. (passieren) = Ein Unfall ist passiert. / Es ist ein Unfall passiert.
+x de دەستێ من دئێشیت. (Arm) = Mein Arm tut weh.
+
+# 19 | Sich fühlen, sich freuen: Reflexive Verben | کارێن «خۆ»: sich | happy
+> کارێن ب «خۆ» ب کار بینی؛ ل سەر هەست، وەرزش و رۆژانە بئاخڤی
+== sich: خۆ | Das Reflexivpronomen
+t کەس; جێناڤ; نموونە; رامان
+ ich; mich; Ich freue mich.; ئەز کەیفخۆش دبم
+ du; dich; Du freust dich.; تو کەیفخۆش دبی
+ er / sie / es; sich; Er freut sich.; ئەو کەیفخۆش دبیت
+ wir; uns; Wir freuen uns.; ئەم کەیفخۆش دبین
+ ihr; euch; Ihr freut euch.; هوین کەیفخۆش دبن
+ sie / Sie; sich; Sie freuen sich.; ئەو کەیفخۆش دبن
+r بتنێ er / sie / es و sie / Sie ب **sich** ـن. یێن دی وەکی Akkusativ ـن: mich، dich، uns، euch.
+b 1 Heute|2* fühle|ich|mich|gut. = ئەڤرۆ ئەز هەست ب باشیێ دکەم.
+== کارێن هەرە گرنگ | Wichtige Verben
+w sich freuen | کەیفخۆش بوون | e:😄
+w sich ärgern | عێجز بوون | e:😤
+w sich fühlen | هەستکرن | e:❤
+w sich beeilen | لەزکرن | e:🏃
+w sich waschen | خۆ شویشتن | e:🚿
+w sich anziehen | جل لبەرکرن | v:dress
+w sich setzen | روونشتن | v:chair
+w sich treffen | ئێکدو دیتن | e:🤝
+w sich bewegen | لڤین / وەرزش | e:🏃
+w sich langweilen | بێزاربوون | e:🥱
+s Beeil dich, der Bus kommt! | لەزێ بکە، پاس دهێت!
+s Wir haben uns im Park getroffen. | مە ئێکدو ل پارکێ دیت.
+s Ich habe mich sehr gefreut! | ئەز گەلەک کەیفخۆش بووم!
+! هەمی کارێن sich د بۆری دا haben وەردگرن: Ich **habe** mich geärgert.
+z Herr Aslan hat sich lange nicht gut gefühlt. Er war immer müde und hat sich oft geärgert. Sein Arzt hat gesagt, dass er sich mehr bewegen soll. Jetzt geht er dreimal pro Woche ins Fitnessstudio und am Sonntag trifft er sich mit Freunden zum Fußball. Er schläft besser und freut sich auf jeden neuen Tag. | بەڕێز ئەسلان دەمەکێ درێژ هەست ب باشیێ نەدکر. ئەو هەردەم یێ ماندی بوو و گەلەک جاران عێجز دبوو. دکتۆرێ وی گۆت کو دڤێت ئەو پتر بلڤیت. نوکە حەفتیێ سێ جاران دچیتە جیمێ و رۆژا ئێکشەمبی هەڤالان بۆ تەپا پێ دبینیت. ئەو باشتر دنڤیت و بۆ هەر رۆژەکا نوو کەیفخۆش دبیت.
+x sel Warum ist Herr Aslan zum Arzt gegangen? | Er war verletzt. | *Er hat sich nicht gut gefühlt. | Er wollte Fußball spielen.
+x sel Wie oft geht er ins Fitnessstudio? | jeden Tag | *dreimal pro Woche | am Sonntag
+x sel Wir treffen ___ um acht. | sich | euch | *uns
+x sel Er hat ___ geärgert. | ihn | *sich | mich
+x gap Ich fühle ___ heute nicht gut. = mich
+x gap Beeil ___! = dich
+x gap Setzen Sie ___, bitte! = sich
+x gap Ihr müsst ___ warm anziehen. = euch
+x gap Die Kinder ___ sich über das Geschenk gefreut. = haben
+x match sich beeilen=لەزکرن; sich ärgern=عێجز بوون; sich langweilen=بێزاربوون; sich waschen=خۆ شویشتن
+x ord Wir|haben|uns|im|Park|getroffen|. | مە ئێکدو ل پارکێ دیت.
+x ord Heute|fühle|ich|mich|gut|. | ئەڤرۆ ئەز هەست ب باشیێ دکەم.
+x de لەزێ بکە! (du) = Beeil dich!
+x de ئەز گەلەک کەیفخۆش دبم. = Ich freue mich sehr.
+
+# 20 | Ich warte auf dich: Verben mit Präposition | ل هیڤیا تە: کار + پێشناڤ | think
+> کاران ب پێشناڤێن دروست بێژی؛ ب Worauf? و Auf wen? بپرسی
+== هەر کارەک هەڤالەکێ خۆ هەیە | Verb + Präposition
+t کار; حالەت; نموونە; رامان
+ warten auf; Akk.; Ich warte auf den Bus.; چاڤەڕێ بوون
+ sich freuen auf; Akk.; Ich freue mich auf die Ferien.; ل هیڤیا تشتەکێ خۆش (بهێت)
+ sich freuen über; Akk.; Er freut sich über das Geschenk.; کەیف ب تشتەکی (هەیە)
+ denken an; Akk.; Ich denke an meine Mutter.; هزرکرن ل
+ sich interessieren für; Akk.; Sie interessiert sich für Musik.; گرنگیدان ب
+ sich kümmern um; Akk.; Er kümmert sich um die Kinder.; چاڤدێریکرن
+ sprechen mit / über; Dat. / Akk.; Wir sprechen über das Wetter.; ئاخفتن دگەل / ل سەر
+ träumen von; Dat.; Ich träume von einem Haus.; خەون دیتن ب
+ Angst haben vor; Dat.; Sie hat Angst vor Hunden.; ترسیان ژ
+ zufrieden sein mit; Dat.; Er ist zufrieden mit der Arbeit.; رازیبوون ژ
+r پێشناڤی دگەل کاری فێر ببە، نە ب تنێ! نە «warten» بەلکی «warten **auf**».
+== پرسیار: تشت یان کەس؟ | Worauf? oder Auf wen?
+t ; تشت; کەس
+ پرسیار; wo(r) + پێشناڤ; پێشناڤ + wen / wem
+ auf; Worauf wartest du? – Auf den Bus.; Auf wen wartest du? – Auf Zana.
+ für; Wofür interessierst du dich?; Für wen ist das?
+ von; Wovon träumst du?; Von wem träumst du?
+ بەرسڤ; Darauf warte ich auch.; Auf ihn warte ich auch.
+s Worüber sprecht ihr? – Über den Film. | هوین ل سەر چ دئاخڤن؟ – ل سەر فیلمی.
+s Interessierst du dich für Fußball? – Nein, dafür interessiere ich mich nicht. | تو گرنگیێ ددەیە تەپا پێ؟ – نەخێر، گرنگیێ نادەمێ.
+! ئەگەر پێشناڤ ب دەنگدارەکێ دەست پێ بکەت (auf, über, an)، r دهێتە زێدەکرن: wo**r**auf، da**r**über.
+d
+ Avin: Worauf freust du dich am meisten, Poya? | تو پتر ژ هەمییان ل هیڤیا چیی، پۆیا؟
+ Poya: Auf den Urlaub! Ich träume schon vom Meer. | ل هیڤیا بێهنڤەدانێ! ئەز هەر نوکە خەونان ب دەریایێ دبینم.
+ Avin: Und wer kümmert sich um die Pflanzen? | و کی دێ چاڤدێریا شینکاتیان کەت؟
+ Poya: Daran habe ich noch nicht gedacht! | من هێشتا هزرا خۆ د وێ دا نەکربوو!
+x sel Ich warte ___ den Zug. | an | für | *auf
+x sel Sie interessiert sich ___ Kunst. | *für | über | an
+x sel ___ wartest du? – Auf meinen Bruder. | Worauf | *Auf wen | Wofür
+x sel ___ denkst du? – An die Prüfung. | *Woran | An wen | Worauf
+x gap Er hat Angst ___ der Prüfung. = vor
+x gap Wir sprechen ___ das Wetter. = über
+x gap Ich freue mich schon ___ das Wochenende! (دێ هێت) = auf
+x gap ___ interessierst du dich? – Für Musik. = Wofür
+x gap Bist du zufrieden ___ deiner Wohnung? = mit
+x match denken an=هزرکرن ل; träumen von=خەون دیتن ب; warten auf=چاڤەڕێ بوون; Angst haben vor=ترسیان ژ
+x ord Worauf|wartest|du|? | تو ل هیڤیا چیی؟
+x ord Er|kümmert|sich|um|die|Kinder|. | ئەو چاڤدێریا زارۆکان دکەت.
+x de ئەز ل هیڤیا پاسێمە. = Ich warte auf den Bus.
+x de ئەم ل سەر کاری دئاخڤین. = Wir sprechen über die Arbeit.
+
+# 21 | Wiederholung 3 | پێداچوونا ٣: وانێن ١٥–٢٠ | happy
+> وانێن ١٥ هەتا ٢٠ تاقی بکەی؛ رستێن درێژ ب weil، dass و wenn چێکەی
+== ئەز دشێم … | Ich kann …
+rev 15 هۆکاری ب weil و deshalb بێژم; 16 هزرا خۆ ب dass بێژم; 17 ب wenn و sollte شیرەتان بدەم; 18 رویدانەکێ بێژم و ١١٢ گازی بکەم; 19 کارێن sich ب کار بینم; 20 کاران ب پێشناڤێن دروست بێژم
+== پێکڤە بخوینە | Lesen
+z Hallo zusammen! Ich brauche euren Rat. Ich arbeite viel und abends bin ich so müde, dass ich nur noch auf dem Sofa liege. Ich weiß, dass ich mich mehr bewegen sollte, aber ich habe keine Lust, allein Sport zu machen. Was macht ihr, wenn ihr keine Energie habt? Eure Bnar | سلاڤ بۆ هەمییان! ئەز پێدڤی شیرەتا هەوەمە. ئەز گەلەک کار دکەم و ئێڤاران هند ماندیمە کو بتنێ ل سەر قەنەفێ درێژ دبم. ئەز دزانم کو باشترە پتر بلڤم، بەلێ حەز ناکەم ب تنێ وەرزشێ بکەم. هوین چ دکەن دەمێ وزەیا هەوە نەبیت؟ بنارا هەوە
+z Liebe Bnar, das kenne ich! Du solltest dich mit einer Freundin treffen, weil es zu zweit mehr Spaß macht. Ich gehe jeden Montag mit meiner Nachbarin joggen. Wenn es regnet, gehen wir ins Schwimmbad. Seitdem fühle ich mich viel besser und freue mich immer auf den Montag. Viel Erfolg! Dilhin | بنارا هێژا، ئەڤێ باش دزانم! باشترە تو دگەل هەڤالەکێ بی، چونکی ب دو کەسان خۆشترە. ئەز هەر دوشەمبی دگەل جیرانا خۆ دچمە بەزێ. ئەگەر باران ببارێت، دچینە مەلەڤانگەهێ. ژ هنگێ وەرە ئەز گەلەک باشترم و هەردەم ل هیڤیا دوشەمبییێمە. سەرکەفتن! دلهین
+x sel Was ist Bnars Problem? | Sie ist verletzt. | *Sie hat keine Lust auf Sport allein. | Sie hat keine Arbeit.
+x sel Was macht Dilhin, wenn es regnet? | Sie bleibt zu Hause. | Sie geht joggen. | *Sie geht ins Schwimmbad.
+x sel Dilhin freut sich ___ den Montag. | über | *auf | für
+x sel Ich gehe nicht mit, ___ ich müde bin. | denn | deshalb | *weil
+x gap Ich hoffe, ___ du bald gesund wirst. = dass
+x gap ___ es regnet, nehme ich den Bus. = Wenn
+x gap Du ___ zum Arzt gehen. (شیرەت) = solltest
+x gap Er ärgert ___ über den Stau. = sich
+x gap Es ist spät, ___ gehe ich nach Hause. = deshalb
+x gap ___ denkst du? – An den Urlaub. = Woran
+x ord Ich|glaube|,|dass|du|recht|hast|. | هزر دکەم کو تو یێ دروستی.
+x ord Ich|habe|mich|sehr|gefreut|. | ئەز گەلەک کەیفخۆش بووم.
+x match die Meinung=بیر و را; der Krankenwagen=ئەمبولانس; pünktlich=د دەمێ خۆ دا; sich ausruhen=بێهنا خۆ دان
+x de ئەز ناهێم، چونکی نەساخم. = Ich komme nicht, weil ich krank bin.
+x de تو گرنگیێ ددەیە موزیکێ؟ = Interessierst du dich für Musik?

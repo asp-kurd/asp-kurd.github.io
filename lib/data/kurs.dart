@@ -49,6 +49,12 @@ const _enA1 = [
   KursPlan(90, 60, '٣ هەیڤ', '3 Monate', '3 months', 0xFF1E63D0, 0xFF0B2A5B),
   KursPlan(60, 90, '٢ هەیڤ', '2 Monate', '2 months', 0xFFE0590B, 0xFF8C1D0D),
 ];
+const _a2 = [
+  KursPlan(200, 30, '٢٠٠ رۆژ', '200 Tage', '200 days', 0xFF2E9E44, 0xFF14572A),
+  KursPlan(150, 45, '١٥٠ رۆژ', '150 Tage', '150 days', 0xFF0E8F9C, 0xFF07434A),
+  KursPlan(100, 60, '١٠٠ رۆژ', '100 Tage', '100 days', 0xFF1E63D0, 0xFF0B2A5B),
+  KursPlan(70, 90, '٧٠ رۆژ', '70 Tage', '70 days', 0xFFE0590B, 0xFF8C1D0D),
+];
 
 /// 📚 هەر زمان و ئاست کتێبەکا جودا
 class KursBook {
@@ -64,18 +70,29 @@ class KursBook {
 
   /// فایلا قفلکری و کلیلا وێ
   String get lock => en ? '$id-${Kurs.edition}' : id;
-  String get probe => '/$file${en ? '-${Kurs.edition.toUpperCase()}' : ''}-Probe.pdf';
+  String get probe => '/$file${level == 'A1' ? '' : '-$level'}${en ? '-${Kurs.edition.toUpperCase()}' : ''}-Probe.pdf';
   String get pdfName => '$file-$level${en ? '-${Kurs.edition.toUpperCase()}' : ''}.pdf';
 }
 
 const kursBooks = [
   KursBook('de-a1', '', AppLanguage.german, 'A1', 'Deutsch mit Poya', 'assets/img/ui/buch.webp', 'Deutsch-mit-Poya', 60, _deA1),
   KursBook('en-a1', 'e', AppLanguage.english, 'A1', 'English with Poya', 'assets/img/ui/buch_en.webp', 'English-with-Poya', 90, _enA1),
+  KursBook('de-a2', 'f', AppLanguage.german, 'A2', 'Deutsch mit Poya', 'assets/img/ui/buch_de_a2.webp', 'Deutsch-mit-Poya', 100, _a2),
+  KursBook('en-a2', 'h', AppLanguage.english, 'A2', 'English with Poya', 'assets/img/ui/buch_en_a2.webp', 'English-with-Poya', 100, _a2),
 ];
 
 class Kurs {
   Kurs._();
-  static KursBook book = kursBooks.first;
+  static KursBook _book = kursBooks.first;
+  static bool _picked = false;
+  static KursBook get book => _book;
+
+  /// کتێبا ڤەکری دهێتە پاراستن، دا جارا بهێت هەمان ئاست ڤەبیت
+  static set book(KursBook b) {
+    _book = b;
+    _picked = true;
+    _p?.setString('kurs_last_${b.lang.name}', b.id);
+  }
   static final Map<String, List<KursLesson>> _all = {};
   static final Map<String, Future<void>> _loads = {};
   static List<KursLesson> get lessons => _all[book.asset] ?? const [];
@@ -92,7 +109,11 @@ class Kurs {
   /// کتێبا زمانێ نوکە یێ فێربوونێ (ئەگەر کتێبەک ژێ نەهاتبیتە ڤەکرن)
   static void useTarget() {
     final l = ProgressService.instance.targetLang;
-    if (book.lang != l) book = kursBooks.firstWhere((b) => b.lang == l, orElse: () => kursBooks.first);
+    if (_picked && _book.lang == l) return;
+    final last = _p?.getString('kurs_last_${l.name}');
+    final mine = [for (final b in kursBooks) if (b.lang == l) b];
+    if (mine.isEmpty) return;
+    book = mine.firstWhere((b) => b.id == last, orElse: () => mine.first);
   }
 
   /// QR: «7» ➔ ئەلمانی A1 وانە ٧ · «e7» ➔ ئینگلیزی A1 وانە ٧

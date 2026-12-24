@@ -88,18 +88,21 @@ def quiz(l, rng):
     ex = l["ex"] or [b["ex"] for b in l["blocks"] if b["k"] == "ex"]
     listen = [x for b in l["blocks"] if b["k"] == "listen" for x in b["items"]]
     signs = [b["lines"] for b in l["blocks"] if b["k"] == "sign"]
-    rev = any(b["k"] == "rev" for b in l["blocks"])
+    rev = any(b["k"] == "rev" for b in l["blocks"]) or cfg.LEVEL != "A1"
+    SIGN = 7 if cfg.LEVEL == "A1" else 6  # پرسیارا ئێکێ یا نیشانا دووێ د ئەزموونا دووماهیێ دا
     text = next((b["de"] for b in l["blocks"] if b["k"] == "z"), "\n".join(f"{x[0]}: {x[1]}" for b in l["blocks"] if b["k"] == "d" for x in b["lines"]))
+    if cfg.LEVEL != "A1":
+        text = "\n\n".join([b["de"] for b in l["blocks"] if b["k"] == "z"] or (["\n".join(x) for x in signs] if l["n"] != 40 else []) + ["\n".join(f"{x[0]}: {x[1]}" for b in l["blocks"] if b["k"] == "d" for x in b["lines"])])
     for i, e in enumerate(ex):
         t = e["t"]
         if t == "sel":
             d = dict(type="choice", q=iso(e["q"]).replace("___", "_____"), options=[iso(o) for o in e["o"]], answer=e["a"])
             if listen and i < len(listen): d.update(type="listen", audio=listen[i])
-            elif l["n"] == 40: d["prompt"] = "\n".join(signs[0] if i < 7 else signs[1]) if i < 8 else text
+            elif l["n"] == 40: d["prompt"] = "\n".join(signs[0] if i < SIGN else signs[1]) if i <= SIGN else text
             elif rev and re.match(r"[A-ZÄÖÜ][^_.\u0620-\u06d5]*\?(?: \(|$)", e["q"]): d.update(prompt=text, q=re.sub(r" \([^)]*\)$", "", e["q"]))
             q.append(d)
         elif t == "gap":
-            if AR.search(e["a"]) or " " in e["a"] or e["q"].count("___") > 1:
+            if AR.search(e["a"]) or " " in e["a"].replace(" / ", "/") or e["q"].count("___") > 1:
                 if AR.search(e["a"]):
                     q.append(dict(type="choice", q="ناڤێ پیتا J ب ئەلمانی چییە؟", options=["جێی", "یۆت", "یا"], answer=1))
                 elif e["a"] == "am um":
@@ -107,7 +110,7 @@ def quiz(l, rng):
                 else:
                     q.append(dict(type="type", q=iso(e["q"]).replace("___", "_____"), options=[], answer=e["a"]))
             else:
-                full = re.sub(r"\s*\([^)]*\)\s*$", "", e["q"]).replace("___", e["a"], 1)
+                full = re.sub(r"\s*\([^)]*\)\s*$", "", e["q"]).replace("___", e["a"].split(" / ")[0], 1)
                 d = dict(type="type", q=iso(e["q"]).replace("___", "_____"), options=[], answer=e["a"])
                 if not AR.search(full) and not re.search(r"[=+]|\(", full): d["explain"] = full
                 q.append(d)

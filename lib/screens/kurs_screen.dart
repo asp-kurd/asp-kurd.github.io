@@ -626,6 +626,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
         MaterialPageRoute(
             builder: (_) => QuizScreen(
                   examId: Kurs.exam(x.n),
+                  lang: Kurs.book.lang,
                   title: fin
                       ? tr(_ui, 'ئەزموونا دووماهیێ', 'Abschlusstest', 'Final exam')
                       : x.review
