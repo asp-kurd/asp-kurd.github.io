@@ -182,7 +182,7 @@ w a birthday party | ئاهەنگا رۆژبوونێ | v:birthdaycake
 w look forward to | ب کەیف ل هیڤیێ بوون | e:😄
 i د ئەزموونا A2 Key دا دو کارێن نڤیسینێ هەنە: ئیمەیلەک (٢٥ پەیڤ یان پتر) کو بەرسڤا سێ خالان بدەت، و چیرۆکەکا کورت (٣٥ پەیڤ یان پتر) ل سەر سێ وێنەیان. هەر سێ خالان بنڤیسە!
 x sel نامە بۆ کەسەکێ تو نانیاسی: | Hi there, | *Dear Sir or Madam, | Love,
-x sel Why can't Bnar come? | She's ill. | *She has to work. | She has no present.
+x sel Why can't Bnar come? | {She's ill.~She's sick.} | *She has to work. | She has no present.
 x sel What does Samad want to know? | *if there are evening classes | where the school is | who the teacher is
 x sel I look forward to ___ you. | see | saw | *seeing
 x gap Thank you ___ your invitation. = for
@@ -230,11 +230,11 @@ t خالدان; خال
  دەستپێک و دووماهیا دروست; ٥
  رستە و دەمێن دروست; ٨
 == بەشێ ٤: ئاخفتن (٢٥ خال) | Speaking
-p **ئا) پرسیار و بەرسڤ.** ب دەنگێ بلند بەرسڤێ بدە (٨ خال): work · family · free time · last holiday.
+p **ئا) پرسیار و بەرسڤ.** ب دەنگێ بلند بەرسڤێ بدە (٨ خال): work · family · free time · {last holiday~last vacation}.
 p **ب) ل سەر بابەتەکی بئاخڤە (١–٢ خولەک).** Which free-time activities do you like and why? پشتەڤانیا خۆ: sport · reading · music · cooking (٩ خال).
 p **پ) پێکڤە پلان بکەن.** هوین دو هەڤالن و دخوازن دیاریەکێ بکڕن. پێشنیار بکە، رازی ببە یان نە، و دەمەکی دانن (٨ خال).
 t بەش; نموونە
- ئا; What did you do on your last holiday? – I went to the mountains with my family.
+ ئا; What did you do on your {last holiday~last vacation}? – I went to the mountains with my family.
  ب; I enjoy cooking because it helps me to relax.
  ب; I don't like running. I think it's boring.
  پ; Are you free on Saturday morning?

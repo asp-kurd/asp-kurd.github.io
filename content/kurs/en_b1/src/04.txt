@@ -27,7 +27,7 @@ d
  Boss: Of course. What's it about? | بێگومان. ل سەر چیە؟
  Huda: I've been working here for two years, and I've been in charge of the new team since March. I was wondering if we could talk about my salary. | ئەڤە دو سالە ئەز ل ڤێرێ کار دکەم، و ژ ئادارێ وەرە ئەز ژ تیما نوو بەرپرسیارم. من دگۆت خۆزی ئەم شیابا ل سەر موچەیێ من بئاخڤین.
  Boss: What did you have in mind? | تە هزرا چ کرییە؟
- Huda: I was thinking of five per cent more. | من هزرا پێنج ژ سەدێ پتر کرییە.
+ Huda: I was thinking of {five per cent~five percent} more. | من هزرا پێنج ژ سەدێ پتر کرییە.
  Boss: That sounds fair. Let me look at the numbers, and we'll talk again next week. | ئەڤە دادپەروەرانە دیار دکەت. بهێلە سەحکەمە ژماران، و حەفتیا بهێت دێ دیسا ئاخڤین.
 i بەری داخوازا موچەی: نموونەیێن کارێ خۆ یێ باش بنڤیسە، ژمارەکا دیار بێژە، و دەمەکێ گونجای هەلبژێرە (نە دووماهیا رۆژەکا ب سترێس!).
 x sel How long has Huda been in charge of the team? | for two years | *since March | since last week
@@ -50,7 +50,7 @@ x de ئەز ژ تیمێ بەرپرسیارم. (in charge) = I'm in charge of the
 == نامە پارچە ب پارچە | Structure
 t پارچە; رستەیا نموونە
  Greeting; Dear Ms Klein, / Dear Hiring Manager,
- Why you're writing; I am writing to apply for the position of shop assistant.
+ Why you're writing; I am writing to apply for the position of {shop assistant~store clerk}.
  Experience; I have been working in a bakery for the past four years.
  Skills; I am reliable, friendly and good at working under pressure.
  Why them?; I would love to join your team because …
@@ -73,7 +73,7 @@ w experienced | شارەزا | e:⭐
 w available | ئامادە، بەردەست | e:📅
 w a reference | پشتەڤانی (ژ خودان کارێ بەرێ) | e:📝
 w attach | پێڤەکرن (فایل) | e:📤
-z Dear Ms Klein, I am writing to apply for the position of shop assistant in your bakery, which I saw on your website. In Duhok I worked in my family's bakery for four years, where I was responsible for both the shop and the money. I really enjoy talking to customers, and I am used to starting work early. At the moment I am taking an English course at B1 level. My previous employer would be happy to give you a reference. I am available for an interview any day after 2 pm. Please find my {CV~résumé} attached. I look forward to hearing from you. {Yours sincerely~Sincerely}, Dilhin Koçer | بەڕێز خاتوون کلاین، ئەز دنڤیسم دا داخوازیا جهێ فرۆشیاریێ ل نانپێژخانا هەوە بکەم، یێ من ل سەر مالپەڕێ هەوە دیتی. ل دهۆکێ من چار سالان ل نانپێژخانا خێزانا خۆ کار کر، ل وێرێ ئەز هەم ژ دکانێ و هەم ژ پارەی بەرپرسیار بووم. ئەز ب راستی حەز ژ ئاخفتنا دگەل کڕیاران دکەم، و ئەز فێربوویمە زوو دەست ب کاری بکەم. نوکە ئەز کۆرسەکا ئینگلیزی ل ئاستێ B1 دخوینم. خودان کارێ من یێ بەرێ ب کەیف دێ پشتەڤانیێ دەتە هەوە. ئەز هەر رۆژ پشتی دەمژمێر ٢ یێ ئامادەمە بۆ چاڤپێکەفتنێ. ژیاننامەیا من یا پێڤەکرییە. ئەز ل هیڤیا بەرسڤا هەوەمە. ب رێزڤە، دلهین کۆچەر
+z Dear Ms Klein, I am writing to apply for the position of {shop assistant~store clerk} in your bakery, which I saw on your website. In Duhok I worked in my family's bakery for four years, where I was responsible for both the shop and the money. I really enjoy talking to customers, and I am used to starting work early. At the moment I am taking an English course at B1 level. My previous employer would be happy to give you a reference. I am available for an interview any day after 2 pm. Please find my {CV~résumé} attached. I look forward to hearing from you. {Yours sincerely~Sincerely}, Dilhin Koçer | بەڕێز خاتوون کلاین، ئەز دنڤیسم دا داخوازیا جهێ فرۆشیاریێ ل نانپێژخانا هەوە بکەم، یێ من ل سەر مالپەڕێ هەوە دیتی. ل دهۆکێ من چار سالان ل نانپێژخانا خێزانا خۆ کار کر، ل وێرێ ئەز هەم ژ دکانێ و هەم ژ پارەی بەرپرسیار بووم. ئەز ب راستی حەز ژ ئاخفتنا دگەل کڕیاران دکەم، و ئەز فێربوویمە زوو دەست ب کاری بکەم. نوکە ئەز کۆرسەکا ئینگلیزی ل ئاستێ B1 دخوینم. خودان کارێ من یێ بەرێ ب کەیف دێ پشتەڤانیێ دەتە هەوە. ئەز هەر رۆژ پشتی دەمژمێر ٢ یێ ئامادەمە بۆ چاڤپێکەفتنێ. ژیاننامەیا من یا پێڤەکرییە. ئەز ل هیڤیا بەرسڤا هەوەمە. ب رێزڤە، دلهین کۆچەر
 x sel Where did Dilhin see the job? | in a newspaper | *on the website | in the shop
 x sel When can she come for an interview? | in the morning | any time | *in the afternoon
 x sel What comes first in a {CV~résumé}'s work experience? | the first job | *the latest job | school

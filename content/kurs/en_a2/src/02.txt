@@ -72,8 +72,8 @@ w add | زێدەکرن | e:➕
 w an onion | پیڤاز | e:🥘
 w garlic | سیر | e:🌿
 w flour | ئار | e:🌾
-z Tomato omelette for two. You need four eggs, two tomatoes, one onion, a little oil and some salt. First, chop the onion and the tomatoes. Then heat the oil in a pan and fry the onion for a few minutes. Add the tomatoes. Mix the eggs with a little salt and pour them into the pan. Cook for five minutes. Eat it with a slice of warm bread. | هێکەڕوون ب تەماتان بۆ دو کەسان. تە چار هێک، دو تەماتە، پیڤازەک، پیچەکا زەیتێ و هندەک خوێ دڤێن. پێشی پیڤاز و تەماتان هووری بکە. پاشی زەیتێ د تاوێ دا گەرم بکە و پیڤازی چەند خولەکان بقەلینە. تەماتان زێدە بکە. هێکان دگەل پیچەکا خوێ تێکەل بکە و بکە د تاوێ دا. پێنج خولەکان بکوڵینە. دگەل شەقەکێ نانێ گەرم بخۆ.
-s We haven't got much milk. | مە گەلەک شیر نینە.
+z Tomato {omelette~omelet} for two. You need four eggs, two tomatoes, one onion, a little oil and some salt. First, chop the onion and the tomatoes. Then heat the oil in a pan and fry the onion for a few minutes. Add the tomatoes. Mix the eggs with a little salt and pour them into the pan. Cook for five minutes. Eat it with a slice of warm bread. | هێکەڕوون ب تەماتان بۆ دو کەسان. تە چار هێک، دو تەماتە، پیڤازەک، پیچەکا زەیتێ و هندەک خوێ دڤێن. پێشی پیڤاز و تەماتان هووری بکە. پاشی زەیتێ د تاوێ دا گەرم بکە و پیڤازی چەند خولەکان بقەلینە. تەماتان زێدە بکە. هێکان دگەل پیچەکا خوێ تێکەل بکە و بکە د تاوێ دا. پێنج خولەکان بکوڵینە. دگەل شەقەکێ نانێ گەرم بخۆ.
+s {We haven't got much~We don't have much} milk. | مە گەلەک شیر نینە.
 s Can I have a little sugar, please? | دشێم پیچەکا شەکرێ وەرگرم، ژ کەرەما خۆ؟
 s There are a few apples in the fridge. | چەند سێڤەک د سەلاجێ دا هەنە.
 x sel How ___ money do you need? | many | *much | few

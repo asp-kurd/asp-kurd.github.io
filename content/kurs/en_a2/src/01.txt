@@ -59,7 +59,7 @@ t before / after; نموونە; رامان
  after + ing; After eating, we went out.; پشتی مە خوار
  … ago; I met her two years ago.; بەری دو سالان
 r ago هەردەم **پشتی** دەمی دهێت: two years **ago**. (نە: ago two years)
-z Last summer we wanted to go to the sea. First, we got up at five o'clock. Then we put all the bags in the car. After that, we drove for three hours. Suddenly, my father stopped the car and looked at us. "Where are the tickets?" he asked. They were on the kitchen table! In the end we drove back home, and we had a picnic in our garden. It was the best day of the holiday! | هاڤینا بۆری مە دڤیا بچینە دەریایێ. پێشی، ئەم دەمژمێر پێنج رابووین. پاشی مە هەمی چەنتە کرنە د ترومبێلێ دا. پشتی وێ، مە سێ دەمژمێران هاژۆت. ژ نشکەکێ ڤە بابێ من ترومبێل راوەستاند و سەحکرە مە. گۆت: «بلیت ل کیڤەنە؟» ئەو ل سەر مێزا مەتبەخێ بوون! ل دووماهیێ ئەم زڤڕینە مال، و مە د باخچەیێ خۆ دا سەیران کر. ئەو خۆشترین رۆژا بێهنڤەدانێ بوو!
+z Last summer we wanted to go to the sea. First, we got up at five o'clock. Then we put all the bags in the car. After that, we drove for three hours. Suddenly, my father stopped the car and looked at us. "Where are the tickets?" he asked. They were on the kitchen table! In the end we drove back home, and we had a picnic in our garden. It was the best {day of the holiday~day of the vacation}! | هاڤینا بۆری مە دڤیا بچینە دەریایێ. پێشی، ئەم دەمژمێر پێنج رابووین. پاشی مە هەمی چەنتە کرنە د ترومبێلێ دا. پشتی وێ، مە سێ دەمژمێران هاژۆت. ژ نشکەکێ ڤە بابێ من ترومبێل راوەستاند و سەحکرە مە. گۆت: «بلیت ل کیڤەنە؟» ئەو ل سەر مێزا مەتبەخێ بوون! ل دووماهیێ ئەم زڤڕینە مال، و مە د باخچەیێ خۆ دا سەیران کر. ئەو خۆشترین رۆژا بێهنڤەدانێ بوو!
 w a story | چیرۆک | e:📖
 w suddenly | ژ نشکەکێ ڤە | e:⚡
 w a trip | گەشتەکا کورت | v:suitcase
@@ -100,7 +100,7 @@ t پەیڤ; نموونە; رامان
  while + درێژ; The phone rang while I was reading.; دەمێ من دخواند
 s What were you doing at eight o'clock last night? | دوهی شەڤ دەمژمێر هەشت تە چ دکر؟
 s I was having a shower when you called. | ئەز د خۆشویشتنێ دا بووم دەمێ تە تەلەفۆن کری.
-s He fell while he was playing football. | ئەو کەفت دەمێ یاریا تەپێ دکر.
+s He fell while he was {playing football~playing soccer}. | ئەو کەفت دەمێ یاریا تەپێ دکر.
 w ring | زەنگ لێدان | v:phone
 w a shower | دووش | e:🚿
 w a noise | دەنگەک | e:🔊
@@ -177,7 +177,7 @@ x de بەرێ من حەز ژ چایێ نەدکر. = I didn't use to like tea.
 t پرسیار; بۆ چ؟; بەرسڤ
  What does he look like?; شێوە; He's tall and he has a beard.
  What is he like?; خوو; He's kind and funny.
- What does he like?; حەز; He likes football.
+ What does he like?; حەز; He {likes football~likes soccer}.
 ! like د ئێکێ و دووێ دا نە «حەز»ـە! What's he like? = ئەو چاوانە؟
 == شێوە | Appearance
 w tall | بەژن بلند | e:🧍
@@ -186,7 +186,7 @@ w curly hair | پرچا لوولکی | e:👩
 w straight hair | پرچا راست | e:👧
 w bald | بێ پرچ (سەرێ کەچەل) | e:👨
 w a beard | رە | e:🧔
-w a moustache | سمبێل | e:👨
+w a {moustache~mustache} | سمبێل | e:👨
 w good-looking | جوان | e:😍
 == خوو | Personality
 w kind | دلۆڤان | e:❤
@@ -266,7 +266,7 @@ x sel He works very ___. (گەلەک) | hardly | *hard | hardy
 x gap Please speak ___. (slow) = slowly
 x gap The children are playing ___. (quiet) = quietly
 x gap He can run very ___. (fast) = fast
-x gap They play football ___. (good) = well
+x gap They {play football~play soccer} ___. (good) = well
 x gap I passed the test ___. (easy) = easily
 x match careful=هشیار; badly=ب خرابی; together=پێکڤە; perfectly=ب تەمامی
 x ord Can|you|speak|more|slowly|,|please|? | دشێی هێدیتر بئاخڤی، ژ کەرەما خۆ؟

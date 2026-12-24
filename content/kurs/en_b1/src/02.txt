@@ -64,7 +64,7 @@ w warn | ئاگەهدارکرن (ژ مەترسیێ) | e:⚠
 w miss a chance | دەرفەتەک ژدەستدان | e:😩
 w blame | خەتا کرنە ستویێ | e:👉
 w luckily | خۆشبەختانە | e:🍀
-z Ten years ago Metin was offered a job in Canada. He said no because he didn't want to leave his friends. "For a long time I wished I had gone," he says. "I should have been braver." But last week he was telling the story to his son, and the boy asked, "Dad, if you had gone to Canada, would you have met Mum?" Metin thought for a moment and smiled. "No," he said. "And if I hadn't met your mum, you wouldn't be asking me this question. I think I made the right decision after all." | بەری دەه سالان کارەک ل کەنەدا بۆ مەتینی هاتە پێشکێشکرن. وی گۆت نە، چونکی نەدڤیا هەڤالێن خۆ بهێلیت. ئەو دبێژیت: «بۆ دەمەکێ درێژ من دگۆت خۆزی ئەز چووبام. دڤیا ئەز ب جەرگتر بام.» بەلێ حەفتیا بۆری وی چیرۆک بۆ کوڕێ خۆ دگۆت، و کوڕی پرسی: «بابۆ، ئەگەر تو چووبایە کەنەدا، تە دا دایکێ نیاسی؟» مەتینی پیچەکێ هزر کر و گرنژی. گۆت: «نەخێر. و ئەگەر من دایکا تە نەنیاسیبا، تە نوکە ئەڤ پرسیارە ژ من نەدکر. هزر دکەم د دووماهیێ دا من بڕیارا دروست دا.»
+z Ten years ago Metin was offered a job in Canada. He said no because he didn't want to leave his friends. "For a long time I wished I had gone," he says. "I should have been braver." But last week he was telling the story to his son, and the boy asked, "Dad, if you had gone to Canada, would you have {met Mum~met Mom}?" Metin thought for a moment and smiled. "No," he said. "And if I hadn't {met your mum~met your mom}, you wouldn't be asking me this question. I think I made the right decision after all." | بەری دەه سالان کارەک ل کەنەدا بۆ مەتینی هاتە پێشکێشکرن. وی گۆت نە، چونکی نەدڤیا هەڤالێن خۆ بهێلیت. ئەو دبێژیت: «بۆ دەمەکێ درێژ من دگۆت خۆزی ئەز چووبام. دڤیا ئەز ب جەرگتر بام.» بەلێ حەفتیا بۆری وی چیرۆک بۆ کوڕێ خۆ دگۆت، و کوڕی پرسی: «بابۆ، ئەگەر تو چووبایە کەنەدا، تە دا دایکێ نیاسی؟» مەتینی پیچەکێ هزر کر و گرنژی. گۆت: «نەخێر. و ئەگەر من دایکا تە نەنیاسیبا، تە نوکە ئەڤ پرسیارە ژ من نەدکر. هزر دکەم د دووماهیێ دا من بڕیارا دروست دا.»
 x sel Why didn't Metin go to Canada? | He was ill. | *He didn't want to leave his friends. | He had a son.
 x sel What does Metin think now? | *He made the right decision. | He should go to Canada now. | His son is wrong.
 x sel I ___ have listened to my mother. | would | must | *should
@@ -88,7 +88,7 @@ t پلە; نموونە; رامان
  ٩٥٪; He must be at home. The light is on.; ب راستی ل مالە
  ٥٠٪; He might / may / could be at home.; دبیت ل مال بیت
  ٥٪; He can't be at home. I just saw him in town.; نابیت ل مال بیت
-r د گومانێ دا دژواتیا **must** پەیڤا **can't**ـە، نە mustn't: She **must** be ill. ↔ She **can't** be ill.
+r د گومانێ دا دژواتیا **must** پەیڤا **can't**ـە، نە mustn't: She **must** be ill. ↔ She **{can't** be ill~can't** be sick}.
 t دەم; نموونە; رامان
  نوکە; She must be tired.; ب راستی یا ماندیە
  نوکە + ing; He might be sleeping.; دبیت نڤستی بیت
@@ -214,7 +214,7 @@ x de ئەو هند خەلکێ خۆشن! (They, nice) = They're such nice people!
 # 13 | Healthy Living: the more, the better | ژیانا ساخلەم: the more … the better | gift
 > پەیوەندیا دو تشتان بێژی؛ ل سەر خوارن و عادەتان بئاخڤی و شیرەتان بدەی
 == the …, the … | Two things change together
-b The more|you practise,|*the better|you get. = تو چەند پتر راهێنانێ بکەی، هند باشتر دبی.
+b The more|{you practise~you practice},|*the better|you get. = تو چەند پتر راهێنانێ بکەی، هند باشتر دبی.
 r the + Comparative + رستە, the + Comparative + رستە: **The older** I get, **the calmer** I am.
 s The sooner, the better! | چەند زووتر، هند باشتر!
 s The less I sleep, the worse I feel. | چەند کێمتر بنڤم، هند خرابترم.
@@ -266,7 +266,7 @@ x de وی دەست ژ جگارێ بەردا. = He gave up smoking. / He stopped 
 == ئەز دشێم … | I can …
 rev 8 ب If I were you خەیالان بێژم; 9 ب I wish و should have پەشیمانیێ بێژم; 10 ب must be و can't be گومانان بێژم; 11 خانیەکی ب کرێ بگرم; 12 so و such دروست ب کار بینم; 13 ب the more … the better بئاخڤم
 == پێکڤە بخوینە | Reading
-z Less is more. Two years ago the Koçer family decided to change their life. They sold the bigger of their two cars and moved into a smaller {flat~apartment} outside the city. "At first we were scared of missing something," says Dilhin. Their friends thought they must be crazy. But they've never regretted it. Metin now works only four days a week, so he can spend more time with the children. "The fewer things we have, the less we have to clean and repair," he laughs. If the way to work were shorter, everything would be perfect. "But I've got used to it," he says, "and I've read thirty books on the train!" | کێمتر پترە. بەری دو سالان مالا کۆچەر بڕیار دا ژیانا خۆ بگوهۆڕیت. ژ دو ترومبێلێن خۆ یا مەزنتر فرۆت و چوونە شوقەیەکا بچویکتر ل دەرڤەی باژێڕی. دلهین دبێژیت: «ل دەستپێکێ ئەم دترسیاین تشتەکی ژدەست بدەین.» هەڤالێن وان هزر دکر کو ب راستی دین بووینە. بەلێ ئەو چ جاران پەشیمان نەبووینە. مەتین نوکە حەفتیێ بتنێ چار رۆژان کار دکەت، لەوما دشێت پتر دەمی دگەل زارۆکان ببۆرینیت. ئەو دکەنیت: «چەند تشتێن مە کێمتر بن، هند کێمتر دڤێت پاقژ بکەین و چاک بکەین.» ئەگەر رێکا کاری کورتتر با، هەمی تشت دا تەمام بیت. ئەو دبێژیت: «بەلێ ئەز ل سەر فێر بوویمە، و من سیه پەرتووک د شەمەندەفەرێ دا خواندینە!»
+z Less is more. Two years ago the Koçer family decided to change their life. They sold the bigger of their two cars and moved into a smaller {flat~apartment} outside the city. "At first we were scared of missing something," says Dilhin. Their friends thought they must be crazy. But they've never regretted it. Metin now works only four days a week, so he can spend more time with the children. "The fewer things we have, the less we have to clean and repair," he laughs. If the way to work were shorter, everything would be perfect. "{But I've got used~But I've gotten used} to it," he says, "and I've read thirty books on the train!" | کێمتر پترە. بەری دو سالان مالا کۆچەر بڕیار دا ژیانا خۆ بگوهۆڕیت. ژ دو ترومبێلێن خۆ یا مەزنتر فرۆت و چوونە شوقەیەکا بچویکتر ل دەرڤەی باژێڕی. دلهین دبێژیت: «ل دەستپێکێ ئەم دترسیاین تشتەکی ژدەست بدەین.» هەڤالێن وان هزر دکر کو ب راستی دین بووینە. بەلێ ئەو چ جاران پەشیمان نەبووینە. مەتین نوکە حەفتیێ بتنێ چار رۆژان کار دکەت، لەوما دشێت پتر دەمی دگەل زارۆکان ببۆرینیت. ئەو دکەنیت: «چەند تشتێن مە کێمتر بن، هند کێمتر دڤێت پاقژ بکەین و چاک بکەین.» ئەگەر رێکا کاری کورتتر با، هەمی تشت دا تەمام بیت. ئەو دبێژیت: «بەلێ ئەز ل سەر فێر بوویمە، و من سیه پەرتووک د شەمەندەفەرێ دا خواندینە!»
 x sel Why does Metin work only four days? | because he's ill | *to spend more time with his children | to earn more
 x sel What did their friends think? | They were clever. | *They were crazy. | They were rich.
 x sel What is the one problem? | the small {flat~apartment} | the bigger car | *the long way to work

@@ -198,7 +198,7 @@ d
  Hamid: Did he say when he would leave? | وی گۆت کا دێ کەنگی دەرکەڤیت؟
  Bnar: No, and he asked me not to tell anybody. Oh! | نەخێر، و داخواز ژ من کر کو نەبێژمە کەسێ. ئۆ!
 x sel What is Samad looking for? | a new boss | *a new job | new rules
-x sel She ___ me that she was ill. | said | *told | spoke
+x sel She ___ me that s{he was ill~he was sick}. | said | *told | spoke
 x sel "I will help you." – He said he ___ help me. | will | can | *would
 x sel "I'm hungry." – She said she ___ hungry. | is | *was | had
 x gap "I can swim." – He said he ___ swim. = could
@@ -209,7 +209,7 @@ x gap "I live here." – He said he lived ___. = there
 x match admit=دان پێ دان; refuse=رەتکرن; exactly=ب تەمامی; mention=ئینانە سەر زمانی
 x ord She|said|that|she|was|tired|. | وێ گۆت کو یا ماندیە.
 x ord He|told|me|that|he|was|moving|. | وی گۆتە من کو دێ مالێ ڤەگوهێزیت.
-x de وی گۆت کو ئەو یێ نەساخە. (ill) = He said that he was ill. / He said he was ill.
+x de وی گۆت کو ئەو یێ نەساخە. (ill) = He said that {he was ill~he was sick}. / He said {he was ill~he was sick}.
 x de وێ گۆتە من کو دێ تەلەفۆنێ کەت. (call) = She told me that she would call. / She told me she would call.
 
 # 6 | He Asked Me If … | وی ژ من پرسی کا …: پرسیار و داخوازێن ڤەگوهاستی | talk

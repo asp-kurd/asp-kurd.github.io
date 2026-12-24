@@ -127,7 +127,7 @@ r بەلێ ➔ دووماهیا **نە**. نە ➔ دووماهیا **بەلێ**
 == پەیڤێن ئاخفتنێ | Little words
 t پەیڤ; بۆ چ؟; نموونە
  actually; راستکرن / د راستیێ دا; Actually, I'm from Duhok, not Erbil.
- by the way; بابەتەکێ نوو; By the way, how's your mum?
+ by the way; بابەتەکێ نوو; By the way, how's {your mum~your mom}?
  anyway; زڤڕین بۆ بابەتی; Anyway, as I was saying …
  I mean; شرۆڤەکرن; It's nice. I mean, it's small but nice.
  you know; دزانی; It was, you know, a bit strange.
@@ -150,7 +150,7 @@ d
  Huda: What if I forget everything? | ئەگەر هەمی تشتان ژ بیر بکەم؟
  Hamid: Then take a deep breath and start with the easy questions. I'll keep my fingers crossed. By the way, have you eaten yet? | هنگێ بێهنەکا کویر بکێشە و ب پرسیارێن ب ساناهی دەست پێ بکە. هیڤیا سەرکەفتنێ بۆ تە دخوازم. راستی، تە خوارن خوارییە؟
  Huda: Actually, no. I completely forgot! | د راستیێ دا نەخێر. من ب تەمامی ژ بیر کر!
-x sel Why is Huda worried? | She's ill. | *She has an exam tomorrow. | She has eaten too much.
+x sel Why is Huda worried? | {She's ill.~She's sick.} | *She has an exam tomorrow. | She has eaten too much.
 x sel "It's a piece of cake" means: | It's delicious. | It's expensive. | *It's very easy.
 x sel You're from Zakho, ___? | isn't it | don't you | *aren't you
 x sel بابەتەکێ نوو دەست پێ دکەی: | Actually | *By the way | I mean
@@ -170,13 +170,13 @@ x de ب راستی ئەز نزانم. (To be honest) = To be honest, I don't kno
 p ئەڤ ئەزموونە ب شێوازێ ئەزموونێن B1 هاتییە چێکرن: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە (نێزیکی ١٢٠ خولەکان) و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
 == بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Listening
 p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
-h Good morning, this is Radio West with the traffic news. Due to a fallen tree, the main road between Oldfield and Linden is closed. The fire service expects it to open again around noon. Drivers should use the {motorway~highway} instead.
+h Good morning, this is Radio West with the traffic news. Due to a fallen tree, the main road between Oldfield and Linden is closed. The {fire service~fire department} expects it to open again around noon. Drivers should use the {motorway~highway} instead.
 h Hi Bnar, it's Petra from the sports club. You asked if there were any places left on the swimming course. I'm afraid Monday is full. However, because so many people have signed up, we've decided to offer a second course on Thursday evenings. Please let me know by Friday if you'd like to join.
-h Welcome to the city museum. Our tour takes about an hour. You can take photos, but please don't use a flash. If you have some time after the tour, I'd recommend our café in the garden. If you show your ticket there, you'll get ten per cent off.
+h Welcome to the city museum. Our tour takes about an hour. You can take photos, but please don't use a flash. If you have some time after the tour, I'd recommend our café in the garden. If you show your ticket there, you'll get {ten per cent~ten percent} off.
 h I came to this country when I was nineteen. At first I worked in a kitchen, although I had always wanted to be a teacher. After I had passed my language exam, I was finally able to go to university. Now I teach {maths~math}. I always tell my students: don't give up, even if it takes a long time.
 h According to a new survey, young people are drinking less coffee than they used to. Tea has become more popular instead. The main reason they give is that they can't sleep well after drinking coffee. Among people over sixty, however, almost nothing has changed.
-x sel 1. What should drivers do? | wait until noon | *take another road | call the fire service
-x sel 2. Why is there a second course? | The teacher is ill. | Monday was cancelled. | *Many people wanted to join.
+x sel 1. What should drivers do? | wait until noon | *take another road | call the {fire service~fire department}
+x sel 2. Why is there a second course? | The teacher is ill. | Monday {was cancelled~was canceled}. | *Many people wanted to join.
 x sel 3. What do you get with your ticket? | *cheaper food and drinks | a free photo | a second tour
 x sel 4. What is the man's job now? | a cook | *a teacher | a student
 x sel 5. Why do many young people drink less coffee? | It's too expensive. | They don't like the taste. | *They sleep badly after it.
@@ -204,7 +204,7 @@ p **ب) وێنەیەکی وەسف بکە (٨ خال).** وێنەیەکی خێز�
 p **پ) پێکڤە پلان بکەن (٧ خال).** هەڤالەک ل نەخۆشخانێیە: چ دیاری باشترە؟ a book · flowers · fruit · a game · headphones.
 p **ت) گەنگەشە (٥ خال).** Is it better to live in a city or in the country? Why?
 t بەش; نموونە
- ئا; I enjoy playing football, but I haven't had much time lately.
+ ئا; I enjoy {playing football~playing soccer}, but I haven't had much time lately.
  ب; The photo shows my family at Newroz. In the background you can see the mountains.
  ب; They look happy. It reminds me of my childhood.
  پ; How about flowers? – I'm not sure. Some hospitals don't allow them.

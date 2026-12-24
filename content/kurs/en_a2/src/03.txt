@@ -2,10 +2,10 @@
 > رستان پێکڤە گرێ بدەی؛ هۆکار، ئەنجام و دژواتا بێژی
 == چار پەیڤێن گرێدانێ | Linking words
 t پەیڤ; رامان; نموونە
- because; چونکی; I stayed at home because I was ill.
- so; لەوما; I was ill, so I stayed at home.
- but; بەلێ; I was ill, but I went to work.
- although; هەرچەندە; Although I was ill, I went to work.
+ because; چونکی; I stayed at home because {I was ill~I was sick}.
+ so; لەوما; {I was ill~I was sick}, so I stayed at home.
+ but; بەلێ; {I was ill~I was sick}, but I went to work.
+ although; هەرچەندە; Although {I was ill~I was sick}, I went to work.
 r because + رستە: because it was raining. because of + ناڤ: because of **the rain**.
 ! although و but پێکڤە نابن! Although it was cold, we went out. (نە: Although it was cold, but we went out.)
 b We went out,|*although|it was raining. = ئەم چووینە دەرڤە، هەرچەندە باران دباری.
@@ -20,7 +20,7 @@ w cancel | هەلوەشاندن | e:❌
 w tired of | بێزار ژ | e:😩
 d
  Boss: You're late again. What's the reason this time? | دیسا درەنگ هاتی. ڤێ جارێ هۆکار چیە؟
- Metin: I'm sorry. The train was cancelled because of the snow. | ببوورە. شەمەندەفەر ژ بەر بەفرێ هاتە هەلوەشاندن.
+ Metin: I'm sorry. The train {was cancelled~was canceled} because of the snow. | ببوورە. شەمەندەفەر ژ بەر بەفرێ هاتە هەلوەشاندن.
  Boss: Although it's snowing, everybody else is here. | هەرچەندە بەفر دبارێت، هەمی یێن دی ل ڤێرێنە.
  Metin: You're right. Tomorrow I'll leave earlier, so I'll be on time. | تو یێ دروستی. سوبەهی ئەز دێ زووتر دەربکەڤم، لەوما دێ د دەمێ خۆ دا گەهم.
 i on time = ب تەمامی د دەمێ خۆ دا. in time = بەری کو درەنگ ببیت: We arrived just in time for the film.
@@ -211,7 +211,7 @@ x sel She cut ___ with a knife. | himself | *herself | itself
 x sel Help ___ to coffee! (تو) | you | *yourself | myself
 x sel Where did the {neighbour~neighbor} fall? | on the ice | in the street | *down the stairs
 x sel I live by ___. (ب تنێ) | me | *myself | my
-x gap He hurt ___ while he was playing football. = himself
+x gap He hurt ___ while he was {playing football~playing soccer}. = himself
 x gap Call an ___! (🚑) = ambulance
 x gap We really enjoyed ___ at the party. = ourselves
 x gap I fell and ___ my arm. (break) = broke
@@ -283,7 +283,7 @@ x sel What does Dilhin do on Mondays? | She runs. | She works. | *She goes swimm
 x sel Why does Dilhin always go? | *Her {neighbour~neighbor} is waiting. | She's never tired. | It's free.
 x sel You ___ to run. Walking is enough. | mustn't | *don't have | shouldn't
 x gap If you ___ every day, you'll feel better. (walk) = walk
-x gap I went to work ___ I was ill. (هەرچەندە) = although / though
+x gap I went to work ___ {I was ill~I was sick}. (هەرچەندە) = although / though
 x gap I enjoy ___ new people. (meet) = meeting
 x gap He taught ___ to play the guitar. = himself
 x gap I don't ___ it's a good idea. = think

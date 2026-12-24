@@ -4,7 +4,7 @@ a You spent the weekend in the mountains with friends. Your friend Safin couldn'
 2 Say what you liked best and why. | بێژە چ ژ هەمییان پتر ب دلێ تە بوو و بۆچی.
 3 Suggest meeting soon. | پێشنیار بکە زوو ئێکدو ببینن.
 m Hi Safin,
-0 it's such a pity you couldn't come with us at the weekend!
+0 it's such a pity you couldn't come with us {at the weekend!~last weekend!}
 1 We set off early on Saturday and walked for five hours. Although it was raining in the morning, everybody was in a good mood. In the evening we made a fire and cooked meat on it.
 2 The best part was the sunrise on Sunday, because we could see the whole valley from the top. I had never seen anything so beautiful before. I wish you had been there!
 3 Why don't we meet next week so that I can show you the photos? I'm free on Wednesday after six.
@@ -20,7 +20,7 @@ a You started a new job a month ago. Write to your friend Bnar (about 100 words)
 m Hi Bnar,
 0 guess what? I've finally found a new job!
 1 I've been working in a travel agency in the city {centre~center} for a month. I help customers, book flights and answer e-mails.
-2 I like it much more than my old job because I talk to people all day. What's more, I don't have to work at weekends any more.
+2 I like it much more than my old job because I talk to people all day. What's more, I don't have to work {at weekends~on weekends} any more.
 3 There's only one problem: one of my colleagues hardly speaks to me, and I don't know why. What would you do if you were me? Should I ask her directly, or would it be better to wait?
 0 I'm looking forward to your answer.
 e Love, | Huda
@@ -70,12 +70,12 @@ a Your story must begin with this sentence: "When I opened the suitcase, I knew 
 3 End: What happened in the end? | دووماهی: ل دووماهیێ چ قەومی؟
 m When I opened the suitcase, I knew it wasn't mine.
 1 I had just arrived at my hotel in Istanbul, and I was looking for a clean shirt. Instead, I found children's clothes and an old brown teddy bear.
-2 Somebody must have taken my suitcase at the airport. Luckily, there was a phone number inside the lid, so I called it. A man answered, and I could hear a little girl crying in the background. "Have you got a bear?" he shouted.
+2 Somebody must have taken my suitcase at the airport. Luckily, there was a phone number inside the lid, so I called it. A man answered, and I could hear a little girl crying in the background. {"Have you got a bear?"~"Do you have a bear?"} he shouted.
 3 An hour later they were standing at my door with my suitcase. The girl hugged her bear, and then she hugged me. We've been friends with that family ever since.
 e  | Samad
 k دەمێ من چانتە ڤەکری، من زانی کو نە یێ منە. ئەز هەر نوکە گەهشتبوومە هۆتێلا خۆ ل ستەنبۆلێ، و ل کراسەکێ پاقژ دگەڕیام. ل جهێ وێ، من جلێن زارۆکان و ورچەکێ کەڤنێ قەهوەیی دیت. ب راستی کەسەکی ل فرۆکەخانێ چانتەیێ من بربوو. خۆشبەختانە ژمارەیا تەلەفۆنێ د دەرخوینێ دا هەبوو، لەوما من تەلەفۆن کر. زەلامەکی بەرسڤ دا، و من دەنگێ گریا کچکەکێ ل پشتێ دبهیست. وی کرە هەوار: «ورچەک ل دەف تەیە؟» پشتی دەمژمێرەکێ ئەو ل بەر دەرگەهێ من ب چانتەیێ من راوەستیابوون. کچکێ ورچێ خۆ هەمبێز کر، و پاشی ئەز ژی هەمبێز کرم. ژ هنگێ وەرە ئەم هەڤالێن وێ خێزانێنە. سەمەد
 
-# Formal: Cancelling an Appointment | فەرمی: هەلوەشاندنا ژڤانەکی | 📅
+# Formal: {Cancelling~Canceling} an Appointment | فەرمی: هەلوەشاندنا ژڤانەکی | 📅
 a You have a meeting with Ms Berger at the job {centre~center} on Thursday, but you can't go (about 50 words). | پێنجشەمبی ژڤانەکێ تە دگەل خاتوون بێرگەر ل نڤیسینگەها کاری هەیە، بەلێ نەشێی بچی (نێزیکی ٥٠ پەیڤ).
 1 {Apologise~Apologize} politely. | ب رێز داخوازا لێبۆرینێ بکە.
 2 Explain the reason. | هۆکاری شرۆڤە بکە.

@@ -124,7 +124,7 @@ w next week | حەفتیا بهێت | e:📆
 w tonight | ئەڤ شەڤە | e:🌙
 d
  Avin: What are you doing this weekend, Poya? | تو ڤێ دووماهیا حەفتیێ دێ چ کەی، پۆیا؟
- Poya: On Saturday I'm playing football. On Sunday I'm going to clean the car. | رۆژا شەمبی یاریا تەپێ دکەم. رۆژا ئێکشەمبی دێ ترومبێلێ پاقژ کەم.
+ Poya: On Saturday I'm {playing football~playing soccer}. On Sunday I'm going to clean the car. | رۆژا شەمبی یاریا تەپێ دکەم. رۆژا ئێکشەمبی دێ ترومبێلێ پاقژ کەم.
  Avin: My parents are coming for dinner on Sunday! | دایک و بابێن من ئێکشەمبی بۆ شیڤێ دهێن!
  Poya: Oh, I forgot! Then I'll clean the car tonight. | ئۆ، من ژ بیر کر! کەواتە ئەڤ شەڤە دێ ترومبێلێ پاقژ کەم.
 x sel I can't come. I ___ the dentist at four. | will see | *'m seeing | see to

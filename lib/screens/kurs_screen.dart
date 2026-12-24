@@ -1073,7 +1073,7 @@ class KursBlock extends StatelessWidget {
         return Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), border: Border.all(color: AppColors.green, width: 2), color: AppColors.card),
-          child: Column(children: [for (final (i, s) in ls.indexed) _deT('$s', size: i == 0 ? 18 : 15, color: i == 0 ? AppColors.green : AppColors.fg)]),
+          child: Column(children: [for (final (i, s) in ls.indexed) _deT('$s', align: TextAlign.center, size: i == 0 ? 18 : 15, color: i == 0 ? AppColors.green : AppColors.fg)]),
         );
       case 'listen':
         return Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [

@@ -164,7 +164,7 @@ d
  Hamid: I enjoy cooking and I like working in a team. | ئەز حەز ژ خوارن چێکرنێ دکەم و حەز ژ کارێ د تیمەکێ دا دکەم.
  Manager: Have you worked in a kitchen before? | تە بەری نوکە ل مەتبەخەکێ کار کرییە؟
  Hamid: Yes, I was a cook in Duhok for five years. | بەلێ، ئەز پێنج سالان ل دهۆکێ ئاشپێژ بووم.
- Manager: Can you work at weekends? | تو دشێی دووماهیا حەفتیێ کار بکەی؟
+ Manager: Can you work {at weekends~on weekends}? | تو دشێی دووماهیا حەفتیێ کار بکەی؟
  Hamid: Yes, that's no problem. | بەلێ، چ ئاریشە نینە.
 i {ل بریتانیا د CV ـیێ دا وێنە، ژی و دینێ خۆ نانڤیسن~ل ئەمریکا résumé پتریا جاران بتنێ ئێک لاپەڕە، بێ وێنە و بێ ژی}. ئەڤە یاسایەکە دژی جوداهیێ.
 x sel How many hours a week is the job? | 12 | *40 | 16
@@ -275,8 +275,8 @@ x de ئەز نزانم کا ئەو ل کیڤەیە. (نێر) = I don't know wher
 == ئەز دشێم … | I can …
 rev 22 ب ever و never ل سەر ژیانا خۆ بئاخڤم; 23 just و already و yet ب کار بینم; 24 for و since ژ ئێک جودا بکەم; 25 داخوازیا کاری پێشکێش بکەم; 26 ل سەر خواندنا خۆ بئاخڤم; 27 ب رێز بپرسم: Could you tell me …?
 == پێکڤە بخوینە | Reading
-z Dear Mr Aslan, thank you for your interest in the job of shop assistant. We have read your {CV~résumé} and we would like to meet you. Could you come to an interview on Tuesday 12 March at 10 am? The interview will take about 45 minutes. Please bring your ID and the names of two people you have worked with. If you can't come on that day, please let us know as soon as possible. Do you know how to get to our office? There is a map on our website. {Yours sincerely~Sincerely}, Petra Klein | بەڕێز ئەسلان، سوپاس بۆ گرنگیدانا هەوە ب کارێ فرۆشیاریێ. مە ژیاننامەیا هەوە خواندییە و مە دڤێت هەوە ببینین. هوین دشێن رۆژا سێشەمبی ١٢ێ ئادارێ دەمژمێر ١٠ێ سپێدێ بهێنە چاڤپێکەفتنێ؟ چاڤپێکەفتن دێ نێزیکی ٤٥ خولەکان ڤەکێشیت. ژ کەرەما خۆ ناسنامەیا خۆ و ناڤێن دو کەسێن هەوە دگەل کار کری بینن. ئەگەر وێ رۆژێ نەشێن بهێن، ژ کەرەما خۆ زووترین دەم مە ئاگەهدار بکەن. هوین دزانن چاوا بهێنە نڤیسینگەها مە؟ نەخشەیەک ل سەر مالپەڕێ مەیە. ب رێزڤە، پێترا کلاین
-x sel What job is it? | nurse | kitchen assistant | *shop assistant
+z Dear Mr Aslan, thank you for your interest in the job of {shop assistant~store clerk}. We have read your {CV~résumé} and we would like to meet you. Could you come to an interview on Tuesday 12 March at 10 am? The interview will take about 45 minutes. Please bring your ID and the names of two people you have worked with. If you can't come on that day, please let us know as soon as possible. Do you know how to get to our office? There is a map on our website. {Yours sincerely~Sincerely}, Petra Klein | بەڕێز ئەسلان، سوپاس بۆ گرنگیدانا هەوە ب کارێ فرۆشیاریێ. مە ژیاننامەیا هەوە خواندییە و مە دڤێت هەوە ببینین. هوین دشێن رۆژا سێشەمبی ١٢ێ ئادارێ دەمژمێر ١٠ێ سپێدێ بهێنە چاڤپێکەفتنێ؟ چاڤپێکەفتن دێ نێزیکی ٤٥ خولەکان ڤەکێشیت. ژ کەرەما خۆ ناسنامەیا خۆ و ناڤێن دو کەسێن هەوە دگەل کار کری بینن. ئەگەر وێ رۆژێ نەشێن بهێن، ژ کەرەما خۆ زووترین دەم مە ئاگەهدار بکەن. هوین دزانن چاوا بهێنە نڤیسینگەها مە؟ نەخشەیەک ل سەر مالپەڕێ مەیە. ب رێزڤە، پێترا کلاین
+x sel What job is it? | nurse | kitchen assistant | *{shop assistant~store clerk}
 x sel What should Mr Aslan bring? | *his ID and two names | his CV and a map | 45 {pounds~dollars}
 x sel Where is the map? | in the letter | *on the website | in the office
 x sel I ___ to Rome in 2021. | have been | *went | have gone

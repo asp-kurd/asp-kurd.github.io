@@ -86,7 +86,7 @@ x match besuchen=سەرەدان; verkaufen=فرۆتن; erklären=شرۆڤەکر�
 x ord Ich|bin|um|sechs|Uhr|aufgestanden|. | ئەز دەمژمێر شەش رابووم.
 x ord Wann|bist|du|angekommen|? | تو کەنگی گەهشتی؟
 x de من پارێ حیسابێ دا. = Ich habe die Rechnung bezahlt.
-x de ئەم بەری سالەکێ مە مال ڤەگوهاست. = Wir sind vor einem Jahr umgezogen.
+x de مە بەری سالەکێ مال ڤەگوهاست. = Wir sind vor einem Jahr umgezogen.
 
 # 3 | Früher: war, hatte, musste | بەرێ: war، hatte، musste | think
 > بێژی بەرێ چاوا بوو؛ کارێن هاریکار د بۆری دا ب کار بینی

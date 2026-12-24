@@ -99,7 +99,7 @@ t تو دشێی بێژی; رامان
  I've been coughing a lot.; ئەز گەلەک دکوخم
  My ankle is swollen.; گۆزەکا من وەرمییە
  I can't bend my knee.; نەشێم چۆکێ خۆ بچەمینم
- I've got a rash.; خوروکەک ل سەر چەرمێ من هەیە
+ {I've got a rash~I have a rash}.; خوروکەک ل سەر چەرمێ من هەیە
 == چارەسەری | Treatment
 w a treatment | چارەسەری | e:🏥
 w a side effect | کاریگەریا لاوەکی | e:⚠
@@ -183,7 +183,7 @@ t پەیڤ; پشتی چ؟; نموونە
  even though; رستە (بهێزتر); Even though it was raining, we went out.
  while / whereas; هەڤبەرکرن; I like tea, while she prefers coffee.
 ! despite **بێ of**: despite the rain. in spite **of** the rain. (نە: despite of ✗)
-r despite the fact **that** + رستە: Despite the fact that he was ill, he worked.
+r despite the fact **that** + رستە: Despite the fact that {he was ill~he was sick}, he worked.
 t رێزکرن د نڤیسینێ دا; رامان
  Firstly, … Secondly, … Finally, …; ئێک … دو … ل دووماهیێ …
  In addition, / Moreover,; سەرەرای وێ
@@ -256,7 +256,7 @@ x de کوردی زمانێ دایکا منە. (mother tongue) = Kurdish is my mo
 == ئەز دشێم … | I can …
 rev 15 هزرا خۆ ب هۆکاران بپارێزم; 16 Passive ـێ د هەمی دەمان دا ب کار بینم; 17 ل دەف دکتۆری ب هویری بئاخڤم; 18 stop doing و stop to do ژ ئێک جودا بکەم; 19 however و despite ب کار بینم; 20 both … and و neither … nor ب کار بینم
 == پێکڤە بخوینە | Reading
-z Four days of work, three days off? In some companies this idea is already being tested. The manager of a small printing company says: "At first I had my doubts. However, our employees are not only happier but also ill less often. The same amount of work is done, although we work one day less, because less time is lost in long meetings." Metin, who works there, also sees disadvantages. "On those four days there's more pressure, and you have to get used to planning everything carefully. Despite that, I'd never want to go back to five days. Last Friday I took my son fishing. You can't buy that." | چار رۆژ کار، سێ رۆژ بێهنڤەدان؟ ل هندەک کۆمپانیان ئەڤ هزرە هەر نوکە دهێتە تاقیکرن. رێڤەبەرا کۆمپانیەکا بچویک یا چاپکرنێ دبێژیت: «ل دەستپێکێ گومانێن من هەبوون. بەلێ کارمەندێن مە نە بتنێ کەیفخۆشترن، بەلکی کێمتر نەساخ دبن ژی. هەمان کار دهێتە کرن، هەرچەندە ئەم رۆژەکێ کێمتر کار دکەین، چونکی کێمتر دەم د کۆمبوونێن درێژ دا بەرزە دبیت.» مەتین، یێ ل وێرێ کار دکەت، لایەنێن خراب ژی دبینیت. «د وان چار رۆژان دا فشار پترە، و دڤێت فێر ببی هەمی تشتان ب هشیاری پلان بکەی. سەرەرای وێ، چ جاران من نەڤێت ڤەگەڕمە پێنج رۆژان. ئەینیا بۆری من کوڕێ خۆ برە ماسیگرتنێ. ئەو ب پارەی ناهێتە کڕین.»
+z Four days of work, three days off? In some companies this idea is already being tested. The manager of a small printing company says: "At first I had my doubts. However, our employees are not only happier but {also ill less often~also sick less often}. The same amount of work is done, although we work one day less, because less time is lost in long meetings." Metin, who works there, also sees disadvantages. "On those four days there's more pressure, and you have to get used to planning everything carefully. Despite that, I'd never want to go back to five days. Last Friday I took my son fishing. You can't buy that." | چار رۆژ کار، سێ رۆژ بێهنڤەدان؟ ل هندەک کۆمپانیان ئەڤ هزرە هەر نوکە دهێتە تاقیکرن. رێڤەبەرا کۆمپانیەکا بچویک یا چاپکرنێ دبێژیت: «ل دەستپێکێ گومانێن من هەبوون. بەلێ کارمەندێن مە نە بتنێ کەیفخۆشترن، بەلکی کێمتر نەساخ دبن ژی. هەمان کار دهێتە کرن، هەرچەندە ئەم رۆژەکێ کێمتر کار دکەین، چونکی کێمتر دەم د کۆمبوونێن درێژ دا بەرزە دبیت.» مەتین، یێ ل وێرێ کار دکەت، لایەنێن خراب ژی دبینیت. «د وان چار رۆژان دا فشار پترە، و دڤێت فێر ببی هەمی تشتان ب هشیاری پلان بکەی. سەرەرای وێ، چ جاران من نەڤێت ڤەگەڕمە پێنج رۆژان. ئەینیا بۆری من کوڕێ خۆ برە ماسیگرتنێ. ئەو ب پارەی ناهێتە کڕین.»
 x sel What does the manager say about the employees? | They're ill more often. | *They're happier. | They work more slowly.
 x sel What disadvantage does Metin mention? | less money | long meetings | *more pressure
 x sel What did Metin do last Friday? | He worked. | *He went fishing. | He had a meeting.

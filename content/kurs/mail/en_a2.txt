@@ -77,7 +77,7 @@ a You would like a holiday in August. Write to your boss, Ms Klein. | تە دڤ�
 2 Explain why. | شرۆڤە بکە بۆچی.
 3 Say who can do your work. | بێژە کی دشێت کارێ تە بکەت.
 m Dear Ms Klein,
-1 I would like to take a holiday from the 3rd to the 14th of August, if that's possible.
+1 I would like to {take a holiday from~take a vacation from} the 3rd to the 14th of August, if that's possible.
 2 My sister is getting married in Duhok, and I'd like to help my family with the wedding.
 3 I've already spoken to Zana. He can do my work while I'm away.
 0 Is that all right with you?
