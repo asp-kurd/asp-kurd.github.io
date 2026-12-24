@@ -6,15 +6,26 @@ import 'package:flutter/services.dart';
 import 'package:qr/qr.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../data/curriculum.dart';
+import '../data/distractors.dart';
+import '../models.dart' show AppLanguage, WordConcept;
+import '../services/app_settings.dart';
+import '../services/progress_service.dart';
+import '../services/rewards_service.dart';
 import '../services/sfx.dart';
 import '../services/social_service.dart';
+import '../services/speech_stub.dart' if (dart.library.js_interop) '../services/speech_web.dart' show speechSupported;
+import '../services/voice_service.dart';
 import '../royal.dart';
 import '../ui.dart';
+import 'jobs_screen.dart' show JobInfo, loadJobs;
 import 'widgets/combo.dart' show kuNum;
 import 'widgets/confetti.dart';
 import 'widgets/living.dart';
+import 'widgets/speak_check.dart';
 
 part 'friends_duel.dart';
+part 'friends_items.dart';
 
 /// 👥 هەڤال و تیم — XP یا ڤێ هەفتیێ (ژ دووشەمبیێ، دەمێ بەغدا)
 class FriendsScreen extends StatefulWidget {
@@ -158,6 +169,7 @@ class _FriendsScreenState extends State<FriendsScreen> {
       ];
     }
     return [
+      ..._itemCards(),
       ..._duelPart(),
       const SizedBox(height: 20),
       Row(children: [
@@ -201,7 +213,10 @@ class _FriendsScreenState extends State<FriendsScreen> {
             onTap: b.me || tab != 0 ? null : () => _friendSheet(b),
             onLongPress: b.me ? null : () => _remove(b),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(b.me ? '${b.name} (تو)' : b.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: AppColors.fg)),
+              Row(children: [
+                Flexible(child: Text(b.me ? '${b.name} (تو)' : b.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: AppColors.fg))),
+                if (b.pro) const Padding(padding: EdgeInsetsDirectional.only(start: 5), child: EmojiPic('⭐', size: 17)),
+              ]),
               Row(children: [
                 Icon(Icons.local_fire_department_rounded, size: 17, color: b.streak > 0 ? AppColors.orange : AppColors.fg30),
                 Text(' ${kuNum(b.streak)}', style: TextStyle(fontSize: 13, color: AppColors.fg60, fontWeight: FontWeight.w700)),
@@ -291,6 +306,7 @@ class _FriendsScreenState extends State<FriendsScreen> {
         onNudge: b.nudged || b.today ? null : () => _run('n${b.id}', () => s.nudge(b.id), done: 'هاندان بۆ ${b.name} هاتە هنارتن 👋'),
         onDuel: s.duel == null ? () => _run('d', () => s.askDuel(b.id), done: 'داخواز بۆ ${b.name} هاتە هنارتن ⚔️', ok: Sfx.star) : null,
         onRemove: () => _remove(b),
+        onAct: (k) => _act(b, k),
       ),
     );
   }
@@ -412,7 +428,7 @@ class _FriendsScreenState extends State<FriendsScreen> {
             : () => _run('c', s.claimTeam, ok: () {
                   Sfx.perfect();
                   setState(() => party = true);
-                }, done: 'پیرۆزە! ٣٠ دینار بۆ تە 🎉'),
+                }, done: 'پیرۆزە! ${kuNum(Cfg.i('team_chest'))} دینار بۆ تە 🎉'),
       ),
       const SizedBox(height: 18),
       for (var k = 0; k < ms.length; k++) Appear(index: k, child: _row(ms[k], k)),

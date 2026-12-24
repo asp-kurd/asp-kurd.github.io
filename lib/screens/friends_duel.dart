@@ -203,6 +203,8 @@ extension _DuelUi on _FriendsScreenState {
           textAlign: TextAlign.center,
           style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 15, height: 1.5),
         ),
+        const SizedBox(height: 12),
+        _coop(d),
         const SizedBox(height: 10),
         Row(children: [
           _chip('🏆', '${kuNum(d.wins)} – ${kuNum(d.losses)}', 'سەرکەفتن'),
@@ -222,6 +224,54 @@ extension _DuelUi on _FriendsScreenState {
           ),
         ]),
       ]),
+    );
+  }
+
+  /// 🎯 ئارمانجا هەڤپشک: هەردوو پێکڤە
+  Widget _coop(DuelInfo d) {
+    final goal = Cfg.i('coop_goal'), sum = d.mine + d.theirs, ok = sum >= goal;
+    return GestureDetector(
+      onTap: !ok || d.coop || busy != null
+          ? null
+          : () async {
+              var n = 0;
+              await _run('k', () async {
+                final (e, k) = await s.claimCoop();
+                n = k;
+                return e;
+              }, ok: () {
+                Sfx.perfect();
+                _party();
+              });
+              if (mounted && n > 0) _toast('${kuNum(n)} دینار بۆ تە 🎉');
+            },
+      child: Container(
+        padding: const EdgeInsets.fromLTRB(12, 9, 12, 9),
+        decoration: BoxDecoration(
+            color: Colors.black.withValues(alpha: .22),
+            borderRadius: BorderRadius.circular(16),
+            border: ok && !d.coop ? Border.all(color: const Color(0xFFFFD84D), width: 2) : null),
+        child: Row(children: [
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(d.coop ? 'ئارمانجا هەڤپشک تەمام بوو ✓' : (ok ? 'هوین گەهشتن! سندوقێ ڤەکە' : 'پێکڤە: \u2066$sum / $goal XP\u2069'),
+                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 14)),
+              const SizedBox(height: 6),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(8),
+                child: TweenAnimationBuilder<double>(
+                  tween: Tween(begin: 0, end: (sum / goal).clamp(0, 1).toDouble()),
+                  duration: const Duration(milliseconds: 1200),
+                  curve: Curves.easeOutCubic,
+                  builder: (_, v, __) => LinearProgressIndicator(value: v, minHeight: 11, color: const Color(0xFFFFC83D), backgroundColor: Colors.black26),
+                ),
+              ),
+            ]),
+          ),
+          const SizedBox(width: 10),
+          EmojiPic(d.coop ? '✅' : '🎁', size: ok && !d.coop ? 44 : 34),
+        ]),
+      ),
     );
   }
 
@@ -398,7 +448,8 @@ class _FriendSheet extends StatefulWidget {
   final Buddy b;
   final VoidCallback? onNudge, onDuel;
   final VoidCallback onRemove;
-  const _FriendSheet({required this.b, this.onNudge, this.onDuel, required this.onRemove});
+  final void Function(String kind) onAct;
+  const _FriendSheet({required this.b, this.onNudge, this.onDuel, required this.onRemove, required this.onAct});
   @override
   State<_FriendSheet> createState() => _FriendSheetState();
 }
@@ -554,6 +605,27 @@ class _FriendSheetState extends State<_FriendSheet> {
                   ],
                 ),
               ),
+              const SizedBox(height: 12),
+              Row(children: [
+                for (final (k, (kind, e, t)) in const [('quiz', '❓', 'پرسیار'), ('duo', '🎭', 'دیالۆگ'), ('gift', '🧊', 'قەشا بدێ')].indexed) ...[
+                  if (k > 0) const SizedBox(width: 8),
+                  Expanded(
+                    child: Pressable(
+                      onTap: () {
+                        Navigator.pop(context);
+                        widget.onAct(kind);
+                      },
+                      face: AppColors.cardAlt,
+                      lip: AppColors.optionLip,
+                      border: AppColors.accent,
+                      radius: 16,
+                      padding: const EdgeInsets.symmetric(vertical: 8),
+                      alignment: Alignment.center,
+                      child: Column(children: [EmojiPic(e, size: 30), const SizedBox(height: 2), Text(t, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 13.5, color: AppColors.fg))]),
+                    ),
+                  ),
+                ],
+              ]),
               if (widget.onNudge != null || widget.onDuel != null) ...[
                 const SizedBox(height: 12),
                 Row(children: [

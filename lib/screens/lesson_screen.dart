@@ -856,8 +856,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       context: context,
       builder: (_) => AlertDialog(
         title: Text(tr(native, 'دلێن تە نەمان 💔', 'Keine Herzen mehr 💔', 'Out of hearts 💔')),
-        content: Text(tr(native, 'هەر خولەکەکێ دلەک ب خۆ دزڤڕیت ❤️ هندەکێ بێهنا خۆ ڤەدە و بزڤڕە!',
-            'Jede Minute kommt ein Herz zurück ❤️', 'A heart comes back every minute ❤️')),
+        content: Text(tr(native, '${heartEvery()} دلەک ب خۆ دزڤڕیت ❤️ هندەکێ بێهنا خۆ ڤەدە و بزڤڕە!',
+            'Alle ${ProgressService.heartRegen.inMinutes} Min. kommt ein Herz zurück ❤️', 'A heart comes back every ${ProgressService.heartRegen.inMinutes} min ❤️')),
         actions: [TextButton(onPressed: () => Navigator.pop(context), child: const Text('OK'))],
       ),
     );
@@ -935,7 +935,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           ),
           actions: [
             const SizedBox(width: 12),
-            ListenableBuilder(listenable: progress, builder: (_, __) => _HeartCount(progress.hearts)),
+            ListenableBuilder(listenable: progress, builder: (_, __) => _HeartCount(progress.heartsText)),
             const SizedBox(width: 14),
           ],
         ),
@@ -2201,7 +2201,7 @@ class _WavePainter extends CustomPainter {
 
 /// ❤️ ژمارا دلان — دەمێ دلەک دچیت، لێددەت
 class _HeartCount extends StatelessWidget {
-  final int n;
+  final String n;
   const _HeartCount(this.n);
   @override
   Widget build(BuildContext context) => Row(children: [
@@ -2214,7 +2214,7 @@ class _HeartCount extends StatelessWidget {
           child: const Icon(Icons.favorite_rounded, color: AppColors.red, size: 26),
         ),
         const SizedBox(width: 5),
-        Text('$n', style: const TextStyle(color: AppColors.red, fontWeight: FontWeight.w900, fontSize: 18)),
+        Text(n, style: const TextStyle(color: AppColors.red, fontWeight: FontWeight.w900, fontSize: 18)),
       ]);
 }
 

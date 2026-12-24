@@ -14,10 +14,13 @@ import 'data/replies.dart';
 import 'data/course_plan.dart';
 import 'data/exams.dart';
 import 'screens/account_screens.dart';
+import 'screens/pro_screen.dart';
+import 'screens/admin_settings.dart';
 import 'screens/profile_screen.dart';
 import 'screens/admin_cast.dart';
 import 'screens/admin_screens.dart';
 import 'screens/admin_translations.dart';
+import 'services/app_settings.dart';
 import 'services/backend.dart';
 import 'services/push_stub.dart' if (dart.library.js_interop) 'services/push_web.dart';
 import 'services/updater_stub.dart' if (dart.library.js_interop) 'services/updater_web.dart';
@@ -92,6 +95,7 @@ Future<void> main() async {
   startAutoUpdate(const String.fromEnvironment('BUILD_ID'));
   await Backend.instance.init();
   // ⚡ هەمی پێکڤە (نە ل دویڤ ئێک) ➔ ئەپ زووتر ڤەدبیت
+  await Cfg.load(); // ⚙️ دل، خەلات، Pro (ژ ئەدمینی)
   await CastStore.load(); // 👥 ناڤێن کاراکتەران (بەری ناڤەرۆکێ)
   // تاقیکرن: ?demo=…&rn=safin:Rebaz:ڕێباز
   final rn = Uri.base.queryParameters['rn'];
@@ -362,8 +366,35 @@ class ZimanProApp extends StatelessWidget {
               Padding(padding: const EdgeInsets.only(bottom: 14), child: Text(CastStore.text(t), style: const TextStyle(fontSize: 15))),
           ]))),
       'league' => const LeaguePreviewScreen(),
+      'adminhome' => Directionality(
+          textDirection: TextDirection.rtl,
+          child: Scaffold(
+              appBar: AppBar(title: const Text('🛡️ رێڤەبەریا ASP')),
+              body: AdminHome(loading: false, stats: const [(45, 'هەمی', AppColors.accent), (7, 'ئەڤرۆ', AppColors.green), (18, '٧ رۆژ', AppColors.gold), (5, 'نوو', AppColors.orange)], groups: [
+                ('خەلک', [AdminTile('👥', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () {}), AdminTile('💬', 'گفتوگۆ', '3 نەخواندی', () {}, badge: 3), AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () {})]),
+                ('ڕێکخستن', [AdminTile('❤️', 'دل', '15 دل · هەر خولەکەکێ ئێک', () {}), AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () {}), AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () {}), AdminTile('⭐', 'ASP Pro', 'گرتییە', () {})]),
+                ('ناڤەرۆک', [AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () {}), AdminTile('🌳', 'دار', 'ناڤێن دارێ', () {}), AdminTile('👤', 'کاراکتەر', 'ناڤ و وێنە', () {}), AdminTile('✅', 'وەرگێڕان', 'پشکنینا وەرگێڕانان', () {}), AdminTile('🔗', 'لینک', 'سۆشیال میدیا و پەیوەندی', () {})]),
+              ]))),
+      'sethearts' => const SettingsPage(title: '❤️ دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts)]),
+      'setrewards' => const SettingsPage(title: '🪙 خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]),
+      'setfriends' => const SettingsPage(title: '🤝 هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]),
+      'proadmin' => const ProAdminPage(learners: [], demo: true),
+      'pro' => () {
+          Cfg.instance.raw = {'pro_on': true, 'pro_price': '٥٬٠٠٠ دینار / هەیڤ', 'pro_pay': 'نموونە: ل ڤێرێ دێ ڕێکا پارەدانێ یا تە دیار بیت.'};
+          return const ProScreen();
+        }(),
+      'duo' => FutureBuilder<List<JobInfo>>(
+          future: loadJobs(),
+          builder: (_, s) => s.data == null
+              ? const SizedBox()
+              : DuoScreen(
+                  job: s.data!.last,
+                  role: 1,
+                  me: const Buddy(id: 'x0', name: 'پۆیا', charId: 'poya', me: true),
+                  friend: const Buddy(id: 'x12', name: 'ئاڤین', charId: 'avin'))),
       'ceremony' => const LeagueCeremony(),
       'friends' || 'friendspass' || 'friendsnew' || 'team' || 'noteam' => () {
+          SocialService.demoWord = allConcepts.firstWhere((c) => c.letter == null && c.id.length < 20).id;
           SocialService.instance.demo(withTeam: d != 'noteam', pass: d == 'friendspass', duelOn: d != 'friendsnew');
           return FriendsScreen(tab: d!.startsWith('friends') ? 0 : 1, offline: true);
         }(),

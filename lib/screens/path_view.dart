@@ -670,7 +670,7 @@ void startPathLesson(BuildContext context, PathLesson l) {
   final n = p.nativeLang;
   if (p.hearts <= 0) {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-        content: Text(tr(n, 'دلێن تە نەمان 💔 هەر خولەکەکێ دلەک دزڤڕیت', 'Keine Herzen mehr 💔', 'Out of hearts 💔'))));
+        content: Text(tr(n, 'دلێن تە نەمان 💔 ${heartEvery()} دلەک دزڤڕیت', 'Keine Herzen mehr 💔', 'Out of hearts 💔'))));
     return;
   }
   final done = p.lessonDone(l);
