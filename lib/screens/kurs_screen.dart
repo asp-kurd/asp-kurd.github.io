@@ -402,7 +402,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
             ? Center(child: Padding(padding: const EdgeInsets.all(30), child: BigButton(label: 'دووبارە تاقی بکە', onPressed: _load)))
             : x == null
                 ? const Center(child: CircularProgressIndicator())
-                : Column(children: [
+                : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                     Expanded(
                       child: ListView(padding: const EdgeInsets.fromLTRB(18, 4, 18, 26), children: [
                         _title(x),
@@ -802,12 +802,13 @@ class KursBlock extends StatelessWidget {
   Widget _table() {
     final head = [for (final h in b['head'] as List) '$h'];
     final rows = _rows('rows');
-    final small = head.length >= 6;
+    final n = head.length, small = n >= 6;
+    final fs = small ? 13.0 : (n >= 4 ? 13.0 : 14.0);
     Widget cell(String s, {bool top = false}) {
       final de = !_isKu(s) && _latRe.hasMatch(s);
       final w = Padding(
-        padding: EdgeInsets.symmetric(horizontal: small ? 4 : 8, vertical: 8),
-        child: _tx(s, size: small ? 11.5 : 14, h: 1.45, w: top || de ? FontWeight.w800 : null, color: top ? Colors.white : (de ? AppColors.germanText : null)),
+        padding: EdgeInsets.symmetric(horizontal: small ? 9 : (n >= 4 ? 5 : 8), vertical: 8),
+        child: _tx(s, size: fs, h: 1.45, w: top || de ? FontWeight.w800 : null, color: top ? Colors.white : (de ? AppColors.germanText : null)),
       );
       return top || !de || s.contains('→') || s.startsWith('-') ? w : InkWell(onTap: () => _say(s), child: w);
     }
@@ -815,15 +816,33 @@ class KursBlock extends StatelessWidget {
     return Container(
       clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(borderRadius: BorderRadius.circular(16), border: Border.all(color: AppColors.fg12, width: 1.4), color: AppColors.card),
-      child: Table(
+      child: _wide(small, Table(
+        columnWidths: small ? null : {for (var c = 0; c < n; c++) c: FlexColumnWidth(_weight([head[c], for (final r in rows) if (c < r.length) '${r[c]}']))},
+        defaultColumnWidth: small ? const IntrinsicColumnWidth() : const FlexColumnWidth(),
         defaultVerticalAlignment: TableCellVerticalAlignment.middle,
         border: TableBorder(horizontalInside: BorderSide(color: AppColors.fg12)),
         children: [
           TableRow(decoration: const BoxDecoration(color: Color(0xFF0B2A5B)), children: [for (final h in head) cell(h, top: true)]),
           for (final r in rows) TableRow(children: [for (var c = 0; c < head.length; c++) cell(c < r.length ? '${r[c]}' : '')]),
         ],
-      ),
+      )),
     );
+  }
+
+  /// خشتێن ٦–٧ ستوونی ب لایەکی دهێنە ڕاکێشان (نە نڤیسینەکا هوور)
+  Widget _wide(bool scroll, Widget t) => scroll ? SingleChildScrollView(scrollDirection: Axis.horizontal, child: t) : t;
+
+  /// پانیا ستوونێ ل دویف درێژیا نڤیسینێ — دا پەیڤ ژ ناڤەڕاستێ نەهێنە بڕین
+  static double _weight(List<String> xs) {
+    var word = 0, all = 0;
+    for (final x in xs) {
+      final t = x.replaceAll(RegExp('[*\u2066\u2069]'), '');
+      if (t.length > all) all = t.length;
+      for (final w in t.split(RegExp(r'[ -]'))) {
+        if (w.length > word) word = w.length;
+      }
+    }
+    return (word * 1.0 + all * 0.22 + 2.5).clamp(5.0, 26.0);
   }
 
   /// نەخشێ رستێ: کار ب زەر
