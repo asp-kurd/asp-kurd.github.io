@@ -46,5 +46,12 @@ with sync_playwright() as p:
         run(cx, name + "_1", shots=True); run(cx, name + "_2"); run(cx, name + "_3")
         run(cx, name + "_offline", offline=True)
         bid.write_text("newbuild123"); run(cx, name + "_newver"); run(cx, name + "_after"); bid.write_text(old)
+        # 🦜 پیکۆ د ڤی براوزەری دا دلڤیت؟
+        pg = cx.new_page(); lg = []; pg.on("console", lambda m: lg.append(m.text[:120]))
+        try:
+            pg.goto(U + "?demo=piko&clip=jump&theme=dark", timeout=60000); time.sleep(6)
+            for i in range(3): pg.screenshot(path=f"{out}/piko_{name}_{i}.png", timeout=8000); time.sleep(.5)
+            log.append(f"{name}_piko VideoDecoder={pg.evaluate('typeof VideoDecoder')} log={[x for x in lg if 'piko' in x][:2]}")
+        except Exception as e: log.append(f"{name}_piko FAIL {str(e)[:120]}")
         b.close()
 Path(out, "start.txt").write_text("\n".join(log)); print("\n".join(log))

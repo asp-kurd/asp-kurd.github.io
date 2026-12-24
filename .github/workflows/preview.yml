@@ -61,7 +61,7 @@ jobs:
   # 📱 Safari ـا ڕاستی یا iOS (Simulator): دەستپێک و لڤینێن پیکۆی
   ios:
     needs: web
-    runs-on: macos-latest
+    runs-on: macos-15
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
