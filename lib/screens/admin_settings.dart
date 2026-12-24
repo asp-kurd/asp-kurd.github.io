@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../services/app_settings.dart';
 import '../services/backend.dart';
+import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show openExternal;
 import '../ui.dart';
 
 // ⚙️ ڕێکخستنێن ئەدمینی: مال، ژمارە (خەلات / دل / هەڤال)، و Pro
@@ -323,7 +324,10 @@ class ProAdminPage extends StatefulWidget {
 class _ProAdminPageState extends State<ProAdminPage> {
   bool on = Pro.shown, freeHearts = Cfg.flag('pro_hearts', true), dirty = false, busy = false;
   int mult = Cfg.i('pro_mult');
-  late final price = TextEditingController(text: Cfg.text('pro_price')), pay = TextEditingController(text: Cfg.text('pro_pay'));
+  late final price = TextEditingController(text: Cfg.text('pro_price')),
+      pay = TextEditingController(text: Cfg.text('pro_pay')),
+      wa = TextEditingController(text: Cfg.text('pro_wa'));
+  final Map<String, int> free = {for (final c in Cfg.free) c.key: Cfg.i(c.key)};
   List<Map<String, dynamic>>? members;
   String? err;
 
@@ -345,9 +349,34 @@ class _ProAdminPageState extends State<ProAdminPage> {
   }
 
   Future<void> _save() async {
+    if (on && wa.text.trim().isNotEmpty && Pro.waNumber(wa.text).isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('ژمارا واتسابێ دروست نینە. بۆ نموونە: 0750 000 0000')));
+      return;
+    }
     setState(() => busy = true);
-    final e = await Cfg.save({'pro_on': on, 'pro_hearts': freeHearts, 'pro_mult': mult, 'pro_price': price.text.trim(), 'pro_pay': pay.text.trim()});
+    // 🤝 جارا ئێکێ: ئەوێن نوکە هەین هەر Pro دمینن (بەری قفل دهێتە دانان)
+    String? e, since = Cfg.text('pro_since');
+    int? kept;
+    if (on && since.isEmpty) {
+      kept = await Backend.instance.adminKeepExisting();
+      if (kept == null) {
+        e = 'keep';
+      } else {
+        since = DateTime.now().toUtc().toIso8601String();
+      }
+    }
+    e ??= await Cfg.save({
+      'pro_on': on,
+      'pro_since': since,
+      'pro_hearts': freeHearts,
+      'pro_mult': mult,
+      'pro_price': price.text.trim(),
+      'pro_pay': pay.text.trim(),
+      'pro_wa': wa.text.trim(),
+      ...free,
+    });
     if (!mounted) return;
+    if (kept != null && e == null) _load();
     setState(() {
       busy = false;
       dirty = e != null;
@@ -415,15 +444,31 @@ class _ProAdminPageState extends State<ProAdminPage> {
         appBar: AppBar(title: const Text('ASP Pro')),
         bottomNavigationBar: _SaveBar(dirty: dirty, busy: busy, onSave: _save),
         body: ListView(padding: const EdgeInsets.fromLTRB(16, 10, 16, 20), children: [
-          _Switch('⭐', 'Pro نیشا فێرخوازان بدە', on ? 'ل دووکانێ دیار دبیت' : 'گرتییە: کەس نابینیت، هەمی تشت بێ پارەیە', on, (x) => ch(() => on = x)),
+          _Switch('⭐', 'Pro و قفل', on ? 'ڤەکرییە: کەسێن نوو تنێ پشکا بێ پارە دبینن' : 'گرتییە: هەمی تشت بۆ هەمییان ڤەکرییە', on, (x) => ch(() => on = x)),
+          Text('ئەو کەسێن بەری ڤەکرنێ د ئەپی دا بوون، هەر و هەر Pro دمینن.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
+          head('واتساب'),
+          field('ژمارا واتسابێ', '0750 000 0000', wa, 1),
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: TextButton.icon(
+              icon: const Icon(Icons.chat_rounded, color: Color(0xFF1FAF55)),
+              label: const Text('تاقی بکە'),
+              onPressed: () {
+                final l = Pro.waLink(wa.text, 'سلاڤ، ئەز ASP Pro دخوازم ⭐');
+                l.isEmpty ? ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('پێشی ژمارەکا دروست بنڤیسە.'))) : openExternal(l);
+              },
+            ),
+          ),
+          head('بێ Pro چەند ڤەکرییە؟'),
+          for (final c in Cfg.free) CfgRow(c: c, value: free[c.key]!, onChanged: (x) => ch(() => free[c.key] = x)),
           head('Pro چ ددەت؟'),
           _Switch('❤️', 'دل بێ سنۆر', '', freeHearts, (x) => ch(() => freeHearts = x)),
           CfgRow(c: Cfg.pro.first, value: mult, onChanged: (x) => ch(() => mult = x)),
-          Text('+ نیشانا ⭐ ل تەنشت ناڤی د لیستا هەڤالان دا. وانە بۆ هەمییان بێ پارە دمینن.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
+          Text('+ هەمی وانە، کتێب، یاری، رێزمان و ئەزموون، و نیشانا ⭐ د لیستا هەڤالان دا.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
           head('پارەدان'),
           field('بها', 'بۆ نموونە: ٥٬٠٠٠ دینار / هەیڤ', price, 1),
           field('چاوا پارە بدەن؟', 'بۆ نموونە: FastPay بۆ ژمارا … بهنێرە، و وێنەیێ وەسلێ بۆ مە فرێکە.', pay, 3),
-          Text('فێرخواز ل دوگمەیێ ددەت، داخوازا وی دهێتە «گفتوگۆ». دەمێ پارە گەهشت، تو ل ڤێرێ Pro ددەیێ.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
+          Text('فێرخواز ل دوگمەیێ ددەت، واتساب ب نامەیەکا بەرهەڤ ڤەدبیت، و داخواز ل «گفتوگۆ» ژی دیار دبیت. پاشی تو ل ڤێرێ Pro ددەیێ.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
           head('ئەندامێن Pro${members == null ? '' : ' (${members!.length})'}'),
           if (err != null) const Text('ئەندام نەهاتنە خواندن.', style: TextStyle(color: AppColors.red)),
           for (final m in members ?? const <Map<String, dynamic>>[])

@@ -5,13 +5,15 @@ import '../data/kurs.dart';
 import '../data/pics.dart' show picAsset;
 import '../models.dart';
 import '../royal.dart';
+import '../services/app_settings.dart';
 import '../services/backend.dart';
 import '../services/progress_service.dart';
-import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show downloadFile, scanBook, canScan, carryToHomeScreen, platformKind;
+import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show downloadFile, loadLockedBook, saveLockedBook, scanBook, canScan, carryToHomeScreen, platformKind;
 import '../services/sfx.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
 import 'install_gate.dart';
+import 'pro_screen.dart';
 import 'quiz_screen.dart';
 import 'streak_screen.dart' show maybeShowStreak;
 import 'widgets/confetti.dart';
@@ -23,7 +25,7 @@ part 'kurs_teacher.dart';
 
 /// 📗 کتێب: پەرتووکا «Deutsch mit Poya» — ٤٠ وانە، ٣ پلان، ئەزموونێن حەفتیێ، ئەزموونا دووماهیێ و باوەرنامە.
 /// QR ـێن پەرتووکێ (?b=<وانە>) ئێکسەر وانێ ڤەدکەن.
-const kursPdf = '/Deutsch-mit-Poya.pdf';
+const kursPdf = '/books/de-a1.bin', kursProbe = '/Deutsch-mit-Poya-Probe.pdf';
 
 AppLanguage get _ui => ProgressService.instance.nativeLang;
 String _ar(Object n) => _ui == AppLanguage.badini
@@ -188,7 +190,7 @@ class _KursBannerState extends State<KursBanner> {
             const SizedBox(height: 4),
             Text(
                 p == null
-                    ? tr(_ui, '٤٠ وانە · ب ٣ هەیڤان، ٢ هەیڤان یان ٤٠ رۆژان', '40 Lektionen · 3 Monate, 2 Monate oder 40 Tage', '40 lessons · 3 months, 2 months or 40 days')
+                    ? tr(_ui, '٤٠ وانە · ئاستا A1 · پلانا خۆ هەلبژێرە', '40 Lektionen · A1 · wähle deinen Plan', '40 lessons · A1 · choose your plan')
                     : tr(_ui, '${_ar(done)} ژ ${_ar(40)} وانان تەمامن', '$done von 40 Lektionen fertig', '$done of 40 lessons done'),
                 style: const TextStyle(color: Color(0xEEFFFFFF), fontSize: 14.5, height: 1.5, fontWeight: FontWeight.w700)),
             if (p != null) ...[
@@ -239,7 +241,7 @@ class _KursScreenState extends State<KursScreen> {
   @override
   Widget build(BuildContext context) => Directionality(
         textDirection: _ui.direction,
-        child: Scaffold(
+        child: ListenableBuilder(listenable: Cfg.instance, builder: (_, __) => Scaffold(
           appBar: AppBar(title: Text(tr(_ui, 'کتێب', 'Buch', 'Book'), style: const TextStyle(fontFamily: 'Sarchia', fontWeight: FontWeight.w900))),
           body: !ready
               ? const Center(child: CircularProgressIndicator())
@@ -250,11 +252,13 @@ class _KursScreenState extends State<KursScreen> {
                       const SizedBox(height: 14),
                       ScanButton(after: () => mounted ? setState(() {}) : null),
                       const SizedBox(height: 14),
+                      _levels(),
+                      const SizedBox(height: 14),
                       if (Kurs.plan == null || pick) _plans() else _today(Kurs.plan!),
                       const SizedBox(height: 18),
                       ..._list(),
                     ]),
-        ),
+        )),
       );
 
   Widget _head() => Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -270,54 +274,69 @@ class _KursScreenState extends State<KursScreen> {
                     'Read the book, listen here and test yourself. The QR codes in the book open the lesson.'),
                 style: TextStyle(fontSize: 14.5, height: 1.6, color: AppColors.fg70)),
             const SizedBox(height: 10),
-            Pressable(
-              onTap: () => downloadFile(kursPdf, 'Deutsch-mit-Poya.pdf'),
-              face: AppColors.card,
-              lip: AppColors.optionLip,
-              border: AppColors.gold,
-              radius: 14,
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
-              child: Row(mainAxisSize: MainAxisSize.min, children: [
-                Icon(Icons.download_rounded, color: AppColors.goldText, size: 22),
-                const SizedBox(width: 8),
-                Flexible(
-                  child: Text(tr(_ui, 'پەرتووکێ داگرە (PDF، ١٠ MB)', 'Buch laden (PDF, 10 MB)', 'Download (PDF, 10 MB)'),
-                      style: TextStyle(fontWeight: FontWeight.w900, fontSize: 14, color: AppColors.goldText)),
-                ),
-              ]),
-            ),
+            const BookDownload(),
           ]),
         ),
       ]);
 
-  Widget _plans() => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text(tr(_ui, 'پلانا خۆ هەلبژێرە', 'Wähle deinen Plan', 'Choose your plan'), style: const TextStyle(fontFamily: 'Sarchia', fontSize: 20, fontWeight: FontWeight.w900)),
-        const SizedBox(height: 10),
-        Row(children: [
-          for (final (i, p) in kursPlans.indexed) ...[
-            if (i > 0) const SizedBox(width: 10),
-            Expanded(
-              child: GlowCard(
-                vivid: true,
-                color: Color(p.color),
-                color2: Color(p.color2),
-                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 14),
-                onTap: () async {
-                  await Kurs.setPlan(p);
-                  if (mounted) setState(() => pick = false);
-                },
-                child: Column(children: [
-                  Text(tr(_ui, const ['باش', 'ناڤنجی', 'بلەز'][i], const ['gut', 'mittel', 'schnell'][i], const ['steady', 'medium', 'fast'][i]),
-                      style: const TextStyle(color: Colors.white70, fontSize: 14, fontWeight: FontWeight.w700)),
-                  FittedBox(child: Text(tr(_ui, p.titleKu, p.titleDe, p.titleEn), style: const TextStyle(fontFamily: 'Sarchia', color: Colors.white, fontSize: 22, fontWeight: FontWeight.w900))),
-                  const SizedBox(height: 4),
-                  Text(tr(_ui, 'رۆژانە ~${_ar(p.minutes)} خولەک', '~${p.minutes} Min. am Tag', '~${p.minutes} min a day'),
-                      textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontSize: 12.5, height: 1.4)),
-                ]),
+  /// 📶 ئاست: هەر ئاستەک کتێبەکا جودا یە
+  Widget _levels() => Row(children: [
+        for (final (i, l) in const ['A1', 'A2', 'B1'].indexed) ...[
+          if (i > 0) const SizedBox(width: 10),
+          Expanded(
+            child: Container(
+              padding: const EdgeInsets.symmetric(vertical: 9),
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(16),
+                color: i == 0 ? AppColors.gold.withValues(alpha: .18) : AppColors.card,
+                border: Border.all(color: i == 0 ? AppColors.gold : AppColors.fg12, width: i == 0 ? 2 : 1.4),
               ),
+              child: Column(children: [
+                Text(l, style: TextStyle(fontSize: 19, height: 1.3, fontWeight: FontWeight.w900, color: i == 0 ? AppColors.goldText : AppColors.fg54)),
+                Text(i == 0 ? tr(_ui, 'ئەڤ کتێبە', 'Dieses Buch', 'This book') : tr(_ui, 'زوو دێ ئێت', 'Kommt bald', 'Coming soon'), style: TextStyle(fontSize: 12.5, color: AppColors.fg60)),
+              ]),
             ),
-          ],
-        ]),
+          ),
+        ],
+      ]);
+
+  Widget _plans() => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Text(tr(_ui, 'رۆژێ چەند دەم هەیە؟', 'Wie viel Zeit hast du am Tag?', 'How much time a day?'), style: const TextStyle(fontFamily: 'Sarchia', fontSize: 20, fontWeight: FontWeight.w900)),
+        const SizedBox(height: 10),
+        for (var i = 0; i < kursPlans.length; i += 2)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: Row(children: [
+              for (final (k, p) in kursPlans.skip(i).take(2).indexed) ...[
+                if (k > 0) const SizedBox(width: 10),
+                Expanded(
+                  child: GlowCard(
+                    vivid: true,
+                    color: Color(p.color),
+                    color2: Color(p.color2),
+                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 13),
+                    onTap: () async {
+                      await Kurs.setPlan(p);
+                      if (mounted) setState(() => pick = false);
+                    },
+                    child: Column(children: [
+                      FittedBox(
+                          child: Text(tr(_ui, 'رۆژێ ${_ar(p.minutes)} خولەک', '${p.minutes} Min. am Tag', '${p.minutes} min a day'),
+                              style: const TextStyle(fontFamily: 'Sarchia', color: Colors.white, fontSize: 21, fontWeight: FontWeight.w900))),
+                      const SizedBox(height: 2),
+                      Text(tr(_ui, 'ب ${p.titleKu} تەمام دبیت', 'fertig in ${p.titleDe}', 'done in ${p.titleEn}'),
+                          textAlign: TextAlign.center, style: const TextStyle(color: Color(0xE6FFFFFF), fontSize: 14, height: 1.5, fontWeight: FontWeight.w700)),
+                    ]),
+                  ),
+                ),
+              ],
+            ]),
+          ),
+        Text(
+            tr(_ui, 'ئاستا A1 ب کێمی ٦٠ سەعەتێن خواندنێ دخوازیت. ئەگەر پتر پێ بچیت، ئاساییە.', 'A1 braucht mindestens rund 60 Lernstunden. Mehr ist völlig normal.',
+                'A1 takes at least about 60 hours. Needing more is perfectly normal.'),
+            style: TextStyle(fontSize: 13.5, height: 1.6, color: AppColors.fg60)),
       ]);
 
   Widget _today(KursPlan p) {
@@ -395,7 +414,9 @@ class _KursScreenState extends State<KursScreen> {
                   Text(l.de, textDirection: TextDirection.ltr, style: TextStyle(fontSize: 13, color: AppColors.fg60)),
                 ]),
               ),
-              if (Kurs.best(l.n) != null)
+              if (!Pro.free('free_book', l.n))
+                const ProBadge()
+              else if (Kurs.best(l.n) != null)
                 Text('\u2066${Kurs.best(l.n)}%\u2069', style: TextStyle(fontWeight: FontWeight.w900, color: Kurs.done(l.n) ? AppColors.green : AppColors.orange))
               else if (p != null)
                 Text(tr(_ui, 'رۆژا ${_ar(p.dayOf(l.n))}', 'Tag ${p.dayOf(l.n)}', 'day ${p.dayOf(l.n)}'),
@@ -406,6 +427,69 @@ class _KursScreenState extends State<KursScreen> {
       ],
     ];
   }
+}
+
+/// ⬇️ PDF: بۆ Pro کتێبا تەمام (کلیل ژ سێرڤەری)، بۆ هەمییان نموونەیا بێ پارە
+class BookDownload extends StatefulWidget {
+  const BookDownload({super.key});
+  @override
+  State<BookDownload> createState() => _BookDownloadState();
+}
+
+class _BookDownloadState extends State<BookDownload> {
+  int? pct; // null = راوەستیای
+  bool ready = false;
+
+  Future<void> _get() async {
+    if (pct != null) return;
+    if (ready) return saveLockedBook();
+    setState(() => pct = 0);
+    final (key, err) = await Backend.instance.bookKey('de-a1');
+    var r = err ?? 'net';
+    if (key != null) r = await loadLockedBook(kursPdf, key, 'Deutsch-mit-Poya-A1.pdf', (p) => mounted ? setState(() => pct = p) : null);
+    if (!mounted) return;
+    setState(() {
+      pct = null;
+      ready = r == 'ok';
+    });
+    if (r == 'ok') return;
+    if (r == 'pro') {
+      proGate(context, false);
+      return;
+    }
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+        content: Text(r == 'login'
+            ? tr(_ui, 'پێشی د ASP دا بچە ژوور، پاشی داگرە.', 'Bitte zuerst in ASP anmelden.', 'Please sign in to ASP first.')
+            : tr(_ui, 'داگرتن نەبوو. ئینتەرنێتێ بپشکنە و دیسا تاقی بکە.', 'Download fehlgeschlagen. Bitte nochmal.', 'Download failed. Please try again.'))));
+  }
+
+  Widget _btn(IconData ic, String t, VoidCallback f, {bool gold = true}) => Pressable(
+        onTap: f,
+        face: AppColors.card,
+        lip: AppColors.optionLip,
+        border: gold ? AppColors.gold : AppColors.fg12,
+        radius: 14,
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          pct != null && gold
+              ? SizedBox(width: 20, height: 20, child: CircularProgressIndicator(value: pct == 0 ? null : pct! / 100, strokeWidth: 3, color: AppColors.goldText))
+              : Icon(ic, color: gold ? AppColors.goldText : AppColors.fg70, size: 22),
+          const SizedBox(width: 8),
+          Flexible(child: Text(t, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 14, color: gold ? AppColors.goldText : AppColors.fg70))),
+        ]),
+      );
+
+  @override
+  Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        if (Pro.open)
+          _btn(ready ? Icons.save_alt_rounded : Icons.download_rounded,
+              ready ? tr(_ui, 'بەرهەڤە: پاشەکەفت بکە', 'Fertig: jetzt sichern', 'Ready: save it') : tr(_ui, 'کتێبێ داگرە (PDF، ١٠ MB)', 'Buch laden (PDF, 10 MB)', 'Download (PDF, 10 MB)'), _get)
+        else ...[
+          _btn(Icons.lock_rounded, tr(_ui, 'کتێبا تەمام (Pro)', 'Ganzes Buch (Pro)', 'Full book (Pro)'), () => proGate(context, false)),
+          const SizedBox(height: 8),
+          _btn(Icons.menu_book_rounded, tr(_ui, 'نموونەیا بێ پارە (PDF)', 'Gratis-Probe (PDF)', 'Free sample (PDF)'), () => downloadFile(kursProbe, 'Deutsch-mit-Poya-Probe.pdf'), gold: false),
+        ],
+      ]);
 }
 
 // ═════════════════════════ 📖 ئێک وانە ═════════════════════════
@@ -508,7 +592,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final x = l;
+    final x = l, free = Pro.free('free_book', widget.n);
     return Directionality(
       textDirection: TextDirection.rtl,
       child: Scaffold(
@@ -533,9 +617,12 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                         if (widget.exit != null && needsInstall) _inApp(x),
                         _title(x),
                         const SizedBox(height: 12),
-                        for (final b in x.blocks) KursBlock(b),
+                        // ⭐ بێ Pro: دەستپێکا وانێ دهێتە دیتن، یا مای د Pro دا یە
+                        for (final b in free ? x.blocks : x.blocks.take(3)) KursBlock(b),
+                        if (!free) const ProMore('یا مایی یا ڤێ وانێ، راهێنان و مامۆستا د Pro دا نە'),
                       ]),
                     ),
+                    if (free)
                     Container(
                       padding: EdgeInsets.fromLTRB(18, 10, 18, 12 + MediaQuery.paddingOf(context).bottom * .6),
                       decoration: BoxDecoration(color: AppColors.bg, border: Border(top: BorderSide(color: AppColors.fg10, width: 1.5))),

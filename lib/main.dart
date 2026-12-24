@@ -150,6 +150,7 @@ Future<void> main() async {
   if (Uri.base.queryParameters['demo'] != null && Uri.base.queryParameters['target'] == 'en') {
     ProgressService.instance.targetLang = AppLanguage.english;
   }
+  if (Uri.base.queryParameters['demo'] != null) Pro.test = const {'0': false, '1': true}[Uri.base.queryParameters['pro']];
   final qt = Uri.base.queryParameters['theme'];
   if (qt == 'light' || qt == 'dark' || qt == 'red' || qt == 'pink') AppColors.mode = qt!;
   runApp(const ZimanProApp());
@@ -217,6 +218,7 @@ class ZimanProApp extends StatelessWidget {
       'pick' => const CharacterPickerScreen(),
       'book' => const Scaffold(body: BookScreen()),
       'kurs' => const KursScreen(),
+      'kurslock' => KursLessonScreen(n: int.tryParse(Uri.base.queryParameters['n'] ?? '') ?? 9),
       'kurscert' => const KursCertScreen(percent: 88),
       'letters' => LetterLessonScreen(unit: appCurriculum.firstWhere((u) => u.isAlphabet)),
       'gpractice' => const _GramPracticeDemo(),
@@ -380,7 +382,7 @@ class ZimanProApp extends StatelessWidget {
       'setfriends' => const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]),
       'proadmin' => const ProAdminPage(learners: [], demo: true),
       'pro' => () {
-          Cfg.instance.raw = {'pro_on': true, 'pro_price': '٥٬٠٠٠ دینار / هەیڤ', 'pro_pay': 'نموونە: ل ڤێرێ دێ ڕێکا پارەدانێ یا تە دیار بیت.'};
+          Cfg.instance.raw = {'pro_on': true, 'pro_wa': '0750 000 0000', 'pro_price': '٥٬٠٠٠ دینار / هەیڤ', 'pro_pay': 'نموونە: ل ڤێرێ دێ ڕێکا پارەدانێ یا تە دیار بیت.'};
           return const ProScreen();
         }(),
       'duo' => FutureBuilder<List<JobInfo>>(

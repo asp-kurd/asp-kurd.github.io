@@ -6,6 +6,7 @@ import '../data/book_practice.dart';
 import 'quiz_screen.dart';
 import 'widgets/combo.dart' show kuNum;
 import '../models.dart';
+import '../services/app_settings.dart';
 import '../services/progress_service.dart';
 import '../services/voice_service.dart';
 import '../royal.dart';
@@ -13,6 +14,7 @@ import '../ui.dart';
 import 'widgets/example_card.dart';
 import 'grammar_screen.dart';
 import 'kurs_screen.dart';
+import 'pro_screen.dart';
 import 'summary_screen.dart';
 
 /// 📖 پەرتووکا رێزمانێ: «Deutsch mit Poya» — ٢٠ بەش، ژ ئەلفوبێ هەتا Perfekt
@@ -129,7 +131,7 @@ class _BookScreenState extends State<BookScreen> {
     return Directionality(
       textDirection: TextDirection.rtl,
       child: ListenableBuilder(
-        listenable: bp,
+        listenable: Listenable.merge([bp, Cfg.instance]),
         builder: (context, _) {
           // 🇬🇧 بۆ ئینگلیزی: رێزمانا ئینگلیزی (پەرتووک و پوختە یێن ئەلمانینە)
           if (ProgressService.instance.targetLang == AppLanguage.english) {
@@ -228,7 +230,7 @@ class _BookScreenState extends State<BookScreen> {
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
       color: read ? const Color(0xFF2FA84A) : const Color(0xFF2B66D9),
       glow: .6,
-      onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => ChapterScreen(index: i))),
+      onTap: () => proGate(context, Pro.free('free_book', i + 1)) ? Navigator.push(context, MaterialPageRoute(builder: (_) => ChapterScreen(index: i))) : null,
       child: Row(children: [
         GlowOrb(color: c.color, size: 50, child: Icon(read ? Icons.check_rounded : c.icon, color: Colors.white, size: 26)),
         const SizedBox(width: 14),
@@ -239,7 +241,7 @@ class _BookScreenState extends State<BookScreen> {
           ]),
         ),
         const SizedBox(width: 8),
-        Icon(Icons.chevron_right_rounded, color: AppColors.fg70, size: 28),
+        Pro.free('free_book', i + 1) ? Icon(Icons.chevron_right_rounded, color: AppColors.fg70, size: 28) : const ProBadge(),
       ]),
     );
   }
@@ -300,7 +302,7 @@ class ChapterScreen extends StatelessWidget {
                 await BookProgress.instance.markRead(c.id);
                 if (!context.mounted) return;
                 if (hasNext) {
-                  Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => ChapterScreen(index: index + 1)));
+                  if (proGate(context, Pro.free('free_book', index + 2))) Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => ChapterScreen(index: index + 1)));
                 } else {
                   Navigator.pop(context);
                 }

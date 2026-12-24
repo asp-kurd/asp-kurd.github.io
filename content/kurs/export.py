@@ -50,7 +50,7 @@ def wbase(w):
 def pages():
     """لاپەڕێ هەر پارچەیەکێ د PDF ـێ دا — ب نڤیسینا ئەلمانی دهێتە دیتن"""
     from pypdf import PdfReader
-    r = PdfReader(ROOT / "branding/web/Deutsch-mit-Poya.pdf")
+    r = PdfReader(HERE / "buch.pdf")
     nz = lambda s: re.sub(r"[^a-zäöüß0-9]", "", s.lower())
     return [nz(p.extract_text()) for p in r.pages], nz
 

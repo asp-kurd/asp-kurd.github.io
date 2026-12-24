@@ -3,6 +3,8 @@ import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:zimanpro/data/kurs.dart';
+import 'package:zimanpro/services/app_settings.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zimanpro/data/course_plan.dart';
 import 'package:zimanpro/data/curriculum.dart';
@@ -146,5 +148,28 @@ void main() {
       expect(tiles, contains(ch));
     }
     expect(tiles.length, 6);
+  });
+
+  test('💬 ژمارا واتسابێ ب هەر شێوازەکی', () {
+    for (final x in ['0750 000 0000', '٠٧٥٠٠٠٠٠٠٠٠', '+964 750 000 0000', '00964 750 000 0000', '750-000-0000', '9640750 0000000']) {
+      expect(Pro.waNumber(x), '9647500000000', reason: x);
+    }
+    for (final x in ['', '0750', 'abc']) {
+      expect(Pro.waNumber(x), '');
+      expect(Pro.waLink(x, 'سلاڤ'), '');
+    }
+    expect(Pro.waLink('0750 000 0000', 'سلاڤ ⭐'), startsWith('https://wa.me/9647500000000?text=%D8%B3'));
+  });
+
+  test('📗 پلانێن کتێبێ: وانا ٤٠ د ناڤ پلانێ دا یە و ژ ٥٥ سەعەتان کێمتر نینە', () {
+    for (final p in kursPlans) {
+      final d = [for (var n = 1; n <= 40; n++) p.dayOf(n)];
+      expect(d.first, 1);
+      expect(d.last <= p.days, isTrue);
+      for (var i = 1; i < 40; i++) {
+        expect(d[i] > d[i - 1], isTrue, reason: '${p.days}/$i');
+      }
+      expect(p.days * p.minutes / 60 >= 55, isTrue);
+    }
   });
 }

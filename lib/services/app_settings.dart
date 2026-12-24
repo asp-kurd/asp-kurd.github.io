@@ -52,7 +52,15 @@ class Cfg extends ChangeNotifier {
   static const pro = [
     CfgItem('pro_mult', '🪙', 'دینارێن ئەرکان بۆ Pro', 200, 100, 500, 50, unit: '٪', hint: '٢٠٠٪ = دوجار'),
   ];
-  static const all = [...hearts, ...rewards, ...shop, ...friends, ...pro];
+  /// 🔓 چەند بێ پارە بۆ کەسێ بێ Pro (تنێ دەمێ Pro ڤەکری بیت)
+  static const free = [
+    CfgItem('free_path', '🗺️', 'قۆناغێن وانەیان', 5, 0, 100, 1, unit: 'قۆناغ', hint: 'ئەلفوبێ هەردەم بێ پارەیە'),
+    CfgItem('free_book', '📗', 'وانەیێن هەر کتێبەکێ', 5, 1, 40, 1, unit: 'وانە'),
+    CfgItem('free_games', '🎮', 'قۆناغ د هەر یاریەکێ دا', 3, 1, 100, 1, unit: 'قۆناغ'),
+    CfgItem('free_gram', '📘', 'نموونە ل هەر بابەتەکێ رێزمانێ', 2, 1, 20, 1, unit: 'نموونە'),
+    CfgItem('free_jobs', '💼', 'پەیڤێن کاری', 1, 0, 15, 1, unit: 'کار'),
+  ];
+  static const all = [...hearts, ...rewards, ...shop, ...friends, ...pro, ...free];
   static final Map<String, CfgItem> _by = {for (final c in all) c.key: c};
 
   Map<String, dynamic> raw = {};
@@ -89,7 +97,10 @@ class Cfg extends ChangeNotifier {
     try {
       final before = jsonEncode(instance.raw);
       _parse(await Backend.instance.contentOverride('settings'));
-      if (jsonEncode(instance.raw) != before) instance.notifyListeners();
+      if (jsonEncode(instance.raw) != before) {
+        instance.notifyListeners();
+        await Pro.refresh();
+      }
     } catch (_) {}
   }
 
@@ -122,16 +133,49 @@ class Pro {
 
   static bool get shown => Cfg.flag('pro_on');
 
-  static Future<void> load() async => until = DateTime.tryParse((await SharedPreferences.getInstance()).getString('pro_until') ?? '');
+  /// 🧪 ?pro=0 / ?pro=1 — تنێ بۆ تاقیکرنێ
+  static bool? test;
+
+  /// سێرڤەری بەرسڤ دایە (دەمێ Pro ڤەکری): هەتا هینگێ کەس ناهێتە راوەستاندن
+  static bool _checked = false;
+
+  /// 🔓 هەمی تشت ڤەکرینە؟ (Pro گرتییە، یان ئەندام، یان ئەدمین)
+  static bool get open => test ?? (!shown || active || Backend.instance.isAdmin || (Backend.instance.registered && !_checked));
+  static bool free(String key, int n) => open || n <= Cfg.i(key);
+
+  /// ژمارا واتسابێ یا ئەدمینی ➔ ب شێوازێ wa.me (964750…)
+  static String waNumber(String s) {
+    var d = s.runes.map((c) => c >= 0x660 && c <= 0x669 ? '${c - 0x660}' : c >= 0x6F0 && c <= 0x6F9 ? '${c - 0x6F0}' : String.fromCharCode(c)).join().replaceAll(RegExp(r'\D'), '');
+    if (d.startsWith('00')) d = d.substring(2);
+    if (d.startsWith('9640')) d = '964${d.substring(4)}';
+    if (d.startsWith('0')) d = '964${d.substring(1)}';
+    if (d.length == 10 && d.startsWith('7')) d = '964$d';
+    return d.length >= 10 && d.length <= 15 ? d : '';
+  }
+
+  static String waLink(String number, String text) {
+    final n = waNumber(number);
+    return n.isEmpty ? '' : 'https://wa.me/$n?text=${Uri.encodeComponent(text)}';
+  }
+
+  static Future<void> load() async {
+    final p = await SharedPreferences.getInstance();
+    until = DateTime.tryParse(p.getString('pro_until') ?? '');
+    _checked = p.getBool('pro_checked') ?? false;
+  }
 
   /// ژ سێرڤەری (تنێ یێ من دهێتە خواندن)
   static Future<void> refresh() async {
     final r = await Backend.instance.myPro();
     if (r == null) return; // بێ ئینتەرنێت ➔ یێ کەڤن
     final p = await SharedPreferences.getInstance();
-    final was = active;
+    final was = open, wasPro = active;
     until = DateTime.tryParse(r);
     r.isEmpty ? await p.remove('pro_until') : await p.setString('pro_until', r);
-    if (was != active) Cfg.instance.notifyListeners();
+    if (shown != _checked) {
+      _checked = shown;
+      await p.setBool('pro_checked', shown);
+    }
+    if (was != open || wasPro != active) Cfg.instance.notifyListeners();
   }
 }

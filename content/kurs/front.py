@@ -15,11 +15,14 @@ def ring():
     g=np.clip(20-np.abs(d-r),0,1); gc=np.stack([180+75*v,110+130*v,40+110*v**2],-1); a[...,:3]=a[...,:3]*(1-g[...,None])+gc*g[...,None]; a[...,3]=np.maximum(a[...,3],g*255)
     b=Image.fromarray(a.clip(0,255).astype('uint8')); p=Image.open(R+'voice_lab/splash_src/poya.webp').convert('RGBA'); s=820/p.width; p=p.resize((820,int(p.height*s)),Image.LANCZOS); lay=Image.new('RGBA',(W,H)); lay.paste(p,(cx-410-30,60))
     L=np.array(lay).astype(np.float32); keep=np.where(yy<cy-120,1,np.clip(r-19-d,0,1)); L[...,3]*=keep; b.alpha_composite(Image.fromarray(L.astype('uint8'))); b.save(o); return o
-d60=lambda n:n+(n-1)//2
-d90=lambda n:2*n-1+(n-1)//4
+# هەمان ژمارێن ئەپی: KursPlan.dayOf
+dday=lambda n,d:1+(n-1)*d//40
+d60=lambda n:dday(n,60)
+d90=lambda n:dday(n,90)
+d120=lambda n:dday(n,120)
 PG=json.load(open('pages.json')) if os.path.exists('pages.json') else {}
 def start(L):
-    c=f'''<div class="full cover"><img class="logo" src="{im(V+'ui/hero.webp','hero.png',900)}"><h1>Deutsch <b>mit Poya</b></h1><div class="s">ئەلمانی ژ سفرێ هەتا ئەزموونێ، ب بادینی</div><img class="ring" src="{ring()}"><img class="pi" src="{piko('wave',620)}"><div class="bd"><span>٤٠ وانە</span><span>٣ پلان</span><span>دەنگ و راهێنان د ئەپی دا</span></div></div>'''
+    c=f'''<div class="full cover"><img class="logo" src="{im(V+'ui/hero.webp','hero.png',900)}"><h1>Deutsch <b>mit Poya</b></h1><div class="s">ئەلمانی ژ سفرێ هەتا ئەزموونێ، ب بادینی</div><img class="ring" src="{ring()}"><img class="pi" src="{piko('wave',620)}"><div class="bd"><span>٤٠ وانە</span><span>٤ پلان</span><span>دەنگ و راهێنان د ئەپی دا</span></div></div>'''
     c+=f'''<section class="fm"><h2 class="big">چاوا ڤێ پەرتووکێ ب کار بینی؟</h2><p>ئەڤ پەرتووکە و ئەپا <bdi class="g">ASP</bdi> پێکڤە کار دکەن: پەرتووک شرۆڤە دکەت، ئەپ دەنگ و راهێنانان ددەتە تە. هەر وانەیەک ب ڤی رەنگی بخوینە:</p>
 <div class="how"><div><img src="{piko('coach',300)}"><b>١. بخوینە</b>شرۆڤەیێ ب هێمنی بخوینە و نموونەیان ب دەنگێ بلند بێژە.</div><div><img src="{piko('talk',300)}"><b>٢. گوهداری بکە</b>ASP ڤەکە و ل «سکان بکە» بدە. مامۆستا د ئەپی دا وانێ دگەل تە دخوینیت. ئەپ نینە؟ ب کامیرا مۆبایلێ سکان بکە.</div><div><img src="{piko('happy',300)}"><b>٣. تاقی بکە</b>«نۆرا تە یە» چارسەر بکە، پاشی بەرسڤێن خۆ ل دووماهیا پەرتووکێ ببینە.</div></div>
 <h3><span>رەنگ و نیشان</span></h3><table><tr><th>نیشان</th><th>رامان</th></tr>
@@ -27,18 +30,18 @@ def start(L):
 <tr><td>{cell('der Tisch, -e')}</td><td>کۆ: <bdi class="g">die Tische</bdi></td></tr><tr><td>{cell('das Buch, ¨-er')}</td><td>کۆ ب Umlaut: <bdi class="g">die Bücher</bdi></td></tr>
 <tr><td><span class="pr" style="font-size:10pt">گووتن مۆرگن</span></td><td>خواندن ب پیتێن کوردی. بتنێ هاریکارە؛ دەنگێ دروست ژ ئەپی بگرە.</td></tr></table>
 <div class="box warn"><b class="t">هشیار بە</b>هندەک دەنگێن ئەلمانی د کوردی دا نینن: ö (وێ)، ü (وی) و ch ـا نەرم (ش). ئەم وان ب نێزیکترین پیت دنڤیسین، بەلێ گوهداری ژ نڤیسینێ گرنگترە.</div>
-<div class="box tip"><b class="t">بیرانین</b>هەر رۆژ ٢٠ خولەک ژ حەفتیێ جارەکێ ٣ دەمژمێران باشترە. ئەگەر رۆژەکێ نەشیای، سوبەهی بەردەوام بە؛ پلان ناشکێت.</div></section>'''.replace('ö (وێ)','<bdi class="g">ö</bdi> (وێ)').replace('ü (وی)','<bdi class="g">ü</bdi> (وی)').replace('ch ـا','<bdi class="g">ch</bdi> ـا')
-    c+='''<section class="fm"><h2 class="big">پلانا خۆ هەلبژێرە</h2><p>ناڤەرۆک بۆ هەمییان ئێکە: ٤٠ وانە. بتنێ لەز جودایە. تو دشێی هەر دەمەکێ پلانێ بگوهۆڕی.</p>
-<div class="pl3"><div class="p90"><h4>باش</h4><big>٣ هەیڤ</big><p>رۆژانە نێزیکی ٢٠ خولەکان</p><p>هەر وانەیەک ب دو رۆژان: رۆژا ئێکێ خواندن و گوهداری، رۆژا دووێ راهێنان. پشتی هەر چار وانان رۆژەکا پێداچوونێ.</p><p><b>بۆ:</b> یێ ژ سفرێ دەستپێدکەت یان دەمێ وی کێمە</p></div><div class="p60"><h4>ناڤنجی</h4><big>٢ هەیڤ</big><p>رۆژانە نێزیکی ٣٠ خولەکان</p><p>رۆژێ وانەیەک، و پشتی هەر دو وانان رۆژەکا راهێنانێ د ئەپی دا.</p><p><b>بۆ:</b> یێ دڤێت ب رێکوپێکی پێشڤە بچیت</p></div><div class="p40"><h4>بلەز</h4><big>٤٠ رۆژ</big><p>رۆژانە نێزیکی دەمژمێرەکێ</p><p>هەر رۆژ وانەیەکا تەمام، دگەل هەمی راهێنانان. رۆژا ٤٠ێ ئەزموونا دووماهیێ.</p><p><b>بۆ:</b> یێ ئەزموونا وی نێزیکە</p></div></div>
+<div class="box tip"><b class="t">بیرانین</b>هەر رۆژ ٣٠ خولەک ژ حەفتیێ جارەکێ ٤ دەمژمێران باشترە. ئەگەر رۆژەکێ نەشیای، سوبەهی بەردەوام بە؛ پلان ناشکێت.</div></section>'''.replace('ö (وێ)','<bdi class="g">ö</bdi> (وێ)').replace('ü (وی)','<bdi class="g">ü</bdi> (وی)').replace('ch ـا','<bdi class="g">ch</bdi> ـا')
+    c+='''<section class="fm"><h2 class="big">پلانا خۆ هەلبژێرە</h2><p>ناڤەرۆک بۆ هەمییان ئێکە: ٤٠ وانە. ئاستا A1 ب کێمی ٦٠ دەمژمێرێن خواندنێ دخوازیت؛ هەر پلانەک وان ل سەر رۆژێن جودا دابەش دکەت. تو دشێی هەر دەمەکێ پلانێ بگوهۆڕی.</p>
+<div class="pl3 p4"><div class="p120"><h4>هێدی</h4><big>٤ هەیڤ</big><p>رۆژانە ٣٠ خولەک</p><p>هەر وانەیەک ب سێ رۆژان: خواندن، گوهداری، راهێنان.</p><p><b>بۆ:</b> یێ دەمێ وی کێمە</p></div><div class="p90"><h4>باش</h4><big>٣ هەیڤ</big><p>رۆژانە ٤٠ خولەک</p><p>هەر وانەیەک ب دو رۆژان. پشتی هەر چار وانان رۆژەکا پێداچوونێ.</p><p><b>بۆ:</b> یێ ژ سفرێ دەستپێدکەت</p></div><div class="p60"><h4>ناڤنجی</h4><big>٢ هەیڤ</big><p>رۆژانە دەمژمێرەک</p><p>رۆژێ وانەیەک، و پشتی هەر دو وانان رۆژەکا راهێنانێ د ئەپی دا.</p><p><b>بۆ:</b> یێ ب رێکوپێکی دخوینیت</p></div><div class="p40"><h4>بلەز</h4><big>٤٠ رۆژ</big><p>رۆژانە دەمژمێر و نیڤ</p><p>هەر رۆژ وانەیەکا تەمام. رۆژا ٤٠ێ ئەزموونا دووماهیێ.</p><p><b>بۆ:</b> یێ ئەزموونا وی نێزیکە</p></div></div>
 <div class="box tip"><b class="t">بیرانین</b>دەم نێزیکییە، و هەر کەس ب لەزا خۆ فێر دبیت. ئەگەر وانەیەک یا زەحمەت بیت، دو جاران بخوینە و پاشی بچە یا دی.</div>
 '''
     D=['رۆژا '+kn(i) for i in range(1,8)]
     cw=lambda t:f'<td class="{"c1" if "راهێنان" in t else "c2" if "پێداچوون" in t else "a"}">{t}</td>'
-    rows=[('٣ هەیڤ',['وانە ١ خواندن','وانە ١ راهێنان','وانە ٢ خواندن','وانە ٢ راهێنان','وانە ٣ خواندن','وانە ٣ راهێنان','وانە ٤ خواندن']),('٢ هەیڤ',['وانە ١','وانە ٢','راهێنان','وانە ٣','وانە ٤','راهێنان','وانە ٥']),('٤٠ رۆژ',['وانە ١','وانە ٢','وانە ٣','وانە ٤','وانە ٥','وانە ٦','وانە ٧ پێداچوون'])]
+    rows=[('٤ هەیڤ',['وانە ١ خواندن','وانە ١ گوهداری','وانە ١ راهێنان','وانە ٢ خواندن','وانە ٢ گوهداری','وانە ٢ راهێنان','وانە ٣ خواندن']),('٣ هەیڤ',['وانە ١ خواندن','وانە ١ راهێنان','وانە ٢ خواندن','وانە ٢ راهێنان','وانە ٣ خواندن','وانە ٣ راهێنان','وانە ٤ خواندن']),('٢ هەیڤ',['وانە ١','وانە ٢','راهێنان','وانە ٣','وانە ٤','راهێنان','وانە ٥']),('٤٠ رۆژ',['وانە ١','وانە ٢','وانە ٣','وانە ٤','وانە ٥','وانە ٦','وانە ٧ پێداچوون'])]
     c+='<h3><span>نموونە: حەفتیا ئێکێ</span></h3><table class="wk"><tr><th>پلان</th>'+''.join(f'<th>{d}</th>' for d in D)+'</tr>'+''.join(f'<tr><td>{a}</td>'+''.join(cw(x) for x in r)+'</tr>' for a,r in rows)+f'</table><div style="text-align:center;margin-top:5mm"><img src="{piko("happy",420)}" style="height:44mm"></div></section>'
     c+='<section class="fm"><h2 class="big">هەر وانەیەک کەنگی دهێت؟</h2><p>ژمارە رۆژا دەستپێکا وانێ یە د هەر پلانەکێ دا. دەمێ وانەیەک تەمام بوو، چارگۆشەیێ نیشان بکە.</p><div class="trk">'
     for a,b in((0,20),(20,40)):
-        c+='<table><tr><th>#</th><th>وانە</th><th>٤٠ر</th><th>٢هـ</th><th>٣هـ</th><th>✓</th></tr>'+''.join(f'<tr class="{"rv" if any(x["k"]=="rev" for x in l["blocks"]) else ""}"><td><b>{kn(l["n"])}</b></td><td>{mix(re.sub(r":.*","",l["ku"]))}</td><td>{kn(l["n"])}</td><td>{kn(d60(l["n"]))}</td><td>{kn(d90(l["n"]))}</td><td><i></i></td></tr>' for l in L[a:b])+'</table>'
+        c+='<table><tr><th>#</th><th>وانە</th><th>٤٠ر</th><th>٢هـ</th><th>٣هـ</th><th>٤هـ</th><th>✓</th></tr>'+''.join(f'<tr class="{"rv" if any(x["k"]=="rev" for x in l["blocks"]) else ""}"><td><b>{kn(l["n"])}</b></td><td>{mix(re.sub(r":.*","",l["ku"]))}</td><td>{kn(l["n"])}</td><td>{kn(d60(l["n"]))}</td><td>{kn(d90(l["n"]))}</td><td>{kn(d120(l["n"]))}</td><td><i></i></td></tr>' for l in L[a:b])+'</table>'
     c+='</div></section>'
     c+='<section class="fm"><h2 class="big">ناڤەرۆک</h2><div class="toc">'+''.join(f'<a href="#L{l["n"]}" class="{"rv" if any(x["k"]=="rev" for x in l["blocks"]) else ""}"><b>{kn(l["n"])}</b><span>{mix(l["ku"])}<small>{E(l["de"])}</small></span><i>{kn(PG.get(str(l["n"]),""))}</i></a>' for l in L)+''.join(f'<a href="#{k}"><b>+</b><span>{t}</span><i>{kn(PG.get(k,""))}</i></a>' for k,t in EXTRA)+'</div></section>'
     return c

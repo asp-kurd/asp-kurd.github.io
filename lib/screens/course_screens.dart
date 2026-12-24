@@ -3,10 +3,12 @@ import 'package:flutter/material.dart';
 import '../data/curriculum.dart';
 import '../data/exams.dart';
 import '../models.dart';
+import '../services/app_settings.dart';
 import '../services/progress_service.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
 import 'widgets/example_card.dart';
+import 'pro_screen.dart';
 import 'quiz_screen.dart';
 import 'widgets/mascot.dart';
 
@@ -301,6 +303,7 @@ void openLektionTest(BuildContext context, LektionInfo l) {
 }
 
 void openFinalExam(BuildContext context) {
+  if (!proGate(context, Pro.open)) return;
   final qs = <ExamQuestion>[];
   final parts = <String>[];
   for (final p in Exams.finalParts) {

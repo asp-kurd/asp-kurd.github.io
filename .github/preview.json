@@ -1,12 +1,17 @@
 [
  [
-  "home",
-  "demo=home&reg=1&theme=dark&quiet=1",
+  "pro",
+  "demo=pro&theme=dark&quiet=1&pro=0",
   []
  ],
  [
-  "fr",
-  "demo=friends&theme=dark&quiet=1",
+  "proL",
+  "demo=pro&theme=light&quiet=1&pro=0",
+  []
+ ],
+ [
+  "proadmin",
+  "demo=proadmin&theme=dark&quiet=1",
   [
    [
     "wait",
@@ -15,38 +20,40 @@
    [
     "shot",
     "a"
+   ],
+   [
+    "wheel",
+    700
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "wheel",
+    700
+   ],
+   [
+    "shot",
+    "c"
    ]
   ]
  ],
  [
-  "ask",
-  "demo=friends&theme=dark&quiet=1",
+  "gamesP",
+  "demo=games&theme=dark&quiet=1&pro=0",
   [
    [
     "wait",
     1
    ],
    [
-    "click",
-    78,
-    166
-   ],
-   [
-    "wait",
-    2
-   ],
-   [
     "shot",
     "a"
    ],
    [
-    "click",
-    200,
-    560
-   ],
-   [
-    "wait",
-    1
+    "wheel",
+    620
    ],
    [
     "shot",
@@ -55,30 +62,58 @@
   ]
  ],
  [
-  "sheet",
-  "demo=friends&theme=dark&quiet=1",
+  "gamesO",
+  "demo=games&theme=dark&quiet=1&pro=1",
+  []
+ ],
+ [
+  "gramP",
+  "demo=gram4&theme=dark&quiet=1&pro=0",
   [
    [
     "wait",
     1
    ],
    [
-    "wheel",
-    760
+    "shot",
+    "a"
    ],
    [
-    "wait",
-    1
+    "wheel",
+    700
    ],
    [
     "shot",
-    "0"
+    "b"
+   ]
+  ]
+ ],
+ [
+  "kursP",
+  "demo=kurs&theme=dark&quiet=1&pro=0",
+  [
+   [
+    "wait",
+    2
    ],
    [
-    "click",
-    51,
-    770
+    "shot",
+    "a"
    ],
+   [
+    "wheel",
+    900
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "kursO",
+  "demo=kurs&theme=dark&quiet=1&pro=1",
+  [
    [
     "wait",
     2
@@ -90,23 +125,58 @@
   ]
  ],
  [
-  "ah",
-  "demo=adminhome&theme=dark&quiet=1",
+  "jobsP",
+  "demo=jobs&theme=dark&quiet=1&pro=0",
+  [
+   [
+    "wait",
+    1
+   ]
+  ]
+ ],
+ [
+  "homeP",
+  "demo=home&reg=1&theme=dark&quiet=1&pro=0",
   []
  ],
  [
-  "shop",
-  "demo=shop&theme=dark&quiet=1",
-  []
+  "pathP",
+  "demo=path&theme=dark&quiet=1&pro=0",
+  [
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    2600
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "wheel",
+    2600
+   ],
+   [
+    "shot",
+    "c"
+   ]
+  ]
  ],
  [
-  "lesson",
-  "demo=lesson&theme=dark&quiet=1",
-  []
- ],
- [
-  "w1366",
-  "demo=adminhome&theme=dark&quiet=1",
-  []
+  "b9",
+  "demo=kurslock&theme=dark&quiet=1&pro=0",
+  [
+   [
+    "wait",
+    2
+   ]
+  ]
  ]
 ]

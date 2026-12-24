@@ -30,14 +30,17 @@ class KursPlan {
   final int color, color2;
   const KursPlan(this.days, this.minutes, this.titleKu, this.titleDe, this.titleEn, this.color, this.color2);
 
-  /// کیژ رۆژ وانا [n] دەستپێدکەت (هەمان خشتا پەرتووکێ)
-  int dayOf(int n) => switch (days) { 90 => 2 * n - 1 + (n - 1) ~/ 4, 60 => n + (n - 1) ~/ 2, _ => n };
+  /// کیژ رۆژ وانا [n] دەستپێدکەت: ٤٠ وانە ب وەکهەڤی ل سەر هەمی رۆژان (هەمان خشتا پەرتووکێ: front.py)
+  int dayOf(int n) => 1 + (n - 1) * days ~/ 40;
 }
 
+/// ⏱️ A1 ب کێمی ٦٠ سەعەتان دخوازیت (Goethe: ٦٠–١٥٠) ➔ هەر پلانەک = رۆژ × خولەک ≈ ٦٠ سەعەت
+
 const kursPlans = [
-  KursPlan(90, 20, '٣ هەیڤ', '3 Monate', '3 months', 0xFF2E9E44, 0xFF14572A),
-  KursPlan(60, 30, '٢ هەیڤ', '2 Monate', '2 months', 0xFF1E63D0, 0xFF0B2A5B),
-  KursPlan(40, 60, '٤٠ رۆژ', '40 Tage', '40 days', 0xFFE0590B, 0xFF8C1D0D),
+  KursPlan(120, 30, '٤ هەیڤ', '4 Monate', '4 months', 0xFF2E9E44, 0xFF14572A),
+  KursPlan(90, 40, '٣ هەیڤ', '3 Monate', '3 months', 0xFF0E8F9C, 0xFF07434A),
+  KursPlan(60, 60, '٢ هەیڤ', '2 Monate', '2 months', 0xFF1E63D0, 0xFF0B2A5B),
+  KursPlan(40, 90, '٤٠ رۆژ', '40 Tage', '40 days', 0xFFE0590B, 0xFF8C1D0D),
 ];
 
 class Kurs {

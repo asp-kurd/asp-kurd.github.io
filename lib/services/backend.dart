@@ -352,6 +352,12 @@ class Backend extends ChangeNotifier {
       }
       // ردیفا کەڤن ژێببە (دا ئەدمین دوو جاران نەبینیت)
       if (oldTok != null && oldId != null && oldId != userId) {
+        // ⭐ Pro دگەل خۆ ببە (بەری ژێبرنا ردیفا کەڤن)
+        try {
+          await http.post(Uri.parse('$_base/rest/v1/rpc/pro_move'),
+              headers: {'apikey': AppConfig.supabaseAnonKey, 'Authorization': 'Bearer $oldTok', 'Content-Type': 'application/json'},
+              body: jsonEncode({'to_id': userId})).timeout(const Duration(seconds: 10));
+        } catch (_) {}
         unawaited(http.delete(Uri.parse('$_base/rest/v1/learners?id=eq.$oldId'),
             headers: {'apikey': AppConfig.supabaseAnonKey, 'Authorization': 'Bearer $oldTok'}));
       }
@@ -971,6 +977,21 @@ class Backend extends ChangeNotifier {
       return null;
     }
   }
+
+  /// 📗 کلیلا پەرتووکێ. (کلیل، خەلەتی): 'pro' = تنێ بۆ Pro · 'login' · 'net'
+  Future<(String?, String?)> bookKey(String book) async {
+    if (!enabled || userId == null) return (null, 'login');
+    try {
+      final r = await rpc('book_key', {'b': book});
+      if (r == null) return (null, 'net');
+      return r['k'] is String ? (r['k'] as String, null) : (null, '${r['error'] ?? 'net'}');
+    } catch (_) {
+      return (null, 'net');
+    }
+  }
+
+  /// ⭐ جارا ئێکێ یا ڤەکرنا Pro: ئەوێن نوکە هەین هەر Pro دمینن
+  Future<int?> adminKeepExisting() async => ((await rpc('pro_keep_existing', {}))?['n'] as num?)?.toInt();
 
   Future<List<Map<String, dynamic>>> adminPros() => _getList('pro_members?select=*&order=until.desc');
 

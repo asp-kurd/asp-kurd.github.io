@@ -179,6 +179,19 @@ void downloadFile(String url, String name) {
   a.remove();
 }
 
+/// 📗 پەرتووکا قفلکری: داگرتن و ڤەکرن (asp-book.js) ➔ 'ok' · 'net' · 'bad'
+Future<String> loadLockedBook(String url, String key, String name, void Function(int) on) async {
+  try {
+    final r = await (globalContext.callMethodVarArgs('aspBookLoad'.toJS, [url.toJS, key.toJS, name.toJS, ((JSNumber p) => on(p.toDartInt)).toJS]) as JSPromise<JSString>).toDart;
+    return r.toDart;
+  } catch (_) {
+    return 'net';
+  }
+}
+
+/// دڤێت ئێکسەر د کلیکێ دا بهێتە گازیکرن
+void saveLockedBook() => globalContext.callMethod('aspBookSave'.toJS);
+
 /// 🔗 لینکەکێ دەرەکی (Facebook، TikTok …) د پەنجەرەکا نوو دا؛ mailto:/tel: ئێکسەر
 void openExternal(String url) {
   try {

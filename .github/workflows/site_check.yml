@@ -13,7 +13,7 @@ jobs:
             echo "::notice title=site::$u $r"
           done
           echo "::notice title=site::build_id $(curl -sL -m 20 -w " [%{http_code}]" https://asp-poya.com/build_id.txt) title=$(curl -sL -m 20 https://asp-poya.com/ | grep -o "<title>[^<]*")"
-          for f in asp-scan.js asp-jsqr.js Deutsch-mit-Poya.pdf assets/assets/kurs.json assets/assets/jobs.json assets/assets/goethe.json "?b=3"; do
+          for f in asp-scan.js asp-jsqr.js Deutsch-mit-Poya-Probe.pdf asp-book.js books/de-a1.bin assets/assets/kurs.json assets/assets/jobs.json assets/assets/goethe.json "?b=3"; do
             echo "::notice title=file::$f $(curl -sL -m 60 -o /tmp/x -w '%{http_code} %{size_download}' "https://asp-poya.com/$f")"
           done
           curl -sL -m 60 https://asp-poya.com/assets/assets/goethe.json | grep -c "Modelltest" | sed 's/^/::notice title=osd::modelltests /'
