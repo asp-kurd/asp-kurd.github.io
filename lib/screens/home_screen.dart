@@ -411,7 +411,7 @@ class _LearnPathState extends State<_LearnPath> {
             const Color(0xFF1B8CFF), const Color(0xFF1149C9), () => openPlacement(context)),
         const SizedBox(width: 12),
         card('🏆', tr(n, 'ئەزموونا A1', 'Prüfung A1', 'A1 exam'),
-            best == null ? tr(n, 'وەکی Goethe', 'wie Goethe', 'Goethe style') : '${tr(n, 'باشترین', 'Beste', 'Best')}: $best%',
+            best == null ? tr(n, 'وەکی Goethe و ÖSD', 'wie Goethe & ÖSD', 'Goethe & ÖSD style') : '${tr(n, 'باشترین', 'Beste', 'Best')}: $best%',
             const Color(0xFFFFA51F), const Color(0xFFD96A00), () => openFinalExam(context)),
       ]),
     );

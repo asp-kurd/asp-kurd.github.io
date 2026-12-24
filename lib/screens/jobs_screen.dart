@@ -399,7 +399,7 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
       ('⚡', tr(n, 'کار و ڕەنگدان', 'Verben & Adjektive', 'Verbs & adjectives'), job.actions, tr(n, '١٠ پەیڤ', '10 Wörter', '10 words')),
       ('💬', tr(n, 'رستێن کاری', 'Sätze', 'Phrases'), job.phrases, tr(n, '١٢ رستە', '12 Sätze', '12 phrases')),
       ('🗣️', tr(n, 'دیالۆگ', 'Dialog', 'Dialogue'), job.dialog.map((d) => d.c).toList(),
-          tr(n, '${job.dialog.length} ڕێز', '${job.dialog.length} Zeilen', '${job.dialog.length} lines')),
+          tr(n, '${job.dialog.length == 7 ? '٧' : job.dialog.length == 8 ? '٨' : '٦'} ڕێز', '${job.dialog.length} Zeilen', '${job.dialog.length} lines')),
     ];
     return Directionality(
       textDirection: n.direction,
@@ -436,14 +436,14 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
                       : () => _practice(s, stages[s].$3),
                 ),
               if (job.learn case final l? when n == AppLanguage.badini) ...[
-                _stageCard(4, '📖', 'رۆژەکا کاری', 'خواندن ب دەنگ · ${l.read.length + l.gap.length} پرسیار', colors[0],
+                _stageCard(4, '📖', 'رۆژەکا کاری', 'خواندن ب دەنگ · ٧ پرسیار', colors[0],
                     onTap: () => Navigator.push(
                             context,
                             MaterialPageRoute(
                                 builder: (_) => JobReadScreen(
                                     job: job, color: colors[0], onQuiz: (ctx) => _quiz(4, '📖 رۆژەکا کاری', [...l.read, ...l.gap], ctx))))
                         .then((_) => _load())),
-                _stageCard(5, '💡', 'چ دبێژی؟', '${l.say.length} بارودۆخێن راستەقینە ل سەر کاری', colors[0], onTap: () => _quiz(5, '💡 چ دبێژی؟', [...l.say]..shuffle())),
+                _stageCard(5, '💡', 'چ دبێژی؟', '٥ بارودۆخێن راستەقینە ل سەر کاری', colors[0], onTap: () => _quiz(5, '💡 چ دبێژی؟', [...l.say]..shuffle())),
                 _stageCard(6, '🎤', 'هەڤپەیڤینا کاری', 'رێڤەبەر دپرسیت، تو بەرسڤێ ددەی', colors[0],
                     onTap: () => Navigator.push(
                             context,
@@ -772,7 +772,7 @@ class _JobReadScreenState extends State<JobReadScreen> {
           ),
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
-            child: BigButton(label: 'تێگەهشتم، پرسیاران بکە', onPressed: () => widget.onQuiz(context)),
+            child: SizedBox(width: double.infinity, child: BigButton(label: 'تێگەهشتم، پرسیاران بکە', onPressed: () => widget.onQuiz(context))),
           ),
         ]),
       ),
@@ -825,7 +825,7 @@ class _JobTalkScreenState extends State<JobTalkScreen> {
         body: Column(children: [
           Expanded(
             child: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 16), children: [
-              Center(child: MascotAvatar(char: MascotChar.forSpeaker('Chefin'), talking: asking, size: 118, ring: asking ? AppColors.gold : widget.color)),
+              Center(child: MascotAvatar(char: MascotChar.forSpeaker('Chef'), talking: asking, size: 118, ring: asking ? AppColors.gold : widget.color)),
               const SizedBox(height: 14),
               GestureDetector(
                 onTap: _ask,
@@ -870,7 +870,7 @@ class _JobTalkScreenState extends State<JobTalkScreen> {
           ),
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
-            child: BigButton(
+            child: SizedBox(width: double.infinity, child: BigButton(
               label: k + 1 < list.length ? 'پرسیارا دی' : 'رستان رێک بێخە',
               onPressed: () {
                 VoiceService.instance.stopPlayback();
@@ -881,7 +881,7 @@ class _JobTalkScreenState extends State<JobTalkScreen> {
                 });
                 _ask();
               },
-            ),
+            )),
           ),
         ]),
       ),

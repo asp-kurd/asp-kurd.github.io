@@ -280,7 +280,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
         appBar: AppBar(
           title: Text(part >= 0 && part < (data == null ? 0 : parts.length)
               ? '🎓 ${cp['title']}'
-              : (data == null ? '🎓 A1' : '🎓 ${osd ? 'ÖSD' : 'Goethe'} A1 — ${tests[test]['title']}')),
+              : (data == null ? '🎓 A1' : '🎓 ${osd ? 'ÖSD' : 'Goethe'} A1 — ${'${tests[test]['title']}'.replaceFirst('ÖSD ', '')}')),
           actions: [
             if (part >= 0 && data != null && part < parts.length && !partIntro)
               Padding(
@@ -314,12 +314,21 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
         // 📚 کیژ تاقیکرن؟
         Text('تاقیکرنەکێ هەلبژێرە:', style: TextStyle(color: AppColors.fg60, fontWeight: FontWeight.bold)),
         const SizedBox(height: 8),
-        SizedBox(
-          height: 92,
-          child: ListView(scrollDirection: Axis.horizontal, children: [
-            for (var k = 0; k < tests.length; k++) _testChip(k),
-          ]),
-        ),
+        // 🇩🇪 Goethe · 🇦🇹 ÖSD — هەر ئێک ل ڕێزەکا خۆ
+        for (final o in [false, true]) ...[
+          Padding(
+            padding: const EdgeInsets.only(bottom: 6),
+            child: Text(o ? 'ÖSD — نەمسا (١٠٠ خال)' : 'Goethe — ئەلمانیا (٦٠ خال)', style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
+          ),
+          SizedBox(
+            height: 92,
+            child: ListView(scrollDirection: Axis.horizontal, children: [
+              for (var k = 0; k < tests.length; k++)
+                if ((tests[k]['kind'] == 'osd') == o) _testChip(k),
+            ]),
+          ),
+          const SizedBox(height: 12),
+        ],
         const SizedBox(height: 14),
         for (final (k, p) in parts.indexed)
           Card(
@@ -417,7 +426,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
           Text('${sec['title']} · ${sec['ku']}', style: TextStyle(color: AppColors.fg60, fontSize: 13)),
           const SizedBox(height: 10),
           if (it['audio'] != null) _audioBtn(f),
-          if (it['text'] != null) _textCard(it['text'] as String),
+          if (it['text'] != null && it['t'] != 'form') _textCard(it['text'] as String),
           ..._body(f),
         ]),
       ),
@@ -762,7 +771,7 @@ class _FormTaskState extends State<_FormTask> {
             initialValue: m[k],
             textDirection: TextDirection.ltr,
             decoration: InputDecoration(
-              labelText: '${k + 1}. ${fields[k]['label']}',
+              labelText: '\u2066${k + 1}. ${fields[k]['label']}\u2069',
               border: const OutlineInputBorder(),
               filled: true,
               fillColor: AppColors.card,
@@ -812,7 +821,7 @@ class _WriteTaskState extends State<_WriteTask> {
       Text(widget.item['ku'] as String, style: TextStyle(color: AppColors.fg60)),
       const SizedBox(height: 8),
       for (final p in widget.item['points'] as List)
-        Text('• ${p['de']}  —  ${p['ku']}', style: const TextStyle(height: 1.6)),
+        Text('• \u2066${p['de']}\u2069  —  ${p['ku']}', style: const TextStyle(height: 1.6)),
       const SizedBox(height: 10),
       TextField(
         controller: ctrl,
@@ -956,6 +965,7 @@ class _SpeakTaskState extends State<_SpeakTask> {
                       textDirection: TextDirection.ltr, style: TextStyle(fontSize: t == 'speak2' ? 20 : 40, fontWeight: FontWeight.bold)),
                   const Spacer(),
                 ],
+                if (supported) const SizedBox(width: 10),
                 if (supported) _mic(k, small: true),
               ]),
               if ((heard[k] ?? '').isNotEmpty) _heard(heard[k]!, ok[k]),
