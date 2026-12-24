@@ -27,7 +27,8 @@ fnv = g["fnv"]
 # 🔤 پیت و کورتکری: نڤیسینا کو مۆدێل ب دروستی دخوینیت
 _L = dict(a="Ah", b="Beh", c="Zeh", d="Deh", e="Eh", f="Eff", g="Geh", h="Hah", i="Ih", j="Jott", k="Kah", l="Ell", m="Emm", n="Enn", o="Oh",
           p="Peh", q="Kuh", r="Err", s="Ess", t="Teh", u="Uh", v="Fau", w="Weh", x="Ix", y="Ypsilon", z="Zett", **{"ä": "Äh", "ö": "Öh", "ü": "Üh", "ß": "Eszett"})
-FIX = {"de": {"km": "Kilometer", "Lkw": "Ell Kah Weh", "LKW": "Ell Kah Weh", "Pkw": "Peh Kah Weh", "sch": "sch, wie in Schule", "Ö / ö": "Öh", "Ä / ä": "Äh", "Ü / ü": "Üh"}, "en": {}}
+FIX = {"de": {"km": "Kilometer", "Lkw": "Ell Kah Weh", "LKW": "Ell Kah Weh", "Pkw": "Peh Kah Weh", "sch": "sch, wie in Schule", "Ö / ö": "Öh", "Ä / ä": "Äh", "Ü / ü": "Üh",
+              "Ä ä": "Äh", "Ö ö": "Öh", "Ü ü": "Üh", "Ä Ö Ü ß.": "Äh, Öh, Üh, Eszett"}, "en": {}}
 
 
 def fixed(k, lang):

@@ -102,11 +102,11 @@ class Kurs {
     return null;
   }
 
-  /// ل دویف پلانێ دڤێت نوکە چەند وانە دەستپێکربن
+  /// ل دویف پلانێ دڤێت هەتا دوهی چەند وانە تەمام بن (یا ئەڤرۆ هێشتا دەم هەیە)
   static int get planned {
     final p = plan;
     if (p == null) return 0;
-    return lessons.where((l) => p.dayOf(l.n) <= day).length;
+    return lessons.where((l) => p.dayOf(l.n) < day).length;
   }
 
   /// 🏁 ئەزموونا دووماهیێ: گوهداری و خواندن (وانا ٤٠) + ١٥ پرسیار ژ هەمی پەرتووکێ
