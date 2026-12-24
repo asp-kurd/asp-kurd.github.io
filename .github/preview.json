@@ -5,52 +5,9 @@
   []
  ],
  [
-  "ip3",
-  "b=3&theme=dark",
-  []
- ],
- [
-  "goethe",
-  "demo=goethe&t=5&theme=dark&quiet=1",
-  []
- ],
- [
-  "jobread",
-  "demo=jobread&j=bewerbung&theme=dark&quiet=1",
-  []
- ],
- [
-  "osd_h2",
-  "demo=goethe&t=6&p=1&i=5&theme=dark&quiet=1",
-  []
- ],
- [
-  "osd_w1",
-  "demo=goethe&t=5&p=2&i=0&theme=dark&quiet=1",
-  []
- ],
- [
-  "osd_s2",
-  "demo=goethe&t=5&p=3&i=1&theme=dark&quiet=1",
-  []
- ],
- [
-  "osd_w2",
-  "demo=goethe&t=5&p=2&i=1&theme=dark&quiet=1",
+  "fr",
+  "demo=friends&theme=dark&quiet=1",
   [
-   [
-    "click",
-    200,
-    600
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "type",
-    "Liebe Maria, ich hole dich um 14 Uhr vom Bahnhof ab. Am Samstag gehen wir in die Stadt. Liebe Gruesse Dilin"
-   ],
    [
     "wait",
     1
@@ -60,21 +17,25 @@
     "a"
    ],
    [
-    "click",
-    200,
-    828
+    "wheel",
+    420
    ],
    [
     "wait",
-    3
+    1
    ],
    [
     "shot",
     "b"
    ],
    [
-    "wheel",
-    500
+    "click",
+    55,
+    560
+   ],
+   [
+    "wait",
+    2
    ],
    [
     "shot",
@@ -83,23 +44,179 @@
   ]
  ],
  [
-  "osd_rl",
-  "demo=goethe&t=5&p=0&i=15&theme=dark&quiet=1",
+  "fp",
+  "demo=friendspass&theme=dark&quiet=1",
   [
    [
-    "click",
-    80,
-    300
+    "wheel",
+    430
+   ],
+   [
+    "wait",
+    0.05
+   ],
+   [
+    "shot",
+    "0"
+   ],
+   [
+    "wait",
+    0.3
+   ],
+   [
+    "shot",
+    "1"
+   ],
+   [
+    "wait",
+    0.3
+   ],
+   [
+    "shot",
+    "2"
+   ],
+   [
+    "wait",
+    0.4
+   ],
+   [
+    "shot",
+    "3"
    ],
    [
     "wait",
     1
    ],
    [
-    "click",
-    200,
-    828
+    "shot",
+    "4"
+   ]
+  ]
+ ],
+ [
+  "fn",
+  "demo=friendsnew&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    1
    ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "team",
+  "demo=team&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "mas",
+  "demo=mascot&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    0.3
+   ],
+   [
+    "shot",
+    "1"
+   ],
+   [
+    "wait",
+    0.4
+   ],
+   [
+    "shot",
+    "2"
+   ],
+   [
+    "wait",
+    0.5
+   ],
+   [
+    "shot",
+    "3"
+   ],
+   [
+    "wait",
+    0.2
+   ],
+   [
+    "shot",
+    "4"
+   ],
+   [
+    "wait",
+    0.2
+   ],
+   [
+    "shot",
+    "5"
+   ],
+   [
+    "wait",
+    0.2
+   ],
+   [
+    "shot",
+    "6"
+   ],
+   [
+    "wait",
+    0.9
+   ],
+   [
+    "shot",
+    "7"
+   ],
+   [
+    "wait",
+    1.2
+   ],
+   [
+    "shot",
+    "8"
+   ],
+   [
+    "wait",
+    1.4
+   ],
+   [
+    "shot",
+    "9"
+   ]
+  ]
+ ],
+ [
+  "res",
+  "demo=result&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "cer",
+  "demo=ceremony&theme=dark&quiet=1",
+  [
    [
     "wait",
     3
@@ -107,78 +224,20 @@
    [
     "shot",
     "a"
-   ],
-   [
-    "wheel",
-    500
-   ],
-   [
-    "shot",
-    "b"
    ]
   ]
  ],
  [
-  "job5",
-  "demo=job&j=bewerbung&theme=dark&quiet=1",
+  "w1366",
+  "demo=friends&theme=dark&quiet=1",
   [
-   [
-    "wheel",
-    300
-   ],
-   [
-    "click",
-    200,
-    390
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "jobt",
-  "demo=job&j=supermarkt&theme=dark&quiet=1",
-  [
-   [
-    "click",
-    200,
-    808
-   ],
-   [
-    "wait",
-    4
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "click",
-    200,
-    420
-   ],
    [
     "wait",
     1
    ],
    [
-    "click",
-    200,
-    820
-   ],
-   [
-    "wait",
-    2
-   ],
-   [
     "shot",
-    "b"
+    "a"
    ]
   ]
  ]

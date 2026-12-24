@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -11,6 +12,9 @@ import '../royal.dart';
 import '../ui.dart';
 import 'widgets/combo.dart' show kuNum;
 import 'widgets/confetti.dart';
+import 'widgets/living.dart';
+
+part 'friends_duel.dart';
 
 /// 👥 هەڤال و تیم — XP یا ڤێ هەفتیێ (ژ دووشەمبیێ، دەمێ بەغدا)
 class FriendsScreen extends StatefulWidget {
@@ -53,6 +57,8 @@ class _FriendsScreenState extends State<FriendsScreen> {
       _toast(SocialService.errorText(e), bad: true);
     }
   }
+
+  void _party() => setState(() => party = true);
 
   @override
   Widget build(BuildContext context) => Directionality(
@@ -124,19 +130,20 @@ class _FriendsScreenState extends State<FriendsScreen> {
 
   // ───────── 👋 هەڤال ─────────
   List<Widget> _friends() {
-    final list = s.ranked;
-    return [
-      _CodeCard(
-        title: 'کۆدێ من',
-        code: s.code ?? '…',
-        link: s.friendLink,
-        share: 'وەرە دگەل من ئەلمانیێ ب کوردی فێر ببە ل ASP! 🇩🇪\n${s.friendLink}\nکۆدێ من: ${s.code}',
-        hint: 'کۆدێ خۆ بۆ هەڤالەکێ بهنێرە. دەمێ ئەو بنڤیسیت، هەردوو دبنە هەڤال.',
-      ),
-      const SizedBox(height: 14),
-      BigButton(label: 'کۆدێ هەڤالەکێ بنڤیسە', icon: Icons.person_add_rounded, color: AppColors.accent, onPressed: () => _codeDialog(friend: true)),
-      const SizedBox(height: 20),
-      if (s.friends.isEmpty)
+    final code = _CodeCard(
+      title: 'کۆدێ من',
+      code: s.code ?? '…',
+      link: s.friendLink,
+      share: 'وەرە دگەل من ئەلمانیێ ب کوردی فێر ببە ل ASP! 🇩🇪\n${s.friendLink}\nکۆدێ من: ${s.code}',
+      hint: 'کۆدێ خۆ بۆ هەڤالەکێ بهنێرە. دەمێ ئەو بنڤیسیت، هەردوو دبنە هەڤال.',
+    );
+    final add = BigButton(label: 'کۆدێ هەڤالەکێ بنڤیسە', icon: Icons.person_add_rounded, color: AppColors.accent, onPressed: () => _codeDialog(friend: true));
+    if (s.friends.isEmpty) {
+      return [
+        code,
+        const SizedBox(height: 14),
+        add,
+        const SizedBox(height: 20),
         Container(
           padding: const EdgeInsets.all(22),
           decoration: _box,
@@ -145,23 +152,30 @@ class _FriendsScreenState extends State<FriendsScreen> {
             const SizedBox(height: 10),
             Text('هێشتا چ هەڤال نینن', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: AppColors.fg)),
             const SizedBox(height: 4),
-            Text('ب هەڤالەکێ دگەل، فێربوون خۆشتر و بەردەوامتر دبیت.', textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg60, height: 1.6)),
+            Text('هەڤالەکێ بینە، پێشبڕکێیێ بکەن، و بزانن کی پتر XP کۆم دکەت.', textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg60, height: 1.6)),
           ]),
-        )
-      else ...[
-        Row(children: [
-          Expanded(child: Text('ڤێ هەفتیێ', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: AppColors.fg))),
-          Icon(Icons.timer_outlined, size: 17, color: AppColors.fg54),
-          const SizedBox(width: 4),
-          Text(_left, style: TextStyle(color: AppColors.fg54, fontSize: 13)),
-        ]),
-        const SizedBox(height: 10),
-        for (var k = 0; k < list.length; k++) Appear(index: k, child: _row(list[k], k)),
-      ],
+        ),
+      ];
+    }
+    return [
+      ..._duelPart(),
+      const SizedBox(height: 20),
+      Row(children: [
+        Expanded(child: Text('ڤێ هەفتیێ', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: AppColors.fg))),
+        Icon(Icons.timer_outlined, size: 17, color: AppColors.fg54),
+        const SizedBox(width: 4),
+        Text(_left, style: TextStyle(color: AppColors.fg54, fontSize: 13)),
+      ]),
+      const SizedBox(height: 10),
+      _RankList(list: s.ranked, row: (b, k, xp) => _row(b, k, xp: xp)),
+      const SizedBox(height: 12),
+      add,
+      const SizedBox(height: 14),
+      code,
     ];
   }
 
-  Widget _row(Buddy b, int k) {
+  Widget _row(Buddy b, int k, {int? xp}) {
     final top = list3[min(k, 3)];
     return Container(
       margin: const EdgeInsets.only(bottom: 9),
@@ -183,6 +197,8 @@ class _FriendsScreenState extends State<FriendsScreen> {
         const SizedBox(width: 12),
         Expanded(
           child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: b.me || tab != 0 ? null : () => _friendSheet(b),
             onLongPress: b.me ? null : () => _remove(b),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(b.me ? '${b.name} (تو)' : b.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: AppColors.fg)),
@@ -198,8 +214,8 @@ class _FriendsScreenState extends State<FriendsScreen> {
             ]),
           ),
         ),
-        Text('\u2066${b.xp} XP\u2069', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: AppColors.goldText)),
-        if (!b.me && !b.today) ...[const SizedBox(width: 10), _nudge(b)],
+        Text('\u2066${xp ?? b.xp} XP\u2069', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: AppColors.goldText)),
+        if (!b.me && tab == 0) ...[const SizedBox(width: 10), _say(b)] else if (!b.me && !b.today) ...[const SizedBox(width: 10), _nudge(b)],
       ]),
     );
   }
@@ -233,6 +249,51 @@ class _FriendsScreenState extends State<FriendsScreen> {
           child: Opacity(opacity: b.nudged ? 0.4 : 1, child: EmojiPic(b.nudged ? '✅' : '👋', size: 26)),
         ),
       );
+
+  /// 💬 دوگمەیا نامەیان (+ ژمارا نەخواندی)
+  Widget _say(Buddy b) => SizedBox(
+        width: 46,
+        height: 46,
+        child: Stack(clipBehavior: Clip.none, children: [
+          Positioned.fill(
+            child: Pressable(
+              onTap: () => _friendSheet(b),
+              face: AppColors.accent,
+              lip: lipOf(AppColors.accent),
+              radius: 14,
+              padding: EdgeInsets.zero,
+              alignment: Alignment.center,
+              child: const Icon(Icons.chat_bubble_rounded, color: Colors.white, size: 23),
+            ),
+          ),
+          if (b.unread > 0)
+            Positioned(
+              top: -5,
+              left: -5,
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
+                decoration: BoxDecoration(color: AppColors.red, borderRadius: BorderRadius.circular(10), border: Border.all(color: AppColors.card, width: 2)),
+                child: Text(kuNum(b.unread), style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w900)),
+              ),
+            ),
+        ]),
+      );
+
+  void _friendSheet(Buddy b) {
+    Sfx.tap();
+    showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: AppColors.card,
+      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(28))),
+      builder: (c) => _FriendSheet(
+        b: b,
+        onNudge: b.nudged || b.today ? null : () => _run('n${b.id}', () => s.nudge(b.id), done: 'هاندان بۆ ${b.name} هاتە هنارتن 👋'),
+        onDuel: s.duel == null ? () => _run('d', () => s.askDuel(b.id), done: 'داخواز بۆ ${b.name} هاتە هنارتن ⚔️', ok: Sfx.star) : null,
+        onRemove: () => _remove(b),
+      ),
+    );
+  }
 
   Future<void> _remove(Buddy b) async {
     final y = await showDialog<bool>(

@@ -24,6 +24,7 @@ import 'widgets/confetti.dart';
 import 'widgets/example_card.dart';
 import 'widgets/feedback_sheet.dart';
 import 'widgets/reward_fx.dart';
+import 'widgets/living.dart';
 import 'widgets/mascot.dart';
 import 'widgets/piko.dart';
 import 'widgets/record_button.dart';
@@ -2559,7 +2560,7 @@ class _PerfectHeroState extends State<_PerfectHero> with SingleTickerProviderSta
           decoration: BoxDecoration(
               gradient: RadialGradient(colors: [(widget.gold ? AppColors.gold : AppColors.accent).withValues(alpha: 0.30), Colors.transparent])),
           padding: const EdgeInsets.symmetric(horizontal: 24),
-          child: Image(image: widget.char.img('happy_full'), height: 220),
+          child: LiveChar(char: widget.char, pose: 'happy_full', height: 220, loop: true, shadow: true),
         ),
       );
 }

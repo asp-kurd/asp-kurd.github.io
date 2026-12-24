@@ -357,7 +357,7 @@ class _LearnPathState extends State<_LearnPath> {
         ...buildPathItems(context, currentKey: _curKey),
         Padding(
           padding: const EdgeInsets.only(top: 18),
-          child: Center(child: Text('asp 2.24', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
+          child: Center(child: Text('asp 2.25', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
         ),
       ],
     ),

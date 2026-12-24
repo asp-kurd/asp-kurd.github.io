@@ -363,9 +363,9 @@ class ZimanProApp extends StatelessWidget {
           ]))),
       'league' => const LeaguePreviewScreen(),
       'ceremony' => const LeagueCeremony(),
-      'friends' || 'team' || 'noteam' => () {
-          SocialService.instance.demo(withTeam: d != 'noteam');
-          return FriendsScreen(tab: d == 'friends' ? 0 : 1, offline: true);
+      'friends' || 'friendspass' || 'friendsnew' || 'team' || 'noteam' => () {
+          SocialService.instance.demo(withTeam: d != 'noteam', pass: d == 'friendspass', duelOn: d != 'friendsnew');
+          return FriendsScreen(tab: d!.startsWith('friends') ? 0 : 1, offline: true);
         }(),
       'tradmin' => Directionality(
           textDirection: TextDirection.rtl,

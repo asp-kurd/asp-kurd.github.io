@@ -16,6 +16,7 @@ import 'widgets/combo.dart';
 import 'widgets/confetti.dart';
 import 'widgets/example_card.dart';
 import 'widgets/feedback_sheet.dart';
+import 'widgets/living.dart';
 import 'widgets/mascot.dart';
 import 'widgets/piko.dart';
 import 'widgets/reorder_wrap.dart';
@@ -662,7 +663,7 @@ class QuizResultScreen extends StatelessWidget {
                       child: Piko(clip: pass ? PikoClip.happy : PikoClip.coach, then: pass ? PikoClip.jump : PikoClip.idle, size: 170),
                     )
                   else
-                    Image(image: MascotChar.forUser().img(pass ? 'happy_full' : 'full'), height: 190),
+                    LiveChar(char: MascotChar.forUser(), pose: pass ? 'happy_full' : 'full', height: 190, loop: true, shadow: true),
                   EmojiPic(pct >= 90 ? '🏆' : (pass ? '🎉' : '💪'), size: 84),
                 ]),
               ),

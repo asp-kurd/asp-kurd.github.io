@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../../ui.dart';
+import 'living.dart';
 import 'mascot.dart';
 
 /// 🏆 هونەرێ لیگێ ب کۆدی (بێ وێنە): مەدال · نیشانێن باژێران · سەکۆ · چوارچووڤە
@@ -337,7 +338,7 @@ class Podium extends StatelessWidget {
       return SizedBox(
         width: w,
         child: Column(mainAxisAlignment: MainAxisAlignment.end, children: [
-          Image(image: chars[place].img(place == 0 ? 'happy_full' : 'full'), height: w * 1.25, fit: BoxFit.contain),
+          SizedBox(width: w, height: w * 1.25, child: LiveChar(char: chars[place], pose: place == 0 ? 'happy_full' : 'full', loop: true)),
           Text(names[place], maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w900)),
           const SizedBox(height: 4),
           Container(

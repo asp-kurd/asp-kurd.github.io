@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../../models.dart';
 import '../../services/rewards_service.dart';
 import '../../ui.dart';
+import 'living.dart';
 import 'mascot.dart';
 
 /// ⚡ کۆمبۆ: بەرسڤێن دروست ل دویڤ ئێک
@@ -451,7 +452,9 @@ class _ComboToastState extends State<_ComboToast> with SingleTickerProviderState
   /// 🦸 کاریکاتێر وەکی قارەمانی
   Widget _hero(double t, Size size, MascotChar char, Color accent) {
     const h = 150.0;
-    final img = Image(image: char.img(widget.style == _HeroStyle.fly ? 'fly_full' : (widget.style == _HeroStyle.drop ? 'land_full' : 'happy_full')), height: h);
+    final img = widget.style == _HeroStyle.drop
+        ? Image(image: char.img('land_full'), height: h) as Widget
+        : LiveChar(char: char, pose: widget.style == _HeroStyle.fly ? 'fly_full' : 'happy_full', height: h);
     switch (widget.style) {
       case _HeroStyle.fly:
         // ژ لایەکی دفڕیت بۆ لایێ دی ب کەپ و خەتێن لەزێ

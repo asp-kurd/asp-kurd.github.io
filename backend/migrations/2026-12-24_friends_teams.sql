@@ -1,4 +1,4 @@
--- 👥 هەڤال و تیم (ASP 2.23) — تنێ خشتەیێن نوو؛ چ خشتەیێن کەڤن ناهێنە گوهۆڕین.
+-- 👥 هەڤال و تیم (ASP 2.25) — تنێ خشتەیێن نوو؛ چ خشتەیێن کەڤن ناهێنە گوهۆڕین.
 -- دەستگەهشتن تنێ ب رێکا فەنکشنان (RPC): خشتە ب خۆ ب RLS گرتینە.
 create table if not exists public.social_profiles (
   learner_id uuid primary key references public.learners(id) on delete cascade,
@@ -44,6 +44,46 @@ create table if not exists public.nudges (
 );
 create index if not exists nudges_to on public.nudges(to_id);
 
+-- ⚔️ هەڤڕک: هەر فێرخواز ئێک هەڤالێ تایبەت (accepted_at null = هێشتا داخوازە)
+create table if not exists public.duels (
+  asker uuid primary key references public.learners(id) on delete cascade,
+  other uuid not null references public.learners(id) on delete cascade,
+  accepted_at date,
+  created_at timestamptz not null default now(),
+  check (asker <> other)
+);
+create index if not exists duels_other on public.duels(other);
+create table if not exists public.duel_claims (
+  learner_id uuid not null references public.learners(id) on delete cascade,
+  week date not null,
+  primary key (learner_id, week)
+);
+-- 💬 نامەیێن بەرهەڤ (تنێ ژمارا نامەیێ دهێتە پاراستن، چ نڤیسینا ئازاد نینە)
+create table if not exists public.cheers (
+  id bigint generated always as identity primary key,
+  from_id uuid not null references public.learners(id) on delete cascade,
+  to_id uuid not null references public.learners(id) on delete cascade,
+  key smallint not null,
+  seen boolean not null default false,
+  created_at timestamptz not null default now()
+);
+create index if not exists cheers_to on public.cheers(to_id, seen);
+create index if not exists cheers_pair on public.cheers(from_id, to_id, id);
+-- 📈 کی ل پێشیێ بوو؟ (دا ئاگەهداری تنێ دەمێ دەربازبوونێ بچیت)
+create table if not exists public.rank_seen (
+  learner uuid not null references public.learners(id) on delete cascade,
+  friend uuid not null references public.learners(id) on delete cascade,
+  week date not null,
+  ahead boolean not null,
+  primary key (learner, friend)
+);
+create index if not exists rank_seen_friend on public.rank_seen(friend);
+
+alter table public.duels enable row level security;
+alter table public.duel_claims enable row level security;
+alter table public.cheers enable row level security;
+alter table public.rank_seen enable row level security;
+revoke all on public.duels, public.duel_claims, public.cheers, public.rank_seen from anon, authenticated;
 alter table public.social_profiles enable row level security;
 alter table public.friendships enable row level security;
 alter table public.teams enable row level security;
@@ -72,6 +112,49 @@ create or replace function public._asp_person(p uuid) returns jsonb language sql
   where l.id = p
 $$;
 
+create or replace function public._asp_friends(x uuid, y uuid) returns boolean language sql stable security definer set search_path = '' as
+$$ select exists (select 1 from public.friendships where a = least(x, y) and b = greatest(x, y)) $$;
+
+create or replace function public._asp_xp(p uuid, d1 date, d2 date) returns int language sql stable security definer set search_path = '' as
+$$ select coalesce(sum(xp), 0)::int from public.activity where learner_id = p and day between d1 and d2 $$;
+
+-- ⚔️ حالێ هەڤڕکیێ بۆ من: ڤێ هەفتیێ، ئەنجامێن بەرێ، هەفتیا چوویی، و ئاگرێ هەڤپشک
+create or replace function public._asp_duel(me uuid) returns jsonb
+language plpgsql stable security definer set search_path = '' as $$
+declare
+  d public.duels; o uuid; today date := public._asp_today();
+  wk date := date_trunc('week', public._asp_today())::date;
+  w date; x int; y int; win int := 0; lose int := 0; draw int := 0; lx int; ly int; tg int := 0; k date;
+begin
+  select * into d from public.duels where me in (asker, other) and accepted_at is not null limit 1;
+  if d.asker is null then
+    select * into d from public.duels where asker = me;
+    if d.asker is null then return null; end if;
+    return public._asp_person(d.other) || jsonb_build_object('status', 'sent');
+  end if;
+  o := case when d.asker = me then d.other else d.asker end;
+  w := date_trunc('week', d.accepted_at)::date;
+  if w < wk - 7 * 60 then w := wk - 7 * 60; end if;
+  while w < wk loop
+    x := public._asp_xp(me, greatest(w, d.accepted_at), w + 6);
+    y := public._asp_xp(o, greatest(w, d.accepted_at), w + 6);
+    if x > y then win := win + 1; elsif y > x then lose := lose + 1; elsif x > 0 then draw := draw + 1; end if;
+    lx := x; ly := y;
+    w := w + 7;
+  end loop;
+  -- ئاگرێ هەڤپشک: چەند ڕۆژ ل دویڤ ئێک هەردووان خواند
+  k := today;
+  if not (public._asp_xp(me, k, k) > 0 and public._asp_xp(o, k, k) > 0) then k := k - 1; end if;
+  while tg < 400 and public._asp_xp(me, k, k) > 0 and public._asp_xp(o, k, k) > 0 loop tg := tg + 1; k := k - 1; end loop;
+  return public._asp_person(o) || jsonb_build_object(
+    'status', 'on', 'since', d.accepted_at,
+    'mine', public._asp_xp(me, greatest(wk, d.accepted_at), today),
+    'theirs', public._asp_xp(o, greatest(wk, d.accepted_at), today),
+    'wins', win, 'losses', lose, 'draws', draw, 'together', tg,
+    'last', case when lx is null or (lx = 0 and ly = 0) then null else jsonb_build_object('mine', lx, 'theirs', ly,
+      'claimed', exists (select 1 from public.duel_claims c where c.learner_id = me and c.week = wk - 7)) end);
+end $$;
+
 -- ───── هەمی تشت ب ئێک داخوازێ ─────
 create or replace function public.social_state(p_char text default null) returns jsonb
 language plpgsql security definer set search_path = '' as $$
@@ -81,6 +164,7 @@ declare
   t public.teams;
   c text;
   tries int := 0;
+  r record;
 begin
   if me is null or not exists (select 1 from public.learners where id = me) then
     return jsonb_build_object('error', 'login');
@@ -95,13 +179,31 @@ begin
   if p_char is not null then
     update public.social_profiles set char_id = left(p_char, 40) where learner_id = me and char_id is distinct from left(p_char, 40);
   end if;
+  -- 🏃 ئەگەر من هەڤالەک دەرباز کربیت: ئاگەهداریەک (بۆ هەر کەسێ هەری زێدە ئێک د ڕۆژێ دا)
+  for r in select x.f, public._asp_xp(me, wk, public._asp_today()) > public._asp_xp(x.f, wk, public._asp_today()) ahead,
+                  public._asp_xp(x.f, wk, public._asp_today()) fx, s.ahead was, s.week sw
+           from (select case when f.a = me then f.b else f.a end f from public.friendships f where me in (f.a, f.b)) x
+           left join public.rank_seen s on s.learner = me and s.friend = x.f loop
+    if r.ahead and r.was = false and r.sw = wk and r.fx > 0
+       and not exists (select 1 from public.messages m where m.learner_id = r.f and m.kind = 'pass' and m.created_at > now() - interval '20 hours') then
+      insert into public.messages(learner_id, title, body, kind)
+        values (r.f, '🏃 ' || (public._asp_person(me)->>'name') || ' ژ تە دەرباز بوو!', 'د لیستا هەڤالان دا کەفتە پێشیا تە. وانەیەک بەسە دا جهێ خۆ ڤەگەڕینی!', 'pass');
+    end if;
+    if r.was is distinct from r.ahead or r.sw is distinct from wk then
+      insert into public.rank_seen(learner, friend, week, ahead) values (me, r.f, wk, r.ahead)
+        on conflict on constraint rank_seen_pkey do update set week = excluded.week, ahead = excluded.ahead;
+    end if;
+  end loop;
   select tt.* into t from public.teams tt join public.team_members m on m.team_id = tt.id where m.learner_id = me;
   return jsonb_build_object(
     'code', c,
     'me', public._asp_person(me),
     'week', wk,
+    'duel', public._asp_duel(me),
+    'asks', coalesce((select jsonb_agg(public._asp_person(q.asker) order by q.created_at) from public.duels q where q.other = me and q.accepted_at is null), '[]'::jsonb),
     'friends', coalesce((
-      select jsonb_agg(public._asp_person(x.f) || jsonb_build_object('nudged',
+      select jsonb_agg(public._asp_person(x.f) || jsonb_build_object('unread',
+               (select count(*) from public.cheers ch where ch.from_id = x.f and ch.to_id = me and not ch.seen), 'nudged',
                exists (select 1 from public.nudges n where n.from_id = me and n.to_id = x.f and n.day = public._asp_today())))
       from (select case when f.a = me then f.b else f.a end f from public.friendships f where me in (f.a, f.b)) x), '[]'::jsonb),
     'team', case when t.id is null then null else jsonb_build_object(
@@ -136,6 +238,9 @@ declare me uuid := auth.uid();
 begin
   if me is null then return jsonb_build_object('error', 'login'); end if;
   delete from public.friendships where a = least(me, p_id) and b = greatest(me, p_id);
+  delete from public.duels where (asker = me and other = p_id) or (asker = p_id and other = me);
+  delete from public.cheers where (from_id = me and to_id = p_id) or (from_id = p_id and to_id = me);
+  delete from public.rank_seen x where (x.learner = me and x.friend = p_id) or (x.learner = p_id and x.friend = me);
   return jsonb_build_object('ok', true);
 end $$;
 
@@ -222,6 +327,113 @@ begin
   if ins = 0 then return jsonb_build_object('error', 'already'); end if;
   return jsonb_build_object('ok', true, 'dinar', 30);
 end $$;
+
+-- ⚔️ هەڤڕک: داخواز ➔ قەبیل ➔ هەر هەفتی پێشبڕکێ (ژ دووشەمبیێ)
+create or replace function public.duel_ask(p_id uuid) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare me uuid := auth.uid();
+begin
+  if me is null then return jsonb_build_object('error', 'login'); end if;
+  if p_id is null or not public._asp_friends(me, p_id) then return jsonb_build_object('error', 'notfriend'); end if;
+  if exists (select 1 from public.duels where accepted_at is not null and me in (asker, other)) then return jsonb_build_object('error', 'induel'); end if;
+  if exists (select 1 from public.duels where accepted_at is not null and p_id in (asker, other)) then return jsonb_build_object('error', 'busy'); end if;
+  if exists (select 1 from public.duels where asker = p_id and other = me) then return public.duel_answer(p_id, true); end if;
+  if exists (select 1 from public.duels where asker = me and other = p_id) then return jsonb_build_object('error', 'already'); end if;
+  insert into public.duels(asker, other) values (me, p_id)
+    on conflict (asker) do update set other = excluded.other, created_at = now(), accepted_at = null;
+  if not exists (select 1 from public.messages m where m.learner_id = p_id and m.kind = 'duel' and m.created_at > now() - interval '3 hours') then
+    insert into public.messages(learner_id, title, body, kind)
+      values (p_id, '⚔️ ' || (public._asp_person(me)->>'name') || ' دخوازیت دگەل تە پێشبڕکێیێ بکەت!', 'ڤێ هەفتیێ کی پتر XP کۆم دکەت؟ لیستا هەڤالان ڤەکە و قەبیل بکە.', 'duel');
+  end if;
+  return jsonb_build_object('ok', true);
+end $$;
+
+create or replace function public.duel_answer(p_id uuid, p_yes boolean) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare me uuid := auth.uid(); n int;
+begin
+  if me is null then return jsonb_build_object('error', 'login'); end if;
+  if not coalesce(p_yes, false) then
+    delete from public.duels where asker = p_id and other = me and accepted_at is null;
+    return jsonb_build_object('ok', true);
+  end if;
+  perform pg_advisory_xact_lock(hashtext(least(me, p_id)::text));
+  perform pg_advisory_xact_lock(hashtext(greatest(me, p_id)::text));
+  if exists (select 1 from public.duels where accepted_at is not null and me in (asker, other)) then return jsonb_build_object('error', 'induel'); end if;
+  if exists (select 1 from public.duels where accepted_at is not null and p_id in (asker, other)) then return jsonb_build_object('error', 'busy'); end if;
+  update public.duels set accepted_at = public._asp_today() where asker = p_id and other = me and accepted_at is null;
+  get diagnostics n = row_count;
+  if n = 0 then return jsonb_build_object('error', 'gone'); end if;
+  delete from public.duels where accepted_at is null and (asker in (me, p_id) or other in (me, p_id));
+  insert into public.messages(learner_id, title, body, kind)
+    values (p_id, '⚔️ ' || (public._asp_person(me)->>'name') || ' قەبیل کر!', 'پێشبڕکێیا هەوە دەستپێکر. ئەوێ پتر XP هەبیت هەتا ئێکشەمبیێ، سەرکەفتییە!', 'duel');
+  return jsonb_build_object('ok', true);
+end $$;
+
+create or replace function public.duel_end() returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare me uuid := auth.uid();
+begin
+  if me is null then return jsonb_build_object('error', 'login'); end if;
+  delete from public.duels where asker = me or (other = me and accepted_at is not null);
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- 🎁 خەلاتێ هەفتیا چوویی: سەرکەفتی ٢٥ · وەکهەڤ ١٥ · یێ دی ١٠ (ئەگەر خواندبیت). ٥٠ XP کێمترین بۆ سەرکەفتنێ
+create or replace function public.duel_claim() returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare me uuid := auth.uid(); l jsonb; x int; y int; ins int; wk date := date_trunc('week', public._asp_today())::date;
+begin
+  if me is null then return jsonb_build_object('error', 'login'); end if;
+  l := public._asp_duel(me)->'last';
+  if l is null or jsonb_typeof(l) <> 'object' then return jsonb_build_object('error', 'gone'); end if;
+  x := (l->>'mine')::int; y := (l->>'theirs')::int;
+  if x <= 0 then return jsonb_build_object('error', 'study'); end if;
+  insert into public.duel_claims(learner_id, week) values (me, wk - 7) on conflict do nothing;
+  get diagnostics ins = row_count;
+  if ins = 0 then return jsonb_build_object('error', 'already'); end if;
+  return jsonb_build_object('ok', true, 'dinar', case when x > y and x >= 50 then 25 when x = y then 15 else 10 end);
+end $$;
+
+-- 💬 نامەیێن بەرهەڤ
+create or replace function public.cheer_send(p_to uuid, p_key int) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare
+  me uuid := auth.uid();
+  txt text[] := array['👏 Super gemacht! — دەستخۆش!', '💪 Du schaffst das! — تو دشێی!', '🔥 Weiter so! — هەر وەسا بەردەوام بە!', '👋 Hallo! Wie geht''s? — سلاڤ! چاوانی؟',
+    '😄 Mir geht''s gut! — ئەز باشم!', '📚 Lernen wir zusammen? — پێکڤە بخوینین؟', '✅ Ja, gern! — بەلێ، ب کەیفخۆشی!', '⏰ Später! — پاشی!',
+    '🏃 Ich hole dich ein! — ئەز دێ گەهمە تە!', '🤩 Heute gewinne ich! — ئەڤرۆ ئەز دێ سەرکەڤم!', '🎉 Herzlichen Glückwunsch! — پیرۆزە!', '❤️ Danke! — سوپاس!'];
+begin
+  if me is null then return jsonb_build_object('error', 'login'); end if;
+  if p_to is null or not public._asp_friends(me, p_to) then return jsonb_build_object('error', 'notfriend'); end if;
+  if p_key is null or p_key < 1 or p_key > array_length(txt, 1) then return jsonb_build_object('error', 'bad'); end if;
+  if (select count(*) from public.cheers where from_id = me and to_id = p_to and created_at > now() - interval '24 hours') >= 20 then
+    return jsonb_build_object('error', 'limit');
+  end if;
+  -- ئاگەهداری تنێ ئەگەر د ١٠ خولەکێن چوویی دا چ نەهاتبیت (دا گەلەک نەبن)
+  if not exists (select 1 from public.cheers where from_id = me and to_id = p_to and created_at > now() - interval '10 minutes') then
+    insert into public.messages(learner_id, title, body, kind)
+      values (p_to, '💬 ' || (public._asp_person(me)->>'name'), txt[p_key], 'cheer');
+  end if;
+  insert into public.cheers(from_id, to_id, key) values (me, p_to, p_key);
+  delete from public.cheers where created_at < now() - interval '60 days' and me in (from_id, to_id);
+  return jsonb_build_object('ok', true);
+end $$;
+
+create or replace function public.cheer_list(p_with uuid) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare me uuid := auth.uid(); o jsonb;
+begin
+  if me is null then return jsonb_build_object('error', 'login'); end if;
+  select coalesce(jsonb_agg(jsonb_build_object('k', q.key, 'me', q.from_id = me, 'at', q.created_at) order by q.id), '[]'::jsonb) into o
+    from (select * from public.cheers where (from_id = me and to_id = p_with) or (from_id = p_with and to_id = me) order by id desc limit 40) q;
+  update public.cheers set seen = true where from_id = p_with and to_id = me and not seen;
+  return jsonb_build_object('ok', true, 'items', o);
+end $$;
+
+revoke all on function public._asp_friends(uuid, uuid), public._asp_xp(uuid, date, date), public._asp_duel(uuid) from public, anon, authenticated;
+revoke all on function public.duel_ask(uuid), public.duel_answer(uuid, boolean), public.duel_end(), public.duel_claim(), public.cheer_send(uuid, int), public.cheer_list(uuid) from public, anon;
+grant execute on function public.duel_ask(uuid), public.duel_answer(uuid, boolean), public.duel_end(), public.duel_claim(), public.cheer_send(uuid, int), public.cheer_list(uuid) to authenticated;
 
 revoke all on function public._asp_today(), public._asp_code(int), public._asp_person(uuid) from public, anon, authenticated;
 revoke all on function public.social_state(text), public.friend_add(text), public.friend_remove(uuid), public.nudge_send(uuid),
