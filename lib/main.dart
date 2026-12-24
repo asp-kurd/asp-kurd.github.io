@@ -456,6 +456,7 @@ class ZimanProApp extends StatelessWidget {
       scrollBehavior: const AspScroll(),
       builder: (context, child) => WideShell(child: child ?? const SizedBox.shrink()), // 🖥️ شاشەیێن مەزن
       home: (adminMode ? const AdminEntry() : null) ?? _demo() ?? _bookLink() ?? _start(),
+      ),
     );
   }
 }
