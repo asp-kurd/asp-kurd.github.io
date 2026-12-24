@@ -8,6 +8,8 @@ import { send, type Sub, vapidKeys } from "./webpush.ts";
 const BASE = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const H = { apikey: KEY, Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" };
 const CONTACT = "https://asp-poya.com"; // بۆ Apple/Google: خودانێ ئاگەهداریان
+// کلیلا گشتی (هەمان یا lib/config.dart)
+const PUB = "BKA7MxlgyAAeqpH2XfLsbFtw2qRCdqwJB0InMLm3i8o8Kcux8O55-G5N9dHO8x5GwZA0ewGzia18f8yqWd6yERo";
 const COLS = "id,name,push_sub,native_lang,streak,last_study_date,created_at";
 
 async function rest(path: string, init: RequestInit = {}) {
@@ -94,7 +96,11 @@ async function reminders(dry: boolean) {
       method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=representation" },
       body: JSON.stringify({ learner_id: l.id, kind: p.kind, slot: p.slot }),
     });
-    if (r?.length && await push(l, { title: p.title, body: p.body, tag: p.kind, icon: p.icon }, p.ttl)) n++;
+    if (!r?.length) return;
+    if (await push(l, { title: p.title, body: p.body, tag: p.kind, icon: p.icon }, p.ttl)) { n++; return; }
+    // نەگەهشت ➔ تۆمارێ ژێببە دا پشتی ٥ خولەکان دیسا هەول بدەت
+    const q = new URLSearchParams({ learner_id: `eq.${l.id}`, kind: `eq.${p.kind}`, slot: `eq.${p.slot}` });
+    await rest(`push_log?${q}`, { method: "DELETE" });
   });
   return dry ? { day: local(now).day, would: list } : { reminders: n };
 }
@@ -104,7 +110,7 @@ Deno.serve(async (req) => {
     const sec: { key: string; value: string }[] = await rest("app_secrets?key=in.(vapid_private,notify_key)&select=key,value");
     const get = (k: string) => sec.find((s) => s.key === k)?.value;
     if (!get("notify_key") || req.headers.get("x-notify-key") !== get("notify_key")) return new Response("no", { status: 401 });
-    vapid ??= await vapidKeys(get("vapid_private")!);
+    vapid ??= await vapidKeys(get("vapid_private")!, PUB);
     const q = await req.json().catch(() => ({}));
     if (q.type === "message") return Response.json(await messages(Number(q.id)));
     if (q.dry) return Response.json(await reminders(true));

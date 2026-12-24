@@ -24,7 +24,7 @@ const kp = generateKeyPairSync("ec", { namedCurve: "prime256v1" });
 const jwk = kp.privateKey.export({ format: "jwk" });
 const der = (type: "pkcs8" | "sec1", format: "pem" | "der") => kp.privateKey.export({ type, format } as any);
 for (const f of [jwk.d!, der("pkcs8", "pem") as string, der("sec1", "pem") as string, (der("pkcs8", "der") as Buffer).toString("base64")]) {
-  const k = await vapidKeys(f);
+  const k = await vapidKeys(f, b64u(Buffer.concat([Buffer.from([4]), unb64u(jwk.x!), unb64u(jwk.y!)])));
   assert.equal(k.pub, b64u(Buffer.concat([Buffer.from([4]), unb64u(jwk.x!), unb64u(jwk.y!)])));
   const t = (await vapidHeader("https://web.push.apple.com/abc", k, "https://asp-poya.com")).match(/t=([^,]+)/)![1].split(".");
   assert.ok(verify("sha256", Buffer.from(t[0] + "." + t[1]), { key: kp.publicKey, dsaEncoding: "ieee-p1363" }, Buffer.from(t[2], "base64url")));

@@ -39,7 +39,7 @@ export async function encrypt(payload: string, p256dh: string, auth: string) {
 }
 
 /** کلیلا VAPID: ٣٢ بایت (base64url) یان PKCS8/SEC1 (PEM / DER ـا base64) */
-export async function vapidKeys(priv: string) {
+export async function vapidKeys(priv: string, pub: string) {
   let raw: Uint8Array = unb64u(priv.replace(/-----[^-]+-----/g, "").replace(/\s+/g, ""));
   if (raw.length !== 32) { // DER: … 02 01 01 04 20 <٣٢ بایت>
     let at = -1;
@@ -49,11 +49,12 @@ export async function vapidKeys(priv: string) {
     if (at < 0) throw new Error("vapid key format");
     raw = raw.slice(at, at + 32);
   }
-  // PKCS8 یا بێ خالا گشتی: WebCrypto خالێ ب خۆ دروست دکەت
-  const head = new Uint8Array([0x30, 0x41, 2, 1, 0, 0x30, 0x13, 6, 7, 0x2a, 0x86, 0x48, 0xce, 0x3d, 2, 1, 6, 8, 0x2a, 0x86, 0x48, 0xce, 0x3d, 3, 1, 7, 4, 0x27, 0x30, 0x25, 2, 1, 1, 4, 0x20]);
-  const key = await crypto.subtle.importKey("pkcs8", cat(head, raw) as any, { name: "ECDSA", namedCurve: "P-256" }, true, ["sign"]);
-  const j = await crypto.subtle.exportKey("jwk", key);
-  return { key, pub: b64u(cat(new Uint8Array([4]), unb64u(j.x!), unb64u(j.y!))) };
+  // خالا گشتی دڤێت د کلیلێ دا بیت: Deno (ring) بێ وێ ئیمزایێ ناکەت («InvalidEncoding»)
+  const p = unb64u(pub);
+  if (p.length !== 65 || p[0] !== 4) throw new Error("vapid public key format");
+  const jwk = { kty: "EC", crv: "P-256", d: b64u(raw), x: b64u(p.slice(1, 33)), y: b64u(p.slice(33)), ext: true };
+  const key = await crypto.subtle.importKey("jwk", jwk, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
+  return { key, pub: b64u(p) };
 }
 
 export async function vapidHeader(endpoint: string, k: { key: CryptoKey; pub: string }, contact: string, now = Date.now()) {
