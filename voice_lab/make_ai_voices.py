@@ -259,7 +259,7 @@ def kurs_texts(k, en=False):
             if german_only(a) and not q.get("audio"): out.append(a)
     for m in k.get("mails", []):
         out += [m["hi"], m["bye"]] + [s for _, t in m["body"] for s in re.split(r"(?<=[.?!])(?<!\d\.) +", t)]
-    return [t for t in (plain(x) for x in out) if t]
+    return [t for t in (plain(x) for x in out) if t and "↔" not in t]  # «big ↔ small»: ئەپ پەیڤ ب پەیڤ دخوینیت
 
 
 def _strs(s):

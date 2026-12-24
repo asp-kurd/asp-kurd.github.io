@@ -116,7 +116,7 @@ w schwer | گران / زەحمەت | v:dumbbells
 s Ich suche einen gebrauchten Schrank. | ئەز ل دۆلابەکا بکارهاتی دگەڕم.
 s Das ist ein bequemes Sofa! | ئەڤە قەنەفەیەکا راحەتە!
 s Wir haben eine moderne Küche. | مە مەتبەخەکا مۆدێرن هەیە.
-s kein / mein / dein وەکی ein: Das ist mein neuer Computer. | ئەڤە کۆمپیوتەرێ منێ نوویە.
+s Das ist mein neuer Computer. | ئەڤە کۆمپیوتەرێ منێ نوویە. (kein، mein، dein وەکی ein)
 ! پشتی kein و mein د کۆ دا -en: keine groß**en** Zimmer، meine neu**en** Schuhe.
 d
  Zana: Schau mal, eine schöne Lampe! | بنێڕە، چرایەکا جوان!
