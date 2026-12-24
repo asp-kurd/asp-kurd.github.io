@@ -393,3 +393,25 @@ class RowCard extends StatelessWidget {
         ]),
       );
 }
+
+/// 👤 وێنەیێ ئەدمینی (Poya) د بازنەکێ زێڕی دا، لۆگۆیا ASP ل پشت
+class AdminAvatar extends StatelessWidget {
+  final double size;
+  const AdminAvatar({super.key, this.size = 56});
+  @override
+  Widget build(BuildContext context) => Semantics(
+        label: 'ئەدمینێ ASP',
+        image: true,
+        child: Container(
+          width: size,
+          height: size,
+          padding: EdgeInsets.all((size * .035).clamp(1.6, 4)),
+          decoration: BoxDecoration(
+            shape: BoxShape.circle,
+            gradient: goldGrad,
+            boxShadow: [BoxShadow(color: goldDeep.withValues(alpha: .5), blurRadius: size * .2, spreadRadius: -size * .03)],
+          ),
+          child: ClipOval(child: Image.asset('assets/img/ui/admin.webp', fit: BoxFit.cover, filterQuality: FilterQuality.medium)),
+        ),
+      );
+}

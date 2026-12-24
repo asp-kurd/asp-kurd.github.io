@@ -1,0 +1,43 @@
+"""⏱️ دەستپێکا ئەپی ل iPhone (WebKit)، Android و کۆمپیوتەری: جارا ئێکێ، جارا دووێ (ژ کاشێ)، بێ ئینتەرنێت، و وەشانەکا نوو"""
+import os, subprocess, time
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+out = "/tmp/shots"; os.makedirs(out, exist_ok=True)
+U = "http://localhost:8080/"
+INIT = """window.__ev=[];var T=function(){return Math.round(performance.now())};
+window.addEventListener('flutter-first-frame',function(){__ev.push('frame='+T())});
+new MutationObserver(function(){var e=document.getElementById('asp-splash');
+ if(e&&!window.__s){window.__s=1;__ev.push('splash='+T());var w=0;setInterval(function(){var c=document.querySelector('#asp-splash .c');if(c){var r=c.getBoundingClientRect(),p=Math.round(1000*r.width/innerWidth);if(p!==w){w=p;__ev.push('w='+p+'@'+T())}}},30)}
+ if(!e&&window.__s&&!window.__g){window.__g=1;__ev.push('gone='+T())}}).observe(document,{childList:true,subtree:true});"""
+log = []
+def run(cx, tag, url=U, shots=False, offline=False):
+    pg = cx.new_page(); errs = []
+    pg.on("pageerror", lambda e: errs.append(str(e)[:160])); pg.add_init_script(INIT)
+    if offline: cx.set_offline(True)
+    t = time.time()
+    try:
+        pg.goto(url, wait_until="commit", timeout=60000)
+        if shots:
+            for i in range(6):
+                pg.screenshot(path=f"{out}/start_{tag}_{i}.png"); time.sleep(.12)
+        for _ in range(300):
+            if pg.evaluate("!!window.__g"): break
+            time.sleep(.1)
+        ev = pg.evaluate("window.__ev.join(' ')"); time.sleep(3)
+        pg.screenshot(path=f"{out}/start_{tag}_end.png")
+        log.append(f"{tag:22} {ev} sw={pg.evaluate('!!(navigator.serviceWorker&&navigator.serviceWorker.controller)')} url={pg.url[-40:]} err={errs[:3]}")
+    except Exception as e: log.append(f"{tag:22} FAIL {str(e)[:200]} err={errs[:3]}")
+    if offline: cx.set_offline(False)
+    pg.close()
+with sync_playwright() as p:
+    for eng, dev, name in ((p.webkit, "iPhone 13 Pro Max", "iphone"), (p.chromium, "Pixel 7", "android"), (p.chromium, None, "computer")):
+        args = {} if eng is p.webkit else {"args": ["--use-gl=swiftshader", "--enable-unsafe-swiftshader"]}
+        b = eng.launch(**args)
+        cx = b.new_context(**(p.devices[dev] if dev else {"viewport": {"width": 1366, "height": 768}}))
+        bid = Path("build/web/build_id.txt"); old = bid.read_text()
+        run(cx, name + "_1", shots=True); run(cx, name + "_2"); run(cx, name + "_3")
+        run(cx, name + "_offline", offline=True)
+        bid.write_text("newbuild123"); run(cx, name + "_newver"); run(cx, name + "_after"); bid.write_text(old)
+        b.close()
+Path(out, "start.txt").write_text("\n".join(log)); print("\n".join(log))

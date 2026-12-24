@@ -38,10 +38,11 @@ jobs:
         timeout-minutes: 20
         run: |
           pip install -q playwright
-          python3 -m playwright install --with-deps chromium > /tmp/pw.log 2>&1
+          python3 -m playwright install --with-deps chromium webkit > /tmp/pw.log 2>&1
           nohup python3 .github/scripts/gzip_server.py 8080 build/web > /tmp/http.log 2>&1 &
           for k in $(seq 1 20); do curl -sf http://127.0.0.1:8080/ >/dev/null && break; sleep 1; done
           python3 .github/scripts/preview_shots.py
+          python3 .github/scripts/start_test.py || true
           (cd build/web && du -a . | sort -rn | head -60) > /tmp/shots/sizes.txt
           cd /tmp/shots && git init -q && git checkout -q -b shots-${GITHUB_REF_NAME} && git add . \
             && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "shots ${GITHUB_SHA::7}" \

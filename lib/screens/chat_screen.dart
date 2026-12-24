@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../royal.dart';
 import '../services/backend.dart';
 import '../ui.dart';
 
@@ -12,7 +13,10 @@ class ChatScreen extends StatefulWidget {
   /// null = فێرخواز (گفتوگۆیا من)؛ ئەگەر نە: ئەدمین دگەل ڤی فێرخوازی
   final String? learnerId;
   final String? name;
-  const ChatScreen({super.key, this.learnerId, this.name});
+
+  /// 🧪 بۆ وێنەیێن پشکنینێ (بێ ئینتەرنێت)
+  final List<(String, bool)>? demo;
+  const ChatScreen({super.key, this.learnerId, this.name, this.demo});
 
   bool get admin => learnerId != null;
 
@@ -40,6 +44,12 @@ class _ChatScreenState extends State<ChatScreen> {
   @override
   void initState() {
     super.initState();
+    final d = widget.demo;
+    if (d != null) {
+      msgs = [for (var i = 0; i < d.length; i++) _Msg(i, d[i].$1, d[i].$2, true, DateTime.now())];
+      loading = false;
+      return;
+    }
     _load();
     _poll = Timer.periodic(const Duration(seconds: 8), (_) => _load(silent: true));
   }
@@ -162,12 +172,10 @@ class _ChatScreenState extends State<ChatScreen> {
       child: Scaffold(
         appBar: AppBar(
           title: Row(children: [
-            CircleAvatar(
-              radius: 18,
-              backgroundColor: AppColors.chip,
-              backgroundImage: admin ? null : const AssetImage('assets/brand/logo.png'),
-              child: admin ? Text((widget.name ?? '?').characters.first) : null,
-            ),
+            if (admin)
+              CircleAvatar(radius: 18, backgroundColor: AppColors.chip, child: Text((widget.name ?? '?').characters.first))
+            else
+              const AdminAvatar(size: 46),
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -204,8 +212,8 @@ class _ChatScreenState extends State<ChatScreen> {
                             child: Padding(
                               padding: const EdgeInsets.all(30),
                               child: Column(mainAxisSize: MainAxisSize.min, children: [
-                                const EmojiPic('💬', size: 65),
-                                const SizedBox(height: 10),
+                                if (admin) const EmojiPic('💬', size: 65) else const AdminAvatar(size: 168),
+                                const SizedBox(height: 18),
                                 Text(admin ? 'هێشتا چ نامە نینن' : 'پرسیار، پێشنیار یان کێشەیەک هەیە؟\nنامەکێ بۆ ئەدمینی بنڤیسە 👇',
                                     textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg60, height: 1.6)),
                               ]),
@@ -260,10 +268,22 @@ class _ChatScreenState extends State<ChatScreen> {
 
   Widget _bubble(_Msg m) {
     final mine = widget.admin ? !m.fromLearner : m.fromLearner;
+    final box = _box(m, mine);
+    // 👤 بەرسڤا ئەدمینی: وێنەیێ وی ل تەنشتێ
+    if (widget.admin || mine) return box;
+    return Row(mainAxisAlignment: MainAxisAlignment.end, crossAxisAlignment: CrossAxisAlignment.end, children: [
+      Flexible(child: box),
+      const SizedBox(width: 7),
+      const Padding(padding: EdgeInsets.only(bottom: 4), child: AdminAvatar(size: 38)),
+    ]);
+  }
+
+  Widget _box(_Msg m, bool mine) {
     final color = mine ? AppColors.accent : AppColors.card;
     return Align(
       // RTL: یێن من ل لایێ راستێ
       alignment: mine ? AlignmentDirectional.centerStart : AlignmentDirectional.centerEnd,
+      widthFactor: mine ? null : 1,
       child: GestureDetector(
         onLongPress: widget.admin ? () => _delete(m) : null,
         child: Container(

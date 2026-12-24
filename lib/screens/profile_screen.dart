@@ -104,7 +104,7 @@ class ProfileScreen extends StatelessWidget {
                     Badge(
                       isLabelVisible: Backend.instance.chatUnread > 0,
                       label: Text('${Backend.instance.chatUnread}'),
-                      child: const EmojiPic('💬', size: 54),
+                      child: const AdminAvatar(size: 74),
                     ),
                     const SizedBox(width: 12),
                     Expanded(

@@ -320,6 +320,7 @@ class ZimanProApp extends StatelessWidget {
       'admintree' => const Scaffold(body: TreeEditor()),
       'chat' => const ChatScreen(),
       'settings' => const SettingsScreen(),
+      'chat' => ChatScreen(demo: Uri.base.queryParameters['e'] == '1' ? const [] : const [('سلاڤ! ئەز چاوا دەنگی هێدی دکەم؟', true), ('سلاڤ! ل 🐢 بدە، دێ پەیڤ ب پەیڤ خوینیت 😊', false), ('گەلەک سوپاس!', true), ('ب خێر بێی، هەر پرسیارەک هەبیت بنڤیسە.', false)]),
       'piko' => const _PikoDemo(),
       'pikovid' => const _PikoVideoDemo(),
       'bookpractice' => QuizScreen(examId: 'demo', title: '🏋️ demo', questions: bookPractice(bookChapters[int.tryParse(Uri.base.queryParameters['ch'] ?? '') ?? 5], seed: 3)),

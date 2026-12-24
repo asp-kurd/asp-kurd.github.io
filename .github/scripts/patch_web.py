@@ -5,7 +5,7 @@ from pathlib import Path
 
 m = Path("web/manifest.json")
 d = json.loads(m.read_text(encoding="utf-8"))
-d.update(name="ASP", short_name="ASP", background_color="#131F24", theme_color="#131F24",
+d.update(name="ASP", short_name="ASP", background_color="#040C20", theme_color="#040C20",
          description="فێربوونا ئەلمانی ب کوردی بادینی — Deutsch · English · Badini", orientation="portrait")
 m.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -15,12 +15,12 @@ s = re.sub(r"<title>.*?</title>", "<title>ASP</title>", s, flags=re.S)
 s = re.sub(r'(name="apple-mobile-web-app-title" content=")[^"]*', r"\1ASP", s)
 extra = ('  <meta name="apple-mobile-web-app-capable" content="yes">\n'
          '  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">\n'
-         '  <meta name="theme-color" content="#131F24">\n'
-         '  <style>html,body{background:#0d0507;margin:0}</style>\n')
+         '  <meta name="theme-color" content="#040C20">\n'
+         '  <style>html,body{background:#061230;margin:0}</style>\n')
 # 📐 viewport ژ دەستپێکێ (وەکی یێ Flutter) ➔ شاشا دەستپێکێ ناهێتە مەزنکرن/بچووککرن (نابەزیت)
 if 'name="viewport"' not in s:
     s = s.replace("<head>", '<head>\n  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">', 1)
-s = s.replace("<style>body{background:#131F24}</style>", "<style>html,body{background:#0d0507;margin:0}</style>")
+s = s.replace("<style>body{background:#040C20}</style>", "<style>html,body{background:#061230;margin:0}</style>")
 # 🖤 iPhone: وێنەیێ دەستپێکێ (هەمان رەنگ) ل جهێ شاشا رەش
 _sl = Path("branding/web/splash/startup_links.html")
 if _sl.exists() and "apple-touch-startup-image" not in s:
@@ -85,16 +85,25 @@ if "__aspOAuth" not in s:
     i.write_text(s, encoding="utf-8")
     print("oauth hash capture added")
 
-# ✨ شاشا دەستپێکێ (ASP-POYA): هەر جارا ئەپ ڤەدبیت، هەتا Flutter ئامادە دبیت (کێمتر نە ژ ~٣ چرکان)
+# ✨ شاشا دەستپێکێ (ASP-POYA): هەر جارا ئەپ ڤەدبیت، هەتا Flutter ئامادە دبیت (ئامادە بوو ➔ ئێکسەر ڤەدبیت)
 SP = Path("branding/web/splash")
+
+
+def _splash():
+    """وێنە د ناڤ HTML دا (data:) ➔ دگەل ئێکەم پەڕێ دیار دبیت، بێ داخوازەکا دی"""
+    import base64
+    b = base64.b64encode((SP / "intro.webp").read_bytes()).decode()
+    return (SP / "splash.html").read_text(encoding="utf-8").replace("splash/intro.webp", "data:image/webp;base64," + b)
+
+
 if SP.exists():
     Path("web/splash").mkdir(parents=True, exist_ok=True)
     for f in SP.iterdir():
-        if f.name != "splash.html":
+        if f.name not in ("splash.html", "intro.webp"):
             shutil.copy(f, Path("web/splash") / f.name)
     s = i.read_text(encoding="utf-8")
     if "asp-splash" not in s:
-        s = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + (SP / "splash.html").read_text(encoding="utf-8"), s, count=1)
+        s = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + _splash(), s, count=1)
         i.write_text(s, encoding="utf-8")
         print("splash added")
 

@@ -71,6 +71,7 @@ Future<void> _clearFlutterCache() async {
   try {
     final keys = (await web.window.caches.keys().toDart).toDart;
     for (final k in keys) {
+      if (k.toDart.startsWith('asp-media')) continue; // 🔊 دەنگ و فۆنت (ناڤ = ناڤەرۆک) ➔ جارەکا دی ناهێنە داگرتن
       await web.window.caches.delete(k.toDart).toDart;
     }
   } catch (_) {}

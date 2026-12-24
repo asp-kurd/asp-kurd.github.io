@@ -1,17 +1,19 @@
 // ASP — 📶 کار کرن بێ ئینتەرنێت و ب ئینتەرنێتا لاواز
 // - دەنگ، وێنە، فۆنت و CanvasKit: ئێک جار ژ ئینتەرنێتێ ➔ پاشان ژ سەر مۆبایلێ (بێ بارکرنەکا دی)
-// - پەڕ، کۆد و JSON: هەردەم یا نوو ژ ئینتەرنێتێ؛ ئەگەر ئینتەرنێت نەبیت ➔ یا پاراستی
+// - پەڕ، کۆد و JSON: ⚡ ئێکسەر ژ سەر مۆبایلێ (ئەپ بێ ل هیڤیبوونێ ڤەدبیت). ل پشتێ build_id.txt دهێتە پشکنین:
+//   وەشانەکا نوو هەبیت ➔ یا کەڤن دهێتە ژێبرن؛ updater ئێکسەر یا نوو بار دکەت (و ئەگەر نەشیا: جارا بهێت)
 // - Supabase و ماڵپەڕێن دی: دەست لێ نادەین
 const V = 'asp-v1';
 const MEDIA = 'asp-media-v1'; // دەنگ (ناڤ = hash ـا نڤیسینێ ➔ هەرگیز ناگوهۆڕیت)
 const PICS = 'asp-pics-v1'; // وێنە (دبیت بهێنە گوهۆڕین ➔ ل پشتێ نوو دبن)
-const SHELL = 'asp-shell-v1'; // index.html, main.dart.js, JSON …
+const SHELL = 'asp-shell-v2'; // index.html, main.dart.js, JSON …
+const META = 'asp-meta-v1'; // ناسناما وەشانێ
 const MAX_MEDIA = 4000; // ~٧٠ MB
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    const keep = [MEDIA, PICS, SHELL];
+    const keep = [MEDIA, PICS, SHELL, META];
     for (const k of await caches.keys()) if (!keep.includes(k)) await caches.delete(k);
     await self.clients.claim();
   })());
@@ -27,6 +29,7 @@ function kind(url) {
     if (url.hostname === 'fonts.gstatic.com') return 'media';
     return null;
   }
+  if (p.endsWith('/build_id.txt')) return null; // هەردەم ژ ئینتەرنێتێ
   if (p.startsWith('/asp-sw.js') || p.startsWith('/push-sw.js') || p.includes('/push/')) return null;
   // فۆنتا ئایکۆنان و CanvasKit ـا ناڤخۆیی دگەل هەر وەشانەکێ دگوهۆڕن (هەمان ناڤ) ➔ هەردەم یا نوو
   if (p.includes('MaterialIcons') || p.includes('/canvaskit/')) return 'shell';
@@ -62,20 +65,47 @@ async function staleWhileRevalidate(req) {
   return hit || net;
 }
 
-async function networkFirst(req) {
+// پەڕ ب ناڤێ خۆ دهێتە پاراستن (?f=… ?h=… گرنگ نینن)؛ ?v=… = داخوازا وەشانا نوو ➔ ئینتەرنێت
+function shellKey(req, url) {
+  return req.mode === 'navigate' ? url.origin + url.pathname : req;
+}
+
+async function shell(req, url) {
   const c = await caches.open(SHELL);
+  const key = shellKey(req, url);
+  const force = req.mode === 'navigate' && url.searchParams.has('v');
+  const hit = await c.match(key);
+  if (hit && !force) return hit;
   try {
-    const res = await Promise.race([
-      fetch(req),
-      new Promise((_, rej) => setTimeout(() => rej(new Error('slow')), 6000)),
-    ]);
-    if (res.ok) c.put(req, res.clone()).catch(() => {});
+    // no-cache: پشتڕاست ب کو یا نوویە (دا یا کەڤن ژ کاشێ وەبگەڕی نەهێتە پاراستن)
+    const res = req.mode === 'navigate'
+      ? await fetch(url.href, { cache: 'no-cache', credentials: 'same-origin' })
+      : await fetch(req, { cache: 'no-cache' });
+    if (res.ok && res.status === 200 && !res.redirected) c.put(key, res.clone()).catch(() => {});
     return res;
   } catch (e) {
-    const hit = (await c.match(req)) || (req.mode === 'navigate' ? await c.match('/', { ignoreSearch: true }) : null);
     if (hit) return hit;
-    return fetch(req); // دیسا تاقی بکە (دبیت ئینتەرنێت زڤڕیبیت)
+    const home = req.mode === 'navigate' ? await c.match(url.origin + '/') : null;
+    if (home) return home;
+    throw e;
   }
+}
+
+// 🔄 ل پشتێ: ئایا وەشانەکا نوو هەیە؟ ➔ کاشێ کەڤن ژێببە (دا جارا بهێت پشتڕاست یا نوو بهێت)
+async function checkBuild() {
+  try {
+    const r = await fetch('/build_id.txt?sw=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) return;
+    const id = (await r.text()).trim();
+    if (!id || id.length > 64) return;
+    const c = await caches.open(META);
+    const old = await c.match('/__build');
+    const prev = old ? await old.text() : '';
+    if (prev !== id) {
+      if (prev) await caches.delete(SHELL);
+      await c.put('/__build', new Response(id));
+    }
+  } catch (_) {}
 }
 
 self.addEventListener('fetch', (e) => {
@@ -87,5 +117,8 @@ self.addEventListener('fetch', (e) => {
   if (!k) return;
   if (k === 'media') e.respondWith(cacheFirst(req));
   else if (k === 'pics') e.respondWith(staleWhileRevalidate(req));
-  else e.respondWith(networkFirst(req));
+  else {
+    e.respondWith(shell(req, url));
+    if (req.mode === 'navigate') e.waitUntil(checkBuild());
+  }
 });
