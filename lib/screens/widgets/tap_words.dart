@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../../data/glossary.dart';
 import '../../models.dart';
 import '../../ui.dart';
+import '../../wide.dart';
 
 /// 👆 رستەیەک کو هەر پەیڤەکا وێ دهێتە تبلکرن ➔ رامان + ئارتیکل (وەکی تێبینیەک ل سەر پەیڤێ)
 /// [before]/[after]: پارچەیێن دی یێن هەمان دەقی (بۆ نموونە جهێ ڤالا)
@@ -82,6 +83,7 @@ class TapWords extends StatefulWidget {
     final overlay = Overlay.maybeOf(context, rootOverlay: true);
     if (overlay == null) return;
     final size = MediaQuery.of(context).size;
+    at = toApp(context, at); // 🖥️
     const w = 250.0;
     final left = (at.dx - w / 2).clamp(12.0, size.width - w - 12.0);
     final above = at.dy > 230;

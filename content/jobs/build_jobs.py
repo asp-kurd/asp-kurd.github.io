@@ -258,6 +258,24 @@ Wir wechseln das Öl. | ئەم زەیتێ دگوهۆڕین. | We'll change the o
 Das Auto ist morgen fertig. | ترومبێل سوبەهی ئامادە دبیت. | The car will be ready tomorrow.
 Der Reifen hat keine Luft. | با د تایەی دا نینە. | The tyre has no air.
 """),
+ ("bewerbung", "💼", "ل کاری دگەڕم", "Arbeit suchen", "Finding a job", """
+die Stelle | جهێ کاری | دی شتێلە | the position | 📌
+die Bewerbung | داخوازا کاری | دی بێڤێربونگ | the application | 📨
+der Lebenslauf | ژیاننامە (CV) | دێر لێبنسلاوف | the CV | 📄
+das Vorstellungsgespräch | هەڤپەیڤینا کاری | داس فۆرشتێلونگسگەشپرێش | the job interview | 🤝
+der Chef | رێڤەبەر | دێر شێف | the boss | 🧑‍💼
+der Vertrag | گرێبەست | دێر فێرتراگ | the contract | 📝
+das Gehalt | مووچە | داس گەهالت | the salary | 💶
+die Erfahrung | شارەزایی | دی ئێرفارونگ | the experience | ⭐
+das Zeugnis | باوەرنامە | داس تسۆیگنیس | the certificate | 🎓
+die Arbeitszeit | دەمێ کاری | دی ئاربایتستسایت | the working hours | ⏰
+""", """
+Ich suche Arbeit. | ئەز ل کارەکی دگەڕم. | I'm looking for work.
+Ist die Stelle noch frei? | ئەرێ جهێ کاری هێشتا یێ ڤالایە؟ | Is the position still open?
+Ich habe zwei Jahre Erfahrung. | شارەزاییا دو سالان ل دەف من هەیە. | I have two years of experience.
+Wann kann ich anfangen? | کەنگی دشێم دەستپێبکەم؟ | When can I start?
+Hier ist mein Lebenslauf. | ئەڤە ژیاننامەیا منە. | Here is my CV.
+"""),
 ]
 
 def rows(block, n):

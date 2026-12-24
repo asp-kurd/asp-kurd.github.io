@@ -450,4 +450,37 @@ Poya | Was kostet die Reparatur? | چاککرن ب چەندە؟
 Mechaniker | Ungefähr zweihundert Euro. Das Auto ist morgen fertig. | نێزیکی دوو سەد یۆرۆ. ترومبێل سوبەهی ئامادە دبیت.
 Poya | Gut, dann bis morgen. | باشە، ئێدی هەتا سوبەهی.
 """),
+"bewerbung": ("""
+die Firma | کۆمپانیا | دی فیرما | the company | 🏢
+der Kollege | هەڤکار | دێر کۆلێگە | the colleague | 🧑‍🤝‍🧑
+der Urlaub | مۆلەت | دێر ئوورلاوب | the holiday | 🏖️
+die Pause | بێهنڤەدان | دی پاوزە | the break | ☕
+die Ausbildung | فێربوونا پیشەیی | دی ئاوسبیلدونگ | the vocational training | 🛠️
+sich bewerben | داخوازا کاری کرن | زیش بێڤێربن | to apply | 📤
+anfangen | دەستپێکرن | ئانفانگن | to start | 🚀
+verdienen | پارە ب دەستڤەئینان | فێردینن | to earn | 💰
+unterschreiben | واژۆ کرن | ئونتەرشرایبن | to sign | ✍️
+anrufen | تەلەفۆن کرن | ئانڕووفن | to call | 📞
+pünktlich | ل دەمێ خۆ | پوونکتلیش | on time | ⏱️
+freundlich | دلخۆش و ب رێز | فرۆیندلیش | friendly | 😊
+fleißig | خەباتکەر | فلایسیش | hard-working | 💪
+wichtig | گرنگ | ڤیشتیش | important | ❗
+frei | ڤالا / ئازاد | فرای | free | ✅
+""", """
+Ich rufe wegen der Stelle an. | ئەز ژ بەر جهێ کاری تەلەفۆنێ دکەم. | I'm calling about the position.
+Ich spreche Kurdisch und ein bisschen Deutsch. | ئەز ب کوردی و کێمەک ب ئەلمانی دئاخڤم. | I speak Kurdish and a little German.
+Ich möchte Vollzeit arbeiten. | ئەز دخوازم ب دەوامەکا تەمام کار بکەم. | I'd like to work full-time.
+Wie sind die Arbeitszeiten? | دەمێن کاری چاوانە؟ | What are the working hours?
+Wie viel verdiene ich im Monat? | د هەیڤەکێ دا چەند وەردگرم؟ | How much do I earn per month?
+Ich lerne schnell. | ئەز زوی فێر دبم. | I learn quickly.
+Vielen Dank für das Gespräch. | گەلەک سوپاس بۆ هەڤپەیڤینێ. | Thank you for the interview.
+""", """
+Chefin | Guten Tag! Bitte nehmen Sie Platz. | رۆژ باش! ژ کەرەما خۆ روینن.
+Metin | Guten Tag! Danke für die Einladung. | رۆژ باش! سوپاس بۆ داخوازکرنێ.
+Chefin | Erzählen Sie bitte etwas über sich. | ژ کەرەما خۆ کێمەک ل سەر خۆ بێژن.
+Metin | Ich heiße Metin und bin 28 Jahre alt. Ich habe drei Jahre als Koch gearbeitet. | ناڤێ من مەتینە و ژیێ من ٢٨ سالە. من سێ سالان وەکی ئاشپێژ کار کرییە.
+Chefin | Sehr gut. Wann können Sie anfangen? | گەلەک باشە. کەنگی دشێن دەستپێبکەن؟
+Metin | Ich kann am Montag anfangen. | ئەز دشێم رۆژا دووشەمبی دەستپێبکەم.
+Chefin | Wunderbar! Dann machen wir einen Probetag. | نایاب! پا دێ رۆژەکا تاقیکرنێ چێکەین.
+"""),
 }

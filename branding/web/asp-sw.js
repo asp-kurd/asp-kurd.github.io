@@ -4,7 +4,9 @@
 //   وەشانەکا نوو هەبیت ➔ یا کەڤن دهێتە ژێبرن؛ updater ئێکسەر یا نوو بار دکەت (و ئەگەر نەشیا: جارا بهێت)
 // - Supabase و ماڵپەڕێن دی: دەست لێ نادەین
 const V = 'asp-v1';
-const MEDIA = 'asp-media-v1'; // دەنگ (ناڤ = hash ـا نڤیسینێ ➔ هەرگیز ناگوهۆڕیت)
+// دەنگ: ناڤ = hash ـا نڤیسینێ. دەمێ دەنگەکێ نوو (کەسەکێ دی) دهێت، ناڤ وەکی خۆ دمینیت ➔ دڤێت کاش بهێتە گوهۆڕین،
+// ئەگەر نە دەنگێن کەڤن ل سەر مۆبایلان دمینن. post_build_web.py ژمارا وەشانا دەنگی ل جهێ v2 دادنێت.
+const MEDIA = 'asp-media-v2';
 const PICS = 'asp-pics-v1'; // وێنە (دبیت بهێنە گوهۆڕین ➔ ل پشتێ نوو دبن)
 const SHELL = 'asp-shell-v2'; // index.html, main.dart.js, JSON …
 const META = 'asp-meta-v1'; // ناسناما وەشانێ
@@ -29,6 +31,7 @@ function kind(url) {
     if (url.hostname === 'fonts.gstatic.com') return 'media';
     return null;
   }
+  if (p.endsWith('.pdf')) return null; // 📗 پەرتووک (١٠ MB) د کاشی دا جهێ دەنگان نەگریت
   if (p.endsWith('/build_id.txt')) return null; // هەردەم ژ ئینتەرنێتێ
   if (p.startsWith('/asp-sw.js') || p.startsWith('/push-sw.js') || p.includes('/push/')) return null;
   // فۆنتا ئایکۆنان و CanvasKit ـا ناڤخۆیی دگەل هەر وەشانەکێ دگوهۆڕن (هەمان ناڤ) ➔ هەردەم یا نوو

@@ -123,7 +123,7 @@ def collect():
     goe = ROOT / "assets/goethe.json"
     if goe.exists():  # 🎓 Goethe Modelltest: دەنگێ گوهداریێ (ب ڕەگەزێ ئاخفتنکەری)
         gd = json.loads(goe.read_text(encoding="utf-8"))
-        for part in gd["parts"] + [p for t in gd.get("tests", []) for p in t["parts"]]:
+        for part in gd["parts"] + [p for t in gd.get("tests", []) + gd.get("osd", []) for p in t["parts"]]:
             for sec in part["sections"]:
                 for it in sec["items"]:
                     for ln in it.get("audio") or []:
@@ -132,6 +132,8 @@ def collect():
                     for c in it.get("cards") or []:
                         if isinstance(c, dict) and c.get("ex"):
                             jobs["de"][c["ex"]] = c["ex"]
+                        if isinstance(c, dict) and c.get("q"):  # ÖSD: پرسیارا مامۆستای
+                            jobs["de_f"][c["q"]] = c["q"]
                     if it.get("example"):
                         jobs["de"][it["example"]] = it["example"]
     kom = ROOT / "assets/kommunikation.json"
@@ -193,6 +195,10 @@ def collect():
     jb = ROOT / "assets/jobs.json"
     if jb.exists():
         for job in json.loads(jb.read_text(encoding="utf-8"))["jobs"]:
+            ln = job.get("learn") or {}  # رۆژەکا کاری، چ دبێژی؟، هەڤپەیڤین
+            for t in ([x[0] for x in ln.get("text", [])] + [q["options"][q["answer"]] for k in ("q", "say") for q in ln.get(k, [])]
+                      + [q["q"].replace("___", q["options"][q["answer"]]) for q in ln.get("gap", [])] + [x for r in ln.get("talk", []) for x in r[:2]]):
+                jobs["de"][t] = t
             for it in job["items"]:
                 jobs["de"][it["de"]] = it["de"]
                 if it.get("en"):
@@ -210,9 +216,125 @@ def collect():
             for lang in ("de", "en"):
                 for t in (e.get(lang) or [])[:2]:
                     jobs[lang][t] = t
+    # 📗 پەرتووکا «Deutsch mit Poya» (assets/kurs.json): هەر تشتێ د وانێ دا ب تپێ دهێتە خواندن
+    kf = ROOT / "assets/kurs.json"
+    if kf.exists():
+        for t in kurs_texts(json.loads(kf.read_text(encoding="utf-8"))):
+            jobs["de"].setdefault(t, t)
+    # 🧮 رستەیێن کو ئەپ ب خۆ چێدکەت (جهێناڤ، گۆهۆڕینا کاران، خشتێن رێزمانێ، ئەزموون …)
+    for lang, ts in generated(cur).items():
+        for t in ts:
+            jobs[lang].setdefault(t, t)
     for k, src in SAME_TEXT.items():
         jobs[k] = {**jobs[src], **jobs[k]}
     return jobs
+
+
+def kurs_texts(k):
+    """هەمان دەقێن kurs_screen.dart (say…) دخوینیت"""
+    out = []
+    base = lambda w: re.sub(r", (¨?-\S*|-)", "", re.sub(r" \(Pl\.\)", "", w))
+    for l in k["lessons"]:
+        for b in l["blocks"]:
+            t = b["k"]
+            if t in ("w", "s"): out += [base(x[0]) for x in b["items"]]
+            elif t in ("n", "v7"): out += [x[1] for x in b["items"]]
+            elif t == "clk": out += [f"Es ist {x[1]}." for x in b["items"]]
+            elif t == "col": out += [x[0] for x in b["items"]]
+            elif t == "abc": out += [x[2] for x in b["items"]] + [x[0] for x in b["items"]]
+            elif t == "d": out += [x[1] for x in b["lines"]]
+            elif t == "z": out += re.split(r"(?<=[.?!]) +", b["de"])
+            elif t == "mail": out += [s for p in b["body"] for s in re.split(r"(?<=[.?!]) +", p)]
+            elif t == "art": out += [y[0] for x in b["items"] for y in x[2]]
+            elif t == "b": out.append(re.sub(r"\d+\*? |\*", "", " ".join(b["parts"])))
+            elif t == "t": out += [c for r in b["rows"] for c in r if german_only(c) and "→" not in c and not c.startswith("-")]
+        for q in l["quiz"]:
+            out += [x for x in (q.get("audio"), q.get("explain")) if x]
+            a = q["answer"] if q["type"] in ("type", "order") else q["options"][q["answer"]]
+            if german_only(a) and not q.get("audio"): out.append(a)
+    return [t for t in (plain(x) for x in out) if t]
+
+
+def _strs(s):
+    return [x.replace("\\'", "'") for x in re.findall(r"'((?:[^'\\\\]|\\\\.)*)'", s)]
+
+
+def cell_speech(row, c):
+    """هەمان cellSpeech د course_screens.dart دا"""
+    a = row[0].split("/")[0].strip()
+    if a in ("ich", "du", "er", "sie", "es", "wir", "ihr", "Sie"):
+        return f"{a} {row[c]}"
+    return " ".join(row) if row[0].strip().endswith(",") else row[c]
+
+
+def generated(cur):
+    """دەقێن کو د JSON ـێ دا نینن بەلێ ئەپ دخوینیت. ئەگەر کۆد هاتە گوهۆڕین و چ نەهاتە دیتن ➔ خەلەتی (نە بێدەنگی)"""
+    de, en = set(), set()
+    cap = lambda x: x[:1].upper() + x[1:]
+    # 👤 lib/data/pronouns.dart
+    src = (ROOT / "lib/data/pronouns.dart").read_text(encoding="utf-8")
+    cut = lambda a: src[src.index(a):src.index("\n];", src.index(a))]
+    subj = [("ich", 0), ("du", 1), ("er", 2), ("sie", 2), ("wir", 3), ("ihr", 4), ("sie", 5), ("Sie", 5)]
+    n0 = 0
+    for _, forms, obj in re.findall(r"_Verb\('([^']+)', \[([^\]]+)\], '([^']+)'", cut("const _verbs = [")):
+        fs = _strs(forms); n0 += 1
+        for p, k in subj:
+            de.add(f"{cap(p)} {fs[k]} {obj}.")
+    nouns = re.findall(r"\('([^']+)', (true|false),", cut("const _nouns = ["))
+    line = lambda a: re.search(re.escape(a) + r" = \{([^}]*)\}", src).group(1)
+    pm, pf = _strs(line("const _possM")), _strs(line("const _possF"))
+    for n, f in nouns:
+        for w in (pf if f == "true" else pm):
+            de.add(f"Das ist {w} {n}.")
+    for objs, ts in (("const _acc = [", "const _accT = ["), ("const _dat = [", "const _datT = [")):
+        os_ = re.findall(r"^  \('([^']+)',", cut(objs), flags=re.M)
+        for t in re.findall(r"^  \('([^']+)',", cut(ts), flags=re.M):
+            for o in os_:
+                de.add(t.replace("___", o))
+    assert n0 >= 15 and len(nouns) >= 10 and len(de) > 200, "pronouns.dart changed"
+    for _, forms, obj in re.findall(r"_EnVerb\('([^']+)', \[([^\]]+)\], '([^']+)'", src):
+        fs = _strs(forms)
+        for p, k in (("I", 0), ("You", 1), ("He", 2), ("She", 2), ("We", 3), ("They", 4)):
+            en.add(f"{p} {fs[k]} {obj}.")
+    for w in ("my", "your", "his", "her", "our", "their"):
+        en.add(f"This is {w} book.")
+    for w in ("me", "you", "him", "her", "us", "them"):
+        en.add(f"Dilin sees {w}.")
+    # 🔤 یاریا Konjugation (de + en)
+    ex = (ROOT / "lib/screens/games/extra_games.dart").read_text(encoding="utf-8")
+    vs = re.findall(r"_Verb\('[^']+', '[^']+', \[([^\]]+)\]\)", ex)
+    qs = re.findall(r"_EnQ\('([^']+)', '[^']+', '([^']+)', \[[^\]]*\], '((?:[^'\\\\]|\\\\.)*)'", ex)
+    assert len(vs) >= 20 and len(qs) >= 10, "extra_games.dart changed"
+    for forms in vs:
+        for p, f in zip(("ich", "du", "er", "wir", "ihr", "sie"), _strs(forms)):
+            de.add(f"{p} {f}")
+    for a, b, c in qs:
+        en.add(f"{a} {b} {c}".replace("\\'", "'"))
+    # 🎙️ نموونەیێن ڕێکخستنان
+    de.add("Hallo! Wie geht es dir heute?"); en.add("Hello! How are you today?")
+    # 📘 کارتێن رێزمانێ: خشتە و دێڕ (هەمان رێکا course_screens.dart)
+    frag = re.compile(r"[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß ,.!?\-|/…]+")
+    for u in cur["units"]:
+        g = u.get("grammar") or {}
+        rows = g.get("table") or []
+        for r in rows[1:]:
+            for c in range(1, len(r)):
+                if german_only(cell_speech(r, c)):
+                    de.add(cell_speech(r, c))
+        for l in g.get("lines") or []:
+            t = ". ".join(m.strip() for m in frag.findall(l) if len(m.strip()) > 2)
+            t = re.sub(r"([.?!])\. ", r"\1 ", t).replace("|", " ")
+            if t:
+                de.add(t)
+    # 📝 ئەزموونێن وانەیان: بەرسڤا دروست ژی دهێتە خواندن
+    e = json.loads((ROOT / "assets/exams.json").read_text(encoding="utf-8"))
+    for q in [q for v in e["lektion"].values() for q in v] + [q for p in e["final"]["parts"] for q in p["items"]] + e["placement"]:
+        if q.get("audio") or q["type"] in ("truefalse", "picture"):
+            continue
+        a = str(q["answer"]) if q["type"] in ("type", "order") else q["options"][int(q["answer"])]
+        if german_only(a):
+            de.add(a)
+    return {"de": de, "en": en}
 
 
 _LATIN = re.compile(r"[A-Za-zÄÖÜäöüß]")

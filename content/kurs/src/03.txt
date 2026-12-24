@@ -1,0 +1,267 @@
+# 15 | Die Uhrzeit | دەمژمێر | think
+> بپرسی «دەمژمێر چەندە؟»؛ دەمی ب هەردوو شێوان بێژی: رۆژانە و فەرمی
+== پرسیار | Fragen
+s Wie spät ist es? / Wie viel Uhr ist es? | دەمژمێر چەندە؟
+s Es ist acht Uhr. | دەمژمێر هەشتە.
+s Um wie viel Uhr beginnt der Kurs? – Um neun Uhr. | کۆرس دەمژمێر چەند دەستپێدکەت؟ – دەمژمێر نەه.
+== رۆژانە: nach, vor, halb | Im Alltag
+clk 8:00 acht Uhr=هەشت; 8:05 fünf nach acht=هەشت و پێنج خولەک; 8:15 Viertel nach acht=هەشت و چارێک; 8:30 halb neun=هەشت و نیڤ; 8:45 Viertel vor neun=چارێک مایە بۆ نەه; 8:50 zehn vor neun=دەه خولەک ماینە بۆ نەه
+! halb neun = ٨:٣٠، نە ٩:٣٠! ئەلمانی دبێژن «نیڤا رێیا بەرەڤ نەهێ». ئەڤە شاشیا هەرە بەربەلاڤە.
+== فەرمی: ٢٤ دەمژمێر | Offiziell
+t دەم; فەرمی (شەمەندەفەر، رادیۆ); رۆژانە
+ 14:15; vierzehn Uhr fünfzehn; Viertel nach zwei
+ 16:30; sechzehn Uhr dreißig; halb fünf
+ 20:45; zwanzig Uhr fünfundvierzig; Viertel vor neun
+== um, von … bis, am | Präpositionen
+s Der Film beginnt um 20 Uhr. | فیلم دەمژمێر ٢٠ دەستپێدکەت.
+s Ich arbeite von acht bis sechzehn Uhr. | ئەز ژ هەشت هەتا شازدە کار دکەم.
+s Am Montag um halb zehn. | رۆژا دووشەمبی، نەه و نیڤ.
+r um = دەمژمێر (um 8 Uhr) · am = رۆژ و دەمێ رۆژێ (am Montag, am Abend) · im = هەیڤ و وەرز (im Mai, im Winter).
+d
+ Metin: Entschuldigung, wie spät ist es? | ببوورە، دەمژمێر چەندە؟
+ Frau: Es ist Viertel vor zehn. | چارێک مایە بۆ دەهێ.
+ Metin: Wann kommt der Bus? | پاس کەنگی دهێت؟
+ Frau: Um zehn Uhr. | دەمژمێر دەه.
+ Metin: Vielen Dank! | گەلەک سوپاس!
+x sel halb sieben = | 7:30 | *6:30 | 6:15
+x sel 9:45 = | Viertel nach neun | *Viertel vor zehn | halb zehn
+x sel 14:15 (فەرمی) = | *vierzehn Uhr fünfzehn | vier Uhr fünfzehn | halb drei
+x gap 8:10 = zehn ___ acht = nach
+x gap 11:55 = fünf ___ zwölf = vor
+x gap Der Kurs beginnt ___ neun Uhr. = um
+x gap Ich arbeite von acht ___ sechzehn Uhr. = bis
+x ord Wie|spät|ist|es|? | دەمژمێر چەندە؟
+
+# 16 | W-Fragen | پرسیارێن ب W | think
+> بپرسی چ، کی، کیڤە، کەنگی، چاوا و بۆچی؛ پرسیارێ ب رێکوپێکی ئاڤا بکەی
+== پەیڤێن پرسیارێ | Fragewörter
+t پەیڤ; رامان; نموونە; رامان
+ Was?; چ؟; Was machst du?; تو چ دکەی؟
+ Wer?; کی؟; Wer ist das?; ئەڤە کییە؟
+ Wo?; ل کیڤە؟; Wo wohnst du?; تو ل کیڤە دژی؟
+ Woher?; ژ کیڤە؟; Woher kommst du?; تو ژ کیڤەیی؟
+ Wohin?; بۆ کیڤە؟; Wohin gehst du?; تو دچیە کیڤە؟
+ Wann?; کەنگی؟; Wann kommst du?; تو کەنگی دهێی؟
+ Wie?; چاوا؟; Wie heißt du?; ناڤێ تە چییە؟
+ Warum?; بۆچی؟; Warum lernst du Deutsch?; بۆچی تو ئەلمانی فێردبی؟
+ Wie viel?; چەند؟; Wie viel kostet das?; بهایێ ڤێ چەندە؟
+ Welcher / Welche / Welches?; کیژ؟; Welcher Tag ist heute?; ئەڤرۆ چ رۆژە؟
+== رێزبەندی | Satzbau
+b 1 Wo|2* wohnst|3 du|jetzt? = تو نوکە ل کیڤە دژی؟
+r پەیڤا W ل جهێ ئێکێ، کار ل جهێ دووێ، پاشی بکەر. ئەڤە بۆ هەمی پرسیارێن W وەکی ئێکە.
+! Wo = ل کیڤە (جه)، Wohin = بۆ کیڤە (لڤین): Wo bist du? – Zu Hause. · Wohin gehst du? – Nach Hause.
+== بۆچی؟ – چونکی | Warum? – Weil …
+s Warum lernst du Deutsch? – Ich möchte in Deutschland arbeiten. | بۆچی ئەلمانی فێردبی؟ – ئەز دخوازم ل ئەلمانیا کار بکەم.
+s Ich lerne Deutsch, denn ich wohne in Berlin. | ئەز ئەلمانی فێردبم، چونکی ل بەرلینێ دژیم.
+d
+ Zana: Was machst du heute? | تو ئەڤرۆ چ دکەی؟
+ Dilhin: Ich lerne Deutsch. Und du? | ئەز ئەلمانی فێردبم. و تو؟
+ Zana: Ich gehe in die Stadt. Wann hast du Zeit? | ئەز دچمە باژێڕی. کەنگی دەمێ تە هەیە؟
+ Dilhin: Am Abend. Warum? | ئێڤاری. بۆچی؟
+ Zana: Wir trinken zusammen Kaffee! | دێ پێکڤە قەهوێ ڤەخوین!
+x gap ___ heißt du? – Bnar. = Wie
+x gap ___ wohnst du? – In Hamburg. = Wo
+x gap ___ kommst du? – Aus Syrien. = Woher
+x gap ___ beginnt der Kurs? – Um acht. = Wann
+x gap ___ ist das? – Das ist Frau Müller. = Wer
+x gap ___ gehst du? – Nach Hause. = Wohin
+x ord Warum|lernst|du|Deutsch|? | بۆچی تو ئەلمانی فێردبی؟
+x sel ___ kostet das? | Wie viele | *Wie viel | Wie alt
+
+# 17 | Ja/Nein-Fragen | پرسیارێن بەلێ / نەخێر | talk
+> پرسیارێ بکەی بێ پەیڤا W؛ ب Ja، Nein و Doch بەرسڤ بدەی
+== کار ل جهێ ئێکێ | Verb zuerst
+b 1 Du|2* lernst|Deutsch. = تو ئەلمانی فێردبی.
+b 1* Lernst|2 du|Deutsch? = ئەرێ تو ئەلمانی فێردبی؟
+p د کوردی دا «ئەرێ» زێدە دبیت. د ئەلمانی دا بتنێ کار دچیتە جهێ ئێکێ، و دەنگ ل دووماهیێ بلند دبیت.
+== Ja / Nein / Doch | Antworten
+t پرسیار; بەلێ; نەخێر
+ Hast du Zeit?; Ja, ich habe Zeit.; Nein, ich habe keine Zeit.
+ Kommst du aus Duhok?; Ja, aus Duhok.; Nein, aus Erbil.
+ Trinkst du Kaffee?; Ja, gern!; Nein, lieber Tee.
+ Ist das dein Buch?; Ja, das ist mein Buch.; Nein, das ist nicht mein Buch.
+r پرسیار نەرێنییە و بەرسڤا تە «بەلێ» یە؟ Doch بێژە! Hast du kein Auto? – Doch, ich habe ein Auto.
+s Lernst du nicht Deutsch? – Doch! | ئەرێ تو ئەلمانی فێر نابی؟ – بەلێ، فێردبم!
+s Hast du keine Geschwister? – Nein, ich bin Einzelkind. | خویشک و برایێن تە نینن؟ – نەخێر، ئەز ب تنێ مە.
+== بەرسڤێن کورت | Kurze Antworten
+w Ja, gern! | بەلێ، ب کەیفخۆشی! | -
+w Natürlich! | بێگومان! | -
+w Vielleicht. | بەلکی. | -
+w Nein, leider nicht. | نەخێر، مخابن. | -
+w Ein bisschen. | پیچەکێ. | -
+w Noch nicht. | هێشتا نا. | -
+d
+ Frau: Sprechen Sie Deutsch? | هوین ب ئەلمانی دئاخڤن؟
+ Samad: Ja, ein bisschen. | بەلێ، پیچەکێ.
+ Frau: Kommen Sie aus der Türkei? | هوین ژ تورکیا نە؟
+ Samad: Nein, ich komme aus Kurdistan. | نەخێر، ئەز ژ کوردستانێ مە.
+ Frau: Haben Sie keine Familie hier? | خێزانا هەوە ل ڤێرێ نینە؟
+ Samad: Doch, mein Bruder wohnt hier. | بەلێ، برایێ من ل ڤێرێ دژیت.
+x ord Hast|du|heute|Zeit|? | ئەرێ ئەڤرۆ دەمێ تە هەیە؟
+x ord Kommen|Sie|aus|Duhok|? | هوین ژ دهۆکێ نە؟
+x sel Hast du kein Handy? – ___, ich habe ein Handy. | Ja | Nein | *Doch
+x sel Trinkst du Tee? – ___, ich trinke Kaffee. | Ja | *Nein | Doch
+x sel Bist du nicht müde? – ___, ich bin sehr müde. | Ja | Nein | *Doch
+x gap ___ du Deutsch? (sprechen) = Sprichst
+x gap Nein, ich habe ___ Zeit. = keine
+x de ئەرێ ئەڤە پەرتووکا تە یە؟ = Ist das dein Buch?
+
+# 18 | Die Familie | خێزان | happy
+> ئەندامێن خێزانێ بێژی؛ بێژی «یێ من، یێ تە، یێ وی»
+== ئەندامێن خێزانێ | Familienmitglieder
+w der Vater, ¨- | باب | v:father
+w die Mutter, ¨- | دایک | v:mother
+w die Eltern (Pl.) | دایک و باب | v:parents
+w der Bruder, ¨- | برا | e:👦
+w die Schwester, -n | خویشک | e:👧
+w die Geschwister (Pl.) | خویشک و برا | v:siblings
+w der Sohn, ¨-e | کوڕ | v:boy
+w die Tochter, ¨- | کچ | v:girl
+w das Baby, -s | ساڤا | v:baby
+w die Großeltern (Pl.) | باپیر و داپیر | v:grandparents
+w der Opa, -s | باپیر | e:👴
+w die Oma, -s | داپیر | e:👵
+w der Onkel, - | مام / خال | e:🧔
+w die Tante, -n | مەت / خالەت | e:👩
+w der Cousin, -s / die Cousine, -n | پسمام / دۆتمام | e:🧑
+w der Mann / die Frau | مێر / هەڤژین | e:💑
+== یێ من، یێ تە … | mein, dein, sein, ihr
+t کەس; یێ …; نێر / بێلایەن; مێ / کۆ
+ ich; یێ من; mein Bruder; meine Schwester
+ du; یێ تە; dein Bruder; deine Schwester
+ er; یێ وی; sein Bruder; seine Schwester
+ sie; یێ وێ; ihr Bruder; ihre Schwester
+ wir; یێ مە; unser Bruder; unsere Schwester
+ ihr; یێ هەوە; euer Bruder; eure Schwester
+ sie / Sie; یێ وان / یێ هەوە; ihr / Ihr Bruder; ihre / Ihre Schwester
+r دو پرسیار: ١) خودان کییە؟ وی = sein، وێ = ihr. ٢) ناڤ مێ یان کۆیە؟ e زێدە بکە: meine Mutter، meine Eltern.
+! ئارتیکل دگەل ناهێت: mein Buch، نە das mein Buch.
+s Hast du Geschwister? – Ja, einen Bruder und eine Schwester. | تە خویشک و برا هەنە؟ – بەلێ، برایەک و خویشکەک.
+s Wie heißen deine Eltern? | ناڤێ دایک و بابێن تە چییە؟
+s Meine Mutter heißt Amine und mein Vater heißt Hamid. | ناڤێ دایکا من ئەمینەیە و ناڤێ بابێ من حەمیدە.
+z Das ist meine Familie. Ich bin Metin. Meine Frau heißt Lana. Wir haben zwei Kinder. Mein Vater ist 60 Jahre alt. Meine Schwester wohnt in Deutschland. Ihr Mann ist Arzt. | ئەڤە خێزانا منە. ئەز مەتینم. ناڤێ هەڤژینا من لانایە. مە دو زارۆک هەنە. ژیێ بابێ من ٦٠ سالە. خویشکا من ل ئەلمانیا دژیت. مێرێ وێ دکتۆرە.
+x gap ___ Mutter heißt Amine. (یا من) = Meine
+x gap Ist das ___ Bruder? (یێ تە) = dein
+x gap Zana hat ein Auto. ___ Auto ist neu. (یێ وی) = Sein
+x gap Dilin hat einen Hund. ___ Hund ist klein. (یێ وێ) = Ihr
+x sel باب + دایک = | die Geschwister | *die Eltern | die Kinder
+x sel برا + خویشک = | *die Geschwister | die Großeltern | die Eltern
+x match der Sohn=کوڕ; die Tochter=کچ; der Onkel=مام; die Oma=داپیر
+x de ئەڤە خویشکا منە. = Das ist meine Schwester.
+
+# 19 | Essen und Trinken | خوارن و ڤەخوارن | gift
+> خوارن و ڤەخوارنان بێژی؛ بێژی حەز ژ چ دکەی
+== خوارن | Das Essen
+w das Brot, -e | نان | v:bread
+w das Brötchen, - | سەموون | e:🥖
+w der Reis | برنج | v:rice
+w das Fleisch | گۆشت | e:🥩
+w das Hähnchen, - | مریشک | e:🍗
+w der Fisch, -e | ماسی | v:fish
+w das Gemüse | کەسکاتی | e:🥦
+w das Obst | فێقی | e:🍇
+w der Käse | پەنیر | v:cheese
+w das Ei, -er | هێک | v:egg
+w der Apfel, ¨- | سێڤ | v:apple
+w die Tomate, -n | تەماتە (باجان سۆرک) | v:tomato
+w die Kartoffel, -n | پەتاتە | v:potato
+w der Salat, -e | زەلاتە | v:salad
+w die Suppe, -n | شۆربە | e:🍲
+w der Kuchen, - | کێک | v:cake
+== ڤەخوارن | Die Getränke
+w das Wasser | ئاڤ | v:water
+w der Tee | چای | v:tea
+w der Kaffee | قەهوە | v:coffee
+w die Milch | شیر | v:milk
+w der Saft, ¨-e | شەربەت | v:juice
+w der Zucker | شەکر | v:sugar
+== essen و trinken | Verben
+t کەس; essen (خوارن); trinken (ڤەخوارن)
+ ich; esse; trinke
+ du; isst; trinkst
+ er / sie / es; isst; trinkt
+ wir; essen; trinken
+ ihr; esst; trinkt
+ sie / Sie; essen; trinken
+! د essen دا e دبیتە i: du isst، er isst.
+== حەز ژێ کرن: gern, lieber, am liebsten | gern
+s Ich esse gern Fisch. | ئەز حەز ژ خوارنا ماسی دکەم.
+s Ich trinke lieber Tee. | ئەز پتر حەز ژ چایێ دکەم.
+s Am liebsten esse ich Reis mit Hähnchen. | ژ هەمییان پتر ئەز حەز ژ برنجێ و مریشکێ دکەم.
+s Ich mag Käse. / Ich mag keinen Fisch. | ئەز حەز ژ پەنیری دکەم. / ئەز حەز ژ ماسی ناکەم.
+s Was isst du zum Frühstück? | تو بۆ تێشتێ چ دخۆی؟
+s Guten Appetit! – Danke, gleichfalls! | نۆشی گیان بیت! – سوپاس، یا تە ژی!
+r سێ دان: das Frühstück (تێشت)، das Mittagessen (فراڤین)، das Abendessen (شیڤ).
+x gap Du ___ Brot. (essen) = isst
+x gap Ich ___ Wasser. (trinken) = trinke
+x gap Er ___ gern Fisch. (essen) = isst
+x gap Wir ___ Tee. (trinken) = trinken
+x sel کیژ ڤەخوارنە؟ | der Reis | *der Saft | der Käse
+x sel کیژ فێقییە؟ | *der Apfel | die Kartoffel | das Ei
+x ord Ich|esse|gern|Reis|. | ئەز حەز ژ برنجێ دکەم.
+x match das Fleisch=گۆشت; das Gemüse=کەسکاتی; das Brot=نان; die Milch=شیر
+
+# 20 | Einkaufen | بازارکرن | fire
+> ل سوپەرمارکێتێ بازاری بکەی؛ بهایان بپرسی؛ بێژی «من ...ەک دڤێت» ب Akkusativ
+== ل کیڤە دکڕین؟ | Wo kaufen wir ein?
+w der Supermarkt, ¨-e | سوپەرمارکێت | v:supermarket
+w die Bäckerei, -en | نانپێژخانە | v:bakery
+w die Metzgerei, -en | قەسابخانە | e:🔪
+w der Markt, ¨-e | بازار | e:🧺
+w die Apotheke, -n | دەرمانخانە | v:pharmacy
+w die Kasse, -n | سندوقا پارەدانێ | v:receipt
+== کێش و پاکێت | Mengen
+t بڕ; رامان; نموونە; رامان
+ ein Kilo; کیلۆیەک; ein Kilo Äpfel; کیلۆیەکا سێڤان
+ ein Pfund; نیڤ کیلۆ; ein Pfund Tomaten; نیڤ کیلۆیا باجانان
+ ein Liter; لیترەک; ein Liter Milch; لیترەکا شیری
+ eine Flasche; شویشەیەک; eine Flasche Wasser; شویشەیەکا ئاڤێ
+ eine Packung; پاکێتەک; eine Packung Reis; پاکێتەکا برنجی
+ ein Stück; پارچەیەک; ein Stück Kuchen; پارچەیەکا کێکی
+== Akkusativ: ئەز چ دکڕم؟ | der ➔ den
+p دەمێ کار ل سەر تشتەکی دکەڤیت (دکڕم، دخۆم، من دڤێت)، ناڤ دبیتە Akkusativ. بتنێ نێر دگوهۆڕیت:
+t رەگەز; Nominativ; Akkusativ
+ نێر; der / ein / kein Apfel; den / einen / keinen Apfel
+ مێ; die / eine Tomate; die / eine Tomate
+ بێلایەن; das / ein Brot; das / ein Brot
+ کۆ; die Eier; die Eier
+s Ich brauche einen Salat und ein Brot. | من زەلاتەیەک و نانەک دڤێت.
+s Ich nehme den Käse. | ئەز پەنیری دبەم.
+s Haben Sie frische Tomaten? | هەوە باجانێن تازە هەنە؟
+s Wie viel kosten die Äpfel? | بهایێ سێڤان چەندە؟
+! ئێک تشت: Wie viel kostet …? گەلەک تشت: Wie viel kosten …?
+== ل سندوقێ | An der Kasse
+d
+ Verkäuferin: Guten Tag! Was möchten Sie? | رۆژ باش! هەوە چ دڤێت؟
+ Bnar: Ein Kilo Tomaten und einen Salat, bitte. | کیلۆیەکا باجانان و زەلاتەیەک، ژ کەرەما خۆ.
+ Verkäuferin: Sonst noch etwas? | تشتەکێ دی؟
+ Bnar: Nein, danke. Das ist alles. | نەخێر، سوپاس. هەر ئەڤەیە.
+ Verkäuferin: Das macht 4,80 Euro. Bar oder mit Karte? | دبیتە ٤ یۆرۆ و ٨٠. کاش یان ب کارتێ؟
+ Bnar: Mit Karte, bitte. | ب کارتێ، ژ کەرەما خۆ.
+r د ئەلمانیا دا رۆژا ئێکشەمبی پتریا دکانان دگرتینە، و شویشە Pfand (تەئمین) هەنە: شویشێ بزڤڕینە و پارێ خۆ وەرگرە.
+x gap Ich kaufe ___ Apfel. (ein) = einen
+x gap Ich brauche ___ Brot. (ein) = ein
+x gap Ich nehme ___ Käse. (der) = den
+x gap Ich möchte ___ Flasche Wasser. (ein) = eine
+x gap Wie viel ___ die Äpfel? (kosten) = kosten
+x sel Bar oder mit Karte? رامانا وێ: | پێکڤە یان جودا؟ | *کاش یان ب کارتێ؟ | مەزن یان بچویک؟
+x ord Ich|brauche|einen|Salat|. | من زەلاتەیەک دڤێت.
+x de کیلۆیەکا سێڤان، ژ کەرەما خۆ. = Ein Kilo Äpfel, bitte.
+
+# 21 | Wiederholung 3 | پێداچوونا ٣: وانێن ١٥–٢٠ | gift
+> دەمژمێر، پرسیار، خێزان، خوارن و بازارکرنێ بزڤڕینی؛ نیڤا رێیێ ب دووماهی بینی
+rev 15 دەمژمێر; 16 پرسیارێن W; 17 Ja / Nein / Doch; 18 خێزان + mein; 19 خوارن + gern; 20 بازارکرن + Akkusativ
+== بخوینە | Lesetext
+z Es ist Samstag, halb zehn. Familie Koçer kauft ein. Der Vater braucht einen Kaffee. Die Mutter kauft Obst und Gemüse: ein Kilo Äpfel, Tomaten und einen Salat. Die Kinder möchten Kuchen. „Wie viel kostet der Kuchen?“, fragt die Tochter. „Ein Stück kostet zwei Euro“, sagt die Verkäuferin. Sie zahlen mit Karte. | شەمبییە، نەه و نیڤ. خێزانا کۆچەر بازاری دکەت. بابی قەهوەیەک دڤێت. دایک فێقی و کەسکاتی دکڕیت: کیلۆیەکا سێڤان، باجان و زەلاتەیەک. زارۆکان کێک دڤێت. کچ دپرسیت: «بهایێ کێکی چەندە؟» فرۆشیار دبێژیت: «پارچەیەک ب دو یۆرۆیانە.» ئەو ب کارتێ پارەی ددەن.
+x sel Wie spät ist es? | 10:30 | *9:30 | 9:15
+x sel Was möchten die Kinder? | Kaffee | Obst | *Kuchen
+x gap Die Mutter kauft ___ Salat. = einen
+x gap ___ kommst du? – Aus Kurdistan. = Woher
+x gap ___ kostet das? – Fünf Euro. (دو پەیڤ) = Wie viel
+x gap Das ist ___ Schwester. (یا من) = meine
+x gap Du ___ gern Reis. (essen) = isst
+x sel Hast du kein Auto? – ___, ich habe ein Auto. | Ja | *Doch | Nein
+x sel 7:45 = | *Viertel vor acht | Viertel nach sieben | halb acht
+x ord Um|wie|viel|Uhr|beginnt|der|Kurs|? | کۆرس دەمژمێر چەند دەستپێدکەت؟
+x ord Ich|trinke|lieber|Tee|. | ئەز پتر حەز ژ چایێ دکەم.
+x match die Eltern=دایک و باب; das Obst=فێقی; das Frühstück=تێشت; die Bäckerei=نانپێژخانە

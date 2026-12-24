@@ -16,6 +16,10 @@ bool get isAdminPage => false;
 void prepareAdminHomeScreen() {}
 
 void openUrl(String url) {}
+void downloadFile(String url, String name) {}
+bool get canScan => false;
+Future<String> scanBook(Map<String, String> labels) async => 'manual';
+void carryToHomeScreen(String k) {}
 void openExternal(String url) {}
 bool get oauthOverlay => false;
 bool get inAppBrowser => false;

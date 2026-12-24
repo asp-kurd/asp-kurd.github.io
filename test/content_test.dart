@@ -10,6 +10,7 @@ import 'package:zimanpro/data/distractors.dart';
 import 'package:zimanpro/data/emoji_index.dart';
 import 'package:zimanpro/data/path.dart';
 import 'package:zimanpro/models.dart';
+import 'package:zimanpro/screens/games/goethe_mock.dart';
 import 'package:zimanpro/services/progress_service.dart';
 
 void main() {
@@ -63,7 +64,26 @@ void main() {
         expect('${i['ku']}'.contains('زۆر باش'), isFalse);
       }
     }
-    expect(ids.length, 604);
+    expect(ids.length, 648);
+  });
+
+  test('✍️ نامەیێن نموونە: هەمی خال، سلاڤ و دووماهی دهێنە ناسین · نامەیا ڤالا نا', () {
+    final g = jsonDecode(File('assets/goethe.json').readAsStringSync()) as Map;
+    var n = 0;
+    for (final parts in [g['parts'], for (final t in [...g['tests'] as List, ...g['osd'] as List]) t['parts']]) {
+      for (final p in parts as List) {
+        for (final s in p['sections'] as List) {
+          for (final it in s['items'] as List) {
+            if (it['t'] != 'write') continue;
+            n++;
+            final c = writeCheck(it as Map<String, dynamic>, '${it['model']}');
+            expect(c.points.every((x) => x) && c.hello && c.bye && c.words >= 28, isTrue, reason: '$c ${it['model']}');
+            expect(writeCheck(it, '').points.any((x) => x), isFalse);
+          }
+        }
+      }
+    }
+    expect(n, 7);
   });
 
   test('🖼️ هەمی ئیمۆجیێن 3D فایل هەنە', () {

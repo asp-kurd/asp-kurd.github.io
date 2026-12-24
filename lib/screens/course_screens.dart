@@ -91,13 +91,22 @@ class _GrammarLine extends StatelessWidget {
             visualDensity: VisualDensity.compact,
             icon: Icon(Icons.volume_up_rounded, color: AppColors.accent),
             onPressed: () {
-              final de = RegExp(r'[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß ,.!?\-|/…]+').allMatches(text).map((m) => m.group(0)!.trim()).where((s) => s.length > 2).join('. ');
+              final de = RegExp(r'[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß ,.!?\-|/…]+').allMatches(text).map((m) => m.group(0)!.trim()).where((s) => s.length > 2).join('. ').replaceAllMapped(RegExp(r'([.?!])\. '), (m) => '${m[1]} ');
               VoiceService.instance.speakText(de.replaceAll('|', ' '), AppLanguage.german, rate: 0.9);
             },
           ),
       ]),
     );
   }
+}
+
+/// 🔊 خانەیا خشتێ: «ich» + «gehe» ➔ «ich gehe»؛ رستا پارچەکری ➔ هەمی رستە؛ یێن دی ➔ تنێ خانە.
+/// هەمان رێک د voice_lab/make_ai_voices.py (cell_speech) دا.
+String cellSpeech(List<String> row, int c) {
+  final a = row[0].split('/').first.trim();
+  if (const {'ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'Sie'}.contains(a)) return '$a ${row[c]}';
+  if (row[0].trim().endsWith(',')) return row.join(' ');
+  return row[c];
 }
 
 class _GrammarTable extends StatelessWidget {
@@ -121,7 +130,7 @@ class _GrammarTable extends StatelessWidget {
                   for (var c = 0; c < rows[r].length; c++)
                     InkWell(
                       onTap: r > 0 && c > 0
-                          ? () => VoiceService.instance.speakText('${rows[r][0].split('/').first} ${rows[r][c]}', AppLanguage.german)
+                          ? () => VoiceService.instance.speakText(cellSpeech(rows[r], c), AppLanguage.german)
                           : null,
                       child: Padding(
                         padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 6),

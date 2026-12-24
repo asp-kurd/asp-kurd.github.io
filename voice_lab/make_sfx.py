@@ -1,7 +1,7 @@
 """🎵 دەنگێن یاریێ یێن ASP — هەمی ب کۆدی دهێنە چێکرن (بێ فایلێن کەسێ دی).
 python3 voice_lab/make_sfx.py ➔ assets/sfx/v3_*.wav
 هەر ئامیرەک ب مۆدێلا فیزیکی: لێدانا نەرم + هارمۆنیێن ڕاستی + ژوورەکا بچویک (reverb) + ئاستێ دەنگی یێ ئێکسان.
-ناڤ نوو نە چونکی فایلێن کەڤن ل سەر مۆبایلێن خەلکی پاراستینە (service worker)."""
+ناڤ نوو نە (v3 ➔ v4) چونکی فایلێن کەڤن ل سەر مۆبایلێن خەلکی پاراستینە (service worker)."""
 import wave
 from pathlib import Path
 import numpy as np
@@ -125,11 +125,12 @@ def save(name, o, lvl, stereo=False, pk=.89):
 
 if __name__ == "__main__":
     # 👆 دوگمە: کلیکەکا نەرم و ڕاستی
-    t = T(.07); body = np.sin(2 * np.pi * np.cumsum(190 + 260 * np.exp(-t * 150)) / SR) * np.exp(-t * 85) * att(t, .0008)
-    save("v3_tap", .8 * body + strike(.07, 1500, 6500, 2.2, .5), .085)
+    # v4: هێمن‌تر و نزم‌تر (Poya: «تەبا دوگمەیان زۆر بلندە») — وەکی تلەکا نەرم ل سەر دارێ
+    t = T(.09); body = np.sin(2 * np.pi * np.cumsum(210 + 130 * np.exp(-t * 90)) / SR) * np.exp(-t * 62) * att(t, .004)
+    save("v4_tap", body + strike(.09, 500, 1800, 3.5, .10), .030)
     # 🔘 هەلبژارتن: «پۆپ»ـەکا بچویک
-    t = T(.11); f = 430 + 520 * (1 - np.exp(-t * 55)); pop = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 42) * att(t, .002)
-    save("v3_pick", pop + strike(.11, 2500, 8000, 1.6, .22), .11)
+    t = T(.11); f = 430 + 520 * (1 - np.exp(-t * 55)); pop = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 42) * att(t, .005)
+    save("v4_pick", sos("lowpass", 1900, pop), .048)
     # 🔗 جووت
     save("v3_pair", room(mix([(0, kalimba(79, .4, .8), -.2), (.065, kalimba(86, .5), .2)], .55), .14, .4), .17)
     # ✅ دروست: سێ نۆتێن زیز بەرەڤ سەر + دەنگەکێ گەرم ل بنی + چریسکەک

@@ -1,0 +1,285 @@
+# 22 | Regelmäßige Verben | کارێن رێکوپێک | coach
+> هەر کارەکێ رێکوپێک ب هەمی کەسان بێژی
+== رەگ + پاشگر | Stamm + Endung
+p ژ کاری en- راکە، رەگ دمینیت: lernen ➔ lern-. پاشی پاشگرێ کەسی زێدە بکە.
+t کەس; پاشگر; lernen; رامان
+ ich; -e; lerne; ئەز فێردبم
+ du; -st; lernst; تو فێردبی
+ er / sie / es; -t; lernt; ئەو فێردبیت
+ wir; -en; lernen; ئەم فێردبین
+ ihr; -t; lernt; هوین فێردبن
+ sie / Sie; -en; lernen; ئەو / هوین فێردبن
+r کلیل بۆ ژبەرکرنێ: e – st – t – en – t – en. ب دەنگێ بلند ٥ جاران بێژە!
+== دەه کارێن هەرە گرنگ | Wichtige Verben
+w machen | کرن | e:🔨
+w wohnen | ئاکنجیبوون | v:house
+w kommen | هاتن | e:🚶
+w gehen | چوون | e:👣
+w arbeiten | کارکرن | v:worker
+w spielen | یاریکرن | v:ball
+w hören | گوهداریکرن | e:🎧
+w kaufen | کڕین | e:🛍️
+w kochen | خوارن چێکرن | v:pot
+w fragen | پرسیارکرن | e:❓
+== هندەک جوداهیێن بچویک | Kleine Unterschiede
+t رەگ ب …; چ دبیت؟; نموونە
+ -t / -d; e زێدە دبیت; arbeiten ➔ du arbeitest, er arbeitet
+ -s / -ß / -z; du بتنێ t وەردگریت; heißen ➔ du heißt
+ -eln / -ern; ich بێ e; wandern ➔ ich wandere
+s Was machst du? – Ich lerne Deutsch. | تو چ دکەی؟ – ئەز ئەلمانی فێردبم.
+s Sie arbeitet in Berlin. | ئەو ل بەرلینێ کار دکەت.
+s Hört ihr Musik? | هوین گوهداریا موزیکێ دکەن؟
+s Wir kochen heute zusammen. | ئەم ئەڤرۆ پێکڤە خوارنێ چێدکەین.
+7 نوکە | Ich lerne Deutsch. | ئەز ئەلمانی فێردبم.
+7 نەرێنی | Ich lerne heute nicht. | ئەز ئەڤرۆ ناخوینم.
+7 پرسیار | Lernst du Deutsch? | ئەرێ تو ئەلمانی فێردبی؟
+7 بۆری | Ich habe Deutsch gelernt. | من ئەلمانی خواند.
+7 بهێت | Ich werde Deutsch lernen. | ئەز دێ ئەلمانی فێربم.
+x gap Ich ___ in Duhok. (wohnen) = wohne
+x gap Du ___ Fußball. (spielen) = spielst
+x gap Er ___ in Berlin. (arbeiten) = arbeitet
+x gap Wir ___ Musik. (hören) = hören
+x gap Ihr ___ aus Zaxo. (kommen) = kommt
+x gap Du ___ viel. (arbeiten) = arbeitest
+x sel Sie (Frau Müller, ب رێز) ___ Deutsch. | sprichst | *sprechen | spreche
+x de ئەم ل ئەلمانیا دژین. = Wir wohnen in Deutschland. / Wir leben in Deutschland.
+
+# 23 | Unregelmäßige Verben | کارێن نەرێکوپێک | think
+> کارێن دەنگگوهۆڕ ب دروستی بێژی: fahren، sprechen، sehen
+p د هندەک کاران دا دەنگدارا رەگی دگوهۆڕیت، بەلێ **بتنێ دگەل du و er / sie / es**. یێن دی وەکی خۆ دمینن.
+== سێ گرووپ | Drei Gruppen
+t کەس; a ➔ ä (fahren); e ➔ i (sprechen); e ➔ ie (sehen)
+ ich; fahre; spreche; sehe
+ du; fährst; sprichst; siehst
+ er / sie / es; fährt; spricht; sieht
+ wir; fahren; sprechen; sehen
+ ihr; fahrt; sprecht; seht
+ sie / Sie; fahren; sprechen; sehen
+t گرووپ; کارێن دی; رامان
+ a ➔ ä; schlafen (du schläfst), tragen (du trägst); نڤستن، لبەرکرن
+ e ➔ i; essen (du isst), helfen (du hilfst), nehmen (du nimmst), geben (du gibst), treffen (du triffst); خوارن، هاریکاری، بردن، دان، دیتن
+ e ➔ ie; lesen (du liest), sehen (du siehst); خواندن، دیتن
+! nehmen تایبەتە: du nimmst، er nimmt (دو m!).
+== رستە | Sätze
+s Fährst du nach Köln? – Ja, morgen. | تو دچیە کۆلنێ؟ – بەلێ، سوبەهی.
+s Sie spricht drei Sprachen. | ئەو ب سێ زمانان دئاخڤیت.
+s Liest du gern? – Ja, ich lese gern Bücher. | تو حەز ژ خواندنێ دکەی؟ – بەلێ، ئەز حەز ژ خواندنا پەرتووکان دکەم.
+s Er schläft bis zehn Uhr. | ئەو هەتا دەمژمێر دەه دنڤیت.
+== جێناڤ د Akkusativ دا | mich, dich, ihn …
+t من / تە / وی …; پەیڤ; نموونە
+ من; mich; Siehst du mich?
+ تە; dich; Ich liebe dich.
+ وی / وێ / وێ (بێلایەن); ihn / sie / es; Ich kenne ihn.
+ مە / هەوە; uns / euch; Er besucht uns.
+ وان / هەوە (ب رێز); sie / Sie; Ich verstehe Sie nicht.
+x gap Du ___ nach Berlin. (fahren) = fährst
+x gap Er ___ Deutsch. (sprechen) = spricht
+x gap Dilin ___ einen Film. (sehen) = sieht
+x gap Ich ___ ein Buch. (lesen) = lese
+x gap Du ___ zu viel! (schlafen) = schläfst
+x gap Zana ___ den Bus. (nehmen) = nimmt
+x sel Ich liebe ___. (تە) | du | *dich | dir
+x ord Fährst|du|morgen|nach|Köln|? | تو سوبەهی دچیە کۆلنێ؟
+
+# 24 | Mein Tagesablauf | رۆژا من | sleep
+> رۆژا خۆ ژ سپێدێ هەتا شەڤێ بێژی؛ کارێن دو پارچە (trennbare Verben) ب کار بینی
+== رۆژا من | Mein Tag
+w aufstehen | رابوون | e:⏰
+w duschen | خۆشویشتن | e:🚿
+w frühstücken | تێشت خوارن | v:coffee
+w zur Arbeit gehen | چوونا سەر کاری | v:worker
+w zu Mittag essen | فراڤین خوارن | v:plate
+w einkaufen | بازارکرن | e:🛒
+w nach Hause kommen | هاتنا مال | v:house
+w kochen | خوارن چێکرن | v:pan
+w fernsehen | سەحکرنا تەلەڤزیۆنێ | e:📺
+w schlafen gehen | چوونا نڤستنێ | v:bed
+== کارێن دو پارچە | Trennbare Verben
+p هندەک کار پێشگرەک هەیە کو ژێ دبیت و دچیتە دووماهیا رستێ: auf|stehen ➔ Ich stehe … auf.
+b 1 Ich|2* stehe|um sieben Uhr|auf* = ئەز دەمژمێر حەفت رادبم.
+t کار; رامان; نموونە
+ aufstehen; رابوون; Ich stehe um 7 Uhr auf.
+ einkaufen; بازارکرن; Er kauft am Samstag ein.
+ fernsehen; تەلەڤزیۆن; Wir sehen am Abend fern.
+ anrufen; تەلەفۆنکرن; Ich rufe dich morgen an.
+ anfangen; دەستپێکرن; Der Kurs fängt um neun an.
+ aufräumen; پاقژکرن و رێکخستن; Sie räumt das Zimmer auf.
+ mitkommen; دگەل هاتن; Kommst du mit?
+r پێشگرێن هەرە بەربەلاڤ: ab-، an-، auf-، aus-، ein-، mit-، zu-، fern-، zurück-. یێن be-، ge-، ver-، er- قەت ژێ نابن: Ich verstehe dich.
+== رۆژا دلینێ | Dilins Tag
+z Ich stehe um halb sieben auf. Dann dusche ich und frühstücke. Um acht Uhr gehe ich zur Arbeit. Um zwölf esse ich zu Mittag. Um fünf komme ich nach Hause. Am Abend koche ich, dann rufe ich meine Mutter an. Um elf gehe ich schlafen. | ئەز شەش و نیڤ رادبم. پاشی خۆ دشۆم و تێشتێ دخۆم. دەمژمێر هەشت دچمە سەر کاری. دەمژمێر دوازدە فراڤینێ دخۆم. دەمژمێر پێنج دزڤڕمە مال. ئێڤاری خوارنێ چێدکەم، پاشی تەلەفۆنا دایکا خۆ دکەم. دەمژمێر یازدە دچمە نڤستنێ.
+r رێزکرنا رۆژێ: zuerst (پێشیێ) ➔ dann (پاشی) ➔ danach (پشتی هنگێ) ➔ am Ende (ل دووماهیێ). پشتی وان کار دهێت: Dann dusche ich.
+x gap Ich ___ um 7 Uhr auf. (aufstehen) = stehe
+x gap Er kauft am Samstag ___. (einkaufen) = ein
+x gap Wir sehen am Abend ___. (fernsehen) = fern
+x gap Ich ___ dich morgen an. (anrufen) = rufe
+x sel کیژ دروستە؟ | Ich aufstehe um sieben. | *Ich stehe um sieben auf. | Ich stehe auf um sieben.
+x ord Der|Kurs|fängt|um|neun|an|. | کۆرس دەمژمێر نەه دەستپێدکەت.
+x ord Dann|gehe|ich|zur|Arbeit|. | پاشی ئەز دچمە سەر کاری.
+x de ئەز دەمژمێر شەش رادبم. = Ich stehe um sechs Uhr auf.
+
+# 25 | Die Wohnung | خانی و کەلوپەل | happy
+> ژوور و کەلوپەلان بێژی؛ بێژی تشت ل کیڤەیە (auf dem Tisch)
+== ژوور | Die Zimmer
+w das Wohnzimmer, - | ژوورا روونشتنێ | v:sofa
+w das Schlafzimmer, - | ژوورا نڤستنێ | v:bed
+w das Kinderzimmer, - | ژوورا زارۆکان | v:teddy
+w die Küche, -n | مەتبەخ | v:stove
+w das Bad, ¨-er | حەمام | v:bathtub
+w der Balkon, -e | بالکۆن | v:balcony
+w der Flur, -e | راڕەو | v:door
+w der Garten, ¨- | باغچە | v:garden
+== کەلوپەل | Die Möbel
+w der Tisch, -e | مێز | v:table
+w der Stuhl, ¨-e | کورسی | v:chair
+w das Sofa, -s | قەنەفە | v:sofa
+w das Bett, -en | تەخت | v:bed
+w der Schrank, ¨-e | دۆلاب | v:wardrobe
+w der Kühlschrank, ¨-e | سەلاجە | v:fridge
+w der Herd, -e | تەباخ | v:stove
+w die Lampe, -n | چرا | v:lamp
+w der Fernseher, - | تەلەڤزیۆن | e:📺
+w die Waschmaschine, -n | جلشۆ | e:🧺
+w das Fenster, - | پەنجەرە | v:window
+w die Tür, -en | دەرگەه | v:door
+== ل کیڤەیە؟ Wo + Dativ | in, auf, unter …
+p ل پرسیارا Wo? (ل کیڤە؟) ئارتیکل دبیتە Dativ: der / das ➔ **dem**، die ➔ **der**، کۆ ➔ **den**.
+t ئامراز; رامان; نموونە; رامان
+ in; د ... دا; im Zimmer (= in dem); د ژوورێ دا
+ auf; ل سەر; auf dem Tisch; ل سەر مێزێ
+ unter; ل بن; unter dem Bett; ل بن تەختی
+ neben; ل تەنشت; neben der Tür; ل تەنشت دەرگەهی
+ vor; ل بەر; vor dem Haus; ل بەر خانی
+ hinter; ل پشت; hinter dem Sofa; ل پشت قەنەفێ
+ an; ب ... ڤە; an der Wand; ب دیواری ڤە
+ über; ل سەر (بێ دەستلێدان); über dem Tisch; ل سەر مێزێ ڕا
+ zwischen; د ناڤبەرا; zwischen den Stühlen; د ناڤبەرا کورسییان دا
+s Wo ist der Schlüssel? – Er ist auf dem Tisch. | کلیل ل کیڤەیە؟ – ئەو ل سەر مێزێ یە.
+s Der Kühlschrank steht in der Küche. | سەلاجە ل مەتبەخێ یە.
+s Meine Wohnung hat drei Zimmer. | خانیێ من سێ ژوور هەنە.
+s Die Wohnung ist groß und hell, aber teuer. | خانی یێ مەزن و روناهییە، بەلێ گرانە.
+r In der Wohnung gibt es … = د خانی دا ... هەیە. es gibt + Akkusativ: Es gibt einen Balkon.
+d
+ Vermieter: Die Wohnung hat zwei Zimmer, Küche und Bad. | خانی دو ژوور، مەتبەخ و حەمام هەنە.
+ Hamid: Gibt es einen Balkon? | بالکۆن هەیە؟
+ Vermieter: Ja, einen kleinen Balkon. | بەلێ، بالکۆنەکێ بچویک.
+ Hamid: Wie hoch ist die Miete? | کرێ چەندە؟
+ Vermieter: 650 Euro im Monat. | ٦٥٠ یۆرۆ د هەیڤێ دا.
+x sel ئەم ل کیڤە دنڤین؟ | in der Küche | *im Schlafzimmer | im Flur
+x sel کیژ د مەتبەخێ دایە؟ | das Bett | *der Herd | das Sofa
+x gap Das Buch liegt auf ___ Tisch. = dem
+x gap Der Kühlschrank ist in ___ Küche. = der
+x gap Die Katze ist unter ___ Bett. = dem
+x gap Es gibt ___ Balkon. (ein) = einen
+x match der Stuhl=کورسی; das Fenster=پەنجەرە; der Schrank=دۆلاب; die Tür=دەرگەه
+x de کلیل ل سەر مێزێ یە. = Der Schlüssel ist auf dem Tisch. / Der Schlüssel liegt auf dem Tisch.
+
+# 26 | Kleidung | جلک | wave
+> جلکان بێژی؛ ل دکانێ پرسیارا قەبارە و بهای بکەی
+== جلک | Die Kleidung
+w das T-Shirt, -s | تیشێرت | v:tshirt
+w das Hemd, -en | کراس | v:shirt
+w der Pullover, - | بلوز | v:sweater
+w die Jacke, -n | چاکێت | v:jacket
+w der Mantel, ¨- | قاپووت | e:🧥
+w die Hose, -n | پانتۆل | e:👖
+w die Jeans, - | جینز | v:jeans
+w das Kleid, -er | فیستان | v:dress
+w der Rock, ¨-e | تەنوورە | e:👗
+w die Schuhe (Pl.) | پێلاڤ | v:shoes
+w die Socken (Pl.) | گۆرە | v:socks
+w die Mütze, -n | کولاڤ | e:🧢
+w der Schal, -s | شال | e:🧣
+w die Brille, -n | بەرچاڤک | v:sunglasses
+== کار: tragen, anziehen, passen | Verben
+s Was trägst du heute? – Ich trage eine Jeans und ein Hemd. | تە ئەڤرۆ چ لبەرە؟ – من جینز و کراسەک لبەرە.
+s Ich ziehe die Jacke an. | ئەز چاکێتی لبەر خۆ دکەم.
+s Die Hose passt mir nicht. Sie ist zu klein. | پانتۆل ل من ناهێت. گەلەک بچویکە.
+s Wie gefällt dir das Kleid? – Es gefällt mir sehr gut. | فیستان ب دلێ تەیە؟ – گەلەک ب دلێ منە.
+r passen و gefallen دگەل mir / dir دهێن (Dativ): Das passt mir. Das gefällt dir. جێناڤ: mir، dir، ihm، ihr، uns، euch، ihnen / Ihnen.
+== den, die, das – diesen, diese, dieses | dieser
+t رەگەز; ئەڤ ...; Akkusativ
+ نێر; dieser Mantel; Ich nehme diesen Mantel.
+ مێ; diese Hose; Ich nehme diese Hose.
+ بێلایەن; dieses Kleid; Ich nehme dieses Kleid.
+ کۆ; diese Schuhe; Ich nehme diese Schuhe.
+== ل دکانا جلکان | Im Geschäft
+d
+ Verkäufer: Kann ich Ihnen helfen? | دشێم هاریکاریا هەوە بکەم؟
+ Dilhin: Ja, ich suche eine Jacke. | بەلێ، ئەز ل چاکێتەکی دگەڕم.
+ Verkäufer: Welche Größe haben Sie? | قەبارێ هەوە چەندە؟
+ Dilhin: Größe 38. Haben Sie die Jacke auch in Blau? | قەبارە ٣٨. ئەڤ چاکێتە ب رەنگێ شین ژی هەیە؟
+ Verkäufer: Ja, hier. Die Umkleidekabine ist dort. | بەلێ، فەرموو. ژوورا جلگوهۆڕینێ ل وێرێ یە.
+ Dilhin: Sie passt gut. Ich nehme sie. | باش ل من دهێت. ئەز دێ بەم.
+x match die Hose=پانتۆل; das Hemd=کراس; die Schuhe=پێلاڤ; das Kleid=فیستان
+x gap Ich ___ die Jacke an. (anziehen) = ziehe
+x gap Er ___ einen Mantel. (tragen) = trägt
+x gap Die Hose passt ___. (ل من) = mir
+x gap Ich nehme ___ Mantel. (dieser) = diesen
+x sel Die Schuhe sind zu ___. (گەلەک بچویک) | groß | *klein | teuer
+x sel Welche Größe haben Sie? رامانا وێ: | بهایێ وێ چەندە؟ | *قەبارێ هەوە چەندە؟ | چ رەنگە؟
+x ord Ich|suche|eine|Jacke|. | ئەز ل چاکێتەکی دگەڕم.
+
+# 27 | Restaurant und Telefon | خوارنگەه و تەلەفۆن | talk
+> ل خوارنگەهێ داخواز بکەی و حیسابێ بدەی؛ ب تەلەفۆنێ باخڤی
+== ل خوارنگەهێ | Im Restaurant
+w die Speisekarte, -n | لیستا خوارنێ | v:menu
+w der Kellner, - | گارسۆن (زەلام) | e:🤵
+w die Kellnerin, -nen | گارسۆن (ژن) | e:💁
+w bestellen | داخوازکرن | e:📝
+w die Rechnung, -en | حیساب | v:receipt
+w das Trinkgeld | بەخشیش | v:cash
+w die Gabel, -n | چەتەل | v:fork
+w das Messer, - | کێر | v:knife
+w der Löffel, - | کەڤچک | v:spoon
+w das Glas, ¨-er | گلاس | v:glass
+== داخوازا ب رێز | Höflich bestellen
+s Ich möchte einen Tisch für zwei Personen, bitte. | مێزەکێ بۆ دو کەسان، ژ کەرەما خۆ.
+s Die Speisekarte, bitte. | لیستا خوارنێ، ژ کەرەما خۆ.
+s Ich hätte gern eine Suppe und ein Wasser. | من شۆربەیەک و ئاڤەک دڤێت (ب رێز).
+s Was können Sie empfehlen? | هوین چ پێشنیار دکەن؟
+s Ich esse kein Fleisch. | ئەز گۆشتی ناخۆم.
+s Die Rechnung, bitte. / Zahlen, bitte! | حیساب، ژ کەرەما خۆ.
+r Ich will … گەلەک یا رەقە. ل خوارنگەهێ و دکانێ Ich möchte … یان Ich hätte gern … بێژە.
+d
+ Kellnerin: Guten Abend! Was möchten Sie? | ئێڤار باش! هەوە چ دڤێت؟
+ Poya: Ich nehme das Hähnchen mit Reis. | ئەز مریشک و برنجی دخوازم.
+ Avin: Und ich hätte gern den Fisch. | و من ماسی دڤێت.
+ Kellnerin: Und zu trinken? | و بۆ ڤەخوارنێ؟
+ Poya: Zwei Wasser, bitte. | دو ئاڤ، ژ کەرەما خۆ.
+ Kellnerin: Zahlen Sie zusammen oder getrennt? | هوین پێکڤە ددەن یان جودا؟
+ Poya: Zusammen. Hier sind 40 Euro. Stimmt so! | پێکڤە. ئەڤە ٤٠ یۆرۆ. یێن مای بۆ تە!
+== ب تەلەفۆنێ | Am Telefon
+s Hallo, hier ist Zana Duskî. | هالۆ، ئەز زانا دۆسکی مە.
+s Kann ich bitte Frau Müller sprechen? | دشێم دگەل خاتوون مولەر باخڤم؟
+s Einen Moment, bitte. | خولەکەکێ، ژ کەرەما خۆ.
+s Sie ist leider nicht da. | مخابن ئەو نە ل ڤێرێ یە.
+s Können Sie das bitte wiederholen? | هوین دشێن دووبارە بکەن؟
+s Ich rufe später noch einmal an. | ئەز پاشی دێ دیسا تەلەفۆن کەم.
+! ل تەلەفۆنێ نابێژن Auf Wiedersehen (هەتا دیتنێ)؛ دبێژن Auf Wiederhören! (هەتا گوهلێبوونێ).
+x sel ل خوارنگەهێ تە حیساب دڤێت: | Die Speisekarte, bitte! | *Zahlen, bitte! | Guten Appetit!
+x sel کیژ ب رێزە؟ | Ich will Kaffee. | *Ich hätte gern einen Kaffee. | Kaffee!
+x sel ل دووماهیا تەلەفۆنێ: | *Auf Wiederhören! | Auf Wiedersehen! | Guten Tag!
+x gap Ich möchte einen Tisch ___ zwei Personen. = für
+x gap Ich rufe später noch einmal ___. = an
+x gap Kann ich bitte Frau Müller ___? = sprechen
+x ord Die|Rechnung|bitte|! | حیساب، ژ کەرەما خۆ.
+x match die Gabel=چەتەل; der Löffel=کەڤچک; das Messer=کێر; die Rechnung=حیساب
+
+# 28 | Wiederholung 4 | پێداچوونا ٤: وانێن ٢٢–٢٧ | gift
+> کار، رۆژا من، خانی، جلک و خوارنگەهێ بزڤڕینی؛ خۆ تاقی بکەی
+rev 22 کارێن رێکوپێک; 23 کارێن نەرێکوپێک; 24 trennbare Verben; 25 خانی + Dativ; 26 جلک; 27 خوارنگەه و تەلەفۆن
+== بخوینە | Lesetext
+z Samad wohnt in Hamburg. Seine Wohnung ist klein, aber schön. Er steht um sechs Uhr auf und trinkt einen Kaffee. Dann zieht er die Jacke an und fährt mit dem Bus zur Arbeit. Er arbeitet in einem Restaurant. Am Abend kommt er nach Hause und ruft seine Familie an. Er spricht mit seiner Mutter. Um elf Uhr schläft er. | سەمەد ل هامبورگێ دژیت. خانیێ وی یێ بچویکە، بەلێ یێ جوانە. ئەو دەمژمێر شەش رادبیت و قەهوەیەکێ ڤەدخۆت. پاشی چاکێتی لبەر خۆ دکەت و ب پاسێ دچیتە سەر کاری. ئەو ل خوارنگەهەکێ کار دکەت. ئێڤاری دزڤڕیتە مال و تەلەفۆنا خێزانا خۆ دکەت. ئەو دگەل دایکا خۆ دئاخڤیت. دەمژمێر یازدە دنڤیت.
+x sel Wo arbeitet Samad? | in einer Schule | *in einem Restaurant | zu Hause
+x sel Wann steht er auf? | um elf Uhr | *um sechs Uhr | am Abend
+x gap Er ___ um sechs Uhr auf. = steht
+x gap Er ___ mit dem Bus. (fahren) = fährt
+x gap Er ___ mit seiner Mutter. (sprechen) = spricht
+x gap Der Schlüssel liegt auf ___ Tisch. = dem
+x gap Du ___ viel. (arbeiten) = arbeitest
+x gap Ich ___ gern einen Tee. (ب رێز) = hätte
+x sel کیژ دروستە؟ | Er anruft seine Mutter. | *Er ruft seine Mutter an. | Er ruft an seine Mutter.
+x ord Um|elf|Uhr|schläft|er|. | دەمژمێر یازدە ئەو دنڤیت.
+x match das Schlafzimmer=ژوورا نڤستنێ; der Mantel=قاپووت; die Speisekarte=لیستا خوارنێ; der Kühlschrank=سەلاجە
+x de ئەز ب پاسێ دچمە سەر کاری. = Ich fahre mit dem Bus zur Arbeit.

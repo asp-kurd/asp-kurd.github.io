@@ -4,6 +4,7 @@ import '../models.dart';
 import '../services/progress_service.dart';
 import '../royal.dart';
 import '../ui.dart';
+import '../wide.dart';
 import '../services/backend.dart';
 import '../services/rewards_service.dart';
 import 'account_screens.dart';
@@ -16,6 +17,7 @@ import 'friends_screen.dart';
 import 'games/game_session.dart';
 import 'games/games_hub.dart';
 import 'jobs_screen.dart';
+import 'kurs_screen.dart';
 import 'lesson_screen.dart';
 import 'path_view.dart';
 import 'dart:math' show min;
@@ -36,13 +38,28 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  int tab = 0;
+  int get tab => homeTab.value;
   final progress = ProgressService.instance;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (homeAlive.value == 0) homeTab.value = 0;
+      homeAlive.value++;
+    });
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.addPostFrameCallback((_) => homeAlive.value--);
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
     return ListenableBuilder(
-      listenable: Listenable.merge([progress, Backend.instance, RewardsService.instance]),
+      listenable: Listenable.merge([progress, Backend.instance, RewardsService.instance, homeTab]),
       builder: (context, _) {
         final n = progress.nativeLang;
         // 🔒 هەژمارا ب ناڤ تنێ پشتی ٣ رۆژان: دڤێت بهێتە پاراستن (پێشکەفتن ناچیت)
@@ -90,13 +107,8 @@ class _HomeScreenState extends State<HomeScreen> {
                 ProfileScreen(),
               ],
             ),
-            bottomNavigationBar: RoyalNavBar(index: tab, onTap: (i) => setState(() => tab = i), items: [
-              (Icons.home_rounded, tr(n, 'فێربوون', 'Lernen', 'Learn')),
-              (Icons.menu_book_rounded, tr(n, 'رێزمان', 'Grammatik', 'Grammar')),
-              (Icons.sports_esports_rounded, tr(n, 'یاری', 'Spiele', 'Games')),
-              (Icons.mic_rounded, tr(n, 'دەنگێ من', 'Meine Stimme', 'My Voice')),
-              (Icons.person_rounded, tr(n, 'پرۆفایل', 'Profil', 'Profile')),
-            ]),
+            // 🖥️ ل شاشەیێن مەزن مینیو ل لایەکی یە
+            bottomNavigationBar: WideInfo.sideOf(context) ? null : RoyalNavBar(index: tab, onTap: (i) => homeTab.value = i, items: homeTabs()),
             ),
           ),
         );
@@ -201,7 +213,7 @@ class _LearnPathState extends State<_LearnPath> {
     if (ctx != null) {
       final box = ctx.findRenderObject() as RenderBox?;
       if (box != null && box.attached) {
-        final y = box.localToGlobal(Offset.zero).dy;
+        final y = toApp(context, box.localToGlobal(Offset.zero)).dy;
         final h = MediaQuery.of(context).size.height;
         off = y < 60 || y > h - 120;
       }
@@ -332,15 +344,20 @@ class _LearnPathState extends State<_LearnPath> {
           ),
         const TeacherTaskCards(),
         _continueCard(context, p),
+        // 📗 پەرتووک و سکانەر: ل جهەکی کو ئێکسەر دیار بیت
+        if (n == AppLanguage.badini && p.targetLang == AppLanguage.german) const Padding(padding: EdgeInsets.only(bottom: 12), child: KursBanner()),
         _quickRow(context, p, weak),
         if (SocialService.instance.available == true) const FriendsTile(),
         const SizedBox(height: 8),
         // 🇩🇪 تاقیکرنا ئاستی و ئەزموونا A1 یێن ئەلمانینە
-        if (p.targetLang == AppLanguage.german) ...[_examCards(context, p), const SizedBox(height: 12)],
+        if (p.targetLang == AppLanguage.german) ...[
+          _examCards(context, p),
+          const SizedBox(height: 12),
+        ],
         ...buildPathItems(context, currentKey: _curKey),
         Padding(
           padding: const EdgeInsets.only(top: 18),
-          child: Center(child: Text('asp 2.23', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
+          child: Center(child: Text('asp 2.24', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
         ),
       ],
     ),
@@ -394,7 +411,7 @@ class _LearnPathState extends State<_LearnPath> {
             const Color(0xFF1B8CFF), const Color(0xFF1149C9), () => openPlacement(context)),
         const SizedBox(width: 12),
         card('🏆', tr(n, 'ئەزموونا A1', 'Prüfung A1', 'A1 exam'),
-            best == null ? tr(n, 'وەکی Goethe', 'wie Goethe', 'Goethe style') : '${tr(n, 'باشترین', 'Beste', 'Best')}: $best%',
+            best == null ? tr(n, 'وەکی Goethe و ÖSD', 'wie Goethe & ÖSD', 'Goethe & ÖSD style') : '${tr(n, 'باشترین', 'Beste', 'Best')}: $best%',
             const Color(0xFFFFA51F), const Color(0xFFD96A00), () => openFinalExam(context)),
       ]),
     );
@@ -462,7 +479,7 @@ class _LearnPathState extends State<_LearnPath> {
       }),
       if (p.targetLang == AppLanguage.german)
         _mini('💼', const Color(0xFF9A4DFF), tr(n, 'پەیڤێن کاری', 'Beruf', 'Work words'),
-            tr(n, '١٤ کار · A1', '14 Berufe · A1', '14 jobs · A1'),
+            tr(n, '١٥ کار · A1', '15 Berufe · A1', '15 jobs · A1'),
             () => Navigator.push(context, MaterialPageRoute(builder: (_) => const JobsScreen()))),
     ];
     return Column(children: [

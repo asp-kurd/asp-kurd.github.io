@@ -128,7 +128,8 @@ void prepareHomeScreenHandoff(String code) {
   // بێی manifest، Safari لینکێ نوکە (دگەل کۆدی) بۆ ئەپێ ب کار دئینیت
   web.document.querySelector('link[rel="manifest"]')?.remove();
   final path = web.window.location.pathname;
-  web.window.history.replaceState(null, '', '$path?h=$code');
+  final k = web.URL(web.window.location.href).searchParams.get('k'); // 📗 پێشکەفتنا پەرتووکێ
+  web.window.history.replaceState(null, '', '$path?h=$code${k == null ? '' : '&k=$k'}');
 }
 
 
@@ -147,6 +148,36 @@ void prepareAdminHomeScreen() {
 
 /// ڤەکرنا لینکێ د هەمان پەنجەرێ دا (بۆ چوونا ژوور ب Google/Facebook)
 void openUrl(String url) => web.window.location.href = url;
+
+/// 📷 سکانەرێ پەرتووکێ (asp-scan.js): ژمارا وانێ، یان 'manual'، یان '' (هاتە داخستن)
+bool get canScan => globalContext.has('aspScan');
+Future<String> scanBook(Map<String, String> labels) async {
+  try {
+    final r = await (globalContext.callMethod('aspScan'.toJS, labels.jsify()) as JSPromise<JSString>).toDart;
+    return r.toDart;
+  } catch (_) {
+    return 'manual';
+  }
+}
+
+/// 📲 iPhone: پێشکەفتنا پەرتووکێ د لینکی دا (?k=…) ➔ دەمێ ASP ل سەر شاشێ دهێتە دانان، دگەل خۆ دبەت
+void carryToHomeScreen(String k) {
+  web.document.querySelector('link[rel="manifest"]')?.remove();
+  final u = web.URL(web.window.location.href);
+  final h = u.searchParams.get('h');
+  web.window.history.replaceState(null, '', '${web.window.location.pathname}?${h == null ? '' : 'h=$h&'}k=$k');
+}
+
+/// ⬇️ داگرتنا فایلەکێ (iPhone: پەڕێ پێشبینینێ ب دوگمەیا «پارڤەکرن ➔ پاشەکەفتکرن د Files دا»)
+void downloadFile(String url, String name) {
+  final a = web.HTMLAnchorElement()
+    ..href = url
+    ..download = name
+    ..target = '_blank';
+  web.document.body?.append(a);
+  a.click();
+  a.remove();
+}
 
 /// 🔗 لینکەکێ دەرەکی (Facebook، TikTok …) د پەنجەرەکا نوو دا؛ mailto:/tel: ئێکسەر
 void openExternal(String url) {

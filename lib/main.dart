@@ -59,8 +59,10 @@ import 'screens/widgets/piko.dart';
 import 'screens/games/game_session.dart';
 import 'screens/games/game_kind.dart';
 import 'screens/book_screen.dart' show ChapterScreen;
+import 'screens/kurs_screen.dart';
 import 'data/book.dart';
 import 'data/book_practice.dart';
+import 'data/kurs.dart';
 import 'screens/settings_screen.dart';
 import 'screens/social_links.dart';
 import 'screens/widgets/tap_words.dart';
@@ -69,6 +71,7 @@ import 'screens/streak_screen.dart';
 import 'screens/widgets/combo.dart' show ToastDemo;
 import 'models.dart';
 import 'ui.dart';
+import 'wide.dart';
 
 /// ئیمەیلا هەژمارێ ژ لینکێ ئەپا سەر شاشێ (پاسۆرد پێدڤییە)
 String? handoffEmail;
@@ -117,6 +120,7 @@ Future<void> main() async {
   if (myChar != null && (CastStore.customById(myChar) != null || CastStore.overrides(myChar).isNotEmpty)) {
     unawaited(CastStore.ensureImages(myChar));
   }
+  await Kurs.takeCarry(Uri.base.queryParameters['k']).catchError((_) {}); // 📗 پێشکەفتنا پەرتووکێ ژ Safari
   // 📲 iPhone: ئەپا سەر شاشێ ب کۆدێ لینکی هەمان هەژمار بەردەوام دکەت (نە ژ نوی)
   final handoff = Uri.base.queryParameters['h'];
   if (adminMode && !isAdminPage) prepareAdminHomeScreen();
@@ -208,13 +212,18 @@ class ZimanProApp extends StatelessWidget {
       'mascot' => const MascotDemo(),
       'pick' => const CharacterPickerScreen(),
       'book' => const Scaffold(body: BookScreen()),
+      'kurs' => const KursScreen(),
+      'kurscert' => const KursCertScreen(percent: 88),
       'letters' => LetterLessonScreen(unit: appCurriculum.firstWhere((u) => u.isAlphabet)),
       'gpractice' => const _GramPracticeDemo(),
       'article' => const ArticleGameScreen(),
       'backup' => const VoiceBackupScreen(),
       'leader' => const LeaderboardScreen(),
       'conj' => const ConjugationGameScreen(),
-      'goethe' => const GoetheMockScreen(),
+      'goethe' => GoetheMockScreen(
+          test: int.tryParse(Uri.base.queryParameters['t'] ?? '') ?? 0,
+          only: int.tryParse(Uri.base.queryParameters['p'] ?? ''),
+          pos: int.tryParse(Uri.base.queryParameters['i'] ?? '') ?? 0),
       'games' => const Scaffold(body: GamesHubScreen()),
       // 🧪 جووتان: پەیڤێن وانا ئێکێ یا ئەلمانی (سلاڤ + رستە) ➔ دڤێت رستە ب نڤیسین بن نە ب ئیمۆجی
       'matchgame' => GameSessionScreen(
@@ -244,6 +253,15 @@ class ZimanProApp extends StatelessWidget {
           return const HomeScreen();
         }(),
       'jobs' => const JobsScreen(),
+      'jobread' || 'jobtalk' => FutureBuilder<List<JobInfo>>(
+          future: loadJobs(),
+          builder: (_, s) {
+            if (s.data == null) return const SizedBox();
+            final j = s.data!.firstWhere((j) => j.id == (Uri.base.queryParameters['j'] ?? 'supermarkt'));
+            return d == 'jobread'
+                ? JobReadScreen(job: j, color: const Color(0xFF58CC02), onQuiz: (_) {})
+                : JobTalkScreen(job: j, color: const Color(0xFF1CB0F6), onQuiz: (_) {});
+          }),
       'jobdialog' => FutureBuilder<List<JobInfo>>(
           future: loadJobs(),
           builder: (_, s) => s.data == null
@@ -422,6 +440,24 @@ class ZimanProApp extends StatelessWidget {
     };
   }
 
+  /// 📗 QR ـا پەرتووکێ: asp-poya.com/?b=<وانە> ➔ ئێکسەر وانە (بێ چوونا ژوور ژی)
+  static Widget? _bookLink() {
+    final n = int.tryParse(Uri.base.queryParameters['b'] ?? '');
+    return n == null || n < 1 || n > 40 ? null : KursLessonScreen(n: n, exit: (_) => _start());
+  }
+
+  static Widget _start() =>
+      // 📲 بەری هەر تشتەکی: ئەپ ل سەر شاشێ (Home Screen)
+      (installGateNeeded ? const InstallGateScreen() : null) ??
+      (handoffEmail != null && !Backend.instance.registered ? LoginScreen(next: const HomeScreen(), prefillEmail: handoffEmail) : null) ??
+      (!ProgressService.instance.onboarded
+          ? const LanguageOnboardingScreen()
+          : (Backend.instance.enabled && !Backend.instance.registered && !Backend.instance.isAdmin)
+              ? const RegisterScreen(next: HomeScreen())
+              : SetupScreen.needed()
+                  ? const SetupScreen(next: HomeScreen())
+                  : const HomeScreen());
+
   @override
   Widget build(BuildContext context) {
     return ListenableBuilder(
@@ -430,20 +466,11 @@ class ZimanProApp extends StatelessWidget {
       title: 'ASP',
       debugShowCheckedModeBanner: false,
       theme: _theme(),
-      home: (adminMode ? const AdminEntry() : null) ??
-          _demo() ??
-          // 📲 بەری هەر تشتەکی: ئەپ ل سەر شاشێ (Home Screen)
-          (installGateNeeded ? const InstallGateScreen() : null) ??
-          (handoffEmail != null && !Backend.instance.registered
-              ? LoginScreen(next: const HomeScreen(), prefillEmail: handoffEmail)
-              : null) ??
-          (!ProgressService.instance.onboarded
-          ? const LanguageOnboardingScreen()
-          : (Backend.instance.enabled && !Backend.instance.registered && !Backend.instance.isAdmin)
-              ? const RegisterScreen(next: HomeScreen())
-              : SetupScreen.needed()
-                  ? const SetupScreen(next: HomeScreen())
-                  : const HomeScreen())),
+      navigatorObservers: [RouteCounter.instance],
+      scrollBehavior: const AspScroll(),
+      builder: (context, child) => WideShell(child: child ?? const SizedBox.shrink()), // 🖥️ شاشەیێن مەزن
+      home: (adminMode ? const AdminEntry() : null) ?? _demo() ?? _bookLink() ?? _start(),
+      ),
     );
   }
 }

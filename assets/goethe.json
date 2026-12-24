@@ -560,7 +560,8 @@
           "saft"
          ]
         }
-       ]
+       ],
+       "model": "Lieber Tim,\nam Samstag habe ich Geburtstag und mache eine Party. Ich lade dich herzlich ein! Die Party beginnt um 19 Uhr bei mir zu Hause. Kannst du bitte einen Salat mitbringen?\nLiebe Grüße\nDilin"
       }
      ]
     }
@@ -1274,7 +1275,8 @@
             "e-mail"
            ]
           }
-         ]
+         ],
+         "model": "Sehr geehrte Frau Berger,\nich kann morgen leider nicht zum Deutschkurs kommen, weil ich krank bin. Ich gehe morgen zum Arzt. Können Sie mir bitte die Hausaufgaben schicken?\nVielen Dank und freundliche Grüße\nMetin Duski"
         }
        ]
       }
@@ -1971,7 +1973,8 @@
             "uhr"
            ]
           }
-         ]
+         ],
+         "model": "Sehr geehrter Herr Koch,\nich bin neu in der Stadt und suche eine Wohnung mit zwei Zimmern. Ich kann 600 Euro im Monat bezahlen. Am Montag und Dienstag habe ich ab 15 Uhr Zeit für einen Termin.\nMit freundlichen Grüßen\nHuda Koçer"
         }
        ]
       }
@@ -2671,7 +2674,8 @@
             "woche"
            ]
           }
-         ]
+         ],
+         "model": "Liebe Dilin,\nherzlichen Glückwunsch zum Baby! Ich freue mich sehr für dich. Wie heißt das Baby? Ich möchte euch gern besuchen. Hast du am Sonntag um 15 Uhr Zeit?\nLiebe Grüße\nLana"
         }
        ]
       }
@@ -3379,7 +3383,8 @@
             "restaurant"
            ]
           }
-         ]
+         ],
+         "model": "Hallo Lina,\nich möchte am Samstag ins Kino gehen. Kommst du mit? Wir treffen uns um 18 Uhr vor dem Kino. Nach dem Film können wir Pizza essen. Hast du Lust?\nViele Grüße\nBnar"
         }
        ]
       }
@@ -3516,6 +3521,1505 @@
             "stift"
            ],
            "ex": "Kannst du mir bitte einen Bleistift geben?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "osd": [
+  {
+   "id": "o1",
+   "title": "ÖSD Modelltest 1",
+   "kind": "osd",
+   "parts": [
+    {
+     "id": "lesen",
+     "title": "Lesen",
+     "ku": "📖 خواندن",
+     "minutes": 25,
+     "points": 30,
+     "sections": [
+      {
+       "title": "Aufgabe 1",
+       "ku": "٥ کەس ل تشتەکی دگەڕن. کیژ ڕیکلام (A–F) بۆ هەر ئێکی دگونجیت؟ ئێک ڕیکلام زێدەیە.",
+       "pts": 10,
+       "ads": [
+        "Volkshochschule Wien\nDeutsch A1, Mo + Mi 18:30–20:30 Uhr",
+        "Dr. Eva Lang, Zahnärztin\nTermine auch ohne Anmeldung, Mo–Fr 8–12 Uhr",
+        "Stadtbad\nSa + So 9–19 Uhr geöffnet, Kinder gratis",
+        "Café am Park\nFrühstück bis 14 Uhr, jeden Tag frischer Kuchen",
+        "Zu vermieten: 4 Zimmer, Küche, Bad, Balkon, 95 m², 980 €",
+        "Verkaufe Damenrad, 2 Jahre alt, wie neu, 80 €\nTel. 0660 123 45 67"
+       ],
+       "items": [
+        {
+         "t": "pick",
+         "answer": 2,
+         "ku": "خاتوون بێرگەر دخوازیت دووماهیا حەفتیێ بچیتە مەلەڤانیێ.",
+         "q": "Frau Berger möchte am Wochenende schwimmen gehen."
+        },
+        {
+         "t": "pick",
+         "answer": 0,
+         "ku": "سەمەد ل کۆرسەکا ئەلمانی یا ئێڤاری دگەڕیت.",
+         "q": "Samad sucht einen Deutschkurs am Abend."
+        },
+        {
+         "t": "pick",
+         "answer": 4,
+         "ku": "خێزانا کۆچەر خانیەکێ مەزنتر پێدڤییە.",
+         "q": "Familie Koçer braucht eine größere Wohnung."
+        },
+        {
+         "t": "pick",
+         "answer": 5,
+         "ku": "لانا دخوازیت پایسکلەکا ب کارئینایی بکڕیت.",
+         "q": "Lana möchte ein gebrauchtes Fahrrad kaufen."
+        },
+        {
+         "t": "pick",
+         "answer": 1,
+         "ku": "بەڕێز حەمید ددانێ وی دئێشیت.",
+         "q": "Herr Hamid hat Zahnschmerzen."
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 2",
+       "ku": "دەقان بخوینە و ب Ja یان Nein بەرسڤ بدە.",
+       "pts": 10,
+       "yn": true,
+       "items": [
+        {
+         "t": "rf",
+         "text": "Liebe Huda,\nich bin jetzt in Salzburg. Die Stadt ist wunderschön, aber es regnet jeden Tag. Morgen besuche ich ein Museum. Am Freitag komme ich mit dem Zug zurück.\nViele Grüße\nBnar",
+         "audio": null,
+         "q": "Ist das Wetter in Salzburg schön?",
+         "answer": false,
+         "ku": "کەش ل سالزبورگێ خۆشە؟"
+        },
+        {
+         "t": "rf",
+         "text": "Liebe Huda,\nich bin jetzt in Salzburg. Die Stadt ist wunderschön, aber es regnet jeden Tag. Morgen besuche ich ein Museum. Am Freitag komme ich mit dem Zug zurück.\nViele Grüße\nBnar",
+         "audio": null,
+         "q": "Fährt Bnar mit dem Zug nach Hause?",
+         "answer": true,
+         "ku": "بنار ب شەمەندەفەرێ دزڤڕیت؟"
+        },
+        {
+         "t": "rf",
+         "text": "An alle Mieterinnen und Mieter!\nAm Dienstag, 14. März, gibt es von 8 bis 11 Uhr kein warmes Wasser. Wir reparieren die Heizung. Fragen? Hausverwaltung, Tel. 01 / 555 20 10.",
+         "audio": null,
+         "q": "Gibt es am Dienstag um 9 Uhr warmes Wasser?",
+         "answer": false,
+         "ku": "سێشەمبی دەمژمێر نەه ئاڤا گەرم هەیە؟"
+        },
+        {
+         "t": "rf",
+         "text": "An alle Mieterinnen und Mieter!\nAm Dienstag, 14. März, gibt es von 8 bis 11 Uhr kein warmes Wasser. Wir reparieren die Heizung. Fragen? Hausverwaltung, Tel. 01 / 555 20 10.",
+         "audio": null,
+         "q": "Kann man bei Fragen anrufen?",
+         "answer": true,
+         "ku": "بۆ پرسیاران دشێی تەلەفۆنێ بکەی؟"
+        },
+        {
+         "t": "rf",
+         "text": "Hallo Metin,\nkannst du am Samstag auf meinen Hund aufpassen? Ich muss arbeiten. Er ist sehr lieb und schläft viel. Um 18 Uhr bin ich wieder da. Danke!\nDilhin",
+         "audio": null,
+         "q": "Muss Dilhin am Samstag arbeiten?",
+         "answer": true,
+         "ku": "دیلهین شەمبی دڤێت کار بکەت؟"
+        },
+        {
+         "t": "rf",
+         "text": "Hallo Metin,\nkannst du am Samstag auf meinen Hund aufpassen? Ich muss arbeiten. Er ist sehr lieb und schläft viel. Um 18 Uhr bin ich wieder da. Danke!\nDilhin",
+         "audio": null,
+         "q": "Kommt Dilhin um acht Uhr zurück?",
+         "answer": false,
+         "ku": "دیلهین دەمژمێر هەشت دزڤڕیت؟"
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 3",
+       "ku": "کیژ وێنە (١–٦) دگەل دەقی دگونجیت؟ ئێک وێنە زێدەیە.",
+       "pts": 10,
+       "pics": [
+        "🐟",
+        "🚧",
+        "🏥",
+        "🦁",
+        "📮",
+        "🎬"
+       ],
+       "items": [
+        {
+         "t": "pick",
+         "answer": 3,
+         "ku": "خوارنێ نەدەنێ! گیانەوەر نەخۆش دبن.",
+         "text": "Bitte nicht füttern! Die Tiere werden krank.",
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 0,
+         "ku": "ئەڤرۆ یێ تازە: ماسی",
+         "text": "Heute frisch: Lachs und Forelle, 100 g ab 2,40 €",
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 5,
+         "ku": "مۆبایلان بگرن! فیلم دەستپێدکەت.",
+         "text": "Bitte Handys ausschalten! Der Film beginnt.",
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 1,
+         "ku": "هشیار: ل ڤێرێ ئاڤا دکەین! رێک هەتا ئایارێ گرتییە.",
+         "text": "Achtung: Wir bauen hier! Der Weg ist bis Mai gesperrt.",
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 4,
+         "ku": "دووماهیک ڤالاکرن: دووشەمبی–ئەینی دەمژمێر ١٧",
+         "text": "Letzte Leerung: Mo–Fr 17 Uhr, Sa 11 Uhr",
+         "q": "Welches Bild passt?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hoeren",
+     "title": "Hören",
+     "ku": "🎧 گوهداری",
+     "minutes": 10,
+     "points": 30,
+     "sections": [
+      {
+       "title": "Aufgabe 1",
+       "ku": "هەر دەقەک تنێ ئێک جار دهێت. کیژ وێنە (١–٦) دگونجیت؟ ئێک زێدەیە.",
+       "repeat": 1,
+       "pts": 10,
+       "pics": [
+        "👩‍⚕️",
+        "🍅",
+        "✈️",
+        "🎸",
+        "🚆",
+        "⚽"
+       ],
+       "items": [
+        {
+         "t": "pick",
+         "answer": 1,
+         "ku": "ئێک کەسکاتیان دکڕیت.",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Guten Tag, ich hätte gern zwei Kilo Tomaten und einen Salat."
+          },
+          {
+           "g": "m",
+           "t": "Gern. Das macht vier Euro zwanzig."
+          }
+         ],
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 4,
+         "ku": "ئاگەهداریا شەمەندەفەرێ.",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Achtung auf Gleis fünf! Der Zug nach Graz fährt ein."
+          }
+         ],
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 0,
+         "ku": "دکتۆر دبێژیت د نڤینێ دا بمینە.",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Sie haben neununddreißig Grad Fieber. Bleiben Sie bitte drei Tage im Bett."
+          }
+         ],
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 5,
+         "ku": "تۆپا پێ.",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Tor! Eins zu null für Österreich! Das ganze Stadion feiert."
+          }
+         ],
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 2,
+         "ku": "فرۆکە دێ نشیت.",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Meine Damen und Herren, wir landen in zwanzig Minuten. Bitte schnallen Sie sich an."
+          }
+         ],
+         "q": "Welches Bild passt?"
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 2",
+       "ku": "نامەیەکا تەلەفۆنێ ٢ جاران دهێت. زانیاریان ل سەر کاغەزێ بنڤیسە.",
+       "repeat": 2,
+       "pts": 10,
+       "items": [
+        {
+         "t": "form",
+         "head": "Notizzettel",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Guten Tag, Frau Weber. Hier spricht Huber von der Sprachschule. Ihr Kurs beginnt am Donnerstag um siebzehn Uhr dreißig, im Raum zwölf. Der Kurs kostet hundertvierzig Euro. Bitte rufen Sie mich zurück: null sechs sechs null, vierundvierzig fünfundfünfzig sechsundsechzig. Danke!"
+          }
+         ],
+         "ku": "بەڕێز هوبەر ژ قوتابخانا زمانی تەلەفۆنێ دکەت. زانیاریێن گرنگ بنڤیسە:",
+         "fields": [
+          {
+           "label": "Tag",
+           "answer": [
+            "Donnerstag",
+            "am Donnerstag"
+           ]
+          },
+          {
+           "label": "Uhrzeit",
+           "answer": [
+            "17:30",
+            "17.30",
+            "17:30 Uhr",
+            "halb sechs"
+           ]
+          },
+          {
+           "label": "Raum",
+           "answer": [
+            "12",
+            "Raum 12",
+            "zwölf"
+           ]
+          },
+          {
+           "label": "Preis (Euro)",
+           "answer": [
+            "140",
+            "140 €",
+            "140 Euro"
+           ]
+          },
+          {
+           "label": "Telefon",
+           "answer": [
+            "0660 445566",
+            "0660445566",
+            "0660 44 55 66",
+            "0660 / 44 55 66"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 3",
+       "ku": "٥ کەس دئاخڤن. هەر ئێک تنێ ئێک جار دهێت. ئێک بەرسڤ دروستە.",
+       "repeat": 1,
+       "pts": 10,
+       "items": [
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Ich fahre jeden Tag mit dem Rad zur Arbeit. Das ist gesund, und ich brauche nur zehn Minuten."
+          }
+         ],
+         "q": "Wie fährt die Frau zur Arbeit?",
+         "options": [
+          "mit dem Auto",
+          "mit dem Bus",
+          "mit dem Fahrrad",
+          "zu Fuß"
+         ],
+         "answer": 2,
+         "ku": "ئەو چاوا دچیتە سەر کاری؟"
+        },
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Früher habe ich Kaffee getrunken, aber jetzt trinke ich am Morgen nur Tee."
+          }
+         ],
+         "q": "Was trinkt der Mann am Morgen?",
+         "options": [
+          "Kaffee",
+          "Milch",
+          "Saft",
+          "Tee"
+         ],
+         "answer": 3,
+         "ku": "ئەو سپێدێ چ ڤەدخۆت؟"
+        },
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Im Sommer fliege ich nicht. Wir bleiben zu Hause und gehen oft an den See."
+          }
+         ],
+         "q": "Was macht die Frau im Sommer?",
+         "options": [
+          "Sie bleibt zu Hause.",
+          "Sie fliegt weg.",
+          "Sie arbeitet.",
+          "Sie besucht Freunde."
+         ],
+         "answer": 0,
+         "ku": "ئەو هاڤینێ چ دکەت؟"
+        },
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Mein Bruder ist Koch und meine Schwester Lehrerin. Ich bin Mechaniker."
+          }
+         ],
+         "q": "Was ist der Mann von Beruf?",
+         "options": [
+          "Koch",
+          "Mechaniker",
+          "Lehrer",
+          "Arzt"
+         ],
+         "answer": 1,
+         "ku": "پیشەیێ وی چییە؟"
+        },
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Am liebsten mag ich den Winter. Ich liebe Schnee, und dann habe ich Geburtstag."
+          }
+         ],
+         "q": "Welche Jahreszeit mag die Frau am liebsten?",
+         "options": [
+          "Frühling",
+          "Sommer",
+          "Herbst",
+          "Winter"
+         ],
+         "answer": 3,
+         "ku": "ئەو کیژ وەرزی پتر حەز دکەت؟"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "title": "Schreiben",
+     "ku": "✍️ نڤیسین",
+     "minutes": 20,
+     "points": 15,
+     "sections": [
+      {
+       "title": "Aufgabe 1",
+       "ku": "فۆرمێ تژی بکە (١٠ جه = ٥ خال).",
+       "pts": 5,
+       "items": [
+        {
+         "t": "form",
+         "head": "Anmeldung Sportklub",
+         "ku": "هەڤالێ تە دخوازیت ببیتە ئەندام د یانەیەکا وەرزشێ دا. فۆرمێ بۆ وی تژی بکە.",
+         "text": "Zana Duski ist am 5. August 1998 in Duhok geboren. Er kommt aus dem Irak, ist ledig und wohnt in der Mozartstraße 8 in 5020 Salzburg. Er arbeitet als Kellner. Er möchte schwimmen und Tennis spielen. Seine E-Mail-Adresse ist zana@beispiel.at.",
+         "fields": [
+          {
+           "label": "Familienname",
+           "answer": [
+            "Duski"
+           ]
+          },
+          {
+           "label": "Vorname",
+           "answer": [
+            "Zana"
+           ]
+          },
+          {
+           "label": "Geburtsdatum",
+           "answer": [
+            "5. August 1998",
+            "05.08.1998",
+            "5.8.1998"
+           ]
+          },
+          {
+           "label": "Geburtsort",
+           "answer": [
+            "Duhok"
+           ]
+          },
+          {
+           "label": "Straße, Nr.",
+           "answer": [
+            "Mozartstraße 8",
+            "Mozartstrasse 8"
+           ]
+          },
+          {
+           "label": "PLZ, Ort",
+           "answer": [
+            "5020 Salzburg",
+            "5020, Salzburg"
+           ]
+          },
+          {
+           "label": "Beruf",
+           "answer": [
+            "Kellner"
+           ]
+          },
+          {
+           "label": "Sport 1",
+           "answer": [
+            "schwimmen",
+            "Tennis",
+            "Tennis spielen"
+           ]
+          },
+          {
+           "label": "Sport 2",
+           "answer": [
+            "Tennis",
+            "Tennis spielen",
+            "schwimmen"
+           ]
+          },
+          {
+           "label": "E-Mail",
+           "answer": [
+            "zana@beispiel.at"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 2",
+       "ku": "بەرسڤا ئیمەیلێ بدە: هەر ٣ پرسیار، نێزیکی ٣٠ پەیڤ، و سلاڤ ل دووماهیێ (١٠ خال).",
+       "pts": 10,
+       "items": [
+        {
+         "t": "write",
+         "mail": "Hallo!\nIch komme am Samstag um 14 Uhr nach Wien. Kannst du mich vom Bahnhof abholen? Was machen wir am Samstag? Und wie ist das Wetter bei euch?\nLiebe Grüße\nMaria",
+         "task": "Antworten Sie Maria. Schreiben Sie ca. 30 Wörter.",
+         "ku": "بەرسڤا ماریایێ بدە:",
+         "points": [
+          {
+           "de": "Können Sie Maria abholen?",
+           "ku": "دشێی ل وێستگەهێ وەربگری؟",
+           "kw": [
+            "abholen",
+            "hole dich",
+            "bahnhof",
+            "komme ich",
+            "leider"
+           ]
+          },
+          {
+           "de": "Was machen Sie am Samstag?",
+           "ku": "شەمبی دێ چ کەن؟",
+           "kw": [
+            "gehen wir",
+            "können wir",
+            "essen",
+            "museum",
+            "kino",
+            "stadt",
+            "café",
+            "park",
+            "wir"
+           ]
+          },
+          {
+           "de": "Wie ist das Wetter?",
+           "ku": "کەش چاوایە؟",
+           "kw": [
+            "wetter",
+            "sonne",
+            "scheint",
+            "regnet",
+            "warm",
+            "kalt",
+            "grad",
+            "schön"
+           ]
+          }
+         ],
+         "model": "Liebe Maria,\nich freue mich! Ja, ich hole dich um 14 Uhr vom Bahnhof ab. Am Samstag gehen wir in die Stadt und essen Kuchen. Das Wetter ist schön, die Sonne scheint.\nLiebe Grüße\nDilin"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "title": "Sprechen",
+     "ku": "🗣️ ئاخفتن",
+     "minutes": 10,
+     "points": 25,
+     "sections": [
+      {
+       "title": "Aufgabe 1",
+       "ku": "خۆناساندن",
+       "pts": 9,
+       "items": [
+        {
+         "t": "speak1",
+         "ku": "خۆ بناسینە. ٤ بابەتان ژ ڤان ٦ێ هەلبژێرە و ل سەر هەر ئێکی چەند رستەیان بێژە:",
+         "need": 4,
+         "cards": [
+          "Name",
+          "Land",
+          "Wohnen",
+          "Familie",
+          "Arbeit / Schule",
+          "Hobbys"
+         ],
+         "kw": [
+          [
+           "heiße",
+           "name",
+           "bin"
+          ],
+          [
+           "komme",
+           "aus",
+           "land"
+          ],
+          [
+           "wohne",
+           "wohnung",
+           "haus",
+           "zimmer"
+          ],
+          [
+           "familie",
+           "bruder",
+           "schwester",
+           "kinder",
+           "verheiratet",
+           "mutter",
+           "vater"
+          ],
+          [
+           "arbeite",
+           "beruf",
+           "arbeit",
+           "student",
+           "schule",
+           "kurs"
+          ],
+          [
+           "hobby",
+           "gern",
+           "spiele",
+           "lese",
+           "höre",
+           "freizeit"
+          ]
+         ],
+         "example": "Ich heiße Dilin. Ich komme aus Kurdistan. Ich wohne in Wien in einer kleinen Wohnung. Ich habe zwei Brüder. Ich arbeite in einem Supermarkt. In meiner Freizeit koche ich gern."
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 2",
+       "ku": "وێنەیەکێ شرۆڤە بکە",
+       "pts": 8,
+       "items": [
+        {
+         "t": "speak4",
+         "ku": "ل ڤی وێنەی سەحکە (خێزانەک خوارنێ دخۆت) و بەرسڤێ بدە:",
+         "scene": "👨👩👧👦🍲🥗",
+         "cards": [
+          {
+           "q": "Wer ist auf dem Bild?",
+           "kw": [
+            "familie",
+            "vater",
+            "mutter",
+            "kinder",
+            "eltern",
+            "personen"
+           ],
+           "ex": "Auf dem Bild ist eine Familie: Vater, Mutter und zwei Kinder."
+          },
+          {
+           "q": "Wo sind die Personen?",
+           "kw": [
+            "zu hause",
+            "küche",
+            "tisch",
+            "wohnzimmer",
+            "restaurant"
+           ],
+           "ex": "Sie sind zu Hause und sitzen am Tisch."
+          },
+          {
+           "q": "Was machen sie?",
+           "kw": [
+            "essen",
+            "isst",
+            "sprechen",
+            "trinken"
+           ],
+           "ex": "Sie essen zusammen Suppe und Salat."
+          },
+          {
+           "q": "Essen Sie auch gern mit der Familie?",
+           "kw": [
+            "ja",
+            "nein",
+            "gern",
+            "ich"
+           ],
+           "ex": "Ja, ich esse gern mit meiner Familie."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 3",
+       "ku": "یاریا رۆلان",
+       "pts": 8,
+       "items": [
+        {
+         "t": "speak4",
+         "ku": "تو مێهڤانی ل مالا هەڤالەکێ. مامۆستا دپرسیت، تو بەرسڤێ بدە:",
+         "scene": "👨👩👧👦🍲🥗",
+         "role": true,
+         "cards": [
+          {
+           "q": "Möchten Sie noch etwas Suppe?",
+           "kw": [
+            "ja",
+            "nein",
+            "gern",
+            "danke",
+            "satt"
+           ],
+           "ex": "Ja, gern. Die Suppe schmeckt sehr gut."
+          },
+          {
+           "q": "Was möchten Sie trinken?",
+           "kw": [
+            "wasser",
+            "tee",
+            "saft",
+            "kaffee",
+            "cola",
+            "möchte",
+            "bitte"
+           ],
+           "ex": "Ich möchte bitte ein Glas Wasser."
+          },
+          {
+           "q": "Können Sie auch kochen?",
+           "kw": [
+            "ja",
+            "nein",
+            "koche",
+            "kann",
+            "nicht"
+           ],
+           "ex": "Ja, ich kann gut Reis und Hähnchen kochen."
+          },
+          {
+           "q": "Kommen Sie am Sonntag wieder?",
+           "kw": [
+            "ja",
+            "gern",
+            "leider",
+            "sonntag",
+            "zeit"
+           ],
+           "ex": "Ja, sehr gern. Am Sonntag habe ich Zeit."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "title": "ÖSD Modelltest 2",
+   "kind": "osd",
+   "parts": [
+    {
+     "id": "lesen",
+     "title": "Lesen",
+     "ku": "📖 خواندن",
+     "minutes": 25,
+     "points": 30,
+     "sections": [
+      {
+       "title": "Aufgabe 1",
+       "ku": "٥ کەس ل تشتەکی دگەڕن. کیژ ڕیکلام (A–F) بۆ هەر ئێکی دگونجیت؟ ئێک ڕیکلام زێدەیە.",
+       "pts": 10,
+       "ads": [
+        "Tiergarten Schönwald\n300 Tiere, täglich 9–18 Uhr, Familienkarte 25 €",
+        "Autoservice Bauer\nReparatur schnell und günstig, auch samstags",
+        "Mode Fischer: Herrenanzüge jetzt minus 30 %",
+        "Musikschule Allegro\nGitarre, Klavier, Gesang, erste Stunde gratis",
+        "Reisebüro Sonne\nEine Woche Griechenland ab 399 €",
+        "Restaurant Linde sucht Koch / Köchin\nVollzeit, ab sofort"
+       ],
+       "items": [
+        {
+         "t": "pick",
+         "answer": 3,
+         "ku": "هودا دخوازیت فێری گیتارێ ببیت.",
+         "q": "Huda möchte Gitarre spielen lernen."
+        },
+        {
+         "t": "pick",
+         "answer": 5,
+         "ku": "بەڕێز مولەر ل کارەکی د مەتبەخێ دا دگەڕیت.",
+         "q": "Herr Müller sucht Arbeit in einer Küche."
+        },
+        {
+         "t": "pick",
+         "answer": 1,
+         "ku": "ترومبێلا مەتینی خەرابە.",
+         "q": "Metins Auto ist kaputt."
+        },
+        {
+         "t": "pick",
+         "answer": 0,
+         "ku": "خاتوون هوبەر دخوازیت دگەل زارۆکان گیانەوەران ببینیت.",
+         "q": "Frau Huber möchte mit ihren Kindern Tiere sehen."
+        },
+        {
+         "t": "pick",
+         "answer": 2,
+         "ku": "شێروان بۆ داوەتەکێ قاتەک پێدڤییە.",
+         "q": "Sherwan braucht einen Anzug für eine Hochzeit."
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 2",
+       "ku": "دەقان بخوینە و ب Ja یان Nein بەرسڤ بدە.",
+       "pts": 10,
+       "yn": true,
+       "items": [
+        {
+         "t": "rf",
+         "text": "Sehr geehrte Frau Koçer,\nIhr Paket ist da. Sie waren heute leider nicht zu Hause. Sie können es ab morgen, 10 Uhr, in der Postfiliale Hauptstraße 3 abholen. Bitte bringen Sie einen Ausweis mit.\nIhre Post",
+         "audio": null,
+         "q": "War Frau Koçer heute zu Hause?",
+         "answer": false,
+         "ku": "خاتوون کۆچەر ئەڤرۆ ل مال بوو؟"
+        },
+        {
+         "t": "rf",
+         "text": "Sehr geehrte Frau Koçer,\nIhr Paket ist da. Sie waren heute leider nicht zu Hause. Sie können es ab morgen, 10 Uhr, in der Postfiliale Hauptstraße 3 abholen. Bitte bringen Sie einen Ausweis mit.\nIhre Post",
+         "audio": null,
+         "q": "Braucht sie einen Ausweis?",
+         "answer": true,
+         "ku": "ناسنامەیەک پێدڤییە؟"
+        },
+        {
+         "t": "rf",
+         "text": "Liebe Eltern,\nam Freitag machen wir einen Ausflug in den Wald. Wir gehen um 8:30 Uhr los und sind um 13 Uhr zurück. Ihr Kind braucht feste Schuhe und eine Flasche Wasser. Essen gibt es in der Schule.\nLana Weber, Klasse 2b",
+         "audio": null,
+         "q": "Dauert der Ausflug den ganzen Tag?",
+         "answer": false,
+         "ku": "گەشت هەمی رۆژێ دکێشیت؟"
+        },
+        {
+         "t": "rf",
+         "text": "Liebe Eltern,\nam Freitag machen wir einen Ausflug in den Wald. Wir gehen um 8:30 Uhr los und sind um 13 Uhr zurück. Ihr Kind braucht feste Schuhe und eine Flasche Wasser. Essen gibt es in der Schule.\nLana Weber, Klasse 2b",
+         "audio": null,
+         "q": "Sollen die Kinder Wasser mitbringen?",
+         "answer": true,
+         "ku": "دڤێت زارۆک ئاڤێ بینن؟"
+        },
+        {
+         "t": "rf",
+         "text": "Hi Zana,\ndanke für die Einladung! Ich komme gern zu deiner Party. Ich kann aber erst um 21 Uhr da sein, weil ich bis 20 Uhr arbeite. Ich bringe Musik mit.\nSherwan",
+         "audio": null,
+         "q": "Kommt Sherwan zur Party?",
+         "answer": true,
+         "ku": "شێروان دهێتە ئاهەنگێ؟"
+        },
+        {
+         "t": "rf",
+         "text": "Hi Zana,\ndanke für die Einladung! Ich komme gern zu deiner Party. Ich kann aber erst um 21 Uhr da sein, weil ich bis 20 Uhr arbeite. Ich bringe Musik mit.\nSherwan",
+         "audio": null,
+         "q": "Bringt Sherwan Essen mit?",
+         "answer": false,
+         "ku": "شێروان خوارنێ دئینیت؟"
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 3",
+       "ku": "کیژ وێنە (١–٦) دگەل دەقی دگونجیت؟ ئێک وێنە زێدەیە.",
+       "pts": 10,
+       "pics": [
+        "💊",
+        "🐕",
+        "📚",
+        "🍕",
+        "🏊",
+        "🚇"
+       ],
+       "items": [
+        {
+         "t": "pick",
+         "answer": 2,
+         "ku": "بێدەنگ! ل ڤێرێ خەلک دخوینن.",
+         "text": "Ruhe bitte! Hier lesen und lernen Menschen.",
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 4,
+         "ku": "ژ کەرەما خۆ بەری مەلەڤانیێ خۆ بشۆ!",
+         "text": "Bitte vor dem Schwimmen duschen!",
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 0,
+         "ku": "رۆژانە سێ حەبان پشتی خوارنێ بخۆ.",
+         "text": "Nehmen Sie täglich drei Tabletten nach dem Essen.",
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 5,
+         "ku": "ژ کەرەما خۆ سیار ببن! دەرگەه دهێنە گرتن.",
+         "text": "Einsteigen bitte! Die Türen schließen.",
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 1,
+         "ku": "هشیار بە! سەگ یێ نە خۆشە.",
+         "text": "Vorsicht! Der Hund ist nicht freundlich.",
+         "q": "Welches Bild passt?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hoeren",
+     "title": "Hören",
+     "ku": "🎧 گوهداری",
+     "minutes": 10,
+     "points": 30,
+     "sections": [
+      {
+       "title": "Aufgabe 1",
+       "ku": "هەر دەقەک تنێ ئێک جار دهێت. کیژ وێنە (١–٦) دگونجیت؟ ئێک زێدەیە.",
+       "repeat": 1,
+       "pts": 10,
+       "pics": [
+        "🎂",
+        "🛒",
+        "🚑",
+        "☀️",
+        "🏫",
+        "💇"
+       ],
+       "items": [
+        {
+         "t": "pick",
+         "answer": 3,
+         "ku": "نووچەیێن کەشی.",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Guten Morgen! Es ist sieben Uhr. Heute wird es sonnig und bis zu achtundzwanzig Grad warm."
+          }
+         ],
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 0,
+         "ku": "رۆژا ژدایکبوونێ.",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Herzlichen Glückwunsch, lieber Opa! Hier ist deine Torte mit achtzig Kerzen."
+          }
+         ],
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 5,
+         "ku": "ل دەف سەرتاشی.",
+         "audio": [
+          {
+           "g": "m",
+           "t": "So, die Haare sind fertig. Sind sie so kurz genug?"
+          },
+          {
+           "g": "f",
+           "t": "Ja, perfekt, danke!"
+          }
+         ],
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 1,
+         "ku": "ل سوپەرمارکێتێ.",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Hallo Schatz, ich stehe noch an der Kasse. Brauchen wir auch Milch?"
+          }
+         ],
+         "q": "Welches Bild passt?"
+        },
+        {
+         "t": "pick",
+         "answer": 4,
+         "ku": "ل پۆلێ.",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Kinder, setzt euch bitte. Wir lesen heute auf Seite zwölf."
+          }
+         ],
+         "q": "Welches Bild passt?"
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 2",
+       "ku": "نامەیەکا تەلەفۆنێ ٢ جاران دهێت. زانیاریان ل سەر کاغەزێ بنڤیسە.",
+       "repeat": 2,
+       "pts": 10,
+       "items": [
+        {
+         "t": "form",
+         "head": "Notizzettel",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Hallo Herr Hamid, hier ist die Praxis Doktor Klein. Ihr Termin am Montag geht leider nicht. Können Sie am Mittwoch um Viertel nach neun kommen? Unsere neue Adresse ist Gartenstraße einundzwanzig. Bitte bringen Sie Ihre Versicherungskarte mit. Unsere Nummer ist null eins, drei drei drei, vierundfünfzig. Auf Wiederhören!"
+          }
+         ],
+         "ku": "عەیادەیا دکتۆر کلاین تەلەفۆنێ دکەت. زانیاریێن نوو بنڤیسە:",
+         "fields": [
+          {
+           "label": "Neuer Termin: Tag",
+           "answer": [
+            "Mittwoch",
+            "am Mittwoch"
+           ]
+          },
+          {
+           "label": "Uhrzeit",
+           "answer": [
+            "9:15",
+            "9.15",
+            "09:15",
+            "9:15 Uhr",
+            "Viertel nach neun",
+            "Viertel nach 9"
+           ]
+          },
+          {
+           "label": "Adresse",
+           "answer": [
+            "Gartenstraße 21",
+            "Gartenstrasse 21"
+           ]
+          },
+          {
+           "label": "Mitbringen",
+           "answer": [
+            "Versicherungskarte",
+            "die Versicherungskarte",
+            "Karte"
+           ]
+          },
+          {
+           "label": "Telefon",
+           "answer": [
+            "01 333 54",
+            "0133354",
+            "01 / 333 54",
+            "01 33354"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 3",
+       "ku": "٥ کەس دئاخڤن. هەر ئێک تنێ ئێک جار دهێت. ئێک بەرسڤ دروستە.",
+       "repeat": 1,
+       "pts": 10,
+       "items": [
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Ich wohne nicht allein. Ich habe ein Zimmer in einer Wohnung mit drei Freunden."
+          }
+         ],
+         "q": "Wie wohnt der Mann?",
+         "options": [
+          "allein",
+          "bei den Eltern",
+          "mit Freunden",
+          "im Hotel"
+         ],
+         "answer": 2,
+         "ku": "ئەو چاوا دژیت؟"
+        },
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Zum Frühstück esse ich nie Brot. Ich nehme immer Obst und Joghurt."
+          }
+         ],
+         "q": "Was isst die Frau zum Frühstück?",
+         "options": [
+          "Brot",
+          "Obst und Joghurt",
+          "Eier",
+          "nichts"
+         ],
+         "answer": 1,
+         "ku": "ئەو بۆ تێشتێ چ دخۆت؟"
+        },
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Am Wochenende arbeite ich oft im Garten. Fernsehen finde ich langweilig."
+          }
+         ],
+         "q": "Was macht der Mann am Wochenende?",
+         "options": [
+          "Er arbeitet im Garten.",
+          "Er sieht fern.",
+          "Er kocht.",
+          "Er schläft lange."
+         ],
+         "answer": 0,
+         "ku": "ئەو دووماهیا حەفتیێ چ دکەت؟"
+        },
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "f",
+           "t": "Ich lerne Deutsch, weil ich in einem Krankenhaus arbeiten möchte."
+          }
+         ],
+         "q": "Warum lernt die Frau Deutsch?",
+         "options": [
+          "für die Schule",
+          "für eine Reise",
+          "für ihren Mann",
+          "für die Arbeit"
+         ],
+         "answer": 3,
+         "ku": "ئەو بۆچی ئەلمانی فێردبیت؟"
+        },
+        {
+         "t": "mc",
+         "audio": [
+          {
+           "g": "m",
+           "t": "Einen Hund haben wir nicht, die Wohnung ist zu klein. Aber wir haben zwei Katzen."
+          }
+         ],
+         "q": "Welche Tiere hat der Mann?",
+         "options": [
+          "einen Hund",
+          "Katzen",
+          "Vögel",
+          "keine"
+         ],
+         "answer": 1,
+         "ku": "کیژ گیانەوەر وی هەنە؟"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "schreiben",
+     "title": "Schreiben",
+     "ku": "✍️ نڤیسین",
+     "minutes": 20,
+     "points": 15,
+     "sections": [
+      {
+       "title": "Aufgabe 1",
+       "ku": "فۆرمێ تژی بکە (١٠ جه = ٥ خال).",
+       "pts": 5,
+       "items": [
+        {
+         "t": "form",
+         "head": "Anmeldung Deutschkurs",
+         "ku": "هەڤالا تە دخوازیت ناڤێ خۆ د کۆرسەکێ دا بنڤیسیت. فۆرمێ بۆ وێ تژی بکە.",
+         "text": "Lana Nerweyi ist am 12. Mai 2001 in Erbil geboren. Sie kommt aus dem Irak und ist verheiratet. Sie wohnt in der Schulgasse 14 in 8010 Graz. Sie arbeitet als Friseurin. Sie spricht Kurdisch und Arabisch und möchte einen Kurs am Abend machen.",
+         "fields": [
+          {
+           "label": "Familienname",
+           "answer": [
+            "Nerweyi"
+           ]
+          },
+          {
+           "label": "Vorname",
+           "answer": [
+            "Lana"
+           ]
+          },
+          {
+           "label": "Geburtsdatum",
+           "answer": [
+            "12. Mai 2001",
+            "12.05.2001",
+            "12.5.2001"
+           ]
+          },
+          {
+           "label": "Geburtsort",
+           "answer": [
+            "Erbil"
+           ]
+          },
+          {
+           "label": "Straße, Nr.",
+           "answer": [
+            "Schulgasse 14"
+           ]
+          },
+          {
+           "label": "PLZ, Ort",
+           "answer": [
+            "8010 Graz",
+            "8010, Graz"
+           ]
+          },
+          {
+           "label": "Beruf",
+           "answer": [
+            "Friseurin"
+           ]
+          },
+          {
+           "label": "Sprache 1",
+           "answer": [
+            "Kurdisch",
+            "Arabisch"
+           ]
+          },
+          {
+           "label": "Sprache 2",
+           "answer": [
+            "Arabisch",
+            "Kurdisch"
+           ]
+          },
+          {
+           "label": "Kurszeit",
+           "answer": [
+            "Abend",
+            "am Abend",
+            "abends"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 2",
+       "ku": "بەرسڤا ئیمەیلێ بدە: هەر ٣ پرسیار، نێزیکی ٣٠ پەیڤ، و سلاڤ ل دووماهیێ (١٠ خال).",
+       "pts": 10,
+       "items": [
+        {
+         "t": "write",
+         "mail": "Hallo!\nIch habe eine neue Wohnung und mache am Freitag eine Party. Kommst du auch? Wann kannst du da sein? Und was bringst du mit?\nBis bald\nThomas",
+         "task": "Antworten Sie Thomas. Schreiben Sie ca. 30 Wörter.",
+         "ku": "بەرسڤا تۆماسی بدە:",
+         "points": [
+          {
+           "de": "Kommen Sie zur Party?",
+           "ku": "دێ هێیە ئاهەنگێ؟",
+           "kw": [
+            "komme gern",
+            "ich komme",
+            "gern",
+            "leider",
+            "party",
+            "kann nicht"
+           ]
+          },
+          {
+           "de": "Wann können Sie da sein?",
+           "ku": "کەنگی دشێی ل وێرێ بی؟",
+           "kw": [
+            "uhr",
+            "um ",
+            "ab ",
+            "später",
+            "abend"
+           ]
+          },
+          {
+           "de": "Was bringen Sie mit?",
+           "ku": "دێ چ دگەل خۆ ئینی؟",
+           "kw": [
+            "bringe",
+            "mit",
+            "salat",
+            "kuchen",
+            "getränke",
+            "saft",
+            "musik"
+           ]
+          }
+         ],
+         "model": "Lieber Thomas,\nvielen Dank für die Einladung! Ich komme sehr gern zu deiner Party. Ich arbeite bis 18 Uhr, deshalb bin ich um 19 Uhr da. Ich bringe einen Salat und Saft mit.\nBis Freitag!\nDein Metin"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sprechen",
+     "title": "Sprechen",
+     "ku": "🗣️ ئاخفتن",
+     "minutes": 10,
+     "points": 25,
+     "sections": [
+      {
+       "title": "Aufgabe 1",
+       "ku": "خۆناساندن",
+       "pts": 9,
+       "items": [
+        {
+         "t": "speak1",
+         "ku": "خۆ بناسینە. ٤ بابەتان ژ ڤان ٦ێ هەلبژێرە و ل سەر هەر ئێکی چەند رستەیان بێژە:",
+         "need": 4,
+         "cards": [
+          "Name",
+          "Sprachen",
+          "Wohnen",
+          "Familie",
+          "Essen und Trinken",
+          "Hobbys"
+         ],
+         "kw": [
+          [
+           "heiße",
+           "name",
+           "bin"
+          ],
+          [
+           "spreche",
+           "sprache",
+           "deutsch",
+           "kurdisch"
+          ],
+          [
+           "wohne",
+           "wohnung",
+           "haus",
+           "zimmer"
+          ],
+          [
+           "familie",
+           "bruder",
+           "schwester",
+           "kinder",
+           "verheiratet",
+           "mutter",
+           "vater"
+          ],
+          [
+           "esse",
+           "trinke",
+           "essen",
+           "lieblingsessen"
+          ],
+          [
+           "hobby",
+           "gern",
+           "spiele",
+           "lese",
+           "höre",
+           "freizeit"
+          ]
+         ],
+         "example": "Mein Name ist Metin. Ich spreche Kurdisch, Arabisch und ein bisschen Deutsch. Ich wohne in Graz. Ich bin verheiratet und habe zwei Kinder. Ich esse gern Reis. Am Wochenende spiele ich Fußball."
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 2",
+       "ku": "وێنەیەکێ شرۆڤە بکە",
+       "pts": 8,
+       "items": [
+        {
+         "t": "speak4",
+         "ku": "ل ڤی وێنەی سەحکە (ژنەک بازاری دکەت) و بەرسڤێ بدە:",
+         "scene": "👩🛒🍎🥛🥖",
+         "cards": [
+          {
+           "q": "Wer ist auf dem Bild?",
+           "kw": [
+            "frau",
+            "person",
+            "kundin"
+           ],
+           "ex": "Auf dem Bild ist eine Frau."
+          },
+          {
+           "q": "Wo ist die Frau?",
+           "kw": [
+            "supermarkt",
+            "geschäft",
+            "laden"
+           ],
+           "ex": "Sie ist im Supermarkt."
+          },
+          {
+           "q": "Was kauft sie?",
+           "kw": [
+            "äpfel",
+            "obst",
+            "milch",
+            "brot",
+            "kauft"
+           ],
+           "ex": "Sie kauft Äpfel, Milch und Brot."
+          },
+          {
+           "q": "Wo kaufen Sie ein?",
+           "kw": [
+            "ich",
+            "supermarkt",
+            "markt",
+            "kaufe"
+           ],
+           "ex": "Ich kaufe oft auf dem Markt ein."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Aufgabe 3",
+       "ku": "یاریا رۆلان",
+       "pts": 8,
+       "items": [
+        {
+         "t": "speak4",
+         "ku": "تو د سوپەرمارکێتێ دا یی. مامۆستا فرۆشیارە، تو کڕیاری:",
+         "scene": "👩🛒🍎🥛🥖",
+         "role": true,
+         "cards": [
+          {
+           "q": "Guten Tag! Kann ich Ihnen helfen?",
+           "kw": [
+            "ja",
+            "suche",
+            "wo",
+            "bitte",
+            "brauche",
+            "möchte"
+           ],
+           "ex": "Ja, bitte. Ich suche den Reis."
+          },
+          {
+           "q": "Der Reis ist dort. Brauchen Sie noch etwas?",
+           "kw": [
+            "ja",
+            "nein",
+            "brauche",
+            "möchte",
+            "kilo",
+            "danke"
+           ],
+           "ex": "Ja, ich brauche noch ein Kilo Tomaten."
+          },
+          {
+           "q": "Das macht zwölf Euro. Bar oder mit Karte?",
+           "kw": [
+            "bar",
+            "karte"
+           ],
+           "ex": "Mit Karte, bitte."
+          },
+          {
+           "q": "Möchten Sie eine Tasche?",
+           "kw": [
+            "ja",
+            "nein",
+            "danke",
+            "bitte"
+           ],
+           "ex": "Nein, danke. Ich habe eine Tasche."
           }
          ]
         }
