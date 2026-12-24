@@ -1,7 +1,8 @@
 import os as _o; HERE=_o.path.dirname(_o.path.abspath(__file__))+'/'; REPO=_o.path.abspath(HERE+'../..')+'/'
 
 import json,os,io,subprocess,sys
-if os.path.exists('fit.json') and len(sys.argv)<2: os.remove('fit.json')
+import cfg
+if os.path.exists(cfg.WORK+'fit.json') and len(sys.argv)<2: os.remove(cfg.WORK+'fit.json')
 import numpy as np, build as B; from css import css
 from PIL import Image; from playwright.sync_api import sync_playwright
 st=css([(l['n'],'x') for l in B.L]); F={}
@@ -12,7 +13,7 @@ with sync_playwright() as p:
     b=p.chromium.launch(channel='chrome',args=['--no-sandbox','--allow-file-access-from-files']); pg=b.new_page()
     def run(l):
         B.FIT=F; open('fit.html','w').write(f'<!doctype html><html lang="ckb"><meta charset="utf-8"><style>{st}</style><body>{B.lesson(l)}</body></html>')
-        pg.goto('file://'+HERE+'fit.html'); pg.evaluate('document.fonts.ready'); pg.pdf(path='/tmp/fit.pdf',prefer_css_page_size=True,print_background=True)
+        pg.goto('file://'+os.getcwd()+'/fit.html'); pg.evaluate('document.fonts.ready'); pg.pdf(path='/tmp/fit.pdf',prefer_css_page_size=True,print_background=True)
         n=int(subprocess.run("pdfinfo /tmp/fit.pdf | awk '/Pages/{print $2}'",shell=True,capture_output=True,text=True).stdout); return n
     for l in B.L:
         k=str(l['n']); F[k]={'z':1}; n0=run(l); best=(n0,1)

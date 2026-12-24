@@ -1,11 +1,12 @@
 import os as _o; HERE=_o.path.dirname(_o.path.abspath(__file__))+'/'; REPO=_o.path.abspath(HERE+'../..')+'/'
-import re,glob,random,json
-from lautschrift import laut
+import re,glob,random,json,cfg
+if cfg.EN: from en_laut import laut
+else: from lautschrift import laut
 def load():
     L=[];cur=None;mode=None
-    for f in sorted(glob.glob(HERE+'src/*.txt')):
+    for f in sorted(glob.glob(cfg.SRC+'*.txt')):
         for no,l in enumerate(open(f),1):
-            l=l.rstrip('\n'); w=f'{f[-6:]}:{no}'
+            l=cfg.pick(l.rstrip('\n')); w=f'{f[-6:]}:{no}'
             if not l.strip(): mode=None; continue
             sp=lambda s:[x.strip() for x in s.split('|')]
             if l[0]==' ':

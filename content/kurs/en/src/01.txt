@@ -1,0 +1,225 @@
+# 1 | The Alphabet and Sounds | ئەلفوبێ و دەنگ | wave
+> ٢٦ پیتێن ئینگلیزی بخوینی و ناڤێ خۆ پیت ب پیت بێژی؛ ڤان دەنگان بنیاسی کو نڤیسینا وان ب ساناهی نینە: th، w، r؛ پیتێن بێدەنگ د پەیڤان دا ببینی
+p ئینگلیزی ٢٦ پیت هەنە. د ئینگلیزی دا پەیڤ هەردەم وەکی دهێتە نڤیسین، ناهێتە خواندن. ژ بەر هندێ ل بن هەر پەیڤەکێ مە خواندنا وێ ب پیتێن کوردی نڤیسییە، و دەنگێ وێ ژی د ئەپی دا هەیە.
+== ئەلفوبێ | The alphabet
+abc A:ئێی:apple:سێڤ:v:apple; B:بی:book:پەرتووک:v:book; C:سی:car:ترومبێل:v:car; D:دی:door:دەرگەه:v:door; E:ئی:egg:هێک:v:egg; F:ئێف:fish:ماسی:v:fish; G:جی:garden:باخچە:v:garden; H:ئێیچ:house:خانی:v:house; I:ئای:island:گزیرتە:v:island; J:جێی:juice:شەربەت:v:juice; K:کێی:key:کلیل:v:key; L:ئێل:lamp:چرا:v:lamp; M:ئێم:milk:شیر:v:milk; N:ئێن:nose:دفن:v:nose; O:ئۆ:oil:رۆن:v:oil; P:پی:pen:پێنووس:v:pen; Q:کیو:question:پرسیار:e:❓; R:{ئا~ئار}:rain:باران:v:rain; S:ئێس:sun:رۆژ:v:sun; T:تی:table:مێز:v:table; U:یوو:umbrella:سیوان:v:umbrella; V:ڤی:village:گوند:v:village; W:دەبڵیوو:water:ئاڤ:v:water; X:ئێکس:taxi:تەکسی:v:taxi; Y:وای:yellow:زەر:e:🟡; Z:{زێد~زی}:zebra:زێبرا:e:🦓
+r پیتا Z ل بریتانیا «زێد» و ل ئەمریکا «زی» دهێتە خواندن. ئەڤە نموونەیەکا بچووکە: هەردوو ئینگلیزی ئێک زمانن، بتنێ هندەک پەیڤ و دەنگ جودانە.
+== ناڤێ پیتێ و دەنگێ پیتێ | Letter names and sounds
+p ناڤێ پیتێ تشتەکە، دەنگێ وێ د پەیڤێ دا تشتەکێ دی یە. نموونە: ناڤێ پیتا E «ئی» یە، بەلێ د egg دا دەنگێ وێ «ێ» یە.
+t پیت; ناڤ; دەنگ د پەیڤێ دا; رامان
+ A; ئێی; cat; پشیک
+ E; ئی; bed; تەخت
+ I; ئای; milk; شیر
+ O; ئۆ; dog; سە
+ U; یوو; sun; رۆژ
+== دەنگێن نوو بۆ تە | Special sounds
+t نڤیسین; دەنگ; نموونە; رامان
+ th; وەکی «ث» یا عەرەبی; three; سێ
+ th; وەکی «ذ» یا عەرەبی; this; ئەڤە
+ w; وەکی «و» یا کوردی، نە «ڤ»; water; ئاڤ
+ v; ڤ; village; گوند
+ sh; ش; shop; دووکان
+ ch; چ; cheese; پەنیر
+ ph; ف; phone; تەلەفۆن
+ ng ل دووماهیێ; نگ (گ گەلەک سڤکە); ring; گوستیل
+! w و v تێکەل نەکە: د w دا لێڤ گرۆڤەر دبن (wine: وەین)، د v دا ددان ل لێڤێ دکەڤن (vine: ڤاین).
+== پیتێن بێدەنگ | Silent letters
+p هندەک پیت دهێنە نڤیسین، بەلێ ناهێنە خواندن. لیستەیەکا مەزن ژبەر نەکە؛ دگەل هەر پەیڤەکێ فێر ببە.
+t پەیڤ; پیتا بێدەنگ; رامان
+ knife; k; کێر
+ write; w; نڤیسین
+ listen; t; گوهداری کرن
+ hour; h; دەمژمێر
+ island; s; گزیرتە
+ cake; e ل دووماهیێ; کێک
+r پیتا e ل دووماهیا پەیڤێ پتریا جاران بێدەنگە، بەلێ دەنگدارا بەری خۆ درێژ دکەت: plan (پلان)، plane (پلێین).
+== ناڤێ خۆ پیت ب پیت بێژە | Spelling
+d
+ A: What's your name? | ناڤێ تە چییە؟
+ B: My name's Safin. | ناڤێ من سەفینە.
+ A: How do you spell that? | چاوا دهێتە نڤیسین؟
+ B: S – A – F – I – N. | س – ا – ف – ی – ن.
+ A: Thank you! | سوپاس!
+x sel کیژ پەیڤ ب دەنگێ «ث» دەستپێدکەت؟ | *three | tea | shop
+x sel کیژ پیت د پەیڤا knife دا ناهێتە خواندن؟ | n | *k | f
+x sel پیتا w چاوا دهێتە خواندن؟ | وەکی «ڤ» | *وەکی «و» | وەکی «ب»
+x sel کیژ پەیڤ ب دەنگێ «ش» دەستپێدکەت؟ | cheese | *shop | this
+x match water=ئاڤ; key=کلیل; house=خانی; rain=باران
+x gap How do you ___ that? (پیت ب پیت) = spell
+
+# 2 | Hello and Goodbye | سلاڤ و خاترخواستن | happy
+> ل هەر دەمەکێ رۆژێ سلاڤێ بکەی؛ پرسیار بکەی «تو چاوانی؟» و بەرسڤێ بدەی؛ ب رێز داخواز بکەی، سوپاس بکەی و ببوورە بێژی
+== سلاڤ | Saying hello
+w Hello! | سلاڤ! | e:👋
+w Hi! | سلاڤ! (بۆ هەڤالان) | e:😊
+w Good morning! | سپێدە باش! | e:🌅
+w Good afternoon! | پشتی نیڤرۆ باش! | e:☀️
+w Good evening! | ئێڤار باش! | e:🌇
+w Welcome! | ب خێر بێی! | e:🤗
+t سلاڤ; کەنگی؟
+ Good morning!; هەتا دەمژمێر ١٢ێ نیڤرۆ
+ Good afternoon!; ژ ١٢ێ هەتا نێزیکی ١٧ێ
+ Good evening!; پشتی دەمژمێر ١٧ێ
+ Hello! / Hi!; هەمی دەمان
+== خاترخواستن | Saying goodbye
+w Goodbye! | ب خاترا هەوە! (فەرمی) | e:🚪
+w Bye! | خاترا تە! | e:👋
+w See you later! | هەتا پاشی! | e:🕐
+w See you tomorrow! | هەتا سوبەهی! | e:🌤️
+w See you soon! | هەتا دیدارەکا نێزیک! | e:🔜
+w Good night! | شەڤ باش! | e:🌙
+! د ئینگلیزی دا Good night سلاڤ نینە: بتنێ دەمێ دچی یان بەری نڤستنێ دهێتە گۆتن. ب شەڤ، دەمێ دگەهییە کەسەکێ، بێژە Good evening.
+== تو چاوانی؟ | How are you?
+s How are you? | تو چاوانی؟ / هوین چاوانن؟
+s I'm fine, thank you. And you? | ئەز باشم، سوپاس. و تو؟
+s I'm very well, thanks. | ئەز گەلەک باشم، سوپاس.
+s Not bad. / Not so good today. | نە خرابم. / ئەڤرۆ نە گەلەک باشم.
+r you هەم «تو» یە و هەم «هوین» ە. د ئینگلیزی دا وەکی du و Sie یێن ئەلمانی جوداهی نینە. رێز ب پەیڤان دهێتە نیشاندان: please، sir (بەڕێز)، {madam~ma'am} (خانم).
+== گۆتنێن رێزێ | Being polite
+w Please. | ژ کەرەما خۆ. | e:🤲
+w Thank you! / Thanks! | سوپاس! | e:🙏
+w You're welcome! | سەر چاڤا! | e:😊
+w Sorry! | ببوورە! | e:🙇
+w Excuse me! | ببوورە! (بۆ پرسیارێ) | e:🙋
+w No problem! | چو کێشە نینە! | e:👌
+! Excuse me و Sorry نە ئێکن: بەری پرسیارێ Excuse me بێژە، و پشتی خەلەتیێ Sorry بێژە.
+d
+ Mrs{~.} Brown: Good morning, Mr{~.} Koçer! How are you? | سپێدە باش، بەڕێز کۆچەر! هوین چاوانن؟
+ Mr{~.} Koçer: I'm fine, thank you. And you? | ئەز باشم، سوپاس. و هوین؟
+ Mrs{~.} Brown: Very well, thanks. | گەلەک باشم، سوپاس.
+ Mr{~.} Koçer: Goodbye, Mrs{~.} Brown! See you tomorrow! | ب خاترا هەوە، خاتوون براون! هەتا سوبەهی!
+r بەری ناڤێ خێزانێ: {Mr~Mr.} (زەلام)، {Mrs~Mrs.} (ژنا شویکری)، {Ms~Ms.} (ژن، ب گشتی). {ل بریتانیا ئەڤە بێ خال دهێنە نڤیسین.~ل ئەمریکا ئەڤە ب خال دهێنە نڤیسین.}
+x sel دەمژمێر ٩ێ سپێدێ یە. دێ چ بێژی؟ | *Good morning! | Good night! | Good evening!
+x sel تە پێ ل پێیێ کەسەکی دانا. دێ چ بێژی؟ | Excuse me! | *Sorry! | Welcome!
+x sel کەسەک دبێژیتە تە Thank you! بەرسڤ چییە؟ | *You're welcome! | Goodbye! | I'm fine.
+x gap I'm ___, thank you. (باش) = fine
+x gap See you ___! (سوبەهی) = tomorrow
+x ord How|are|you|? | تو چاوانی؟
+x match Bye!=خاترا تە!; Please.=ژ کەرەما خۆ.; Good night!=شەڤ باش!; Welcome!=ب خێر بێی!
+
+# 3 | Introducing Yourself | خۆناساندن | wave
+> ناڤ، ژی، وەلات و جهێ خۆ بێژی؛ ژ کەسەکێ نوو پرسیار بکەی؛ وەلات و زمانان ب ناڤ بکەی
+== پرسیار و بەرسڤ | Questions and answers
+t پرسیار; رامان; بەرسڤ; رامان
+ What's your name?; ناڤێ تە چییە؟; My name's Poya.; ناڤێ من پۆیایە.
+ Who are you?; تو کیی؟; I'm Dilin.; ئەز دلینم.
+ How old are you?; ژیێ تە چەندە؟; I'm 25.; ژیێ من ٢٥ سالە.
+ Where are you from?; تو ژ کیڤەیی؟; I'm from Kurdistan.; ئەز ژ کوردستانێ مە.
+ Where do you live?; تو ل کیڤە دژی؟; I live in Duhok.; ئەز ل دهۆکێ دژیم.
+ What languages do you speak?; تو ب کیژ زمانان دئاخڤی؟; I speak Kurdish and a little English.; ئەز ب کوردی و پیچەکێ ب ئینگلیزی دئاخڤم.
+r د ئاخفتنێ دا پەیڤ کورت دبن: I am ➔ I'm، what is ➔ what's، my name is ➔ my name's. هەردوو دروستن؛ یێن درێژ د نڤیسینا فەرمی دا دهێن.
+== دەمێ ئێکەم جار دگەهنە ئێک | Nice to meet you
+s Nice to meet you! | ب ناسینا تە کەیفخۆش بووم!
+s Nice to meet you, too! | ئەز ژی ب ناسینا تە کەیفخۆش بووم!
+s This is my friend, Zana. | ئەڤە هەڤالێ منە، زانا.
+s What's your {surname~last name}? | ناڤێ تە یێ خێزانێ چییە؟
+== وەلات و زمان | Countries and languages
+t وەلات; رامان; زمان; رامان
+ Kurdistan; کوردستان; Kurdish; کوردی
+ Iraq; عیراق; Arabic; عەرەبی
+ Turkey; تورکیا; Turkish; تورکی
+ Germany; ئەلمانیا; German; ئەلمانی
+ {Britain~Canada}; {بریتانیا~کەنەدا}; English; ئینگلیزی
+ the {UK~USA}; {شاهنشینا ئێکگرتی~ویلایەتێن ئێکگرتی}; English; ئینگلیزی
+! ناڤێن وەلات و زمانان هەردەم ب پیتا مەزن دهێنە نڤیسین: English، Kurdish. و پەیڤا I (ئەز) ژی هەردەم مەزنە، چ جهێ بیت.
+b I|*live|in Duhok = ئەز ل دهۆکێ دژیم.
+p رێزا رستا ئینگلیزی گەلەک یا جێگیرە: پێشی کەس (I)، پاشی کار (live)، پاشی یا مایی (in Duhok). د کوردی دا کار دچیتە دووماهیێ؛ د ئینگلیزی دا نە.
+== پێکڤە بخوینە | Reading
+z Hello! My name's Safin. I'm 22. I'm from Duhok, in Kurdistan. Now I live in {London~New York}. I speak Kurdish, Arabic and a little English. And you? | سلاڤ! ناڤێ من سەفینە. ژیێ من ٢٢ سالە. ئەز ژ دهۆکێ مە، ل کوردستانێ. نوکە ئەز ل {لەندەنێ~نیویۆرکێ} دژیم. ئەز ب کوردی، عەرەبی و پیچەکێ ب ئینگلیزی دئاخڤم. و تو؟
+! ژی ب to be دهێتە گۆتن: I'm 25. یان I'm 25 years old. نەبێژە I have 25 years.
+x gap My ___ is Poya. (ناڤ) = name
+x gap I'm ___ Kurdistan. = from
+x gap I live ___ Duhok. = in
+x gap ___ old are you? = How
+x gap ___ do you live? = Where
+x ord Where|are|you|from|? | تو ژ کیڤەیی؟
+x sel How old are you? | I have 30 years. | *I'm 30. | I'm from 30.
+x de ئەز ل دهۆکێ دژیم. = I live in Duhok.
+
+# 4 | Numbers 0–20 | ژمارە ٠ هەتا ٢٠ | coach
+> هەتا بیستێ بژمێری؛ ژمارا تەلەفۆنا خۆ بێژی؛ بهایێ تشتەکێ بپرسی
+== ٠ هەتا ١٢: ژبەر بکە | 0–12
+n 0 zero سفر; 1 one ئێک; 2 two دوو; 3 three سێ; 4 four چار; 5 five پێنج; 6 six شەش; 7 seven حەفت; 8 eight هەشت; 9 nine نەه; 10 ten دەه; 11 eleven یازدە; 12 twelve دوازدە
+== ١٣ هەتا ٢٠: ژمارە + teen | 13–20
+n 13 thirteen سێزدە; 14 fourteen چاردە; 15 fifteen پازدە; 16 sixteen شازدە; 17 seventeen حەڤدە; 18 eighteen هەژدە; 19 nineteen نۆزدە; 20 twenty بیست
+! سێ ژمارە پیچەکێ دهێنە گوهۆڕین: three ➔ thirteen، five ➔ fifteen، eight ➔ eighteen. د eighteen دا بتنێ ئێک t دمینیت.
+r د one دا w ناهێتە نڤیسین، بەلێ دهێتە خواندن: «وەن». و د two دا w دهێتە نڤیسین، بەلێ ناهێتە خواندن: «توو».
+== د ژیانا رۆژانە دا | In everyday life
+s What's your phone number? | ژمارا تەلەفۆنا تە چەندە؟
+s My number is 0750 123 4567. | ژمارا من ٠٧٥٠ ١٢٣ ٤٥٦٧ ە.
+s How much is it? | بهایێ وێ چەندە؟
+s It's twelve {pounds~dollars}. | بهایێ وێ دوازدە {پاوندن~دۆلارن}.
+s How many children do you have? | تە چەند زارۆک هەنە؟
+r د ژمارا تەلەفۆنێ دا ٠ دو ناڤ هەنە: zero یان oh (ئۆ). هەر ژمارەیەک ب تنێ دهێتە گۆتن: oh – seven – five – oh. دەمێ دو ژمارە وەکی ئێک بن، {ل بریتانیا~هندەک جاران} دبێژن double: ٥٥ دبیتە double five.
+== کۆ: پتری ژ ئێکێ | More than one
+p پشتی one ناڤ یێ تاکە. ژ two و پێڤە، پتریا ناڤان s وەردگرن.
+t تاک; رامان; کۆ; رامان
+ one book; پەرتووکەک; two books; دو پەرتووک
+ one car; ترومبێلەک; three cars; سێ ترومبێل
+ one key; کلیلەک; four keys; چار کلیل
+! هندەک پەیڤ یێن تایبەتن: one child (زارۆکەک) ➔ two children (دو زارۆک)، نە childs.
+d
+ Avin: Excuse me, how much is the coffee? | ببوورە، بهایێ قەهوەیێ چەندە؟
+ Poya: It's three {pounds~dollars}. | سێ {پاوندن~دۆلارن}.
+ Avin: And the cake? | و یێ کێکی؟
+ Poya: Four {pounds~dollars}. | چار {پاوند~دۆلار}.
+ Avin: One coffee and one cake, please. | قەهوەیەک و کێکەک، ژ کەرەما خۆ.
+ Poya: That's seven {pounds~dollars}. Thank you! | دبنە حەفت {پاوند~دۆلار}. سوپاس!
+x gap nine, ten, ___, twelve = eleven
+x gap twelve, ___, fourteen = thirteen
+x gap ten + five = ___ = fifteen
+x sel 18 = ? | eightteen | *eighteen | eighty
+x sel How ___ is it? | many | *much | old
+x match seven=حەفت; three=سێ; nine=نەه; twelve=دوازدە
+x ord How|much|is|it|? | بهایێ وێ چەندە؟
+x de سێ پەرتووک = three books / 3 books
+
+# 5 | Numbers 21–100 | ژمارە ٢١ هەتا ١٠٠ | coach
+> هەتا سەدێ بژمێری؛ thirteen و thirty ژ ئێک جودا بکەی؛ بها، ژی و سالان بێژی
+== دەهان ژبەر بکە | Tens
+n 20 twenty بیست; 30 thirty سیه; 40 forty چل; 50 fifty پێنجی; 60 sixty شێست; 70 seventy حەفتێ; 80 eighty هەشتێ; 90 ninety نۆت; 100 hundred سەد
+! forty بێ u دهێتە نڤیسین، هەرچەندە four ب u یە: four، fourteen، بەلێ forty.
+== ٢١ هەتا ٩٩: وەکی کوردی | 21–99
+p مزگینی: ل ڤێرێ ئینگلیزی وەکی کوردی یە. پێشی دەه، پاشی یەکە. هێلەکا بچووک (-) د ناڤبەرا وان دا دهێتە دانان، و پەیڤا «و» ناهێتە گۆتن.
+b twenty|*-|one = بیست و ئێک: ٢١
+t ژمارە; ئینگلیزی; ب پیتان
+ 21; twenty-one; بیست + ئێک
+ 34; thirty-four; سیه + چار
+ 56; fifty-six; پێنجی + شەش
+ 78; seventy-eight; حەفتێ + هەشت
+ 99; ninety-nine; نۆت + نەه
+== teen یان ty؟ | 13 or 30?
+t teen; رامان; ty; رامان
+ thirteen; ١٣; thirty; ٣٠
+ fourteen; ١٤; forty; ٤٠
+ fifteen; ١٥; fifty; ٥٠
+ sixteen; ١٦; sixty; ٦٠
+r گوه بدە هێزا دەنگی: د thirTEEN دا دووماهی بهێز و درێژە، د THIRty دا دەستپێک بهێزە. ئەگەر تە گومان هەبیت، بپرسە: Thirteen or thirty?
+== سەد و پێدا | 100 and more
+t ژمارە; ئینگلیزی; رامان
+ 100; {a hundred~one hundred}; سەد
+ 105; {a hundred and five~one hundred five}; سەد و پێنج
+ 250; {two hundred and fifty~two hundred fifty}; دو سەد و پێنجی
+ 1,000; {a thousand~one thousand}; هزار
+r {ل بریتانیا پشتی hundred پەیڤا and دهێتە گۆتن: a hundred and five. ل ئەمریکا پتریا جاران بێ and دبێژن.~ل ئەمریکا پتریا جاران پشتی hundred پەیڤا and ناهێتە گۆتن: one hundred five. ل بریتانیا دبێژن: a hundred and five.}
+== بها، ژی و سال | Prices, ages and years
+s It's four {pounds~dollars} fifty. | بهایێ وێ چار {پاوند~دۆلار} و پێنجی {پێنسن~سێنتن} (٤٫٥٠).
+s My mother is fifty-two years old. | ژیێ دەیکا من پێنجی و دو سالە.
+s The bus number is forty-seven. | ژمارا پاسێ چل و حەفتە.
+s I was born in nineteen ninety-eight. | ئەز ل ١٩٩٨ێ ژ دایک بوویمە.
+p سال دبنە دو پارچە: پێشی nineteen (١٩)، پاشی ninety-eight (٩٨). ژ سالا ٢٠١٠ێ و پێڤە ژی وەسا یە: ٢٠٢٦ دبیتە twenty twenty-six.
+d
+ Huda: How old are you, Metin? | ژیێ تە چەندە، مەتین؟
+ Metin: I'm thirty. | ژیێ من سیه سالە.
+ Huda: Thirteen? | سێزدە؟
+ Metin: No! Thirty. Three – oh. | نە! سیه. سێ – سفر.
+ Huda: Ah, sorry! And your brother? | ئەها، ببوورە! و برایێ تە؟
+ Metin: He's twenty-six. | ژیێ وی بیست و شەش سالە.
+x gap thirty, ___, fifty = forty
+x gap 63 = sixty-___ = three
+x gap 85 = ___-five = eighty
+x sel 15 = ? | fifty | *fifteen | five-ten
+x sel 40 چاوا دهێتە نڤیسین؟ | fourty | *forty | fourteen
+x match thirteen=١٣; thirty=٣٠; sixteen=١٦; sixty=٦٠
+x ord My|mother|is|fifty-two|years|old|. | ژیێ دەیکا من پێنجی و دو سالە.
+x de بیست و حەفت = twenty-seven

@@ -1,13 +1,14 @@
 import os as _o; HERE=_o.path.dirname(_o.path.abspath(__file__))+'/'; REPO=_o.path.abspath(HERE+'../..')+'/'
 R=REPO+'assets/fonts/'; U=R
+import cfg
 def css(names):
-    return _css(names)+EXTRA
+    return (_css(names)+EXTRA).replace('@TITLE@',cfg.TITLE+(' · A1' if cfg.EN else ''))
 def _css(names):
     pages=''.join(f'@page p{n}{{@top-right{{direction:rtl;content:"{t}"}}}}.l{n}{{page:p{n}}}' for n,t in names)
     return '''
 @font-face{font-family:Sh;src:url(file://%sShasenem.ttf)}@font-face{font-family:Sa;src:url(file://%sSarchia.ttf)}
 @font-face{font-family:Rb;src:url(file://%sRoboto-Regular.ttf);font-weight:400}@font-face{font-family:Rb;src:url(file://%sRoboto-Medium.ttf);font-weight:500}@font-face{font-family:Rb;src:url(file://%sRoboto-Bold.ttf);font-weight:700}@font-face{font-family:Rb;src:url(file://%sRoboto-Black.ttf);font-weight:900}
-@page{size:176mm 250mm;margin:15mm 13mm 14mm;@bottom-center{content:counter(page,arabic-indic);font:700 9pt Sa;color:#0b2a5b}@top-left{content:"Deutsch mit Poya";font:700 7.5pt Rb;color:#9aa6bd}@top-right{direction:rtl;font:8pt Sh;color:#9aa6bd}}
+@page{size:176mm 250mm;margin:15mm 13mm 14mm;@bottom-center{content:counter(page,arabic-indic);font:700 9pt Sa;color:#0b2a5b}@top-left{content:"@TITLE@";font:700 7.5pt Rb;color:#9aa6bd}@top-right{direction:rtl;font:8pt Sh;color:#9aa6bd}}
 @page full{margin:0;@bottom-center{content:none}@top-left{content:none}@top-right{content:none}}
 '''%(U,U,R,R,R,R)+pages+'''
 *{box-sizing:border-box;margin:0;padding:0}html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
