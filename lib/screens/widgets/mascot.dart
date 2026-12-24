@@ -270,8 +270,13 @@ class _MascotViewState extends State<MascotView> with TickerProviderStateMixin {
     return 'base';
   }
 
+  /// 🧪 ?demo=…&nm=1 — بێ کاراکتەر (بۆ نموونەیان)
+  static final bool _hide = Uri.base.queryParameters['demo'] != null && Uri.base.queryParameters['nm'] == '1';
+
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => _hide ? Opacity(opacity: 0, child: _body(context)) : _body(context);
+
+  Widget _body(BuildContext context) {
     final h = widget.height;
     final happy = widget.mood == MascotMood.happy;
     final sad = widget.mood == MascotMood.sad;

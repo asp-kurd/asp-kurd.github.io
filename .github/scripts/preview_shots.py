@@ -9,7 +9,7 @@ pages = json.load(open(".github/preview.json", encoding="utf-8"))
 with sync_playwright() as p:
     b = p.chromium.launch(args=["--use-gl=swiftshader", "--enable-unsafe-swiftshader"])
     for name, q, steps in pages:
-        pg = b.new_page(viewport={"width": 402, "height": 874}, device_scale_factor=1.5)
+        pg = b.new_page(viewport={"width": 402, "height": 874}, device_scale_factor=1080 / 402 if name.startswith("hd_") else 1.5)
         logs = []
         pg.on("console", lambda m: logs.append(f"[{m.type}] {m.text}"))
         pg.on("pageerror", lambda e: logs.append(f"[pageerror] {e}"))

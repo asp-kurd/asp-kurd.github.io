@@ -318,7 +318,6 @@ class ZimanProApp extends StatelessWidget {
           return InteractiveLessonScreen(unit: u, concepts: u.concepts, onlyType: ExerciseType.cloze);
         }(),
       'admintree' => const Scaffold(body: TreeEditor()),
-      'chat' => const ChatScreen(),
       'settings' => const SettingsScreen(),
       'chat' => ChatScreen(demo: Uri.base.queryParameters['e'] == '1' ? const [] : const [('سلاڤ! ئەز چاوا دەنگی هێدی دکەم؟', true), ('سلاڤ! ل 🐢 بدە، دێ پەیڤ ب پەیڤ خوینیت 😊', false), ('گەلەک سوپاس!', true), ('ب خێر بێی، هەر پرسیارەک هەبیت بنڤیسە.', false)]),
       'piko' => const _PikoDemo(),
