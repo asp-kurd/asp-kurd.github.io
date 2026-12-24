@@ -248,8 +248,8 @@ def kurs_texts(k, en=False):
             elif t == "col": out += [x[0] for x in b["items"]]
             elif t == "abc": out += [x[2] for x in b["items"]] + [x[0] for x in b["items"]]
             elif t == "d": out += [x[1] for x in b["lines"]]
-            elif t == "z": out += re.split(r"(?<=[.?!]) +", b["de"])
-            elif t == "mail": out += [s for p in b["body"] for s in re.split(r"(?<=[.?!]) +", p)]
+            elif t == "z": out += re.split(r"(?<=[.?!])(?<!\d\.) +", b["de"])
+            elif t == "mail": out += [s for p in b["body"] for s in re.split(r"(?<=[.?!])(?<!\d\.) +", p)]
             elif t == "art": out += [y[0] for x in b["items"] for y in x[2]]
             elif t == "b": out.append(re.sub(r"\d+\*? |\*", "", " ".join(b["parts"])))
             elif t == "t": out += [c for r in b["rows"] for c in r if german_only(c) and "→" not in c and not c.startswith("-")]
@@ -257,6 +257,8 @@ def kurs_texts(k, en=False):
             out += [x for x in (q.get("audio"), q.get("explain")) if x]
             a = q["answer"] if q["type"] in ("type", "order") else q["options"][q["answer"]]
             if german_only(a) and not q.get("audio"): out.append(a)
+    for m in k.get("mails", []):
+        out += [m["hi"], m["bye"]] + [s for _, t in m["body"] for s in re.split(r"(?<=[.?!])(?<!\d\.) +", t)]
     return [t for t in (plain(x) for x in out) if t]
 
 

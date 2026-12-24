@@ -225,7 +225,7 @@ class ZimanProApp extends StatelessWidget {
       'kurslock' => () {
           final r = Kurs.parse(Uri.base.queryParameters['n'] ?? '9')!;
           Kurs.book = r.$1;
-          return KursLessonScreen(n: r.$2);
+          return kursPage(r.$2);
         }(),
       'teach' => () {
           final r = Kurs.parse(Uri.base.queryParameters['n'] ?? '1')!;
@@ -233,6 +233,10 @@ class ZimanProApp extends StatelessWidget {
           return FutureBuilder<void>(
               future: Kurs.load(),
               builder: (_, s) => Kurs.lessons.isEmpty ? const SizedBox() : KursTeacherScreen(lesson: Kurs.lessons[r.$2 - 1], onQuiz: () {}));
+        }(),
+      'mail' => () {
+          Kurs.book = Kurs.parse(Uri.base.queryParameters['n'] ?? '41')!.$1;
+          return FutureBuilder<void>(future: Kurs.load(), builder: (_, s) => Kurs.mails.isEmpty ? const SizedBox() : const KursMailTask(i: 0, demo: true));
         }(),
       'keep' => const KursKeepDemo(),
       'kurscert' => const KursCertScreen(percent: 88),
@@ -494,7 +498,7 @@ class ZimanProApp extends StatelessWidget {
     final r = Kurs.parse(Uri.base.queryParameters['b']);
     if (r == null) return null;
     Kurs.book = r.$1;
-    return KursLessonScreen(n: r.$2, exit: (_) => _start());
+    return kursPage(r.$2, exit: (_) => _start());
   }
 
   static Widget _start() =>

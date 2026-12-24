@@ -6,12 +6,13 @@ names=[(l['n'],f"وانە {kn(l['n'])} · {re.sub('[“„\"]','',l['ku'])}") fo
 sel=L if which=='all' else [l for l in L if str(l['n']) in which.split(',')]
 body=''.join(lesson(l) for l in sel)
 if which=='all':
+    import mails; ML=mails.html(E,mix,kn,qr)
     if cfg.LEVEL!='A1':
-        import stufe; body=stufe.start(L)+body+stufe.end(L,ans)
+        import stufe; body=stufe.start(L)+body+ML+stufe.end(L,ans)
     elif EN:
-        import en_front as F; body=F.start(L)+body+F.end(L,ans)
+        import en_front as F; body=F.start(L)+body+ML+F.end(L,ans)
     else:
-        import front; body=front.start(L)+body+front.end(L,ans)
+        import front; body=front.start(L)+body+ML+front.end(L,ans)
 open('buch.html','w').write(f'<!doctype html><html lang="ckb"><meta charset="utf-8"><title>{cfg.TITLE}</title><style>{css(names)}</style><body>{body}</body></html>')
 from playwright.sync_api import sync_playwright
 out='buch.pdf' if which=='all' else 'probe.pdf'

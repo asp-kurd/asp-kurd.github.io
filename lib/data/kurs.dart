@@ -25,6 +25,26 @@ class KursLesson {
   bool get isFinal => n == 40;
 }
 
+/// ✉️ ئیمەیلا ئەزموونێ: ٣ خال، و نموونە ب رەنگێ خالان (body: [ژمارا خالێ ٠–٣، دەق])
+class KursMail {
+  final String title, ku, emoji, task, taskKu, hi, bye, name, tr;
+  final List<(String, String)> points;
+  final List<(int, String)> body;
+  KursMail(Map j)
+      : title = '${j['t']}',
+        ku = '${j['ku']}',
+        emoji = '${j['e']}',
+        task = '${j['task']}',
+        taskKu = '${j['taskKu']}',
+        hi = '${j['hi']}',
+        bye = '${j['bye']}',
+        name = '${j['name']}',
+        tr = '${j['tr']}',
+        points = [for (final p in j['pts'] as List) ('${p[0]}', '${p[1]}')],
+        body = [for (final b in j['body'] as List) ((b[0] as num).toInt(), '${b[1]}')];
+  int get words => body.map((b) => b.$2.split(RegExp(r'\s+')).length).fold(0, (a, b) => a + b);
+}
+
 class KursPlan {
   final int days, minutes;
   final String titleKu, titleDe, titleEn;
@@ -55,6 +75,12 @@ const _a2 = [
   KursPlan(100, 60, '١٠٠ رۆژ', '100 Tage', '100 days', 0xFF1E63D0, 0xFF0B2A5B),
   KursPlan(70, 90, '٧٠ رۆژ', '70 Tage', '70 days', 0xFFE0590B, 0xFF8C1D0D),
 ];
+const _b1 = [
+  KursPlan(320, 30, '٣٢٠ رۆژ', '320 Tage', '320 days', 0xFF2E9E44, 0xFF14572A),
+  KursPlan(240, 45, '٢٤٠ رۆژ', '240 Tage', '240 days', 0xFF0E8F9C, 0xFF07434A),
+  KursPlan(160, 60, '١٦٠ رۆژ', '160 Tage', '160 days', 0xFF1E63D0, 0xFF0B2A5B),
+  KursPlan(110, 90, '١١٠ رۆژ', '110 Tage', '110 days', 0xFFE0590B, 0xFF8C1D0D),
+];
 
 /// 📚 هەر زمان و ئاست کتێبەکا جودا
 class KursBook {
@@ -79,6 +105,8 @@ const kursBooks = [
   KursBook('en-a1', 'e', AppLanguage.english, 'A1', 'English with Poya', 'assets/img/ui/buch_en.webp', 'English-with-Poya', 90, _enA1),
   KursBook('de-a2', 'f', AppLanguage.german, 'A2', 'Deutsch mit Poya', 'assets/img/ui/buch_de_a2.webp', 'Deutsch-mit-Poya', 100, _a2),
   KursBook('en-a2', 'h', AppLanguage.english, 'A2', 'English with Poya', 'assets/img/ui/buch_en_a2.webp', 'English-with-Poya', 100, _a2),
+  KursBook('de-b1', 'g', AppLanguage.german, 'B1', 'Deutsch mit Poya', 'assets/img/ui/buch_de_b1.webp', 'Deutsch-mit-Poya', 160, _b1),
+  KursBook('en-b1', 'i', AppLanguage.english, 'B1', 'English with Poya', 'assets/img/ui/buch_en_b1.webp', 'English-with-Poya', 160, _b1),
 ];
 
 class Kurs {
@@ -96,6 +124,17 @@ class Kurs {
   static final Map<String, List<KursLesson>> _all = {};
   static final Map<String, Future<void>> _loads = {};
   static List<KursLesson> get lessons => _all[book.asset] ?? const [];
+  static final Map<String, List<KursMail>> _mails = {};
+  static List<KursMail> get mails => _mails[book.asset] ?? const [];
+
+  /// پەڕێ «ئیمەیل بۆ ئەزموونێ» د پەرتووکێ دا، و QR ـا وێ (…?b=41)
+  static const mailN = 41;
+  static final Map<String, int> _mailPage = {};
+  static int get mailPage => _mailPage[book.asset] ?? 0;
+  static String draft(int i) => _p?.getString(_k('mail_$i')) ?? '';
+  static Future<void> setDraft(int i, String t) async => _p?.setString(_k('mail_$i'), t);
+  static bool mailDone(int i) => _p?.getBool(_k('maild_$i')) ?? false;
+  static Future<void> setMailDone(int i) async => _p?.setBool(_k('maild_$i'), true);
 
   /// 🇬🇧 uk · 🇺🇸 us
   static String edition = 'uk';
@@ -121,7 +160,7 @@ class Kurs {
     final m = RegExp(r'^([a-z]?(?:\d-)?)(\d{1,2})$').firstMatch((s ?? '').trim().toLowerCase());
     if (m == null) return null;
     final n = int.parse(m[2]!);
-    if (n < 1 || n > 40) return null;
+    if (n < 1 || n > mailN) return null;
     for (final b in kursBooks) {
       if (b.code == m[1]) return (b, n);
     }
@@ -139,6 +178,8 @@ class Kurs {
     try {
       _p ??= await SharedPreferences.getInstance();
       final j = jsonDecode(CastStore.text(await rootBundle.loadString(asset))) as Map<String, dynamic>;
+      _mails[asset] = [for (final m in (j['mails'] as List?) ?? const []) KursMail(m as Map)];
+      _mailPage[asset] = (j['mailPage'] as num?)?.toInt() ?? 0;
       _all[asset] = [
         for (final l in j['lessons'] as List)
           KursLesson(

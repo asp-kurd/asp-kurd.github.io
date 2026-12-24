@@ -209,7 +209,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
     final raw = b['k'] == 'z' ? ['${b['de']}'] : [for (final p in b['body'] as List) '$p'];
     return [
       for (final p in raw)
-        for (final s in p.split(RegExp(r'(?<=[.?!]) +')))
+        for (final s in p.split(RegExp(r'(?<=[.?!])(?<!\d\.) +')))
           if (s.trim().isNotEmpty) _Item(s.trim(), '', '', '-'),
     ];
   }

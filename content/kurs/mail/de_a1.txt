@@ -1,0 +1,129 @@
+# Besuch im Krankenhaus | سەرەدان ل نەخۆشخانێ | 🏥
+a Ihre Freundin Dilin liegt im Krankenhaus. Schreiben Sie ihr. | هەڤالا تە دلین ل نەخۆشخانێیە. بۆ وێ بنڤیسە.
+1 Warum schreiben Sie? | بۆچی دنڤیسی؟
+2 Wann kommen Sie? | کەنگی دهێی؟
+3 Was bringen Sie mit? | چ دگەل خۆ دئینی؟
+m Liebe Dilin,
+1 wie geht es dir heute? Zana sagt, du bist im Krankenhaus. Das tut mir leid.
+2 Ich komme am Samstag um 16 Uhr zu dir.
+3 Ich bringe Blumen und Schokolade mit.
+0 Gute Besserung!
+e Liebe Grüße | Bnar
+k دلینا هێژا، ئەڤرۆ چاوانی؟ زانا دبێژیت تو ل نەخۆشخانێیی. ببوورە بۆ وێ. ئەز شەمبیێ دەمژمێر ١٦ دهێمە دەف تە. ئەز گول و شۆکۆلاتێ دگەل خۆ دئینم. هیڤیدارم زوو ساخ ببی! سلاڤێن گەرم، بنار
+
+# Einladung zum Geburtstag | داخواز بۆ رۆژبوونێ | 🎂
+a Sie haben am Freitag Geburtstag. Laden Sie Ihren Freund Metin ein. | رۆژا ئەینی رۆژبوونا تەیە. هەڤالێ خۆ مەتینی داخواز بکە.
+1 Was feiern Sie und wann? | چ ئاهەنگە و کەنگی؟
+2 Wo ist die Party? | ئاهەنگ ل کیڤەیە؟
+3 Was soll er mitbringen? | بلا ئەو چ بینیت؟
+m Lieber Metin,
+1 ich habe am Freitag Geburtstag und mache eine Party. Sie beginnt um 19 Uhr.
+2 Wir feiern bei mir zu Hause, Gartenstraße 12.
+3 Kannst du bitte Musik mitbringen?
+0 Ich freue mich auf dich!
+e Viele Grüße | Samad
+k مەتینێ هێژا، رۆژا ئەینی رۆژبوونا منە و ئەز ئاهەنگەکێ دگێڕم. دەمژمێر ١٩ دەست پێ دکەت. ئەم ل مالا من ئاهەنگێ دگێڕین، گارتن شتراسە ١٢. دشێی موزیکێ دگەل خۆ بینی، ژ کەرەما خۆ؟ ئەز ل هیڤیا تەمە! گەلەک سلاڤ، سەمەد
+
+# Ich komme gern! | ب کەیف دێ هێم! | 🎉
+a Ihre Kollegin Huda macht eine Party. Antworten Sie. | هەڤکارا تە هودا ئاهەنگەکێ دگێڕیت. بەرسڤێ بدە.
+1 Danken Sie und sagen Sie: Sie kommen. | سوپاس بکە و بێژە دێ هێی.
+2 Fragen Sie: Was mitbringen? | بپرسە: چ بینم؟
+3 Fragen Sie nach dem Weg. | ل سەر رێکێ بپرسە.
+m Liebe Huda,
+1 vielen Dank für die Einladung! Ich komme gern.
+2 Was kann ich mitbringen? Vielleicht einen Salat?
+3 Wie komme ich zu dir? Fährt ein Bus?
+0 Bis Samstag!
+e Viele Grüße | Dilhin
+k هودایا هێژا، گەلەک سوپاس بۆ داخوازێ! ب کەیف دێ هێم. ئەز دشێم چ بینم؟ بەلکی زەلاتەیەکێ؟ چاوا بهێمە دەف تە؟ پاس دچیت؟ هەتا شەمبیێ! گەلەک سلاڤ، دلهین
+
+# Ich kann nicht kommen | نەشێم بهێم | 😔
+a Ihr Freund Hamid möchte am Sonntag mit Ihnen Fußball spielen. Sie haben keine Zeit. | هەڤالێ تە حەمید دخوازیت ئێکشەمبی دگەل تە تەپێ بکەت. دەمێ تە نینە.
+1 Sagen Sie: Sie können nicht. | بێژە: نەشێم.
+2 Warum nicht? | بۆچی نە؟
+3 Machen Sie einen neuen Vorschlag. | پێشنیارەکا نوو بکە.
+m Lieber Hamid,
+1 leider kann ich am Sonntag nicht Fußball spielen.
+2 Meine Eltern kommen und wir essen zusammen.
+3 Hast du am Montag um 18 Uhr Zeit?
+0 Schreib mir bitte!
+e Viele Grüße | Zana
+k حەمیدێ هێژا، مخابن ئێکشەمبی نەشێم تەپێ بکەم. دایک و بابێن من دهێن و ئەم پێکڤە خوارنێ دخۆین. دوشەمبی دەمژمێر ١٨ دەمێ تە هەیە؟ بۆ من بنڤیسە، ژ کەرەما خۆ! گەلەک سلاڤ، زانا
+
+# Krank: nicht im Kurs | نەساخم: ناهێمە کۆرسێ | 🤒
+a Sie sind krank und können nicht in den Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin Frau Klein. | تو نەساخی و نەشێی بچیە کۆرسێ. بۆ مامۆستایا خۆ خاتوون کلاین بنڤیسە.
+1 Warum kommen Sie nicht? | بۆچی ناهێی؟
+2 Wann kommen Sie wieder? | کەنگی دیسا دهێی؟
+3 Fragen Sie nach den Hausaufgaben. | ل سەر ئەرکێ مالێ بپرسە.
+m Liebe Frau Klein,
+1 ich bin krank und habe Fieber. Ich kann heute nicht in den Kurs kommen.
+2 Ich komme am Donnerstag wieder.
+3 Was sind die Hausaufgaben? Können Sie mir bitte schreiben?
+0 Vielen Dank!
+e Viele Grüße | Bnar Aslan
+k خاتوون کلاینا هێژا، ئەز نەساخم و تا ل دەف من هەیە. ئەڤرۆ نەشێم بهێمە کۆرسێ. پێنجشەمبی دیسا دێ هێم. ئەرکێ مالێ چیە؟ دشێی بۆ من بنڤیسی، ژ کەرەما خۆ؟ گەلەک سوپاس! گەلەک سلاڤ، بنار ئەسلان
+
+# Termin beim Arzt verschieben | گوهۆڕینا ژڤانێ دکتۆری | 📅
+a Sie haben am Dienstag einen Termin bei Doktor Weber. Sie können nicht kommen. | سێشەمبی ژڤانەکێ تە ل دەف دکتۆر ڤێبەری هەیە. تو نەشێی بچی.
+1 Wann ist Ihr Termin? | ژڤانێ تە کەنگییە؟
+2 Warum können Sie nicht kommen? | بۆچی نەشێی بهێی؟
+3 Bitten Sie um einen neuen Termin. | داخوازا ژڤانەکێ نوو بکە.
+m Sehr geehrte Damen und Herren,
+1 ich habe am Dienstag um 10 Uhr einen Termin bei Doktor Weber.
+2 Leider muss ich an dem Tag arbeiten.
+3 Kann ich bitte am Mittwoch oder am Freitag kommen?
+0 Vielen Dank für Ihre Antwort.
+e Mit freundlichen Grüßen | Metin Koçer
+k بەڕێزان، سێشەمبی دەمژمێر ١٠ێ ژڤانەکێ من ل دەف دکتۆر ڤێبەری هەیە. مخابن وێ رۆژێ دڤێت کار بکەم. دشێم چارشەمبی یان ئەینیێ بهێم، ژ کەرەما خۆ؟ گەلەک سوپاس بۆ بەرسڤا هەوە. ب رێزڤە، مەتین کۆچەر
+
+# Ein Zimmer im Hotel | ژوورەک ل هۆتێلێ | 🏨
+a Sie möchten im Juli nach Hamburg fahren. Schreiben Sie an das Hotel Hafenblick. | تە دڤێت ل تیرمەهێ بچیە هامبۆرگێ. بۆ هۆتێلێ بنڤیسە.
+1 Wann kommen Sie und wie lange bleiben Sie? | کەنگی دهێی و چەند دمینی؟
+2 Was für ein Zimmer möchten Sie? | چ ژوور تە دڤێت؟
+3 Fragen Sie nach dem Preis. | ل سەر بهای بپرسە.
+m Sehr geehrte Damen und Herren,
+1 ich komme am 5. Juli nach Hamburg und bleibe drei Nächte.
+2 Ich brauche ein Doppelzimmer mit Bad und Frühstück.
+3 Wie viel kostet das Zimmer pro Nacht?
+0 Vielen Dank im Voraus.
+e Mit freundlichen Grüßen | Huda Aslan
+k بەڕێزان، ئەز ل ٥ێ تیرمەهێ دهێمە هامبۆرگێ و سێ شەڤان دمینم. من ژوورەکا دو کەسی دگەل سەرشویکێ و تێشتێ دڤێت. ژوور بۆ شەڤەکێ ب چەندە؟ پێشوەخت گەلەک سوپاس. ب رێزڤە، هودا ئەسلان
+
+# Hilfe beim Umzug | هاریکاری د ڤەگوهاستنا مالێ دا | 📦
+a Sie haben eine neue Wohnung. Schreiben Sie Ihrem Freund Safin. | تە خانیەکێ نوو هەیە. بۆ هەڤالێ خۆ سەفینی بنڤیسە.
+1 Erzählen Sie von der Wohnung. | ل سەر خانی بێژە.
+2 Wann ziehen Sie um? | کەنگی مالێ ڤەدگوهێزی؟
+3 Bitten Sie um Hilfe. | داخوازا هاریکاریێ بکە.
+m Lieber Safin,
+1 ich habe eine neue Wohnung! Sie hat drei Zimmer und einen Balkon.
+2 Der Umzug ist am Samstag. Wir beginnen um 9 Uhr.
+3 Kannst du mir bitte helfen? Du hast ein großes Auto.
+0 Danach essen wir zusammen Pizza!
+e Viele Grüße | Samad
+k سەفینێ هێژا، من خانیەکێ نوو هەیە! سێ ژوور و بالکۆنەک هەنە. ڤەگوهاستن رۆژا شەمبییە. ئەم دەمژمێر ٩ دەست پێ دکەین. دشێی هاریکاریا من بکەی، ژ کەرەما خۆ؟ ترومبێلەکا تە یا مەزن هەیە. پشتی وێ دێ پێکڤە پیتزایێ خۆین! گەلەک سلاڤ، سەمەد
+
+# Ich komme nach Berlin | ئەز دهێمە بەرلینێ | 🚆
+a Sie fahren nach Berlin. Ihre Freundin Avin wohnt dort. Schreiben Sie ihr. | تو دچیە بەرلینێ. هەڤالا تە ئاڤین ل وێرێ دژیت. بۆ وێ بنڤیسە.
+1 Wann kommen Sie an? | کەنگی دگەهی؟
+2 Was möchten Sie sehen? | تە دڤێت چ ببینی؟
+3 Fragen Sie: Kann sie Sie abholen? | بپرسە: دشێت بهێتە پێشیا تە؟
+m Liebe Avin,
+1 ich komme am Freitag nach Berlin. Mein Zug kommt um 17 Uhr am Hauptbahnhof an.
+2 Ich möchte gern den Zoo und ein Museum sehen.
+3 Kannst du mich bitte abholen?
+0 Bis bald!
+e Liebe Grüße | Dilin
+k ئاڤینا هێژا، ئەز ئەینیێ دهێمە بەرلینێ. شەمەندەفەرا من دەمژمێر ١٧ دگەهیتە وێستگەها سەرەکی. من دڤێت باخچێ گیانەوەران و مۆزەخانەیەکێ ببینم. دشێی بهێیە پێشیا من، ژ کەرەما خۆ؟ هەتا نێزیک! سلاڤێن گەرم، دلین
+
+# Fragen zum Deutschkurs | پرسیار ل سەر کۆرسا ئەلمانی | 🎓
+a Sie möchten einen Deutschkurs machen. Schreiben Sie an die Sprachschule Linde. | تە دڤێت کۆرسەکا ئەلمانی بخوینی. بۆ قوتابخانا زمانی بنڤیسە.
+1 Warum schreiben Sie? | بۆچی دنڤیسی؟
+2 Wann haben Sie Zeit? | کەنگی دەمێ تە هەیە؟
+3 Fragen Sie nach Preis und Beginn. | ل سەر بها و دەستپێکێ بپرسە.
+m Sehr geehrte Damen und Herren,
+1 ich möchte einen Deutschkurs A2 machen.
+2 Am Vormittag arbeite ich. Ich habe nur am Abend Zeit.
+3 Wann beginnt der Kurs und was kostet er?
+0 Ich freue mich auf Ihre Antwort.
+e Mit freundlichen Grüßen | Zana Koçer
+k بەڕێزان، من دڤێت کۆرسەکا ئەلمانی یا A2 بخوینم. بەری نیڤرۆ ئەز کار دکەم. بتنێ ئێڤاران دەمێ من هەیە. کۆرس کەنگی دەست پێ دکەت و بهایێ وێ چەندە؟ ئەز ل هیڤیا بەرسڤا هەوەمە. ب رێزڤە، زانا کۆچەر

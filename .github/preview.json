@@ -1,7 +1,25 @@
 [
  [
-  "kursDA2",
-  "demo=kurslock&n=f1&pro=1&theme=dark&quiet=1",
+  "kursD",
+  "demo=kurs&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    2
+   ],
+   [
+    "wheel",
+    420
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "mailD",
+  "demo=mail&n=41&theme=dark&quiet=1",
   [
    [
     "wait",
@@ -13,7 +31,69 @@
    ],
    [
     "wheel",
-    1500
+    800
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "wheel",
+    900
+   ],
+   [
+    "shot",
+    "c"
+   ]
+  ]
+ ],
+ [
+  "mailI",
+  "demo=mail&n=i41&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    2
+   ],
+   [
+    "wheel",
+    800
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "mailL",
+  "b=f41&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "g17",
+  "demo=kurslock&n=g17&pro=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    2
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    900
    ],
    [
     "shot",
@@ -22,8 +102,8 @@
   ]
  ],
  [
-  "fex",
-  "demo=kurslock&n=f40&pro=1&theme=dark&quiet=1",
+  "i40",
+  "demo=kurslock&n=i40&pro=1&theme=dark&quiet=1",
   [
    [
     "wait",
@@ -40,27 +120,18 @@
   ]
  ],
  [
-  "h2",
-  "demo=kurslock&n=h2&pro=1&theme=dark&quiet=1",
+  "teachI",
+  "demo=teach&n=i9&theme=dark&quiet=1",
   [
    [
     "wait",
     2
    ],
    [
-    "wheel",
-    500
+    "click",
+    150,
+    860
    ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "teachF",
-  "demo=teach&n=f4&theme=dark&quiet=1",
-  [
    [
     "wait",
     2
@@ -81,43 +152,6 @@
    [
     "shot",
     "b"
-   ],
-   [
-    "click",
-    150,
-    860
-   ],
-   [
-    "wait",
-    2
-   ],
-   [
-    "shot",
-    "c"
-   ]
-  ]
- ],
- [
-  "qrh",
-  "b=h22&quiet=1",
-  [
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "kursD",
-  "demo=kurs&theme=dark&quiet=1",
-  [
-   [
-    "wait",
-    2
    ]
   ]
  ]

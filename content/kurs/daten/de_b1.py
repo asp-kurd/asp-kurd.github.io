@@ -30,7 +30,7 @@ VERBEN = '''anbieten|پێشکێشکرن|bot an|hat angeboten;beginnen|دەستپ
 FEHLER = [('Er gingt nach Hause.', 'Er ging nach Hause.', 'er د Präteritum دا بێ t.'),
           ('Der Mann, der wohnt hier, …', 'Der Mann, der hier wohnt, …', 'کار ل دووماهیا Relativsatz.'),
           ('den Leuten, den ich helfe', 'den Leuten, denen ich helfe', 'کۆ Dativ: denen.'),
-          ('wegen dem Wetters', 'wegen des Wetters', 'wegen + Genitiv.'),
+          ('wegen das Wetter', 'wegen des Wetters', 'wegen + Genitiv.'),
           ('Ich habe vergessen, dich anrufen.', 'Ich habe vergessen, dich anzurufen.', 'zu د ناڤ کاری دا.'),
           ('Ich lerne, um ich arbeiten kann.', 'Ich lerne, damit ich arbeiten kann.', 'um … zu بێ بکەر.'),
           ('Wenn ich würde Zeit haben, …', 'Wenn ich Zeit hätte, …', 'hätte، نە würde haben.'),

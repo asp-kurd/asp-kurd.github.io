@@ -8,7 +8,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import os
 os.chdir(HERE)
-import cfg, parse
+import cfg, mails, parse
 from parse import laut
 WORK = Path(cfg.WORK or HERE)
 OUT = f"assets/kurs/en-{cfg.LEVEL.lower()}-{cfg.ED}.json" if cfg.EN else ("assets/kurs.json" if cfg.LEVEL == "A1" else f"assets/kurs/de-{cfg.LEVEL.lower()}.json")
@@ -16,7 +16,7 @@ OUT = f"assets/kurs/en-{cfg.LEVEL.lower()}-{cfg.ED}.json" if cfg.EN else ("asset
 ROOT = HERE.parent.parent
 AR = re.compile("[\u0620-\u06d5]")
 LAT = "A-Za-zÀ-ÖØ-öø-ÿ"
-RUN = re.compile(rf"(?:[„“\"(]*[+\-–]?)(?:[{LAT}*][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()·*]*[{LAT}*!?.…\-“)]|[{LAT}])")
+RUN = re.compile(rf"(?:[„“\"(]*[+\-–]?)(?:[{LAT}*][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()·*]*[{LAT}*!?.…\-“)]|[{LAT}]\d(?!\d)|[{LAT}])")
 
 
 def iso(t):
@@ -142,7 +142,7 @@ def main():
     PG, nz = pages()
     start = json.loads((WORK / "pages.json").read_text())
     start = {int(k): v for k, v in start.items() if k.isdigit()}
-    start[41] = json.loads((WORK / "pages.json").read_text())["A1"]
+    start[41] = json.loads((WORK / "pages.json").read_text())["A7"]
     for l in L:
         rng = random.Random(l["n"])
         bl = []
@@ -171,7 +171,7 @@ def main():
             if bl[i]["k"] == "h": bl[i]["pg"] = bl[i + 1]["pg"]
         out.append(dict(n=l["n"], de=l["de"], ku=iso(l["ku"]), pose=l["pose"], goal=[iso(g) for g in l["goal"]], page=a, exPage=max(ex_page(l, a, z, PG, nz), bl[-1]["pg"]), blocks=bl, quiz=quiz(l, rng)))
     (ROOT / OUT).parent.mkdir(exist_ok=True)
-    (ROOT / OUT).write_text(json.dumps(dict(version=1, lessons=out), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (ROOT / OUT).write_text(json.dumps(dict(version=1, lessons=out, mailPage=start[41], mails=[dict(m, taskKu=iso(m["taskKu"]), tr=iso(m["tr"])) for m in mails.load()]), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     from collections import Counter
     print(len(out), "lessons", Counter(q["type"] for l in out for q in l["quiz"]), min(len(l["quiz"]) for l in out), max(len(l["quiz"]) for l in out))
 

@@ -22,6 +22,7 @@ import 'widgets/piko.dart';
 import 'widgets/speak_check.dart';
 
 part 'kurs_teacher.dart';
+part 'kurs_mail.dart';
 
 /// 📗 کتێب: پەرتووکا «Deutsch mit Poya» — ٤٠ وانە، ٣ پلان، ئەزموونێن حەفتیێ، ئەزموونا دووماهیێ و باوەرنامە.
 /// QR ـێن پەرتووکێ (?b=<وانە>) ئێکسەر وانێ ڤەدکەن.
@@ -124,7 +125,7 @@ Future<void> scanKurs(BuildContext context) async {
   if (hit == null || !context.mounted) return;
   Sfx.correct();
   Kurs.book = hit.$1; // 📚 QR دبێژیت کیژ کتێبە
-  await Navigator.push(context, MaterialPageRoute(builder: (_) => KursLessonScreen(n: hit.$2)));
+  await Navigator.push(context, MaterialPageRoute(builder: (_) => kursPage(hit.$2)));
 }
 
 /// 📷 دوگمەیا زێڕی یا سکانکرنێ
@@ -277,6 +278,7 @@ class _KursScreenState extends State<KursScreen> {
                       const SizedBox(height: 14),
                       if (Kurs.plan == null || pick) _plans() else _today(Kurs.plan!),
                       const SizedBox(height: 18),
+                      if (Kurs.mails.isNotEmpty) _mailCard(),
                       ..._list(),
                     ]),
         )),
@@ -433,6 +435,35 @@ class _KursScreenState extends State<KursScreen> {
               icon: Icons.workspace_premium_rounded,
               onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => KursCertScreen(percent: pct)))),
         ],
+      ]),
+    );
+  }
+
+  /// ✉️ ئیمەیل بۆ ئەزموونێ
+  Widget _mailCard() {
+    final n = Kurs.mails.length, d = [for (var i = 0; i < n; i++) if (Kurs.mailDone(i)) i].length;
+    return GlowCard(
+      vivid: true,
+      color: const Color(0xFF7A3CC8),
+      color2: const Color(0xFF34135F),
+      radius: 20,
+      padding: const EdgeInsets.fromLTRB(14, 12, 8, 12),
+      onTap: () async {
+        await Navigator.push(context, MaterialPageRoute(builder: (_) => const KursMailScreen()));
+        if (mounted) setState(() {});
+      },
+      child: Row(children: [
+        const EmojiPic('✉️', size: 44),
+        const SizedBox(width: 13),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(tr(_ui, 'ئیمەیل بۆ ئەزموونێ', 'E-Mails für die Prüfung', 'E-mails for the exam'), style: const TextStyle(fontFamily: 'Sarchia', fontSize: 19, fontWeight: FontWeight.w900, color: Colors.white)),
+            const SizedBox(height: 2),
+            Text(d == 0 ? tr(_ui, '${_ar(n)} ئەرک: بنڤیسە و هەڤبەر بکە', '$n Aufgaben: schreiben und vergleichen', '$n tasks: write and compare') : tr(_ui, '${_ar(d)} ژ ${_ar(n)} ئەرکان تەمامن', '$d von $n fertig', '$d of $n done'),
+                style: const TextStyle(color: Color(0xE6FFFFFF), fontSize: 14, height: 1.5, fontWeight: FontWeight.w700)),
+          ]),
+        ),
+        const Icon(Icons.chevron_right_rounded, color: Colors.white, size: 32),
       ]),
     );
   }
@@ -984,7 +1015,7 @@ class KursBlock extends StatelessWidget {
             ),
         ]);
       case 'z':
-        final ss = '${b['de']}'.split(RegExp(r'(?<=[.?!]) +'));
+        final ss = '${b['de']}'.split(RegExp(r'(?<=[.?!])(?<!\d\.) +'));
         return Container(
           padding: const EdgeInsets.all(15),
           decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.fg12, width: 1.5)),
@@ -1015,7 +1046,7 @@ class KursBlock extends StatelessWidget {
                   Directionality(
                     textDirection: TextDirection.ltr,
                     child: Wrap(children: [
-                      for (final s in '$p'.split(RegExp(r'(?<=[.?!]) +')))
+                      for (final s in '$p'.split(RegExp(r'(?<=[.?!])(?<!\d\.) +')))
                         InkWell(onTap: () => _say(s), child: Padding(padding: const EdgeInsets.only(right: 5, bottom: 4), child: _deT(s, size: 15.5))),
                     ]),
                   ),
