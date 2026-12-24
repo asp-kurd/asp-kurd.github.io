@@ -55,7 +55,7 @@ class _ExamCoinNodeState extends State<ExamCoinNode> with SingleTickerProviderSt
                 child: Image.asset('assets/img/fx/coin.webp'),
               ),
               const SizedBox(height: 6),
-              Text(tr(n, 'پرسیارا دیاریێ · +${RewardsService.examCoinReward} 🪙', 'Bonusfrage · +10 🪙', 'Bonus question · +10 🪙'),
+              Text(tr(n, 'پرسیارا دیاریێ · +${RewardsService.examCoinReward} 🪙', 'Bonusfrage · +${RewardsService.examCoinReward} 🪙', 'Bonus question · +${RewardsService.examCoinReward} 🪙'),
                   style: TextStyle(fontWeight: FontWeight.w900, color: AppColors.goldText)),
             ]),
           ),
@@ -152,7 +152,7 @@ class _ExamCoinNodeState extends State<ExamCoinNode> with SingleTickerProviderSt
                   if (over)
                     Text(
                       won
-                          ? tr(n, '🎉 دروستە! +${RewardsService.examCoinReward} دینار', '🎉 Richtig! +10 Dinar', '🎉 Correct! +10 dinars')
+                          ? tr(n, '🎉 دروستە! +${RewardsService.examCoinReward} دینار', '🎉 Richtig! +${RewardsService.examCoinReward} Dinar', '🎉 Correct! +${RewardsService.examCoinReward} dinars')
                           : tr(n, 'ئەڤ جارە نەبوو — بەرسڤا دروست ب کەسکی یە', 'Leider nicht – die richtige Antwort ist grün',
                               'Not this time – the right answer is green'),
                       textAlign: TextAlign.center,

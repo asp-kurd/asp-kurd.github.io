@@ -5,6 +5,7 @@ import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
 import '../royal.dart';
 import '../ui.dart';
+import 'pro_screen.dart';
 import 'widgets/reward_fx.dart';
 
 /// 🪙 دووکانا دیناران: بووست، پاراستنا Streak، ئارمانجا XP، و چاوا دینار کۆم بکەی
@@ -50,6 +51,7 @@ class _ShopScreenState extends State<ShopScreen> {
           appBar: AppBar(title: Text(tr(n, '🪙 دووکانا دیناران', '🪙 Dinar-Laden', '🪙 Dinar shop'))),
           body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 40), children: [
             _balance(),
+            if (n == AppLanguage.badini) const ProTile(),
             const SizedBox(height: 16),
             _section(tr(n, '🎯 ئەرکێن ئەڤرۆ', '🎯 Heutige Aufgaben', "🎯 Today's tasks")),
             const QuestList(),
@@ -134,10 +136,10 @@ class _ShopScreenState extends State<ShopScreen> {
       );
 
   String _goalReward(int g) => switch (g) {
-        >= 750 => '50🪙 + ×3',
-        >= 500 => '35🪙 + ×2',
-        >= 400 => '25🪙 + ×2',
-        _ => '15🪙',
+        >= 750 => '${RewardsService.goalDinar(750)}🪙 + ×3',
+        >= 500 => '${RewardsService.goalDinar(500)}🪙 + ×2',
+        >= 400 => '${RewardsService.goalDinar(400)}🪙 + ×2',
+        _ => '${RewardsService.goalDinar(250)}🪙',
       };
 
   Widget _balance() => Container(

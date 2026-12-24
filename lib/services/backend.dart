@@ -960,6 +960,33 @@ class Backend extends ChangeNotifier {
     return r.statusCode < 300 ? null : '${r.statusCode}: ${r.body}';
   }
 
+  // ───────── ⭐ Pro ─────────
+  /// '' = نینە · null = نەهاتە زانین
+  Future<String?> myPro() async {
+    if (!enabled || userId == null || isAdmin) return null;
+    try {
+      final l = await _getList('pro_members?learner_id=eq.$userId&select=until');
+      return l.isEmpty ? '' : '${l.first['until']}';
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<List<Map<String, dynamic>>> adminPros() => _getList('pro_members?select=*&order=until.desc');
+
+  Future<String?> adminSetPro(String id, String until) async {
+    await _ensureToken();
+    final r = await http.post(Uri.parse('$_base/rest/v1/pro_members'),
+        headers: {..._h, 'Prefer': 'resolution=merge-duplicates'}, body: jsonEncode({'learner_id': id, 'until': until}));
+    return r.statusCode < 300 ? null : '${r.statusCode}: ${r.body}';
+  }
+
+  Future<String?> adminRemovePro(String id) async {
+    await _ensureToken();
+    final r = await http.delete(Uri.parse('$_base/rest/v1/pro_members?learner_id=eq.$id'), headers: _h);
+    return r.statusCode < 300 ? null : '${r.statusCode}: ${r.body}';
+  }
+
   Future<String?> resetContent(String key) async {
     await _ensureToken();
     final r = await http.delete(Uri.parse('$_base/rest/v1/content?key=eq.$key'), headers: _h);

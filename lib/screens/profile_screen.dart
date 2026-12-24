@@ -301,7 +301,7 @@ class ProfileScreen extends StatelessWidget {
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
               decoration: BoxDecoration(color: AppColors.chip, borderRadius: BorderRadius.circular(20)),
-              child: Text('asp 2.24', textDirection: TextDirection.ltr,
+              child: Text('asp 2.25', textDirection: TextDirection.ltr,
                   style: TextStyle(color: AppColors.fg60, fontWeight: FontWeight.bold, letterSpacing: 0.5)),
             ),
           ),

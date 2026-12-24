@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -11,9 +13,9 @@ import 'rewards_service.dart';
 class Buddy {
   final String id, name;
   final String? charId;
-  final int xp, streak;
-  final bool today, nudged, me;
-  const Buddy({required this.id, required this.name, this.charId, this.xp = 0, this.streak = 0, this.today = false, this.nudged = false, this.me = false});
+  final int xp, streak, unread;
+  final bool today, nudged, me, pro;
+  const Buddy({required this.id, required this.name, this.charId, this.xp = 0, this.streak = 0, this.today = false, this.nudged = false, this.me = false, this.unread = 0, this.pro = false});
   factory Buddy.of(Map m, {String? myId}) => Buddy(
         id: '${m['id']}',
         name: '${m['name'] ?? '؟'}',
@@ -22,10 +24,66 @@ class Buddy {
         streak: (m['streak'] as num?)?.toInt() ?? 0,
         today: m['today'] == true,
         nudged: m['nudged'] == true,
+        pro: m['pro'] == true,
+        unread: (m['unread'] as num?)?.toInt() ?? 0,
         me: '${m['id']}' == myId,
       );
   MascotChar get char => MascotChar.values.firstWhere((c) => c.id == charId, orElse: () => MascotChar.builtIn[id.hashCode.abs() % MascotChar.builtIn.length]);
 }
+
+/// ⚔️ هەڤڕکێ من: پێشبڕکێیا هەفتیێ دگەل هەڤالێ تایبەت
+class DuelInfo {
+  final Buddy who;
+  final bool coop; // سندوقا هەڤپشک یا ڤێ هەفتیێ هاتییە وەرگرتن
+  final bool on; // false = داخواز هاتییە هنارتن، هێشتا قەبیل نەکرییە
+  final int mine, theirs, wins, losses, draws, together;
+  final (int mine, int theirs, bool claimed)? last;
+  DuelInfo(Map m)
+      : who = Buddy.of(m),
+        on = m['status'] == 'on',
+        coop = m['coop'] == true,
+        mine = _i(m['mine']),
+        theirs = _i(m['theirs']),
+        wins = _i(m['wins']),
+        losses = _i(m['losses']),
+        draws = _i(m['draws']),
+        together = _i(m['together']),
+        last = m['last'] is Map ? (_i(m['last']['mine']), _i(m['last']['theirs']), m['last']['claimed'] == true) : null;
+  static int _i(dynamic v) => (v as num?)?.toInt() ?? 0;
+}
+
+/// 🎁 تشتەک د ناڤبەرا دو هەڤالان دا: quiz (پرسیار) · gift (قەشا) · duo (دیالۆگ)
+class FriendItem {
+  final int id;
+  final String kind, key;
+  final bool mine, ok, myDone, itsDone; // mine = من هنارتییە
+  final Buddy who;
+  FriendItem(Map m)
+      : id = (m['id'] as num).toInt(),
+        kind = '${m['kind']}',
+        key = '${m['key'] ?? ''}',
+        mine = m['mine'] == true,
+        ok = m['ok'] == true,
+        myDone = m['myDone'] == true,
+        itsDone = m['itsDone'] == true,
+        who = Buddy.of(m['who'] as Map);
+}
+
+/// 💬 نامەیێن بەرهەڤ — رێزبەندی دڤێت وەکی cheer_send ل سێرڤەری بیت
+const cheerTexts = <(String emoji, String de, String ku)>[
+  ('👏', 'Super gemacht!', 'دەستخۆش!'),
+  ('💪', 'Du schaffst das!', 'تو دشێی!'),
+  ('🔥', 'Weiter so!', 'هەر وەسا بەردەوام بە!'),
+  ('👋', "Hallo! Wie geht's?", 'سلاڤ! چاوانی؟'),
+  ('😄', "Mir geht's gut!", 'ئەز باشم!'),
+  ('📚', 'Lernen wir zusammen?', 'پێکڤە بخوینین؟'),
+  ('✅', 'Ja, gern!', 'بەلێ، ب کەیفخۆشی!'),
+  ('⏰', 'Später!', 'پاشی!'),
+  ('🏃', 'Ich hole dich ein!', 'ئەز دێ گەهمە تە!'),
+  ('🤩', 'Heute gewinne ich!', 'ئەڤرۆ ئەز دێ سەرکەڤم!'),
+  ('🎉', 'Herzlichen Glückwunsch!', 'پیرۆزە!'),
+  ('❤️', 'Danke!', 'سوپاس!'),
+];
 
 class TeamInfo {
   final String name, emoji, code;
@@ -47,6 +105,9 @@ class SocialService extends ChangeNotifier {
   Buddy? me;
   List<Buddy> friends = [];
   TeamInfo? team;
+  DuelInfo? duel;
+  List<Buddy> asks = [];
+  List<FriendItem> items = [];
   bool loading = false;
   String? lastError;
 
@@ -82,6 +143,10 @@ class SocialService extends ChangeNotifier {
     final myId = '${(j['me'] as Map?)?['id']}';
     me = j['me'] is Map ? Buddy.of(j['me'] as Map, myId: myId) : null;
     friends = [for (final f in (j['friends'] as List? ?? const [])) Buddy.of(f as Map)]..sort((a, b) => b.xp.compareTo(a.xp));
+    duel = j['duel'] is Map ? DuelInfo(j['duel'] as Map) : null;
+    asks = [for (final a in (j['asks'] as List? ?? const [])) Buddy.of(a as Map)];
+    items = [for (final i in (j['items'] as List? ?? const [])) if (i is Map && i['who'] is Map) FriendItem(i)];
+    _week = '${j['week'] ?? ''}';
     final t = j['team'];
     team = t is Map
         ? TeamInfo('${t['name']}', '${t['emoji']}', '${t['code']}', (t['goal'] as num?)?.toInt() ?? 600, t['claimed'] == true,
@@ -89,16 +154,58 @@ class SocialService extends ChangeNotifier {
         : null;
   }
 
+  // ───────── 📈 ڕێزبەندی ل جارا بۆری (بۆ لڤینا نەرم) ─────────
+  String _week = '';
+
+  /// id ➔ XP ل جارا بۆری؛ null = جارا ئێکێ یان هەفتیەکا نوو
+  Future<Map<String, int>?> lastSeen() async {
+    if (_demoSeen != null) return _demoSeen;
+    try {
+      final j = jsonDecode((await SharedPreferences.getInstance()).getString('friends_seen') ?? 'null');
+      if (j is! Map || j['w'] != _week) return null;
+      return {for (final e in (j['x'] as Map).entries) '${e.key}': (e.value as num).toInt()};
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> saveSeen() async {
+    if (_demoSeen != null) return;
+    await (await SharedPreferences.getInstance()).setString('friends_seen', jsonEncode({'w': _week, 'x': {for (final b in ranked) b.id: b.xp}}));
+  }
+
+  Map<String, int>? _demoSeen;
+
   /// 🧪 بۆ تاقیکرنێ (?demo=friends)
-  void demo({bool withTeam = true}) {
+  static String demoWord = '';
+  static Timer? _demoTimer;
+  void demo({bool withTeam = true, bool duelOn = true, bool pass = false, int myXp = 420}) {
+    if (pass) {
+      _demoSeen = {'x0': 80, 'x12': 640, 'x3': 310, 'x6': 95};
+      _demoTimer ??= Timer.periodic(const Duration(seconds: 6), (t) {
+        demo(myXp: t.tick.isOdd ? 80 : 420, duelOn: duelOn);
+        notifyListeners();
+      });
+    }
     available = true;
     final c = MascotChar.builtIn;
     Map p(int i, String n, int xp, int st, bool td, {bool nd = false}) =>
-        {'id': 'x$i', 'name': n, 'char': c[i % c.length].id, 'xp': xp, 'streak': st, 'today': td, 'nudged': nd};
+        {'id': 'x$i', 'pro': i == 12, 'unread': i == 12 ? 2 : 0, 'name': n, 'char': const {0: 'poya', 3: 'abusafin', 6: 'nazdar'}[i] ?? c[i % c.length].id, 'xp': xp, 'streak': st, 'today': td, 'nudged': nd};
     _parse({
       'code': 'K7M2QX',
-      'me': p(0, 'پۆیا', 420, 9, true),
+      'me': p(0, 'پۆیا', myXp, 9, true),
       'friends': [p(12, 'ئاڤین', 640, 14, true), p(3, 'مەتین', 310, 4, false), p(6, 'هوودا', 95, 0, false, nd: true)],
+      'items': duelOn
+          ? [
+              {'id': 1, 'kind': 'quiz', 'key': demoWord, 'mine': false, 'myDone': false, 'itsDone': true, 'who': p(12, 'ئاڤین', 640, 14, true)},
+              {'id': 2, 'kind': 'gift', 'key': '', 'mine': false, 'myDone': false, 'itsDone': true, 'who': p(3, 'مەتین', 310, 4, false)},
+              {'id': 3, 'kind': 'duo', 'key': 'job:bewerbung', 'mine': false, 'myDone': false, 'itsDone': true, 'who': p(12, 'ئاڤین', 640, 14, true)},
+            ]
+          : [],
+      'duel': duelOn
+          ? {...p(12, 'ئاڤین', 640, 14, true), 'status': 'on', 'mine': myXp, 'theirs': 640, 'wins': 3, 'losses': 2, 'draws': 0, 'together': 6, 'last': {'mine': 510, 'theirs': 480, 'claimed': false}}
+          : null,
+      'asks': duelOn ? [] : [p(3, 'مەتین', 310, 4, false)],
       'team': withTeam
           ? {
               'name': 'هەلۆیێن دهۆکێ', 'emoji': '🦅', 'code': 'TQ4RZ8B', 'goal': 1200, 'claimed': false,
@@ -126,6 +233,58 @@ class SocialService extends ChangeNotifier {
 
   Future<String?> removeFriend(String id) => _do('friend_remove', {'p_id': id});
   Future<String?> nudge(String id) => _do('nudge_send', {'p_to': id});
+  Future<String?> askDuel(String id) => _do('duel_ask', {'p_id': id});
+  Future<String?> answerDuel(String id, bool yes) => _do('duel_answer', {'p_id': id, 'p_yes': yes});
+  /// 🎯 سندوقا هەڤپشک
+  Future<(String?, int)> claimCoop() async {
+    var d = 0;
+    final e = await _do('coop_claim', {}, ok: (j) => d = (j['dinar'] as num?)?.toInt() ?? 0);
+    if (e == null && d > 0) await RewardsService.instance.grant([Reward.dinar(d)], 'coop');
+    return (e, d);
+  }
+
+  Future<String?> sendItem(String to, String kind, [String key = '']) => _do('item_send', {'p_to': to, 'p_kind': kind, 'p_key': key});
+
+  /// وەرگر: بەرسڤ دا / وەرگرت / ڕۆلا خۆ خواند ➔ (خەلەتی، XP)
+  Future<(String?, int)> doneItem(int id, bool ok) async {
+    var x = 0;
+    final e = await _do('item_done', {'p_id': id, 'p_ok': ok}, ok: (j) => x = (j['xp'] as num?)?.toInt() ?? 0);
+    return (e, x);
+  }
+
+  Future<(String?, int xp, int dinar)> collectItem(int id) async {
+    var x = 0, d = 0;
+    final e = await _do('item_collect', {'p_id': id}, ok: (j) {
+      x = (j['xp'] as num?)?.toInt() ?? 0;
+      d = (j['dinar'] as num?)?.toInt() ?? 0;
+    });
+    if (e == null && d > 0) await RewardsService.instance.grant([Reward.dinar(d)], 'duo');
+    return (e, x, d);
+  }
+
+  Future<String?> endDuel() => _do('duel_end', {});
+  Future<(String?, int)> claimDuel() async {
+    var d = 0;
+    final e = await _do('duel_claim', {}, ok: (j) => d = (j['dinar'] as num?)?.toInt() ?? 0);
+    if (e == null && d > 0) await RewardsService.instance.grant([Reward.dinar(d)], 'duel');
+    return (e, d);
+  }
+
+  Future<String?> cheer(String id, int key) async {
+    if (_demoSeen != null || id.startsWith('x')) return null;
+    final j = await Backend.instance.rpc('cheer_send', {'p_to': id, 'p_key': key});
+    return j == null ? 'net' : (j['error'] == null ? null : '${j['error']}');
+  }
+
+  /// نامەیێن د ناڤبەرا من و هەڤالی دا (null = ئینتەرنێت نینە)
+  Future<List<(int key, bool me)>?> cheers(String id) async {
+    if (id.startsWith('x')) return [(4, false), (5, true), (9, false)];
+    final j = await Backend.instance.rpc('cheer_list', {'p_with': id});
+    if (j == null || j['items'] is! List) return null;
+    unawaited(load());
+    return [for (final m in j['items'] as List) ((m['k'] as num).toInt(), m['me'] == true)];
+  }
+
   Future<String?> createTeam(String name, String emoji) => _do('team_create', {'p_name': name, 'p_emoji': emoji});
   Future<String?> joinTeam(String c) => _do('team_join', {'p_code': _clean(c)});
   Future<String?> leaveTeam() => _do('team_leave', {});
@@ -188,6 +347,14 @@ class SocialService extends ChangeNotifier {
         'alone' => 'سندوق بۆ تیمێن ٢+ کەسانە. هەڤالەکێ بینە!',
         'goal' => 'هێشتا نەگەهشتینە ئارمانجێ. پێکڤە بەردەوام بن!',
         'study' => 'ڤێ هەفتیێ تە ب خۆ ژی دڤێت وانەیەکێ بخوینی 🙂',
+        'induel' => 'تو ژ نوکە هەڤڕکەک هەی. پێشی یا نوکە ب دووماهی بینە.',
+        'busy' => 'ئەڤ هەڤالە نوکە د پێشبڕکێیەکا دی دایە.',
+        'gone' => 'ئەڤ داخوازە نەمایە.',
+        'limit' => 'ئەڤرۆ بەسە 🙂 سوبەهی دیسا بهنێرە.',
+        'today' => 'ئەڤرۆ تە پرسیارەک بۆ وی هنارتییە. سوبەهی دیسا.',
+        'week' => 'ڤێ هەفتیێ تە دیاریا خۆ دایە. هەفتیا بهێت دیسا.',
+        'open' => 'دیالۆگەک د ناڤبەرا هەوە دا هێشتا ڤەکرییە.',
+        'notfriend' => 'هوین نوکە نە هەڤالن.',
         'net' => 'ئینتەرنێت نینە. پاشی تاقی بکە.',
         _ => 'تشتەک خەلەت چوو ($e).',
       };

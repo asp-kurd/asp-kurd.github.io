@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models.dart';
 import '../ui.dart' show tr;
+import 'app_settings.dart';
 
 /// 🪙 خەلات: دینار، بووست (XP ×٢/×٣)، و پاراستنا Streak (قەشا)
 /// - ١٠٠ دینار دیاریا دەستپێکێ
@@ -100,10 +101,13 @@ class RewardsService extends ChangeNotifier {
   RewardsService._();
   static final RewardsService instance = RewardsService._();
 
-  static const welcomeGift = 100;
-  static const priceBoost5 = 35, priceBoost10 = 70, priceFreeze = 50;
-  static const maxFreezes = 3;
-  static const freezesPerWeek = 3; // هەر حەفتی ٣ جاران دشێت بکڕیت
+  // ⚙️ ئەدمین دشێت بگوهۆڕیت (ڕێکخستن)
+  static int get welcomeGift => Cfg.i('gift_welcome');
+  static int get priceBoost5 => Cfg.i('price_boost5');
+  static int get priceBoost10 => Cfg.i('price_boost10');
+  static int get priceFreeze => Cfg.i('price_freeze');
+  static int get maxFreezes => Cfg.i('freeze_max');
+  static int get freezesPerWeek => Cfg.i('freeze_week');
   static const xpGoals = [250, 400, 500, 750];
 
   late SharedPreferences _p;
@@ -142,7 +146,7 @@ class RewardsService extends ChangeNotifier {
       await _p.setBool('dinar_init', true);
       await _addDinar(welcomeGift, '🎁 دیاریا دەستپێکێ');
       pending.add(RewardEvent(FxKind.reward, '🎁', 'بخێر بێی! ئەڤە دیاریا تەیە', 'Willkommen! Dein Geschenk', 'Welcome! Your gift',
-          const [Reward.dinar(welcomeGift)]));
+          [Reward.dinar(welcomeGift)]));
     }
   }
 
@@ -205,7 +209,7 @@ class RewardsService extends ChangeNotifier {
           await _logLine('+⚡×${r.amount} ${r.minutes}′ (سبەی) · $why');
           notifyListeners();
         case RewardKind.freeze:
-          freezes = (freezes + 1).clamp(0, maxFreezes);
+          if (freezes < maxFreezes) freezes++;
           await _p.setInt('freezes', freezes);
           await _logLine('+🧊 · $why');
           notifyListeners();
@@ -342,10 +346,10 @@ class RewardsService extends ChangeNotifier {
     // 🎯 ئارمانجا XP یا رۆژانە یا هەلبژارتی
     if (xpGoal > 0 && todayXp >= xpGoal) {
       final rw = switch (xpGoal) {
-        >= 750 => const [Reward.dinar(50), Reward.boost(3, 10)],
-        >= 500 => const [Reward.dinar(35), Reward.boost(2, 10)],
-        >= 400 => const [Reward.dinar(25), Reward.boost(2, 5)],
-        _ => const [Reward.dinar(15)],
+        >= 750 => [Reward.dinar(goalDinar(750)), const Reward.boost(3, 10)],
+        >= 500 => [Reward.dinar(goalDinar(500)), const Reward.boost(2, 10)],
+        >= 400 => [Reward.dinar(goalDinar(400)), const Reward.boost(2, 5)],
+        _ => [Reward.dinar(goalDinar(250))],
       };
       final key = 'goal|$_today';
       if (!_claimed(key)) {
@@ -359,7 +363,8 @@ class RewardsService extends ChangeNotifier {
   }
 
   // ───────── 🪙 دینارێ ل بن ئەزموونێ (ئێک پرسیار، ٣ هەولدان، ١٠ دینار) ─────────
-  static const examCoinReward = 10;
+  static int goalDinar(int g) => Cfg.i('goal_$g');
+  static int get examCoinReward => Cfg.i('exam_coin');
   bool coinDone(String id) => _ready && (_p.getBool('excoin_$id') ?? false);
   Future<void> finishCoin(String id, bool won) async {
     if (coinDone(id)) return;
@@ -367,7 +372,7 @@ class RewardsService extends ChangeNotifier {
     if (won) {
       await _addDinar(examCoinReward, '🪙 پرسیارا ئەزموونێ');
       pending.add(RewardEvent(FxKind.reward, '🪙', 'بەرسڤا دروست! دیاریا ئەزموونێ', 'Richtig! Dein Prüfungs-Bonus',
-          'Correct! Your exam bonus', const [Reward.dinar(examCoinReward)]));
+          'Correct! Your exam bonus', [Reward.dinar(examCoinReward)]));
     }
     notifyListeners();
   }
@@ -414,6 +419,17 @@ class RewardsService extends ChangeNotifier {
 
   Future<void> _saveQuests() => _p.setString('quests', jsonEncode([for (final q in quests) q.toJson()]));
 
+  /// ڕێژا خەلاتان ژ ئەدمینی × Pro
+  static int _scaled(int n) => (n * Cfg.i('quest_pct') / 100 * (Pro.active ? Cfg.i('pro_mult') / 100 : 1)).round();
+
+  /// 🧊 دیاری بۆ هەڤالەکی: ژ یێن من کێم دبیت
+  Future<void> giveFreeze() async {
+    freezes = (freezes - 1).clamp(0, 999);
+    await _p.setInt('freezes', freezes);
+    await _logLine('-🧊 · دیاری بۆ هەڤالی');
+    notifyListeners();
+  }
+
   /// هەر رۆژ جارا ئێکێ: ٣ ئەرکێن نوو (هەڕەمەکی) + دیالۆگ
   void ensureQuests() {
     if (!_ready || _p.getString('q_day') == _today) return;
@@ -436,7 +452,7 @@ class RewardsService extends ChangeNotifier {
       final Reward r;
       if (roll < 0.55) {
         const amounts = [5, 10, 15, 20, 25, 30];
-        r = Reward.dinar(amounts[(rng.nextInt(3) + (hard * 3).floor()).clamp(0, amounts.length - 1)]);
+        r = Reward.dinar(_scaled(amounts[(rng.nextInt(3) + (hard * 3).floor()).clamp(0, amounts.length - 1)]));
       } else if (roll < 0.92) {
         const mins = [10, 15, 20];
         r = Reward.boost(rng.nextDouble() < 0.7 ? 2 : 3, mins[rng.nextInt(mins.length)]);
@@ -471,7 +487,7 @@ class RewardsService extends ChangeNotifier {
     ensureQuests();
     _p.setString('bonus_day', _today);
     const amounts = [10, 15, 20];
-    final r = Reward.dinar(amounts[Random().nextInt(amounts.length)]);
+    final r = Reward.dinar(_scaled(amounts[Random().nextInt(amounts.length)]));
     quests.add(DailyQuest('bmin', questValue('min') + 10, r, false, false));
     _saveQuests();
     pending.add(RewardEvent(FxKind.bonusOffer, '🎁', 'تو دیسا هاتی! 👋 ئەگەر ١٠ خولەکێن دی بخوینی، دیاریەکێ وەردگری',

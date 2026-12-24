@@ -8,7 +8,10 @@ import 'package:flutter/services.dart' show rootBundle;
 import '../services/backend.dart';
 import '../services/rewards_service.dart';
 import '../ui.dart';
+import '../services/app_settings.dart';
+import '../services/progress_service.dart' show heartEvery;
 import 'admin_cast.dart';
+import 'admin_settings.dart';
 import 'admin_translations.dart';
 import 'admin_tools.dart';
 import 'social_links.dart';
@@ -95,6 +98,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
   bool loading = true;
   String? error;
   String q = '';
+  int unread = 0;
 
   @override
   void initState() {
@@ -106,6 +110,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
     setState(() => loading = true);
     try {
       learners = await b.adminLearners();
+      unread = (await b.adminChats()).where((m) => m['from_learner'] == true && m['read_at'] == null).length;
       final act = await b.adminActivityAll(_daysAgo(6));
       todaySec = {};
       activeDays = {};
@@ -120,49 +125,63 @@ class _AdminDashboardState extends State<AdminDashboard> {
       error = '$e';
     }
     if (mounted) setState(() => loading = false);
+    _tick.value++;
   }
 
+  /// دا لاپەڕێ فێرخوازان ژی نوی ببیت
+  final _tick = ValueNotifier(0);
+
+  /// 🏠 مالا ئەدمینی: ئامار + هەمی پشک ل ئێک جهی، ب ٣ کۆمان
   @override
   Widget build(BuildContext context) {
-    return _Rtl(DefaultTabController(
-      length: 7,
-      child: Scaffold(
-        appBar: AppBar(
-          title: const Text('🛡️ رێڤەبەریا ASP'),
-          actions: [
-            IconButton(
-              tooltip: 'لینکێن پەیوەندیێ',
-              icon: const Icon(Icons.link_rounded),
-              onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SocialLinksEditor())),
-            ),
-            IconButton(icon: const Icon(Icons.refresh_rounded), onPressed: _load),
-            IconButton(
-              icon: const Icon(Icons.logout_rounded),
-              onPressed: () async {
-                await b.adminLogout();
-                if (context.mounted) Navigator.pop(context);
-              },
-            ),
-          ],
-          bottom: const TabBar(isScrollable: true, tabs: [
-            Tab(text: '👥 فێرخواز'),
-            Tab(text: '💬 گفتوگۆ'),
-            Tab(text: '📢 نامە'),
-            Tab(text: '✏️ ناڤەرۆک'),
-            Tab(text: '🌳 دار'),
-            Tab(text: '👥 کاراکتەر'),
-            Tab(text: '✅ وەرگێڕان'),
-          ]),
+    void open(String title, Widget body) => Navigator.push(
+        context, MaterialPageRoute(builder: (_) => _Rtl(Scaffold(appBar: AppBar(title: Text(title)), body: body)))).then((_) => _load());
+    void go(Widget w) => Navigator.push(context, MaterialPageRoute(builder: (_) => w)).then((_) => mounted ? setState(() {}) : null);
+    final now = DateTime.now();
+    final activeToday = learners.where((l) => todaySec.containsKey(l['id'])).length;
+    final active7 = learners.where((l) => activeDays.containsKey(l['id'])).length;
+    final newWeek = learners.where((l) => (DateTime.tryParse(l['created_at'] ?? '') ?? DateTime(2000)).isAfter(now.subtract(const Duration(days: 7)))).length;
+    return _Rtl(Scaffold(
+      appBar: AppBar(title: const Text('🛡️ رێڤەبەریا ASP'), actions: [
+        IconButton(icon: const Icon(Icons.refresh_rounded), onPressed: _load),
+        IconButton(
+          tooltip: 'دەرکەفتن',
+          icon: const Icon(Icons.logout_rounded),
+          onPressed: () async {
+            await b.adminLogout();
+            if (context.mounted) Navigator.pop(context);
+          },
         ),
-        body: TabBarView(children: [
-          _learnersTab(),
-          _ChatsTab(learners: learners),
-          const _BroadcastTab(),
-          const ContentEditor(),
-          const TreeEditor(),
-          const CastAdminTab(),
-          const TranslationReviewTab(),
-        ]),
+      ]),
+      body: RefreshIndicator(
+        onRefresh: _load,
+        child: AdminHome(
+          loading: loading,
+          error: error,
+          stats: [(learners.length, 'هەمی', AppColors.accent), (activeToday, 'ئەڤرۆ', AppColors.green), (active7, '٧ رۆژ', AppColors.gold), (newWeek, 'نوو', AppColors.orange)],
+          unread: unread,
+          groups: [
+            ('خەلک', [
+              AdminTile('🎓', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () => go(_LearnersPage(this))),
+              AdminTile('💬', 'گفتوگۆ', unread > 0 ? '$unread نەخواندی' : 'نامەیێن فێرخوازان', () => open('💬 گفتوگۆ', _ChatsTab(learners: learners)), badge: unread),
+              AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () => open('📢 نامە بۆ هەمییان', const _BroadcastTab())),
+            ]),
+            ('ڕێکخستن', [
+              AdminTile('❤️', 'دل', Cfg.flag('hearts_free') ? 'بێ سنۆر بۆ هەمییان' : '${Cfg.i('hearts_max')} دل · ${heartEvery()} ئێک',
+                  () => go(const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts)]))),
+              AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () => go(const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]))),
+              AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () => go(const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]))),
+              AdminTile('⭐', 'ASP Pro', Pro.shown ? 'ڤەکرییە' : 'گرتییە', () => go(ProAdminPage(learners: learners))),
+            ]),
+            ('ناڤەرۆک', [
+              AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () => open('✏️ ناڤەرۆک', const ContentEditor())),
+              AdminTile('🌳', 'دار', 'ناڤێن دارێ', () => open('🌳 دار', const TreeEditor())),
+              AdminTile('🎨', 'کاراکتەر', 'ناڤ و وێنە', () => open('👥 کاراکتەر', const CastAdminTab())),
+              AdminTile('✅', 'وەرگێڕان', 'پشکنینا وەرگێڕانان', () => open('✅ وەرگێڕان', const TranslationReviewTab())),
+              AdminTile('🔗', 'لینک', 'سۆشیال میدیا و پەیوەندی', () => go(const SocialLinksEditor())),
+            ]),
+          ],
+        ),
       ),
     ));
   }
@@ -191,7 +210,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
       onRefresh: _load,
       child: ListView(padding: const EdgeInsets.all(14), children: [
         Row(children: [
-          stat('${learners.length}', 'هەمی', AppColors.accent),
+          stat('${shown.length}', q.isEmpty ? 'هەمی' : 'دیتی', AppColors.accent),
           const SizedBox(width: 8),
           stat('$activeToday', 'ئەڤرۆ', AppColors.green),
           const SizedBox(width: 8),
@@ -201,7 +220,10 @@ class _AdminDashboardState extends State<AdminDashboard> {
         ]),
         const SizedBox(height: 12),
         TextField(
-          onChanged: (v) => setState(() => q = v),
+          onChanged: (v) {
+            q = v;
+            _tick.value++;
+          },
           decoration: InputDecoration(
             hintText: 'لێگەڕیان ب ناڤ یان باژێڕ…',
             prefixIcon: const Icon(Icons.search),
@@ -288,6 +310,17 @@ Future<void> sendMessageDialog(BuildContext context, {String? learnerId, require
 
 // ───────────────────────── 👤 هویرکاریێن فێرخوازی ─────────────────────────
 
+/// 👥 لاپەڕێ فێرخوازان
+class _LearnersPage extends StatelessWidget {
+  final _AdminDashboardState s;
+  const _LearnersPage(this.s);
+  @override
+  Widget build(BuildContext context) => _Rtl(Scaffold(
+        appBar: AppBar(title: const Text('👥 فێرخواز'), actions: [IconButton(icon: const Icon(Icons.refresh_rounded), onPressed: s._load)]),
+        body: ValueListenableBuilder(valueListenable: s._tick, builder: (_, __, ___) => s._learnersTab()),
+      ));
+}
+
 class LearnerDetail extends StatefulWidget {
   final Map<String, dynamic> learner;
   const LearnerDetail({super.key, required this.learner});
@@ -366,6 +399,7 @@ class _LearnerDetailState extends State<LearnerDetail> {
               _info('⏱️', 'دەمێ خواندنێ (٣٠ رۆژ)', '$totalMin خولەک'),
               _info('🔔', 'ئاگەهداری', l['push_sub'] == null ? 'نە ڤەکرییە' : 'ڤەکرییە ✅'),
               const SizedBox(height: 16),
+              ProLearnerCard(id: id, name: '${l['name']}'),
               // 🪙 دینار · 🎁 ئەزموون · 📉 بابەتێن لاواز · ❌ خەلەتی
               LearnerInsights(learnerId: id, name: '${l['name']}', lang: '${l['target_lang'] ?? 'de'}'),
               const SizedBox(height: 16),

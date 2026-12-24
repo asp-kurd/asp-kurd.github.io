@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../models.dart';
@@ -5,6 +6,7 @@ import '../services/progress_service.dart';
 import '../royal.dart';
 import '../ui.dart';
 import '../wide.dart';
+import '../services/app_settings.dart';
 import '../services/backend.dart';
 import '../services/rewards_service.dart';
 import 'account_screens.dart';
@@ -148,7 +150,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   const SizedBox(width: 18),
                   stat('⚡', '${progress.xp}', AppColors.goldText),
                   const SizedBox(width: 18),
-                  stat('❤️', '${progress.hearts}', const Color(0xFFFF6B6B)),
+                  stat('❤️', progress.heartsText, const Color(0xFFFF6B6B)),
                   if (progress.nextHeartIn != null) ...[
                     const SizedBox(width: 6),
                     Text(_mmss(progress.nextHeartIn!), style: const TextStyle(fontSize: 11, color: Color(0xFFFF6B6B))),
@@ -190,6 +192,7 @@ class _LearnPathState extends State<_LearnPath> {
 
   /// 👥 هەڤال + لینکێ ڤەخواندنێ (?f= / ?t=)
   Future<void> _loadSocial() async {
+    unawaited(Pro.refresh()); // ⭐
     final so = SocialService.instance;
     if (!await so.load()) return;
     final msg = await so.useInvite();
@@ -357,7 +360,7 @@ class _LearnPathState extends State<_LearnPath> {
         ...buildPathItems(context, currentKey: _curKey),
         Padding(
           padding: const EdgeInsets.only(top: 18),
-          child: Center(child: Text('asp 2.24', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
+          child: Center(child: Text('asp 2.25', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
         ),
       ],
     ),
@@ -522,9 +525,9 @@ class _LearnPathState extends State<_LearnPath> {
         context: context,
         builder: (_) => AlertDialog(
           title: Text(tr(p.nativeLang, 'دلێن تە نەمان 💔', 'Keine Herzen mehr 💔', 'Out of hearts 💔')),
-          content: Text(tr(p.nativeLang, 'هەر خولەکەکێ دلەک ب خۆ دزڤڕیت ❤️ دلێ بهێت پشتی: ${_mmss(p.nextHeartIn ?? Duration.zero)}',
-              'Jede Minute kommt ein Herz zurück ❤️ Nächstes in ${_mmss(p.nextHeartIn ?? Duration.zero)}',
-              'A heart comes back every minute ❤️ Next in ${_mmss(p.nextHeartIn ?? Duration.zero)}')),
+          content: Text(tr(p.nativeLang, '${heartEvery()} دلەک ب خۆ دزڤڕیت ❤️ دلێ بهێت پشتی: ${_mmss(p.nextHeartIn ?? Duration.zero)}',
+              'Alle ${ProgressService.heartRegen.inMinutes} Min. kommt ein Herz zurück ❤️ Nächstes in ${_mmss(p.nextHeartIn ?? Duration.zero)}',
+              'A heart comes back every ${ProgressService.heartRegen.inMinutes} min ❤️ Next in ${_mmss(p.nextHeartIn ?? Duration.zero)}')),
           actions: [TextButton(onPressed: () => Navigator.pop(context), child: const Text('OK'))],
         ),
       );

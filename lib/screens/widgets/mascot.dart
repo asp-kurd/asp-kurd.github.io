@@ -8,6 +8,7 @@ import '../../services/progress_service.dart';
 import '../../services/voice_service.dart';
 import '../../data/cast.dart';
 import '../../ui.dart';
+import 'living.dart';
 import 'piko.dart';
 
 /// 🧑‍🏫 کاریکاتێرێن ASP — وەکی Duolingo: چاڤان دقوچینن، دەڤێ خۆ دلڤینن دەمێ دئاخڤن،
@@ -214,139 +215,72 @@ class MascotView extends StatefulWidget {
   State<MascotView> createState() => _MascotViewState();
 }
 
-class _MascotViewState extends State<MascotView> with TickerProviderStateMixin {
-  final _rng = Random();
-  late final AnimationController _idle =
-      AnimationController(vsync: this, duration: const Duration(milliseconds: 2600))..repeat(reverse: true);
+class _MascotViewState extends State<MascotView> with SingleTickerProviderStateMixin {
   late final AnimationController _react = AnimationController(vsync: this, duration: const Duration(milliseconds: 900));
-  late final AnimationController _enter = AnimationController(vsync: this, duration: const Duration(milliseconds: 450))..forward();
-
-  bool _blinking = false;
   bool _thinking = false; // پشتی چەند چرکەیان بێ بەرسڤ: هزر دکەت 🤔
-  Timer? _thinkTimer;
+  bool _cheering = false;
+  late final bool _loop = widget.mood == MascotMood.happy;
+  Timer? _thinkTimer, _cheerTimer;
+
+  VoiceService get _voice => VoiceService.instance;
 
   void _armThink() {
     _thinkTimer?.cancel();
-    if (mounted && _thinking) setState(() => _thinking = false);
+    if (_thinking) setState(() => _thinking = false);
     if (widget.mood == MascotMood.ask) {
       _thinkTimer = Timer(const Duration(seconds: 5), () {
         if (mounted && widget.mood == MascotMood.ask) setState(() => _thinking = true);
       });
     }
   }
-  int _mouth = 0; // 0 گرتی · 1 نیڤ · 2 ڤەکری
-  Timer? _blinkTimer, _talkTimer, _cheerTimer;
-  bool _cheering = false; // پشتی بەرسڤا دروست کورتەکێ دئاخڤیت
-
-  VoiceService get _voice => VoiceService.instance;
 
   @override
   void initState() {
     super.initState();
-    _scheduleBlink();
     _armThink();
-    if (widget.mood == MascotMood.happy) _react.repeat(period: const Duration(milliseconds: 1400));
-    if (widget.lipSync) _voice.speaking.addListener(_onSpeaking);
-    CastStore.changed.addListener(_onCast);
-    if (widget.mood == MascotMood.speak) _startTalk();
+    if (_loop) _react.forward();
+    if (widget.lipSync) _voice.speaking.addListener(_refresh);
+    CastStore.changed.addListener(_refresh);
   }
 
-  void _onCast() {
+  void _refresh() {
     if (mounted) setState(() {});
   }
 
   @override
   void didUpdateWidget(MascotView old) {
     super.didUpdateWidget(old);
-    if (old.mood != widget.mood) _armThink();
-    if (old.mood != widget.mood && widget.mood == MascotMood.speak) _startTalk();
-    if (old.mood == MascotMood.speak && widget.mood != MascotMood.speak && !_voice.speaking.value) _stopTalk();
-    if (old.mood != widget.mood) {
-      if (widget.mood == MascotMood.happy || widget.mood == MascotMood.sad) {
-        _react.forward(from: 0);
-      }
-      if (widget.mood == MascotMood.happy) {
-        // وەکی کو دبێژیت «دەستخۆش!»
-        _cheering = true;
-        _startTalk();
-        _cheerTimer?.cancel();
-        _cheerTimer = Timer(const Duration(milliseconds: 900), () {
-          _cheering = false;
-          if (!_voice.speaking.value) _stopTalk();
-        });
-      }
-      if (old.mood == MascotMood.happy || old.mood == MascotMood.sad) _enter.forward(from: 0.4);
+    if (old.mood == widget.mood) return;
+    _armThink();
+    if (widget.mood == MascotMood.happy) {
+      _react.forward(from: 0);
+      _cheering = true; // وەکی کو دبێژیت «دەستخۆش!»
+      _cheerTimer?.cancel();
+      _cheerTimer = Timer(const Duration(milliseconds: 900), () {
+        _cheering = false;
+        _refresh();
+      });
     }
-  }
-
-  void _onSpeaking() {
-    if (_voice.speaking.value) {
-      _startTalk();
-    } else if (!_cheering && widget.mood != MascotMood.speak) {
-      _stopTalk();
-    }
-  }
-
-  void _startTalk() {
-    if (!mounted || _talkTimer != null) return;
-    _talkTimer = Timer.periodic(const Duration(milliseconds: 115), (_) {
-      if (!mounted) return;
-      // ڤەبوونا دەڤی ب شێوەیەکێ سروشتی (نە هەردەم وەکی ئێک)
-      final next = const [1, 2, 1, 0, 2, 1, 2, 0][_rng.nextInt(8)];
-      setState(() => _mouth = next);
-    });
-  }
-
-  void _stopTalk() {
-    _talkTimer?.cancel();
-    _talkTimer = null;
-    if (mounted) setState(() => _mouth = 0);
-  }
-
-  void _scheduleBlink() {
-    _blinkTimer = Timer(Duration(milliseconds: 2200 + _rng.nextInt(3200)), () async {
-      if (!mounted) return;
-      final twice = _rng.nextInt(5) == 0;
-      for (var k = 0; k < (twice ? 2 : 1); k++) {
-        setState(() => _blinking = true);
-        await Future.delayed(const Duration(milliseconds: 120));
-        if (!mounted) return;
-        setState(() => _blinking = false);
-        if (twice) await Future.delayed(const Duration(milliseconds: 140));
-      }
-      _scheduleBlink();
-    });
   }
 
   @override
   void dispose() {
-    _voice.speaking.removeListener(_onSpeaking);
-    CastStore.changed.removeListener(_onCast);
-    _blinkTimer?.cancel();
+    _voice.speaking.removeListener(_refresh);
+    CastStore.changed.removeListener(_refresh);
     _thinkTimer?.cancel();
-    _talkTimer?.cancel();
     _cheerTimer?.cancel();
-    _idle.dispose();
     _react.dispose();
-    _enter.dispose();
     super.dispose();
   }
 
-  String get _frame {
-    if (_mouth > 0) return 'talk';
-    switch (widget.mood) {
-      case MascotMood.happy:
-        return 'happy';
-      case MascotMood.sad:
-        return 'sad';
-      case MascotMood.think:
-        return 'think';
-      default:
-        if (_thinking) return 'think';
-    }
-    if (_blinking) return 'blink';
-    return 'base';
-  }
+  bool get _talking => (widget.lipSync && _voice.speaking.value) || widget.mood == MascotMood.speak || _cheering;
+
+  String get _pose => switch (widget.mood) {
+        MascotMood.happy => 'happy',
+        MascotMood.sad => 'sad',
+        MascotMood.think => 'think',
+        _ => _thinking && !_talking ? 'think' : 'base',
+      };
 
   /// 🧪 ?demo=…&nm=1 — بێ کاراکتەر (بۆ نموونەیان)
   static final bool _hide = Uri.base.queryParameters['demo'] != null && Uri.base.queryParameters['nm'] == '1';
@@ -357,65 +291,26 @@ class _MascotViewState extends State<MascotView> with TickerProviderStateMixin {
   Widget _body(BuildContext context) {
     if (widget.piko && pikoOn) return PikoMascot(mood: widget.mood, height: widget.height);
     final h = widget.height;
-    final happy = widget.mood == MascotMood.happy;
-    final sad = widget.mood == MascotMood.sad;
-
-    return AnimatedBuilder(
-      animation: Listenable.merge([_idle, _react, _enter]),
-      builder: (_, __) {
-        final i = Curves.easeInOut.transform(_idle.value);
-        final t = _react.value;
-        final e = Curves.easeOutBack.transform(_enter.value);
-        var dy = (1 - e) * 40 - 2 * i; // هاتنا ژۆر + بێهنکێشان
-        var dx = 0.0, rot = (i - 0.5) * 0.025, sx = 1.0, sy = 1.0 + 0.012 * i;
-        if (t > 0 && t < 1) {
-          if (happy) {
-            // بازدان دگەل squash & stretch
-            final jump = sin(pi * min(1, t * 1.6));
-            dy -= h * 0.16 * jump;
-            sy *= 1 + 0.06 * jump;
-            sx *= 1 - 0.04 * jump;
-            if (t > 0.6) {
-              final land = sin(pi * (t - 0.6) / 0.4);
-              sy *= 1 - 0.07 * land;
-              sx *= 1 + 0.05 * land;
-            }
-          } else if (sad) {
-            dx = 7 * sin(t * pi * 7) * (1 - t);
-            rot += -0.06 * sin(t * pi) ;
-            dy += 4 * sin(t * pi);
-          }
-        }
-        if (sad && t >= 1) {
-          rot -= 0.03; // سەری کەمەکێ خوار دمینیت
-        }
-        return Opacity(
-          opacity: _enter.value.clamp(0.0, 1.0),
-          child: SizedBox(
-            height: h,
-            child: Stack(clipBehavior: Clip.none, alignment: Alignment.bottomCenter, children: [
-              // سیبەر
-              Positioned(
-                bottom: -4,
-                child: SoftShadow(width: h * 0.55 * (1 - 0.25 * (-dy / (h * 0.16)).clamp(0.0, 1.0)), height: 9, alpha: 0.28),
-              ),
-              Transform.translate(
-                offset: Offset(dx, dy),
-                child: Transform(
-                  alignment: Alignment.bottomCenter,
-                  transform: Matrix4.identity()
-                    ..rotateZ(rot)
-                    ..scale(sx, sy),
-                  child: Image(image: widget.char.img(_frame), height: h, gaplessPlayback: true, filterQuality: FilterQuality.medium),
-                ),
-              ),
-              if (widget.mood == MascotMood.listen)
-                Positioned(top: h * 0.12, right: -h * 0.12, child: _SoundWaves(anim: _idle, size: h * 0.22)),
-              if (happy && t > 0 && t < 1) ..._sparkles(h, t),
-            ]),
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: const Duration(milliseconds: 420),
+      curve: Curves.easeOutBack,
+      builder: (_, e, c) => Opacity(opacity: e.clamp(0.0, 1.0), child: Transform.translate(offset: Offset(0, (1 - e) * 34), child: c)),
+      child: SizedBox(
+        height: h,
+        child: Stack(clipBehavior: Clip.none, alignment: Alignment.bottomCenter, children: [
+          LiveChar(char: widget.char, pose: _pose, height: h, talking: _talking, listening: widget.mood == MascotMood.listen, loop: _loop, shadow: true),
+          if (widget.mood == MascotMood.listen) Positioned(top: h * 0.12, right: -h * 0.12, child: _LoopWaves(size: h * 0.22)),
+          Positioned.fill(
+            child: AnimatedBuilder(
+              animation: _react,
+              builder: (_, __) => _react.value > 0 && _react.value < 1
+                  ? Stack(clipBehavior: Clip.none, children: _sparkles(h, _react.value))
+                  : const SizedBox.shrink(),
+            ),
           ),
-        );
-      },
+        ]),
+      ),
     );
   }
 
@@ -433,6 +328,25 @@ class _MascotViewState extends State<MascotView> with TickerProviderStateMixin {
         ),
     ];
   }
+}
+
+class _LoopWaves extends StatefulWidget {
+  final double size;
+  const _LoopWaves({required this.size});
+  @override
+  State<_LoopWaves> createState() => _LoopWavesState();
+}
+
+class _LoopWavesState extends State<_LoopWaves> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 2600))..repeat(reverse: true);
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => _SoundWaves(anim: _c, size: widget.size);
 }
 
 /// 🔊 شەپۆلێن دەنگی ل تەنشت گوهێ کاریکاتێری (دەمێ گوهداریێ)

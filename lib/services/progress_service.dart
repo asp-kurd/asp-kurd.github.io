@@ -9,6 +9,7 @@ import '../data/path.dart';
 import '../data/curriculum.dart';
 import '../data/tree.dart';
 import '../models.dart';
+import 'app_settings.dart';
 import 'backend.dart';
 import 'rewards_service.dart';
 import 'voice_service.dart';
@@ -18,10 +19,13 @@ class ProgressService extends ChangeNotifier {
   ProgressService._();
   static final ProgressService instance = ProgressService._();
 
-  static const maxHearts = 15;
+  static int get maxHearts => Cfg.i('hearts_max'); // ⚙️ ئەدمین
 
   /// هەر خولەکەکێ دلەک ب ئۆتۆماتیکی زێدە دبیت
-  static const heartRegen = Duration(minutes: 1);
+  static Duration get heartRegen => Duration(minutes: Cfg.i('heart_min'));
+
+  /// ❤️ بێ سنۆر (Pro یان ئەدمین بۆ هەمییان ڤەکرییە)
+  String get heartsText => Cfg.freeHearts ? '∞' : '$hearts';
   Timer? _heartTimer;
   late SharedPreferences _p;
 
@@ -458,6 +462,7 @@ class ProgressService extends ChangeNotifier {
       unitIndex == 0 || completedUnits.contains(appCurriculum[unitIndex - 1].id);
 
   Future<void> loseHeart() async {
+    if (Cfg.freeHearts) return;
     _regenHearts();
     if (hearts >= maxHearts) {
       // دەمژمێر ژ دەمێ ژ دەستدانا ئێکەمین دلی دەستپێدکەت
@@ -471,6 +476,7 @@ class ProgressService extends ChangeNotifier {
 
   /// دلێن بەرزەبووی ل دویف دەمی ڤەدگەڕینە
   bool _regenHearts() {
+    if (hearts > maxHearts || (Cfg.freeHearts && hearts < maxHearts)) hearts = maxHearts;
     if (hearts >= maxHearts) return false;
     final clock = _p.getInt('heart_clock') ?? DateTime.now().millisecondsSinceEpoch;
     final elapsed = DateTime.now().millisecondsSinceEpoch - clock;
@@ -484,7 +490,7 @@ class ProgressService extends ChangeNotifier {
 
   /// دەمێ مای هەتا دلێ بهێت (null ئەگەر هەمی دل تژی بن)
   Duration? get nextHeartIn {
-    if (hearts >= maxHearts) return null;
+    if (hearts >= maxHearts || Cfg.freeHearts) return null;
     final clock = _p.getInt('heart_clock') ?? DateTime.now().millisecondsSinceEpoch;
     final left = clock + heartRegen.inMilliseconds - DateTime.now().millisecondsSinceEpoch;
     return Duration(milliseconds: left < 0 ? 0 : left);
@@ -778,4 +784,10 @@ class ProgressService extends ChangeNotifier {
     await init();
     notifyListeners();
   }
+}
+
+/// «هەر خولەکەکێ» / «هەر ١٥ خولەکان»
+String heartEvery() {
+  final m = ProgressService.heartRegen.inMinutes;
+  return m == 1 ? 'هەر خولەکەکێ' : 'هەر \u2066$m\u2069 خولەکان';
 }

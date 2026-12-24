@@ -21,6 +21,7 @@ import 'grammar_screen.dart';
 import 'lesson_screen.dart';
 import 'plan_screen.dart';
 import 'widgets/combo.dart' show kuNum;
+import 'widgets/living.dart';
 import 'widgets/mascot.dart' show MascotChar;
 
 /// 🛤️ رێکا فێربوونێ یا نوو (asp 2.22): شێوە ب ژمارا کۆرسان (٣ ➔ سێگۆشە … ٦ ➔ شەشگۆشە)،
@@ -669,7 +670,7 @@ void startPathLesson(BuildContext context, PathLesson l) {
   final n = p.nativeLang;
   if (p.hearts <= 0) {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-        content: Text(tr(n, 'دلێن تە نەمان 💔 هەر خولەکەکێ دلەک دزڤڕیت', 'Keine Herzen mehr 💔', 'Out of hearts 💔'))));
+        content: Text(tr(n, 'دلێن تە نەمان 💔 ${heartEvery()} دلەک دزڤڕیت', 'Keine Herzen mehr 💔', 'Out of hearts 💔'))));
     return;
   }
   final done = p.lessonDone(l);
@@ -989,39 +990,34 @@ class _PathBuddy extends StatefulWidget {
   State<_PathBuddy> createState() => _PathBuddyState();
 }
 
-class _PathBuddyState extends State<_PathBuddy> with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 5200))..repeat();
+class _PathBuddyState extends State<_PathBuddy> {
+  bool joy = false;
+  Timer? _t;
+
+  @override
+  void initState() {
+    super.initState();
+    _arm();
+  }
+
+  /// هەر ٤ چرکەیان کەیفەک (١٫٦ چ)
+  void _arm() => _t = Timer(Duration(milliseconds: joy ? 1600 : 4000), () {
+        if (!mounted) return;
+        setState(() => joy = !joy);
+        _arm();
+      });
+
   @override
   void dispose() {
-    _c.dispose();
+    _t?.cancel();
     super.dispose();
   }
 
   @override
-  Widget build(BuildContext context) {
-    final ch = MascotChar.forUser();
-    final idle = Image(image: ch.img('full'), fit: BoxFit.contain, alignment: Alignment.bottomCenter, gaplessPlayback: true);
-    final joy = Image(image: ch.img('happy_full'), fit: BoxFit.contain, alignment: Alignment.bottomCenter, gaplessPlayback: true);
-    return AnimatedBuilder(
-      animation: _c,
-      builder: (_, __) {
-        final t = _c.value;
-        final cheer = t > 0.74 && t < 0.96;
-        final k = cheer ? sin((t - 0.74) / 0.22 * pi * 2).abs() : 0.0; // دوو بازدان
-        final breathe = 1 + 0.012 * sin(t * 2 * pi * 2);
-        return Stack(alignment: Alignment.bottomCenter, children: [
-          SoftShadow(width: 56 - 16 * k, height: 9),
-          Padding(
-            padding: const EdgeInsets.only(bottom: 4),
-            child: Transform.translate(
-              offset: Offset(0, -12 * k),
-              child: Transform.scale(scaleY: breathe, alignment: Alignment.bottomCenter, child: cheer ? joy : idle),
-            ),
-          ),
-        ]);
-      },
-    );
-  }
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: 4),
+        child: LiveChar(char: MascotChar.forUser(), pose: joy ? 'happy_full' : 'full', shadow: true),
+      );
 }
 
 class _StageGrid extends StatelessWidget {

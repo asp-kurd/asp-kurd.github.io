@@ -5,135 +5,12 @@
   []
  ],
  [
-  "ip3",
-  "b=3&theme=dark",
-  []
- ],
- [
-  "goethe",
-  "demo=goethe&t=5&theme=dark&quiet=1",
-  []
- ],
- [
-  "jobread",
-  "demo=jobread&j=bewerbung&theme=dark&quiet=1",
-  []
- ],
- [
-  "osd_h2",
-  "demo=goethe&t=6&p=1&i=5&theme=dark&quiet=1",
-  []
- ],
- [
-  "osd_w1",
-  "demo=goethe&t=5&p=2&i=0&theme=dark&quiet=1",
-  []
- ],
- [
-  "osd_s2",
-  "demo=goethe&t=5&p=3&i=1&theme=dark&quiet=1",
-  []
- ],
- [
-  "osd_w2",
-  "demo=goethe&t=5&p=2&i=1&theme=dark&quiet=1",
+  "fr",
+  "demo=friends&theme=dark&quiet=1",
   [
-   [
-    "click",
-    200,
-    600
-   ],
    [
     "wait",
     1
-   ],
-   [
-    "type",
-    "Liebe Maria, ich hole dich um 14 Uhr vom Bahnhof ab. Am Samstag gehen wir in die Stadt. Liebe Gruesse Dilin"
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "click",
-    200,
-    828
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "b"
-   ],
-   [
-    "wheel",
-    500
-   ],
-   [
-    "shot",
-    "c"
-   ]
-  ]
- ],
- [
-  "osd_rl",
-  "demo=goethe&t=5&p=0&i=15&theme=dark&quiet=1",
-  [
-   [
-    "click",
-    80,
-    300
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "click",
-    200,
-    828
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "wheel",
-    500
-   ],
-   [
-    "shot",
-    "b"
-   ]
-  ]
- ],
- [
-  "job5",
-  "demo=job&j=bewerbung&theme=dark&quiet=1",
-  [
-   [
-    "wheel",
-    300
-   ],
-   [
-    "click",
-    200,
-    390
-   ],
-   [
-    "wait",
-    3
    ],
    [
     "shot",
@@ -142,35 +19,17 @@
   ]
  ],
  [
-  "jobt",
-  "demo=job&j=supermarkt&theme=dark&quiet=1",
+  "ask",
+  "demo=friends&theme=dark&quiet=1",
   [
-   [
-    "click",
-    200,
-    808
-   ],
-   [
-    "wait",
-    4
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "click",
-    200,
-    420
-   ],
    [
     "wait",
     1
    ],
    [
     "click",
-    200,
-    820
+    78,
+    166
    ],
    [
     "wait",
@@ -178,8 +37,76 @@
    ],
    [
     "shot",
+    "a"
+   ],
+   [
+    "click",
+    200,
+    560
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
     "b"
    ]
   ]
+ ],
+ [
+  "sheet",
+  "demo=friends&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    1
+   ],
+   [
+    "wheel",
+    760
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "0"
+   ],
+   [
+    "click",
+    51,
+    770
+   ],
+   [
+    "wait",
+    2
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "ah",
+  "demo=adminhome&theme=dark&quiet=1",
+  []
+ ],
+ [
+  "shop",
+  "demo=shop&theme=dark&quiet=1",
+  []
+ ],
+ [
+  "lesson",
+  "demo=lesson&theme=dark&quiet=1",
+  []
+ ],
+ [
+  "w1366",
+  "demo=adminhome&theme=dark&quiet=1",
+  []
  ]
 ]
