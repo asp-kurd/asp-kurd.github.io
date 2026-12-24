@@ -155,18 +155,25 @@ class SocialService extends ChangeNotifier {
   Map<String, int>? _demoSeen;
 
   /// 🧪 بۆ تاقیکرنێ (?demo=friends)
-  void demo({bool withTeam = true, bool duelOn = true, bool pass = false}) {
-    if (pass) _demoSeen = {'x0': 80, 'x12': 560, 'x3': 310, 'x6': 95};
+  static Timer? _demoTimer;
+  void demo({bool withTeam = true, bool duelOn = true, bool pass = false, int myXp = 420}) {
+    if (pass) {
+      _demoSeen = {'x0': 80, 'x12': 640, 'x3': 310, 'x6': 95};
+      _demoTimer ??= Timer.periodic(const Duration(seconds: 6), (t) {
+        demo(myXp: t.tick.isOdd ? 80 : 420, duelOn: duelOn);
+        notifyListeners();
+      });
+    }
     available = true;
     final c = MascotChar.builtIn;
     Map p(int i, String n, int xp, int st, bool td, {bool nd = false}) =>
-        {'id': 'x$i', 'unread': i == 12 ? 2 : 0, 'name': n, 'char': c[i % c.length].id, 'xp': xp, 'streak': st, 'today': td, 'nudged': nd};
+        {'id': 'x$i', 'unread': i == 12 ? 2 : 0, 'name': n, 'char': const {0: 'poya', 3: 'abusafin', 6: 'nazdar'}[i] ?? c[i % c.length].id, 'xp': xp, 'streak': st, 'today': td, 'nudged': nd};
     _parse({
       'code': 'K7M2QX',
-      'me': p(0, 'پۆیا', 420, 9, true),
+      'me': p(0, 'پۆیا', myXp, 9, true),
       'friends': [p(12, 'ئاڤین', 640, 14, true), p(3, 'مەتین', 310, 4, false), p(6, 'هوودا', 95, 0, false, nd: true)],
       'duel': duelOn
-          ? {...p(12, 'ئاڤین', 640, 14, true), 'status': 'on', 'mine': 420, 'theirs': 640, 'wins': 3, 'losses': 2, 'draws': 0, 'together': 6, 'last': {'mine': 510, 'theirs': 480, 'claimed': false}}
+          ? {...p(12, 'ئاڤین', 640, 14, true), 'status': 'on', 'mine': myXp, 'theirs': 640, 'wins': 3, 'losses': 2, 'draws': 0, 'together': 6, 'last': {'mine': 510, 'theirs': 480, 'claimed': false}}
           : null,
       'asks': duelOn ? [] : [p(3, 'مەتین', 310, 4, false)],
       'team': withTeam
