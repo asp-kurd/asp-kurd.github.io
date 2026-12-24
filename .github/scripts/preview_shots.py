@@ -13,7 +13,7 @@ with sync_playwright() as p:
     for name, q, steps in pages:
         # 🖥️ w<پانی>… = شاشەیا کۆمپیوتەری
         big = {"w1366": (1366, 650), "w1920": (1920, 950), "w1920l": (1920, 950), "w2560": (2560, 1300), "w820": (820, 1100)}.get(name, (1920, 950) if name[0] == "w" else None)
-        pg = b.new_page(viewport={"width": big[0], "height": big[1]}, device_scale_factor=1) if big else b.new_page(viewport={"width": 402, "height": 874}, device_scale_factor=1080 / 402 if name.startswith("hd_") else 1.5)
+        pg = b.new_page(viewport={"width": big[0], "height": big[1]}, device_scale_factor=1) if big else b.new_page(viewport={"width": 402, "height": 874}, device_scale_factor=1080 / 402 if name.startswith("hd_") else 1.5, **({"user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1"} if name.startswith("ip") else {}))
         logs = []
         pg.on("console", lambda m: logs.append(f"[{m.type}] {m.text}"))
         pg.on("pageerror", lambda e: logs.append(f"[pageerror] {e}"))

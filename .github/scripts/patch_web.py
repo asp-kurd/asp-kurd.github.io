@@ -43,6 +43,8 @@ if B.exists():
         shutil.copy(B / "privacy.html", "web/privacy.html")  # 🔒 بۆ Facebook/Google
     for f in B.glob("*.pdf"):
         shutil.copy(f, Path("web") / f.name)  # 📗 پەرتووک بۆ داگرتنێ
+    for f in ("asp-scan.js", "asp-jsqr.js"):
+        shutil.copy(B / f, Path("web") / f)  # 📷 سکانەرێ پەرتووکێ
     if (B / "push-sw.js").exists():
         Path("web/push").mkdir(parents=True, exist_ok=True)
         shutil.copy(B / "push-sw.js", "web/push-sw.js")
@@ -130,3 +132,10 @@ if "asp-sw.js" not in s:
     s = s.replace("</head>", "  " + js + "</head>", 1)
     i.write_text(s, encoding="utf-8")
     print("offline service worker registered")
+
+# 📷 سکانەرێ پەرتووکێ (بچویک؛ پەرتووکخانا QR تنێ دەمێ پێدڤی دهێتە داگرتن)
+s = i.read_text(encoding="utf-8")
+if "asp-scan.js" not in s:
+    s = s.replace("</body>", '  <script src="/asp-scan.js" defer></script>\n</body>', 1)
+    i.write_text(s, encoding="utf-8")
+    print("scanner added")

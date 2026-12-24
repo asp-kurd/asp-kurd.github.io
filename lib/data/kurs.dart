@@ -14,7 +14,10 @@ class KursLesson {
   final List<String> goal;
   final List<Map<String, dynamic>> blocks;
   final List<ExamQuestion> quiz;
-  const KursLesson(this.n, this.de, this.ku, this.pose, this.goal, this.blocks, this.quiz);
+
+  /// لاپەڕێن پەرتووکێ: دەستپێکا وانێ و راهێنان
+  final int page, exPage;
+  const KursLesson(this.n, this.de, this.ku, this.pose, this.goal, this.blocks, this.quiz, this.page, this.exPage);
 
   /// پێداچوون = ئەزموونا حەفتیێ
   bool get review => blocks.any((b) => b['k'] == 'rev');
@@ -57,6 +60,8 @@ class Kurs {
             [for (final g in l['goal'] as List) '$g'],
             [for (final b in l['blocks'] as List) Map<String, dynamic>.from(b as Map)],
             [for (final q in l['quiz'] as List) ExamQuestion.fromJson(Map<String, dynamic>.from(q as Map))],
+            (l['page'] as num).toInt(),
+            (l['exPage'] as num).toInt(),
           ),
       ];
       _p = await SharedPreferences.getInstance();
@@ -93,6 +98,25 @@ class Kurs {
   static int? best(int n) => ProgressService.instance.examBest('kurs_$n');
   static bool done(int n) => (best(n) ?? 0) >= pass;
   static int get doneCount => lessons.where((l) => done(l.n)).length;
+
+  // ───────── 📲 ژ Safari بۆ ئەپا سەر شاشێ ─────────
+  /// «3.90-4.75» = وانە ٣ ب ٩٠٪، وانە ٤ ب ٧٥٪
+  static String carry() => [
+        for (final l in lessons)
+          if (best(l.n) != null) '${l.n}.${best(l.n)}'
+      ].join('-');
+
+  static Future<void> takeCarry(String? k) async {
+    if (k == null || !RegExp(r'^\d{1,2}\.\d{1,3}(-\d{1,2}\.\d{1,3})*$').hasMatch(k)) return;
+    for (final x in k.split('-')) {
+      final p = x.split('.').map(int.parse).toList();
+      if (p[0] >= 1 && p[0] <= 40 && p[1] <= 100) await ProgressService.instance.saveExam('kurs_${p[0]}', p[1]);
+    }
+  }
+
+  /// پێنگاڤا مامۆستای یا هەر وانەیەکێ (دا ژ هەمان جهی بەردەوام ببیت)
+  static int step(int n) => _p?.getInt('kurs_step_$n') ?? 0;
+  static Future<void> setStep(int n, int s) async => _p?.setInt('kurs_step_$n', s);
 
   /// وانا بهێت: ئێکەم یا نە تەمام
   static KursLesson? get next {

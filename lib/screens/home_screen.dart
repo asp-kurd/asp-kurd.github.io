@@ -344,12 +344,13 @@ class _LearnPathState extends State<_LearnPath> {
           ),
         const TeacherTaskCards(),
         _continueCard(context, p),
+        // 📗 پەرتووک و سکانەر: ل جهەکی کو ئێکسەر دیار بیت
+        if (n == AppLanguage.badini && p.targetLang == AppLanguage.german) const Padding(padding: EdgeInsets.only(bottom: 12), child: KursBanner()),
         _quickRow(context, p, weak),
         if (SocialService.instance.available == true) const FriendsTile(),
         const SizedBox(height: 8),
         // 🇩🇪 تاقیکرنا ئاستی و ئەزموونا A1 یێن ئەلمانینە
         if (p.targetLang == AppLanguage.german) ...[
-          if (n == AppLanguage.badini) ...[const KursBanner(), const SizedBox(height: 12)],
           _examCards(context, p),
           const SizedBox(height: 12),
         ],

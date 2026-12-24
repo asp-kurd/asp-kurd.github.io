@@ -1,18 +1,25 @@
 import 'package:flutter/material.dart';
 
+import '../data/exams.dart';
 import '../data/kurs.dart';
 import '../data/pics.dart' show picAsset;
 import '../models.dart';
 import '../royal.dart';
 import '../services/backend.dart';
 import '../services/progress_service.dart';
-import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show downloadFile;
+import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show downloadFile, scanBook, canScan, carryToHomeScreen, platformKind;
+import '../services/sfx.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
+import 'install_gate.dart';
 import 'quiz_screen.dart';
+import 'streak_screen.dart' show maybeShowStreak;
 import 'widgets/confetti.dart';
-import 'widgets/mascot.dart' show pikoOn;
+import 'widgets/mascot.dart';
 import 'widgets/piko.dart';
+import 'widgets/speak_check.dart';
+
+part 'kurs_teacher.dart';
 
 /// 📗 کتێب: پەرتووکا «Deutsch mit Poya» — ٤٠ وانە، ٣ پلان، ئەزموونێن حەفتیێ، ئەزموونا دووماهیێ و باوەرنامە.
 /// QR ـێن پەرتووکێ (?b=<وانە>) ئێکسەر وانێ ڤەدکەن.
@@ -53,6 +60,94 @@ Color _gen(String w) => w.startsWith('der ')
             ? const Color(0xFF3DBE5B)
             : AppColors.fg12;
 
+// ═════════════════════════ 📷 سکانکرن ═════════════════════════
+/// QR ـا پەرتووکێ ب کامیرا ئەپی ➔ ئێکسەر وانە. بێ کامیرا: ژمارا وانێ هەلبژێرە.
+Future<void> scanKurs(BuildContext context) async {
+  VoiceService.instance.stopPlayback();
+  await Kurs.load();
+  var r = canScan
+      ? await scanBook(const {
+          'title': 'پەرتووکێ سکان بکە',
+          'hint': 'کامیرا بەردە سەر چوارگۆشەیا QR ل سەرێ وانێ',
+          'manual': 'ژمارا وانێ هەلبژێرە',
+          'photo': 'وێنە بگرە',
+          'denied': 'کامیرا نەهاتە ڤەکرن. «وێنە بگرە» یان ژمارا وانێ هەلبژێرە.',
+          'wrong': 'ئەڤ QR ـە یێ پەرتووکا مە نینە، یان نە رۆهنە. دیسا تاقی بکە.',
+        })
+      : 'manual';
+  if (!context.mounted || r.isEmpty) return;
+  if (r == 'manual') {
+    r = await showModalBottomSheet<String>(
+          context: context,
+          backgroundColor: AppColors.bg,
+          isScrollControlled: true,
+          shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(26))),
+          builder: (ctx) => Directionality(
+            textDirection: TextDirection.rtl,
+            child: SafeArea(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
+                child: Column(mainAxisSize: MainAxisSize.min, children: [
+                  const Text('تو ل کیژ وانێ یی؟', style: TextStyle(fontFamily: 'Sarchia', fontSize: 21, fontWeight: FontWeight.w900)),
+                  const SizedBox(height: 14),
+                  Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
+                    for (var n = 1; n <= 40; n++)
+                      SizedBox(
+                        width: 48,
+                        child: Pressable(
+                          onTap: () => Navigator.pop(ctx, '$n'),
+                          face: Kurs.done(n) ? AppColors.green : AppColors.card,
+                          lip: Kurs.done(n) ? lipOf(AppColors.green) : AppColors.optionLip,
+                          border: Kurs.done(n) ? null : AppColors.fg12,
+                          radius: 14,
+                          depth: 3,
+                          padding: const EdgeInsets.symmetric(vertical: 9),
+                          alignment: Alignment.center,
+                          child: Text(_ar(n), style: TextStyle(fontFamily: 'Sarchia', fontSize: 18, fontWeight: FontWeight.w900, color: Kurs.done(n) ? Colors.white : AppColors.fg)),
+                        ),
+                      ),
+                  ]),
+                ]),
+              ),
+            ),
+          ),
+        ) ??
+        '';
+  }
+  final n = int.tryParse(r);
+  if (n == null || !context.mounted) return;
+  Sfx.correct();
+  await Navigator.push(context, MaterialPageRoute(builder: (_) => KursLessonScreen(n: n)));
+}
+
+/// 📷 دوگمەیا زێڕی یا سکانکرنێ
+class ScanButton extends StatelessWidget {
+  final VoidCallback? after;
+  const ScanButton({super.key, this.after});
+  @override
+  Widget build(BuildContext context) => Pressable(
+        onTap: () async {
+          await scanKurs(context);
+          after?.call();
+        },
+        face: const Color(0xFFFFC531),
+        lip: const Color(0xFFB87A06),
+        gloss: true,
+        radius: 16,
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11),
+        alignment: Alignment.center,
+        child: FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            const Icon(Icons.qr_code_scanner_rounded, color: Color(0xFF2A1C00), size: 27),
+            const SizedBox(width: 10),
+            Text(tr(_ui, 'پەرتووک ل بەر تە یە؟ سکان بکە', 'Buch offen? QR scannen', 'Book open? Scan the QR'),
+                style: const TextStyle(fontFamily: 'Sarchia', fontSize: 18, fontWeight: FontWeight.w900, color: Color(0xFF2A1C00))),
+          ]),
+        ),
+      );
+}
+
 // ═════════════════════════ 🎫 کارت ل سەرەکی و رێزمانێ ═════════════════════════
 class KursBanner extends StatefulWidget {
   const KursBanner({super.key});
@@ -82,7 +177,8 @@ class _KursBannerState extends State<KursBanner> {
         await Navigator.push(context, MaterialPageRoute(builder: (_) => const KursScreen()));
         if (mounted) setState(() {});
       },
-      child: Row(children: [
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Row(children: [
         ClipRRect(borderRadius: BorderRadius.circular(8), child: Image.asset('assets/img/ui/buch.webp', width: 62, height: 88, fit: BoxFit.cover)),
         const SizedBox(width: 14),
         Expanded(
@@ -105,6 +201,9 @@ class _KursBannerState extends State<KursBanner> {
           ]),
         ),
         const Icon(Icons.chevron_right_rounded, color: Colors.white, size: 34),
+        ]),
+        const SizedBox(height: 11),
+        ScanButton(after: () => mounted ? setState(() {}) : null),
       ]),
     );
   }
@@ -148,6 +247,8 @@ class _KursScreenState extends State<KursScreen> {
                   ? Center(child: BigButton(label: tr(_ui, 'دووبارە تاقی بکە', 'Nochmal', 'Try again'), onPressed: _load))
                   : ListView(padding: const EdgeInsets.fromLTRB(18, 6, 18, 40), children: [
                       _head(),
+                      const SizedBox(height: 14),
+                      ScanButton(after: () => mounted ? setState(() {}) : null),
                       const SizedBox(height: 14),
                       if (Kurs.plan == null || pick) _plans() else _today(Kurs.plan!),
                       const SizedBox(height: 18),
@@ -351,6 +452,28 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
     }
   }
 
+  /// 👨‍🏫 مامۆستا: پێنگاڤ ب پێنگاڤ دگەل پەرتووکێ
+  Future<void> _teach() async {
+    var quiz = false;
+    VoiceService.instance.stopPlayback();
+    await Navigator.push(context, MaterialPageRoute(builder: (_) => KursTeacherScreen(lesson: l!, onQuiz: () => quiz = true)));
+    if (!mounted) return;
+    setState(() {});
+    if (quiz) await _quiz();
+  }
+
+  /// Safari / Chrome: ئەپ ل سەر مۆبایلێ هەیە؟ ➔ ژ ناڤ ئەپی سکان بکە
+  Widget _inApp(KursLesson x) => Container(
+        margin: const EdgeInsets.only(bottom: 12),
+        padding: const EdgeInsets.fromLTRB(14, 10, 14, 11),
+        decoration: BoxDecoration(color: Color.alphaBlend(goldDeep.withValues(alpha: .12), AppColors.card), borderRadius: BorderRadius.circular(16), border: Border.all(color: goldDeep.withValues(alpha: .6), width: 1.4)),
+        child: Row(children: [
+          const EmojiPic('📲', size: 30),
+          const SizedBox(width: 11),
+          Expanded(child: Text('ASP ل سەر شاشا تە هەیە؟ ئەپی ڤەکە و ل «📷 سکان بکە» بدە، دا پێشکەفتنا تە ل وێرێ بمینیت.', style: TextStyle(fontSize: 14, height: 1.65, fontWeight: FontWeight.w700, color: AppColors.fg))),
+        ]),
+      );
+
   Future<void> _quiz() async {
     final x = l!;
     VoiceService.instance.stopPlayback();
@@ -367,7 +490,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                           : '${tr(_ui, 'وانە', 'Lektion', 'Lesson')} ${_ar(x.n)}',
                   questions: fin ? Kurs.finalExam() : x.quiz,
                   onDone: !fin
-                      ? null
+                      ? (ctx, res) => Navigator.pushReplacement(ctx, MaterialPageRoute(builder: (_) => KursReportScreen(lesson: x, results: res)))
                       : (ctx, res) {
                           final ok = res.where((r) => r).length, pct = (ok * 100 / res.length).round();
                           Navigator.pushReplacement(
@@ -378,7 +501,9 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                                       : QuizResultScreen(title: tr(_ui, 'ئەزموونا دووماهیێ', 'Abschlusstest', 'Final exam'), score: ok, total: res.length)));
                         },
                 )));
-    if (mounted) setState(() {});
+    if (!mounted) return;
+    if (needsInstall && platformKind == 'ios' && Kurs.carry().isNotEmpty) carryToHomeScreen(Kurs.carry()); // 📲 دا بەرزە نەبیت
+    setState(() {});
   }
 
   @override
@@ -405,6 +530,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                 : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                     Expanded(
                       child: ListView(padding: const EdgeInsets.fromLTRB(18, 4, 18, 26), children: [
+                        if (widget.exit != null && needsInstall) _inApp(x),
                         _title(x),
                         const SizedBox(height: 12),
                         for (final b in x.blocks) KursBlock(b),
@@ -413,14 +539,19 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                     Container(
                       padding: EdgeInsets.fromLTRB(18, 10, 18, 12 + MediaQuery.paddingOf(context).bottom * .6),
                       decoration: BoxDecoration(color: AppColors.bg, border: Border(top: BorderSide(color: AppColors.fg10, width: 1.5))),
-                      child: BigButton(
-                          label: x.isFinal
-                              ? 'ئەزموونا دووماهیێ دەستپێبکە'
-                              : x.review
-                                  ? 'ئەزموونا حەفتیێ دەستپێبکە'
-                                  : 'راهێنان: ${_ar(x.quiz.length)} پرسیار',
-                          icon: Icons.play_arrow_rounded,
-                          onPressed: _quiz),
+                      child: Row(children: [
+                        Expanded(
+                          flex: 3,
+                          child: BigButton(
+                              label: Kurs.step(x.n) > 0 ? '👨‍🏫 بەردەوام بە' : '👨‍🏫 دگەل مامۆستای',
+                              onPressed: _teach),
+                        ),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          flex: 2,
+                          child: BigButton(label: x.isFinal || x.review ? 'ئەزموون' : 'راهێنان', color: AppColors.accent, onPressed: _quiz),
+                        ),
+                      ]),
                     ),
                   ]),
       ),
@@ -466,7 +597,8 @@ class KursBlock extends StatelessWidget {
 
   List<List<dynamic>> _rows(String k) => [for (final x in b[k] as List) x as List];
 
-  Widget _pic(String p, double s) {
+  Widget _pic(String p, double s) => pic(p, s);
+  static Widget pic(String p, double s) {
     if (p == '-' || !p.contains(':')) return const SizedBox.shrink();
     final i = p.indexOf(':'), v = p.substring(i + 1);
     return p.startsWith('v:') ? Image.asset(picAsset(v), width: s, height: s, errorBuilder: (_, __, ___) => SizedBox(width: s, height: s)) : EmojiPic(v, size: s);
@@ -694,7 +826,7 @@ class KursBlock extends StatelessWidget {
                       _deT('${x[1]}', size: 15.5),
                       _tx('${x[2]}', size: 14, color: AppColors.fg70, h: 1.5),
                     ]),
-                    onTap: () => _say('${x[1]}', gender: _female(who, '${x[0]}') ? 'f' : 'm'),
+                    onTap: () => _say('${x[1]}', gender: female(who, '${x[0]}') ? 'f' : 'm'),
                     border: (who.indexOf('${x[0]}').isEven ? AppColors.accent : goldDeep).withValues(alpha: .5),
                     pad: const EdgeInsets.fromLTRB(13, 7, 13, 9),
                   ),
@@ -778,7 +910,7 @@ class KursBlock extends StatelessWidget {
     return const SizedBox.shrink();
   }
 
-  static bool _female(List<String> who, String w) {
+  static bool female(List<String> who, String w) {
     if (RegExp(r'^(Frau|Avin|Dilin|Dilhin|Huda|Ärztin|Kellnerin|Verkäuferin|Chefin|Praxis|Rezeption|Lana)').hasMatch(w)) return true;
     return w == 'B';
   }

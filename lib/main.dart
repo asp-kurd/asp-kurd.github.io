@@ -62,6 +62,7 @@ import 'screens/book_screen.dart' show ChapterScreen;
 import 'screens/kurs_screen.dart';
 import 'data/book.dart';
 import 'data/book_practice.dart';
+import 'data/kurs.dart';
 import 'screens/settings_screen.dart';
 import 'screens/social_links.dart';
 import 'screens/widgets/tap_words.dart';
@@ -119,6 +120,7 @@ Future<void> main() async {
   if (myChar != null && (CastStore.customById(myChar) != null || CastStore.overrides(myChar).isNotEmpty)) {
     unawaited(CastStore.ensureImages(myChar));
   }
+  await Kurs.takeCarry(Uri.base.queryParameters['k']).catchError((_) {}); // 📗 پێشکەفتنا پەرتووکێ ژ Safari
   // 📲 iPhone: ئەپا سەر شاشێ ب کۆدێ لینکی هەمان هەژمار بەردەوام دکەت (نە ژ نوی)
   final handoff = Uri.base.queryParameters['h'];
   if (adminMode && !isAdminPage) prepareAdminHomeScreen();
