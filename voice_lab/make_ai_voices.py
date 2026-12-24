@@ -221,6 +221,11 @@ def collect():
     if kf.exists():
         for t in kurs_texts(json.loads(kf.read_text(encoding="utf-8"))):
             jobs["de"].setdefault(t, t)
+    # 📚 کتێبێن دی: assets/kurs/<de|en>-<ئاست>[-uk|us].json
+    for kf in sorted((ROOT / "assets/kurs").glob("*.json")):
+        lang = kf.stem[:2]
+        for t in kurs_texts(json.loads(kf.read_text(encoding="utf-8")), lang == "en"):
+            jobs[lang].setdefault(t, t)
     # 🧮 رستەیێن کو ئەپ ب خۆ چێدکەت (جهێناڤ، گۆهۆڕینا کاران، خشتێن رێزمانێ، ئەزموون …)
     for lang, ts in generated(cur).items():
         for t in ts:
@@ -230,16 +235,16 @@ def collect():
     return jobs
 
 
-def kurs_texts(k):
+def kurs_texts(k, en=False):
     """هەمان دەقێن kurs_screen.dart (say…) دخوینیت"""
     out = []
-    base = lambda w: re.sub(r", (¨?-\S*|-)", "", re.sub(r" \(Pl\.\)", "", w))
+    base = (lambda w: w) if en else lambda w: re.sub(r", (¨?-\S*|-)", "", re.sub(r" \(Pl\.\)", "", w))
     for l in k["lessons"]:
         for b in l["blocks"]:
             t = b["k"]
             if t in ("w", "s"): out += [base(x[0]) for x in b["items"]]
             elif t in ("n", "v7"): out += [x[1] for x in b["items"]]
-            elif t == "clk": out += [f"Es ist {x[1]}." for x in b["items"]]
+            elif t == "clk": out += [f"It's {x[1]}." if en else f"Es ist {x[1]}." for x in b["items"]]
             elif t == "col": out += [x[0] for x in b["items"]]
             elif t == "abc": out += [x[2] for x in b["items"]] + [x[0] for x in b["items"]]
             elif t == "d": out += [x[1] for x in b["lines"]]

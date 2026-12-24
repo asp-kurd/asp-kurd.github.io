@@ -162,14 +162,14 @@ void main() {
   });
 
   test('📗 پلانێن کتێبێ: وانا ٤٠ د ناڤ پلانێ دا یە و ژ ٥٥ سەعەتان کێمتر نینە', () {
-    for (final p in kursPlans) {
+    for (final b in kursBooks) for (final p in b.plans) {
       final d = [for (var n = 1; n <= 40; n++) p.dayOf(n)];
       expect(d.first, 1);
       expect(d.last <= p.days, isTrue);
       for (var i = 1; i < 40; i++) {
         expect(d[i] > d[i - 1], isTrue, reason: '${p.days}/$i');
       }
-      expect(p.days * p.minutes / 60 >= 55, isTrue);
+      expect(p.days * p.minutes / 60 >= b.hours - 1, isTrue);
     }
   });
 }

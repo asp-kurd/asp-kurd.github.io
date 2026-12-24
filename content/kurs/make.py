@@ -7,7 +7,7 @@ sel=L if which=='all' else [l for l in L if str(l['n']) in which.split(',')]
 body=''.join(lesson(l) for l in sel)
 if which=='all':
     if EN:
-        import en_front as F; body=F.start(L)+body+F.end_draft(L,ans)
+        import en_front as F; body=F.start(L)+body+F.end(L,ans)
     else:
         import front; body=front.start(L)+body+front.end(L,ans)
 open('buch.html','w').write(f'<!doctype html><html lang="ckb"><meta charset="utf-8"><title>{cfg.TITLE}</title><style>{css(names)}</style><body>{body}</body></html>')

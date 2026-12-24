@@ -348,7 +348,7 @@ class _LearnPathState extends State<_LearnPath> {
         const TeacherTaskCards(),
         _continueCard(context, p),
         // 📗 پەرتووک و سکانەر: ل جهەکی کو ئێکسەر دیار بیت
-        if (n == AppLanguage.badini && p.targetLang == AppLanguage.german) const Padding(padding: EdgeInsets.only(bottom: 12), child: KursBanner()),
+        if (n == AppLanguage.badini) const Padding(padding: EdgeInsets.only(bottom: 12), child: KursBanner()),
         _quickRow(context, p, weak),
         if (SocialService.instance.available == true) const FriendsTile(),
         const SizedBox(height: 8),

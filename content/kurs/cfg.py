@@ -2,12 +2,14 @@
 import os, re
 LANG = os.environ.get("KURS", "de")
 ED = os.environ.get("ED", "uk")
+LEVEL = os.environ.get("LEVEL", "A1")
 EN = LANG == "en"
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
-SRC = HERE + ("en/src/" if EN else "src/")
-WORK = HERE + (f"en/work_{ED}/" if EN else "")   # fit.json، pages.json، img، buch.pdf
+SRC = HERE + (("en/src/" if EN else "src/") if LEVEL == "A1" else f"{LANG}_{LEVEL.lower()}/src/")
+WORK = HERE + ((f"en/work_{ED}/" if EN else "") if LEVEL == "A1" else f"{LANG}_{LEVEL.lower()}/work_{ED if EN else 'de'}/")   # fit.json، pages.json، img، buch.pdf
 os.makedirs(WORK, exist_ok=True)
-URL = "https://asp-poya.com/?b=" + ("e" if EN else "")
+CODE = {"deA1": "", "enA1": "e", "deA2": "f", "deB1": "g", "enA2": "h", "enB1": "i"}[LANG + LEVEL]   # هەمان کۆد د kurs.dart دا
+URL = "https://asp-poya.com/?b=" + CODE
 TITLE = "English with Poya" if EN else "Deutsch mit Poya"
 
 

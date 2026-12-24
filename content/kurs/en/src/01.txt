@@ -204,7 +204,7 @@ t ژمارە; ئینگلیزی; رامان
 r {ل بریتانیا پشتی hundred پەیڤا and دهێتە گۆتن: a hundred and five. ل ئەمریکا پتریا جاران بێ and دبێژن.~ل ئەمریکا پتریا جاران پشتی hundred پەیڤا and ناهێتە گۆتن: one hundred five. ل بریتانیا دبێژن: a hundred and five.}
 == بها، ژی و سال | Prices, ages and years
 s It's four {pounds~dollars} fifty. | بهایێ وێ چار {پاوند~دۆلار} و پێنجی {پێنسن~سێنتن} (٤٫٥٠).
-s My mother is fifty-two years old. | ژیێ دەیکا من پێنجی و دو سالە.
+s My mother is fifty-two years old. | ژیێ دایکا من پێنجی و دو سالە.
 s The bus number is forty-seven. | ژمارا پاسێ چل و حەفتە.
 s I was born in nineteen ninety-eight. | ئەز ل ١٩٩٨ێ ژ دایک بوویمە.
 p سال دبنە دو پارچە: پێشی nineteen (١٩)، پاشی ninety-eight (٩٨). ژ سالا ٢٠١٠ێ و پێڤە ژی وەسا یە: ٢٠٢٦ دبیتە twenty twenty-six.
@@ -221,5 +221,5 @@ x gap 85 = ___-five = eighty
 x sel 15 = ? | fifty | *fifteen | five-ten
 x sel 40 چاوا دهێتە نڤیسین؟ | fourty | *forty | fourteen
 x match thirteen=١٣; thirty=٣٠; sixteen=١٦; sixty=٦٠
-x ord My|mother|is|fifty-two|years|old|. | ژیێ دەیکا من پێنجی و دو سالە.
+x ord My|mother|is|fifty-two|years|old|. | ژیێ دایکا من پێنجی و دو سالە.
 x de بیست و حەفت = twenty-seven

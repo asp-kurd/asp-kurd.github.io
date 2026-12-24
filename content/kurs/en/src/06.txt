@@ -1,0 +1,257 @@
+# 36 | E-mails and Messages | ئیمەیل و نامە | talk
+> نامەیەکا کورت بۆ هەڤالی بنڤیسی؛ ئیمەیلەکا فەرمی بنڤیسی؛ سلاڤ و دووماهیا دروست هەلبژێری
+== هەڤال یان فەرمی؟ | Informal or formal?
+t پشک; هەڤال; فەرمی
+ سلاڤ; Hi Avin, / Hello Zana,; Dear Mr{~.} Brown, / Dear Ms{~.} Hill,
+ ناڤ نەیێ زانینە; Hi everyone,; Dear Sir or Madam,
+ سوپاس; Thanks!; Thank you very much.
+ دووماهی; See you soon, / Love,; {Kind regards, / Yours sincerely,~Best regards, / Sincerely,}
+! د ئیمەیلا فەرمی دا کورتکرن نابیت: I am، نە I'm. I would like، نە I'd like.
+== نامەیەکا کورت | A short message
+s Hi! Are you at home? | سلاڤ! تو ل مالی؟
+s I'm on my way. | ئەز ل رێکێمە.
+s Sorry, I'm ten minutes late. | ببوورە، ئەز دەه خولەکان درەنگ دکەڤم.
+s Can you call me, please? | دشێی تەلەفۆنێ بۆ من بکەی، ژ کەرەما خۆ؟
+s Let me know! | ئاگەهداریێ بدە من!
+t کورتی; رامان
+ btw = by the way; ب بیرا من هات …
+ asap = as soon as possible; زووترین دەم
+ thx = thanks; سوپاس
+ pls = please; ژ کەرەما خۆ
+== نموونە ١: بۆ هەڤالی | To a friend
+mail To: avin@example.com|Subject: Party on Saturday|Hi Avin,#How are you? It's my birthday on Saturday and I'm having a party at home. It starts at seven o'clock. Can you come? Please bring a salad!#See you soon,#Zana | سلاڤ ئاڤین، تو چاوانی؟ شەمبی رۆژا ژدایکبوونا منە و ئەز ل مالێ ئاهەنگەکێ چێدکەم. دەمژمێر حەفت دەستپێدکەت. دشێی بهێی؟ ژ کەرەما خۆ زەلاتەیەکێ دگەل خۆ بینە! هەتا دیدارەکا نێزیک، زانا
+== نموونە ٢: فەرمی | A formal e-mail
+mail To: school@example.com|Subject: English lesson on Monday|Dear Ms{~.} Hill,#I am sorry, but I cannot come to the English lesson on Monday. I am ill and I have to see a doctor. Could you please send me the homework?#Thank you very much.#{Kind regards~Best regards},#Hamid Duskî | خاتوون هیلا هێژا، ببوورە، بەلێ ئەز نەشێم دووشەمبی بێمە دەرسا ئینگلیزی. ئەز نەساخم و دڤێت سەرەدانا دکتۆری بکەم. ژ کەرەما خۆ هوین دشێن ئەرکێ مالێ بۆ من بهنێرن؟ گەلەک سوپاس. دگەل رێزان، حەمید دۆسکی
+r چار پشک: ١) سلاڤ · ٢) بۆچی دنڤیسی؟ · ٣) تە چ دڤێت؟ · ٤) سوپاس و دووماهی.
+== تەلەفۆن | On the phone
+s Hello, this is Zana. | هالۆ، ئەز زانامە.
+s Can I speak to Ms{~.} Hill, please? | دشێم دگەل خاتوون هیلێ بئاخڤم؟
+s One moment, please. | خولەکەکێ، ژ کەرەما خۆ.
+s Could you repeat that, please? | هوین دشێن دووبارە بکەن؟
+! ب تەلەفۆنێ This is Zana بێژە، نە I'm Zana.
+i ل e-mail ناڤونیشانان ب ڤی رەنگی دخوینن: @ = at، . = dot، - = hyphen، _ = underscore. نموونە: zana@example.com = «zana at example dot com».
+x sel دەستپێکا فەرمی: | Hi Tom, | *Dear Mr{~.} Brown, | Hey!
+x sel دووماهیا بۆ هەڤالی: | *See you soon, | Yours sincerely, | Dear Zana,
+x sel ب تەلەفۆنێ: | I'm Zana. | *Hello, this is Zana. | Here Zana.
+x sel @ چاوا دهێتە خواندن؟ | dot | *at | a
+x gap Dear Sir or ___, = Madam
+x gap Can I ___ to Ms{~.} Hill, please? = speak
+x gap Please let me ___! = know
+x gap I'm ___ my way. = on
+x gap I am ___, but I cannot come. (ببوورە) = sorry
+x match Dear=هێژا; Thanks=سوپاس; See you soon=هەتا دیدارەکا نێزیک; late=درەنگ
+x ord Could|you|repeat|that|, please|? | هوین دشێن دووبارە بکەن، ژ کەرەما خۆ؟
+x ord I|have|to|see|a|doctor|. | دڤێت ئەز سەرەدانا دکتۆری بکەم.
+wr نامەیەکێ بۆ هەڤالێ خۆ بنڤیسە: شەمبی دێ بچیە سینەمایێ، دەمژمێر ٧. بپرسە کا دهێت. (٢٥ پەیڤ) = Hi Metin,#I'm going to the cinema on Saturday at seven o'clock. Do you want to come? We can meet at the station.#See you soon,#…
+
+# 37 | Comparing Things | مەزنتر، باشترین | think
+> تشتان پێکڤە هەڤبەر بکەی: bigger than؛ یێ هەرە مەزن بێژی: the biggest
+== er- یان more؟ | Comparatives
+t جۆر; رەوش; هەڤبەرکرن; رامان
+ کورت; cheap; cheap**er**; هەرزانتر
+ ب e; nice; nice**r**; جوانتر، خۆشتر
+ دەنگدار + ئێک پیت; big; big**ger**; مەزنتر
+ ب y; easy; eas**ier**; ب ساناهیتر
+ درێژ; expensive; **more** expensive; گرانتر
+b My car|*is|bigger than|your car. = ترومبێلا من ژ یا تە مەزنترە.
+s Duhok is smaller than Erbil. | دهۆک ژ هەولێرێ بچویکترە.
+s English is easier than German! | ئینگلیزی ژ ئەلمانی ب ساناهیترە!
+s This hotel is more expensive than that one. | ئەڤ هۆتێلە ژ یێ دی گرانترە.
+! ئێک ژ وان: er یان more، نە هەردوو. نەبێژە more bigger.
+r «ژ» یا کوردی = than. نە then (پاشی)!
+== یێن تایبەت | Irregular
+t رەوش; هەڤبەرکرن; یێ هەرە …; رامان
+ good; better; the best; باش، باشتر، باشترین
+ bad; worse; the worst; خراب، خرابتر، خرابترین
+ far; further; the furthest; دوور، دوورتر، دوورترین
+ many / much; more; the most; گەلەک، پتر، پترین
+== یێ هەرە … | Superlatives
+t رەوش; یێ هەرە …; رامان
+ cheap; the cheap**est**; یێ هەرە هەرزان
+ big; the big**gest**; یێ هەرە مەزن
+ easy; the eas**iest**; یێ هەرە ب ساناهی
+ expensive; the **most** expensive; یێ هەرە گران
+s Who's the tallest in your family? – My brother. | د خێزانا تە دا کی ژ هەمییان درێژترە؟ – برایێ من.
+s This is the best restaurant in the city. | ئەڤە باشترین رێستۆرانا باژێڕییە.
+s What's the most beautiful place in Kurdistan? | جوانترین جهـ ل کوردستانێ کیژە؟
+== وەکی ئێک | as … as
+s My sister is as tall as me. | خویشکا من وەکی من درێژە.
+s The bus isn't as fast as the train. | پاس وەکی شەمەندەفەرێ ب لەز نینە.
+d
+ Dilin: Which phone is better, this one or that one? | کیژ مۆبایل باشترە، ئەڤە یان ئەو؟
+ Metin: That one has a better camera, but it's more expensive. | یا دی کامیرایەکا باشتر هەیە، بەلێ گرانترە.
+ Dilin: And this one? | و ئەڤە؟
+ Metin: It's cheaper and lighter. For you it's the best! | هەرزانتر و سڤکترە. بۆ تە باشترینە!
+i tall بۆ مرۆڤ و دار و ئاڤاهیانە، long بۆ رێک، موو و دەمی: a tall man، a long street. high بۆ چیایانە: a high mountain.
+x sel cheap ➔ | more cheap | *cheaper | cheapest than
+x sel expensive ➔ | expensiver | *more expensive | most expensiver
+x sel good ➔ | gooder | more good | *better
+x sel This is ___ hotel in the city. | the good | better | *the best
+x gap Erbil is bigger ___ Duhok. = than
+x gap My brother is ___ than me. (tall) = taller
+x gap This is the ___ day of my life! (good) = best
+x gap Today is ___ than yesterday. (hot) = hotter
+x gap It's the ___ expensive car. = most
+x match better=باشتر; worse=خرابتر; the best=باشترین; bigger=مەزنتر
+x ord My|house|is|smaller|than|your|house|. | خانیێ من ژ یێ تە بچویکترە.
+x ord This|is|the|best|restaurant|. | ئەڤە باشترین رێستۆرانە.
+x de دهۆک ژ زاخۆ مەزنترە. = Duhok is bigger than Zakho.
+x de قەهوە ژ چایێ گرانترە. = Coffee is more expensive than tea.
+
+# 38 | The Past | بۆری: دوهی من چ کر؟ | coach
+> بێژی دوهی تو ل کیڤە بووی و تە چ کر؛ was / were و کارێن بۆری ب کار بینی
+== بوون: was و were | Past of "to be"
+t کەس; بەلێ; نە; رامان
+ I / he / she / it; was; wasn't; بووم، بوو
+ you / we / they; were; weren't; بووی، بووین، بوون
+s I was at home yesterday. | دوهی ئەز ل مالێ بووم.
+s The film was very good. | فیلم گەلەک باش بوو.
+s Where were you last night? – We were at the cinema. | دوهی شەڤ هوین ل کیڤە بوون؟ – ئەم ل سینەمایێ بووین.
+s Were you tired? – No, I wasn't. | تو یێ ماندی بووی؟ – نەخێر.
+== کارێن رێکوپێک: -ed | Regular verbs
+b I|*worked|yesterday. = من دوهی کار کر.
+t نڤیسین; کار; بۆری; رامان
+ پتریا کاران; work, watch; work**ed**, watch**ed**; کار کر، سەحکر
+ ب e; live, dance; live**d**, dance**d**; ژیا، سەما کر
+ نەدەنگدار + y; study, cry; stud**ied**, cr**ied**; خواند، کرە گری
+ کورت; stop, plan; stop**ped**, plan**ned**; راوەستیا، پلان دانا
+r مزگینی: د بۆری دا هەمی کەس وەکی ئێکن! I worked، she worked، they worked.
+! ed- ب سێ رەنگان دهێتە خواندن: worked «{وێکت~وێرکت}»، lived «لیڤد»، wanted «{وۆنتید~وانتید}».
+== کارێن نەرێکوپێک: ژبەر بکە | Irregular verbs
+t نوکە; بۆری; رامان; نموونە
+ go; went; چوو; I went home.
+ have; had; هەبوو; We had lunch.
+ do; did; کر; I did my homework.
+ see; saw; دیت; She saw a film.
+ eat; ate; خوار; He ate a pizza.
+ drink; drank; ڤەخوار; We drank tea.
+ buy; bought; کڕی; I bought a book.
+ come; came; هات; They came late.
+ get; got; وەرگرت; I got a letter.
+ meet; met; دیت (کەسەک); I met a friend.
+ make; made; چێکر; She made a cake.
+ write; wrote; نڤیسی; He wrote an e-mail.
+== نە و پرسیار: did | Negatives and questions
+7 بەلێ | I went to work. | ئەز چوومە سەر کاری.
+7 نە | I didn't go to work. | ئەز نەچوومە سەر کاری.
+7 پرسیار | Did you go to work? | ئەرێ تو چوویە سەر کاری؟
+7 ب پەیڤێ | When did you go to work? | تو کەنگی چوویە سەر کاری؟
+! پشتی did و didn't کار ل شێوازێ نوکەیە: I didn't **go**. نەبێژە I didn't went.
+t دەم; رامان
+ yesterday; دوهی
+ last night / last week; دوهی شەڤ / حەفتیا بۆری
+ two days ago; بەری دو رۆژان
+ in 2020; ل سالا ٢٠٢٠ێ
+== پێکڤە بخوینە | Reading
+z Last Friday was a great day! In the morning I met my friend Zana and we went to the mountains. The weather was warm and sunny. We had lunch near a small lake and I took a lot of photos. In the evening we were very tired, so we watched a film at home. I didn't do my homework, but I was very happy! | ئەینیا بۆری رۆژەکا گەلەک خۆش بوو! سپێدێ من هەڤالێ خۆ زانا دیت و ئەم چووینە چیای. کەش گەرم و رۆژ بوو. مە ل نێزیکی گۆلەکا بچویک فراڤین خوار و من گەلەک وێنە گرتن. ئێڤاری ئەم گەلەک ماندی بووین، لەوما مە ل مالێ فیلمەک سەحکر. من ئەرکێ مالێ نەکر، بەلێ ئەز گەلەک یێ کەیفخۆش بووم!
+x sel I ___ at home yesterday. | am | were | *was
+x sel They ___ to the park last week. | go | *went | gone
+x sel Did you ___ a good weekend? | had | *have | has
+x sel She didn't ___ coffee. | drank | *drink | drinks
+x gap We ___ at the cinema last night. (بووین) = were
+x gap I ___ TV yesterday. (watch) = watched
+x gap He ___ a new car last year. (buy) = bought
+x gap ___ you see Avin yesterday? = Did
+x gap two days ___ = ago
+x match went=چوو; saw=دیت; ate=خوار; bought=کڕی
+x ord I|didn't|go|to|work|yesterday|. | ئەز دوهی نەچوومە سەر کاری.
+x ord Where|were|you|last|night|? | دوهی شەڤ تو ل کیڤە بووی؟
+x de دوهی ئەز ل مالێ بووم. = I was at home yesterday. / Yesterday I was at home.
+x de من پەرتووکەک کڕی. = I bought a book.
+
+# 39 | Plans for the Future | سوبەهی: going to | jump
+> بێژی تە چ پلان هەنە ب going to؛ بڕیارا بلەز و پێشبینیێ ب will بێژی
+== going to: پلان | Plans
+p دەمێ تە پلانەک هەیە (تە بڕیار دایە)، am / is / are + going to دبێژین:
+b I|*'m going to|visit|my parents. = ئەز دێ سەرەدانا دایک و بابێن خۆ کەم.
+t کەس; نموونە; رامان
+ I; I'm going to cook.; ئەز دێ خوارنێ چێکەم.
+ he / she; She's going to travel.; ئەو دێ گەشتێ کەت.
+ we / they; We're going to move.; ئەم دێ مالێ گوهێزین.
+ نە; I'm not going to wait.; ئەز ل هیڤیێ نامینم.
+ پرسیار; Are you going to come?; تو دێ هێی؟
+s What are you going to do tomorrow? | تو سوبەهی دێ چ کەی؟
+s I'm going to learn English every day. | ئەز دێ هەر رۆژ فێری ئینگلیزی بم.
+s They're going to buy a house next year. | ئەو سالا بهێت دێ خانیەکی کڕن.
+! دگەل go پتریا جاران دو جاران ناهێتە گۆتن: I'm going to the cinema tomorrow. (نە going to go، هەرچەندە دروستە.)
+== will: نوکە بڕیار دا | Quick decisions and promises
+s I'm cold. – I'll close the window. | من سارە. – ئەز دێ پەنجەرێ گرم.
+s Don't worry, I'll help you. | خەما نەخۆ، ئەز دێ هاریکاریا تە کەم.
+s I'll call you later. | ئەز پاشی دێ تەلەفۆنێ بۆ تە کەم.
+s I think it'll rain tomorrow. | هزر دکەم سوبەهی دێ باران بارێت.
+t going to; will
+ پلانا بەری نوکە; بڕیارا نوکە، سۆز، هزر
+ I'm going to visit Avin on Friday.; Oh, Avin is ill? I'll visit her!
+r will بۆ هەمی کەسان ئێکە: I will, she will, they will. کورت: I'll، she'll. نە: won't.
+== پەیڤێن دەمی | Time words
+t پەیڤ; رامان
+ tomorrow; سوبەهی
+ next week / month / year; حەفتیا / هەیڤا / سالا بهێت
+ in two days; پشتی دو رۆژان
+ soon; د نێزیک دا
+ one day; رۆژەکێ
+d
+ Avin: What are you going to do next summer, Poya? | هاڤینا بهێت تو دێ چ کەی، پۆیا؟
+ Poya: We're going to travel to {Scotland~California}! I have the tickets. | ئەم دێ گەشتێ کەینە {سکۆتلاندێ~کالیفۆرنیایێ}! بلیت ل دەف من هەنە.
+ Avin: Really? That's wonderful! I'll buy a new suitcase. | ب راستی؟ گەلەک خۆشە! ئەز دێ چانتەیەکێ گەشتێ یێ نوو کڕم.
+ Poya: And I'll take a lot of photos. | و ئەز دێ گەلەک وێنەیان گرم.
+ Avin: I think it'll be a great holiday! | هزر دکەم دێ بێهنڤەدانەکا گەلەک خۆش بیت!
+i د ئاخفتنا بلەز دا going to وەکی «gonna» دهێتە خواندن: I'm gonna go. بهیستن گرنگە، بەلێ د نڤیسینا فەرمی دا ب کار نەئینە.
+x sel I'm ___ to visit my aunt. | go | *going | will
+x sel She ___ going to cook dinner. | are | am | *is
+x sel The phone is ringing! – I ___ answer it. | going to | *'ll | am
+x sel They ___ to come tomorrow. (نە) | don't going | *aren't going | won't
+x gap We're going ___ buy a car. = to
+x gap What ___ you going to do? = are
+x gap Don't worry, I ___ help you. (دێ) = will
+x gap See you ___ week! (بهێت) = next
+x gap I think it ___ snow tomorrow. (دێ) = will
+x match tomorrow=سوبەهی; soon=د نێزیک دا; next year=سالا بهێت; in two days=پشتی دو رۆژان
+x ord I'm|going|to|learn|English|. | ئەز دێ فێری ئینگلیزی بم.
+x ord What|are|you|going|to|do|tomorrow|? | تو سوبەهی دێ چ کەی؟
+x de ئەم دێ خوارنێ چێکەین. (پلان) = We're going to cook. / We are going to cook.
+x de ئەز دێ هاریکاریا تە کەم. (نوکە بڕیار) = I'll help you. / I will help you.
+
+# 40 | Final Test A1 | ئەزموونا دووماهیێ | fire
+> ئەزموونەکا نموونەیی ب هەر چار بەشان تەمام بکەی: گوهداری، خواندن، نڤیسین، ئاخفتن
+p ئەڤ ئەزموونە وەکی یێن راستییە: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
+== بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Listening
+p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
+h Good morning. The train to {Oxford~Boston} leaves at ten twenty from platform seven.
+h Hi Safin, this is Metin. Let's meet on Saturday at three o'clock at the station. Bye!
+h Hello, this is Doctor Hill's office. Your appointment isn't on Monday. It's on Wednesday at nine o'clock.
+h And now the weather. Tomorrow it's going to be cold and it's going to rain in the north.
+h Today only: tomatoes for just two {pounds~dollars} a kilo!
+x sel 1. Which platform is it? | platform ten | *platform seven | platform twenty
+x sel 2. Where are they going to meet? | at the café | *at the station | at the cinema
+x sel 3. When is the appointment? | on Monday | on Saturday | *on Wednesday
+x sel 4. What's the weather going to be like? | *It's going to rain. | It's going to snow. | It's going to be sunny.
+x sel 5. How much is a kilo of tomatoes? | one {pound~dollar} | *two {pounds~dollars} | twelve {pounds~dollars}
+== بەشێ ٢: خواندن (٢٥ خال، ٥ بۆ هەر ئێکێ) | Reading
+sign City {Chemist's~Pharmacy}|Mon – Fri 8 am – 6 pm|Sat 8 am – 12 pm|Sunday closed
+sign {Flat~Apartment} to rent|2 bedrooms, kitchen, balcony|{£650~$950} a month|Call {020 5550 1234~555-0134}
+z Dear Tom, it's my birthday on Saturday and I'm going to have a party. It starts at six o'clock. Can you bring some music, please? My sister is making a cake. See you soon! Sarah | -
+x sel 6. You can buy medicine there on Sunday. | true | *false
+x sel 7. The {chemist's~pharmacy} is open on Saturday at 11 am. | *true | false
+x sel 8. The {flat~apartment} has three bedrooms. | true | *false
+x sel 9. Sarah's birthday is on Saturday. | *true | false
+x sel 10. Tom should bring a cake. | true | *false
+== بەشێ ٣: نڤیسین (٢٥ خال) | Writing
+p ئیمەیلەکێ بۆ هۆتێلا City Hotel بنڤیسە (نێزیکی ٣٠ پەیڤان). هەر سێ خالان بنڤیسە: ١) تو ئەینیێ دەمژمێر ٧ێ ئێڤاری دگەهی. ٢) تە ژوورەکا دو کەسی دگەل تێشتێ دڤێت. ٣) بهای بپرسە.
+wr نامەیا خۆ ل ڤێرێ بنڤیسە: = Dear Sir or Madam,#I am going to arrive on Friday at 7 pm. I would like a double room with breakfast, please. How much is the room per night?#Thank you very much.#{Kind regards~Best regards},#…
+t خالدان; خال
+ هەر سێ خال هاتینە نڤیسین; ٣ × ٥ = ١٥
+ سلاڤ و دووماهیا فەرمی; ٥
+ رستە دروستن; ٥
+== بەشێ ٤: ئاخفتن (٢٥ خال) | Speaking
+p **ئا) خۆ بدە ناسین.** ب دەنگێ بلند بێژە: name · age · country · where you live · languages · job · hobbies (١٠ خال).
+p **ب) پرسیار بکە.** ل سەر هەر کارتەکێ پرسیارەکێ بکە (١٠ خال): time · food · family · weekend · job.
+p **پ) داخواز بکە.** ب رێز داخواز بکە (٥ خال): water · a pen.
+t کارت; نموونە
+ time; What time is it, please?
+ food; What's your {favourite~favorite} food?
+ family; Do you have any brothers or sisters?
+ weekend; What do you usually do {at the weekend~on the weekend}?
+ job; What do you do?
+ water; Can I have a glass of water, please?
+ a pen; Could you give me a pen, please?

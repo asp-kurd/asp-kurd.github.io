@@ -31,7 +31,7 @@ def load():
                 last['items'].append(a)
             elif k=='t': cur['blocks'].append(dict(k='t',head=[x.strip() for x in r.split(';')],rows=[])); mode='t'
             elif k=='d': cur['blocks'].append(dict(k='d',lines=[])); mode='d'
-            elif k in('p','r','!'): cur['blocks'].append(dict(k={'p':'p','r':'r','!':'warn'}[k],text=r))
+            elif k in('p','r','!','i'): cur['blocks'].append(dict(k={'p':'p','r':'r','!':'warn','i':'info'}[k],text=r))
             elif k=='b':
                 a,ku=r.rsplit(' = ',1); cur['blocks'].append(dict(k='b',parts=a.split('|'),ku=ku))
             elif k=='z': de,ku=sp(r); cur['blocks'].append(dict(k='z',de=de,ku='' if ku=='-' else ku))

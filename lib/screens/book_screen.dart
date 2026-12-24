@@ -135,7 +135,7 @@ class _BookScreenState extends State<BookScreen> {
         builder: (context, _) {
           // 🇬🇧 بۆ ئینگلیزی: رێزمانا ئینگلیزی (پەرتووک و پوختە یێن ئەلمانینە)
           if (ProgressService.instance.targetLang == AppLanguage.english) {
-            return const GrammarListScreen(embedded: true);
+            return const GrammarListScreen(embedded: true, top: KursBanner());
           }
           if (bookChapters.isEmpty) {
             return SafeArea(

@@ -8,7 +8,7 @@ import '../royal.dart';
 import '../services/app_settings.dart';
 import '../services/backend.dart';
 import '../services/progress_service.dart';
-import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show downloadFile, loadLockedBook, saveLockedBook, scanBook, canScan, carryToHomeScreen, platformKind;
+import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show downloadFile, loadLockedBook, saveLockedBook, scanBook, canScan, canPromptInstall, promptInstall, carryToHomeScreen, platformKind;
 import '../services/sfx.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
@@ -25,16 +25,19 @@ part 'kurs_teacher.dart';
 
 /// 📗 کتێب: پەرتووکا «Deutsch mit Poya» — ٤٠ وانە، ٣ پلان، ئەزموونێن حەفتیێ، ئەزموونا دووماهیێ و باوەرنامە.
 /// QR ـێن پەرتووکێ (?b=<وانە>) ئێکسەر وانێ ڤەدکەن.
-const kursPdf = '/books/de-a1.bin', kursProbe = '/Deutsch-mit-Poya-Probe.pdf';
+bool get _en => Kurs.book.en;
+
+/// «It's …» / «Es ist …»
+String _clk(String t) => _en ? "It's $t." : 'Es ist $t.';
 
 AppLanguage get _ui => ProgressService.instance.nativeLang;
 String _ar(Object n) => _ui == AppLanguage.badini
     ? '$n'.replaceAllMapped(RegExp(r'\d'), (m) => String.fromCharCode(0x0660 + int.parse(m[0]!)))
     : '$n';
-Future<void> _say(String t, {double rate = 1, String? gender}) => VoiceService.instance.speakText(t.trim(), AppLanguage.german, rate: rate, gender: gender);
+Future<void> _say(String t, {double rate = 1, String? gender}) => VoiceService.instance.speakText(t.trim(), Kurs.book.lang, rate: rate, gender: gender);
 
 /// «der Tisch, -e» ➔ «der Tisch» (هەمان رێک د make_ai_voices.py: kurs_texts)
-String _base(String w) => w.replaceAll(RegExp(r' \(Pl\.\)'), '').replaceAll(RegExp(r', (¨?-\S*|-)'), '');
+String _base(String w) => _en ? w : w.replaceAll(RegExp(r' \(Pl\.\)'), '').replaceAll(RegExp(r', (¨?-\S*|-)'), '');
 
 final _arRe = RegExp('[\u0620-\u06d5]');
 final _latRe = RegExp('[A-Za-zÄÖÜäöüß]');
@@ -54,7 +57,7 @@ Widget _tx(String s, {double size = 16, Color? color, FontWeight? w, TextAlign? 
   );
 }
 
-Color _gen(String w) => w.startsWith('der ')
+Color _gen(String w) => _en ? AppColors.fg12 : w.startsWith('der ')
     ? const Color(0xFF4A90FF)
     : w.startsWith('die ')
         ? const Color(0xFFFF4B7D)
@@ -66,6 +69,7 @@ Color _gen(String w) => w.startsWith('der ')
 /// QR ـا پەرتووکێ ب کامیرا ئەپی ➔ ئێکسەر وانە. بێ کامیرا: ژمارا وانێ هەلبژێرە.
 Future<void> scanKurs(BuildContext context) async {
   VoiceService.instance.stopPlayback();
+  Kurs.useTarget();
   await Kurs.load();
   var r = canScan
       ? await scanBook(const {
@@ -97,7 +101,7 @@ Future<void> scanKurs(BuildContext context) async {
                       SizedBox(
                         width: 48,
                         child: Pressable(
-                          onTap: () => Navigator.pop(ctx, '$n'),
+                          onTap: () => Navigator.pop(ctx, '${Kurs.book.code}$n'),
                           face: Kurs.done(n) ? AppColors.green : AppColors.card,
                           lip: Kurs.done(n) ? lipOf(AppColors.green) : AppColors.optionLip,
                           border: Kurs.done(n) ? null : AppColors.fg12,
@@ -116,10 +120,11 @@ Future<void> scanKurs(BuildContext context) async {
         ) ??
         '';
   }
-  final n = int.tryParse(r);
-  if (n == null || !context.mounted) return;
+  final hit = Kurs.parse(r);
+  if (hit == null || !context.mounted) return;
   Sfx.correct();
-  await Navigator.push(context, MaterialPageRoute(builder: (_) => KursLessonScreen(n: n)));
+  Kurs.book = hit.$1; // 📚 QR دبێژیت کیژ کتێبە
+  await Navigator.push(context, MaterialPageRoute(builder: (_) => KursLessonScreen(n: hit.$2)));
 }
 
 /// 📷 دوگمەیا زێڕی یا سکانکرنێ
@@ -161,6 +166,7 @@ class _KursBannerState extends State<KursBanner> {
   @override
   void initState() {
     super.initState();
+    Kurs.useTarget();
     Kurs.load().then((_) {
       if (mounted) setState(() {});
     });
@@ -168,10 +174,16 @@ class _KursBannerState extends State<KursBanner> {
 
   @override
   Widget build(BuildContext context) {
-    final done = Kurs.doneCount, p = Kurs.plan;
+    Kurs.useTarget();
+    if (Kurs.lessons.isEmpty) {
+      Kurs.load().then((_) {
+        if (mounted && Kurs.lessons.isNotEmpty) setState(() {});
+      });
+    }
+    final done = Kurs.doneCount, p = Kurs.plan, bk = Kurs.book;
     return GlowCard(
-      color: const Color(0xFF0F7A4F),
-      color2: const Color(0xFF063B27),
+      color: bk.en ? const Color(0xFF1D4FB8) : const Color(0xFF0F7A4F),
+      color2: bk.en ? const Color(0xFF0A1F52) : const Color(0xFF063B27),
       vivid: true,
       radius: 24,
       padding: const EdgeInsets.fromLTRB(14, 12, 10, 12),
@@ -181,16 +193,16 @@ class _KursBannerState extends State<KursBanner> {
       },
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
-        ClipRRect(borderRadius: BorderRadius.circular(8), child: Image.asset('assets/img/ui/buch.webp', width: 62, height: 88, fit: BoxFit.cover)),
+        ClipRRect(borderRadius: BorderRadius.circular(8), child: Image.asset(bk.cover, width: 62, height: 88, fit: BoxFit.cover)),
         const SizedBox(width: 14),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr(_ui, 'کتێب: Deutsch mit Poya', 'Buch: Deutsch mit Poya', 'Book: Deutsch mit Poya'),
+            Text(tr(_ui, 'کتێب: \u2066${bk.title}\u2069', 'Buch: ${bk.title}', 'Book: ${bk.title}'),
                 style: const TextStyle(fontFamily: 'Sarchia', fontSize: 19, fontWeight: FontWeight.w900, color: Colors.white)),
             const SizedBox(height: 4),
             Text(
                 p == null
-                    ? tr(_ui, '٤٠ وانە · ئاستا A1 · پلانا خۆ هەلبژێرە', '40 Lektionen · A1 · wähle deinen Plan', '40 lessons · A1 · choose your plan')
+                    ? tr(_ui, '٤٠ وانە · ئاستا ${bk.level} · پلانا خۆ هەلبژێرە', '40 Lektionen · ${bk.level} · wähle deinen Plan', '40 lessons · ${bk.level} · choose your plan')
                     : tr(_ui, '${_ar(done)} ژ ${_ar(40)} وانان تەمامن', '$done von 40 Lektionen fertig', '$done of 40 lessons done'),
                 style: const TextStyle(color: Color(0xEEFFFFFF), fontSize: 14.5, height: 1.5, fontWeight: FontWeight.w700)),
             if (p != null) ...[
@@ -220,6 +232,14 @@ class KursScreen extends StatefulWidget {
 
 class _KursScreenState extends State<KursScreen> {
   bool ready = Kurs.lessons.isNotEmpty;
+  Future<void> _open2(KursBook b) async {
+    setState(() {
+      Kurs.book = b;
+      pick = false;
+      ready = Kurs.lessons.isNotEmpty;
+    });
+    await _load();
+  }
   bool pick = false;
 
   @override
@@ -252,6 +272,7 @@ class _KursScreenState extends State<KursScreen> {
                       const SizedBox(height: 14),
                       ScanButton(after: () => mounted ? setState(() {}) : null),
                       const SizedBox(height: 14),
+                      if (Kurs.book.en) _editions(),
                       _levels(),
                       const SizedBox(height: 14),
                       if (Kurs.plan == null || pick) _plans() else _today(Kurs.plan!),
@@ -262,11 +283,11 @@ class _KursScreenState extends State<KursScreen> {
       );
 
   Widget _head() => Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        ClipRRect(borderRadius: BorderRadius.circular(12), child: Image.asset('assets/img/ui/buch.webp', width: 118, height: 168, fit: BoxFit.cover)),
+        ClipRRect(borderRadius: BorderRadius.circular(12), child: Image.asset(Kurs.book.cover, width: 118, height: 168, fit: BoxFit.cover)),
         const SizedBox(width: 16),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            const Text('Deutsch mit Poya', textDirection: TextDirection.ltr, style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900)),
+            Text(Kurs.book.title, textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w900)),
             const SizedBox(height: 6),
             Text(
                 tr(_ui, 'پەرتووکێ بخوینە، ل ڤێرێ گوهداری بکە و خۆ تاقی بکە. QR ـێن پەرتووکێ وانێ ل ڤێرێ ڤەدکەن.',
@@ -274,41 +295,79 @@ class _KursScreenState extends State<KursScreen> {
                     'Read the book, listen here and test yourself. The QR codes in the book open the lesson.'),
                 style: TextStyle(fontSize: 14.5, height: 1.6, color: AppColors.fg70)),
             const SizedBox(height: 10),
-            const BookDownload(),
+            BookDownload(key: ValueKey(Kurs.book.lock)),
           ]),
         ),
       ]);
 
   /// 📶 ئاست: هەر ئاستەک کتێبەکا جودا یە
-  Widget _levels() => Row(children: [
-        for (final (i, l) in const ['A1', 'A2', 'B1'].indexed) ...[
-          if (i > 0) const SizedBox(width: 10),
-          Expanded(
-            child: Container(
+  Widget _levels() {
+    final mine = [for (final b in kursBooks) if (b.lang == Kurs.book.lang) b];
+    return Row(children: [
+      for (final (i, l) in const ['A1', 'A2', 'B1'].indexed) ...[
+        if (i > 0) const SizedBox(width: 10),
+        Expanded(
+          child: () {
+            final b = mine.where((x) => x.level == l).firstOrNull, on = b != null && b.id == Kurs.book.id;
+            return Pressable(
+              onTap: b == null || on ? null : () => _open2(b),
+              face: on ? Color.alphaBlend(AppColors.gold.withValues(alpha: .18), AppColors.card) : AppColors.card,
+              lip: AppColors.optionLip,
+              border: on ? AppColors.gold : AppColors.fg12,
+              radius: 16,
+              depth: 3,
               padding: const EdgeInsets.symmetric(vertical: 9),
               alignment: Alignment.center,
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(16),
-                color: i == 0 ? AppColors.gold.withValues(alpha: .18) : AppColors.card,
-                border: Border.all(color: i == 0 ? AppColors.gold : AppColors.fg12, width: i == 0 ? 2 : 1.4),
-              ),
               child: Column(children: [
-                Text(l, style: TextStyle(fontSize: 19, height: 1.3, fontWeight: FontWeight.w900, color: i == 0 ? AppColors.goldText : AppColors.fg54)),
-                Text(i == 0 ? tr(_ui, 'ئەڤ کتێبە', 'Dieses Buch', 'This book') : tr(_ui, 'زوو دێ ئێت', 'Kommt bald', 'Coming soon'), style: TextStyle(fontSize: 12.5, color: AppColors.fg60)),
+                Text(l, style: TextStyle(fontSize: 19, height: 1.3, fontWeight: FontWeight.w900, color: on ? AppColors.goldText : (b == null ? AppColors.fg38 : AppColors.fg))),
+                Text(b == null ? tr(_ui, 'زوو دێ ئێت', 'Kommt bald', 'Coming soon') : (on ? tr(_ui, 'ئەڤ کتێبە', 'Dieses Buch', 'This book') : tr(_ui, 'ڤەکە', 'Öffnen', 'Open')),
+                    style: TextStyle(fontSize: 12.5, color: AppColors.fg60)),
               ]),
+            );
+          }(),
+        ),
+      ],
+    ]);
+  }
+
+  /// 🇬🇧 / 🇺🇸 کیژ ئینگلیزی؟
+  Widget _editions() => Padding(
+        padding: const EdgeInsets.only(bottom: 14),
+        child: Row(children: [
+          for (final (i, (id, flag, ku, en)) in const [('uk', '🇬🇧', 'بریتانی', 'British'), ('us', '🇺🇸', 'ئەمریکی', 'American')].indexed) ...[
+            if (i > 0) const SizedBox(width: 10),
+            Expanded(
+              child: Pressable(
+                onTap: () async {
+                  await Kurs.setEdition(id);
+                  await _open2(Kurs.book);
+                },
+                face: Kurs.edition == id ? Color.alphaBlend(AppColors.accent.withValues(alpha: .22), AppColors.card) : AppColors.card,
+                lip: AppColors.optionLip,
+                border: Kurs.edition == id ? AppColors.accent : AppColors.fg12,
+                radius: 16,
+                depth: 3,
+                padding: const EdgeInsets.symmetric(vertical: 10),
+                alignment: Alignment.center,
+                child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                  FlagPic(id, size: 26),
+                  const SizedBox(width: 9),
+                  Text(tr(_ui, ku, en, en), style: TextStyle(fontFamily: 'Sarchia', fontSize: 18, fontWeight: FontWeight.w900, color: Kurs.edition == id ? AppColors.fg : AppColors.fg60)),
+                ]),
+              ),
             ),
-          ),
-        ],
-      ]);
+          ],
+        ]),
+      );
 
   Widget _plans() => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Text(tr(_ui, 'رۆژێ چەند دەم هەیە؟', 'Wie viel Zeit hast du am Tag?', 'How much time a day?'), style: const TextStyle(fontFamily: 'Sarchia', fontSize: 20, fontWeight: FontWeight.w900)),
         const SizedBox(height: 10),
-        for (var i = 0; i < kursPlans.length; i += 2)
+        for (var i = 0; i < Kurs.book.plans.length; i += 2)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: Row(children: [
-              for (final (k, p) in kursPlans.skip(i).take(2).indexed) ...[
+              for (final (k, p) in Kurs.book.plans.skip(i).take(2).indexed) ...[
                 if (k > 0) const SizedBox(width: 10),
                 Expanded(
                   child: GlowCard(
@@ -334,8 +393,8 @@ class _KursScreenState extends State<KursScreen> {
             ]),
           ),
         Text(
-            tr(_ui, 'ئاستا A1 ب کێمی ٦٠ سەعەتێن خواندنێ دخوازیت. ئەگەر پتر پێ بچیت، ئاساییە.', 'A1 braucht mindestens rund 60 Lernstunden. Mehr ist völlig normal.',
-                'A1 takes at least about 60 hours. Needing more is perfectly normal.'),
+            tr(_ui, 'ئەڤ ئاستە ب کێمی ${_ar(Kurs.book.hours)} سەعەتێن خواندنێ دخوازیت. ئەگەر پتر پێ بچیت، ئاساییە.', '${Kurs.book.level} braucht mindestens rund ${Kurs.book.hours} Lernstunden. Mehr ist völlig normal.',
+                '${Kurs.book.level} takes at least about ${Kurs.book.hours} hours. Needing more is perfectly normal.'),
             style: TextStyle(fontSize: 13.5, height: 1.6, color: AppColors.fg60)),
       ]);
 
@@ -444,9 +503,9 @@ class _BookDownloadState extends State<BookDownload> {
     if (pct != null) return;
     if (ready) return saveLockedBook();
     setState(() => pct = 0);
-    final (key, err) = await Backend.instance.bookKey('de-a1');
+    final (key, err) = await Backend.instance.bookKey(Kurs.book.lock);
     var r = err ?? 'net';
-    if (key != null) r = await loadLockedBook(kursPdf, key, 'Deutsch-mit-Poya-A1.pdf', (p) => mounted ? setState(() => pct = p) : null);
+    if (key != null) r = await loadLockedBook('/books/${Kurs.book.lock}.bin', key, Kurs.book.pdfName, (p) => mounted ? setState(() => pct = p) : null);
     if (!mounted) return;
     setState(() {
       pct = null;
@@ -483,11 +542,11 @@ class _BookDownloadState extends State<BookDownload> {
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         if (Pro.open)
           _btn(ready ? Icons.save_alt_rounded : Icons.download_rounded,
-              ready ? tr(_ui, 'بەرهەڤە: پاشەکەفت بکە', 'Fertig: jetzt sichern', 'Ready: save it') : tr(_ui, 'کتێبێ داگرە (PDF، ١٠ MB)', 'Buch laden (PDF, 10 MB)', 'Download (PDF, 10 MB)'), _get)
+              ready ? tr(_ui, 'بەرهەڤە: پاشەکەفت بکە', 'Fertig: jetzt sichern', 'Ready: save it') : tr(_ui, 'کتێبێ داگرە (PDF، ~١٢ MB)', 'Buch laden (PDF, ~12 MB)', 'Download (PDF, ~12 MB)'), _get)
         else ...[
           _btn(Icons.lock_rounded, tr(_ui, 'کتێبا تەمام (Pro)', 'Ganzes Buch (Pro)', 'Full book (Pro)'), () => proGate(context, false)),
           const SizedBox(height: 8),
-          _btn(Icons.menu_book_rounded, tr(_ui, 'نموونەیا بێ پارە (PDF)', 'Gratis-Probe (PDF)', 'Free sample (PDF)'), () => downloadFile(kursProbe, 'Deutsch-mit-Poya-Probe.pdf'), gold: false),
+          _btn(Icons.menu_book_rounded, tr(_ui, 'نموونەیا بێ پارە (PDF)', 'Gratis-Probe (PDF)', 'Free sample (PDF)'), () => downloadFile(Kurs.book.probe, Kurs.book.probe.substring(1)), gold: false),
         ],
       ]);
 }
@@ -566,7 +625,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
         context,
         MaterialPageRoute(
             builder: (_) => QuizScreen(
-                  examId: 'kurs_${x.n}',
+                  examId: Kurs.exam(x.n),
                   title: fin
                       ? tr(_ui, 'ئەزموونا دووماهیێ', 'Abschlusstest', 'Final exam')
                       : x.review
@@ -753,6 +812,8 @@ class KursBlock extends StatelessWidget {
         return _tx('${b['text']}', size: 16, h: 1.75);
       case 'r':
         return _box('بیرانین', goldDeep, '${b['text']}');
+      case 'info':
+        return _box('دزانی؟', const Color(0xFF1E88E5), '${b['text']}');
       case 'warn':
         return _box('هشیار بە', const Color(0xFFE8395B), '${b['text']}');
       case 'w':
@@ -834,10 +895,10 @@ class KursBlock extends StatelessWidget {
               Column(children: [
                 SizedBox(width: 58, height: 58, child: CustomPaint(painter: _Clock('${x[0]}'))),
                 const SizedBox(height: 5),
-                _deT('Es ist ${x[1]}.', size: 13.5, align: TextAlign.center),
+                _deT(_clk('${x[1]}'), size: 13.5, align: TextAlign.center),
                 _tx('${x[2]}', size: 13, align: TextAlign.center, h: 1.4),
               ]),
-              onTap: () => _say('Es ist ${x[1]}.'),
+              onTap: () => _say(_clk('${x[1]}')),
             ),
         ]);
       case 'art':
@@ -998,7 +1059,7 @@ class KursBlock extends StatelessWidget {
   }
 
   static bool female(List<String> who, String w) {
-    if (RegExp(r'^(Frau|Avin|Dilin|Dilhin|Huda|Ärztin|Kellnerin|Verkäuferin|Chefin|Praxis|Rezeption|Lana)').hasMatch(w)) return true;
+    if (RegExp(r'^(Frau|Mrs|Ms|Woman|Shop assistant|Assistant|Bnar|Avin|Dilin|Dilhin|Huda|Ärztin|Kellnerin|Verkäuferin|Chefin|Praxis|Rezeption|Lana)').hasMatch(w)) return true;
     return w == 'B';
   }
 
@@ -1147,15 +1208,15 @@ class KursCertScreen extends StatelessWidget {
                   Image.asset('assets/img/ui/hero.webp', height: 74),
                   const SizedBox(height: 8),
                   const Text('باوەرنامە', style: TextStyle(fontFamily: 'Sarchia', fontSize: 34, fontWeight: FontWeight.w900, color: Color(0xFFFFD97A))),
-                  const Text('Zertifikat · Deutsch mit Poya', textDirection: TextDirection.ltr, style: TextStyle(color: Color(0xFFB9C9EE), fontSize: 15)),
+                  Text(Kurs.book.en ? 'Certificate · ${Kurs.book.title} · ${Kurs.book.level}' : 'Zertifikat · ${Kurs.book.title} · ${Kurs.book.level}', textDirection: TextDirection.ltr, style: const TextStyle(color: Color(0xFFB9C9EE), fontSize: 15)),
                   const SizedBox(height: 20),
                   FittedBox(
                     fit: BoxFit.scaleDown,
                     child: Text(name.isEmpty ? '________________' : name, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900, color: Colors.white)),
                   ),
                   const SizedBox(height: 10),
-                  const Text('ب سەرکەفتیانە ئەزموونا دووماهیێ یا پەرتووکا \u2066Deutsch mit Poya\u2069 دەرباز کر.',
-                      textAlign: TextAlign.center, textDirection: TextDirection.rtl, style: TextStyle(fontSize: 16, height: 1.8, color: Colors.white)),
+                  Text('ب سەرکەفتیانە ئەزموونا دووماهیێ یا پەرتووکا \u2066${Kurs.book.title} ${Kurs.book.level}\u2069 دەرباز کر.',
+                      textAlign: TextAlign.center, textDirection: TextDirection.rtl, style: const TextStyle(fontSize: 16, height: 1.8, color: Colors.white)),
                   const SizedBox(height: 14),
                   Text('$percent / 100', textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 34, fontWeight: FontWeight.w900, color: Color(0xFFFFC531))),
                   if (pikoOn) const Piko(clip: PikoClip.jump, then: PikoClip.fire, size: 130),
@@ -1176,4 +1237,63 @@ class KursCertScreen extends StatelessWidget {
       ),
     );
   }
+}
+
+/// 🇬🇧 🇺🇸 ئالا (بێ فۆنتێ ئیمۆجیان: ل هەمی مۆبایلان وەکی ئێک)
+class FlagPic extends StatelessWidget {
+  final String id;
+  final double size;
+  const FlagPic(this.id, {super.key, this.size = 26});
+  @override
+  Widget build(BuildContext context) => ClipRRect(
+        borderRadius: BorderRadius.circular(size * .16),
+        child: CustomPaint(size: Size(size * 1.45, size), painter: _FlagPainter(id == 'us')),
+      );
+}
+
+class _FlagPainter extends CustomPainter {
+  final bool us;
+  const _FlagPainter(this.us);
+  static const red = Color(0xFFC8102E), blue = Color(0xFF012169), white = Colors.white;
+
+  @override
+  void paint(Canvas canvas, Size s) {
+    final r = Offset.zero & s, w = s.width, h = s.height;
+    canvas.clipRect(r);
+    Paint p(Color c, [double sw = 0]) => Paint()
+      ..color = c
+      ..strokeWidth = sw
+      ..style = sw > 0 ? PaintingStyle.stroke : PaintingStyle.fill;
+    if (us) {
+      for (var i = 0; i < 13; i++) {
+        canvas.drawRect(Rect.fromLTWH(0, h * i / 13, w, h / 13 + .3), p(i.isEven ? red : white));
+      }
+      final c = Rect.fromLTWH(0, 0, w * .42, h * 7 / 13);
+      canvas.drawRect(c, p(const Color(0xFF3C3B6E)));
+      for (var y = 0; y < 4; y++) {
+        for (var x = 0; x < 5; x++) {
+          canvas.drawCircle(Offset(c.width * (x + .5) / 5, c.height * (y + .5) / 4), h * .028, p(white));
+        }
+      }
+      return;
+    }
+    canvas.drawRect(r, p(blue));
+    void x(Color c, double sw) {
+      canvas.drawLine(Offset.zero, Offset(w, h), p(c, sw));
+      canvas.drawLine(Offset(w, 0), Offset(0, h), p(c, sw));
+    }
+
+    void plus(Color c, double sw) {
+      canvas.drawLine(Offset(w / 2, 0), Offset(w / 2, h), p(c, sw));
+      canvas.drawLine(Offset(0, h / 2), Offset(w, h / 2), p(c, sw));
+    }
+
+    x(white, h * .2);
+    x(red, h * .07);
+    plus(white, h * .34);
+    plus(red, h * .2);
+  }
+
+  @override
+  bool shouldRepaint(_FlagPainter o) => o.us != us;
 }

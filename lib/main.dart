@@ -124,6 +124,7 @@ Future<void> main() async {
   if (myChar != null && (CastStore.customById(myChar) != null || CastStore.overrides(myChar).isNotEmpty)) {
     unawaited(CastStore.ensureImages(myChar));
   }
+  await Kurs.init();
   await Kurs.takeCarry(Uri.base.queryParameters['k']).catchError((_) {}); // 📗 پێشکەفتنا پەرتووکێ ژ Safari
   // 📲 iPhone: ئەپا سەر شاشێ ب کۆدێ لینکی هەمان هەژمار بەردەوام دکەت (نە ژ نوی)
   final handoff = Uri.base.queryParameters['h'];
@@ -217,8 +218,23 @@ class ZimanProApp extends StatelessWidget {
       'mascot' => const MascotDemo(),
       'pick' => const CharacterPickerScreen(),
       'book' => const Scaffold(body: BookScreen()),
-      'kurs' => const KursScreen(),
-      'kurslock' => KursLessonScreen(n: int.tryParse(Uri.base.queryParameters['n'] ?? '') ?? 9),
+      'kurs' => () {
+          Kurs.useTarget();
+          return const KursScreen();
+        }(),
+      'kurslock' => () {
+          final r = Kurs.parse(Uri.base.queryParameters['n'] ?? '9')!;
+          Kurs.book = r.$1;
+          return KursLessonScreen(n: r.$2);
+        }(),
+      'teach' => () {
+          final r = Kurs.parse(Uri.base.queryParameters['n'] ?? '1')!;
+          Kurs.book = r.$1;
+          return FutureBuilder<void>(
+              future: Kurs.load(),
+              builder: (_, s) => Kurs.lessons.isEmpty ? const SizedBox() : KursTeacherScreen(lesson: Kurs.lessons[r.$2 - 1], onQuiz: () {}));
+        }(),
+      'keep' => const KursKeepDemo(),
       'kurscert' => const KursCertScreen(percent: 88),
       'letters' => LetterLessonScreen(unit: appCurriculum.firstWhere((u) => u.isAlphabet)),
       'gpractice' => const _GramPracticeDemo(),
@@ -475,8 +491,10 @@ class ZimanProApp extends StatelessWidget {
 
   /// 📗 QR ـا پەرتووکێ: asp-poya.com/?b=<وانە> ➔ ئێکسەر وانە (بێ چوونا ژوور ژی)
   static Widget? _bookLink() {
-    final n = int.tryParse(Uri.base.queryParameters['b'] ?? '');
-    return n == null || n < 1 || n > 40 ? null : KursLessonScreen(n: n, exit: (_) => _start());
+    final r = Kurs.parse(Uri.base.queryParameters['b']);
+    if (r == null) return null;
+    Kurs.book = r.$1;
+    return KursLessonScreen(n: r.$2, exit: (_) => _start());
   }
 
   static Widget _start() =>

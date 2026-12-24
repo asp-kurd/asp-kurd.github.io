@@ -186,7 +186,8 @@ class GrammarBanner extends StatelessWidget {
 class GrammarListScreen extends StatefulWidget {
   /// ل ناڤ تابێ رێزمانێ (بێ AppBar)
   final bool embedded;
-  const GrammarListScreen({super.key, this.embedded = false});
+  final Widget? top;
+  const GrammarListScreen({super.key, this.embedded = false, this.top});
   @override
   State<GrammarListScreen> createState() => _GrammarListScreenState();
 }
@@ -208,6 +209,7 @@ class _GrammarListScreenState extends State<GrammarListScreen> {
         : ListView(
             padding: const EdgeInsets.fromLTRB(16, 8, 16, 40),
             children: [
+              if (widget.top != null) ...[widget.top!, const SizedBox(height: 16)],
               if (widget.embedded) ...[
                 Text(Grammar.en ? '📘 English Grammar A1' : '📘 رێزمان ل دویف وانێ',
                     textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900)),

@@ -11,8 +11,8 @@
     }));
   }
   function lesson(t) {
-    var m = /[?&]b=(\d{1,2})(?:&|#|$)/.exec(t || '');
-    return m && /asp-poya\.com|localhost|127\.0\.0\.1/.test(t) && +m[1] >= 1 && +m[1] <= 40 ? m[1] : null;
+    var m = /[?&]b=([a-z]?(?:\d-)?)(\d{1,2})(?:&|#|$)/i.exec(t || '');
+    return m && /asp-poya\.com|localhost|127\.0\.0\.1/.test(t) && +m[2] >= 1 && +m[2] <= 40 ? (m[1] + m[2]).toLowerCase() : null;
   }
   window.aspScanLesson = lesson;
   window.aspScan = function (L) {

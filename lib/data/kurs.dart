@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../models.dart';
 import '../services/progress_service.dart';
 import 'cast.dart';
 import 'exams.dart';
@@ -34,26 +35,90 @@ class KursPlan {
   int dayOf(int n) => 1 + (n - 1) * days ~/ 40;
 }
 
-/// ⏱️ A1 ب کێمی ٦٠ سەعەتان دخوازیت (Goethe: ٦٠–١٥٠) ➔ هەر پلانەک = رۆژ × خولەک ≈ ٦٠ سەعەت
-
-const kursPlans = [
-  KursPlan(120, 30, '٤ هەیڤ', '4 Monate', '4 months', 0xFF2E9E44, 0xFF14572A),
+/// ⏱️ پلان: رۆژ × خولەک ≈ سەعەتێن ئاستی (ئەلمانی A1 ≈ ٦٠، ئینگلیزی A1 ≈ ٩٠). هەمان ژمارە د پەرتووکێ دا (front.py / en_front.py)
+const _p120 = KursPlan(120, 30, '٤ هەیڤ', '4 Monate', '4 months', 0xFF2E9E44, 0xFF14572A);
+const _deA1 = [
+  _p120,
   KursPlan(90, 40, '٣ هەیڤ', '3 Monate', '3 months', 0xFF0E8F9C, 0xFF07434A),
   KursPlan(60, 60, '٢ هەیڤ', '2 Monate', '2 months', 0xFF1E63D0, 0xFF0B2A5B),
   KursPlan(40, 90, '٤٠ رۆژ', '40 Tage', '40 days', 0xFFE0590B, 0xFF8C1D0D),
 ];
+const _enA1 = [
+  KursPlan(180, 30, '٦ هەیڤ', '6 Monate', '6 months', 0xFF2E9E44, 0xFF14572A),
+  KursPlan(120, 45, '٤ هەیڤ', '4 Monate', '4 months', 0xFF0E8F9C, 0xFF07434A),
+  KursPlan(90, 60, '٣ هەیڤ', '3 Monate', '3 months', 0xFF1E63D0, 0xFF0B2A5B),
+  KursPlan(60, 90, '٢ هەیڤ', '2 Monate', '2 months', 0xFFE0590B, 0xFF8C1D0D),
+];
+
+/// 📚 هەر زمان و ئاست کتێبەکا جودا
+class KursBook {
+  /// [code]: پێشگرا QR ـێ (?b=<code><وانە>) — ئەلمانی A1 بێ پێشگرە دا پەرتووکێن چاپکری کار بکەن
+  final String id, code, level, title, cover, file;
+  final AppLanguage lang;
+  final int hours;
+  final List<KursPlan> plans;
+  const KursBook(this.id, this.code, this.lang, this.level, this.title, this.cover, this.file, this.hours, this.plans);
+  bool get en => lang == AppLanguage.english;
+
+  String get asset => id == 'de-a1' ? 'assets/kurs.json' : 'assets/kurs/$id${en ? '-${Kurs.edition}' : ''}.json';
+
+  /// فایلا قفلکری و کلیلا وێ
+  String get lock => en ? '$id-${Kurs.edition}' : id;
+  String get probe => '/$file${en ? '-${Kurs.edition.toUpperCase()}' : ''}-Probe.pdf';
+  String get pdfName => '$file-$level${en ? '-${Kurs.edition.toUpperCase()}' : ''}.pdf';
+}
+
+const kursBooks = [
+  KursBook('de-a1', '', AppLanguage.german, 'A1', 'Deutsch mit Poya', 'assets/img/ui/buch.webp', 'Deutsch-mit-Poya', 60, _deA1),
+  KursBook('en-a1', 'e', AppLanguage.english, 'A1', 'English with Poya', 'assets/img/ui/buch_en.webp', 'English-with-Poya', 90, _enA1),
+];
 
 class Kurs {
   Kurs._();
-  static List<KursLesson> lessons = [];
-  static Future<void>? _loading;
+  static KursBook book = kursBooks.first;
+  static final Map<String, List<KursLesson>> _all = {};
+  static final Map<String, Future<void>> _loads = {};
+  static List<KursLesson> get lessons => _all[book.asset] ?? const [];
+
+  /// 🇬🇧 uk · 🇺🇸 us
+  static String edition = 'uk';
+  static bool editionChosen = false;
+  static Future<void> setEdition(String e) async {
+    edition = e == 'us' ? 'us' : 'uk';
+    editionChosen = true;
+    await (_p ??= await SharedPreferences.getInstance()).setString('kurs_edition', edition);
+  }
+
+  /// کتێبا زمانێ نوکە یێ فێربوونێ (ئەگەر کتێبەک ژێ نەهاتبیتە ڤەکرن)
+  static void useTarget() {
+    final l = ProgressService.instance.targetLang;
+    if (book.lang != l) book = kursBooks.firstWhere((b) => b.lang == l, orElse: () => kursBooks.first);
+  }
+
+  /// QR: «7» ➔ ئەلمانی A1 وانە ٧ · «e7» ➔ ئینگلیزی A1 وانە ٧
+  static (KursBook, int)? parse(String? s) {
+    final m = RegExp(r'^([a-z]?(?:\d-)?)(\d{1,2})$').firstMatch((s ?? '').trim().toLowerCase());
+    if (m == null) return null;
+    final n = int.parse(m[2]!);
+    if (n < 1 || n > 40) return null;
+    for (final b in kursBooks) {
+      if (b.code == m[1]) return (b, n);
+    }
+    return null;
+  }
+
+  static Future<void> load() {
+    final b = book;
+    return _loads[b.asset] ??= _load(b.asset);
+  }
+
   static const pass = 60;
 
-  static Future<void> load() => _loading ??= _load();
-  static Future<void> _load() async {
+  static Future<void> _load(String asset) async {
     try {
-      final j = jsonDecode(CastStore.text(await rootBundle.loadString('assets/kurs.json'))) as Map<String, dynamic>;
-      lessons = [
+      _p ??= await SharedPreferences.getInstance();
+      final j = jsonDecode(CastStore.text(await rootBundle.loadString(asset))) as Map<String, dynamic>;
+      _all[asset] = [
         for (final l in j['lessons'] as List)
           KursLesson(
             (l['n'] as num).toInt(),
@@ -67,38 +132,47 @@ class Kurs {
             (l['exPage'] as num).toInt(),
           ),
       ];
-      _p = await SharedPreferences.getInstance();
     } catch (_) {
-      _loading = null; // جارەکا دی دهێتە تاقیکرن
+      _loads.remove(asset); // جارەکا دی دهێتە تاقیکرن
     }
   }
 
   static SharedPreferences? _p;
+  static Future<void> init() async {
+    _p ??= await SharedPreferences.getInstance();
+    final e = _p!.getString('kurs_edition');
+    editionChosen = e != null;
+    if (e != null) edition = e;
+  }
 
   // ───────── پلان ─────────
+  /// کلیلێن پاشەکەفتکرنێ: ئەلمانی A1 وەکی بەرێ، یێن دی ب ناڤێ کتێبێ
+  static String _k(String x) => book.id == 'de-a1' ? 'kurs_$x' : 'kurs_${book.id}_$x';
+
   static KursPlan? get plan {
-    final d = _p?.getInt('kurs_plan');
-    for (final x in kursPlans) {
+    final d = _p?.getInt(_k('plan'));
+    for (final x in book.plans) {
       if (x.days == d) return x;
     }
     return null;
   }
 
   static Future<void> setPlan(KursPlan p) async {
-    await _p?.setInt('kurs_plan', p.days);
-    if (_p?.getString('kurs_start') == null) await _p?.setString('kurs_start', DateTime.now().toIso8601String());
+    await _p?.setInt(_k('plan'), p.days);
+    if (_p?.getString(_k('start')) == null) await _p?.setString(_k('start'), DateTime.now().toIso8601String());
   }
 
   /// رۆژا چەندێ یا پلانێ (١ = رۆژا دەستپێکێ)
   static int get day {
-    final s = DateTime.tryParse(_p?.getString('kurs_start') ?? '');
+    final s = DateTime.tryParse(_p?.getString(_k('start')) ?? '');
     if (s == null) return 1;
     final now = DateTime.now();
     return DateTime.utc(now.year, now.month, now.day).difference(DateTime.utc(s.year, s.month, s.day)).inDays + 1;
   }
 
   // ───────── پێشکەفتن (دگەل ئەزموونێن دی دهێتە پاشەکەفتکرن) ─────────
-  static int? best(int n) => ProgressService.instance.examBest('kurs_$n');
+  static String exam(int n) => _k('$n');
+  static int? best(int n) => ProgressService.instance.examBest(exam(n));
   static bool done(int n) => (best(n) ?? 0) >= pass;
   static int get doneCount => lessons.where((l) => done(l.n)).length;
 
@@ -106,20 +180,25 @@ class Kurs {
   /// «3.90-4.75» = وانە ٣ ب ٩٠٪، وانە ٤ ب ٧٥٪
   static String carry() => [
         for (final l in lessons)
-          if (best(l.n) != null) '${l.n}.${best(l.n)}'
+          if (best(l.n) != null) '${book.code}${l.n}.${best(l.n)}'
       ].join('-');
 
   static Future<void> takeCarry(String? k) async {
-    if (k == null || !RegExp(r'^\d{1,2}\.\d{1,3}(-\d{1,2}\.\d{1,3})*$').hasMatch(k)) return;
+    if (k == null) return;
+    final keep = book;
     for (final x in k.split('-')) {
-      final p = x.split('.').map(int.parse).toList();
-      if (p[0] >= 1 && p[0] <= 40 && p[1] <= 100) await ProgressService.instance.saveExam('kurs_${p[0]}', p[1]);
+      final m = RegExp(r'^([a-z]?\d{1,2})\.(\d{1,3})$').firstMatch(x), r = m == null ? null : parse(m[1]);
+      final v = m == null ? 0 : int.parse(m[2]!);
+      if (r == null || v > 100) continue;
+      book = r.$1;
+      await ProgressService.instance.saveExam(exam(r.$2), v);
     }
+    book = keep;
   }
 
   /// پێنگاڤا مامۆستای یا هەر وانەیەکێ (دا ژ هەمان جهی بەردەوام ببیت)
-  static int step(int n) => _p?.getInt('kurs_step_$n') ?? 0;
-  static Future<void> setStep(int n, int s) async => _p?.setInt('kurs_step_$n', s);
+  static int step(int n) => _p?.getInt(_k('step_$n')) ?? 0;
+  static Future<void> setStep(int n, int s) async => _p?.setInt(_k('step_$n'), s);
 
   /// وانا بهێت: ئێکەم یا نە تەمام
   static KursLesson? get next {

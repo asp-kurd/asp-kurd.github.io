@@ -60,7 +60,7 @@ def end(L,ans):
     o+='<section class="fm" id="A3"><h2 class="big">دەه شاشیێن بەربەلاڤ</h2><p>ئەم ب کوردی هزر دکەین، لەوما ئەڤ شاشییە گەلەک جاران دهێنە کرن. وان ب دەنگێ بلند بخوینە.</p><div class="mis">'+''.join(f'<div><s class="g">{E(a)}</s><b class="g">{E(b)}</b><span>{mix(c)}</span></div>' for a,b,c in MIS)+f'</div><div style="text-align:center;margin-top:8mm"><img src="{piko("think",420)}" style="height:62mm"></div></section>'
     o+='<section class="fm" id="A4"><h2 class="big">بەرسڤێن راهێنانان</h2><div class="ans">'
     for l in L:
-        ex=sorted(l['ex'],key=lambda e:e.get('i',0)) if l['ex'] else [b['ex'] for b in l['blocks'] if b['k']=='ex']
+        ex=sorted(l['ex']+l['more'],key=lambda e:e.get('i',0)) if l['ex'] else [b['ex'] for b in l['blocks'] if b['k']=='ex']
         o+=f'<h4>وانە {kn(l["n"])}</h4>'+''.join(f'<p><b>{kn(i+1)}</b>{ans(e)}</p>' for i,e in enumerate(ex))
         if l['n']==40:
             o+='<h4>وانە ٤٠: دەقێن گوهداریێ</h4>'+''.join(f'<p><b>{kn(i+1)}</b><span class="g" dir="ltr">{E(x)}</span></p>' for b in l['blocks'] if b['k']=='listen' for i,x in enumerate(b['items']))

@@ -52,6 +52,8 @@ a، an، the|Articles
 بۆری: دوهی من چ کر؟|The Past
 سوبەهی: going to|Plans for the Future
 ئەزموونا دووماهیێ|Final Test'''.split('\n')
+EXTRA = [('A1', 'رێزمان ب ئێک نێرین'), ('A2', 'کارێن هەرە گرنگ'), ('A3', 'دوازدە شاشیێن بەربەلاڤ'), ('A4', 'بەرسڤێن راهێنانان'), ('A5', 'فەرهەنگۆک'), ('A6', 'باوەرنامە')]
+PG = json.load(open('pages.json')) if os.path.exists('pages.json') else {}
 dday = lambda n, d: 1 + (n - 1) * d // 40
 
 
@@ -72,12 +74,42 @@ def start(L, draft=False):
     have = {l['n'] for l in L}
     for l in L: assert TOC[l['n'] - 1].split('|')[0] == l['ku'], l['ku']
     c += '<section class="fm"><h2 class="big">ناڤەرۆک</h2><div class="toc">' + ''.join(
-        f'<a {f"""href="#L{n}" """ if n in have else ""}class="{"rv" if "پێداچوون" in k or n == 40 else ""}"><b>{kn(n)}</b><span>{mix(k)}<small>{E(e)}</small></span></a>' for n, (k, e) in enumerate((x.split('|') for x in TOC), 1)) + '</div></section>'
+        f'<a {f"""href="#L{n}" """ if n in have else ""}class="{"rv" if "پێداچوون" in k or n == 40 else ""}"><b>{kn(n)}</b><span>{mix(k)}<small>{E(e)}</small></span><i>{kn(PG.get(str(n), ""))}</i></a>' for n, (k, e) in enumerate((x.split('|') for x in TOC), 1)) + ''.join(f'<a href="#{k}"><b>+</b><span>{t}</span><i>{kn(PG.get(k, ""))}</i></a>' for k, t in EXTRA) + '</div></section>'
     return c
 
 
-def end_draft(L, ans):
-    o = '<section class="fm"><h2 class="big">بەرسڤێن راهێنانان</h2>'
+VB = """be|بوون|is|was / were;become|بوون ب|becomes|became;begin|دەستپێکرن|begins|began;break|شکاندن|breaks|broke;bring|ئینان|brings|brought;buy|کڕین|buys|bought;call|تەلەفۆنکرن|calls|called;can|شیان|can|could;close|گرتن|closes|closed;come|هاتن|comes|came;cook|خوارن چێکرن|cooks|cooked;cost|بها بوون|costs|cost;do|کرن|does|did;drink|ڤەخوارن|drinks|drank;drive|هاژۆتن|drives|drove;eat|خوارن|eats|ate;feel|هەست کرن|feels|felt;find|دیتن|finds|found;finish|خلاسکرن|finishes|finished;fly|فڕین|flies|flew;forget|ژبیرکرن|forgets|forgot;get|وەرگرتن|gets|got;give|دان|gives|gave;go|چوون|goes|went;have|هەبوون|has|had;hear|بهیستن|hears|heard;help|هاریکاری|helps|helped;know|زانین، نیاسین|knows|knew;learn|فێربوون|learns|learned;leave|ژێ چوون|leaves|left;like|حەز ژێ کرن|likes|liked;listen|گوهداریکرن|listens|listened;live|ژیان|lives|lived;look|نێڕین|looks|looked;lose|بەرزەکرن|loses|lost;love|ڤیان|loves|loved;make|چێکرن|makes|made;meet|دیتنا کەسەکی|meets|met;need|پێدڤیبوون|needs|needed;open|ڤەکرن|opens|opened;pay|پارەدان|pays|paid;play|یاریکرن|plays|played;put|دانان|puts|put;read|خواندن|reads|read;run|بەزین|runs|ran;say|گۆتن|says|said;see|دیتن|sees|saw;sell|فرۆتن|sells|sold;send|هنارتن|sends|sent;sit|روونشتن|sits|sat;sleep|نڤستن|sleeps|slept;speak|ئاخفتن|speaks|spoke;start|دەستپێکرن|starts|started;stay|مان|stays|stayed;study|خواندن (ل زانکۆیێ)|studies|studied;swim|مەلەڤانی|swims|swam;take|بردن / گرتن|takes|took;talk|ئاخفتن|talks|talked;tell|گۆتن بۆ کەسەکی|tells|told;think|هزرکرن|thinks|thought;travel|گەشتکرن|travels|{travelled~traveled};try|تاقیکرن|tries|tried;understand|تێگەهشتن|understands|understood;wait|ل هیڤیێ مان|waits|waited;walk|ب پێیان چوون|walks|walked;want|ڤیان|wants|wanted;watch|سەحکرن|watches|watched;wear|لبەرکرن|wears|wore;work|کارکرن|works|worked;write|نڤیسین|writes|wrote"""
+MIS = [('I tired.', "I'm tired.", 'am، is، are نابیت بهێنە ژبیرکرن.'), ('He work in a bank.', 'He works in a bank.', 'دگەل he، she، it پیتا s.'), ("She doesn't likes tea.", "She doesn't like tea.", "پشتی doesn't بێ s."), ('I have 25 years.', "I'm 25.", 'ژی ب to be دهێت.'), ("I'm teacher.", "I'm a teacher.", 'پیشە هەردەم a / an.'), ('Is cold today.', "It's cold today.", 'کەش هەردەم It.'), ('two childs', 'two children', 'کۆیەکا تایبەتە.'), ('a car red', 'a red car', 'رەوش بەری ناڤی دهێت.'), ('He can to swim.', 'He can swim.', 'پشتی can بێ to.'), ("I didn't went.", "I didn't go.", "پشتی didn't شێوازێ نوکە."), ('more bigger', 'bigger', 'er یان more، نە هەردوو.'), ('I go to home.', 'I go home.', 'بەری home پەیڤا to ناهێت.')]
+
+
+def end(L, ans):
+    from front import tb
+    o = '<section class="fm" id="A1"><h2 class="big">رێزمان ب ئێک نێرین</h2>'
+    o += '<h3><span>جهێناڤ</span></h3>' + tb(['رامان', 'بکەر', 'بەرکار', 'یێ …', 'to be'], [['ئەز / من', 'I', 'me', 'my', 'am'], ['تو، هوین / تە', 'you', 'you', 'your', 'are'], ['ئەو / وی', 'he', 'him', 'his', 'is'], ['ئەو / وێ', 'she', 'her', 'her', 'is'], ['ئەو (تشت)', 'it', 'it', 'its', 'is'], ['ئەم / مە', 'we', 'us', 'our', 'are'], ['ئەو / وان', 'they', 'them', 'their', 'are']])
+    o += '<h3><span>دەمێن کاری</span></h3>' + tb(['دەم', 'بەلێ', 'نە', 'پرسیار'], [['هەر رۆژ', 'He works.', "He doesn't work.", 'Does he work?'], ['نوکە', "He's working.", "He isn't working.", 'Is he working?'], ['دوهی', 'He worked.', "He didn't work.", 'Did he work?'], ['پلان', "He's going to work.", "He isn't going to work.", 'Is he going to work?'], ['بڕیار، سۆز', "I'll help.", "I won't help.", 'Will you help?']])
+    o += '<h3><span>رێزا رستێ</span></h3>' + tb(['جۆر', 'نموونە'], [['رستا ئاسایی: کەس + کار + یا مایی', 'I drink tea in the morning.'], ['دەم ل پێشیێ ژی دبیت', 'In the morning I drink tea.'], ['پرسیار: do + کەس + کار', 'Do you drink tea?'], ['پەیڤا پرسیارێ ل پێشیێ', 'When do you drink tea?'], ['always، often، never بەری کاری', 'I never drink coffee.'], ['فەرمان: بێ you', 'Sit down, please.']])
+    o += '<h3><span>in، on، at و پەیڤێن بچووک</span></h3>' + tb(['پەیڤ', 'دەم', 'جهـ'], [['at', 'at 8 o\'clock, at night', 'at home, at work, at school'], ['on', 'on Monday, on my birthday', 'on the table, on the left'], ['in', 'in May, in winter, in the morning', 'in the room, in Duhok'], ['from … to', 'from 9 to 5', 'from Duhok to Zakho']]) + '</section>'
+    v = [cfg.pick(x).split('|') for x in VB.split(';')]
+    o += f'<section class="fm" id="A2"><h2 class="big">{kn(len(v))} کارێن هەرە گرنگ</h2>' + tb(['کار', 'رامان', 'he / she / it', 'بۆری'], v).replace('<table', '<table style="break-inside:auto"') + '</section>'
+    o += '<section class="fm" id="A3"><h2 class="big">دوازدە شاشیێن بەربەلاڤ</h2><p>ئەم ب کوردی هزر دکەین، لەوما ئەڤ شاشییە گەلەک جاران دهێنە کرن. یێن دروست ب دەنگێ بلند بخوینە.</p><div class="mis">' + ''.join(f'<div><s class="g">{E(a)}</s><b class="g">{E(b)}</b><span>{mix(c)}</span></div>' for a, b, c in MIS) + f'</div><div style="text-align:center;margin-top:6mm"><img src="{piko("think",420)}" style="height:48mm"></div></section>'
+    o += '<section class="fm" id="A4"><h2 class="big">بەرسڤێن راهێنانان</h2><div class="ans">'
     for l in L:
-        o += f'<h3><span>وانە {kn(l["n"])}</span></h3><p>' + ' &nbsp; '.join(f'<b>{kn(e["i"])}.</b> {ans(e)}' for e in sorted(l['ex'], key=lambda e: e['i'])) + '</p>'
-    return o + '</section>'
+        ex = sorted(l['ex'] + l['more'], key=lambda e: e.get('i', 0)) if l['ex'] else [b['ex'] for b in l['blocks'] if b['k'] == 'ex']
+        o += f'<h4>وانە {kn(l["n"])}</h4>' + ''.join(f'<p><b>{kn(i+1)}</b>{ans(e)}</p>' for i, e in enumerate(ex))
+    o += '</div></section>'
+    W = {}
+    for l in L:
+        for b in l['blocks']:
+            for w, k in ([(x[0], x[1]) for x in b['items']] if b['k'] in ('w', 'col') else [(x[2], x[3]) for x in b['items']] if b['k'] == 'abc' else [(x[1], x[2]) for x in b['items']] if b['k'] == 'n' else []):
+                if re.search(r'[.?!]$', w): continue
+                key = re.sub(r'^(the|a|an) ', '', w).lower()
+                W.setdefault(key, (re.sub(r'^(the|a|an) ', '', w), k, l['n']))
+    o += f'<section class="fm" id="A5"><h2 class="big">فەرهەنگۆک <small>{len(W)} words</small></h2><p>هەمی پەیڤێن سەرەکی ب رێزا ئەلفوبێیا ئینگلیزی. ژمارە وانەیا وێ یە.</p><div class="wd">'
+    cur = ''
+    for k, x in sorted(W.items()):
+        if k[0].upper() != cur: cur = k[0].upper(); o += f'<h5>{cur}</h5>'
+        o += f'<div><b>{E(x[0])} <small>{x[2]}</small></b><span>{E(x[1])}</span></div>'
+    o += '</div></section>'
+    o += f'''<div class="full cert" id="A6"><div><img src="{im(V+'ui/hero.webp','hero_dark.png',900)}" style="width:70mm;background:#061230;border-radius:4mm;padding:3mm"><h1>باوەرنامە</h1><div class="g" style="font-size:15pt;color:#7788a8" dir="ltr">Certificate · English with Poya · A1</div><div class="ln"></div><p class="m">ناڤ</p><p style="font-size:14pt;margin-top:8mm">ب سەرکەفتیانە هەر ٤٠ وانێن پەرتووکا <bdi class="g">English with Poya A1</bdi> تەمام کرن.</p><p style="font:700 16pt Sa;color:#E08E0B;margin-top:5mm">خال: ........ / ١٠٠</p><img src="{piko('fire',420)}" style="height:46mm;margin-top:4mm"><p class="m" style="margin-top:2mm">رۆژ: ........................</p><p class="m" style="font-size:8pt;margin-top:3mm">ئەڤە باوەرنامەیا خۆفێربوونێ یە، نە باوەرنامەیەکا فەرمی یا ئەزموونێ.</p></div></div>'''
+    o += f'''<div class="full back"><img src="{piko('jump',620)}" style="height:80mm"><h2>دەستخۆش!</h2><p style="font-size:13pt;line-height:2">تە بناغەیەکێ باش دانا. نوکە هەر رۆژ پیچەکێ بخوینە، گوهداری بکە و باخڤە. ئاستا A2 ل هیڤیا تە یە.</p><div class="g" style="font-size:22pt;font-weight:900;margin:7mm 0" dir="ltr">Well done!</div><div style="width:34mm;margin:0 auto">{qr("https://asp-poya.com")}</div><div class="g" style="font-weight:700;font-size:13pt;color:#FFD97A;margin-top:3mm">asp-poya.com</div></div>'''
+    return o

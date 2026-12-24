@@ -27,7 +27,7 @@ List<_Item> _itemsOf(Map<String, dynamic> b) {
     's' => [for (final x in rows('items')) _Item('${x[0]}', '${x[1]}', '${x[2]}', '-')],
     'n' => [for (final x in rows('items')) _Item('${x[1]}', '${x[2]}', '${x[3]}', '-')],
     'col' => [for (final x in rows('items')) _Item('${x[0]}', '${x[1]}', '${x[3]}', '-')],
-    'clk' => [for (final x in rows('items')) _Item('Es ist ${x[1]}.', '${x[2]}', '', '-')],
+    'clk' => [for (final x in rows('items')) _Item(_clk('${x[1]}'), '${x[2]}', '', '-')],
     'abc' => [for (final x in rows('items')) _Item('${x[2]}', '${x[3]}', '', '${x[4]}')],
     'v7' => [for (final x in rows('items')) _Item('${x[1]}', '${x[2]}', '', '-')],
     _ => const [],
@@ -109,7 +109,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
 
   String _say0(_Step s) => switch (s.kind) {
         _StepKind.hello => i == 0 ? 'سلاڤ! ئەز مامۆستایێ تە مە. پەرتووکێ ڤەکە ل لاپەڕێ ${_ar(s.page)}، پێنووسەکێ بگرە و دا دەست پێ بکەین.' : '',
-        _StepKind.explain => const ['ڤێ ب هێمنی د پەرتووکێ دا بخوینە. پاشی ل نموونەیان بدە و گوهداری بکە.', 'ئەڤە گرنگە! بخوینە و د پەرتووکێ دا هێلەکێ ل بن پەیڤا سەرەکی بینە.', 'هەوڵ بدە تێبگەهی، نە ژبەر بکەی. ل پەیڤێن ئەلمانی بدە دا بخوینم.'][i % 3],
+        _StepKind.explain => const ['ڤێ ب هێمنی د پەرتووکێ دا بخوینە. پاشی ل نموونەیان بدە و گوهداری بکە.', 'ئەڤە گرنگە! بخوینە و د پەرتووکێ دا هێلەکێ ل بن پەیڤا سەرەکی بینە.', 'هەوڵ بدە تێبگەهی، نە ژبەر بکەی. ل پەیڤان بدە دا بخوینم.'][i % 3],
         _StepKind.repeat => 'ئەز دبێژم، تو ل دویف من ب دەنگێ بلند بێژە. چاڤێ تە بلا ل پەرتووکێ بیت.',
         _StepKind.check => 'پەرتووکێ بگرە! 📕 دا ببینم تە چەند ل بیرە.',
         _StepKind.dialog => 'پێشی گوهداری بکە. پاشی تو دبیە ئێک ژ وان و ئەز یێ دی.',
@@ -379,7 +379,7 @@ class _RepeatState extends State<_Repeat> with SingleTickerProviderStateMixin {
 
   @override
   Widget build(BuildContext context) {
-    final c = it.de.startsWith(RegExp(r'(der|die|das) ')) ? _gen(it.de) : AppColors.germanText;
+    final c = !_en && it.de.startsWith(RegExp(r'(der|die|das) ')) ? _gen(it.de) : AppColors.germanText;
     return Column(children: [
       Container(
         width: double.infinity,
@@ -474,7 +474,7 @@ class _RepeatState extends State<_Repeat> with SingleTickerProviderStateMixin {
             Text(it.de, textAlign: TextAlign.center, textDirection: TextDirection.ltr, style: TextStyle(fontSize: 25, fontWeight: FontWeight.w900, color: AppColors.germanText)),
             const SizedBox(height: 14),
             if (speechSupported)
-              SpeakCheck(target: it.de, lang: AppLanguage.german)
+              SpeakCheck(target: it.de, lang: Kurs.book.lang)
             else
               const Text('ل سەر ڤێ مۆبایلێ مایک نەشێت پەیڤان بناسیت. ب دەنگێ بلند بێژە و دگەل دەنگێ من هەڤبەر بکە.', textAlign: TextAlign.center, style: TextStyle(height: 1.7)),
           ]),
@@ -716,7 +716,6 @@ class KursReportScreen extends StatelessWidget {
                           IconButton(icon: Icon(Icons.volume_up_rounded, color: AppColors.accent, size: 28), onPressed: () => _say(q.audio ?? (q.explain.isNotEmpty ? q.explain : right(q)))),
                       ]),
                     ),
-                  if (needsInstall && pass) ...[const SizedBox(height: 6), const KursKeepCard()],
                 ]),
               ),
               Padding(
@@ -724,6 +723,8 @@ class KursReportScreen extends StatelessWidget {
                 child: BigButton(
                   label: pass && lesson.n < 40 ? 'باشە! وانا بهێت: ${_ar(lesson.n + 1)}' : 'باشە',
                   onPressed: () async {
+                    await showKeepSheet(context); // 📲 ئەپ ل سەر شاشێ نینە؟
+                    if (!context.mounted) return;
                     if (!await maybeShowStreak(context, replace: true) && context.mounted) Navigator.pop(context);
                   },
                 ),
@@ -740,30 +741,86 @@ class KursReportScreen extends StatelessWidget {
 /// 📲 د Safari / Chrome دا (نە ژ سەر شاشێ): دا پێشکەفتن بەرزە نەبیت
 bool get needsInstall => installGateNeeded;
 
-class KursKeepCard extends StatelessWidget {
-  const KursKeepCard({super.key});
-  @override
-  Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.all(16),
+/// 📲 پشتی هەر وانەیەکێ د براوزەری دا: «ASP ل سەر شاشێ دابنێ». «پاشی» ➔ دێ پشتی وانا بهێت دیسا دیار بیت.
+Future<void> showKeepSheet(BuildContext context, {bool demo = false}) async {
+  if (!demo && !needsInstall) return;
+  final ios = platformKind == 'ios', c = Kurs.carry();
+  if (ios && c.isNotEmpty) carryToHomeScreen(c); // پێشکەفتن دگەل ئەپی دچیت
+  await showModalBottomSheet<void>(
+    context: context,
+    isScrollControlled: true,
+    backgroundColor: Colors.transparent,
+    builder: (ctx) => Directionality(
+      textDirection: TextDirection.rtl,
+      child: Container(
+        margin: const EdgeInsets.fromLTRB(12, 0, 12, 14),
+        padding: const EdgeInsets.fromLTRB(20, 20, 20, 16),
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(20),
-          gradient: const LinearGradient(colors: [Color(0xFF14468F), Color(0xFF061230)]),
-          border: Border.all(color: AppColors.gold, width: 1.8),
+          borderRadius: BorderRadius.circular(28),
+          gradient: const LinearGradient(begin: Alignment.topRight, end: Alignment.bottomLeft, colors: [Color(0xFF17509F), Color(0xFF050E26)]),
+          border: Border.all(color: AppColors.gold, width: 2),
         ),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          const Text('📲 پێشکەفتنا خۆ بپارێزە', style: TextStyle(fontFamily: 'Sarchia', fontSize: 20, fontWeight: FontWeight.w900, color: Color(0xFFFFD97A))),
-          const SizedBox(height: 4),
-          const Text('ASP ل سەر شاشا مۆبایلێ دانە. ئەڤ ئەنجامە دگەل تە دهێت، و ئێدی ژ ناڤ ئەپی پەرتووکێ سکان دکەی.',
-              style: TextStyle(fontSize: 15, height: 1.7, color: Colors.white)),
+        child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Row(children: [
+            ClipRRect(borderRadius: BorderRadius.circular(18), child: Image.asset('assets/brand/logo.png', width: 74, height: 74)),
+            const SizedBox(width: 14),
+            const Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text('دەستخۆش! وانە خلاس بوو 👏', style: TextStyle(fontFamily: 'Sarchia', fontSize: 21, height: 1.4, fontWeight: FontWeight.w900, color: Color(0xFFFFD97A))),
+                Text('نوکە ASP ل سەر شاشا مۆبایلێ دابنێ', style: TextStyle(fontSize: 16, height: 1.6, fontWeight: FontWeight.w800, color: Colors.white)),
+              ]),
+            ),
+          ]),
           const SizedBox(height: 12),
+          for (final (ic, t) in const [
+            (Icons.verified_rounded, 'پێشکەفتنا تە بەرزە نابیت'),
+            (Icons.qr_code_scanner_rounded, 'کتێبێ ژ ناڤ ئەپی ب ئێک کلیک سکان دکەی'),
+            (Icons.notifications_active_rounded, 'هەر رۆژ وانا تە ل بیرا تە دئینیت'),
+          ])
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: Row(children: [
+                Icon(ic, color: const Color(0xFF7BE495), size: 22),
+                const SizedBox(width: 10),
+                Expanded(child: Text(t, style: const TextStyle(fontSize: 15, height: 1.6, color: Color(0xFFDCE7FF)))),
+              ]),
+            ),
+          const SizedBox(height: 8),
           BigButton(
-              label: 'نیشا من بدە چاوا',
+              label: canPromptInstall ? 'دابنێ' : 'چاوا؟ نیشا من بدە',
+              icon: canPromptInstall ? Icons.install_mobile_rounded : Icons.add_to_home_screen_rounded,
               color: AppColors.gold,
-              onPressed: () {
-                final c = Kurs.carry();
-                if (platformKind == 'ios' && c.isNotEmpty) carryToHomeScreen(c);
-                Navigator.push(context, MaterialPageRoute(builder: (_) => const InstallGateScreen()));
+              onPressed: () async {
+                // Android/Samsung: پەنجەرا دانانێ ئێکسەر؛ iPhone: رێنمایا ب وێنە
+                if (canPromptInstall && await promptInstall()) {
+                  if (ctx.mounted) Navigator.pop(ctx);
+                  return;
+                }
+                if (!ctx.mounted) return;
+                await Navigator.push(ctx, MaterialPageRoute(builder: (_) => const InstallGateScreen(closable: true)));
+                if (ctx.mounted) Navigator.pop(ctx);
               }),
+          TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('پاشی', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: Color(0xFFB9C9EE)))),
         ]),
-      );
+      ),
+    ),
+  );
+}
+
+/// 🧪 ?demo=keep
+class KursKeepDemo extends StatefulWidget {
+  const KursKeepDemo({super.key});
+  @override
+  State<KursKeepDemo> createState() => _KursKeepDemoState();
+}
+
+class _KursKeepDemoState extends State<KursKeepDemo> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => showKeepSheet(context, demo: true));
+  }
+
+  @override
+  Widget build(BuildContext context) => const Scaffold();
 }

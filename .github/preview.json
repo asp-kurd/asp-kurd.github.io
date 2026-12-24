@@ -1,15 +1,11 @@
 [
  [
-  "gpathP",
-  "demo=pathdone&theme=dark&quiet=1&pro=0",
+  "kursE",
+  "demo=kurs&target=en&theme=dark&quiet=1",
   [
    [
     "wait",
-    1
-   ],
-   [
-    "wheel",
-    5000
+    2
    ],
    [
     "shot",
@@ -17,7 +13,7 @@
    ],
    [
     "wheel",
-    4000
+    900
    ],
    [
     "shot",
@@ -26,12 +22,26 @@
   ]
  ],
  [
-  "b9",
-  "demo=kurslock&theme=dark&quiet=1&pro=0",
+  "keep",
+  "demo=keep&theme=dark&quiet=1",
   [
    [
     "wait",
     2
+   ]
+  ]
+ ],
+ [
+  "les6",
+  "demo=kurslock&n=e6&pro=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    2
+   ],
+   [
+    "shot",
+    "a"
    ],
    [
     "wheel",
@@ -39,52 +49,104 @@
    ],
    [
     "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "les15",
+  "demo=kurslock&n=e15&pro=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    2
+   ],
+   [
+    "wheel",
+    700
+   ],
+   [
+    "shot",
     "a"
    ]
   ]
  ],
  [
-  "tapP",
-  "demo=games&theme=dark&quiet=1&pro=0",
+  "qr",
+  "b=e26&quiet=1",
   [
    [
     "wait",
-    1
+    3
    ],
    [
-    "wheel",
-    620
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "teachE",
+  "demo=teach&n=e8&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    2
+   ],
+   [
+    "shot",
+    "a"
    ],
    [
     "click",
-    200,
-    810
+    150,
+    860
    ],
    [
     "wait",
-    1
+    2
    ],
    [
     "shot",
-    "a"
+    "b"
+   ],
+   [
+    "click",
+    150,
+    860
+   ],
+   [
+    "wait",
+    2
+   ],
+   [
+    "shot",
+    "c"
    ]
   ]
  ],
  [
-  "chapP",
-  "demo=book&theme=dark&quiet=1&pro=0",
+  "homeE",
+  "demo=home&reg=1&target=en&theme=dark&quiet=1",
+  []
+ ],
+ [
+  "bookE",
+  "demo=book&target=en&theme=dark&quiet=1",
   [
    [
     "wait",
     1
-   ],
+   ]
+  ]
+ ],
+ [
+  "kursD",
+  "demo=kurs&theme=dark&quiet=1",
+  [
    [
-    "wheel",
-    1500
-   ],
-   [
-    "shot",
-    "a"
+    "wait",
+    2
    ]
   ]
  ]
