@@ -9,6 +9,7 @@ on:
       - assets/curriculum.json
       - assets/exams.json
       - assets/book.json
+      - assets/kurs.json
       - assets/a1_summary.json
       - assets/grammar.json
       - assets/grammar_en.json

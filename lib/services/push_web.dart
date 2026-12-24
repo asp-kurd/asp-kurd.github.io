@@ -148,6 +148,17 @@ void prepareAdminHomeScreen() {
 /// ڤەکرنا لینکێ د هەمان پەنجەرێ دا (بۆ چوونا ژوور ب Google/Facebook)
 void openUrl(String url) => web.window.location.href = url;
 
+/// ⬇️ داگرتنا فایلەکێ (iPhone: پەڕێ پێشبینینێ ب دوگمەیا «پارڤەکرن ➔ پاشەکەفتکرن د Files دا»)
+void downloadFile(String url, String name) {
+  final a = web.HTMLAnchorElement()
+    ..href = url
+    ..download = name
+    ..target = '_blank';
+  web.document.body?.append(a);
+  a.click();
+  a.remove();
+}
+
 /// 🔗 لینکەکێ دەرەکی (Facebook، TikTok …) د پەنجەرەکا نوو دا؛ mailto:/tel: ئێکسەر
 void openExternal(String url) {
   try {

@@ -16,6 +16,7 @@ bool get isAdminPage => false;
 void prepareAdminHomeScreen() {}
 
 void openUrl(String url) {}
+void downloadFile(String url, String name) {}
 void openExternal(String url) {}
 bool get oauthOverlay => false;
 bool get inAppBrowser => false;

@@ -1,0 +1,5 @@
+img/
+*.pdf
+*.html
+fit.log
+__pycache__/

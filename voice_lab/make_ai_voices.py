@@ -210,6 +210,11 @@ def collect():
             for lang in ("de", "en"):
                 for t in (e.get(lang) or [])[:2]:
                     jobs[lang][t] = t
+    # 📗 پەرتووکا «Deutsch mit Poya» (assets/kurs.json): هەر تشتێ د وانێ دا ب تپێ دهێتە خواندن
+    kf = ROOT / "assets/kurs.json"
+    if kf.exists():
+        for t in kurs_texts(json.loads(kf.read_text(encoding="utf-8"))):
+            jobs["de"].setdefault(t, t)
     # 🧮 رستەیێن کو ئەپ ب خۆ چێدکەت (جهێناڤ، گۆهۆڕینا کاران، خشتێن رێزمانێ، ئەزموون …)
     for lang, ts in generated(cur).items():
         for t in ts:
@@ -217,6 +222,31 @@ def collect():
     for k, src in SAME_TEXT.items():
         jobs[k] = {**jobs[src], **jobs[k]}
     return jobs
+
+
+def kurs_texts(k):
+    """هەمان دەقێن kurs_screen.dart (say…) دخوینیت"""
+    out = []
+    base = lambda w: re.sub(r", (¨?-\S*|-)", "", re.sub(r" \(Pl\.\)", "", w))
+    for l in k["lessons"]:
+        for b in l["blocks"]:
+            t = b["k"]
+            if t in ("w", "s"): out += [base(x[0]) for x in b["items"]]
+            elif t in ("n", "v7"): out += [x[1] for x in b["items"]]
+            elif t == "clk": out += [f"Es ist {x[1]}." for x in b["items"]]
+            elif t == "col": out += [x[0] for x in b["items"]]
+            elif t == "abc": out += [x[2] for x in b["items"]] + [x[0] for x in b["items"]]
+            elif t == "d": out += [x[1] for x in b["lines"]]
+            elif t == "z": out += re.split(r"(?<=[.?!]) +", b["de"])
+            elif t == "mail": out += [s for p in b["body"] for s in re.split(r"(?<=[.?!]) +", p)]
+            elif t == "art": out += [y[0] for x in b["items"] for y in x[2]]
+            elif t == "b": out.append(re.sub(r"\d+\*? |\*", "", " ".join(b["parts"])))
+            elif t == "t": out += [c for r in b["rows"] for c in r if german_only(c) and "→" not in c and not c.startswith("-")]
+        for q in l["quiz"]:
+            out += [x for x in (q.get("audio"), q.get("explain")) if x]
+            a = q["answer"] if q["type"] in ("type", "order") else q["options"][q["answer"]]
+            if german_only(a) and not q.get("audio"): out.append(a)
+    return [t for t in (plain(x) for x in out) if t]
 
 
 def _strs(s):

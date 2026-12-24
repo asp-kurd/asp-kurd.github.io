@@ -1,0 +1,248 @@
+# 1 | Das Alphabet | ئەلفوبێ و دەنگ | wave
+> پیتێن ئەلمانی بخوینی و ناڤێ خۆ پیت ب پیت بێژی؛ ڤان دەنگێن کو د کوردی دا نینن بنیاسی: ä، ö، ü، ß
+p ئەلمانی ٢٦ پیت و ٤ پیتێن تایبەت هەنە. مزگینی: ئەلمانی وەکی دهێتە نڤیسین، دهێتە خواندن. ئەگەر تو ڤێ وانێ باش فێر ببی، دێ شێی هەر پەیڤەکێ بخوینی، خۆ ئەگەر رامانا وێ ژی نەزانی.
+== ئەلفوبێ | Das Alphabet
+abc A:ئا:der Apfel:سێڤ:v:apple; B:بێ:das Buch:پەرتووک:v:book; C:تسێ:der Computer:کۆمپیوتەر:v:laptop; D:دێ:das Dorf:گوند:v:village; E:ئێ:das Ei:هێک:v:egg; F:ئێف:der Fisch:ماسی:v:fish; G:گێ:das Geld:پارە:v:money; H:ها:das Haus:خانی:v:house; I:ئی:die Insel:گزیرتە:v:island; J:یۆت:die Jacke:چاکێت:v:jacket; K:کا:der Kaffee:قەهوە:v:coffee; L:ئێل:die Lampe:چرا:v:lamp; M:ئێم:die Milch:شیر:v:milk; N:ئێن:die Nase:دفن:v:nose; O:ئۆ:das Ohr:گوه:v:ear; P:پێ:die Pizza:پیتزا:v:pizza; Q:کوو:die Qualität:کوالیتی:e:💎; R:ئێر:der Regen:باران:v:rain; S:ئێس:die Sonne:رۆژ:v:sun; T:تێ:der Tisch:مێز:v:table; U:ئوو:die Uhr:دەمژمێر:v:clock; V:فاو:der Vater:باب:v:father; W:ڤێ:das Wasser:ئاڤ:v:water; X:ئیکس:das Taxi:تەکسی:v:taxi; Y:ئویپسیلۆن:das Handy:مۆبایل:v:smartphone; Z:تسێت:der Zug:شەمەندەفەر:v:train
+== چار پیتێن تایبەت | Ä, Ö, Ü, ß
+t پیت; چاوا دبێژی؟; نموونە; رامان
+ Ä ä; دەڤێ خۆ ڤەکە و «ێ» بێژە; spät; درەنگ
+ Ö ö; لێڤان گرۆڤەر بکە و «ێ» بێژە; schön; جوان
+ Ü ü; لێڤان گرۆڤەر بکە و «ی» بێژە; die Tür; دەرگەه
+ ß; هەر «س» یە (ناڤێ وێ: ئێس تسێت); groß; مەزن
+== دو پیت، ئێک دەنگ | Laute
+t نڤیسین; دەنگ; نموونە; رامان
+ ei; ئای; mein; یێ من
+ ie; ی (درێژ); sie; ئەو (مێ)
+ eu / äu; ئۆی; heute; ئەڤرۆ
+ sch; ش; die Schule; قوتابخانە
+ ch پشتی a, o, u; خ; das Buch; پەرتووک
+ ch پشتی e, i; «ش»ـەکا نەرم; ich; ئەز
+ st / sp ل دەستپێکێ; شت / شپ; die Stadt; باژێڕ
+ w; ڤ; das Wasser; ئاڤ
+ v; پتریا جاران ف; der Vater; باب
+ z; تس; die Zeit; دەم
+! s ل پێشیا دەنگدارێ دبیتە «ز»: Sonne، sie. و z قەت نابیتە «ز»؛ هەردەم «تس» ە: Zeit، zehn.
+r هەمی ناڤ (تشت، مرۆڤ، جه) ب پیتا مەزن دهێنە نڤیسین، چ ل دەستپێکێ بن یان ل ناڤەڕاستێ: Ich lese das Buch.
+== ناڤێ خۆ پیت ب پیت بێژە | Buchstabieren
+d
+ A: Wie heißen Sie? | ناڤێ هەوە چییە؟
+ B: Ich heiße Safin. | ناڤێ من سەفینە.
+ A: Wie schreibt man das? | چاوا دهێتە نڤیسین؟
+ B: S – A – F – I – N. | س – ا – ف – ی – ن.
+ A: Danke! | سوپاس!
+x sel کیژ پەیڤ ب دەنگێ «ش» دەستپێدکەت؟ | *Schule | Sonne | Zeit
+x sel «ei» چاوا دهێتە خواندن؟ | *ئای | ی | ئێ
+x sel «z» د پەیڤا Zeit دا چاوا دهێتە خواندن؟ | ز | *تس | س
+x sel کیژ پەیڤ دروست هاتییە نڤیسین؟ | das haus | *das Haus | Das haus
+x match das Buch=پەرتووک; die Uhr=دەمژمێر; der Fisch=ماسی; die Tür=دەرگەه
+x gap ناڤێ پیتا J ب ئەلمانی: ___ (یۆت / جێی) = یۆت
+
+# 2 | Begrüßung und Abschied | سلاڤ و خاترخواستن | happy
+> ل هەر دەمەکێ رۆژێ سلاڤێ بکەی؛ پرسیار بکەی «تو چاوانی؟»؛ بزانی کەنگی du و کەنگی Sie بێژی
+== سلاڤ | Begrüßung
+w Hallo! | سلاڤ! | e:👋
+w Guten Morgen! | سپێدە باش! | e:🌅
+w Guten Tag! | رۆژ باش! | e:☀️
+w Guten Abend! | ئێڤار باش! | e:🌇
+w Willkommen! | ب خێر بێی! | e:🤗
+w Grüß Gott! | سلاڤ! (باشوورێ ئەلمانیا و نەمسا) | e:⛰️
+t سلاڤ; کەنگی؟
+ Guten Morgen!; هەتا دەمژمێر ١٠–١١ێ سپێدێ
+ Guten Tag!; ژ ١١ێ هەتا ئێڤاری
+ Guten Abend!; پشتی دەمژمێر ١٨
+ Hallo!; هەمی دەمان، دگەل هەڤالان
+== خاترخواستن | Abschied
+w Tschüss! | خاترا تە! | e:👋
+w Auf Wiedersehen! | ب خاترا هەوە! (فەرمی) | e:🚪
+w Bis morgen! | هەتا سوبەهی! | e:🌤️
+w Bis später! | هەتا پاشی! | e:🕐
+w Bis bald! | هەتا دیدارەکا نێزیک! | e:🔜
+w Gute Nacht! | شەڤ باش! | e:🌙
+== تو چاوانی؟ | Wie geht's?
+s Wie geht es dir? | تو چاوانی؟ (بۆ هەڤالی)
+s Wie geht es Ihnen? | هوین چاوانن؟ (ب رێز)
+s Mir geht es gut, danke. Und dir? | ئەز باشم، سوپاس. و تو؟
+s Es geht. / Nicht so gut. | نە خرابم. / نە گەلەک باش.
+r du یان Sie؟ ژ بۆ هەڤال، خێزان و زارۆکان du (تو) بێژە. ژ بۆ کەسێن نەناس، مەزنان، ل کاری و ل دائیرێ Sie (هوین، ب رێز) بێژە. Sie هەردەم ب S ـا مەزن دهێتە نڤیسین.
+== گۆتنێن رێزێ | Höflichkeit
+w Danke! / Vielen Dank! | سوپاس! / گەلەک سوپاس! | e:🙏
+w Bitte! | فەرموو! / ژ کەرەما خۆ | e:🤲
+w Entschuldigung! | ببوورە! | e:🙇
+w Kein Problem! | چو کێشە نینە! | e:👌
+d
+ Frau Müller: Guten Morgen, Herr Koçer! Wie geht es Ihnen? | سپێدە باش، بەڕێز کۆچەر! هوین چاوانن؟
+ Herr Koçer: Danke, gut. Und Ihnen? | سوپاس، باشم. و هوین؟
+ Frau Müller: Auch gut, danke. | ئەز ژی باشم، سوپاس.
+ Herr Koçer: Auf Wiedersehen, Frau Müller! | ب خاترا هەوە، خاتوون مولەر!
+! د ئەلمانی دا دبێژین Mir geht es gut، نە Ich bin gut. یا دووێ رامانا وێ «ئەز یێ شارەزامە» یە.
+x sel دەمژمێر ٨ێ سپێدێ یە. دێ چ بێژی؟ | *Guten Morgen! | Gute Nacht! | Guten Abend!
+x sel تو بەری نڤستنێ چ دبێژی؟ | Guten Tag! | *Gute Nacht! | Hallo!
+x sel ژ دکتۆری دپرسی: | Wie geht es dir? | *Wie geht es Ihnen? | Wie heißt du?
+x gap Mir geht es ___, danke. (باش) = gut
+x gap Auf ___! (خاترخواستنا فەرمی) = Wiedersehen
+x ord Wie|geht|es|dir|? | تو چاوانی؟
+x match Bis morgen!=هەتا سوبەهی!; Tschüss!=خاترا تە!; Entschuldigung!=ببوورە!; Danke!=سوپاس!
+
+# 3 | Sich vorstellen | خۆناساندن | wave
+> ناڤ، ژی، وەلات و جهێ خۆ بێژی؛ ژ کەسەکێ نوو پرسیار بکەی
+== پرسیار و بەرسڤ | Fragen und Antworten
+t پرسیار; رامان; بەرسڤ; رامان
+ Wie heißt du?; ناڤێ تە چییە؟; Ich heiße Poya.; ناڤێ من پۆیایە.
+ Wer bist du?; تو کیی؟; Ich bin Dilin.; ئەز دلینم.
+ Wie alt bist du?; ژیێ تە چەندە؟; Ich bin 25 Jahre alt.; ژیێ من ٢٥ سالە.
+ Woher kommst du?; تو ژ کیڤەیی؟; Ich komme aus Kurdistan.; ئەز ژ کوردستانێ مە.
+ Wo wohnst du?; تو ل کیڤە دژی؟; Ich wohne in Duhok.; ئەز ل دهۆکێ دژیم.
+ Was sprichst du?; تو ب کیژ زمانان دئاخڤی؟; Ich spreche Kurdisch und ein bisschen Deutsch.; ئەز ب کوردی و پیچەکێ ب ئەلمانی دئاخڤم.
+== هەمان پرسیار ب رێز | mit „Sie“
+s Wie heißen Sie? | ناڤێ هەوە چییە؟
+s Woher kommen Sie? | هوین ژ کیڤەنە؟
+s Wo wohnen Sie? | هوین ل کیڤە دژین؟
+== وەلات و زمان | Länder und Sprachen
+t وەلات; رامان; زمان; رامان
+ Kurdistan; کوردستان; Kurdisch; کوردی
+ der Irak; عیراق; Arabisch; عەرەبی
+ Deutschland; ئەلمانیا; Deutsch; ئەلمانی
+ Österreich; نەمسا; Deutsch; ئەلمانی
+ die Türkei; تورکیا; Türkisch; تورکی
+ Syrien; سووریا; Arabisch; عەرەبی
+ England; ئینگلتەرا; Englisch; ئینگلیزی
+r بۆ وەلاتان aus بێژە: aus Kurdistan، aus Deutschland. هندەک وەلاتان ئارتیکل هەیە: aus dem Irak، aus der Türkei، aus der Schweiz.
+b 1 Ich|2* komme|aus Kurdistan = ئەز ژ کوردستانێ مە.
+p د رستا ئەلمانی دا کار (komme) هەردەم ل جهێ دووێ یە. ئەڤە یاسایا هەری گرنگە؛ دێ گەلەک جاران بینی.
+== پێکڤە بخوینە | Beispiel
+z Hallo! Ich heiße Safin. Ich bin 22 Jahre alt. Ich komme aus Kurdistan, aus Duhok. Jetzt wohne ich in Berlin. Ich spreche Kurdisch, Arabisch und ein bisschen Deutsch. Und du? | سلاڤ! ناڤێ من سەفینە. ژیێ من ٢٢ سالە. ئەز ژ کوردستانێ مە، ژ دهۆکێ. نوکە ئەز ل بەرلینێ دژیم. ئەز ب کوردی، عەرەبی و پیچەکێ ب ئەلمانی دئاخڤم. و تو؟
+! ژی ب بوونێ (sein) دهێتە گۆتن: Ich bin 25 Jahre alt. نەبێژە Ich habe 25 Jahre.
+x gap Ich ___ Poya. (heißen) = heiße
+x gap Ich komme ___ Kurdistan. = aus
+x gap Ich wohne ___ Berlin. = in
+x gap ___ heißt du? = Wie
+x gap ___ wohnst du? = Wo
+x ord Woher|kommst|du|? | تو ژ کیڤەیی؟
+x sel Wie alt bist du? | Ich habe 30 Jahre. | *Ich bin 30 Jahre alt. | Ich komme 30 Jahre.
+x de ئەز ل دهۆکێ دژیم. = Ich wohne in Duhok.
+
+# 4 | Zahlen 0–20 | ژمارە ٠ هەتا ٢٠ | coach
+> هەتا بیستێ بژمێری؛ ژمارا تەلەفۆنا خۆ بێژی؛ بهایێ تشتەکێ بپرسی
+== ٠ هەتا ١٢: ژبەر بکە | 0–12
+n 0 null سفر; 1 eins ئێک; 2 zwei دوو; 3 drei سێ; 4 vier چار; 5 fünf پێنج; 6 sechs شەش; 7 sieben حەفت; 8 acht هەشت; 9 neun نەه; 10 zehn دەه; 11 elf یازدە; 12 zwölf دوازدە
+== ١٣ هەتا ٢٠: ژمارە + zehn | 13–20
+n 13 dreizehn سێزدە; 14 vierzehn چاردە; 15 fünfzehn پازدە; 16 sechzehn شازدە; 17 siebzehn حەڤدە; 18 achtzehn هەژدە; 19 neunzehn نۆزدە; 20 zwanzig بیست
+! دو ژمارە کورت دبن: sechs ➔ sechzehn (s ناچیت) و sieben ➔ siebzehn (en ناچیت).
+r د تەلەفۆنێ دا گەلەک جاران ل جهێ zwei دبێژن zwo (تسڤۆ)، دا دگەل drei تێکەل نەبیت.
+== د ژیانا رۆژانە دا | Im Alltag
+s Wie ist deine Telefonnummer? | ژمارا تەلەفۆنا تە چەندە؟
+s Meine Nummer ist 0170 – 12 34 56. | ژمارا من ٠١٧٠ – ١٢ ٣٤ ٥٦ ە.
+s Wie viel kostet das? | بهایێ ڤێ چەندە؟
+s Das kostet fünf Euro. | بهایێ وێ پێنج یۆرۆیە.
+s Wie viele Kinder hast du? – Zwei. | تە چەند زارۆک هەنە؟ – دوو.
+d
+ A: Entschuldigung, wie viel kostet der Kaffee? | ببوورە، بهایێ قەهوێ چەندە؟
+ B: Drei Euro, bitte. | سێ یۆرۆ، ژ کەرەما خۆ.
+ A: Und das Wasser? | و ئاڤ؟
+ B: Zwei Euro. Zusammen fünf Euro. | دو یۆرۆ. پێکڤە پێنج یۆرۆ.
+ A: Hier, bitte. | فەرموو.
+x match sieben=٧; zwölf=١٢; siebzehn=١٧; zwanzig=٢٠
+x sel ١٦ ب ئەلمانی چییە؟ | sechszehn | *sechzehn | sechzig
+x sel ١١ ب ئەلمانی چییە؟ | einszehn | zehneins | *elf
+x gap drei + vier = ___ = sieben
+x gap zehn + acht = ___ = achtzehn
+x gap zwanzig – fünf = ___ = fünfzehn
+x ord Wie|viel|kostet|das|? | بهایێ ڤێ چەندە؟
+x de بهایێ وێ دەه یۆرۆیە. = Das kostet zehn Euro.
+
+# 5 | Zahlen 21–100 | ژمارە ٢١ هەتا ١٠٠ | think
+> ژمارێن مەزن بخوینی؛ بهایان ب یۆرۆ و سەنت تێبگەهی
+== یاسا: ئێک و بیست | einundzwanzig
+p د کوردی دا دبێژین «بیست و ئێک». د ئەلمانی دا بەروڤاژییە: پێشیێ ژمارا بچویک، پاشی und، پاشی یا مەزن. هەمی ب ئێک پەیڤ دهێتە نڤیسین.
+b ein|und|zwanzig = ٢١: ئێک و بیست
+t ژمارە; ئەلمانی; هزر بکە
+ 21; einundzwanzig; ١ و ٢٠
+ 32; zweiunddreißig; ٢ و ٣٠
+ 45; fünfundvierzig; ٥ و ٤٠
+ 67; siebenundsechzig; ٧ و ٦٠
+ 99; neunundneunzig; ٩ و ٩٠
+== دەهان | Zehner
+n 10 zehn دەه; 20 zwanzig بیست; 30 dreißig سیه; 40 vierzig چل; 50 fünfzig پێنجی; 60 sechzig شێست; 70 siebzig حەفتێ; 80 achtzig هەشتێ; 90 neunzig نۆت; 100 hundert سەد
+! dreißig ب ß دهێت، نە ب z. و eins د ناڤ ژمارێ دا دبیتە ein: einundzwanzig.
+== پارە و بها | Preise
+s Das kostet 2,50 €. (zwei Euro fünfzig) | بهایێ وێ دو یۆرۆ و پێنجی سەنتە.
+s Das macht 18,90 €. (achtzehn Euro neunzig) | هەمی دبیتە ١٨ یۆرۆ و نۆت سەنت.
+s Ich bin 34 Jahre alt. (vierunddreißig) | ژیێ من ٣٤ سالە.
+s Ich wohne in der Schulstraße 27. (siebenundzwanzig) | ئەز ل کۆلانا Schulstraße دژیم، ژمارە ٢٧.
+r 100 = hundert یان einhundert، 200 = zweihundert، 1000 = tausend. سال: 2026 = zweitausendsechsundzwanzig.
+x sel ٢٤ چییە؟ | zwanzigvier | *vierundzwanzig | vierzehn
+x sel siebenundfünfzig چەندە؟ | ٧٥ | *٥٧ | ٥٠٧
+x sel ٣٠ چاوا دهێتە نڤیسین؟ | dreizig | *dreißig | dreizehn
+x match einundvierzig=٤١; vierzehn=١٤; achtundachtzig=٨٨; sechzig=٦٠
+x gap 21 = ein___zwanzig = und
+x gap zwanzig + dreißig = ___ = fünfzig
+x gap hundert – zehn = ___ = neunzig
+x de ژیێ من ٣٠ سالە. = Ich bin dreißig Jahre alt. / Ich bin 30 Jahre alt.
+
+# 6 | Pronomen und „sein“ | جێناڤ و کارێ sein (بوون) | talk
+> بێژی «ئەز ...م، تو ...ی، ئەو ...ە» ب ئەلمانی؛ کەسان و تشتان سالۆخ بدەی
+== جێناڤێن کەسی | Personalpronomen
+p جێناڤ جهێ ناڤی دگریت دا ناڤ دووبارە نەبیت: Poya ist hier. Er ist Lehrer.
+t جێناڤ; رامان; sein; رامان
+ ich; ئەز; bin; ...م
+ du; تو; bist; ...ی
+ er / sie / es; ئەو (نێر / مێ / بێلایەن); ist; ...ە
+ wir; ئەم; sind; ...ین
+ ihr; هوین (هەڤال); seid; ...ن
+ sie / Sie; ئەو (کۆ) / هوین (ب رێز); sind; ...ن
+! سێ sie هەنە: sie ist = ئەو (مێ)، sie sind = ئەو (کۆ)، Sie sind = هوین (ب رێز، ب S ـا مەزن). کار دێ بۆ تە بێژیت کیژە.
+== نموونە | Beispiele
+s Ich bin Poya. Ich bin Lehrer. | ئەز پۆیامە. ئەز مامۆستامە.
+s Du bist sehr nett. | تو گەلەک یێ دلۆڤانی.
+s Sie ist müde. | ئەو یا وەستیایە.
+s Wir sind zu Hause. | ئەم ل مالن.
+s Seid ihr fertig? | ئەرێ هوین یێ بەرهەڤن؟
+s Sind Sie Frau Müller? | ئەرێ هوین خاتوون مولەرن؟
+== سالۆخ | Adjektive
+w müde | وەستیای | e:😴
+w glücklich | کەیفخۆش | e:😊
+w krank | نەخۆش | e:🤒
+w neu | نوو | e:✨
+w groß | مەزن | e:🐘
+w klein | بچویک | e:🐭
+r نەرێنی: nicht زێدە بکە. Ich bin nicht müde. = ئەز نە یێ وەستیایمە.
+7 نوکە | Ich bin zu Hause. | ئەز ل مالم.
+7 نەرێنی | Ich bin nicht zu Hause. | ئەز نە ل مالم.
+7 پرسیار | Bist du zu Hause? | ئەرێ تو ل مالی؟
+7 بۆری | Ich war zu Hause. | ئەز ل مال بووم.
+! پیشە بێ ئارتیکل دهێت: Ich bin Lehrer. نە Ich bin ein Lehrer.
+x gap Ich ___ müde. = bin
+x gap Du ___ nett. = bist
+x gap Safin ___ krank. = ist
+x gap Wir ___ in Duhok. = sind
+x gap ___ ihr zu Hause? = Seid
+x sel Dilin und Zana ___ hier. | ist | *sind | seid
+x ord Ich|bin|nicht|müde|. | ئەز نە یێ وەستیایمە.
+x de ئەم ژ کوردستانێ نە. (ژ = aus) = Wir sind aus Kurdistan. / Wir kommen aus Kurdistan.
+
+# 7 | Wiederholung 1 | پێداچوونا ١: وانێن ١–٦ | gift
+> هەمی تشتێن حەفتیا ئێکێ بزڤڕینی؛ خۆ تاقی بکەی
+rev 1 پیت و دەنگ: ä، ö، ü، ß; 2 سلاڤ و خاترخواستن; 3 ناڤ، ژی، وەلات، جه; 4 ژمارە ٠–٢٠; 5 ژمارە ٢١–١٠٠; 6 جێناڤ + sein
+== دیالۆگ: ل کۆرسا ئەلمانی | Im Deutschkurs
+d
+ Safin: Hallo! Ich bin Safin. Wie heißt du? | سلاڤ! ئەز سەفینم. ناڤێ تە چییە؟
+ Dilin: Hallo, Safin! Ich heiße Dilin. Woher kommst du? | سلاڤ سەفین! ناڤێ من دلینە. تو ژ کیڤەیی؟
+ Safin: Ich komme aus Duhok. Und du? | ئەز ژ دهۆکێ مە. و تو؟
+ Dilin: Aus Zaxo. Aber jetzt wohne ich in Köln. | ژ زاخۆ. بەلێ نوکە ل کۆلنێ دژیم.
+ Safin: Wie alt bist du? | ژیێ تە چەندە؟
+ Dilin: Ich bin einundzwanzig. Und du? | ژیێ من بیست و ئێکە. و تو؟
+ Safin: Ich bin neunzehn. | ژیێ من نۆزدەیە.
+ Dilin: Freut mich! Bis morgen! | ئەز کەیفخۆش بووم ب ناسینا تە! هەتا سوبەهی!
+r Freut mich! = کەیفخۆش بووم ب ناسینا تە. گەلەک جاران پشتی ناڤی دهێتە گۆتن.
+x gap Hallo! Ich ___ Dilin. (heißen) = heiße
+x gap Woher ___ du? (kommen) = kommst
+x gap Er ___ Lehrer. = ist
+x gap Wie geht es ___? (تو) = dir
+x sel ١٧ چییە؟ | siebenzehn | *siebzehn | siebzig
+x sel «ب خاترا هەوە» یا فەرمی: | Tschüss! | *Auf Wiedersehen! | Bis bald!
+x sel Safin ist 19. Wie alt ist er? | neunzig | *neunzehn | neun
+x sel Wo wohnt Dilin jetzt? (ژ دیالۆگێ) | in Duhok | in Zaxo | *in Köln
+x ord Ich|wohne|jetzt|in|Köln|. | ئەز نوکە ل کۆلنێ دژیم.
+x ord Wie|alt|bist|du|? | ژیێ تە چەندە؟
+x de ناڤێ من ... ە. ئەز ژ کوردستانێ مە. = Ich heiße … . Ich komme aus Kurdistan.
+x match müde=وەستیای; krank=نەخۆش; neu=نوو; klein=بچویک

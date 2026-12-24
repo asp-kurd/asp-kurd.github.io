@@ -17,6 +17,7 @@ import 'friends_screen.dart';
 import 'games/game_session.dart';
 import 'games/games_hub.dart';
 import 'jobs_screen.dart';
+import 'kurs_screen.dart';
 import 'lesson_screen.dart';
 import 'path_view.dart';
 import 'dart:math' show min;
@@ -347,7 +348,11 @@ class _LearnPathState extends State<_LearnPath> {
         if (SocialService.instance.available == true) const FriendsTile(),
         const SizedBox(height: 8),
         // 🇩🇪 تاقیکرنا ئاستی و ئەزموونا A1 یێن ئەلمانینە
-        if (p.targetLang == AppLanguage.german) ...[_examCards(context, p), const SizedBox(height: 12)],
+        if (p.targetLang == AppLanguage.german) ...[
+          if (n == AppLanguage.badini) ...[const KursBanner(), const SizedBox(height: 12)],
+          _examCards(context, p),
+          const SizedBox(height: 12),
+        ],
         ...buildPathItems(context, currentKey: _curKey),
         Padding(
           padding: const EdgeInsets.only(top: 18),

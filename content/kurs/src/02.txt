@@ -1,0 +1,243 @@
+# 8 | Das Verb „haben“ | کارێ haben (هەبوون) | gift
+> بێژی چ تە هەیە و چ نینە؛ برسیبوون و تێهنیبوونێ بێژی
+== haben ل نوکە | Präsens
+t کەس; haben; رامان
+ ich; habe; من هەیە
+ du; hast; تە هەیە
+ er / sie / es; hat; وی / وێ هەیە
+ wir; haben; مە هەیە
+ ihr; habt; هەوە هەیە
+ sie / Sie; haben; وان هەیە / هەوە هەیە
+! د du و er دا پیتا b ناچیت: du hast، er hat. نە du habst، er habt.
+== نموونە | Beispiele
+s Ich habe ein Auto. | من ترومبێلەک هەیە.
+s Hast du Zeit? | ئەرێ دەمێ تە هەیە؟
+s Er hat eine Schwester. | وی خویشکەک هەیە.
+s Wir haben zwei Kinder. | مە دو زارۆک هەنە.
+s Habt ihr Fragen? | ئەرێ هەوە پرسیار هەنە؟
+s Haben Sie einen Termin? | ئەرێ هەوە ژڤان هەیە؟
+== haben ل جهێ «ئەز ...م» | Hunger, Durst …
+w Ich habe Hunger. | ئەز یێ برسیمە. | e:🍽️
+w Ich habe Durst. | ئەز یێ تێهنیمە. | v:waterglass
+w Ich habe Angst. | ئەز دترسم. | e:😨
+w Ich habe Zeit. | دەمێ من هەیە. | v:clock
+! نەبێژە Ich bin Hunger. د ئەلمانی دا «برسیبوون» مرۆڤی هەیە: Ich habe Hunger.
+== من نینە: kein / keine | Negation
+s Ich habe kein Geld. | پارێ من نینە.
+s Ich habe keine Zeit. | دەمێ من نینە.
+s Er hat keinen Hunger. | ئەو یێ برسی نینە.
+r بۆ «نینە» دگەل ناڤی kein دبێژین: das ➔ kein، die ➔ keine، der ➔ keinen. دێ د وانا ١٢ دا ب هوورکی خوینی.
+d
+ Avin: Poya, hast du Hunger? | پۆیا، تو یێ برسییی؟
+ Poya: Ja, ich habe Hunger. Und du? | بەلێ، ئەز یێ برسیمە. و تو؟
+ Avin: Ich habe Durst. Haben wir Tee? | ئەز یا تێهنیمە. ئەرێ مە چای هەیە؟
+ Poya: Ja, wir haben Tee und Brot. | بەلێ، مە چای و نان هەیە.
+x gap Ich ___ ein Auto. = habe
+x gap ___ du Zeit? = Hast
+x gap Avin ___ Durst. = hat
+x gap Wir ___ zwei Kinder. = haben
+x gap ___ ihr Hunger? = Habt
+x sel ئەز یێ برسیمە. | Ich bin Hunger. | *Ich habe Hunger. | Ich habe hungrig.
+x sel Ich habe ___ Zeit. | kein | *keine | nicht
+x de من ترومبێلەک هەیە. = Ich habe ein Auto.
+
+# 9 | Wochentage und Tageszeiten | رۆژێن حەفتیێ و دەمێن رۆژێ | coach
+> رۆژان بێژی؛ بێژی کەنگی کار دکەی و کەنگی بێهنڤەدایی
+== رۆژێن حەفتیێ | Die Wochentage
+w der Montag | دووشەمبی | e:1️⃣
+w der Dienstag | سێشەمبی | e:2️⃣
+w der Mittwoch | چارشەمبی | e:3️⃣
+w der Donnerstag | پێنجشەمبی | e:4️⃣
+w der Freitag | ئەینی | e:5️⃣
+w der Samstag | شەمبی | e:6️⃣
+w der Sonntag | ئێکشەمبی | e:7️⃣
+w das Wochenende | دووماهیا حەفتیێ | e:🎉
+== دەمێن رۆژێ | Die Tageszeiten
+t دەم; رامان; دگەل am / in
+ der Morgen; سپێدە; am Morgen
+ der Vormittag; بەری نیڤرۆ; am Vormittag
+ der Mittag; نیڤرۆ; am Mittag
+ der Nachmittag; پشتی نیڤرۆ; am Nachmittag
+ der Abend; ئێڤار; am Abend
+ die Nacht; شەڤ; in der Nacht
+r بۆ رۆژان و دەمێن رۆژێ am دبێژین: am Montag، am Abend. بتنێ شەڤ ب in der دهێت: in der Nacht.
+== ئەڤرۆ، سوبەهی، دوهی | Zeitwörter
+w heute | ئەڤرۆ | -
+w morgen | سوبەهی | -
+w übermorgen | دووسوبەهی | -
+w gestern | دوهی | -
+w vorgestern | پێرێ | -
+w jetzt | نوکە | -
+== رستە | Sätze
+s Welcher Tag ist heute? – Heute ist Montag. | ئەڤرۆ چ رۆژە؟ – ئەڤرۆ دووشەمبیە.
+s Am Montag arbeite ich. | رۆژا دووشەمبی ئەز کار دکەم.
+s Am Sonntag habe ich frei. | رۆژا ئێکشەمبی ئەز بێهنڤەدایمە.
+s Bis Freitag! | هەتا ئەینیێ!
+b 1 Am Montag|2* arbeite|3 ich = رۆژا دووشەمبی ئەز کار دکەم.
+p سەحکە: ئەگەر دەم ل پێشیێ بیت، کار هەر ل جهێ دووێ دمینیت، و بکەر (ich) دچیتە پشتی کاری.
+! نەبێژە Am Montag ich arbeite. کار ل جهێ دووێ یە: Am Montag arbeite ich.
+x gap Heute ist Montag. Morgen ist ___. = Dienstag
+x gap Heute ist Freitag. Gestern war ___. = Donnerstag
+x gap ___ Samstag habe ich frei. = Am
+x gap ___ der Nacht schlafe ich. = In
+x sel Wochenende = | Montag und Dienstag | *Samstag und Sonntag | Freitag
+x ord Am|Montag|arbeite|ich|. | رۆژا دووشەمبی ئەز کار دکەم.
+x match heute=ئەڤرۆ; gestern=دوهی; morgen=سوبەهی; jetzt=نوکە
+x de ئەڤرۆ ئێکشەمبیە. = Heute ist Sonntag.
+
+# 10 | Monate und Jahreszeiten | هەیڤ و وەرز | happy
+> هەیڤ و وەرزان بێژی؛ رۆژا ژدایکبوونا خۆ بێژی
+== وەرز | Die Jahreszeiten
+w der Frühling | بهار | e:🌷
+w der Sommer | هاڤین | e:🏖️
+w der Herbst | پاییز | e:🍂
+w der Winter | زڤستان | e:⛄
+== دوازدە هەیڤ | Die zwölf Monate
+n 1 Januar کانوونا دووێ; 2 Februar شوبات; 3 März ئادار; 4 April نیسان; 5 Mai ئایار; 6 Juni حوزەیران; 7 Juli تیرمەه; 8 August تەباخ; 9 September ئیلوون; 10 Oktober چریا ئێکێ; 11 November چریا دووێ; 12 Dezember کانوونا ئێکێ
+r هەمی هەیڤ و وەرز نێرن (der). بۆ «د ... دا» im دبێژین: im Mai، im Sommer.
+== رۆژا ژدایکبوونێ | Geburtstag
+s Wann hast du Geburtstag? | رۆژا ژدایکبوونا تە کەنگییە؟
+s Ich habe im Mai Geburtstag. | رۆژا ژدایکبوونا من د ئایارێ دایە.
+s Ich habe am 3. Mai Geburtstag. (am dritten Mai) | رۆژا ژدایکبوونا من ٣ێ ئایارێ یە.
+s Alles Gute zum Geburtstag! | رۆژا ژدایکبوونا تە پیرۆز بیت!
+t رێزبەند; چاوا؟; نموونە
+ 1. – 19.; ژمارە + te; am zweiten, am fünften, am zehnten
+ 20. – 31.; ژمارە + ste; am zwanzigsten, am einunddreißigsten
+ تایبەت; ژبەر بکە; am ersten (1.), am dritten (3.), am siebten (7.)
+== وەرز و کەش | Sätze
+s Im Winter ist es kalt. | د زڤستانێ دا سارە.
+s Im Sommer ist es heiß. | د هاڤینێ دا گەرمە.
+s Welcher Monat ist jetzt? – Jetzt ist März. | نوکە کیژ هەیڤە؟ – نوکە ئادارە.
+d
+ Huda: Wann hast du Geburtstag, Metin? | مەتین، رۆژا ژدایکبوونا تە کەنگییە؟
+ Metin: Im Juli. Und du? | د تیرمەهێ دا. و تو؟
+ Huda: Heute! | ئەڤرۆ!
+ Metin: Oh! Alles Gute zum Geburtstag! | ئۆو! رۆژا ژدایکبوونا تە پیرۆز بیت!
+x gap ___ Winter ist es kalt. = Im
+x gap Nach April kommt ___. = Mai
+x gap Vor Dezember kommt ___. = November
+x sel هەیڤێن هاڤینێ: | März, April, Mai | *Juni, Juli, August | Oktober, November
+x sel Ich habe ___ Mai Geburtstag. | am | *im | um
+x match Frühling=بهار; Sommer=هاڤین; Herbst=پاییز; Winter=زڤستان
+x ord Wann|hast|du|Geburtstag|? | رۆژا ژدایکبوونا تە کەنگییە؟
+x de د هاڤینێ دا گەرمە. = Im Sommer ist es heiß. / Im Sommer ist es warm.
+
+# 11 | der, die, das | ئارتیکلێن دیار | think
+> رەگەزێ ناڤان بنیاسی؛ ژ دووماهیا پەیڤێ بزانی کا der، die یان das ە
+p هەر ناڤەکێ ئەلمانی رەگەزەک هەیە: نێر، مێ یان بێلایەن. رەگەز پتریا جاران ژ رامانێ ناهێتە زانین: کچ (das Mädchen) بێلایەنە! لەوما ناڤی و ئارتیکلێ پێکڤە ژبەر بکە.
+art der:نێر:der Mann=زەلام,der Tisch=مێز,der Hund=سەگ,der Apfel=سێڤ|die:مێ:die Frau=ژن,die Tasche=چانتە,die Katze=پشیک,die Sonne=رۆژ|das:بێلایەن:das Kind=زارۆک,das Buch=پەرتووک,das Auto=ترومبێل,das Haus=خانی|die:کۆ:die Männer=زەلام,die Frauen=ژن,die Kinder=زارۆک,die Bücher=پەرتووک
+r د کۆ دا هەمی die نە: der Mann ➔ die Männer، das Kind ➔ die Kinder.
+== ژ دووماهیا پەیڤێ بزانە | Endungen
+t رەگەز; دووماهی; نموونە; رامان
+ die; -ung, -heit, -keit, -schaft, -ion; die Wohnung, die Freiheit; خانی (شوقە)، ئازادی
+ das; -chen, -lein; das Mädchen, das Brötchen; کچ، سەموون
+ der; -ling, -ig, -ismus; der Frühling, der König; بهار، پاشا
+ die (پتریا جاران); -e; die Lampe, die Schule; چرا، قوتابخانە
+ der (پتریا جاران); -er; der Lehrer, der Computer; مامۆستا، کۆمپیوتەر
+! -e و -er هەردەم دروست نینن: der Käse (پەنیر)، das Zimmer (ژوور)، die Mutter (دایک).
+== کۆ: پێنج رێک | Plural
+t پاشگر; تاک; کۆ; رامان
+ -e; der Tag; die Tage; رۆژ
+ -en / -n; die Frau; die Frauen; ژن
+ -er; das Kind; die Kinder; زارۆک
+ -s; das Auto; die Autos; ترومبێل
+ بێ پاشگر; der Lehrer; die Lehrer; مامۆستا
+p د ڤێ پەرتووکێ دا کۆ ل تەنشت پەیڤێ هاتییە نڤیسین: der Tisch, -e رامانا وێ die Tische یە؛ das Buch, ¨-er رامانا وێ die Bücher یە.
+s Das ist der Mann. | ئەڤە ئەو زەلامە.
+s Wo ist die Tasche? | چانتە ل کیڤەیە؟
+s Das Auto ist neu. | ترومبێل یا نوویە.
+s Die Kinder sind hier. | زارۆک ل ڤێرێ نە.
+x gap ___ Mann = der
+x gap ___ Frau = die
+x gap ___ Buch = das
+x gap ___ Zeitung (-ung) = die
+x gap ___ Mädchen (-chen) = das
+x sel کۆیا «das Kind»: | die Kinds | *die Kinder | das Kinder
+x sel کۆیا «das Auto»: | *die Autos | die Autoen | die Auter
+x match der Tisch=مێز; die Katze=پشیک; das Haus=خانی; der Hund=سەگ
+
+# 12 | ein, kein, nicht | ئارتیکلێن نەدیار و نەرێنی | coach
+> بێژی «...ەک»؛ بزانی کەنگی kein و کەنگی nicht دهێت
+== ein و eine: «...ەک» | Unbestimmter Artikel
+p دەمێ تشتەک نوو بیت یان گرنگ نەبیت کا کیژە، ein دبێژین. جارا دووێ ئەو تشت یێ دیارە: Das ist ein Auto. Das Auto ist neu.
+t رەگەز; دیار; نەدیار; نەرێنی; نموونە
+ نێر; der Mann; ein Mann; kein Mann; زەلامەک
+ مێ; die Frau; eine Frau; keine Frau; ژنەک
+ بێلایەن; das Kind; ein Kind; kein Kind; زارۆکەک
+ کۆ; die Kinder; Kinder (بێ ئارتیکل); keine Kinder; زارۆک
+s Das ist ein Hund. Das ist keine Katze. | ئەڤە سەگەکە. ئەڤە پشیک نینە.
+s Das ist eine Tasche. | ئەڤە چانتەیەکە.
+s Das sind Bücher. | ئەڤە پەرتووکن.
+== kein یان nicht؟ | Negation
+t پەیڤ; کەنگی؟; نموونە; رامان
+ kein / keine; بەری ناڤی، ئەگەر ein هەبیت یان ئارتیکل نەبیت; Ich habe kein Geld.; پارێ من نینە.
+ nicht; بۆ کار، سالۆخ و ناڤێ ب der / die / das; Das ist nicht teuer.; ئەڤە نە یا گرانە.
+s Ich komme nicht. | ئەز ناهێم.
+s Das ist nicht mein Auto. | ئەڤە نە ترومبێلا منە.
+s Ich spreche kein Arabisch. | ئەز ب عەرەبی نائاخڤم.
+! نەبێژە Ich habe nicht Auto. دروست: Ich habe kein Auto.
+d
+ A: Ist das ein Restaurant? | ئەرێ ئەڤە خوارنگەهەکە؟
+ B: Nein, das ist kein Restaurant. Das ist eine Schule. | نەخێر، ئەڤە نە خوارنگەهە. ئەڤە قوتابخانەیەکە.
+ A: Ist die Schule neu? | ئەرێ قوتابخانە یا نوویە؟
+ B: Nein, sie ist nicht neu. | نەخێر، ئەو نە یا نوویە.
+x gap Das ist ___ Tasche. (...ەک) = eine
+x gap Das ist ___ Buch. (...ەک) = ein
+x gap Ich habe ___ Geld. (نینە) = kein
+x gap Ich habe ___ Zeit. (نینە) = keine
+x gap Das ist ___ teuer. (نە) = nicht
+x sel Das sind ___ Kinder. (نە) | kein | *keine | nicht
+x sel Ich komme heute ___. | kein | keine | *nicht
+x ord Das|ist|kein|Hund|. | ئەڤە سەگ نینە.
+
+# 13 | Farben | رەنگ | fire
+> رەنگان بێژی؛ تشتان ب رەنگ سالۆخ بدەی
+== رەنگێن سەرەکی | Die Farben
+col rot:سۆر:#E53935; blau:شین:#1E63D0; gelb:زەر:#FBC02D; grün:کەسک:#2E9E44; schwarz:رەش:#1B1B1B; weiß:سپی:#FFFFFF; orange:پرتەقالی:#FB8C00; rosa:پەمبەیی:#F48FB1; lila:مۆر:#8E44AD; braun:قەهوەیی:#7B4A2B; grau:رەساسی:#8C8C8C; bunt:رەنگاورەنگ:bunt
+== ڤەکری و تاری | hell und dunkel
+s hellblau – dunkelblau | شینێ ڤەکری – شینێ تاری
+s hellgrün – dunkelgrün | کەسکێ ڤەکری – کەسکێ تاری
+== پرسیار و بەرسڤ | Fragen
+s Welche Farbe hat das Auto? – Das Auto ist rot. | رەنگێ ترومبێلێ چییە؟ – ترومبێل یا سۆرە.
+s Was ist deine Lieblingsfarbe? – Meine Lieblingsfarbe ist Blau. | رەنگێ تە یێ دلخواز چییە؟ – رەنگێ من یێ دلخواز شینە.
+s Der Himmel ist blau und die Sonne ist gelb. | عەسمان شینە و رۆژ زەرە.
+r رەنگ پشتی sein ناگوهۆڕیت: Das Auto ist rot. بەلێ ئەگەر ل پێشیا ناڤی بیت، پاشگر وەردگریت: ein rotes Auto (ترومبێلەکا سۆر)، eine rote Tasche، ein roter Apfel.
+== سالۆخێن دژی ئێک | Gegenteile
+t سالۆخ; رامان; دژ; رامان
+ groß; مەزن; klein; بچویک
+ neu; نوو; alt; کەڤن
+ teuer; گران; billig; ئەرزان
+ schön; جوان; hässlich; کرێت
+ warm; گەرم; kalt; سار
+ gut; باش; schlecht; خراب
+d
+ Bnar: Ist deine Tasche schwarz? | ئەرێ چانتێ تە یێ رەشە؟
+ Hamid: Nein, meine Tasche ist braun. | نەخێر، چانتێ من قەهوەیییە.
+ Bnar: Und welche Farbe hat dein Handy? | و رەنگێ مۆبایلا تە چییە؟
+ Hamid: Mein Handy ist weiß. | مۆبایلا من سپییە.
+x match rot=سۆر; grün=کەسک; schwarz=رەش; gelb=زەر
+x gap Der Himmel ist ___. (شین) = blau
+x gap Die Milch ist ___. (سپی) = weiß
+x gap Die Banane ist ___. (زەر) = gelb
+x sel دژی teuer: | groß | *billig | neu
+x sel دژی kalt: | *warm | alt | schlecht
+x ord Welche|Farbe|hat|das|Auto|? | رەنگێ ترومبێلێ چییە؟
+x de ترومبێلا من یا رەشە. = Mein Auto ist schwarz.
+
+# 14 | Wiederholung 2 | پێداچوونا ٢: وانێن ٨–١٣ | gift
+> haben، رۆژ، هەیڤ، ئارتیکل و رەنگان بزڤڕینی؛ خۆ تاقی بکەی
+rev 8 haben; 9 رۆژێن حەفتیێ; 10 هەیڤ و وەرز; 11 der / die / das; 12 ein / kein / nicht; 13 رەنگ
+== بخوینە | Lesetext
+z Das ist Huda. Sie ist 28 Jahre alt und kommt aus Akrê. Sie hat ein Auto. Das Auto ist klein und rot. Huda hat eine Katze, aber keinen Hund. Von Montag bis Freitag arbeitet sie. Am Wochenende hat sie frei. Im Sommer hat sie Geburtstag. | ئەڤە هودایە. ژیێ وێ ٢٨ سالە و ژ ئاکرێ یە. وێ ترومبێلەک هەیە. ترومبێل یا بچویک و سۆرە. هودا پشیکەک هەیە، بەلێ سەگ نینە. ژ دووشەمبی هەتا ئەینیێ ئەو کار دکەت. ل دووماهیا حەفتیێ یا بێهنڤەدایە. رۆژا ژدایکبوونا وێ د هاڤینێ دایە.
+x sel Hat Huda einen Hund? | Ja. | *Nein.
+x sel Welche Farbe hat das Auto? | blau | *rot | weiß
+x sel Wann arbeitet Huda? | am Wochenende | *von Montag bis Freitag | im Sommer
+x gap Huda ___ eine Katze. = hat
+x gap ___ du müde? (sein) = Bist
+x gap ___ du Zeit? (haben) = Hast
+x gap ___ Haus ist groß. = Das
+x gap ___ Lampe ist neu. = Die
+x gap Ich habe ___ Geld. (نینە) = kein
+x gap ___ Sonntag habe ich frei. = Am
+x gap ___ Mai habe ich Geburtstag. = Im
+x ord Am|Wochenende|habe|ich|frei|. | ل دووماهیا حەفتیێ ئەز یێ بێهنڤەدایمە.

@@ -41,6 +41,8 @@ if B.exists():
     shutil.copy(B / "apple-touch-icon.png", "web/apple-touch-icon.png")
     if (B / "privacy.html").exists():
         shutil.copy(B / "privacy.html", "web/privacy.html")  # 🔒 بۆ Facebook/Google
+    for f in B.glob("*.pdf"):
+        shutil.copy(f, Path("web") / f.name)  # 📗 پەرتووک بۆ داگرتنێ
     if (B / "push-sw.js").exists():
         Path("web/push").mkdir(parents=True, exist_ok=True)
         shutil.copy(B / "push-sw.js", "web/push-sw.js")

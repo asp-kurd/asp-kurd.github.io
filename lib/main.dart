@@ -59,6 +59,7 @@ import 'screens/widgets/piko.dart';
 import 'screens/games/game_session.dart';
 import 'screens/games/game_kind.dart';
 import 'screens/book_screen.dart' show ChapterScreen;
+import 'screens/kurs_screen.dart';
 import 'data/book.dart';
 import 'data/book_practice.dart';
 import 'screens/settings_screen.dart';
@@ -209,6 +210,8 @@ class ZimanProApp extends StatelessWidget {
       'mascot' => const MascotDemo(),
       'pick' => const CharacterPickerScreen(),
       'book' => const Scaffold(body: BookScreen()),
+      'kurs' => const KursScreen(),
+      'kurscert' => const KursCertScreen(percent: 88),
       'letters' => LetterLessonScreen(unit: appCurriculum.firstWhere((u) => u.isAlphabet)),
       'gpractice' => const _GramPracticeDemo(),
       'article' => const ArticleGameScreen(),
@@ -423,6 +426,24 @@ class ZimanProApp extends StatelessWidget {
     };
   }
 
+  /// 📗 QR ـا پەرتووکێ: asp-poya.com/?b=<وانە> ➔ ئێکسەر وانە (بێ چوونا ژوور ژی)
+  static Widget? _bookLink() {
+    final n = int.tryParse(Uri.base.queryParameters['b'] ?? '');
+    return n == null || n < 1 || n > 40 ? null : KursLessonScreen(n: n, exit: (_) => _start());
+  }
+
+  static Widget _start() =>
+      // 📲 بەری هەر تشتەکی: ئەپ ل سەر شاشێ (Home Screen)
+      (installGateNeeded ? const InstallGateScreen() : null) ??
+      (handoffEmail != null && !Backend.instance.registered ? LoginScreen(next: const HomeScreen(), prefillEmail: handoffEmail) : null) ??
+      (!ProgressService.instance.onboarded
+          ? const LanguageOnboardingScreen()
+          : (Backend.instance.enabled && !Backend.instance.registered && !Backend.instance.isAdmin)
+              ? const RegisterScreen(next: HomeScreen())
+              : SetupScreen.needed()
+                  ? const SetupScreen(next: HomeScreen())
+                  : const HomeScreen());
+
   @override
   Widget build(BuildContext context) {
     return ListenableBuilder(
@@ -434,20 +455,7 @@ class ZimanProApp extends StatelessWidget {
       navigatorObservers: [RouteCounter.instance],
       scrollBehavior: const AspScroll(),
       builder: (context, child) => WideShell(child: child ?? const SizedBox.shrink()), // 🖥️ شاشەیێن مەزن
-      home: (adminMode ? const AdminEntry() : null) ??
-          _demo() ??
-          // 📲 بەری هەر تشتەکی: ئەپ ل سەر شاشێ (Home Screen)
-          (installGateNeeded ? const InstallGateScreen() : null) ??
-          (handoffEmail != null && !Backend.instance.registered
-              ? LoginScreen(next: const HomeScreen(), prefillEmail: handoffEmail)
-              : null) ??
-          (!ProgressService.instance.onboarded
-          ? const LanguageOnboardingScreen()
-          : (Backend.instance.enabled && !Backend.instance.registered && !Backend.instance.isAdmin)
-              ? const RegisterScreen(next: HomeScreen())
-              : SetupScreen.needed()
-                  ? const SetupScreen(next: HomeScreen())
-                  : const HomeScreen())),
+      home: (adminMode ? const AdminEntry() : null) ?? _demo() ?? _bookLink() ?? _start(),
     );
   }
 }

@@ -61,6 +61,7 @@ flutter:
     - assets/tts/en_m_w/
     # پەرتووکا رێزمانێ «A1.1 mit Poya» (ژ book/A1_mit_Poya.md)
     - assets/book.json
+    - assets/kurs.json
     - assets/a1_summary.json
     - assets/grammar.json
     - assets/grammar_en.json

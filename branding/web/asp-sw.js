@@ -31,6 +31,7 @@ function kind(url) {
     if (url.hostname === 'fonts.gstatic.com') return 'media';
     return null;
   }
+  if (p.endsWith('.pdf')) return null; // 📗 پەرتووک (١٠ MB) د کاشی دا جهێ دەنگان نەگریت
   if (p.endsWith('/build_id.txt')) return null; // هەردەم ژ ئینتەرنێتێ
   if (p.startsWith('/asp-sw.js') || p.startsWith('/push-sw.js') || p.includes('/push/')) return null;
   // فۆنتا ئایکۆنان و CanvasKit ـا ناڤخۆیی دگەل هەر وەشانەکێ دگوهۆڕن (هەمان ناڤ) ➔ هەردەم یا نوو

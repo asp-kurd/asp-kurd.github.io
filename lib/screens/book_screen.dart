@@ -12,6 +12,7 @@ import '../royal.dart';
 import '../ui.dart';
 import 'widgets/example_card.dart';
 import 'grammar_screen.dart';
+import 'kurs_screen.dart';
 import 'summary_screen.dart';
 
 /// 📖 پەرتووکا رێزمانێ: «Deutsch mit Poya» — ٢٠ بەش، ژ ئەلفوبێ هەتا Perfekt
@@ -120,7 +121,7 @@ class _BookScreenState extends State<BookScreen> {
   }
 
   /// 📘 + ⚡ هەردەم دیار دبن، هەتا ئەگەر پەرتووک هێشتا بار نەبوو بیت
-  List<Widget> get _banners => const [GrammarBanner(), SizedBox(height: 12), SummaryBanner(), SizedBox(height: 12)];
+  List<Widget> get _banners => const [KursBanner(), SizedBox(height: 12), GrammarBanner(), SizedBox(height: 12), SummaryBanner(), SizedBox(height: 12)];
 
   @override
   Widget build(BuildContext context) {

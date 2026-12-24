@@ -209,6 +209,19 @@ class _QuizScreenState extends State<QuizScreen> {
                     const SizedBox(height: 4),
                     Text(_instruction(), style: TextStyle(color: AppColors.fg, fontSize: 21, fontWeight: FontWeight.w900, height: 1.4)),
                     const SizedBox(height: 14),
+                    if (q.prompt != null) ...[
+                      Container(
+                        padding: const EdgeInsets.all(14),
+                        decoration: BoxDecoration(
+                          color: AppColors.cardAlt,
+                          borderRadius: BorderRadius.circular(16),
+                          border: Border.all(color: AppColors.fg12),
+                        ),
+                        child: Text(q.prompt!,
+                            textDirection: _dir(q.prompt!), style: TextStyle(fontSize: q.prompt!.length > 120 ? 16 : 18, height: 1.6, color: AppColors.fg)),
+                      ),
+                      const SizedBox(height: 14),
+                    ],
                     Appear(child: _body()),
                   ]),
                 ),
@@ -380,6 +393,10 @@ class _QuizScreenState extends State<QuizScreen> {
       case QType.listen:
         return Column(children: [
           _card(Column(children: [
+            if (q.q.isNotEmpty && q.q != '🎧') ...[
+              Text(q.q, textAlign: TextAlign.center, textDirection: _dir(q.q), style: const TextStyle(fontSize: 21, fontWeight: FontWeight.bold, height: 1.4)),
+              const SizedBox(height: 12),
+            ],
             _speaker(size: 78),
             if (checked && q.audio != null) ...[
               const SizedBox(height: 12),
