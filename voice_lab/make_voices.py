@@ -24,6 +24,19 @@ sys.argv = _argv
 fnv = g["fnv"]
 
 
+# 🔤 پیت و کورتکری: نڤیسینا کو مۆدێل ب دروستی دخوینیت
+_L = dict(a="Ah", b="Beh", c="Zeh", d="Deh", e="Eh", f="Eff", g="Geh", h="Hah", i="Ih", j="Jott", k="Kah", l="Ell", m="Emm", n="Enn", o="Oh",
+          p="Peh", q="Kuh", r="Err", s="Ess", t="Teh", u="Uh", v="Fau", w="Weh", x="Ix", y="Ypsilon", z="Zett", **{"ä": "Äh", "ö": "Öh", "ü": "Üh", "ß": "Eszett"})
+FIX = {"de": {"km": "Kilometer", "Lkw": "Ell Kah Weh", "LKW": "Ell Kah Weh", "Pkw": "Peh Kah Weh", "sch": "sch, wie in Schule", "Ö / ö": "Öh", "Ä / ä": "Äh", "Ü / ü": "Üh"}, "en": {}}
+
+
+def fixed(k, lang):
+    """دەقێ خواندنێ یێ تایبەت بۆ ڤێ کلیلێ (یان None)"""
+    if k in FIX[lang]: return FIX[lang][k] + "."
+    if lang == "de" and len(k) == 1 and k.lower() in _L: return _L[k.lower()] + "."
+    return None
+
+
 def tasks():
     """[(فۆلدەر، کلیل، دەقێ خواندنێ، پەیڤە؟)]"""
     jobs = g["collect"]()
@@ -33,12 +46,13 @@ def tasks():
         words = {}
         for k, t in jobs[f].items():
             c = g["say_as"](" ".join(g["clean"](t).split()), lang)
+            c = fixed(k, lang) or re.sub(r"[„“”«»\"]", "", c).replace("ß.", "Eszett.")
             if not c:
                 continue
             out.append((f, k, c, False))
             for w in TOKEN.findall(k):
                 words[w] = g["LETTER_NAMES"][lang].get(w, w) if len(w) == 1 and w.isupper() and not (lang == "en" and w in "AI") else g["say_as"](w, lang)
-        out += [(f + "_w", w, s, True) for w, s in words.items()]
+        out += [(f + "_w", w, fixed(w, lang) or s, True) for w, s in words.items()]
     return out
 
 
