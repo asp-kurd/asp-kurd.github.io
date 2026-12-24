@@ -7,6 +7,8 @@ import '../../services/progress_service.dart';
 import '../../services/rewards_service.dart';
 import '../../services/sfx.dart';
 import '../../ui.dart';
+import 'mascot.dart';
+import 'piko.dart';
 
 /// 🎬 ئەنیمەیشنێن خەلاتان: ئاگرێ زیندی، قەشابوون، شکاندنا قەشایێ، دویکێل، و فڕینا دیناران.
 /// هەمی ب وێنەیێن ASP (assets/img/fx) — نە ئیمۆجی.
@@ -373,7 +375,7 @@ void flyCoins(BuildContext context, int amount, {Offset? from}) {
         bend: rng.nextDouble() * 160 - 80,
         onDone: () {
           e.remove();
-          if (i == 0) Sfx.star();
+          if (i == 0) Sfx.coin();
         },
       ),
     );
@@ -470,7 +472,7 @@ Future<void> _showEvent(BuildContext context, RewardEvent ev) {
     FxKind.reward => _rewardArt(ev),
     FxKind.quests || FxKind.bonusOffer => const _Pop(child: Image(image: AssetImage('$_fx/gift.webp'), width: 130, height: 130)),
   };
-  if (ev.fx == FxKind.reward) Sfx.done();
+  if (ev.fx == FxKind.reward) Sfx.gift();
   return showGeneralDialog(
     context: context,
     barrierDismissible: true,
@@ -563,6 +565,8 @@ Widget _rewardArt(RewardEvent ev) {
     RewardKind.freeze => 'freeze_cube',
     _ => (r != null && r.amount >= 50) ? 'chest' : (ev.emoji == '🎁' ? 'gift' : 'coin_stack'),
   };
+  // 🦜 دیاری و سندوق: پیکۆ ب خۆ دئینیت
+  if (pikoOn && (img == 'gift' || img == 'chest')) return const _Pop(child: Piko(clip: PikoClip.gift, size: 150, shadow: false));
   return _Pop(child: Image.asset('$_fx/$img.webp', width: 150, height: 150));
 }
 

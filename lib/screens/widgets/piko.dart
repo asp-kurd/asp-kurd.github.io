@@ -232,7 +232,8 @@ class _PikoPainter extends CustomPainter {
   final bool shadow;
   _PikoPainter(this.layers, this.k, this.shadow);
 
-  static const _luma = ColorFilter.matrix([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]);
+  // کەمەک کۆنتراست: ڕەشێ ڤیدیۆیێ (١-٢ ژ ٢٥٥) نەبیتە چارگۆشەکا کال
+  static const _luma = ColorFilter.matrix([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.07, 0, 0, 0, -9]);
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -251,10 +252,12 @@ class _PikoPainter extends CustomPainter {
           Paint()
             ..color = Color.fromRGBO(0, 0, 0, u)
             ..blendMode = i == 0 ? BlendMode.srcOver : BlendMode.plus);
-      canvas.drawImageRect(im, Rect.fromLTWH(.5, .5, hw - 1, hh - 1), dst, Paint()..filterQuality = FilterQuality.medium);
+      // ڕەنگ ٣px بچویکترە ژ ئەلفایێ ➔ ل لێڤێن چارگۆشەی چ هێل نامینن
+      final kx = dst.width / hw, ky = dst.height / hh;
+      canvas.drawImageRect(im, Rect.fromLTWH(3, 3, hw - 6, hh - 6), Rect.fromLTWH(3 * kx, 3 * ky, dst.width - 6 * kx, dst.height - 6 * ky), Paint()..filterQuality = FilterQuality.medium);
       canvas.drawImageRect(
           im,
-          Rect.fromLTWH(hw + .5, .5, hw - 1, hh - 1),
+          Rect.fromLTWH(hw, 0, hw, hh),
           dst,
           Paint()
             ..filterQuality = FilterQuality.medium
