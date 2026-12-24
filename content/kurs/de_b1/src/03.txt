@@ -1,0 +1,274 @@
+# 15 | Wenn ich reich wäre … | ئەگەر ئەز زەنگین بام …: Konjunktiv II | jump
+> ل سەر تشتێن نە راستی بئاخڤی؛ خۆزی و پەشیمانیێ بێژی
+== ئەگەر … با | Irreale Bedingungen
+b 1 Wenn ich mehr Zeit hätte,|2* würde|ich|mehr lesen. = ئەگەر دەمێ من پتر با، من دا پتر خوینم.
+t راستی; خەیال
+ Ich habe keine Zeit.; Wenn ich Zeit **hätte**, …
+ Ich bin nicht reich.; Wenn ich reich **wäre**, …
+ Ich kann nicht kommen.; Wenn ich kommen **könnte**, …
+ Ich weiß es nicht.; Wenn ich es **wüsste**, **würde** ich es dir **sagen**.
+r بۆ پتریا کاران: **würde** + کار ل دووماهیێ. بۆ sein، haben، کارێن هاریکار و هندەکێن دی شێوازێن تایبەت: wäre، hätte، könnte، müsste، dürfte، käme، ginge، wüsste.
+== بۆری: پەشیمانی | Vergangenheit
+r hätte / wäre + Partizip: Ich **hätte** mehr **gelernt**. = من دڤیا پتر فێر ببام (بەلێ نەبووم).
+t نموونە; رامان
+ Wenn ich das gewusst hätte, wäre ich gekommen.; ئەگەر من زانیبا، ئەز دا هێم
+ Ich hätte das nicht sagen sollen.; نەدڤیا من ئەڤە گۆتبا
+ Wärst du doch früher gekommen!; خۆزی تو زووتر هاتبای!
+s An deiner Stelle würde ich mit ihr reden. | ئەگەر ئەز ل جهێ تە بام، دا دگەل وێ ئاخڤم.
+s Hätte ich doch nur auf dich gehört! | خۆزی من گوهداریا تە کربا!
+s Wie wäre es mit einem Kaffee? | قەهوەیەک چاوایە؟
+w die Lotterie | یانسیب | e:🎟
+w bereuen | پەشیمانبوون | e:😞
+w die Entscheidung, -en | بڕیار | e:⚖
+w träumen von | خەون دیتن ب | e:💭
+w die Chance, -n | دەرفەت | e:🍀
+w unmöglich | نەگونجای | e:🚫
+d
+ Avin: Was würdest du tun, wenn du unsichtbar wärst, Poya? | ئەگەر تو نەهاتبایە دیتن، تە دا چ کەی، پۆیا؟
+ Poya: Ich würde kostenlos nach Japan fliegen! Und du? | من دا بێ بەرامبەر فڕمە ژاپۆنێ! و تو؟
+ Avin: Ich würde in der Küche nachsehen, wer immer meine Schokolade isst. | من دا ل مەتبەخێ سەح کەم کا کییە هەردەم شۆکۆلاتەیا من دخۆت.
+ Poya: Äh … wenn ich das gewusst hätte, hätte ich dir eine gekauft. | ئم … ئەگەر من زانیبا، من دا ئێکێ بۆ تە کڕم.
+x sel Wenn ich Zeit ___, würde ich dir helfen. | habe | wäre | *hätte
+x sel Wenn er hier ___, könnten wir anfangen. | hätte | *wäre | würde
+x sel Ich hätte früher ___ sollen. | *aufstehen | aufgestanden | aufzustehen
+x sel Wer hat wohl Avins Schokolade gegessen? | Avin | niemand | *Poya
+x gap Wenn ich du wäre, ___ ich das nicht tun. = würde
+x gap Wenn ich das gewusst ___, wäre ich geblieben. = hätte
+x gap Wie ___ es mit einem Tee? = wäre
+x gap An deiner ___ würde ich das kaufen. (جهـ) = Stelle
+x gap Wenn wir ein Auto hätten, ___ wir ans Meer fahren. (können) = könnten
+x match bereuen=پەشیمانبوون; die Entscheidung=بڕیار; die Chance=دەرفەت; unmöglich=نەگونجای
+x ord Wenn|ich|reich|wäre|,|würde|ich|viel|reisen|. | ئەگەر ئەز زەنگین بام، من دا گەلەک گەشتان کەم.
+x ord An|deiner|Stelle|würde|ich|mit|ihr|reden|. | ئەگەر ئەز ل جهێ تە بام، دا دگەل وێ ئاخڤم.
+x de ئەگەر دەمێ من هەبا، من دا هێم. (kommen) = Wenn ich Zeit hätte, würde ich kommen. / Wenn ich Zeit hätte, käme ich.
+x de ئەگەر من ئەڤە زانیبا! = Wenn ich das gewusst hätte!
+
+# 16 | Meiner Meinung nach … Diskutieren | ب دیتنا من …: گەنگەشە | talk
+> هزرا خۆ ب هۆکار بپارێزی؛ لایەنێن باش و خراب بێژی؛ ب رێز نەرازی بی
+== هزرا خۆ بێژە | Meinung äußern
+t رستە; رامان
+ Meiner Meinung nach ist das falsch.; ب دیتنا من ئەڤە خەلەتە
+ Ich bin der Meinung, dass …; ئەز د وێ باوەرێ دامە کو …
+ Ich bin davon überzeugt, dass …; ئەز یێ پشتراستم کو …
+ Es kommt darauf an.; ل دویف رەوشێیە
+ Das sehe ich anders.; ئەز ب رەنگەکێ دی دبینم
+ Da stimme ich dir zu.; د ڤێ دا ئەز دگەل تەمە
+r Meiner Meinung nach + **کار** ل جهێ دووێ: Meiner Meinung nach **sollten** Kinder draußen spielen. (نە: …nach, dass)
+== دو لایەن | Vor- und Nachteile
+t پەیڤ; رامان
+ einerseits … andererseits; ژ لایەکی … ژ لایێ دی
+ Ein Vorteil ist, dass …; لایەنەکێ باش ئەوە کو …
+ Ein Nachteil ist, dass …; لایەنەکێ خراب ئەوە کو …
+ außerdem; هەروەسا، سەرەرای وێ
+ im Gegensatz dazu; ب بەروڤاژیا وێ
+ zum Schluss / zusammenfassend; ل دووماهیێ / ب کورتی
+s Einerseits ist das Handy praktisch, andererseits stört es uns oft. | ژ لایەکی مۆبایل ب کێرهاتییە، ژ لایێ دی گەلەک جاران مە تەنگاڤ دکەت.
+w das Argument, -e | هۆکار (د گەنگەشێ دا) | e:💬
+w dafür / dagegen | دگەل / دژی | e:👍
+w behaupten | گۆتن (ئیدیعاکرن) | e:📢
+w das Beispiel, -e | نموونە | e:📌
+w der Zweifel, - | گومان | e:🤔
+w sich einigen auf | رێککەفتن ل سەر | e:🤝
+z Sollen Handys in der Schule verboten sein? Petra Klein, Lehrerin: „Ich bin dafür. Ohne Handy können sich die Kinder besser konzentrieren, außerdem sprechen sie in der Pause wieder miteinander.“ Hamid Koçer, Vater: „Das sehe ich anders. Einerseits verstehe ich die Lehrer, andererseits möchte ich meine Tochter im Notfall erreichen können.“ Safin, Schüler: „Wir sollten lernen, richtig mit dem Handy umzugehen. Ein Verbot löst das Problem nicht.“ | دڤێت مۆبایل ل قوتابخانێ قەدەغە بن؟ پێترا کلاین، مامۆستا: «ئەز دگەلم. بێ مۆبایل زارۆک باشتر دشێن هزرا خۆ کۆم بکەن، هەروەسا ل بێهنڤەدانێ دیسا دگەل ئێکدو دئاخڤن.» حەمید کۆچەر، باب: «ئەز ب رەنگەکێ دی دبینم. ژ لایەکی ئەز مامۆستایان تێدگەهم، ژ لایێ دی من دڤێت د تەنگاڤیێ دا بشێم بگەهمە کچا خۆ.» سەفین، قوتابی: «باشترە ئەم فێر ببین ب دروستی مۆبایلێ ب کار بینین. قەدەغەکرن ئاریشێ چارەسەر ناکەت.»
+x sel Wer ist für das Verbot? | Hamid | *Petra | Safin
+x sel Warum möchte Hamid kein Verbot? | *wegen Notfällen | wegen der Kosten | wegen der Hausaufgaben
+x sel Meiner Meinung nach ___ das zu teuer. | dass | *ist | sei es
+x sel ژ لایەکی … ژ لایێ دی: | entweder … oder | *einerseits … andererseits | je … desto
+x gap Das kommt ___ an. (ل دویف رەوشێیە) = darauf
+x gap Ich bin ___, weil es zu teuer ist. (دژی) = dagegen
+x gap Ein ___ ist, dass es Zeit spart. (لایەنێ باش) = Vorteil
+x gap Da stimme ich dir ___. = zu
+x gap Können Sie ein ___ nennen? (نموونە) = Beispiel
+x match behaupten=گۆتن (ئیدیعاکرن); der Zweifel=گومان; das Argument=هۆکار (د گەنگەشێ دا); dafür / dagegen=دگەل / دژی
+x ord Das|sehe|ich|ganz|anders|. | ئەز ب رەنگەکێ تەمام جودا دبینم.
+x ord Meiner|Meinung|nach|ist|das|falsch|. | ب دیتنا من ئەڤە خەلەتە.
+x de ئەز د وێ باوەرێ دامە کو ئەڤە گرنگە. (Meinung) = Ich bin der Meinung, dass das wichtig ist.
+x de ل دویف رەوشێیە. = Es kommt darauf an. / Das kommt darauf an.
+
+# 17 | Das Haus wurde gebaut: Passiv 2 | خانی هاتە ئاڤاکرن: Passiv ٢ | think
+> Passiv ـێ ل بۆری و دگەل کارێن هاریکار ب کار بینی
+== دەمێن Passiv | Zeiten
+t دەم; نموونە; رامان
+ Präsens; Das Haus **wird** gebaut.; دهێتە ئاڤاکرن
+ Präteritum; Das Haus **wurde** gebaut.; هاتە ئاڤاکرن
+ Perfekt; Das Haus **ist** gebaut **worden**.; هاتییە ئاڤاکرن
+ دگەل müssen; Das Haus **muss** gebaut **werden**.; دڤێت بهێتە ئاڤاکرن
+ دگەل können; Das kann nicht repariert werden.; نەشێت بهێتە چاککرن
+r د Perfekt دا **worden** (نە geworden): Ich bin operiert **worden**. geworden = بوویە: Er ist Arzt **geworden**.
+b 1 Die Rechnung|2* muss|bis Freitag|bezahlt|werden. = دڤێت حیساب هەتا ئەینیێ بهێتە دان.
+== ژ لایێ کێ ڤە؟ | von oder durch
+t پەیڤ; بۆ; نموونە
+ von + Dativ; کەس; Das Buch wurde von einer Lehrerin geschrieben.
+ durch + Akkusativ; ئەگەر، رێک; Das Haus wurde durch ein Feuer zerstört.
+s Das Fahrrad ist gestohlen worden. | پایسکل هاتییە دزین.
+s Hier darf nicht geraucht werden. | ل ڤێرێ نابیت جگارە بهێتە کێشان.
+s Wann wurde die Stadt gegründet? | باژێڕ کەنگی هاتە دامەزراندن؟
+w zerstören | وێرانکرن | e:💥
+w gründen | دامەزراندن | e:🏗
+w erfinden | داهێنان | e:💡
+w entdecken | دیتن (تشتێ نوو) | e:🔎
+w herstellen | چێکرن (بەرهەم) | e:🏭
+w operieren | نەشتەرگەریکرن | e:🏥
+z Die Zitadelle von Erbil gehört zu den ältesten bewohnten Orten der Welt. Die Stadt wurde auf einem Hügel gebaut, der etwa dreißig Meter hoch ist. Über Jahrtausende wurden hier Häuser gebaut, zerstört und wieder aufgebaut, sodass der Hügel immer höher wurde. 2014 ist die Zitadelle von der UNESCO zum Welterbe erklärt worden. Seit einigen Jahren werden viele der alten Häuser renoviert. Sie können heute von Touristen besucht werden. | کەلەها هەولێرێ ئێک ژ کەڤنترین جهێن ئاکنجیکری یێن جیهانێیە. باژێڕ ل سەر گرەکی هاتە ئاڤاکرن کو نێزیکی سیه مەتران بلندە. ب هزاران سالان ل ڤێرێ خانی هاتنە ئاڤاکرن، وێرانکرن و دیسا ئاڤاکرن، لەوما گر هەر بلندتر بوو. سالا ٢٠١٤ کەلەهـ ژ لایێ یونسکۆ ڤە وەک میراتێ جیهانی هاتییە ناسکرن. ژ چەند سالان وەرە گەلەک ژ خانیێن کەڤن دهێنە نووکرن. ئەو ئەڤرۆ دشێن ژ لایێ گەشتیاران ڤە بهێنە دیتن.
+x sel Was wurde 2014 gemacht? | Die Zitadelle wurde gebaut. | *Sie wurde zum Welterbe erklärt. | Sie wurde zerstört.
+x sel Warum ist der Hügel so hoch? | *Man baute immer wieder neu. | Es ist ein Berg. | Wegen der Touristen.
+x sel Mein Auto ist gestern repariert ___. | geworden | *worden | werden
+x sel Das muss sofort gemacht ___. | *werden | worden | wird
+x gap Das Museum ___ 1990 eröffnet. (Präteritum) = wurde
+x gap Die Fenster müssen geputzt ___. = werden
+x gap Der Brief wurde ___ meinem Vater geschrieben. = von
+x gap Er ist gestern operiert ___. = worden
+x gap Hier ___ nicht geraucht werden. (نابیت) = darf
+x match erfinden=داهێنان; gründen=دامەزراندن; zerstören=وێرانکرن; entdecken=دیتن (تشتێ نوو)
+x ord Das|Fahrrad|ist|gestohlen|worden|. | پایسکل هاتییە دزین.
+x ord Die|Rechnung|muss|heute|bezahlt|werden|. | دڤێت حیساب ئەڤرۆ بهێتە دان.
+x de ئەڤ خانیە سالا ١٩٨٠ هاتە ئاڤاکرن. = Dieses Haus wurde 1980 gebaut.
+x de دڤێت ترومبێل بهێتە چاککرن. = Das Auto muss repariert werden.
+
+# 18 | Beim Arzt und bei der Krankenkasse | دکتۆر و بیما ساخلەمیێ | wave
+> نیشانان ب هویری بێژی؛ بیمە و چارەسەریێ تێبگەهی؛ شیرەتان بدەی
+== نیشان ب هویری | Symptome beschreiben
+t پرسیار; بەرسڤ
+ Seit wann haben Sie die Schmerzen?; Seit ungefähr einer Woche.
+ Wo genau tut es weh?; Hier, auf der linken Seite.
+ Wie stark sind die Schmerzen?; Sehr stark, vor allem nachts.
+ Nehmen Sie Medikamente?; Ja, gegen Bluthochdruck.
+ Haben Sie Allergien?; Ich vertrage kein Penicillin.
+s Mir ist schwindelig und mir ist schlecht. | سەرێ من دزڤڕیت و دلێ من یێ خرابە.
+s Die Tabletten sollen nach dem Essen eingenommen werden. | حەب دڤێت پشتی خوارنێ بهێنە خوارن.
+r Mir ist … (Dativ) بۆ هەستێ لەشی: Mir ist **kalt**، Mir ist **schlecht**. (نە: Ich bin kalt)
+== بیمە | Die Krankenkasse
+w die Krankenkasse, -n | بیما ساخلەمیێ | v:idcard
+w die Überweisung, -en | ڤەگوهاستن (بۆ پسپۆری) | v:letter
+w der Facharzt, ¨-e | دکتۆرێ پسپۆر | v:doctor
+w die Nebenwirkung, -en | کاریگەریا لاوەکی | e:⚠
+w die Vorsorge | پشکنینا پێشوەخت | e:🩺
+w impfen | ڤاکسینکرن | e:💉
+w die Krankschreibung, -en | راپۆرتا نەساخیێ | v:report
+w die Behandlung, -en | چارەسەری | e:🏥
+w vertragen | هەلگرتن (خوارن، دەرمان) | e:👌
+d
+ Ärztin: Was führt Sie zu mir? | چ هوین ئینانە دەف من؟
+ Samad: Ich habe seit zwei Wochen Rückenschmerzen und kann schlecht schlafen. | ئەڤە دو حەفتینە پشتا من دئێشیت و باش نەشێم بنڤم.
+ Ärztin: Sitzen Sie bei der Arbeit viel? | هوین ل کاری گەلەک دروودنن؟
+ Samad: Ja, acht Stunden am Computer. | بەلێ، هەشت دەمژمێران ل بەر کۆمپیوتەری.
+ Ärztin: Dann verschreibe ich Ihnen Physiotherapie. Und Sie sollten jede Stunde kurz aufstehen. | کەواتە ئەز فیزیۆتێراپیێ بۆ هەوە دنڤیسم. و باشترە هەر دەمژمێر پیچەکێ رابن.
+ Samad: Brauche ich eine Überweisung zum Orthopäden? | ڤەگوهاستن بۆ دکتۆرێ هەستیان بۆ من پێدڤییە؟
+ Ärztin: Noch nicht. Wenn es in vier Wochen nicht besser wird, kommen Sie wieder. | هێشتا نە. ئەگەر د چار حەفتیان دا باشتر نەبیت، دیسا وەرن.
+i ل ئەلمانیا هەمی کەس دڤێت بیما ساخلەمیێ هەبیت. دەستپێکێ بچە دەف Hausarzt (دکتۆرێ خێزانێ)، ئەو تە بۆ پسپۆری ڤەدگوهێزیت. دەمێ ل دەرڤەی کارێ دکتۆری نەساخ ببی: ژمارە **١١٦١١٧**. بۆ مەترسیا ژیانێ: **١١٢**.
+x sel Wie lange hat Samad schon Schmerzen? | seit acht Stunden | *seit zwei Wochen | seit vier Wochen
+x sel Was bekommt Samad? | eine Operation | eine Überweisung | *Physiotherapie
+x sel ___ ist kalt. | Ich | Mich | *Mir
+x sel Sonntag, Halsschmerzen, keine Lebensgefahr. Welche Nummer? | 112 | *116117 | 110
+x gap Mein Hausarzt gibt mir eine ___ zum Facharzt. = Überweisung
+x gap Dieses Medikament hat keine ___. (کاریگەریا لاوەکی) = Nebenwirkungen
+x gap Ich ___ keine Milch. (هەلگرتن) = vertrage
+x gap ___ wann haben Sie die Schmerzen? = Seit
+x gap Sie sollten sich mehr ___. (لڤین) = bewegen
+x match impfen=ڤاکسینکرن; die Behandlung=چارەسەری; die Krankschreibung=راپۆرتا نەساخیێ; der Facharzt=دکتۆرێ پسپۆر
+x ord Seit|wann|haben|Sie|die|Schmerzen|? | ژ کەنگی وەرە ئێشان ل دەف هەوەیە؟
+x ord Mir|ist|heute|sehr|schlecht|. | ئەڤرۆ دلێ من گەلەک یێ خرابە.
+x de ئەڤە حەفتیەکە سەرێ من دئێشیت. (Kopfschmerzen) = Ich habe seit einer Woche Kopfschmerzen.
+x de ڤەگوهاستنەک بۆ من پێدڤییە. = Ich brauche eine Überweisung.
+
+# 19 | Stress: Ich ärgere mich darüber, dass … | سترێس: darüber، dass … | coach
+> کاران ب پێشناڤ و رستا dass پێکڤە گرێ بدەی؛ ل سەر سترێس و ئارامیێ بئاخڤی
+== darauf, dass … | Präposition + dass
+p دەمێ پشتی پێشناڤی رستەک بهێت (نە ناڤەک)، da(r)- دهێت:
+t دگەل ناڤی; دگەل رستێ
+ Ich freue mich auf den Urlaub.; Ich freue mich **darauf**, dass wir Urlaub haben.
+ Er ärgert sich über den Lärm.; Er ärgert sich **darüber**, dass es laut ist.
+ Sie denkt an den Termin.; Sie denkt **daran**, den Arzt anzurufen.
+ Ich achte auf mein Essen.; Ich achte **darauf**, gesund zu essen.
+r هەمان بکەر ➔ دشێی **zu** بێژی: Ich denke daran, dich anzu**rufen**. بکەرەکێ دی ➔ **dass**.
+t کار; رامان
+ achten auf (Akk.); هشیاربوون ل
+ sich gewöhnen an (Akk.); فێربوون ل سەر (عادەت)
+ sich beschweren über (Akk.); گازندەکرن ژ
+ abhängen von (Dat.); گرێدایی بوون ب
+ leiden unter (Dat.); ئازار دیتن ژ
+ sich erholen von (Dat.); بێهنا خۆ ڤەکرن ژ
+ teilnehmen an (Dat.); پشکداریکرن د … دا
+ sich entscheiden für (Akk.); بڕیاردان بۆ
+s Es hängt davon ab, wie viel Zeit wir haben. | گرێدایییە ب وێ ڤە کا چەند دەمێ مە هەیە.
+s Ich habe mich daran gewöhnt, früh aufzustehen. | ئەز فێر بوویمە زوو رابم.
+w der Stress | سترێس | e:🤯
+w die Pause, -n | بێهنڤەدان | v:coffee
+w sich entspannen | ئارامبوون | e:🧘
+w der Druck | فشار | e:📈
+w abschalten | هزر ڤەمراندن (بێهنڤەدان) | e:📵
+w ausgeruht | بێهنڤەدای | e:😌
+z Fünf Tipps gegen Stress. 1. Machen Sie regelmäßig Pausen und achten Sie darauf, wirklich nichts zu tun. 2. Bewegen Sie sich an der frischen Luft, am besten jeden Tag. 3. Sagen Sie auch einmal Nein: Niemand kann alles schaffen. 4. Schalten Sie das Handy eine Stunde vor dem Schlafen aus. 5. Sprechen Sie mit jemandem darüber, was Sie belastet. Wenn Sie sich trotzdem über lange Zeit erschöpft fühlen, sollten Sie mit Ihrem Arzt sprechen. | پێنج شیرەت دژی سترێسێ. ١. ب بەردەوامی بێهنا خۆ بدە و هشیار بە کو ب راستی چ نەکەی. ٢. ل هەوایێ تازە بلڤە، باشتر هەر رۆژ. ٣. جار جار بێژە نە: کەس نەشێت هەمی تشتان بکەت. ٤. مۆبایلێ دەمژمێرەکێ بەری نڤستنێ ڤەمرینە. ٥. دگەل کەسەکی ل سەر وێ بئاخڤە یا تە تەنگاڤ دکەت. ئەگەر سەرەرای وێ بۆ دەمەکێ درێژ هەست ب ماندیبوونێ بکەی، باشترە دگەل دکتۆری بئاخڤی.
+x sel Was soll man vor dem Schlafen machen? | Sport | *das Handy ausschalten | einen Arzt anrufen
+x sel Was bedeutet Tipp 3? | Man soll nie helfen. | Man soll mehr arbeiten. | *Man muss nicht alles machen.
+x sel Ich freue mich ___, dass du kommst. | daran | *darauf | davon
+x sel Es hängt ___ ab, ob es regnet. | *davon | darauf | daran
+x gap Achten Sie ___, genug zu trinken. = darauf
+x gap Er ärgert sich ___, dass der Zug zu spät ist. = darüber
+x gap Ich habe mich an das Wetter ___. (فێربوون) = gewöhnt
+x gap Sie leidet ___ Kopfschmerzen. = unter
+x gap Denk bitte ___, die Tür zu schließen! = daran
+x match der Druck=فشار; sich entspannen=ئارامبوون; ausgeruht=بێهنڤەدای; die Pause=بێهنڤەدان
+x ord Ich|freue|mich|darauf|,|dich|zu|sehen|. | ئەز ل هیڤیامە تە ببینم.
+x ord Das|hängt|vom|Wetter|ab|. | ئەڤە گرێدایی کەشییە.
+x de ئەز عێجزم کو ئەو نەهاتییە. (sich ärgern) = Ich ärgere mich darüber, dass er nicht gekommen ist.
+x de ئەز ل سەر کەشی فێر بوویمە. = Ich habe mich an das Wetter gewöhnt.
+
+# 20 | Sowohl … als auch, weder … noch | هەم … هەم، نە … نە | think
+> ب پەیڤێن دو پارچەیی هزران پێکڤە گرێ بدەی
+== گرێدەرێن دو پارچەیی | Zweiteilige Konnektoren
+t پەیڤ; رامان; نموونە
+ sowohl … als auch; هەم … هەم; Sie spricht sowohl Kurdisch als auch Arabisch.
+ nicht nur …, sondern auch; نە بتنێ … بەلکی … ژی; Er ist nicht nur klug, sondern auch nett.
+ weder … noch; نە … نە; Ich habe weder Zeit noch Geld.
+ entweder … oder; یان … یان; Wir fahren entweder heute oder morgen.
+ zwar …, aber; راستە … بەلێ; Das ist zwar teuer, aber gut.
+ einerseits …, andererseits; ژ لایەکی … ژ لایێ دی; Einerseits will ich gehen, andererseits bin ich müde.
+ je …, desto; چەند … هند; Je mehr, desto besser.
+! weder … noch هەر ب خۆ «نە»یە، پەیڤا nicht یان kein زێدە نەکە: Ich habe **weder** Hunger **noch** Durst.
+r ئەگەر noch رستەکا تەمام ل دویف بهێت، کار ئێکسەر پشتی وێ دهێت: Er hat weder angerufen, noch **hat** er geschrieben.
+s Entweder du hilfst mir, oder ich mache es allein. | یان تو هاریکاریا من دکەی، یان ئەز ب تنێ دکەم.
+s Der Kurs ist nicht nur interessant, sondern auch kostenlos. | کۆرس نە بتنێ خۆشە، بەلکی بێ بەرامبەرە ژی.
+w zweisprachig | دو زمانی | e:💬
+w die Muttersprache, -n | زمانێ دایکێ | e:👩
+w der Dialekt, -e | زاراڤ | e:🗣
+w übersetzen | وەرگێڕان | e:🔤
+w sich verständigen | تێگەهشتن دگەل ئێکدو | e:🤝
+w aufwachsen | مەزنبوون (ل جهەکی) | e:🌱
+z Bnar ist mit drei Sprachen aufgewachsen. Zu Hause sprach sie sowohl Badini als auch Arabisch, und in der Schule kam Englisch dazu. „Als ich nach Deutschland kam, konnte ich weder lesen, was auf den Schildern stand, noch verstehen, was die Leute sagten“, erinnert sie sich. „Das war zwar schwer, aber ich wusste, dass man eine Sprache lernen kann.“ Heute übersetzt sie im Krankenhaus für Patienten. „Es geht nicht nur um Wörter, sondern auch um Vertrauen.“ Mit ihren Kindern spricht sie nur Kurdisch: „Deutsch lernen sie in der Schule von allein. Unsere Sprache haben sie nur von uns.“ | بنار ب سێ زمانان مەزن بوویە. ل مال وێ هەم بادینی و هەم عەرەبی دئاخڤت، و ل قوتابخانێ ئینگلیزی ژی هاتە سەر. ئەو ژ بیرا خۆ دبێژیت: «دەمێ ئەز هاتیمە ئەلمانیا، من نە دشیا بخوینم کا ل سەر تابلۆیان چ نڤیسییە و نە تێبگەهم کا خەلک چ دبێژیت. راستە زەحمەت بوو، بەلێ من دزانی کو مرۆڤ دشێت فێری زمانەکی ببیت.» ئەڤرۆ ئەو ل نەخۆشخانێ بۆ نەساخان وەردگێڕیت. «نە بتنێ بابەتێ پەیڤانە، بەلکی یێ باوەریێ ژییە.» دگەل زارۆکێن خۆ بتنێ کوردی دئاخڤیت: «ئەلمانی ئەو ل قوتابخانێ ب خۆ فێر دبن. زمانێ مە بتنێ ژ مە وەردگرن.»
+x sel Was macht Bnar heute? | Sie lernt Arabisch. | *Sie übersetzt im Krankenhaus. | Sie arbeitet in der Schule.
+x sel Welche Sprache spricht sie mit ihren Kindern? | Deutsch | Arabisch | *Kurdisch
+x sel Ich trinke ___ Kaffee noch Tee. | entweder | *weder | sowohl
+x sel Er ist nicht nur klug, ___ auch nett. | aber | als | *sondern
+x gap Sie spricht ___ Kurdisch als auch Deutsch. = sowohl
+x gap Wir essen ___ Pizza oder Nudeln. = entweder
+x gap Das Hotel ist ___ klein, aber sehr sauber. = zwar
+x gap Ich habe weder Zeit ___ Lust. = noch
+x gap Kurdisch ist meine ___. (زمانێ دایکێ) = Muttersprache
+x match der Dialekt=زاراڤ; übersetzen=وەرگێڕان; aufwachsen=مەزنبوون (ل جهەکی); zweisprachig=دو زمانی
+x ord Ich|habe|weder|Zeit|noch|Geld|. | نە دەمێ من هەیە نە پارە.
+x ord Sie|spricht|sowohl|Kurdisch|als|auch|Arabisch|. | ئەو هەم کوردی و هەم عەرەبی دئاخڤیت.
+x de یان ئەڤرۆ یان سوبەهی. = Entweder heute oder morgen.
+x de ئەو نە بتنێ جوانە، بەلکی هەرزانە ژی. (Es, schön, günstig) = Es ist nicht nur schön, sondern auch günstig.
+
+# 21 | Wiederholung 3 | پێداچوونا ٣: وانێن ١٥–٢٠ | happy
+> وانێن ١٥ هەتا ٢٠ تاقی بکەی؛ خەیال، گەنگەشە، Passiv و گرێدان
+== ئەز دشێم … | Ich kann …
+rev 15 ب hätte و wäre خەیالان بێژم; 16 هزرا خۆ ب هۆکار بپارێزم; 17 Passiv ـێ ل بۆری ب کار بینم; 18 ل دەف دکتۆری ب هویری بئاخڤم; 19 darauf و darüber دگەل dass ب کار بینم; 20 sowohl … als auch و weder … noch ب کار بینم
+== پێکڤە بخوینە | Lesen
+z Vier Tage Arbeit, drei Tage frei? In einigen Firmen wird dieses Modell schon getestet. Die Chefin einer kleinen Druckerei in Bonn erzählt: „Am Anfang hatte ich Zweifel. Aber die Mitarbeiter sind nicht nur zufriedener, sondern auch seltener krank. Die Arbeit wird trotzdem fertig, weil weniger Zeit in langen Sitzungen verloren wird.“ Ihr Mitarbeiter Metin sieht auch Nachteile: „An den vier Tagen ist der Druck größer. Und man muss sich daran gewöhnen, alles genauer zu planen. Aber wenn ich wählen könnte, würde ich nie wieder fünf Tage arbeiten.“ | چار رۆژ کار، سێ رۆژ بێهنڤەدان؟ ل هندەک کۆمپانیان ئەڤ شێوازە هەر نوکە دهێتە تاقیکرن. رێڤەبەرا چاپخانەیەکا بچویک ل بۆنێ دبێژیت: «ل دەستپێکێ گومانا من هەبوو. بەلێ کارمەند نە بتنێ رازیترن، بەلکی کێمتر نەساخ دبن ژی. کار ژی تەمام دبیت، چونکی کێمتر دەم د کۆمبوونێن درێژ دا دهێتە بەرزەکرن.» کارمەندێ وێ مەتین لایەنێن خراب ژی دبینیت: «د وان چار رۆژان دا فشار پترە. و دڤێت مرۆڤ فێر ببیت هەمی تشتان هویرتر پلان بکەت. بەلێ ئەگەر من شیابا هەلبژێرم، ئەز دا چ جاران ئێدی پێنج رۆژان کار نەکەم.»
+x sel Was sagt die Chefin über die Mitarbeiter? | Sie sind öfter krank. | *Sie sind zufriedener. | Sie arbeiten langsamer.
+x sel Welchen Nachteil nennt Metin? | weniger Geld | lange Sitzungen | *mehr Druck an den vier Tagen
+x sel Was würde Metin wählen? | *vier Tage | fünf Tage | drei Tage
+x sel Das Problem muss gelöst ___. | worden | *werden | wird
+x gap Wenn ich du ___, würde ich zum Arzt gehen. = wäre
+x gap Ich habe weder Hunger ___ Durst. = noch
+x gap Das Auto ist gestern verkauft ___. = worden
+x gap Sie freut sich ___, dass wir kommen. = darauf / darüber
+x gap Meiner Meinung ___ ist das falsch. = nach
+x gap ___ ist schlecht. Ich muss mich hinlegen. (ئەز) = Mir
+x ord Wenn|ich|das|gewusst|hätte|,|wäre|ich|gekommen|. | ئەگەر من زانیبا، ئەز دا هێم.
+x ord Er|ist|nicht|nur|klug|,|sondern|auch|nett|. | ئەو نە بتنێ زیرەکە، بەلکی خۆشە ژی.
+x match das Beispiel=نموونە; bereuen=پەشیمانبوون; die Nebenwirkung=کاریگەریا لاوەکی; die Muttersprache=زمانێ دایکێ
+x de پەرتووک ژ لایێ کێ ڤە هاتە نڤیسین؟ = Von wem wurde das Buch geschrieben? / Von wem ist das Buch geschrieben worden?
+x de نە دەمێ من هەیە و نە حەز. (Lust) = Ich habe weder Zeit noch Lust.

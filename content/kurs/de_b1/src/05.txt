@@ -1,0 +1,261 @@
+# 29 | Reisen mit Hindernissen | گەشتێن ب ئاریشە | jump
+> ئاریشەیێن گەشتێ چارەسەر بکەی؛ رەوشان وەک ناڤ ب کار بینی؛ کارتەکێ بنڤیسی
+== ئاریشە د رێکێ دا | Probleme unterwegs
+w der Anschluss, ¨-e | گەهاندن (شەمەندەفەرا دی) | v:train
+w verpassen | ژدەستدان | v:bus
+w der Ausfall, ¨-e | هەلوەشاندن / نەهاتن | e:❌
+w die Entschädigung, -en | قەرەبوو | e:💶
+w die Unterkunft, ¨-e | جهێ مانێ | v:hotel
+w der Aufenthalt, -e | مانەڤە | e:📅
+w der Schalter, - | پەنجەرا خزمەتێ | e:🧑‍💼
+w sich erkundigen nach | پرسیارکرن ل دور | e:❓
+w die Sehenswürdigkeit, -en | جهێ دیتنێ (گەشتیاری) | e:🏛
+s Wegen der Verspätung habe ich meinen Anschluss verpasst. | ژ بەر درەنگکەفتنێ من شەمەندەفەرا خۆ یا دی ژدەستدا.
+s Welche Möglichkeiten habe ich jetzt? | نوکە چ دەرفەت بۆ من هەنە؟
+s Das Zimmer entspricht nicht der Beschreibung. | ژوور وەکی وەسفێ نینە.
+== رەوش وەک ناڤ | Adjektive als Nomen
+r رەوش دشێت ببیتە ناڤ، بەلێ دووماهیێن خۆ دپارێزیت: der Reisend**e**، ein Reisend**er**، die Reisend**en**.
+t رەوش / کار; نێر; مێ; کۆ
+ deutsch; der Deutsche / ein Deutscher; die Deutsche; die Deutschen
+ bekannt; der Bekannte / ein Bekannter; die Bekannte; die Bekannten
+ erwachsen; der Erwachsene / ein Erwachsener; die Erwachsene; die Erwachsenen
+ angestellt; der Angestellte / ein Angestellter; die Angestellte; die Angestellten
+s etwas Schönes / nichts Neues / viel Gutes | تشتەکێ جوان / چ یێ نوو / گەلەک یێ باش
+d
+ Bnar: Guten Tag, mein Zug aus Köln hatte vierzig Minuten Verspätung. Mein Anschluss ist weg. | رۆژ باش، شەمەندەفەرا من ژ کۆلنێ چل خولەکان درەنگ بوو. یا دی چوویە.
+ Beamter: Wohin müssen Sie denn? | هوین دڤێت بچنە کیڤە؟
+ Bnar: Nach Dresden, ich habe dort um sechs einen Termin. | درێسدنێ، ل وێرێ دەمژمێر شەش ژڤانەکێ من هەیە.
+ Beamter: Der nächste Zug fährt um 14:12 von Gleis 9. Ihre Fahrkarte gilt auch dafür. | شەمەندەفەرا بهێت ١٤:١٢ ژ خەتا ٩ێ ب رێ دکەڤیت. بلیتا هەوە بۆ وێ ژی دروستە.
+ Bnar: Bekomme ich einen Teil des Geldes zurück? | پشکەک ژ پارەی بۆ من دزڤڕیت؟
+ Beamter: Ab sechzig Minuten Verspätung am Ziel bekommen Sie 25 Prozent. | ئەگەر ل جهێ مەبەستێ شێست خولەکان پتر درەنگ بگەهن، ٢٥٪ وەردگرن.
+i مافێن گەشتیاران ل ئۆرۆپا: شەمەندەفەر ٦٠ خولەک درەنگ ➔ ٢٥٪، ١٢٠ خولەک ➔ ٥٠٪ ژ بهایێ بلیتێ. بۆ فرۆکان ژ سێ دەمژمێران پتر دبیت ٢٥٠ هەتا ٦٠٠ یۆرۆ، ل دویف دووراتیێ و هۆکاری.
+x sel Warum hat Bnar ein Problem? | Sie hat keine Fahrkarte. | *Ihr Zug kam zu spät an. | Sie hat den Termin vergessen.
+x sel Ab wann bekommt man 25 Prozent zurück? | ab 25 Minuten | ab 40 Minuten | *ab 60 Minuten
+x sel Er ist ein alter ___ von mir. | Bekannte | *Bekannter | Bekannten
+x sel Gibt es etwas ___? | neu | Neue | *Neues
+x gap Kinder zahlen 5 Euro, ___ 10 Euro. (erwachsen) = Erwachsene
+x gap Ich möchte mich nach einem Zimmer ___. (پرسیارکرن) = erkundigen
+x gap Der Zug hat Verspätung, ich habe meinen ___ verpasst. = Anschluss
+x gap Ich wünsche dir alles ___! (gut) = Gute
+x gap Das Schloss ist eine bekannte ___. (جهێ دیتنێ) = Sehenswürdigkeit
+x match die Entschädigung=قەرەبوو; der Aufenthalt=مانەڤە; verpassen=ژدەستدان; der Schalter=پەنجەرا خزمەتێ
+x ord Welche|Möglichkeiten|habe|ich|jetzt|? | نوکە چ دەرفەت بۆ من هەنە؟
+x ord Das|Zimmer|ist|nicht|sauber|. | ژوور یا پاقژ نینە.
+x de من شەمەندەفەرا خۆ ژدەستدا. = Ich habe meinen Zug verpasst.
+x de چ یێ نوو نینە. (Es gibt) = Es gibt nichts Neues.
+
+# 30 | Umwelt und Klima: sodass, deswegen | ژینگەهـ و کەش: ئەنجام | gift
+> ئەنجامان ب sodass و deswegen بێژی؛ ل سەر ژینگەهێ گەنگەشێ بکەی
+== هۆکار و ئەنجام | Ursache und Folge
+t پەیڤ; جهێ کاری; نموونە
+ sodass; دووماهی; Es war heiß, sodass wir nicht schlafen konnten.
+ so … dass; دووماهی; Es war so heiß, dass wir nicht schlafen konnten.
+ deswegen / darum / daher; ئێکسەر پشتی; Es war heiß, deswegen konnten wir nicht schlafen.
+ weil / da; دووماهی; Da es heiß war, konnten wir nicht schlafen.
+ nämlich; پشتی کاری; Wir konnten nicht schlafen. Es war nämlich heiß.
+r da = چونکی، پتریا جاران ل **دەستپێکا** رستێ: **Da** ich krank bin, bleibe ich hier.
+w das Klima | کەش و هەوایێ درێژدەم | e:🌡
+w der Klimawandel | گوهۆڕینا کەشی | e:🌍
+w die Dürre, -n | هشکاتی | v:desert
+w die Überschwemmung, -en | لەهی | e:🌊
+w das Abgas, -e | گازا پیس (یا ترومبێلان) | e:💨
+w erneuerbar | نوودەهیتە (وزە) | e:♻
+w verbrauchen | مەزاختن | e:🔌
+w verschmutzen | پیسکرن | e:🏭
+w vermeiden | خۆ ژێ پاراستن | e:🚫
+z Der Fluss, an dem Samad aufgewachsen ist, führte früher das ganze Jahr Wasser. „Als Kinder haben wir hier jeden Sommer gebadet“, sagt er. Heute regnet es seltener, sodass der Fluss ab Juli fast trocken ist. Viele Bauern haben ihre Felder deswegen verlassen. Aber es gibt auch gute Nachrichten: Im Nachbardorf haben die Bewohner Bäume gepflanzt und kleine Becken gebaut, in denen das Regenwasser gesammelt wird. Da der Boden jetzt länger feucht bleibt, wachsen dort wieder Granatäpfel. „Allein kann man wenig ändern“, meint Samad, „aber ein ganzes Dorf kann viel.“ | رووبارێ سەمەد ل دەڤ مەزن بووی، بەرێ هەمی سالێ ئاڤ تێدا بوو. ئەو دبێژیت: «دەمێ زارۆک بووین هەر هاڤین مە ل ڤێرێ مەلەڤانی دکر.» ئەڤرۆ کێمتر باران دبارێت، لەوما رووبار ژ تیرمەهێ پێڤە هەما هشک دبیت. ژ بەر وێ گەلەک جۆتیاران زەڤیێن خۆ هێلاینە. بەلێ نوچەیێن خۆش ژی هەنە: ل گوندێ جیران، خەلکێ گوندی دار چاندینە و حەوزێن بچویک ئاڤاکرینە، یێن ئاڤا بارانێ تێدا کۆم دبیت. ژ بەر کو ئاخ نوکە پتر تەڕ دمینیت، ل وێرێ دیسا هنار شین دبن. سەمەد دبێژیت: «ب تنێ مرۆڤ کێم دشێت بگوهۆڕیت، بەلێ گوندەکێ تەمام دشێت گەلەک.»
+s Wir trennen den Müll, um die Umwelt zu schützen. | ئەم گلێشی ژێک جودا دکەین دا ژینگەهێ بپارێزین.
+s Man sollte weniger Auto fahren. | باشترە مرۆڤ کێمتر ترومبێلێ بهاژۆت.
+x sel Warum ist der Fluss im Sommer trocken? | *Es regnet seltener. | Es wurde eine Brücke gebaut. | Die Kinder baden dort.
+x sel Was haben die Leute im Nachbardorf gemacht? | Sie sind weggezogen. | *Sie haben Bäume gepflanzt. | Sie haben Autos gekauft.
+x sel Es war so laut, ___ ich nichts verstand. | weil | *dass | da
+x sel ___ er krank ist, kommt er nicht. | Deswegen | Nämlich | *Da
+x gap Es hat stark geregnet, ___ die Straße gesperrt wurde. = sodass
+x gap Ich bin krank, ___ bleibe ich zu Hause. (ژ بەر وێ) = deswegen / deshalb / darum / daher
+x gap Sonnenenergie ist ___. (نوودەهیتە) = erneuerbar
+x gap Wir sollten Plastik ___. (خۆ ژێ پاراستن) = vermeiden
+x gap Ich gehe jetzt. Ich habe ___ einen Termin. (چونکی) = nämlich
+x match die Dürre=هشکاتی; verbrauchen=مەزاختن; verschmutzen=پیسکرن; die Überschwemmung=لەهی
+x ord Es|war|so|heiß|,|dass|wir|nicht|schlafen|konnten|. | هند گەرم بوو کو ئەم نەشیاین بنڤین.
+x ord Man|sollte|weniger|Auto|fahren|. | باشترە مرۆڤ کێمتر ترومبێلێ بهاژۆت.
+x de دڤێت ئەم ژینگەهێ بپارێزین. = Wir müssen die Umwelt schützen.
+x de چونکی ئەز ماندیمە، ئەز ل مال دمینم. (Da) = Da ich müde bin, bleibe ich zu Hause.
+
+# 31 | Bevor, während, seitdem, bis | بەری، د دەمێ، ژ هنگێ وەرە، هەتا | think
+> دەمان ب رستێن گرێدای بێژی؛ ل سەر باژێڕی و گوندی بئاخڤی
+== گرێدەرێن دەمی | Temporale Konnektoren
+t پەیڤ; رامان; نموونە
+ bevor; بەری کو; Bevor ich gehe, mache ich das Licht aus.
+ nachdem; پشتی کو; Nachdem ich gegessen habe, schlafe ich.
+ während; د دەمێ … دا; Während sie kocht, deckt er den Tisch.
+ seit / seitdem; ژ هنگێ وەرە کو; Seitdem ich hier wohne, bin ich ruhiger.
+ bis; هەتا کو; Warte, bis ich komme!
+ sobald; هەر کو; Ich rufe dich an, sobald ich da bin.
+ solange; هندی کو; Solange es regnet, bleiben wir hier.
+ als / wenn; دەمێ; Als ich klein war, … / Immer wenn …
+r هەمی کاری دهاڤێنە **دووماهیێ**. هشیار بە: vor / nach / während / seit + **ناڤ** (vor dem Essen)، bevor / nachdem / während / seit + **رستە** (bevor wir essen).
+s Während du schläfst, arbeite ich. | دەمێ تو دنڤی، ئەز کار دکەم.
+s Bleib sitzen, bis der Bus hält! | روونشتی بمینە هەتا پاس راوەستیت!
+== باژێڕ یان گوند؟ | Stadt oder Land?
+w der Vorort, -e | رەخێ باژێڕی | v:road
+w die Gegend, -en | دەڤەر | e:🗺
+w der Einwohner, - | ئاکنجی (یێ باژێڕی) | e:👥
+w der Verkehr | هاتن و چوون | v:trafficjam
+w ruhig | ئارام | e:🌿
+w lebendig | زیندی، تژی ژیان | e:🎉
+w sich einleben | فێربوون ل سەر جهێ نوو | e:🏡
+w pendeln | هەر رۆژ هاتن و چوون (بۆ کاری) | e:🔁
+z Seitdem Metin und Dilhin aufs Land gezogen sind, hat sich ihr Leben verändert. Bevor sie umzogen, brauchten sie zwanzig Minuten zur Arbeit; jetzt pendelt Metin jeden Tag anderthalb Stunden. Während er im Zug sitzt, liest er oder lernt Deutsch. „Sobald ich hier aussteige, höre ich die Vögel“, sagt er. Dilhin vermisste am Anfang die Läden und ihre Freundinnen. Sie brauchte Zeit, bis sie sich eingelebt hatte. Heute leitet sie im Dorf einen Kochkurs. „Solange die Kinder klein sind, bleiben wir hier. Danach sehen wir weiter.“ | ژ هنگێ وەرە کو مەتین و دلهین چووینە گوندی، ژیانا وان هاتییە گوهۆڕین. بەری مالێ ڤەگوهێزن، بیست خولەک پێدڤی بوون بۆ کاری. نوکە مەتین هەر رۆژ دەمژمێر و نیڤەکێ دچیت و دهێت. د دەمێ روونشتنا د شەمەندەفەرێ دا، ئەو دخوینیت یان فێری ئەلمانی دبیت. دبێژیت: «هەر کو ل ڤێرێ پەیا دبم، دەنگێ چویچکان دبهیزم.» دلهین ل دەستپێکێ بیرا دکان و هەڤالێن خۆ دکر. دەم ڤەکێشا هەتا فێر بووی. ئەڤرۆ ئەو ل گوندی کۆرسەکا چێکرنا خوارنێ ب رێڤە دبەت. «هندی زارۆک بچویک بن، ئەم دێ ل ڤێرێ مینین. پاشی دێ بینین.»
+x sel Wie lange pendelt Metin jeden Tag? | 20 Minuten | *anderthalb Stunden | zwei Stunden
+x sel Was macht Dilhin im Dorf? | Sie lernt Deutsch. | *Sie leitet einen Kochkurs. | Sie sucht Arbeit.
+x sel ___ ich hier wohne, schlafe ich besser. | Bis | Bevor | *Seitdem
+x sel Ich warte, ___ du fertig bist. | *bis | seit | während
+x gap ___ du gehst, mach bitte das Fenster zu! (بەری کو) = Bevor
+x gap Ich rufe an, ___ ich angekommen bin. (هەر کو) = sobald
+x gap ___ er kocht, decke ich den Tisch. = Während
+x gap Köln hat etwa eine Million ___. (ئاکنجی) = Einwohner
+x gap ___ dem Essen waschen wir uns die Hände. (بەری، + ناڤ) = Vor
+x match pendeln=هەر رۆژ هاتن و چوون; die Gegend=دەڤەر; lebendig=زیندی، تژی ژیان; sich einleben=فێربوون ل سەر جهێ نوو
+x ord Während|du|schläfst|,|arbeite|ich|. | دەمێ تو دنڤی، ئەز کار دکەم.
+x ord Warte|,|bis|ich|komme|! | راوەستە هەتا ئەز بهێم!
+x de بەری ئەز بنڤم، ئەز دخوینم. = Bevor ich schlafe, lese ich.
+x de ژ هنگێ وەرە کو ئەز ل ڤێرێمە، ئەز باشترم. (Seitdem, besser gehen) = Seitdem ich hier bin, geht es mir besser.
+
+# 32 | Eine kleine Geschichte Deutschlands | کورتیا دیرۆکا ئەلمانیا | think
+> دەقێن دیرۆکی تێبگەهی؛ سال و رویدانان بێژی؛ Präteritum و Passiv پێکڤە ب کار بینی
+== رۆژژمێر | Zeitstrahl
+t سال; چ قەومی؟; ب کوردی
+ 1945; Der Zweite Weltkrieg endete.; شەڕێ جیهانی یێ دووێ خلاس بوو
+ 1949; Zwei deutsche Staaten wurden gegründet: BRD und DDR.; دو دەولەتێن ئەلمانی هاتنە دامەزراندن
+ 1961; Die Mauer wurde in Berlin gebaut.; دیوار ل بەرلینێ هاتە ئاڤاکرن
+ 1989; Am 9. November fiel die Mauer.; ل ٩ێ چریا دووێ دیوار کەفت
+ 1990; Am 3. Oktober wurde Deutschland wieder vereint.; ل ٣ێ چریا ئێکێ ئەلمانیا دیسا بوو ئێک
+r سال ب ئەلمانی: 1989 = neunzehnhundertneunundachtzig. 2026 = zweitausendsechsundzwanzig. بەری سالێ **in** ناهێت: 1989 fiel die Mauer. یان: **im Jahr** 1989.
+w der Krieg, -e | شەڕ | e:💥
+w der Frieden | ئاشتی | e:🕊
+w die Mauer, -n | دیوارێ مەزن | e:🧱
+w die Grenze, -n | سنوور | e:🚧
+w der Staat, -en | دەولەت | e:🏛
+w die Freiheit | ئازادی | e:🕊
+w die Flucht | رەڤین | e:🏃
+w der Zeitzeuge, -n | شاهدێ دیرۆکێ | e:👴
+w friedlich | ب ئاشتی | e:🤝
+z Petra Klein war elf Jahre alt, als die Mauer fiel. Ihre Familie lebte im Osten Berlins, ihre Großmutter nur zwei Kilometer entfernt im Westen. „Trotzdem durften wir sie nicht besuchen“, erzählt sie. „Sie schickte uns Pakete mit Kaffee und Schokolade.“ Am Abend des 9. November 1989 saßen ihre Eltern vor dem Fernseher und konnten nicht glauben, was sie hörten. Mitten in der Nacht wurde Petra geweckt. Sie zogen Mäntel über die Schlafanzüge und gingen mit Tausenden anderen Menschen über die Grenze. „Fremde umarmten sich und weinten. Um drei Uhr morgens klingelten wir bei Oma. Sie öffnete die Tür und sagte nur: Endlich.“ | پێترا کلاین یازدە سالی بوو دەمێ دیوار کەفتی. خێزانا وێ ل رۆژهەلاتێ بەرلینێ دژیا، داپیرا وێ بتنێ دو کیلۆمەتر دوور ل رۆژئاڤای بوو. ئەو دبێژیت: «دگەل هندێ ژی مە دەستوور نەبوو سەرەدانا وێ بکەین. وێ پاکێتێن قەهوێ و شۆکۆلاتێ بۆ مە دهنارتن.» ئێڤارا ٩ێ چریا دووێ ١٩٨٩ دایک و بابێن وێ ل بەر تەلەڤزیۆنێ روونشتی بوون و باوەر نەدکر کا چ دبهیزن. نیڤا شەڤێ پێترا هاتە هشیارکرن. وان قاپووت کرنە سەر جلێن نڤستنێ و دگەل هزاران مرۆڤێن دی د سەر سنووری را چوون. «بیانیان ئێکدو هەمبێز دکرن و دگریان. دەمژمێر سێیێ سپێدێ مە زەنگا داپیرێ لێدا. وێ دەرگەهـ ڤەکر و بتنێ گۆت: ل دووماهیێ.»
+i ٣ێ چریا ئێکێ (Tag der Deutschen Einheit) جەژنا نەتەوەیی یا ئەلمانیایە و بێهنڤەدانە. پرسیار ل سەر ڤان رویدانان د ئەزموونا Leben in Deutschland دا ژی دهێن.
+x sel Wo lebte Petras Großmutter? | in Ost-Berlin | *in West-Berlin | in Bonn
+x sel Wann fiel die Mauer? | 1949 | 1961 | *1989
+x sel Was sagte die Oma? | *„Endlich.“ | „Guten Morgen.“ | „Wer ist da?“
+x sel Die Mauer ___ 1961 gebaut. | wird | war | *wurde
+x gap Der Krieg ___ 1945. (enden, Präteritum) = endete
+x gap Am 3. Oktober 1990 wurde Deutschland wieder ___. (ئێکگرتی) = vereint
+x gap Viele Menschen ___ vor Freude. (weinen, Präteritum) = weinten
+x gap Das Gegenteil von Krieg ist ___. = Frieden
+x gap Petra war elf Jahre alt, ___ die Mauer fiel. = als
+x match die Freiheit=ئازادی; die Grenze=سنوور; der Staat=دەولەت; die Flucht=رەڤین
+x ord Am|9.|November|fiel|die|Mauer|. | ل ٩ێ چریا دووێ دیوار کەفت.
+x ord Wir|durften|sie|nicht|besuchen|. | مە دەستوور نەبوو سەرەدانا وێ بکەین.
+x de شەڕ سالا ١٩٤٥ خلاس بوو. (enden) = Der Krieg endete 1945. / Der Krieg endete im Jahr 1945.
+x de ل ئەلمانیا دو دەولەت هەبوون. (Präteritum, Es) = Es gab in Deutschland zwei Staaten. / Es gab zwei Staaten in Deutschland.
+
+# 33 | Gesellschaft: wählen, helfen, mitmachen | جڤاک: دەنگدان، هاریکاری، پشکداری | talk
+> ل سەر جڤاک، دەنگدان و کارێ خۆبەخش بئاخڤی؛ بیر و راێن خۆ ب رێز بێژی
+== دەولەت و دەنگدان | Staat und Wahlen
+t پەیڤ; رامان
+ die Bundesrepublik Deutschland; کۆمارا فیدرالا ئەلمانیا
+ das Bundesland, ¨-er (16); هەرێم (١٦)
+ der Bundestag; پەرلەمان
+ die Bundeskanzlerin / der Bundeskanzler; سەرۆکێ حکومەتێ
+ das Grundgesetz; دەستوور
+ die Partei, -en; پارتی
+ die Wahl, -en; هەلبژارتن
+ die Stimme, -n; دەنگ
+s In Deutschland darf man ab 18 den Bundestag wählen. | ل ئەلمانیا ژ ١٨ سالیێ پێڤە مرۆڤ دشێت بۆ پەرلەمانی دەنگی بدەت.
+s Alle Menschen sind vor dem Gesetz gleich. | هەمی مرۆڤ ل بەر یاسایێ وەکی ئێکن.
+== خۆبەخشی | Ehrenamt
+w das Ehrenamt, ¨-er | کارێ خۆبەخش | e:🤲
+w der Verein, -e | یانە / کۆمەلە | e:👥
+w sich engagieren für | خەبات کرن بۆ | e:💪
+w spenden | بەخشین (پارە، خوین) | v:piggybank
+w die Rücksicht | رێزگرتن ل یێن دی | e:🤝
+w das Gesetz, -e | یاسا | e:⚖
+w die Gleichberechtigung | وەکهەڤیا مافان | e:⚖
+w obdachlos | بێ مال | e:😔
+w gemeinsam | پێکڤە | e:👫
+z Ohne Ehrenamt würde in Deutschland vieles nicht funktionieren. Millionen Menschen arbeiten freiwillig und ohne Lohn: bei der Feuerwehr, im Sportverein, in der Schule oder im Altenheim. Hamid kam vor vier Jahren nach Köln und trainiert heute jeden Mittwoch eine Kindermannschaft. „Am Anfang verstand ich nicht, warum jemand umsonst arbeitet“, gibt er zu. „Dann habe ich gemerkt: Ich bekomme auch etwas. Ich habe hier Freunde gefunden und mein Deutsch ist viel besser geworden.“ Wer mitmachen möchte, kann sich bei der Stadt oder direkt bei einem Verein erkundigen. | بێ کارێ خۆبەخش گەلەک تشت ل ئەلمانیا دا نەهێنە کرن. ب ملیۆنان مرۆڤ ب ئارەزوویا خۆ و بێ موچە کار دکەن: ل ئاگرڤەمراندنێ، ل یانەیا وەرزشێ، ل قوتابخانێ یان ل مالا دانعەمران. حەمید بەری چار سالان هاتە کۆلنێ و ئەڤرۆ هەر چارشەمبی تیمەکا زارۆکان راهێنان دکەت. ئەو دان پێ ددەت: «ل دەستپێکێ من نەزانی بۆچی کەسەک بێ بەرامبەر کار دکەت. پاشی ئەز پێ حەسیام: ئەز ژی تشتەکی وەردگرم. من ل ڤێرێ هەڤال دیتن و ئەلمانیا من گەلەک باشتر بوو.» یێ بخوازیت پشکداریێ بکەت، دشێت ل شارەوانیێ یان ئێکسەر ل یانەیەکێ بپرسیت.
+i Verein: ل ئەلمانیا پتر ژ ٦٠٠ هزار یانەیێن تۆمارکری هەنە: وەرزش، موزیک، باخچە، هەتا یا کەروێشکان! پشکداریا یانەیەکێ باشترین رێکە بۆ هەڤالینیێ و زمانی.
+x sel Was macht Hamid jeden Mittwoch? | Er lernt Deutsch. | *Er trainiert Kinder. | Er arbeitet bei der Feuerwehr.
+x sel Was hat Hamid dafür bekommen? | Geld | eine Wohnung | *Freunde und besseres Deutsch
+x sel Wie viele Bundesländer hat Deutschland? | 12 | *16 | 18
+x sel Ein Ehrenamt ist eine Arbeit ___. | mit hohem Lohn | in der Fabrik | *ohne Lohn
+x gap Er engagiert sich ___ alte Menschen. = für
+x gap Bei der ___ gibt jeder seine Stimme ab. = Wahl
+x gap Ich möchte Geld für kranke Kinder ___. (بەخشین) = spenden
+x gap Alle müssen das ___ beachten. (یاسا) = Gesetz
+x gap Nehmen Sie bitte ___ auf die Nachbarn! = Rücksicht
+x match der Verein=یانە / کۆمەلە; das Ehrenamt=کارێ خۆبەخش; gemeinsam=پێکڤە; obdachlos=بێ مال
+x ord Alle|Menschen|sind|vor|dem|Gesetz|gleich|. | هەمی مرۆڤ ل بەر یاسایێ وەکی ئێکن.
+x ord Er|trainiert|jeden|Mittwoch|eine|Kindermannschaft|. | ئەو هەر چارشەمبی تیمەکا زارۆکان راهێنان دکەت.
+x de من دڤێت هاریکاریا خەلکی بکەم. (Menschen) = Ich möchte Menschen helfen. / Ich möchte den Menschen helfen.
+x de من ل ڤێرێ هەڤال دیتن. (finden, Perfekt) = Ich habe hier Freunde gefunden.
+
+# 34 | Kultur und Feste: das gekochte Ei, spielende Kinder | کەلتوور: Partizip وەک رەوش | gift
+> کاران وەک رەوش ب کار بینی؛ ل سەر جەژن، هونەر و کەلتووری بئاخڤی
+== Partizip وەک رەوش | Partizip als Adjektiv
+t جۆر; چێکرن; نموونە; رامان
+ Partizip I (نوکە، ب خۆ دکەت); کار + d; die spielend**en** Kinder; زارۆکێن یاریان دکەن
+ Partizip I; کار + d; ein weinend**es** Baby; زارۆکەکێ دگریت
+ Partizip II (هاتییە کرن); ge…t / ge…en; das gekocht**e** Ei; هێکا کەلاندی
+ Partizip II; ge…t / ge…en; ein geöffnet**es** Fenster; پەنجەرەیەکا ڤەکری
+r د کوردی دا ژی وەیە: کەلاندی = gekocht، شکەستی = gebrochen. دووماهی وەکی هەر رەوشەکا دی: d**er** gebraten**e** Fisch، mit gebraten**em** Fisch.
+t نموونە; رستا درێژ
+ der einfahrende Zug; der Zug, der gerade einfährt
+ die verkauften Karten; die Karten, die verkauft wurden
+ kochendes Wasser; Wasser, das kocht
+s Vorsicht, frisch gestrichene Wand! | هشیار بە، دیوارێ نوو بۆیاخکری!
+== هونەر و جەژن | Kunst und Feste
+w die Ausstellung, -en | پێشانگەهـ | e:🖼
+w das Gemälde, - | تابلۆ (وێنە) | e:🎨
+w der Schriftsteller, - | نڤیسەر | e:🖊
+w das Theaterstück, -e | شانۆ | e:🎭
+w der Eintritt | چوونەژوور (بلیت) | v:ticket
+w der Brauch, ¨-e | دابونەریت | e:🎭
+w die Tradition, -en | نەریت | e:📜
+w das Feuerwerk | ئاگرباریا جەژنان | e:🎆
+w begeistert von | ب کەیف ب | e:🤩
+z Auf dem Weihnachtsmarkt riecht es nach gebrannten Mandeln und frisch gebackenen Plätzchen. Zwischen den beleuchteten Häuschen stehen lachende Menschen mit dampfenden Tassen. Für Bnar ist es der erste Winter in Deutschland. „Bei uns feiern wir im März Newroz mit Feuer und Tanz, hier zündet man im Dezember Kerzen an“, sagt sie. „Eigentlich ist es dasselbe: Wenn es dunkel und kalt ist, brauchen die Menschen Licht und sie brauchen einander.“ Nächstes Jahr will sie ihre Nachbarn zu Newroz einladen, mit gefüllten Weinblättern und kurdischer Musik. | ل بازارێ کریسمسێ بێهنا بادەمێن شەکرکری و کێکێن تازە پێتی دهێت. د ناڤبەرا خانیکێن رۆناهیکری دا مرۆڤێن دکەنن ب فنجانێن هلمێ ژێ دهێت راوەستیاینە. بۆ بنارێ ئەڤە زڤستانا ئێکێیە ل ئەلمانیا. ئەو دبێژیت: «ل دەف مە ل ئادارێ نەورۆز ب ئاگری و گۆڤەندێ دهێتە پیرۆزکرن، ل ڤێرێ ل کانوونا ئێکێ شەمالکان هەلدکەن. د راستیێ دا هەر ئێک تشتە: دەمێ تاری و سار بیت، مرۆڤ پێدڤی رۆناهیێنە و پێدڤی ئێکدونە.» سالا بهێت ئەو دخوازیت جیرانێن خۆ بۆ نەورۆزێ داخواز بکەت، ب ئیپراخ و موزیکا کوردی.
+x sel Was riecht auf dem Markt gut? | *gebrannte Mandeln | Weinblätter | Kerzen
+x sel Wann feiert man Newroz? | im Dezember | *im März | im Sommer
+x sel Was plant Bnar? | eine Reise | einen Marktstand | *eine Einladung für die Nachbarn
+x sel ein ___ Baby (😭) | geweintes | *weinendes | weinende
+x gap ein hart ___ Ei (kochen) = gekochtes
+x gap die ___ Kinder (spielen, نوکە) = spielenden
+x gap das ___ Fahrrad (stehlen) = gestohlene
+x gap Ich bin von der Ausstellung ___. (ب کەیف) = begeistert
+x gap Der ___ ins Museum kostet acht Euro. = Eintritt
+x match der Brauch=دابونەریت; das Gemälde=تابلۆ (وێنە); der Schriftsteller=نڤیسەر; die Ausstellung=پێشانگەهـ
+x ord Die|spielenden|Kinder|sind|sehr|laut|. | زارۆکێن یاریان دکەن گەلەک دەنگ هەیە.
+x ord Nächstes|Jahr|lade|ich|meine|Nachbarn|ein|. | سالا بهێت ئەز دێ جیرانێن خۆ داخواز کەم.
+x de پەنجەرەیا شکەستی (kaputt) = das kaputte Fenster
+x de ئەز ب کەیفم ب فیلمی. (begeistert) = Ich bin von dem Film begeistert. / Ich bin begeistert von dem Film. / Ich bin vom Film begeistert.
+
+# 35 | Wiederholung 5 | پێداچوونا ٥: وانێن ٢٩–٣٤ | happy
+> وانێن ٢٩ هەتا ٣٤ تاقی بکەی؛ گەشت، ژینگەهـ، دەم، دیرۆک و جڤاک
+== ئەز دشێم … | Ich kann …
+rev 29 ئاریشەیێن گەشتێ چارەسەر بکەم; 30 ئەنجامان ب sodass بێژم; 31 bevor و seitdem و bis ب کار بینم; 32 دەقێن دیرۆکی تێبگەهم; 33 ل سەر جڤاک و خۆبەخشیێ بئاخڤم; 34 Partizip وەک رەوش ب کار بینم
+== پێکڤە بخوینە | Lesen
+z Ein Dorf rettet seinen Laden. Als vor drei Jahren der letzte Laden in Altendorf geschlossen wurde, mussten die Bewohner zwölf Kilometer fahren, um Brot zu kaufen. Vor allem für ältere Menschen war das schwierig, sodass einige ans Wegziehen dachten. Bevor es so weit kam, gründeten sechzig Familien einen Verein. Jeder zahlte hundert Euro, und das leer stehende Gebäude wurde gemeinsam renoviert. Seitdem der neue Dorfladen geöffnet ist, gibt es dort nicht nur Lebensmittel, sondern auch ein kleines Café mit selbst gebackenem Kuchen. Die meisten Mitarbeitenden arbeiten ehrenamtlich. „Reich werden wir damit nicht“, sagt Leiterin Petra Klein, „aber wir sehen uns wieder.“ | گوندەک دکانا خۆ رزگار دکەت. دەمێ بەری سێ سالان دکانا دووماهیێ ل ئالتندۆرفێ هاتیە گرتن، خەلکێ گوندی دڤیا دوازدە کیلۆمەتران بچن دا نانی بکڕن. ب تایبەت بۆ دانعەمران ئەڤە زەحمەت بوو، لەوما هندەکان هزرا دەرکەفتنێ دکر. بەری بگەهیتە وێ، شێست خێزانان کۆمەلەک دامەزراند. هەر ئێکێ سەد یۆرۆ دان، و ئاڤاهیێ ڤالا پێکڤە هاتە نووکرن. ژ هنگێ وەرە کو دکانا نوو یا گوندی ڤەکرییە، ل وێرێ نە بتنێ خوارن هەیە، بەلکی کافێیەکا بچویک ژی ب کێکێ مالێ. پتریا کارمەندان خۆبەخشن. رێڤەبەر پێترا کلاین دبێژیت: «ئەم ب ڤێ زەنگین نابین، بەلێ دیسا ئێکدو دبینین.»
+x sel Warum war die Situation schwierig? | Der Laden war zu teuer. | *Der nächste Laden war weit weg. | Es gab kein Café.
+x sel Wer hat das Gebäude renoviert? | die Stadt | eine Firma | *die Bewohner
+x sel Was gibt es im neuen Laden auch? | *ein Café | eine Schule | eine Post
+x sel ___ der Laden geöffnet ist, treffen sich die Leute wieder. | Bevor | *Seitdem | Bis
+x gap Es regnete stark, ___ wir nass wurden. = sodass
+x gap Warte bitte, ___ ich fertig bin. = bis
+x gap 1989 ___ die Mauer. (fallen, Präteritum) = fiel
+x gap frisch ___ Brot (backen) = gebackenes
+x gap Er ist ein alter ___ von mir. (bekannt) = Bekannter
+x gap Sie engagiert sich in einem ___. (یانە) = Verein
+x ord Das|Gebäude|wurde|gemeinsam|renoviert|. | ئاڤاهی پێکڤە هاتە نووکرن.
+x ord Bevor|ich|gehe|,|mache|ich|das|Licht|aus|. | بەری ئەز بچم، چرایێ دڤەمرینم.
+x match die Gegend=دەڤەر; vermeiden=خۆ ژێ پاراستن; der Frieden=ئاشتی; spenden=بەخشین (پارە، خوین)
+x de هەر کو ئەز بگەهم، دێ تەلەفۆنێ بۆ تە کەم. (anrufen, Präsens) = Sobald ich ankomme, rufe ich dich an. / Sobald ich da bin, rufe ich dich an.
+x de ئەز دخوازم تشتەکێ خۆش بخۆم. (etwas, gut) = Ich möchte etwas Gutes essen.
