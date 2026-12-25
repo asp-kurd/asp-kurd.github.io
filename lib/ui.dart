@@ -358,6 +358,8 @@ class OptionTile extends StatelessWidget {
         ? Icons.check_circle_rounded
         : (stateColor == AppColors.red ? Icons.cancel_rounded : (stateColor == AppColors.orange ? Icons.lightbulb_rounded : null));
     final ink = active ? (AppColors.dark ? Color.lerp(c, Colors.white, 0.35)! : lipOf(c, 0.22)) : AppColors.fg;
+    // 🔲 دوگمەیا بچویک (٢×٢ / ٣ د ڕێزەکێ دا): نیشان ل کوژی، و پەیڤ قەت ناهێتە پارچەکرن
+    final small = minHeight > 0, one = !text.trim().contains(' ');
     return AnimatedOpacity(
       duration: const Duration(milliseconds: 250),
       opacity: dim ? 0.28 : 1,
@@ -373,12 +375,18 @@ class OptionTile extends StatelessWidget {
             radius: 16,
             constraints: BoxConstraints(minHeight: minHeight),
             padding: EdgeInsets.symmetric(horizontal: 14, vertical: subtitle == null ? 14 : 10),
-            child: Stack(alignment: Alignment.center, children: [
+            child: Stack(alignment: Alignment.center, clipBehavior: Clip.none, children: [
               Row(mainAxisAlignment: MainAxisAlignment.center, children: [
                 Flexible(
                   child: Padding(
-                    padding: EdgeInsets.symmetric(horizontal: mark == null ? 0 : 26),
+                    padding: EdgeInsets.symmetric(horizontal: mark == null || small ? 0 : 26),
                     child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
+                      if (small && one)
+                        FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Text(text, maxLines: 1, textDirection: textDirection, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: ink, height: 1.35)),
+                        )
+                      else
                       Text(
                         text,
                         textAlign: TextAlign.center,
@@ -398,9 +406,9 @@ class OptionTile extends StatelessWidget {
               ]),
               if (mark != null)
                 PositionedDirectional(
-                  start: 0,
-                  top: 0,
-                  bottom: 0,
+                  start: small ? -9 : 0,
+                  top: small ? -13 : 0,
+                  bottom: small ? null : 0,
                   child: TweenAnimationBuilder<double>(
                     tween: Tween(begin: 0, end: 1),
                     duration: const Duration(milliseconds: 420),

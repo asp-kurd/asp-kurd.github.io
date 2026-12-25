@@ -239,13 +239,13 @@ class _KursMailTaskState extends State<KursMailTask> {
     });
   }
 
-  void _set(List<Finding> r) {
+  void _set(List<Finding> r, {bool mine = true}) {
     _snap = c.text;
     final was = found;
     if (was != null) {
       final now = {for (final f in r) f.k};
       final gone = [for (final f in was) if (!f.soft && !now.contains(f.k)) f].length;
-      _fixed += gone;
+      if (mine) _fixed += gone;
       if (gone > 0 && r.length < was.length) Sfx.star();
     }
     c
@@ -290,7 +290,7 @@ class _KursMailTaskState extends State<KursMailTask> {
   void _put(String t) {
     c.text = t;
     Kurs.setDraft(widget.i, t);
-    _set(_review(t));
+    _set(_review(t), mine: false);
   }
 
   void _find(Finding f) {
@@ -319,7 +319,7 @@ class _KursMailTaskState extends State<KursMailTask> {
             const SizedBox(height: 14),
             Row(children: [
               if (pikoOn) const Piko(clip: PikoClip.talk, size: 84, shadow: false) else Icon(Icons.info_rounded, size: 50, color: AppColors.accent),
-              const SizedBox(width: 14),
+              const SizedBox(width: 38),
               Expanded(child: _tx(t, size: 21, w: FontWeight.w900, color: AppColors.goldText, h: 1.4)),
             ]),
             const SizedBox(height: 12),

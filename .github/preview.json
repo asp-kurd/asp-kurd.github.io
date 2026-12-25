@@ -1,86 +1,5 @@
 [
  [
-  "info1",
-  "demo=mail&m=1&theme=dark&quiet=1",
-  [
-   [
-    "wait",
-    2
-   ],
-   [
-    "click",
-    66,
-    384
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "info2",
-  "demo=mail&n=e41&m=2&theme=light&quiet=1",
-  [
-   [
-    "wait",
-    2
-   ],
-   [
-    "click",
-    66,
-    248
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "fix",
-  "demo=mail&m=2&theme=dark&quiet=1",
-  [
-   [
-    "wait",
-    2
-   ],
-   [
-    "click",
-    306,
-    306
-   ],
-   [
-    "wait",
-    2
-   ],
-   [
-    "wheel",
-    -2000
-   ],
-   [
-    "wheel",
-    330
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
   "les",
   "demo=cloze&pro=0&theme=dark&quiet=1",
   [
@@ -121,7 +40,7 @@
    ],
    [
     "click",
-    200,
+    330,
     441
    ],
    [
@@ -144,8 +63,8 @@
   ]
  ],
  [
-  "les1",
-  "demo=cloze&pro=1&theme=light&quiet=1",
+  "ex",
+  "demo=lesson&pro=0&theme=light&quiet=1",
   [
    [
     "wait",
@@ -154,7 +73,16 @@
    [
     "click",
     200,
-    441
+    830
+   ],
+   [
+    "wait",
+    2
+   ],
+   [
+    "click",
+    110,
+    480
    ],
    [
     "wait",
@@ -163,7 +91,7 @@
    [
     "click",
     200,
-    825
+    830
    ],
    [
     "wait",
@@ -172,24 +100,52 @@
    [
     "shot",
     "a"
+   ],
+   [
+    "click",
+    200,
+    830
+   ],
+   [
+    "wait",
+    2
+   ],
+   [
+    "shot",
+    "b"
    ]
   ]
  ],
  [
-  "shop2",
-  "demo=shop&pro=0&theme=light&quiet=1",
+  "info1",
+  "demo=mail&m=1&theme=dark&quiet=1",
   [
    [
     "wait",
     2
    ],
    [
-    "wheel",
-    1500
+    "click",
+    66,
+    384
    ],
    [
     "wait",
-    1
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "home1",
+  "demo=home&pro=1&theme=dark",
+  [
+   [
+    "wait",
+    2
    ],
    [
     "shot",
