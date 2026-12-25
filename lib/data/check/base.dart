@@ -35,14 +35,14 @@ extension SliceS on String {
   /// وەکی JS: ژ دەرڤەی سنۆران نا کەڤیت
   String slice(int a, [int? b]) {
     final n = length;
-    var x = a < 0 ? max(0, n + a) : min(a, n), y = b == null ? n : (b < 0 ? max(0, n + b) : min(b, n));
+    final int x = a < 0 ? max<int>(0, n + a) : min<int>(a, n), y = b == null ? n : (b < 0 ? max<int>(0, n + b) : min<int>(b, n));
     return y <= x ? '' : substring(x, y);
   }
 }
 
 extension SliceL<T> on List<T> {
   List<T> slice(int a, [int? b]) {
-    final x = min(max(a, 0), length), y = min(b ?? length, length);
+    final int x = min<int>(max<int>(a, 0), length), y = min<int>(b ?? length, length);
     return y <= x ? <T>[] : sublist(x, y);
   }
 }
@@ -81,8 +81,8 @@ class Lex {
       c = [i];
       var best = i;
       for (var j = 1; j <= m; j++) {
-        var v = a[i - 1] == b[j - 1] ? p[j - 1] : 1 + min(p[j - 1], min(p[j], c[j - 1]));
-        if (i > 1 && j > 1 && a[i - 1] == b[j - 2] && a[i - 2] == b[j - 1]) v = min(v, p2[j - 2] + 1);
+        var v = a[i - 1] == b[j - 1] ? p[j - 1] : 1 + min<int>(p[j - 1], min<int>(p[j], c[j - 1]));
+        if (i > 1 && j > 1 && a[i - 1] == b[j - 2] && a[i - 2] == b[j - 1]) v = min<int>(v, p2[j - 2] + 1);
         c.add(v);
         if (v < best) best = v;
       }

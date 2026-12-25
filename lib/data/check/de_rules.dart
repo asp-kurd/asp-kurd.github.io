@@ -259,7 +259,7 @@ class GermanCheck {
       if(w=='ich'&&n=='habe'&&_m(r'^\d+$', n2)&&_m(r'^jahre?$', l(i+3))&&!_m(r'^(in|als|lang|gearbeitet|gelernt)$', l(i+4))&&(i+4>=b||l(i+4)=='alt'))add('alter',tk[i+1].s,tk[i+1].e,'bin');
       // Uhr / am / im
       if(_m(r'^(am|im|in|an)$', w)&&i+1<tk.length&&tk[i+1].n&&l(i+2)=='uhr')add('um',tk[i].s,tk[i].e,isCap(T(i))?'Um':'um',false,[T(i+1)]);
-      if(_m(r'^(am|in|an|um)$', w)&&MON.has(T(i+1)))add('im',tk[i].s,tk[i].e,isCap(T(i))?'Im':'im',false,[T(i+1)]);
+      if(_m(r'^(am|in|an|um)$', w)&&months.has(T(i+1)))add('im',tk[i].s,tk[i].e,isCap(T(i))?'Im':'im',false,[T(i+1)]);
       if(_m(r'^(am|in|an|um)$', w)&&SEAS.has(T(i+1)))add('im',tk[i].s,tk[i].e,isCap(T(i))?'Im':'im',false,[T(i+1)]);
       if(_m(r'^(im|in|an|um)$', w)&&(DAYS.has(T(i+1))||T(i+1)=='Morgen'&&w!='um'))add('am',tk[i].s,tk[i].e,isCap(T(i))?'Am':'am',false,[T(i+1)]);
       if(w=='am'&&_m(r'^(nacht|mitternacht)$', n))add('nacht',tk[i].s,tk[i+1].e,n=='nacht'?'in der Nacht':'um Mitternacht');
