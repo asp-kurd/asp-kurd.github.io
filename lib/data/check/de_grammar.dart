@@ -231,7 +231,7 @@ void grammarDe(GermanCheck E, String text, List<Tok> tk, List<String> L, List<(i
       // ── noun phrases
       final mv2x=vL.any((q)=>motion.has(q)||motion2.has(q))||c.any((q)=>(q.k=='I'||q.k=='T')&&lem(l(q.a)).any((o)=>motion.has(o)||motion2.has(o)));
       for(var z=0;z<c.length;z++){final x=c[z];if(x.k!='N'&&x.k!='R'&&x.k!='A'||x.h<0)continue;final w=T(x.h),pre=x.k=='R'?l(x.a):'';
-        if(x.k=='A'&&x.d<0)continue;var nameG=false;for(var j=x.a;j<x.h;j++)if(isCap(T(j))&&j>a&&j!=x.d&&!(j==x.d+1&&x.h==j+1&&ADJL.has(adjBase(l(j)))))nameG=true;if(nameG||x.h>x.a&&x.d<0&&x.k=='N'&&isCap(T(x.a))&&adjBase(l(x.a))=='')continue;
+        if(x.k=='A'&&x.d<0)continue;if(x.k=='A'&&_m(r'^(Tagen|Monaten|Jahren)$', w)&&(tk[x.d].n||numW.has(l(x.d)))&&x.a>a&&!prepD.has(l(x.a-1))&&!_m(r'^(vor|in|an|zwischen|von|innerhalb|zu)$', l(x.a-1))){add('dativN',tk[x.h].s,tk[x.h].e,w.slice(0,-1),false,[w.slice(0,-1)]);continue;}var nameG=false;for(var j=x.a;j<x.h;j++)if(isCap(T(j))&&j>a&&j!=x.d&&!(j==x.d+1&&x.h==j+1&&ADJL.has(adjBase(l(j)))))nameG=true;if(nameG||x.h>x.a&&x.d<0&&x.k=='N'&&isCap(T(x.a))&&adjBase(l(x.a))=='')continue;
         final m=mor(w);
         // zwei Bruder ➔ Brüder
         if(x.d>=0&&m!=null){final dn=x.d+1<x.h&&l(x.d+1)=='paar'&&_m(r'^ein', l(x.d)),two=tk[x.d].n&&!_m(r'^(1|0)$', T(x.d))&&!_m(r'[.:]', T(x.d))&&!_m(r'^(1[5-9]|20)\d\d$', T(x.d))&&T(x.d+1)!='.'&&l(x.a-1)!='zu'||numW.has(l(x.d))||_m(r'^(viele|einige|mehrere|wenige|vielen|wenigen)$', l(x.d))||dn;

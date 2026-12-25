@@ -20,12 +20,21 @@
     1
    ],
    [
+    "click",
+    265,
+    711
+   ],
+   [
+    "wait",
+    3
+   ],
+   [
     "shot",
     "b"
    ],
    [
     "wheel",
-    620
+    -900
    ],
    [
     "wait",
@@ -39,7 +48,7 @@
  ],
  [
   "mailen",
-  "demo=mail&m=3&theme=light&quiet=1&target=en",
+  "demo=mail&m=3&n=e41&theme=light&quiet=1",
   [
    [
     "wait",
@@ -60,20 +69,6 @@
    [
     "shot",
     "b"
-   ]
-  ]
- ],
- [
-  "home1",
-  "demo=home&pro=1&theme=dark",
-  [
-   [
-    "wait",
-    2
-   ],
-   [
-    "shot",
-    "a"
    ]
   ]
  ]

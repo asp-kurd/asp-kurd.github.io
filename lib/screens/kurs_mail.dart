@@ -452,10 +452,10 @@ class _KursMailTaskState extends State<KursMailTask> {
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Row(children: [
               if (pikoOn)
-                Padding(padding: const EdgeInsets.only(top: 6), child: Piko(key: ValueKey('mp$ok'), clip: ok ? PikoClip.happy : PikoClip.think, size: 104, shadow: false))
+                Padding(padding: const EdgeInsets.only(top: 6), child: Piko(key: ValueKey('mp$ok'), clip: ok ? PikoClip.happy : PikoClip.think, size: 92, shadow: false))
               else
                 Icon(ok ? Icons.verified_rounded : Icons.edit_note_rounded, size: 60, color: ok ? AppColors.green : AppColors.orange),
-              const SizedBox(width: 12),
+              const SizedBox(width: 30),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(
