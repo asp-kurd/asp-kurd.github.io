@@ -1,0 +1,277 @@
+# 22 | Arbeitswelt: Rechte und Pflichten | جیهانا کاری: ماف و ئەرک | wave
+> گرێبەستا کاری تێبگەهی؛ مافێن خۆ بزانی؛ دگەل هەڤکار و رێڤەبەران بئاخڤی
+== گرێبەستا کاری | Der Arbeitsvertrag
+w der Arbeitsvertrag, ¨-e | گرێبەستا کاری | v:letter
+w die Probezeit | دەمێ تاقیکرنێ | e:⏳
+w befristet | دەمدیار (گرێبەست) | e:📅
+w der Mindestlohn | کێمترین موچە | v:money
+w die Steuer, -n | باج | e:💶
+w die Rente, -n | موچەیێ خانەنشینیێ | e:👴
+w der Betriebsrat, ¨-e | جڤاتا کارمەندان | e:👥
+w die Schicht, -en | گەڕا کاری (شەفت) | e:🔁
+w kündigen | دەست ژ کاری بەردان / دەرکرن | e:🚪
+w die Kündigung, -en | نامەیا دەستبەردانێ | v:envelope
+t ماف; ئەرک
+ bezahlter Urlaub; pünktlich sein
+ Lohn auch bei Krankheit (bis 6 Wochen); sich sofort krankmelden
+ Pausen; Regeln und Sicherheit beachten
+ Mindestlohn; keine Firmengeheimnisse erzählen
+s Der Vertrag ist auf ein Jahr befristet. | گرێبەست بۆ سالەکێیە.
+s Ich möchte gern meine Stunden reduzieren. | من دڤێت دەمژمێرێن خۆ کێم بکەم.
+== ل کاری بئاخڤە | Im Gespräch
+s Dürfte ich kurz mit Ihnen sprechen? | دشێم پیچەکێ دگەل هەوە بئاخڤم؟
+s Könnten wir über mein Gehalt reden? | دشێین ل سەر موچەیێ من بئاخڤین؟
+d
+ Huda: Herr Weber, hätten Sie einen Moment Zeit? | بەڕێز ڤێبەر، پیچەکێ دەمێ هەوە هەیە؟
+ Chef: Natürlich, worum geht es? | بێگومان، ل سەر چیە؟
+ Huda: Ich arbeite seit zwei Jahren hier und habe neue Aufgaben übernommen. Deshalb möchte ich über mein Gehalt sprechen. | ئەڤە دو سالە ئەز ل ڤێرێ کار دکەم و من ئەرکێن نوو وەرگرتینە. لەوما من دڤێت ل سەر موچەیێ خۆ بئاخڤم.
+ Chef: An wie viel haben Sie gedacht? | تە هزرا چەندێ کرییە؟
+ Huda: An fünf Prozent mehr. | پێنج ژ سەدێ پتر.
+ Chef: Ich verstehe Ihren Wunsch. Lassen Sie uns das nächste Woche in Ruhe besprechen. | ئەز داخوازا هەوە تێدگەهم. دا حەفتیا بهێت ب هێمنی ل سەر بئاخڤین.
+i ل ئەلمانیا ب یاسایی ب کێمی ٢٠ رۆژێن کاری بێهنڤەدان د سالێ دا هەنە (بۆ حەفتیا ٥ رۆژی)، بەلێ پتریا کۆمپانیان ٢٨–٣٠ ددەن. نامەیا دەستبەردانێ دڤێت ب **نڤیسینێ و ب ئیمزا** بیت؛ ئیمەیل یان واتساب تێرا ناکەت.
+x sel Wie lange arbeitet Huda schon dort? | seit einem Jahr | *seit zwei Jahren | seit fünf Jahren
+x sel Was möchte Huda? | weniger arbeiten | kündigen | *mehr Gehalt
+x sel „Der Vertrag ist befristet.“ Das heißt: | *Er endet an einem bestimmten Tag. | Er ist für immer. | Er ist ungültig.
+x sel Wie muss man kündigen? | per WhatsApp | *schriftlich mit Unterschrift | am Telefon
+x gap Die ___ dauert sechs Monate. (دەمێ تاقیکرنێ) = Probezeit
+x gap Heute habe ich die späte ___. (شەفت) = Schicht
+x gap Worum ___ es? (ل سەر چیە؟) = geht
+x gap Ich möchte ___ mein Gehalt sprechen. = über
+x gap Wer krank ist, muss sich sofort ___. = krankmelden
+x match die Steuer=باج; die Rente=موچەیێ خانەنشینیێ; der Mindestlohn=کێمترین موچە; die Kündigung=نامەیا دەستبەردانێ
+x ord Dürfte|ich|kurz|mit|Ihnen|sprechen|? | دشێم پیچەکێ دگەل هەوە بئاخڤم؟
+x ord Der|Vertrag|ist|auf|ein|Jahr|befristet|. | گرێبەست بۆ سالەکێیە.
+x de من دڤێت ل سەر موچەیێ خۆ بئاخڤم. = Ich möchte über mein Gehalt sprechen.
+x de ئەز ژ سالەکێ وەرە ل ڤێرێ کار دکەم. = Ich arbeite seit einem Jahr hier.
+
+# 23 | Bewerbungsschreiben und Lebenslauf | نامەیا داخوازیا کاری و CV | coach
+> نامەیا داخوازیێ بنڤیسی؛ ژیاننامەیا خۆ ب شێوازێ ئەلمانی چێکەی
+== نامە پارچە ب پارچە | Aufbau
+t پارچە; رستەیا نموونە
+ Betreff; Bewerbung als Köchin, Ihre Anzeige vom 3. Mai
+ Anrede; Sehr geehrte Frau Klein, / Sehr geehrte Damen und Herren,
+ Einleitung; mit großem Interesse habe ich Ihre Anzeige gelesen.
+ Erfahrung; In den letzten drei Jahren habe ich als … gearbeitet.
+ Stärken; Ich arbeite gern im Team und bin belastbar und zuverlässig.
+ Warum hier?; Ihre Firma interessiert mich besonders, weil …
+ Schluss; Über eine Einladung zu einem Gespräch freue ich mich sehr.
+ Gruß; Mit freundlichen Grüßen
+r د نامەیا فەرمی دا هەر رستەکێ ب Ich دەست پێ نەکە. گوهۆڕینێ بکە: **In den letzten Jahren** habe ich …، **Besonders gern** arbeite ich …
+== ژیاننامە | Der Lebenslauf
+t پشک; ناڤەرۆک
+ Persönliche Daten; Name, Adresse, Telefon, E-Mail
+ Berufserfahrung; seit 2023: Verkäuferin, Kaufhaus Linde, Köln
+ Ausbildung; 2016 – 2020: Studium, Universität Duhok
+ Sprachen; Kurdisch (Muttersprache), Deutsch (B1), Englisch (B1)
+ Kenntnisse; Excel, Word, Führerschein Klasse B
+r رۆژ ژ **نوو بۆ کەڤن** دهێنە نڤیسین: یێ نوکە ل سەری.
+w die Anzeige, -n | رێکلام (کار، خانی) | e:📰
+w die Stärke, -n | خالا بهێز | e:💪
+w die Schwäche, -n | خالا لاواز | e:📉
+w belastbar | خۆگر (ل بەر فشارێ) | e:🛡
+w selbstständig | سەربەخۆ | e:🧍
+w die Kenntnisse (Pl.) | زانین، شارەزایی | e:🧠
+w sich bewerben um | داخوازیا (جهەکی) کرن | v:letter
+w die Unterlagen (Pl.) | بەلگەنامە | e:📁
+z Sehr geehrte Frau Klein, mit großem Interesse habe ich Ihre Anzeige für eine Stelle als Bäckereiverkäuferin gelesen. In Duhok habe ich vier Jahre in der Bäckerei meiner Familie gearbeitet. Dort war ich sowohl für den Verkauf als auch für die Kasse zuständig. Der Kontakt mit Kunden macht mir viel Freude. Zurzeit besuche ich einen Deutschkurs auf dem Niveau B1. Ich bin zuverlässig, freundlich und kann auch früh am Morgen arbeiten. Gern würde ich einen Tag zur Probe bei Ihnen arbeiten. Mit freundlichen Grüßen, Dilhin Koçer | بەڕێز خاتوون کلاین، ب گرنگیەکا مەزن من رێکلاما هەوە بۆ جهێ فرۆشیارا نانپێژخانێ خواند. ل دهۆکێ من چار سالان ل نانپێژخانەیا خێزانا خۆ کار کرییە. ل وێرێ ئەز هەم ژ فرۆتنێ و هەم ژ سندۆقێ یا بەرپرسیار بووم. پەیوەندیا دگەل کڕیاران گەلەک ب کەیفە بۆ من. نوکە ئەز دچمە کۆرسەکا ئەلمانی ل ئاستێ B1. ئەز جهێ باوەریێ و دەمخۆشم و دشێم سپێدێ زوو ژی کار بکەم. ب کەیف من دا رۆژەکێ بۆ تاقیکرنێ ل دەف هەوە کار کەم. ب رێزڤە، دلهین کۆچەر
+i د CV ـیێن ئەلمانی دا وێنە گەلەک جاران هەیە، بەلێ ب یاسایی نە پێدڤییە. دین، پێکهاتا خێزانێ و ژمارا زارۆکان پێدڤی ناکەت بنڤیسی.
+x sel Wo hat Dilhin gearbeitet? | in einem Kaufhaus | *in der Bäckerei ihrer Familie | in einem Büro
+x sel Was schlägt Dilhin vor? | ein höheres Gehalt | *einen Probetag | einen Deutschkurs
+x sel Was steht im Lebenslauf ganz oben? | die Schule | *die aktuelle Arbeit | die Hobbys
+x sel دەستپێکا دروست: | Hallo Frau Klein! | *Sehr geehrte Frau Klein, | Liebe Leute,
+x gap Mit großem ___ habe ich Ihre Anzeige gelesen. = Interesse
+x gap Ich bewerbe mich ___ die Stelle als Fahrer. = um
+x gap Über eine Einladung zum Gespräch ___ ich mich sehr. = freue
+x gap Ich kann gut allein arbeiten. Ich bin ___. (سەربەخۆ) = selbstständig
+x gap Meine größte ___ ist meine Geduld. (خالا بهێز) = Stärke
+x match die Unterlagen=بەلگەنامە; belastbar=خۆگر (ل بەر فشارێ); die Schwäche=خالا لاواز; die Anzeige=رێکلام (کار، خانی)
+x ord Ich|arbeite|gern|im|Team|. | ئەز حەز ژ کارێ د تیمەکێ دا دکەم.
+x ord Ich|war|für|die|Kasse|zuständig|. | ئەز ژ سندۆقێ یێ بەرپرسیار بووم.
+wr رستەیا دەستپێکێ و رستەیەکێ ل سەر شارەزاییا خۆ بنڤیسە: = Mit großem Interesse habe ich Ihre Anzeige gelesen.#In den letzten zwei Jahren habe ich als Verkäufer gearbeitet.
+x de ئەز جهێ باوەریێ و سەربەخۆمە. = Ich bin zuverlässig und selbstständig.
+
+# 24 | Lernen: indem, dadurch dass | چاوا فێر دبی؟ indem | think
+> رێک و شێوازان بێژی ب indem؛ ل سەر فێربوونێ و پاشەرۆژا خۆ بئاخڤی
+== indem: ب رێکا هندێ کو | Wie macht man das?
+b 1 Man|2* lernt|eine Sprache,|indem man sie|spricht. = مرۆڤ فێری زمانەکی دبیت ب ئاخفتنا وی.
+t پرسیار; بەرسڤ
+ Wie lernst du neue Wörter?; Indem ich sie auf Karten schreibe.
+ Wie bleibst du fit?; Indem ich mit dem Rad zur Arbeit fahre.
+ Wodurch ist er krank geworden?; Dadurch, dass er zu wenig geschlafen hat.
+r indem + رستە (کار ل دووماهیێ). **durch** + ناڤ: durch **viel Übung**. **beim** + کار وەک ناڤ: **beim Lesen** (دەمێ خواندنێ).
+== رێکێن فێربوونێ | Lernstrategien
+w die Fähigkeit, -en | شیان | e:💡
+w sich merken | د بیرا خۆ دا هێلان | e:🧠
+w wiederholen | دووبارەکرن | e:🔁
+w auswendig | ژبەر | e:📖
+w die Weiterbildung, -en | خۆپێشڤەبرن (کۆرس) | e:📈
+w die Abendschule, -n | قوتابخانەیا ئێڤاران | v:school
+w der Fortschritt, -e | پێشکەفتن | e:🚀
+w sich konzentrieren auf | هزرا خۆ کۆمکرن ل سەر | e:🎯
+w die Aussprache | گۆتن (دەنگ) | e:🗣
+z Vergessen gehört zum Lernen. Der Psychologe Hermann Ebbinghaus hat schon 1885 untersucht, wie schnell man Neues vergisst. Das Ergebnis: Das meiste verlieren wir schon am ersten Tag. Aber man kann etwas dagegen tun, indem man regelmäßig wiederholt: nach einem Tag, nach einer Woche, nach einem Monat. Jedes Mal bleibt mehr im Kopf. Es ist also viel besser, jeden Tag zwanzig Minuten zu lernen, als am Sonntag drei Stunden. Und noch ein Tipp: Wer das Gelernte jemand anderem erklärt, merkt es sich am besten. | ژبیرکرن پشکەکا فێربوونێیە. دەرووننیاس هێرمان ئیبینگهاوس هەر ل سالا ١٨٨٥ ڤەکۆلی کا مرۆڤ چەند ب لەز تشتێن نوو ژ بیر دکەت. ئەنجام: پتریا تشتان ئەم هەر رۆژا ئێکێ بەرزە دکەین. بەلێ مرۆڤ دشێت تشتەکی دژی وێ بکەت، ب دووبارەکرنا بەردەوام: پشتی رۆژەکێ، پشتی حەفتیەکێ، پشتی هەیڤەکێ. هەر جار پتر د سەری دا دمینیت. کەواتە گەلەک باشترە هەر رۆژ بیست خولەکان فێر ببی، نە کو ئێکشەمبی سێ دەمژمێران. و شیرەتەکا دی: یێ تشتێ فێربووی بۆ کەسەکێ دی شرۆڤە بکەت، باشترین د بیرا وی دا دمینیت.
+x sel Wann vergisst man am meisten? | nach einem Monat | nach einer Woche | *am ersten Tag
+x sel Was ist besser? | *jeden Tag 20 Minuten | sonntags 3 Stunden | gar nicht wiederholen
+x sel Wie merkt man sich etwas am besten? | indem man schläft | *indem man es erklärt | indem man es liest
+x sel Man lernt schwimmen, ___ man schwimmt. | damit | dass | *indem
+x gap ___ viel Übung wird man besser. (ب رێکا) = Durch
+x gap Ich kann mir Namen schlecht ___. (د بیرێ دا هێلان) = merken
+x gap Beim ___ höre ich gern Musik. (kochen) = Kochen
+x gap Sie hat große ___ gemacht. (پێشکەفتن) = Fortschritte
+x gap Ich lerne Wörter, ___ ich sie laut spreche. = indem
+x match auswendig=ژبەر; die Aussprache=گۆتن (دەنگ); wiederholen=دووبارەکرن; die Fähigkeit=شیان
+x ord Man|lernt|eine|Sprache|,|indem|man|sie|spricht|. | مرۆڤ فێری زمانەکی دبیت ب ئاخفتنا وی.
+x ord Ich|kann|mich|hier|nicht|konzentrieren|. | ئەز ل ڤێرێ نەشێم هزرا خۆ کۆم بکەم.
+x de ئەز هەر رۆژ پەیڤان دووبارە دکەم. = Ich wiederhole jeden Tag die Wörter. / Ich wiederhole jeden Tag Wörter.
+x de دەمێ خواندنێ ئەز چایێ ڤەدخۆم. (beim) = Beim Lesen trinke ich Tee.
+
+# 25 | Medien: Stimmt das wirklich? | میدیا: ب راستی وەیە؟ | talk
+> نوچەیان ب رەخنە بخوینی؛ گۆتنا کەسەکێ دی ڤەگێڕی: er sagt, dass …؛ laut؛ soll
+== گۆتنا کەسەکێ دی | Was andere sagen
+t شێواز; نموونە; رامان
+ dass; Sie sagt, dass sie krank ist.; دبێژیت کو نەساخە
+ laut (+ Dat.); Laut Wetterbericht regnet es morgen.; ل دویف راپۆرتا کەشی
+ sollen; Der Film soll sehr gut sein.; دبێژن فیلم گەلەک باشە
+ angeblich; Er ist angeblich reich.; گۆیا زەنگینە
+ ob; Er fragte, ob ich Zeit habe.; پرسی کا دەمێ من هەیە
+ sei (د رۆژنامان دا); Der Minister sagte, er sei zufrieden.; گۆت کو یێ رازییە
+r sollen لڤێرێ «دڤێت» نینە، بەلکی «دبێژن»: Er **soll** krank sein. = دبێژن نەساخە.
+== راست یان نەراست؟ | Falschmeldungen
+w die Nachrichten (Pl.) | نوچە | e:📰
+w die Quelle, -n | ژێدەر | e:🔎
+w das Gerücht, -e | گۆتگۆتک | e:🗣
+w die Schlagzeile, -n | مانشێت | e:📢
+w veröffentlichen | بەلاڤکرن | e:📤
+w teilen | پارڤەکرن (شێرکرن) | e:🔗
+w fälschen | ساختەکرن | e:❌
+w berichten über | راپۆرت دان ل سەر | e:🎙
+w glaubwürdig | جهێ باوەریێ (نوچە) | e:✅
+t پرسیار بەری شێرکرنێ; بۆچی؟
+ Wer hat das geschrieben?; بێ ناڤ = هشیار بە
+ Wann?; نوچەیێن کەڤن گەلەک جاران وەک نوو دهێنە بەلاڤکرن
+ Steht es auch woanders?; دو ژێدەرێن جودا سەح بکە
+ Macht es mich wütend?; نوچەیێن درەو ب مەبەست هەستان دهەژینن
+d
+ Zana: Hast du gelesen? Ab Montag soll Busfahren kostenlos sein! | تە خواندییە؟ دبێژن ژ دوشەمبی پێڤە پاس دێ بێ بەرامبەر بیت!
+ Dilin: Wo steht das? | ل کیڤە نڤیسییە؟
+ Zana: Ein Freund hat es in der Gruppe geteilt. | هەڤالەکی د گرووپێ دا شێر کرییە.
+ Dilin: Das ist keine Quelle. Auf der Seite der Stadt steht nichts davon. | ئەڤە ژێدەر نینە. ل سەر مالپەڕێ شارەوانیێ چ ل سەر وێ نینە.
+ Zana: Stimmt, der Artikel ist von 2019. Gut, dass du gefragt hast. | راستە، گۆتار یا سالا ٢٠١٩ـێیە. باشە کو تە پرسیار کر.
+x sel Warum stimmt die Nachricht nicht? | Der Bus fährt nicht. | *Der Artikel ist alt. | Montag ist Feiertag.
+x sel „Er soll sehr reich sein.“ Das heißt: | Er muss reich werden. | *Man sagt, dass er reich ist. | Er möchte reich sein.
+x sel ___ Polizei gab es keine Verletzten. | Wegen | *Laut | Trotz
+x sel Er fragte, ___ ich morgen komme. | dass | wenn | *ob
+x gap Der neue Film ___ langweilig sein. (دبێژن) = soll
+x gap Aus welcher ___ kommt die Information? (ژێدەر) = Quelle
+x gap Sie sagt, ___ sie keine Zeit hat. = dass
+x gap Die Zeitung berichtet ___ den Unfall. = über
+x gap ___ keine falschen Nachrichten! (شێرکرن، du) = Teile
+x match das Gerücht=گۆتگۆتک; die Schlagzeile=مانشێت; glaubwürdig=جهێ باوەریێ (نوچە); fälschen=ساختەکرن
+x ord Der|Film|soll|sehr|gut|sein|. | دبێژن فیلم گەلەک باشە.
+x ord Wer|hat|das|geschrieben|? | کێ ئەڤە نڤیسییە؟
+x de دبێژن ئەو نەساخە. (نێر، sollen) = Er soll krank sein.
+x de ئەو دبێژیت کو دەمێ وێ نینە. = Sie sagt, dass sie keine Zeit hat.
+
+# 26 | Eine Beschwerde schreiben | نامەیا گازندێ بنڤیسە | fire
+> ب نڤیسین گازندە بکەی؛ داخواز و دەمەکێ دیار بکەی؛ رێزێ بپارێزی
+== نامەیا گازندێ | Die Beschwerde
+t گاڤ; رستە
+ ١. کەنگی و چ؟; Am 2. Mai habe ich bei Ihnen eine Waschmaschine bestellt.
+ ٢. ئاریشە چیە؟; Leider musste ich feststellen, dass das Gerät nicht funktioniert.
+ ٣. چ دڤێت؟; Ich bitte Sie, die Maschine zu reparieren oder umzutauschen.
+ ٤. هەتا کەنگی؟; Ich erwarte Ihre Antwort bis zum 20. Mai.
+ ٥. ئەگەر نە؟; Sonst möchte ich vom Kauf zurücktreten.
+r داخواز: Ich bitte Sie, … **zu** + کار. | Ich bitte Sie **um** + ناڤ: Ich bitte Sie um eine schnelle Antwort.
+w sich beschweren | گازندەکرن | e:😤
+w feststellen | دیتن / زانین (پشتی پشکنینێ) | e:🔍
+w das Gerät, -e | ئامێر | v:laptop
+w beschädigt | زیان پێکەفتی | e:📦
+w die Lieferung, -en | گەهاندن | e:🚚
+w der Ersatz | جهگر (تشتەکێ دی ل شوونێ) | e:🔄
+w die Frist, -en | دەمێ دیارکری | e:⏰
+w verlangen | داخوازکرن (ب هێز) | e:✋
+w enttäuscht | نائومێد | e:😞
+z Sehr geehrte Damen und Herren, am 2. Mai habe ich in Ihrem Online-Shop einen Schreibtisch bestellt (Bestellnummer 4471). Die Lieferung kam nicht nur eine Woche zu spät, sondern der Tisch war auch beschädigt: Ein Bein ist gebrochen, und zwei Schrauben fehlen. Ich habe Ihnen schon zweimal geschrieben, aber keine Antwort bekommen. Darüber bin ich sehr enttäuscht. Ich bitte Sie, mir bis zum 20. Mai einen neuen Tisch zu liefern. Sonst möchte ich mein Geld zurückbekommen. Fotos finden Sie im Anhang. Mit freundlichen Grüßen, Hamid Aslan | بەڕێزان، ل ٢ێ گولانێ من ل دکانا هەوە یا ئۆنلاین مێزەکا نڤیسینێ داخواز کر (ژمارا داخوازیێ ٤٤٧١). گەهاندن نە بتنێ حەفتیەکێ درەنگ هات، بەلکی مێز زیان پێکەفتی ژی بوو: پێیەک شکەستییە، و دو بورغی کێمن. من هەر نوکە دو جاران بۆ هەوە نڤیسییە، بەلێ بەرسڤ نەهاتییە. ئەز گەلەک یێ نائومێدم. ئەز داخوازێ ژ هەوە دکەم هەتا ٢٠ێ گولانێ مێزەکا نوو بگەهینن. ئەگەر نە، من دڤێت پارێ خۆ وەرگرم. وێنە د پێڤەکری دانە. ب رێزڤە، حەمید ئەسلان
+i ئەگەر تشتێ تە کڕی شکەستی بیت، دو سالان مافێ تە هەیە (Gewährleistung) ل دەف **فرۆشیاری**، نە ل دەف چێکەری. Garantie ئەوە یا چێکەر ب ئارەزوویا خۆ ددەت.
+x sel Was ist das Problem? | Der Tisch ist zu groß. | *Der Tisch ist beschädigt. | Der Tisch ist zu teuer.
+x sel Wie oft hat Hamid schon geschrieben? | einmal | *zweimal | noch nie
+x sel Was will Hamid zuerst? | *einen neuen Tisch | sein Geld | eine Entschuldigung
+x sel Ich bitte Sie ___ eine schnelle Antwort. | für | über | *um
+x gap Leider musste ich ___, dass zwei Teile fehlen. = feststellen
+x gap Ich bitte Sie, mir das Geld ___ überweisen. = zu
+x gap Ich erwarte Ihre Antwort bis ___ 20. Mai. = zum
+x gap Die ___ kam eine Woche zu spät. (گەهاندن) = Lieferung
+x gap Ich bin sehr ___ von Ihrem Service. (نائومێد) = enttäuscht
+x match die Frist=دەمێ دیارکری; das Gerät=ئامێر; beschädigt=زیان پێکەفتی; verlangen=داخوازکرن (ب هێز)
+x ord Ich|bitte|Sie|um|eine|schnelle|Antwort|. | ئەز داخوازا بەرسڤەکا بلەز ژ هەوە دکەم.
+x ord Das|Gerät|funktioniert|leider|nicht|. | مخابن ئامێر کار ناکەت.
+wr گازندەیەکا کورت بنڤیسە: مۆبایلەکا تە کڕی، شاشە شکەستییە، تە ئێکا نوو دڤێت. = Sehr geehrte Damen und Herren,#am 5. Juni habe ich bei Ihnen ein Handy gekauft. Leider musste ich feststellen, dass der Bildschirm kaputt ist. Ich bitte Sie, mir ein neues Gerät zu schicken.#Mit freundlichen Grüßen#…
+x de من بەرسڤ وەرنەگرتییە. = Ich habe keine Antwort bekommen.
+
+# 27 | Er könnte krank sein: Vermutungen | دبیت نەساخ بیت: گومان | think
+> گومانێن خۆ ب پلەیان بێژی: könnte، dürfte، müsste، wohl
+== چەند پشتراستی؟ | Wie sicher?
+t پلە; نموونە; رامان
+ ١٠٠٪; Er ist krank.; نەساخە
+ ٩٠٪; Er **muss** krank sein.; ب راستی دێ نەساخ بیت
+ ٨٠٪; Er **müsste** gleich da sein.; دڤێت نوکە بگەهیت
+ ٧٠٪; Er **dürfte** krank sein.; ئەگەرەکێ مەزنە نەساخ بیت
+ ٥٠٪; Er **könnte** krank sein.; دبیت نەساخ بیت
+ ٠٪; Er **kann nicht** krank sein.; نابیت نەساخ بیت
+t پەیڤ; رامان
+ bestimmt / sicher; ب پشتراستی
+ wahrscheinlich; ئەگەرەکێ مەزن
+ wohl; دیارە
+ vermutlich; ب گومانا من
+ vielleicht; بەلکی
+r werden + wohl ژی گومانە: Er **wird wohl** im Stau stehen. = دیارە د قەرەبالغیێ دایە.
+s Das Licht ist an. Sie müssen zu Hause sein. | چرا هەلە. ئەو ب راستی ل مالن.
+s Es könnte morgen schneien. | دبیت سوبەهی بەفر ببارێت.
+w vermuten | گومانکرن | e:🤔
+w der Verdacht | گومان (خراب) | e:🕵
+w die Spur, -en | شوونپێ | e:🔍
+w offensichtlich | ئاشکرا | e:👀
+w verschwinden | بەرزەبوون | e:💨
+w der Zeuge, -n | شاهد | e:🙋
+d
+ Huda: Der Kuchen ist verschwunden! Er stand vor einer Stunde noch hier. | کێک بەرزە بوویە! بەری دەمژمێرەکێ هێشتا ل ڤێرێ بوو.
+ Samad: Das könnte Metin gewesen sein, der hatte Hunger. | دبیت مەتین بیت، ئەو برسی بوو.
+ Huda: Metin kann es nicht gewesen sein, er ist seit neun Uhr weg. | نابیت مەتین بیت، ئەو ژ دەمژمێر نەهێ وەرە ل دەرڤەیە.
+ Samad: Schau mal, hier sind kleine Spuren auf dem Boden … | بنێڕە، ل ڤێرێ شوونپێیێن بچویک ل سەر ئەردی هەنە …
+ Huda: Und Krümel auf dem Sofa. Offensichtlich war es der Hund! | و هویرکێن کێکێ ل سەر قەنەفێ. ئاشکرایە سە بوو!
+x sel Wer hat den Kuchen gegessen? | Metin | Samad | *der Hund
+x sel Warum kann es Metin nicht gewesen sein? | *Er war nicht da. | Er mag keinen Kuchen. | Er war krank.
+x sel 50 %: Sie ___ im Büro sein. | muss | *könnte | kann nicht
+x sel 90 %: Das Licht ist an. Sie ___ zu Hause sein. | könnte | *muss | darf
+x gap Er ___ wohl im Stau stehen. (werden) = wird
+x gap Es ist acht. Der Bus ___ gleich kommen. (٨٠٪، müssen) = müsste
+x gap ___ hat er dich nicht gehört. (بەلکی) = Vielleicht
+x gap Das ___ nicht wahr sein! = kann
+x gap Meine Schlüssel sind ___. (بەرزەبووی) = verschwunden
+x match der Zeuge=شاهد; vermuten=گومانکرن; die Spur=شوونپێ; offensichtlich=ئاشکرا
+x ord Es|könnte|morgen|schneien|. | دبیت سوبەهی بەفر ببارێت.
+x ord Er|wird|wohl|im|Stau|stehen|. | دیارە ئەو د قەرەبالغیێ دایە.
+x de دبیت ئەو نەساخ بیت. (مێ، könnte) = Sie könnte krank sein.
+x de نابیت ئەڤە راست بیت. = Das kann nicht wahr sein.
+
+# 28 | Wiederholung 4 | پێداچوونا ٤: وانێن ٢٢–٢٧ | happy
+> وانێن ٢٢ هەتا ٢٧ تاقی بکەی؛ کار، نڤیسینا فەرمی، میدیا و گومان
+== ئەز دشێم … | Ich kann …
+rev 22 مافێن خۆ یێن کاری بزانم; 23 نامەیا داخوازیا کاری بنڤیسم; 24 ب indem شێوازان بێژم; 25 نوچەیان ب رەخنە بخوینم; 26 نامەیا گازندێ بنڤیسم; 27 گومانێن خۆ ب könnte و müsste بێژم
+== پێکڤە بخوینە | Lesen
+z Homeoffice: Fluch oder Segen? Laut einer Umfrage möchten viele Angestellte mindestens zwei Tage pro Woche von zu Hause arbeiten. Dilin, 31, arbeitet bei einer Versicherung: „Ich spare jeden Tag zwei Stunden Fahrzeit. Dadurch, dass es zu Hause ruhiger ist, kann ich mich besser konzentrieren.“ Ihr Kollege Zana sieht das anders: „Mir fehlen die Gespräche in der Kaffeepause. Außerdem arbeite ich zu Hause oft bis spät in den Abend.“ Eine Expertin empfiehlt, feste Zeiten zu vereinbaren und den Arbeitstag bewusst zu beenden, indem man zum Beispiel den Computer ausschaltet und spazieren geht. | کارێ ژ مالێ: نەعلەت یان خێر؟ ل دویف راپرسیەکێ گەلەک کارمەند دخوازن ب کێمی حەفتیێ دو رۆژان ژ مالێ کار بکەن. دلین، ٣١ سالی، ل کۆمپانیەکا بیمێ کار دکەت: «ئەز هەر رۆژ دو دەمژمێرێن رێکێ پاشەکەوت دکەم. ژ بەر کو ل مال بێدەنگترە، دشێم باشتر هزرا خۆ کۆم بکەم.» هەڤکارێ وێ زانا ب رەنگەکێ دی دبینیت: «بیرا من ل ئاخفتنێن دەمێ قەهوێ دهێت. هەروەسا ئەز ل مال گەلەک جاران هەتا درەنگیا ئێڤاری کار دکەم.» شارەزایەک پێشنیار دکەت دەمێن دیارکری بهێنە دانان و رۆژا کاری ب مەبەست بهێتە خلاسکرن، بۆ نموونە ب ڤەمراندنا کۆمپیوتەری و چوونا گەڕیانێ.
+x sel Was gefällt Dilin am Homeoffice? | die Kaffeepause | *die Ruhe | die Fahrt
+x sel Was fehlt Zana? | *die Gespräche | der Computer | das Geld
+x sel Was empfiehlt die Expertin? | länger zu arbeiten | *feste Zeiten | nie zu Hause zu arbeiten
+x sel ___ einer Umfrage möchten viele zu Hause arbeiten. | Wegen | *Laut | Indem
+x gap Man spart Zeit, ___ man zu Hause arbeitet. = indem
+x gap Ich bitte Sie ___ eine Antwort bis Freitag. = um
+x gap Er ___ sehr reich sein. (دبێژن) = soll
+x gap Ich bewerbe mich ___ die Stelle als Koch. = um
+x gap Sie geht nicht ans Telefon. Sie ___ schlafen. (٥٠٪) = könnte
+x gap Die ___ dauert drei Monate. Danach ist der Vertrag fest. = Probezeit
+x ord Er|müsste|in|zehn|Minuten|da|sein|. | دڤێت د دەه خولەکان دا ل ڤێرێ بیت.
+x ord Ich|habe|leider|keine|Antwort|bekommen|. | مخابن من بەرسڤ وەرنەگرتییە.
+x match der Fortschritt=پێشکەفتن; die Stärke=خالا بهێز; veröffentlichen=بەلاڤکرن; verschwinden=بەرزەبوون
+x de ئەو پرسی کا دەمێ من هەیە. (نێر، Präteritum) = Er fragte, ob ich Zeit habe.
+x de ئەز ب دووبارەکرنا پەیڤان فێر دبم. (indem) = Ich lerne, indem ich Wörter wiederhole. / Ich lerne, indem ich die Wörter wiederhole.

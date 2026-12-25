@@ -27,6 +27,7 @@ import '../data/path.dart';
 import 'profile_screen.dart';
 import 'shop_screen.dart';
 import 'teacher_tasks.dart';
+import 'widgets/hearts_ui.dart';
 import 'widgets/mascot.dart';
 import 'widgets/reward_fx.dart';
 import 'voice_studio_screen.dart';
@@ -151,10 +152,6 @@ class _HomeScreenState extends State<HomeScreen> {
                   stat('⚡', '${progress.xp}', AppColors.goldText),
                   const SizedBox(width: 18),
                   stat('❤️', progress.heartsText, const Color(0xFFFF6B6B)),
-                  if (progress.nextHeartIn != null) ...[
-                    const SizedBox(width: 6),
-                    Text(_mmss(progress.nextHeartIn!), style: const TextStyle(fontSize: 11, color: Color(0xFFFF6B6B))),
-                  ],
                 ]),
               ),
             ),
@@ -348,7 +345,7 @@ class _LearnPathState extends State<_LearnPath> {
         const TeacherTaskCards(),
         _continueCard(context, p),
         // 📗 پەرتووک و سکانەر: ل جهەکی کو ئێکسەر دیار بیت
-        if (n == AppLanguage.badini && p.targetLang == AppLanguage.german) const Padding(padding: EdgeInsets.only(bottom: 12), child: KursBanner()),
+        if (n == AppLanguage.badini) const Padding(padding: EdgeInsets.only(bottom: 12), child: KursBanner()),
         _quickRow(context, p, weak),
         if (SocialService.instance.available == true) const FriendsTile(),
         const SizedBox(height: 8),
@@ -360,7 +357,7 @@ class _LearnPathState extends State<_LearnPath> {
         ...buildPathItems(context, currentKey: _curKey),
         Padding(
           padding: const EdgeInsets.only(top: 18),
-          child: Center(child: Text('asp 2.25', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
+          child: Center(child: Text('asp 3', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
         ),
       ],
     ),
@@ -520,19 +517,7 @@ class _LearnPathState extends State<_LearnPath> {
 
   void _open(BuildContext context, LessonUnit? unit, List<WordConcept> concepts) {
     final p = ProgressService.instance;
-    if (p.hearts <= 0) {
-      showDialog(
-        context: context,
-        builder: (_) => AlertDialog(
-          title: Text(tr(p.nativeLang, 'دلێن تە نەمان 💔', 'Keine Herzen mehr 💔', 'Out of hearts 💔')),
-          content: Text(tr(p.nativeLang, '${heartEvery()} دلەک ب خۆ دزڤڕیت ❤️ دلێ بهێت پشتی: ${_mmss(p.nextHeartIn ?? Duration.zero)}',
-              'Alle ${ProgressService.heartRegen.inMinutes} Min. kommt ein Herz zurück ❤️ Nächstes in ${_mmss(p.nextHeartIn ?? Duration.zero)}',
-              'A heart comes back every ${ProgressService.heartRegen.inMinutes} min ❤️ Next in ${_mmss(p.nextHeartIn ?? Duration.zero)}')),
-          actions: [TextButton(onPressed: () => Navigator.pop(context), child: const Text('OK'))],
-        ),
-      );
-      return;
-    }
+    if (!heartGate(context)) return;
     Navigator.push(
       context,
       MaterialPageRoute(
@@ -543,4 +528,3 @@ class _LearnPathState extends State<_LearnPath> {
   }
 }
 
-String _mmss(Duration d) => '${d.inMinutes}:${(d.inSeconds % 60).toString().padLeft(2, '0')}';

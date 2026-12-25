@@ -505,6 +505,19 @@ class VoiceService {
     unawaited(_assetBytes(aiAsset(text, lang, gender)).then((_) {}, onError: (_) {}));
   }
 
+  /// 📥 فایلێن دەنگی یێن ڤان تێکستان (تنێ یێن هەین)
+  Set<String> filesFor(Iterable<String> texts, AppLanguage lang) => {for (final t in texts) if (hasAi(t, lang)) aiAsset(t, lang)};
+
+  /// 📥 دەنگەک ل سەر مۆبایلێ دهێتە دانان (service worker دپارێزیت)
+  Future<bool> keep(String asset) async {
+    try {
+      await rootBundle.load(asset);
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
   /// دەنگێن یاریێ ل پشتێ بار بکە دا جارا ئێکێ ژی بێ راوەستیان بن
   Future<void> warmFx() async {
     for (final n in const ['v4_tap', 'v4_pick', 'v3_correct', 'v3_wrong', 'v3_pair', 'v3_done', 'v3_whoosh', 'v3_star', 'v3_coin']) {

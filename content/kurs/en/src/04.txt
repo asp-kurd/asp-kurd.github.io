@@ -1,0 +1,359 @@
+# 22 | Everyday Actions | کارێن هەر رۆژ: Present Simple | coach
+> کارێن رۆژانە بێژی؛ بزانی کەنگی کار s وەردگریت؛ «نە» یێ پێ چێکەی
+== کەنگی ب کار دهێت؟ | When do we use it?
+p Present Simple بۆ وان تشتانە یێن هەر رۆژ، گەلەک جار یان هەردەم چێدبن: ئەز کار دکەم، ئەو ل دهۆکێ دژیت، رۆژ ژ رۆژهەلاتێ دهەلێت.
+t کەس; کار; رامان
+ I; work; ئەز کار دکەم
+ you; work; تو کار دکەی
+ he / she / it; work**s**; ئەو کار دکەت
+ we; work; ئەم کار دکەین
+ they; work; ئەو کار دکەن
+r ژ شەش کەسان بتنێ ئێک دگوهۆڕیت: he، she، it + s. ئەڤە ژ کوردی و ئەلمانی گەلەک ساناهیترە!
+! ئەڤ s ـە شاشیا هەرە بەربەلاڤە. he work خەلەتە، he works دروستە.
+== دەه کارێن گرنگ | Ten important verbs
+w work | کارکرن | v:worker
+w live | ژیان، ئاکنجیبوون | v:house
+w go | چوون | e:🚶
+w come | هاتن | e:👋
+w eat | خوارن | e:🍽
+w drink | ڤەخوارن | v:waterglass
+w read | خواندن | v:book
+w write | نڤیسین | v:pen
+w speak | ئاخفتن | e:🗣
+w learn | فێربوون | v:gradcap
+== s، es یان ies؟ | Spelling
+t کار; he / she; رامان
+ work, live, read; works, lives, reads; + s
+ go, watch, finish; go**es**, watch**es**, finish**es**; + es
+ study, try; stud**ies**, tr**ies**; y ➔ ies
+ have; **has**; تایبەت
+s My brother works in a bank. | برایێ من د بانکێ دا کار دکەت.
+s She goes to school by bus. | ئەو ب پاسێ دچیتە قوتابخانێ.
+s He watches TV every evening. | ئەو هەر ئێڤار سەحدکەتە تەلەڤزیۆنێ.
+s Avin studies English. | ئاڤین ئینگلیزی دخوینیت.
+== نە: don't و doesn't | Negatives
+b I|*don't|work|on Friday. = ئەز ئەینیێ کار ناکەم.
+s We don't live in the city. | ئەم ل باژێڕی ناژین.
+s He doesn't eat meat. | ئەو گۆشتی ناخۆت.
+! پشتی doesn't کار بێ s ە: He doesn't eat. نەبێژە He doesn't eats.
+7 بەلێ | She drinks coffee. | ئەو قەهوێ ڤەدخۆت.
+7 نە | She doesn't drink coffee. | ئەو قەهوێ ڤەناخۆت.
+7 پرسیار | Does she drink coffee? | ئەرێ ئەو قەهوێ ڤەدخۆت؟
+7 ب پەیڤێ | When does she drink coffee? | ئەو کەنگی قەهوێ ڤەدخۆت؟
+d
+ Metin: Where does your sister work? | خویشکا تە ل کیڤە کار دکەت؟
+ Huda: She works in a hospital. She's a nurse. | ئەو د نەخۆشخانێ دا کار دکەت. ئەو پەرستارە.
+ Metin: Does she like it? | ئەو حەز ژێ دکەت؟
+ Huda: Yes, but she doesn't like the night shift! | بەلێ، بەس حەز ژ کارێ شەڤێ ناکەت!
+i پیتا s ب سێ دەنگانە: works «{وێکس~وێرکس}»، lives «لیڤز»، watches «واچیز». وەکی کۆیا ناڤان.
+x sel My father ___ in a school. | work | *works | working
+x sel They ___ English. | speaks | *speak | is speak
+x sel She ___ to work by train. | go | gos | *goes
+x sel He doesn't ___ tea. | drinks | *drink | drinking
+x gap Zana ___ TV every day. (watch) = watches
+x gap I ___ in Duhok. (live) = live
+x gap Avin ___ English. (study) = studies
+x gap We ___ work on Friday. (نە) = don't
+x gap My brother ___ like fish. (نە) = doesn't
+x match read=خواندن; write=نڤیسین; learn=فێربوون; come=هاتن
+x ord She|goes|to|school|by|bus|. | ئەو ب پاسێ دچیتە قوتابخانێ.
+x ord He|doesn't|eat|meat|. | ئەو گۆشتی ناخۆت.
+x de ئەز د بانکێ دا کار دکەم. = I work in a bank.
+x de ئەو (مێ) ب کوردی دئاخڤیت. = She speaks Kurdish.
+
+# 23 | How Often? | هەردەم، گەلەک جار، قەت | think
+> بێژی تشتەک چەند جاران چێدبیت: always، often، never؛ جهێ وان د رستێ دا بزانی
+== ژ ١٠٠٪ هەتا ٠٪ | From always to never
+t پەیڤ; رامان; نێزیکی
+ always; هەردەم; ١٠٠٪
+ usually; پتریا جاران; ٨٠٪
+ often; گەلەک جاران; ٦٠٪
+ sometimes; جاران، هندەک جاران; ٤٠٪
+ rarely; کێم جاران; ١٠٪
+ never; قەت; ٠٪
+b I|always|*drink|tea. = ئەز هەردەم چایێ ڤەدخۆم.
+r جهێ وان: **بەری** کاری (I often read)، بەلێ **پشتی** am / is / are (I'm often tired).
+s I usually get up at seven. | ئەز پتریا جاران دەمژمێر حەفت رادبم.
+s He's always late. | ئەو هەردەم درەنگ دهێت.
+s We sometimes eat fish. | ئەم جاران ماسی دخۆین.
+s She never drinks coffee. | ئەو قەت قەهوێ ڤەناخۆت.
+! never ب خۆ «نە» یە. don't دگەل نەبێژە: I never smoke. نە I don't never smoke.
+== چەند جاران؟ | How often?
+t بەرسڤ; رامان
+ every day; هەر رۆژ
+ once a week; حەفتیێ جارەکێ
+ twice a month; هەیڤێ دو جاران
+ three times a year; سالێ سێ جاران
+ on Fridays; هەمی ئەینیان
+s How often do you go swimming? – Twice a week. | تو چەند جاران دچیە مەلەڤانیێ؟ – حەفتیێ دو جاران.
+s How often does it rain here? – In winter, very often. | ل ڤێرێ چەند جاران باران دبارێت؟ – زڤستانێ، گەلەک جاران.
+r once = جارەکێ، twice = دو جاران، پاشی: three times، four times …
+== پێکڤە بخوینە | Reading
+z My friend Samad is always happy. He gets up early every day and he always has a big breakfast. He often goes to work by bike, but in winter he usually takes the bus. He plays football twice a week. He's rarely at home in the evening, because he has a lot of friends. He never watches TV! | هەڤالێ من سەمەد هەردەم یێ کەیفخۆشە. ئەو هەر رۆژ زوو رادبیت و هەردەم تێشتەکا مەزن دخۆت. ئەو گەلەک جاران ب پایسکلێ دچیتە سەر کاری، بەلێ زڤستانێ پتریا جاران پاسێ دگریت. ئەو حەفتیێ دو جاران یاریا فوتبۆلێ دکەت. ئێڤاری کێم جاران ل مالێیە، چونکی گەلەک هەڤالێن وی هەنە. ئەو قەت سەحناکەتە تەلەڤزیۆنێ!
+i دەمێ کەسەک دبێژیت You always …! ب دەنگەکێ توند، پتریا جاران ئەو یێ سلە. بۆ شیرەتێ sometimes نەرمترە.
+x sel ١٠٠٪ | often | *always | usually
+x sel ٠٪ | rarely | sometimes | *never
+x sel کیژ دروستە؟ | *I often read. | I read often books always. | Often I'm read.
+x sel کیژ دروستە؟ | He always is late. | *He's always late. | Always late he's.
+x gap حەفتیێ دو جاران = ___ a week = twice
+x gap هەیڤێ جارەکێ = ___ a month = once
+x gap How ___ do you play football? = often
+x gap I ___ smoke. It's bad! (قەت) = never
+x gap three ___ a year = times
+x match usually=پتریا جاران; sometimes=جاران; rarely=کێم جاران; every day=هەر رۆژ
+x ord I|usually|get|up|at|seven|. | ئەز پتریا جاران دەمژمێر حەفت رادبم.
+x ord She|is|never|at|home|. | ئەو قەت نە ل مالێیە.
+x de ئەز هەردەم چایێ ڤەدخۆم. = I always drink tea.
+x de حەفتیێ جارەکێ = once a week
+
+# 24 | My Day | رۆژا من | talk
+> رۆژا خۆ ژ سپێدێ هەتا شەڤێ بێژی؛ رێزا کاران ب first، then و after that بێژی
+== ژ سپێدێ هەتا شەڤێ | From morning to night
+w wake up | هشیاربوون | e:😴
+w get up | رابوون | e:⏰
+w have a shower | خۆشویشتن | e:🚿
+w get dressed | جلک کرنە بەر خۆ | v:shirt
+w have breakfast | تێشت خوارن | v:coffee
+w go to work | چوونا سەر کاری | v:worker
+w have lunch | فراڤین خوارن | v:plate
+w come home | هاتنا مال | v:house
+w cook dinner | شیڤ چێکرن | v:pan
+w do the washing-up | ئامان شویشتن | e:🧽
+w watch TV | سەحکرنا تەلەڤزیۆنێ | e:📺
+w go to bed | چوونا نڤستنێ | v:bed
+! go home و come home بێ to نە: I go home. نەبێژە I go to home. بەلێ: go to work، go to school، go to bed.
+== رۆژا من | A normal day
+s I wake up at half past six. | ئەز دەمژمێر شەش و نیڤ هشیار دبم.
+s I have a shower and get dressed. | ئەز خۆ دشۆم و جلکان دکەمە بەر خۆ.
+s I leave the house at quarter to eight. | ئەز چارێک بۆ هەشتێ ژ مال دەردکەڤم.
+s I start work at eight and finish at four. | ئەز هەشتێ دەست ب کاری دکەم و چارێ خلاس دکەم.
+s In the evening I relax with my family. | ئێڤاری ئەز دگەل خێزانا خۆ بێهنا خۆ ڤەددەم.
+s I go to bed at eleven. | ئەز دەمژمێر یازدە دچمە نڤستنێ.
+== رێز: پێشی، پاشی … | First, then, after that
+t پەیڤ; رامان; نموونە
+ first; پێشی; First I have a shower.
+ then; پاشی; Then I have breakfast.
+ after that; پشتی وێ; After that I go to work.
+ finally; ل دووماهیێ; Finally I go to bed.
+ before; بەری; I read before dinner.
+ after; پشتی; I sleep after lunch.
+== پێکڤە بخوینە | Reading
+z My name's Bnar and I'm a baker. My day starts very early! I get up at three o'clock in the morning. First I have a quick shower, then I drink a coffee. I go to work by bike, because there are no buses at night. We make bread, cakes and pizza. I finish work at eleven. After that I go home, have lunch and sleep for two hours. In the evening I meet my friends, but I always go to bed at nine. | ناڤێ من بنارە و ئەز نانپێژم. رۆژا من گەلەک زوو دەستپێدکەت! ئەز دەمژمێر سێ یێ سپێدێ رادبم. پێشی ب لەز خۆ دشۆم، پاشی قەهوەیەکێ ڤەدخۆم. ئەز ب پایسکلێ دچمە سەر کاری، چونکی ب شەڤ پاس نینن. ئەم نان، کێک و پیتزا چێدکەین. ئەز دەمژمێر یازدە کاری خلاس دکەم. پشتی وێ دچمە مال، فراڤینێ دخۆم و دو دەمژمێران دنڤم. ئێڤاری هەڤالێن خۆ دبینم، بەلێ هەردەم دەمژمێر نەه دچمە نڤستنێ.
+i {do the washing-up بریتانی یە. ل ئەمریکا دبێژن do the dishes.~ل ئەمریکا گەلەک جاران do the dishes دبێژن. do the washing-up بریتانی یە.} have a shower ل بریتانیا، take a shower ل ئەمریکا.
+x sel What does Bnar do? | *She's a baker. | She's a teacher. | She's a driver.
+x sel What time does she get up? | at nine | at eleven | *at three
+x sel How does she go to work? | by bus | *by bike | by car
+x sel کیژ دروستە؟ | I go to home. | *I go home. | I go at home.
+x gap First I get up, ___ I have breakfast. (پاشی) = then
+x gap I have a ___ every morning. (🚿) = shower
+x gap I go ___ bed at eleven. = to
+x gap I ___ work at eight. (دەستپێکرن) = start
+x gap I read a book ___ I go to bed. (بەری) = before
+x match get up=رابوون; go to bed=چوونا نڤستنێ; have lunch=فراڤین خوارن; come home=هاتنا مال
+x ord I|go|to|bed|at|eleven|. | ئەز دەمژمێر یازدە دچمە نڤستنێ.
+x ord First|I|have|a|shower|. | پێشی ئەز خۆ دشۆم.
+x de ئەز دەمژمێر حەفت رادبم. = I get up at seven. / I get up at seven o'clock.
+x de ئەز دچمە مال. = I go home.
+
+# 25 | At Home | خانی و کەلوپەل: there is | wave
+> ژوور و کەلوپەلێن مالێ بێژی؛ بێژی چ ل کیڤەیە؛ there is و there are ب کار بینی
+== ژوور | The rooms
+w the living room | ژوورا روونشتنێ | v:sofa
+w the bedroom | ژوورا نڤستنێ | v:bed
+w the kitchen | مەتبەخ | v:stove
+w the bathroom | حەمام | v:bathtub
+w the balcony | بالکۆن | v:balcony
+w the garden | باخچە | v:garden
+== کەلوپەل | Furniture
+w a table | مێز | v:table
+w a chair | کورسی | v:chair
+w a bed | تەخت | v:bed
+w a sofa | قەنەفە | v:sofa
+w a {wardrobe~closet} | دۆلابا جلکان | v:wardrobe
+w a fridge | سەلاجە | v:fridge
+w a lamp | چرا | v:lamp
+w a window | پەنجەرە | v:window
+w a door | دەرگەه | v:door
+w a mirror | نەینک | e:🪞
+== there is / there are | «هەیە»
+p بۆ «ل ڤێرێ … هەیە» د ئینگلیزی دا there is (ئێک) یان there are (پتر) دبێژن:
+t ; ئێک; پتر
+ بەلێ; There's a table.; There are two chairs.
+ نە; There isn't a sofa.; There aren't any lamps.
+ پرسیار; Is there a garden?; Are there any shops?
+s There's a big kitchen in our {flat~apartment}. | د شوقەیا مە دا مەتبەخەکا مەزن هەیە.
+s There are three bedrooms. | سێ ژوورێن نڤستنێ هەنە.
+s Is there a {lift~elevator}? – No, there isn't. | ئەسەنسێر هەیە؟ – نەخێر.
+! «من هەیە» = I have، بەلێ «ل ژوورێ هەیە» = there is. تێکەل نەکە: There is a sofa in the room.
+== ل کیڤەیە؟ | Where is it?
+t پەیڤ; رامان; نموونە; رامان
+ in; د … دا; in the kitchen; د مەتبەخێ دا
+ on; ل سەر; on the table; ل سەر مێزێ
+ under; ل بن; under the bed; ل بن تەختی
+ next to; ل تەنشت; next to the door; ل تەنشت دەرگەهی
+ behind; ل پشت; behind the sofa; ل پشت قەنەفێ
+ in front of; ل بەر; in front of the house; ل بەر خانی
+ between; د ناڤبەرا; between the chairs; د ناڤبەرا کورسییان دا
+ above; ل سەر (بێ دەستلێدان); above the table; ل سەر مێزێ ڕا
+s Where are my keys? – They're on the table. | کلیلێن من ل کیڤەنە؟ – ل سەر مێزێنە.
+s The cat is under the chair. | پشیک ل بن کورسیێیە.
+d
+ Zana: Welcome to my new {flat~apartment}! | ب خێر بێی بۆ شوقەیا من یا نوو!
+ Dilin: Wow, it's nice! How many rooms are there? | واو، یا جوانە! چەند ژوور هەنە؟
+ Zana: There are two bedrooms and a living room. | دو ژوورێن نڤستنێ و ژوورەکا روونشتنێ هەنە.
+ Dilin: Is there a balcony? | بالکۆن هەیە؟
+ Zana: Yes, there is. It's next to the kitchen. | بەلێ. ل تەنشت مەتبەخێیە.
+i {ل بریتانیا قاتێ ئەردی ground floor ە و یێ ل سەر وێ first floor ە.~ل ئەمریکا قاتێ ئەردی first floor ە! یێ ل سەر وێ second floor ە.} ئەڤە ل هۆتێلان گرنگە.
+x sel ل کیڤە دنڤی؟ | in the kitchen | *in the bedroom | in the bathroom
+x sel There ___ four chairs. | is | *are | have
+x sel There ___ a lamp on the table. | *is | are | has
+x sel خوارن د چ دا سار دمینیت؟ | the wardrobe | *the fridge | the window
+x gap Is ___ a garden? – Yes, there is. = there
+x gap The book is ___ the table. (ل سەر) = on
+x gap The dog is ___ the bed. (ل بن) = under
+x gap The bank is next ___ the hotel. = to
+x gap There aren't ___ shops here. = any
+x match behind=ل پشت; between=د ناڤبەرا; in front of=ل بەر; next to=ل تەنشت
+x ord There|are|three|bedrooms|. | سێ ژوورێن نڤستنێ هەنە.
+x ord Where|are|my|keys|? | کلیلێن من ل کیڤەنە؟
+x de پشیک ل بن مێزێیە. = The cat is under the table.
+x de بالکۆن هەیە؟ = Is there a balcony?
+
+# 26 | Clothes and "now" | جلک، و نوکە: I'm wearing | gift
+> جلکان بێژی؛ بێژی نوکە چ دقەومیت ب Present Continuous؛ ل دکانا جلکان بئاخڤی
+== جلک | Clothes
+w a T-shirt | تیشێرت | v:tshirt
+w a shirt | کراس | v:shirt
+w a {jumper~sweater} | بلوز | v:sweater
+w a jacket | چاکێت | v:jacket
+w a coat | قاپووت | e:🧥
+w {trousers~pants} | پانتۆل | e:👖
+w jeans | جینز | v:jeans
+w a dress | فیستان | v:dress
+w a skirt | تەنوورە | e:👗
+w shoes | پێلاڤ | v:shoes
+w socks | گۆرە | v:socks
+w glasses | بەرچاڤک | v:sunglasses
+r {trousers~pants}، jeans و glasses هەردەم کۆ نە: My {trousers are~pants are} new. نەبێژە is. بۆ ئێکێ بێژە: a pair of jeans.
+== نوکە: am / is / are + -ing | Right now
+p بۆ تشتێ **نوکە** چێدبیت: am، is یان are + کار + ing.
+b She|*is|wearing|a red dress. = وێ فیستانەکێ سۆر ل بەرە.
+t کەس; نموونە; رامان
+ I; I'm reading.; ئەز (نوکە) دخوینم.
+ he / she / it; It's raining.; باران (نوکە) دبارێت.
+ you / we / they; We're waiting.; ئەم ل هیڤیێنە.
+t نڤیسین; کار; ing-
+ پتریا کاران; work, read; working, reading
+ ب e ب دووماهی دهێت; make, write; making, writing
+ کورت: دەنگدار + ئێک پیت; sit, run; sitting, running
+== هەر رۆژ یان نوکە؟ | Every day or now?
+t هەر رۆژ (Simple); نوکە (Continuous)
+ I drink tea every morning.; I'm drinking tea now.
+ He works in a bank.; He's working today.
+ It often rains here.; Look! It's raining.
+! کارێن وەکی like، want، know، have (هەبوون)، understand بێ ing نە: I want a coffee. نەبێژە I'm wanting.
+s What are you doing? – I'm cooking. | تو چ دکەی؟ – ئەز خوارنێ چێدکەم.
+s What's he wearing? – A white shirt and black shoes. | وی چ ل بەرە؟ – کراسەکێ سپی و پێلاڤێن رەش.
+s Are you listening to me? | تو گوه ددەیە من؟
+== ل دکانا جلکان | In a clothes shop
+d
+ Avin: Excuse me, can I try this dress on? | ببوورە، دشێم ڤی فیستانی تاقی بکەم؟
+ Assistant: Of course. What size are you? | بێگومان. قیاسێ هەوە چەندە؟
+ Avin: {Twelve~Eight}, I think. | هزر دکەم {دوازدە~هەشت}.
+ Assistant: Here you are. The changing room is over there. | فەرموو. ژوورا جلکگوهۆڕینێ ل وێرێیە.
+ Avin: It's too small. Do you have a bigger one? | گەلەک بچویکە. هەوە مەزنترەک هەیە؟
+i قیاس ل هەر وەلاتەکی جودایە: قیاسێ ٣٨ ل ئەلمانیا، ل بریتانیا ١٠ یان ١٢یە و ل ئەمریکا ٦ یان ٨. هەردەم ل خشتەی بنێڕە.
+x sel Look! It ___. | rains | *is raining | rain
+x sel I ___ coffee every day. | am drinking | *drink | drinks
+x sel What ___ she wearing? | does | are | *is
+x sel کیژ دروستە؟ | I'm liking tea. | *I like tea. | I liking tea.
+x gap I'm ___ a book now. (read) = reading
+x gap He's ___ a letter. (write) = writing
+x gap They ___ waiting for the bus. = are
+x gap What are you ___? – I'm cooking. = doing
+x gap Can I ___ this on? (تاقیکرن) = try
+x match shirt=کراس; coat=قاپووت; socks=گۆرە; dress=فیستان
+x ord What|are|you|doing|? | تو چ دکەی؟
+x ord She|is|wearing|a|red|dress|. | وێ فیستانەکێ سۆر ل بەرە.
+x de باران دبارێت. (نوکە) = It's raining. / It is raining.
+x de ئەز کار دکەم. (نوکە) = I'm working. / I am working.
+
+# 27 | At the Restaurant | ل رێستۆرانێ | gift
+> مێزەکێ بخوازی؛ خوارنێ داخواز بکەی؛ حیسابێ بدەی
+== پەیڤێن گرنگ | Useful words
+w the menu | لیستا خوارنێ | v:menu
+w the {waiter~server} | گارسۆن | e:🤵
+w the bill / check | حیساب | v:receipt
+w the tip | بەخشیش | v:cash
+w a fork | چەتەل | v:fork
+w a knife | کێر | v:knife
+w a spoon | کەڤچک | v:spoon
+w a plate | ئامان | v:plate
+w a glass | پەرداخ | v:glass
+t پشکێن خوارنێ; رامان
+ {starter~appetizer}; خوارنا دەستپێکێ
+ {main course~main course / entrée}; خوارنا سەرەکی
+ dessert; شیرینی
+ side dish; خوارنا ل رەخ (وەکی پەتاتە، زەلاتە)
+== داخوازکرن | Ordering
+s A table for two, please. | مێزەکێ بۆ دو کەسان، ژ کەرەما خۆ.
+s Can we see the menu, please? | دشێین لیستا خوارنێ ببینین؟
+s I'd like the chicken soup, please. | من شۆربا مریشکێ دڤێت، ژ کەرەما خۆ.
+s For me the fish with rice, please. | بۆ من ماسی دگەل برنجی، ژ کەرەما خۆ.
+s What do you recommend? | هوین چ پێشنیار دکەن؟
+s Is there any meat in this? | گۆشت د ڤێ دا هەیە؟
+s I don't eat pork. | ئەز گۆشتێ بەرازی ناخۆم.
+s Can we have the {bill~check}, please? | دشێین حیسابێ وەرگرین، ژ کەرەما خۆ؟
+r {would like و can I have هەردوو ب رێزن. ل بریتانیا حیساب the bill ە، ل ئەمریکا the check.~would like و can I have هەردوو ب رێزن. ل ئەمریکا حیساب the check ە، ل بریتانیا the bill.}
+== ل سەر خوارنێ | Talking about food
+t پەیڤ; رامان; نموونە
+ delicious; گەلەک ب تام; This is delicious!
+ hot; گەرم، توند; The soup is very hot.
+ cold; سار; My coffee is cold.
+ sweet; شیرین; The cake is too sweet.
+ salty; سۆر (ب خوێ); It's a bit salty.
+! too = ژ پێدڤی پتر (نەباش)، very = گەلەک: It's very hot (گەلەک گەرمە). It's too hot (هند گەرمە، ئەز نەشێم بخۆم).
+d
+ Waiter: Good evening! Are you ready to order? | ئێڤار باش! هوین بەرهەڤن داخواز بکەن؟
+ Poya: Yes. I'd like the chicken with potatoes, please. | بەلێ. من مریشک دگەل پەتاتان دڤێت.
+ Avin: And for me a salad and some bread. | و بۆ من زەلاتەیەک و پیچەکا نانی.
+ Waiter: And to drink? | و بۆ ڤەخوارنێ؟
+ Avin: Two glasses of water, please. | دو پەرداخێن ئاڤێ، ژ کەرەما خۆ.
+ Waiter: Here you are. Enjoy your meal! | فەرموون. نۆشی گیان بیت!
+i {ل بریتانیا بەخشیش نێزیکی ١٠ هەتا ١٢٪ە، و هندەک جاران د حیسابێ دا هاتییە نڤیسین (service charge).~ل ئەمریکا بەخشیش گەلەک گرنگە: ١٥ هەتا ٢٠٪، چونکی مووچەیێ گارسۆنان کێمە.} ئاڤا بۆریێ (tap water) ل رێستۆرانان پتریا جاران بێ پارەیە.
+x sel ل دووماهیێ دێ چ بێژی؟ | A table for two! | *Can we have the {bill~check}, please? | Are you ready to order?
+x sel ب چ شۆربێ دخۆی؟ | with a fork | with a knife | *with a spoon
+x sel This is ___! گەلەک ب تامە. | *delicious | salty | cold
+x sel It's ___ hot. I can't drink it. | very | *too | much
+x gap A table ___ two, please. = for
+x gap Are you ready to ___? (داخوازکرن) = order
+x gap What do you ___? (پێشنیار) = recommend
+x gap Enjoy your ___! = meal
+x gap Is there ___ meat in this? = any
+x match fork=چەتەل; knife=کێر; plate=ئامان; dessert=شیرینی
+x ord Can|we|see|the|menu|, please|? | دشێین لیستا خوارنێ ببینین؟
+x ord I'd|like|the|fish|with|rice|. | من ماسی دگەل برنجی دڤێت.
+x de لیستا خوارنێ، ژ کەرەما خۆ. = The menu, please.
+x de ئەز گۆشتی ناخۆم. = I don't eat meat.
+
+# 28 | Review 4 | پێداچوونا ٤: وانێن ٢٢–٢٧ | happy
+> وانێن ٢٢ هەتا ٢٧ تاقی بکەی؛ Simple و Continuous ژ ئێک جودا بکەی
+== ئەز دشێم … | I can …
+rev 22 کارێن رۆژانە بێژم (he works); 23 بێژم چەند جاران; 24 رۆژا خۆ بێژم; 25 there is و there are ب کار بینم; 26 بێژم نوکە چ دکەم; 27 ل رێستۆرانێ داخواز بکەم
+== پێکڤە بخوینە | Reading
+z It's Sunday evening. Avin and Poya are in their new {flat~apartment}. It's small, but there's a nice balcony. Poya usually cooks {at the weekend~on the weekend}, but today he's tired, so Avin is cooking. She's making rice with chicken. Poya is sitting on the sofa and he's talking to his mother on the phone. Their cat is sleeping under the table. It always sleeps there! | ئێڤارا ئێکشەمبییە. ئاڤین و پۆیا د شوقەیا خۆ یا نوو دانە. بچویکە، بەلێ بالکۆنەکا جوان هەیە. پۆیا پتریا جاران دووماهیا حەفتیێ خوارنێ چێدکەت، بەلێ ئەڤرۆ یێ ماندییە، لەوما ئاڤین خوارنێ چێدکەت. ئەو برنج و مریشکێ چێدکەت. پۆیا ل سەر قەنەفێ روونشتییە و ب تەلەفۆنێ دگەل دایکا خۆ دئاخڤیت. پشیکا وان ل بن مێزێ نڤستییە. ئەو هەردەم ل وێرێ دنڤیت!
+x sel Who is cooking today? | Poya | *Avin | Poya's mother
+x sel Where is the cat? | on the sofa | on the balcony | *under the table
+x sel What is Poya doing? | *He's talking on the phone. | He's cooking. | He's sleeping.
+x sel Who usually cooks {at the weekend~on the weekend}? | *Poya | Avin | the cat
+x gap My sister ___ in a shop. (work) = works
+x gap Be quiet! The baby is ___. (sleep) = sleeping
+x gap There ___ two windows in the room. = are
+x gap I ___ up at six every day. = get
+x gap How ___ do you go to the cinema? = often
+x gap She ___ eat meat. (نە) = doesn't
+x ord He|is|talking|on|the|phone|. | ئەو ب تەلەفۆنێ دئاخڤیت.
+x ord We|never|watch|TV|. | ئەم قەت سەحناکەینە تەلەڤزیۆنێ.
+x match the kitchen=مەتبەخ; the menu=لیستا خوارنێ; shoes=پێلاڤ; twice=دو جاران
+x de تو چ دکەی؟ (نوکە) = What are you doing?
+x de ئەز پتریا جاران ل مالێ فراڤینێ دخۆم. = I usually have lunch at home.

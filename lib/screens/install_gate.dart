@@ -11,7 +11,9 @@ import '../ui.dart';
 bool get installGateNeeded => (platformKind == 'ios' || platformKind == 'android') && !isStandalone;
 
 class InstallGateScreen extends StatefulWidget {
-  const InstallGateScreen({super.key});
+  /// ژ ناڤ کتێبێ هاتییە: دوگمەیا زڤڕینێ هەیە
+  final bool closable;
+  const InstallGateScreen({super.key, this.closable = false});
 
   @override
   State<InstallGateScreen> createState() => _InstallGateScreenState();
@@ -304,6 +306,7 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
         body: SafeArea(
           child: Stack(children: [
             ListView(padding: const EdgeInsets.fromLTRB(22, 14, 22, 130), children: [
+              if (widget.closable) Align(alignment: AlignmentDirectional.centerStart, child: IconButton(icon: const Icon(Icons.close_rounded, size: 30), onPressed: () => Navigator.pop(context))),
               _langBar(),
               const SizedBox(height: 14),
               Center(

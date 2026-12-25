@@ -8,6 +8,7 @@ import '../services/theme_service.dart';
 import '../services/voice_service.dart';
 import '../royal.dart';
 import '../ui.dart';
+import 'widgets/offline_sounds.dart';
 
 /// ⚙️ ڕێکخستن: دەنگ، دەنگێ زەلال، پیتێن کال
 class SettingsScreen extends StatefulWidget {
@@ -187,6 +188,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       'In Dialogen sprechen Frauen immer mit Frauen- und Männer mit Männerstimme.',
                       'In dialogs, women always speak with a female voice and men with a male voice.'),
                   style: TextStyle(color: AppColors.fg54, fontSize: 13)),
+              const SizedBox(height: 18),
+              _header(tr(n, 'دەنگ ل سەر مۆبایلێ', 'Töne auf dem Handy', 'Sounds on your phone')),
+              const OfflineSounds(),
               const SizedBox(height: 18),
               _header(tr(n, 'دەنگێ مۆبایلێ (ئەگەر دەنگێ AI نەبیت)', 'Gerätestimme (Ersatz)', 'Device voice (fallback)')),
               Text(

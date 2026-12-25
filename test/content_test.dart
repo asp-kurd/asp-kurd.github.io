@@ -3,6 +3,9 @@ import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:zimanpro/data/exams.dart';
+import 'package:zimanpro/data/kurs.dart';
+import 'package:zimanpro/services/app_settings.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zimanpro/data/course_plan.dart';
 import 'package:zimanpro/data/curriculum.dart';
@@ -146,5 +149,64 @@ void main() {
       expect(tiles, contains(ch));
     }
     expect(tiles.length, 6);
+  });
+
+  test('💬 ژمارا واتسابێ ب هەر شێوازەکی', () {
+    for (final x in ['0750 000 0000', '٠٧٥٠٠٠٠٠٠٠٠', '+964 750 000 0000', '00964 750 000 0000', '750-000-0000', '9640750 0000000']) {
+      expect(Pro.waNumber(x), '9647500000000', reason: x);
+    }
+    for (final x in ['', '0750', 'abc']) {
+      expect(Pro.waNumber(x), '');
+      expect(Pro.waLink(x, 'سلاڤ'), '');
+    }
+    expect(Pro.waLink('0750 000 0000', 'سلاڤ ⭐'), startsWith('https://wa.me/9647500000000?text=%D8%B3'));
+  });
+
+  test('📗 پلانێن کتێبێ: وانا ٤٠ د ناڤ پلانێ دا یە و ژ ٥٥ سەعەتان کێمتر نینە', () {
+    for (final b in kursBooks) for (final p in b.plans) {
+      final d = [for (var n = 1; n <= 40; n++) p.dayOf(n)];
+      expect(d.first, 1);
+      expect(d.last <= p.days, isTrue);
+      for (var i = 1; i < 40; i++) {
+        expect(d[i] > d[i - 1], isTrue, reason: '${p.days}/$i');
+      }
+      expect(p.days * p.minutes / 60 >= b.hours - 1, isTrue);
+    }
+  });
+
+  test('📚 هەر نەه فایلێن کتێبان: وانە، لاپەڕ، پرسیار و ئیمەیل دروستن', () {
+    final files = ['assets/kurs.json', for (final f in Directory('assets/kurs').listSync()) if (f.path.endsWith('.json')) f.path];
+    expect(files.length, 9);
+    for (final f in files) {
+      final j = jsonDecode(File(f).readAsStringSync()) as Map;
+      final ls = j['lessons'] as List;
+      expect(ls.length, 40, reason: f);
+      var page = 0;
+      for (final (i, l) in ls.indexed) {
+        expect(l['n'], i + 1);
+        expect(l['page'] > page, isTrue, reason: '$f ${l['n']}');
+        final end = i < 39 ? ls[i + 1]['page'] as int : j['mailPage'] as int;
+        expect(l['exPage'] >= l['page'] && l['exPage'] < end, isTrue, reason: '$f ${l['n']} exPage');
+        var pg = l['page'] as int;
+        for (final b in l['blocks'] as List) {
+          expect(b['pg'] >= pg && b['pg'] < end, isTrue, reason: '$f ${l['n']} ${b['k']}');
+          pg = b['pg'] as int;
+        }
+        page = l['page'] as int;
+        for (final q in l['quiz'] as List) {
+          final e = ExamQuestion.fromJson(Map<String, dynamic>.from(q as Map));
+          if (e.type == QType.choice || e.type == QType.listen) {
+            expect(e.options.toSet().length, e.options.length, reason: '$f ${l['n']} ${e.q}');
+            expect((e.answer as num) < e.options.length, isTrue);
+          }
+        }
+      }
+      final ms = [for (final m in j['mails'] as List) KursMail(m as Map)];
+      expect(ms.length >= 8, isTrue);
+      for (final m in ms) {
+        expect(m.points.length, 3);
+        expect(m.body.map((b) => b.$1).toSet().containsAll({1, 2, 3}), isTrue, reason: '$f ${m.title}');
+      }
+    }
   });
 }

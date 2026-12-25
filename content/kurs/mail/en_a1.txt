@@ -1,0 +1,129 @@
+# A Friend in Hospital | هەڤالەک ل نەخۆشخانێ | 🏥
+a Your friend Dilin is in {hospital~the hospital}. Write to her. | هەڤالا تە دلین ل نەخۆشخانێیە. بۆ وێ بنڤیسە.
+1 Why are you writing? | بۆچی دنڤیسی؟
+2 When can you visit? | کەنگی دشێی سەرەدانێ بکەی؟
+3 What will you bring? | دێ چ دگەل خۆ ئینی؟
+m Hi Dilin,
+1 How are you today? Zana says you are in {hospital~the hospital}. I'm so sorry!
+2 I can visit you on Saturday at four o'clock.
+3 I'll bring some flowers and chocolate.
+0 Get well soon!
+e Love, | Bnar
+k سلاڤ دلین، ئەڤرۆ چاوانی؟ زانا دبێژیت تو ل نەخۆشخانێیی. گەلەک ببوورە! ئەز دشێم شەمبیێ دەمژمێر چارێ سەرەدانا تە بکەم. ئەز دێ هندەک گول و شۆکۆلاتێ ئینم. هیڤیدارم زوو ساخ ببی! ب خۆشەویستی، بنار
+
+# A Birthday Party | ئاهەنگا رۆژبوونێ | 🎂
+a It's your birthday on Friday. Invite your friend Metin. | رۆژا ئەینی رۆژبوونا تەیە. هەڤالێ خۆ مەتینی داخواز بکە.
+1 What are you celebrating and when? | چ ئاهەنگە و کەنگی؟
+2 Where is the party? | ئاهەنگ ل کیڤەیە؟
+3 What can he bring? | ئەو دشێت چ بینیت؟
+m Hi Metin,
+1 It's my birthday on Friday and I'm having a party. It starts at seven o'clock.
+2 It's at my house, 12 Garden Street.
+3 Can you bring some music, please?
+0 I hope you can come!
+e See you soon, | Samad
+k سلاڤ مەتین، رۆژا ئەینی رۆژبوونا منە و ئەز ئاهەنگەکێ دگێڕم. دەمژمێر حەفتێ دەست پێ دکەت. ل مالا منە، گاردن ستریت ١٢. دشێی موزیکێ بینی، ژ کەرەما خۆ؟ هیڤیدارم بشێی بهێی! هەتا نێزیک، سەمەد
+
+# Yes, I'd Love to Come! | بەلێ، ب کەیف دێ هێم! | 🎉
+a Your friend Huda invites you to a party. Answer her. | هەڤالا تە هودا تە داخوازی ئاهەنگەکێ دکەت. بەرسڤێ بدە.
+1 Say thank you and say yes. | سوپاس بکە و بێژە بەلێ.
+2 Ask what you can bring. | بپرسە دشێی چ بینی.
+3 Ask how to get there. | ل سەر رێکێ بپرسە.
+m Hi Huda,
+1 Thank you for the invitation! I'd love to come.
+2 What can I bring? I can make a salad.
+3 How do I get to your house? Is there a bus?
+0 See you on Saturday!
+e Love, | Dilhin
+k سلاڤ هودا، سوپاس بۆ داخوازێ! ب کەیف دێ هێم. ئەز دشێم چ بینم؟ دشێم زەلاتەیەکێ چێکەم. چاوا بهێمە مالا تە؟ پاس هەیە؟ هەتا شەمبیێ! ب خۆشەویستی، دلهین
+
+# Sorry, I Can't Come | ببوورە، نەشێم بهێم | 😔
+a Your friend Hamid wants to play {football~soccer} with you on Sunday. You don't have time. | هەڤالێ تە حەمید دخوازیت ئێکشەمبی دگەل تە تەپێ بکەت. دەمێ تە نینە.
+1 Say you can't come. | بێژە نەشێی.
+2 Say why. | بێژە بۆچی.
+3 Suggest a different time. | دەمەکێ دی پێشنیار بکە.
+m Hi Hamid,
+1 I'm sorry, but I can't play {football~soccer} on Sunday.
+2 My parents are coming and we're having lunch together.
+3 Are you free on Monday at six?
+0 Let me know!
+e See you, | Zana
+k سلاڤ حەمید، ببوورە، بەلێ ئێکشەمبی نەشێم تەپێ بکەم. دایک و بابێن من دهێن و ئەم پێکڤە فراڤینێ دخۆین. دوشەمبی دەمژمێر شەشێ تو یێ ڤالایی؟ من ئاگەهدار بکە! هەتا نێزیک، زانا
+
+# I'm Ill: No Class Today | نەساخم: ئەڤرۆ دەرس نینە | 🤒
+a You are ill and can't come to your English class. Write to your teacher, Ms Klein. | تو نەساخی و نەشێی بچیە دەرسا ئینگلیزی. بۆ مامۆستایا خۆ بنڤیسە.
+1 Why can't you come? | بۆچی نەشێی بهێی؟
+2 When will you be back? | کەنگی دێ زڤڕی؟
+3 Ask about the homework. | ل سەر ئەرکێ مالێ بپرسە.
+m Dear Ms Klein,
+1 I'm {ill~sick} and I have a temperature, so I can't come to class today.
+2 I hope I can come on Thursday.
+3 What is the homework, please? Can you send it to me?
+0 Thank you very much.
+e Best wishes, | Bnar Aslan
+k خاتوون کلاینا هێژا، ئەز نەساخم و تا ل دەف من هەیە، لەوما ئەڤرۆ نەشێم بهێمە دەرسێ. هیڤیدارم پێنجشەمبی بشێم بهێم. ئەرکێ مالێ چیە، ژ کەرەما خۆ؟ دشێی بۆ من بهنێری؟ گەلەک سوپاس. سلاڤێن باش، بنار ئەسلان
+
+# Changing an Appointment | گوهۆڕینا ژڤانی | 📅
+a You have an appointment with Doctor Hill on Tuesday, but you can't go. | سێشەمبی ژڤانەکێ تە ل دەف دکتۆر هیل هەیە، بەلێ نەشێی بچی.
+1 When is your appointment? | ژڤانێ تە کەنگییە؟
+2 Why can't you come? | بۆچی نەشێی بهێی؟
+3 Ask for a new appointment. | داخوازا ژڤانەکێ نوو بکە.
+m Dear Sir or Madam,
+1 I have an appointment with Doctor Hill on Tuesday at ten o'clock.
+2 I'm sorry, but I have to work on that day.
+3 Can I come on Wednesday or Friday, please?
+0 Thank you for your help.
+e Kind regards, | Metin Koçer
+k بەڕێزان، سێشەمبی دەمژمێر دەهێ ژڤانەکێ من ل دەف دکتۆر هیل هەیە. ببوورە، بەلێ وێ رۆژێ دڤێت کار بکەم. دشێم چارشەمبی یان ئەینیێ بهێم، ژ کەرەما خۆ؟ سوپاس بۆ هاریکاریا هەوە. ب رێزڤە، مەتین کۆچەر
+
+# Booking a Room | حجزکرنا ژوورەکێ | 🏨
+a You want to go to {Brighton~Miami} in July. Write to the Sea View Hotel. | تە دڤێت ل تیرمەهێ بچیە {برایتنێ~میامیێ}. بۆ هۆتێلێ بنڤیسە.
+1 When are you coming and how long are you staying? | کەنگی دهێی و چەند دمینی؟
+2 What room do you want? | چ ژوور تە دڤێت؟
+3 Ask about the price. | ل سەر بهای بپرسە.
+m Dear Sir or Madam,
+1 I am coming on {5 July~July 5} and I would like to stay for three nights.
+2 I would like a double room with a bathroom and breakfast.
+3 How much is the room per night?
+0 Thank you very much.
+e Kind regards, | Huda Aslan
+k بەڕێزان، ئەز ل ٥ێ تیرمەهێ دهێم و من دڤێت سێ شەڤان بمینم. من ژوورەکا دو کەسی دگەل سەرشویکێ و تێشتێ دڤێت. ژوور بۆ شەڤەکێ ب چەندە؟ گەلەک سوپاس. ب رێزڤە، هودا ئەسلان
+
+# Moving House | ڤەگوهاستنا مالێ | 📦
+a You have a new {flat~apartment}. Write to your friend Safin. | تە شوقەیەکا نوو هەیە. بۆ هەڤالێ خۆ سەفینی بنڤیسە.
+1 Tell him about the {flat~apartment}. | ل سەر شوقێ بێژە.
+2 When are you moving? | کەنگی مالێ ڤەدگوهێزی؟
+3 Ask for help. | داخوازا هاریکاریێ بکە.
+m Hi Safin,
+1 I have a new {flat~apartment}! It has three rooms and a balcony.
+2 I'm moving on Saturday. We're starting at nine o'clock.
+3 Can you help me, please? You have a big car.
+0 After that we can eat pizza together!
+e See you soon, | Samad
+k سلاڤ سەفین، من شوقەیەکا نوو هەیە! سێ ژوور و بالکۆنەک هەنە. ئەز شەمبیێ مالێ ڤەدگوهێزم. ئەم دەمژمێر نەهێ دەست پێ دکەین. دشێی هاریکاریا من بکەی، ژ کەرەما خۆ؟ ترومبێلەکا تە یا مەزن هەیە. پشتی وێ دشێین پێکڤە پیتزایێ بخۆین! هەتا نێزیک، سەمەد
+
+# I'm Coming to {London~New York} | ئەز دهێمە {لەندەنێ~نیویۆرکێ} | 🚆
+a You are going to {London~New York}. Your friend Avin lives there. Write to her. | تو دچیە {لەندەنێ~نیویۆرکێ}. هەڤالا تە ئاڤین ل وێرێ دژیت. بۆ وێ بنڤیسە.
+1 When do you arrive? | کەنگی دگەهی؟
+2 What do you want to see? | تە دڤێت چ ببینی؟
+3 Ask her to meet you. | داخواز بکە بهێتە پێشیا تە.
+m Hi Avin,
+1 I'm coming to {London~New York} on Friday. My train arrives at five o'clock.
+2 I'd like to see a museum and the river.
+3 Can you meet me at the station, please?
+0 I'm so happy!
+e Love, | Dilin
+k سلاڤ ئاڤین، ئەز ئەینیێ دهێمە {لەندەنێ~نیویۆرکێ}. شەمەندەفەرا من دەمژمێر پێنجێ دگەهیت. من دڤێت مۆزەخانەیەکێ و رووباری ببینم. دشێی ل وێستگەهێ بهێیە پێشیا من، ژ کەرەما خۆ؟ ئەز گەلەک کەیفخۆشم! ب خۆشەویستی، دلین
+
+# An English Course | کۆرسەکا ئینگلیزی | 🎓
+a You want to do an English course. Write to the Linden Language School. | تە دڤێت کۆرسەکا ئینگلیزی بخوینی. بۆ قوتابخانا زمانی بنڤیسە.
+1 Why are you writing? | بۆچی دنڤیسی؟
+2 When are you free? | کەنگی یێ ڤالایی؟
+3 Ask about the price and the start. | ل سەر بها و دەستپێکێ بپرسە.
+m Dear Sir or Madam,
+1 I would like to do an A2 English course.
+2 I work in the morning, so I am only free in the evening.
+3 When does the course start and how much is it?
+0 Thank you for your help.
+e Kind regards, | Zana Koçer
+k بەڕێزان، من دڤێت کۆرسەکا ئینگلیزی یا A2 بخوینم. ئەز سپێدان کار دکەم، لەوما بتنێ ئێڤاران یێ ڤالامە. کۆرس کەنگی دەست پێ دکەت و ب چەندە؟ سوپاس بۆ هاریکاریا هەوە. ب رێزڤە، زانا کۆچەر

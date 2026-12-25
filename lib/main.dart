@@ -59,6 +59,9 @@ import 'screens/plan_screen.dart';
 import 'screens/quiz_screen.dart';
 import 'screens/widgets/mascot.dart' show MascotChar;
 import 'screens/widgets/piko.dart';
+import 'screens/piko_wear_screen.dart';
+import 'screens/widgets/daily_tasks.dart';
+import 'screens/widgets/hearts_ui.dart';
 import 'screens/games/game_session.dart';
 import 'screens/games/game_kind.dart';
 import 'screens/book_screen.dart' show ChapterScreen;
@@ -124,6 +127,7 @@ Future<void> main() async {
   if (myChar != null && (CastStore.customById(myChar) != null || CastStore.overrides(myChar).isNotEmpty)) {
     unawaited(CastStore.ensureImages(myChar));
   }
+  await Kurs.init();
   await Kurs.takeCarry(Uri.base.queryParameters['k']).catchError((_) {}); // 📗 پێشکەفتنا پەرتووکێ ژ Safari
   // 📲 iPhone: ئەپا سەر شاشێ ب کۆدێ لینکی هەمان هەژمار بەردەوام دکەت (نە ژ نوی)
   final handoff = Uri.base.queryParameters['h'];
@@ -150,6 +154,11 @@ Future<void> main() async {
   if (Uri.base.queryParameters['demo'] != null && Uri.base.queryParameters['target'] == 'en') {
     ProgressService.instance.targetLang = AppLanguage.english;
   }
+  // ?native=en|de — زمانێ ڕووکاری
+  if (Uri.base.queryParameters['demo'] != null && Uri.base.queryParameters['native'] != null) {
+    ProgressService.instance.nativeLang = Uri.base.queryParameters['native'] == 'de' ? AppLanguage.german : AppLanguage.english;
+  }
+  if (Uri.base.queryParameters['demo'] != null) Pro.test = const {'0': false, '1': true}[Uri.base.queryParameters['pro']];
   final qt = Uri.base.queryParameters['theme'];
   if (qt == 'light' || qt == 'dark' || qt == 'red' || qt == 'pink') AppColors.mode = qt!;
   runApp(const ZimanProApp());
@@ -216,7 +225,27 @@ class ZimanProApp extends StatelessWidget {
       'mascot' => const MascotDemo(),
       'pick' => const CharacterPickerScreen(),
       'book' => const Scaffold(body: BookScreen()),
-      'kurs' => const KursScreen(),
+      'kurs' => () {
+          Kurs.useTarget();
+          return const KursScreen();
+        }(),
+      'kurslock' => () {
+          final r = Kurs.parse(Uri.base.queryParameters['n'] ?? '9')!;
+          Kurs.book = r.$1;
+          return kursPage(r.$2);
+        }(),
+      'teach' => () {
+          final r = Kurs.parse(Uri.base.queryParameters['n'] ?? '1')!;
+          Kurs.book = r.$1;
+          return FutureBuilder<void>(
+              future: Kurs.load(),
+              builder: (_, s) => Kurs.lessons.isEmpty ? const SizedBox() : KursTeacherScreen(lesson: Kurs.lessons[r.$2 - 1], onQuiz: () {}));
+        }(),
+      'mail' => () {
+          Kurs.book = Kurs.parse(Uri.base.queryParameters['n'] ?? '41')!.$1;
+          return FutureBuilder<void>(future: Kurs.load(), builder: (_, s) => Kurs.mails.isEmpty ? const SizedBox() : const KursMailTask(i: 0, demo: true));
+        }(),
+      'keep' => const KursKeepDemo(),
       'kurscert' => const KursCertScreen(percent: 88),
       'letters' => LetterLessonScreen(unit: appCurriculum.firstWhere((u) => u.isAlphabet)),
       'gpractice' => const _GramPracticeDemo(),
@@ -353,6 +382,10 @@ class ZimanProApp extends StatelessWidget {
       'chat' => ChatScreen(demo: Uri.base.queryParameters['e'] == '1' ? const [] : const [('سلاڤ! ئەز چاوا دەنگی هێدی دکەم؟', true), ('سلاڤ! ل 🐢 بدە، دێ پەیڤ ب پەیڤ خوینیت 😊', false), ('گەلەک سوپاس!', true), ('ب خێر بێی، هەر پرسیارەک هەبیت بنڤیسە.', false)]),
       'piko' => const _PikoDemo(),
       'bookpractice' => QuizScreen(examId: 'demo', title: '🏋️ demo', questions: bookPractice(bookChapters[int.tryParse(Uri.base.queryParameters['ch'] ?? '') ?? 5], seed: 3)),
+      'daily' => Scaffold(backgroundColor: AppColors.bg, body: const DailyTasksCard()),
+      'heartgift' => const _HeartGiftDemo(),
+      'nohearts' => const _HeartGiftDemo(empty: true),
+      'wear' => const PikoWearScreen(),
       'renametest' => Scaffold(
           body: SafeArea(
               child: ListView(padding: const EdgeInsets.all(16), children: [
@@ -372,15 +405,15 @@ class ZimanProApp extends StatelessWidget {
               appBar: AppBar(title: const Text('🛡️ رێڤەبەریا ASP')),
               body: AdminHome(loading: false, stats: [(45, 'هەمی', AppColors.accent), (7, 'ئەڤرۆ', AppColors.green), (18, '٧ رۆژ', AppColors.gold), (5, 'نوو', AppColors.orange)], groups: [
                 ('خەلک', [AdminTile('🎓', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () {}), AdminTile('💬', 'گفتوگۆ', '3 نەخواندی', () {}, badge: 3), AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () {})]),
-                ('ڕێکخستن', [AdminTile('❤️', 'دل', '15 دل · هەر خولەکەکێ ئێک', () {}), AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () {}), AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () {}), AdminTile('⭐', 'ASP Pro', 'گرتییە', () {})]),
+                ('ڕێکخستن', [AdminTile('❤️', 'دل', 'هەر رۆژ 24 دل', () {}), AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () {}), AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () {}), AdminTile('⭐', 'ASP Pro', 'گرتییە', () {})]),
                 ('ناڤەرۆک', [AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () {}), AdminTile('🌳', 'دار', 'ناڤێن دارێ', () {}), AdminTile('🎨', 'کاراکتەر', 'ناڤ و وێنە', () {}), AdminTile('✅', 'وەرگێڕان', 'پشکنینا وەرگێڕانان', () {}), AdminTile('🔗', 'لینک', 'سۆشیال میدیا و پەیوەندی', () {})]),
               ]))),
-      'sethearts' => const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts)]),
+      'sethearts' => const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts), ('دیاریا پیکۆی: دروست ل دویڤ ئێک', Cfg.heartGifts)]),
       'setrewards' => const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]),
       'setfriends' => const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]),
       'proadmin' => const ProAdminPage(learners: [], demo: true),
       'pro' => () {
-          Cfg.instance.raw = {'pro_on': true, 'pro_price': '٥٬٠٠٠ دینار / هەیڤ', 'pro_pay': 'نموونە: ل ڤێرێ دێ ڕێکا پارەدانێ یا تە دیار بیت.'};
+          Cfg.instance.raw = {'pro_on': true, 'pro_wa': '0750 000 0000', 'pro_price': '٥٬٠٠٠ دینار / هەیڤ', 'pro_pay': 'نموونە: ل ڤێرێ دێ ڕێکا پارەدانێ یا تە دیار بیت.'};
           return const ProScreen();
         }(),
       'duo' => FutureBuilder<List<JobInfo>>(
@@ -473,8 +506,10 @@ class ZimanProApp extends StatelessWidget {
 
   /// 📗 QR ـا پەرتووکێ: asp-poya.com/?b=<وانە> ➔ ئێکسەر وانە (بێ چوونا ژوور ژی)
   static Widget? _bookLink() {
-    final n = int.tryParse(Uri.base.queryParameters['b'] ?? '');
-    return n == null || n < 1 || n > 40 ? null : KursLessonScreen(n: n, exit: (_) => _start());
+    final r = Kurs.parse(Uri.base.queryParameters['b']);
+    if (r == null) return null;
+    Kurs.book = r.$1;
+    return kursPage(r.$2, exit: (_) => _start());
   }
 
   static Widget _start() =>
@@ -603,4 +638,26 @@ class _PikoDemoState extends State<_PikoDemo> {
           ]),
         ),
       );
+}
+
+/// 🧪 ?demo=heartgift&run=5 · ?demo=nohearts
+class _HeartGiftDemo extends StatefulWidget {
+  final bool empty;
+  const _HeartGiftDemo({this.empty = false});
+  @override
+  State<_HeartGiftDemo> createState() => _HeartGiftDemoState();
+}
+
+class _HeartGiftDemoState extends State<_HeartGiftDemo> {
+  @override
+  void initState() {
+    super.initState();
+    final r = int.tryParse(Uri.base.queryParameters['run'] ?? '') ?? 5;
+    void go() => mounted ? (widget.empty ? showNoHearts(context) : showHeartGift(context, r, 3, xp: Cfg.freeHearts ? 15 : 0)) : null;
+    Future.delayed(const Duration(milliseconds: 1500), go);
+    if (!widget.empty) Timer.periodic(const Duration(milliseconds: 3300), (_) => go());
+  }
+
+  @override
+  Widget build(BuildContext context) => Scaffold(appBar: AppBar(actions: [HeartCount(ProgressService.instance.heartsText), const SizedBox(width: 14)]));
 }

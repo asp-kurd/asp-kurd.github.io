@@ -1,0 +1,213 @@
+# 36 | Eine Präsentation halten | پێشکێشکرنەک: بابەتەکی پێشکێش بکە | talk
+> بابەتەکی د ٣–٤ خولەکان دا پێشکێش بکەی؛ بەرسڤا پرسیاران بدەی؛ بۆ Sprechen Teil 2 بەرهەڤ ببی
+== پێنج پەڕ (Folien) | Fünf Schritte
+t پەڕ; چ بێژی؟; رستێن ئامادە
+ ١; دەستپێک; Ich möchte heute über das Thema … sprechen. Zuerst …, dann …, am Ende …
+ ٢; ئەزموونا من; Ich selbst habe erlebt, dass … / Bei mir ist es so: …
+ ٣; ل وەلاتێ من; In meinem Heimatland ist das anders / ähnlich: …
+ ٤; باش و خراب + هزرا من; Ein Vorteil ist, dass … Ein Nachteil ist, dass … Meiner Meinung nach …
+ ٥; دووماهی; Zum Schluss möchte ich sagen, dass … Vielen Dank fürs Zuhören! Haben Sie Fragen?
+r ژبەر نەکە! بتنێ پەیڤێن سەرەکی (Stichwörter) بنڤیسە. هەر پەڕەک نێزیکی ٤٠ چرکان. ئەگەر پەیڤەکێ ژ بیر بکەی: Mir fällt das Wort gerade nicht ein. (پەیڤ نوکە نائێتە بیرا من)
+== پرسیار پشتی پێشکێشکرنێ | Rückmeldung und Fragen
+t بۆ چ؟; رستە
+ مەدحکرن; Deine Präsentation hat mir sehr gut gefallen.
+ تشتێ نوو; Besonders interessant fand ich, dass …
+ پرسیار; Ich hätte noch eine Frage: Wie ist das in …?
+ دەم بخوازە; Das ist eine gute Frage. Ich muss kurz überlegen.
+ تێنەگەهشتن; Könnten Sie die Frage bitte wiederholen?
+w die Folie, -n | پەڕ (یێ پێشکێشکرنێ) | e:📊
+w das Stichwort, ¨-er | پەیڤا سەرەکی | e:📌
+w der Überblick | نێرینەکا گشتی | e:👀
+w erleben | ژیان (ئەزموونەک) | e:⭐
+w ähnlich | وەکی ئێک (نێزیک) | e:↔
+w die Rückmeldung, -en | بەرسڤدان (ل سەر کارەکی) | e:💬
+z Mein Thema heute ist: Sollen Kinder Haustiere haben? Zuerst erzähle ich von mir, dann von meinem Heimatland, und am Ende sage ich meine Meinung. Ich selbst hatte als Kind eine Katze. Durch sie habe ich gelernt, mich um jemanden zu kümmern. In Kurdistan leben Tiere oft im Garten oder auf dem Dorf, selten in der Wohnung. In Deutschland dagegen gehört der Hund fast zur Familie. Ein Vorteil ist, dass Kinder Verantwortung lernen. Ein Nachteil ist, dass Tiere Geld und Zeit kosten. Meiner Meinung nach ist ein Haustier gut, wenn die ganze Familie mitmacht. Vielen Dank fürs Zuhören! Haben Sie Fragen? | بابەتێ من ئەڤرۆ ئەڤەیە: دڤێت زارۆکان گیانەوەرێن مالێ هەبن؟ پێشی ئەز دێ ل سەر خۆ بێژم، پاشی ل سەر وەلاتێ خۆ، و ل دووماهیێ دێ بیر و رایا خۆ بێژم. من ب خۆ د زارۆکینیێ دا پشیکەک هەبوو. ب رێکا وێ ئەز فێر بووم چاڤدێریا کەسەکی بکەم. ل کوردستانێ گیانەوەر گەلەک جاران ل باخچەی یان ل گوندی دژین، کێم جاران د خانی دا. ل ئەلمانیا ب بەروڤاژی، سە هەما پشکەکا خێزانێیە. لایەنەکێ باش ئەوە کو زارۆک فێری بەرپرسیاریێ دبن. لایەنەکێ خراب ئەوە کو گیانەوەر پارە و دەمی دخوازن. ب دیتنا من گیانەوەرێ مالێ باشە، ئەگەر هەمی خێزان پشکداریێ بکەت. گەلەک سوپاس بۆ گوهداریێ! پرسیارێن هەوە هەنە؟
+x sel Welches Tier hatte der Sprecher als Kind? | einen Hund | *eine Katze | kein Tier
+x sel Welcher Nachteil wird genannt? | Tiere sind laut. | *Tiere kosten Geld und Zeit. | Tiere sind gefährlich.
+x sel رستا دەستپێکێ: | Vielen Dank fürs Zuhören! | Haben Sie Fragen? | *Mein Thema heute ist …
+x sel پەیڤەک نائێتە بیرا تە: | *Mir fällt das Wort nicht ein. | Ich habe keine Frage. | Das ist mein Wort.
+x gap Vielen Dank fürs ___! (گوهداری) = Zuhören
+x gap Ein Vorteil ist, ___ man Zeit spart. = dass
+x gap In meinem Heimatland ist das ___. (جودا) = anders
+x gap Ich ___ noch eine Frage: … (ب رێز، haben) = hätte
+x gap ___ Schluss möchte ich meine Meinung sagen. = Zum
+x match ähnlich=وەکی ئێک (نێزیک); die Folie=پەڕ (یێ پێشکێشکرنێ); erleben=ژیان (ئەزموونەک); der Überblick=نێرینەکا گشتی
+x ord Deine|Präsentation|hat|mir|sehr|gut|gefallen|. | پێشکێشکرنا تە گەلەک ب دلێ من بوو.
+x ord Könnten|Sie|die|Frage|bitte|wiederholen|? | دشێن پرسیارێ دووبارە بکەن، ژ کەرەما خۆ؟
+wr سێ رستان بۆ بابەتێ «مۆبایل ل قوتابخانێ» بنڤیسە: دەستپێک، لایەنەکێ باش، هزرا تە. = Ich möchte heute über das Thema „Handys in der Schule“ sprechen.#Ein Vorteil ist, dass Kinder ihre Eltern anrufen können.#Meiner Meinung nach sollte man Handys nur in der Pause benutzen.
+x de ئەز دێ ل سەر سێ خالان بئاخڤم. (Punkte, möchten) = Ich möchte über drei Punkte sprechen.
+
+# 37 | Gemeinsam etwas planen | پێکڤە پلاندانان | jump
+> دگەل هەڤالەکی پلان دانی؛ پێشنیار، رازیبوون و چارەسەرا ناڤەڕاست؛ Sprechen Teil 1
+== رستێن پلاندانانێ | Redemittel
+t بۆ چ؟; رستە
+ پێشنیار; Wie wäre es, wenn wir …? / Was hältst du davon, … zu …?
+ پێشنیار; Ich schlage vor, dass wir … / Wir könnten doch …
+ رازی; Einverstanden! / Das ist eine tolle Idee. / Von mir aus gern.
+ نەرازی; Ich bin nicht sicher, ob das klappt. / Das finde ich nicht so gut, weil …
+ جهگر; Lass uns lieber … / Vielleicht sollten wir stattdessen …
+ دابەشکرنا کاری; Ich kümmere mich um … Übernimmst du …?
+ خلاسکرن; Dann machen wir das so. Ich fasse kurz zusammen: …
+r Was hältst du davon, **zu** …? ل دووماهیێ zu + کار: Was hältst du davon, am Samstag **zu grillen**?
+w vorschlagen | پێشنیارکرن | e:💡
+w einverstanden | رازی | e:👌
+w übernehmen | کارەک گرتنە سەر خۆ | e:🙋
+w stattdessen | ل جهێ وێ | e:🔄
+w klappen | سەرگرتن (بوون) | e:✅
+w zusammenfassen | کورتکرن | e:📝
+w sich etwas leihen | ب ئەمانەت وەرگرتن | e:🤝
+w der Vorschlag, ¨-e | پێشنیار | e:💬
+d
+ Dilin: Unsere Lehrerin geht im Juni in Rente. Wir sollten ihr eine Abschiedsparty machen. | مامۆستایا مە ل خزیرانێ خانەنشین دبیت. باشترە ئاهەنگەکا خاترخواستنێ بۆ بکەین.
+ Zana: Gute Idee! Wie wäre es, wenn wir im Kursraum feiern? | هزرەکا باش! چاوایە ئەگەر ل ژوورا کۆرسێ ئاهەنگێ بگێڕین؟
+ Dilin: Ich bin nicht sicher, ob der groß genug ist. Was hältst du davon, im Park zu feiern? | ئەز یا پشتراست نینم کا تێرا مەزنە. تو چ دبێژی ل پارکێ ئاهەنگێ بگێڕین؟
+ Zana: Und wenn es regnet? Lass uns lieber das Café nebenan fragen. | و ئەگەر باران ببارێت؟ باشترە ژ کافێیا تەنشتێ بپرسین.
+ Dilin: Einverstanden. Ich rufe dort an. Übernimmst du das Geschenk? | ئەز رازیمە. ئەز دێ تەلەفۆنێ کەمە وێرێ. تو دیاریێ دگریە سەر خۆ؟
+ Zana: Gern. Jeder könnte fünf Euro geben. Und jeder bringt etwas zu essen mit. | ب کەیف. هەر ئێک دشێت پێنج یۆرۆیان بدەت. و هەر ئێک خوارنەکێ دگەل خۆ دئینیت.
+ Dilin: Dann fasse ich zusammen: am 20. Juni um 16 Uhr im Café, du kaufst das Geschenk, ich schreibe die Einladung. | کەواتە ب کورتی: ٢٠ێ خزیرانێ دەمژمێر ١٦ ل کافێیێ، تو دیاریێ دکڕی، ئەز داخوازنامێ دنڤیسم.
+x sel Wo wird gefeiert? | im Park | im Kursraum | *im Café
+x sel Wer kauft das Geschenk? | Dilin | *Zana | die Lehrerin
+x sel ___ wäre es, wenn wir grillen? | Was | *Wie | Wo
+x sel Was hältst du davon, ins Kino ___? | gehen | gegangen | *zu gehen
+x gap Ich schlage ___, dass wir früher anfangen. = vor
+x gap Ich bin nicht sicher, ___ das klappt. = ob
+x gap Lass uns ___ zu Hause bleiben. (باشترە) = lieber
+x gap Wer ___ die Musik? (گرتنە سەر خۆ) = übernimmt
+x gap Der Park ist zu weit. Wir könnten ___ ins Café gehen. (ل جهێ وێ) = stattdessen
+x match einverstanden=رازی; klappen=سەرگرتن (بوون); zusammenfassen=کورتکرن; vorschlagen=پێشنیارکرن
+x ord Was|hältst|du|davon|,|morgen|zu|grillen|? | تو چ دبێژی سوبەهی گۆشتی بپێژین؟
+x ord Ich|kümmere|mich|um|das|Essen|. | ئەز دێ خۆ ژ خوارنێ بەرپرسیار کەم.
+x de چاوایە ئەگەر ئەم سوبەهی ئێکدو ببینین؟ (sich treffen) = Wie wäre es, wenn wir uns morgen treffen?
+x de ئەز رازیمە. = Ich bin einverstanden. / Einverstanden!
+
+# 38 | Schreiben für die Prüfung | نڤیسین بۆ ئەزموونێ: سێ دەق | coach
+> سێ دەقێن ئەزموونا B1 بنڤیسی: ئیمەیلا هەڤالی، بیر و را ل فۆرۆمێ، ئیمەیلا فەرمی
+== سێ ئەرک د ٦٠ خولەکان دا | Drei Aufgaben
+t ئەرک; چ؟; پەیڤ; دەم
+ ١; ئیمەیلەک بۆ هەڤالەکی (٣ خال); نێزیکی ٨٠; ٢٠ خولەک
+ ٢; بیر و رایا تە ل فۆرۆمەکێ; نێزیکی ٨٠; ٢٥ خولەک
+ ٣; ئیمەیلەکا فەرمی یا کورت; نێزیکی ٤٠; ١٥ خولەک
+== ئەرکێ ١: بۆ هەڤالەکی | Aufgabe 1
+z Lieber Zana, stell dir vor, was mir letzte Woche passiert ist! Ich war auf der Hochzeit meiner Cousine in Duhok. Es waren über vierhundert Gäste da, und wir haben bis vier Uhr morgens getanzt. Am schönsten fand ich den Moment, als mein Großvater mit der Braut getanzt hat. Er ist fünfundachtzig, aber er wollte gar nicht mehr aufhören! Ich habe viele Fotos gemacht. Hast du Lust, sie dir anzusehen? Wir könnten uns am Freitag bei mir treffen. Ich koche etwas Gutes. Sag mir bitte bis Mittwoch Bescheid. Viele Grüße, Dilin | زانایێ هێژا، هزر بکە کا حەفتیا بۆری چ ب سەرێ من هات! ئەز ل داوەتا دۆتماما خۆ بووم ل دهۆکێ. پتر ژ چارسەد مێڤانان ل وێرێ بوون، و مە هەتا دەمژمێر چارێ سپێدێ گۆڤەند گرت. ژ هەمییان خۆشتر ئەو دەم بوو یێ باپیرێ من دگەل بویکێ رەقسی. ئەو هەشتێ و پێنج سالییە، بەلێ نەدڤیا راوەستیت! من گەلەک وێنە گرتن. حەزا تە دچیتێ ببینی؟ ئەم دشێین ئەینیێ ل دەف من ئێکدو ببینین. ئەز دێ تشتەکێ خۆش لێ نێم. ژ کەرەما خۆ هەتا چارشەمبی من ئاگەهدار بکە. گەلەک سلاڤ، دلین
+== ئەرکێ ٢: بیر و را | Aufgabe 2: Forumsbeitrag
+z Ich finde das Thema „Online oder im Laden einkaufen?“ sehr interessant. Einerseits ist es bequem, zu Hause am Computer einzukaufen, weil man Zeit spart und Preise vergleichen kann. Andererseits kann man die Sachen nicht anfassen oder anprobieren, sodass viele Pakete zurückgeschickt werden. Das ist schlecht für die Umwelt. Außerdem schließen in unserer Stadt immer mehr kleine Geschäfte. Meiner Meinung nach sollte man Kleidung lieber im Laden kaufen und nur Dinge bestellen, die es in der Nähe nicht gibt. | ئەز بابەتێ «ئۆنلاین یان ل دکانێ بکڕین؟» گەلەک خۆش دبینم. ژ لایەکی راحەتە ل مال ل بەر کۆمپیوتەری بکڕی، چونکی دەمی پاشەکەوت دکەی و دشێی بهایان هەڤبەر بکەی. ژ لایێ دی مرۆڤ نەشێت دەستێ خۆ بدەتە تشتان یان تاقی بکەت، لەوما گەلەک پاکێت دهێنە زڤڕاندن. ئەڤە بۆ ژینگەهێ خرابە. هەروەسا ل باژێڕێ مە پتر و پتر دکانێن بچویک دهێنە گرتن. ب دیتنا من باشترە مرۆڤ جلان ل دکانێ بکڕیت و بتنێ وان تشتان داخواز بکەت یێن ل نێزیک نینن.
+r رێکا ئەرکێ ٢: **بابەت** ➔ einerseits (+ weil) ➔ andererseits (+ sodass) ➔ außerdem ➔ **Meiner Meinung nach**.
+== ئەرکێ ٣: فەرمی | Aufgabe 3
+z Sehr geehrte Frau Weber, leider kann ich am Montag nicht zum Unterricht kommen, weil ich einen wichtigen Termin bei der Ausländerbehörde habe. Diesen Termin konnte ich nicht verschieben. Könnten Sie mir bitte sagen, welche Seiten ich zu Hause lernen soll? Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Samad Koçer | بەڕێز خاتوون ڤێبەر، مخابن رۆژا دوشەمبی نەشێم بهێمە وانێ، چونکی ژڤانەکێ گرنگ ل دائیرا بیانیان هەیە. من نەشیا ڤی ژڤانی پاش بێخم. دشێن بێژنە من کا کیژ لاپەڕان ل مال بخوینم؟ گەلەک سوپاس بۆ تێگەهشتنا هەوە. ب رێزڤە، سەمەد کۆچەر
+w Bescheid sagen | ئاگەهدارکرن | e:📢
+w verschieben | پاشئێخستن (ژڤان) | e:📅
+w der Beitrag, ¨-e | پۆست / نڤیسین (ل فۆرۆمێ) | e:💬
+w die Anrede, -n | دەستپێکا نامێ (گازیکرن) | v:letter
+w sich vorstellen (Dativ) | هزرکرن (ئینانە بەر چاڤان) | e:💭
+w das Komma, -s | فاریزە (,) | e:✏
+i بەری تەمامکرنێ ٣ خولەکان سەح بکە: ١) هەر سێ خال هاتینە نڤیسین؟ ٢) کار د جهێ دروست دایە؟ ٣) ناڤ ب پیتا مەزنە؟ ٤) دەستپێک و دووماهی هەنە؟
+x sel Wo war Dilin letzte Woche? | bei Zana | *auf einer Hochzeit | bei der Behörde
+x sel Warum werden viele Pakete zurückgeschickt? | Sie sind zu teuer. | *Man konnte die Sachen nicht anprobieren. | Der Laden ist zu weit.
+x sel Was möchte Samad wissen? | wann der Kurs beginnt | wo die Behörde ist | *welche Seiten er lernen soll
+x sel دووماهیا فەرمی: | *Mit freundlichen Grüßen | Bis bald! | Viele Grüße
+x gap Sag mir bitte bis Freitag ___. (ئاگەهدارکرن) = Bescheid
+x gap Ich muss den Termin leider ___. (پاشئێخستن) = verschieben
+x gap Vielen Dank für Ihr ___. (تێگەهشتن) = Verständnis
+x gap ___ dir vor, was passiert ist! = Stell
+x gap Einerseits ist es praktisch, ___ ist es teuer. = andererseits
+wr بیر و رایا خۆ بنڤیسە (٤–٥ رستە): «باشترە زارۆک ب پاسێ بچنە قوتابخانێ یان ب پێیان؟» = Einerseits ist der Bus bequem, weil er schnell ist.#Andererseits bewegen sich die Kinder zu wenig. Außerdem ist es gesund, an der frischen Luft zu sein.#Meiner Meinung nach sollten Kinder zu Fuß gehen, wenn der Weg nicht zu lang ist.
+x ord Ich|konnte|den|Termin|nicht|verschieben|. | من نەشیا ژڤانی پاش بێخم.
+x match der Beitrag=پۆست / نڤیسین; die Anrede=دەستپێکا نامێ; das Komma=فاریزە (,); verschieben=پاشئێخستن (ژڤان)
+x de ژ کەرەما خۆ من ئاگەهدار بکە! (du) = Sag mir bitte Bescheid! / Bitte sag mir Bescheid!
+
+# 39 | So reden die Deutschen: doch, mal, ja | ئەلمان هۆسا دئاخڤن: doch، mal، ja | happy
+> پەیڤێن بچووک یێن ئاخفتنێ و گۆتنێن بەربەلاڤ تێبگەهی و ب کار بینی
+== پەیڤێن بچووک | Modalpartikeln
+t پەیڤ; هەست; نموونە; نێزیکترین رامان
+ doch; هاندان، بیرئینان; Komm doch rein!; دێ وەرە ژوور!
+ mal; ڤەکێشانا سڤک; Schau mal!; کا سەحکێ!
+ ja; هەردوو دزانن / حێبەتی; Das ist ja toll!; ئەڤە چەند خۆشە!
+ denn; د پرسیارێ دا، گرنگیدان; Was machst du denn hier?; تو ل ڤێرێ چ دکەی؟
+ eben / halt; گوهۆڕین نینە; Das ist halt so.; هەر وەیە
+ eigentlich; د راستیێ دا; Eigentlich wollte ich schlafen.; د راستیێ دا من دڤیا بنڤم
+ wohl; گومان; Er ist wohl krank.; دیارە نەساخە
+r ئەڤ پەیڤە رامانا رستێ ناگوهۆڕن، بەلێ وێ **گەرم و سروشتی** دکەن. بێ وان ئاخفتن وەکی فەرمانێ یە: Komm rein! ➔ Komm **doch mal** rein!
+! doch بەرسڤا پرسیارا نەرێنی ژییە: Kommst du nicht? – **Doch**, ich komme! (بەلێ، دهێم!)
+== گۆتن | Redewendungen
+t گۆتن; پەیڤ ب پەیڤ; رامان
+ Ich drücke dir die Daumen!; ئەز تبلێن مەزن بۆ تە دگڤێشم; هیڤیدارم سەربکەڤی!
+ Das ist mir Wurst.; ئەڤە بۆ من سۆسیسە; بۆ من وەکی ئێکە
+ Ich verstehe nur Bahnhof.; بتنێ وێستگەهێ تێدگەهم; ئەز چ تێناگەهم
+ Da haben wir den Salat!; نوکە زەلاتە مە هەیە; ها ئاریشە چێبوو!
+ Es regnet in Strömen.; ب جۆیان دبارێت; بارانەکا زۆر
+ Aller Anfang ist schwer.; هەر دەستپێک زەحمەتە; هەر دەستپێک زەحمەتە
+ Übung macht den Meister.; راهێنان وەستای چێدکەت; ب راهێنانێ مرۆڤ دبیتە وەستا
+== ناڤ + کار | Nomen-Verb-Verbindungen
+t ئەلمانی; رامان
+ eine Entscheidung treffen; بڕیاردان
+ eine Frage stellen; پرسیارکرن
+ Bescheid sagen; ئاگەهدارکرن
+ Rücksicht nehmen auf; رێز ل کەسەکی گرتن
+ in Ordnung sein; باش بوون
+ zur Verfügung stehen; ل بەر دەست بوون
+ sich Mühe geben; خۆ ماندیکرن
+d
+ Hamid: Was ist denn mit dir los? | چ لێ هاتییە؟
+ Huda: Morgen habe ich die B1-Prüfung. Ich verstehe nur noch Bahnhof! | سوبەهی ئەزموونا B1 ل دەف منە. ئەز ئێدی چ تێناگەهم!
+ Hamid: Ach komm, du hast doch so viel gelernt. | دێ وەرە، تە هند فێر بووی.
+ Huda: Eigentlich schon. Aber was ist, wenn ich alles vergesse? | د راستیێ دا بەلێ. بەس ئەگەر هەمی تشتان ژ بیر بکەم؟
+ Hamid: Dann atmest du mal tief durch. Ich drücke dir die Daumen! | هنگێ کا بێهنەکا کویر بکێشە. هیڤیدارم سەربکەڤی!
+x sel Warum ist Huda nervös? | Sie muss zum Bahnhof. | *Sie hat morgen eine Prüfung. | Sie hat nichts gelernt.
+x sel Kommst du nicht mit? – ___, ich komme! | Ja | Nein | *Doch
+x sel „Das ist mir Wurst“ heißt: | Ich habe Hunger. | *Das ist mir egal. | Das schmeckt gut.
+x sel هیڤیا سەرکەفتنێ بۆ کەسەکی: | Da haben wir den Salat! | *Ich drücke dir die Daumen! | Es regnet in Strömen.
+x gap Schau ___, dort ist ein Vogel! (کا) = mal
+x gap Übung macht den ___. = Meister
+x gap Darf ich Ihnen eine Frage ___? = stellen
+x gap Wir müssen heute eine Entscheidung ___. = treffen
+x gap Aller Anfang ist ___. = schwer
+x match eine Frage stellen=پرسیارکرن; in Ordnung sein=باش بوون; sich Mühe geben=خۆ ماندیکرن; eine Entscheidung treffen=بڕیاردان
+x ord Ich|drücke|dir|die|Daumen|! | هیڤیدارم سەربکەڤی!
+x ord Was|machst|du|denn|hier|? | تو ل ڤێرێ چ دکەی؟
+x de بۆ من وەکی ئێکە. (Wurst) = Das ist mir Wurst. / Das ist mir wurst.
+x de دێ وەرە ژوور! (du, doch) = Komm doch rein!
+
+# 40 | Modelltest B1 | ئەزموونا دووماهیێ یا B1 | fire
+> ئەزموونەکا نموونەیی یا B1 ب هەر چار بەشان تەمام بکەی
+p ئەڤ ئەزموونە ب شێوازێ ئەزموونێن B1 هاتییە چێکرن: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە (نێزیکی ١٢٠ خولەکان) و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
+== بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Hören
+p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
+h Guten Morgen, hier ist Radio West mit den Verkehrsnachrichten. Wegen eines umgestürzten Baumes ist die Bundesstraße zwischen Altendorf und Linden gesperrt. Die Feuerwehr rechnet damit, dass die Straße gegen Mittag wieder frei sein wird. Autofahrer sollten die Autobahn benutzen.
+h Hallo Bnar, hier ist Petra vom Sportverein. Du hattest gefragt, ob im Schwimmkurs noch Plätze frei sind. Leider ist der Kurs am Montag schon voll. Wir haben aber beschlossen, wegen der vielen Anmeldungen einen zweiten Kurs am Donnerstagabend anzubieten. Sag mir bitte bis Freitag Bescheid, ob du dabei sein möchtest.
+h Herzlich willkommen im Stadtmuseum. Unsere Führung dauert etwa eine Stunde. Fotografieren ist erlaubt, aber bitte ohne Blitz. Wenn Sie nach der Führung noch Zeit haben, empfehle ich Ihnen unser Café im Garten. Dort bekommen Sie mit Ihrer Eintrittskarte zehn Prozent Rabatt.
+h Ich bin mit neunzehn Jahren nach Deutschland gekommen. Am Anfang habe ich in einer Küche gearbeitet, obwohl ich eigentlich Lehrer werden wollte. Nachdem ich die Sprachprüfung bestanden hatte, konnte ich endlich studieren. Heute unterrichte ich Mathematik. Ich sage meinen Schülern immer: Gebt nicht auf, wenn es lange dauert.
+h Laut einer neuen Umfrage trinken junge Leute weniger Kaffee als früher. Stattdessen ist Tee beliebter geworden. Als Grund nennen viele, dass sie nach Kaffee schlecht schlafen. Bei den über Sechzigjährigen hat sich dagegen fast nichts geändert.
+x sel 1. Was sollen Autofahrer tun? | bis Mittag warten | *die Autobahn nehmen | die Feuerwehr anrufen
+x sel 2. Warum gibt es einen zweiten Kurs? | Der Montagskurs fällt aus. | Die Lehrerin ist krank. | *Es gab viele Anmeldungen.
+x sel 3. Was bekommt man mit der Eintrittskarte? | *Rabatt im Café | ein Foto | eine zweite Führung
+x sel 4. Was ist der Mann heute von Beruf? | Koch | *Lehrer | Student
+x sel 5. Warum trinken viele junge Leute weniger Kaffee? | Er ist zu teuer. | Er schmeckt nicht. | *Sie schlafen danach schlecht.
+== بەشێ ٢: خواندن (٢٥ خال، ٥ بۆ هەر ئێکێ) | Lesen
+sign Hausordnung Bibliothek|Essen und Trinken nur im Eingangsbereich|Bücher können vier Wochen ausgeliehen und einmal verlängert werden|Wer Bücher zu spät zurückgibt, zahlt 0,50 € pro Tag
+sign Suche Mitfahrgelegenheit!|Pendle Mo – Fr von Linden nach Köln, Abfahrt 6:30 Uhr|Beteilige mich an den Benzinkosten, Nichtraucher|Tel. 0171 – 55 66 77 (Huda)
+z Früher war Metin Aslan Bankkaufmann. Er verdiente gut, trug jeden Tag einen Anzug und war immer erreichbar. Mit achtunddreißig wurde er krank, und sein Arzt riet ihm, sein Leben zu ändern. „Zuerst war ich wütend auf den Arzt“, erinnert er sich. Doch dann nahm er sich ein halbes Jahr frei und half seinem Onkel, der Möbel restauriert. Aus dem halben Jahr sind inzwischen sechs geworden. Heute führt Metin die Werkstatt allein. Er verdient deutlich weniger als früher, trotzdem möchte er nicht zurück. „Wenn ich abends einen fertigen Tisch sehe, weiß ich, was ich getan habe. In der Bank wusste ich das nie.“ | -
+x sel 6. In der ganzen Bibliothek darf man essen. | richtig | *falsch
+x sel 7. Huda möchte einen Teil der Benzinkosten bezahlen. | *richtig | falsch
+x sel 8. Metin hat seinen Beruf gewechselt, weil er in der Bank zu wenig verdiente. | richtig | *falsch
+x sel 9. Metin arbeitet seit sechs Jahren mit Möbeln. | *richtig | falsch
+x sel 10. Metin möchte wieder in der Bank arbeiten. | richtig | *falsch
+== بەشێ ٣: نڤیسین (٢٥ خال) | Schreiben
+p **ئا) ئیمەیلەک بۆ هەڤالەکی (نێزیکی ٨٠ پەیڤ).** تو ژ دو هەیڤان وەرە ل باژێڕەکێ نوو دژی. ١) بێژە باژێڕ چاوانە. ٢) بێژە چ ب دلێ تەیە و چ نە، و بۆچی. ٣) هەڤالێ خۆ داخواز بکە و دەمەکی پێشنیار بکە.
+wr ئیمەیلا تە: = Liebe Dilin,#seit zwei Monaten wohne ich jetzt in Bonn. Die Stadt ist nicht so groß wie Köln, aber sehr grün. Besonders gefällt mir, dass ich zu Fuß zur Arbeit gehen kann. Leider kenne ich noch nicht viele Leute, deshalb fühle ich mich manchmal ein bisschen allein.#Hättest du Lust, mich zu besuchen? Am zweiten Wochenende im Juni habe ich frei. Wir könnten am Rhein grillen. Sag mir bitte bald Bescheid!#Liebe Grüße#…
+p **ب) بیر و رایا تە (نێزیکی ٨٠ پەیڤ).** ل فۆرۆمەکێ تو دخوینی: «Kinder sollten erst mit 14 Jahren ein eigenes Handy bekommen.» بیر و رایا خۆ ب هۆکاران بنڤیسە.
+wr نڤیسینا تە: = Ich finde dieses Thema sehr wichtig. Einerseits verstehe ich die Eltern, weil Kinder mit dem Handy viel Zeit verlieren und Dinge sehen, die nicht gut für sie sind. Andererseits ist ein Handy praktisch, damit die Eltern ihr Kind erreichen können.#Meiner Meinung nach ist 14 Jahre zu spät. Man könnte den Kindern mit elf ein einfaches Telefon geben, das kein Internet hat. Wichtig ist, dass die Eltern klare Regeln machen und selbst ein gutes Beispiel sind.
+t خالدان; خال
+ هەمی خال هاتینە نڤیسین; ٨
+ رێکخستن: دەستپێک، گرێدان، دووماهی; ٧
+ رستە و پەیڤ دروستن; ١٠
+== بەشێ ٤: ئاخفتن (٢٥ خال) | Sprechen
+p **ئا) پێکڤە پلان بکەن (٨ خال).** هەڤالەکێ هەوە ل نەخۆشخانێیە. هوین دخوازن سەرەدانا وی بکەن: کەنگی؟ چاوا دچن؟ چ دیاری؟ کی چ دکەت؟
+p **ب) پێشکێشکرن (١٠ خال، ٣–٤ خولەک).** بابەتەکی هەلبژێرە: „Leben in der Stadt oder auf dem Land?“ یان „Braucht jeder ein Auto?“ ب پێنج گاڤێن وانا ٣٦.
+p **پ) پرسیار و بەرسڤ (٧ خال).** ل سەر پێشکێشکرنا هەڤالی تشتەکی بێژە و پرسیارەکێ بکە.
+t بەش; نموونە
+ ئا; Wie wäre es, wenn wir ihn am Samstag besuchen?
+ ئا; Ich kümmere mich um die Blumen. Übernimmst du die Karte?
+ ب; Ich möchte heute über das Thema … sprechen. Zuerst erzähle ich von meinen Erfahrungen.
+ ب; Ein Vorteil des Landlebens ist, dass es ruhiger ist.
+ پ; Besonders interessant fand ich dein Beispiel aus Kurdistan.
+ پ; Ich hätte noch eine Frage: Würdest du gern wieder auf dem Land leben?

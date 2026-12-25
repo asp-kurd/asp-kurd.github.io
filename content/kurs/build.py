@@ -1,13 +1,14 @@
 import os as _o; HERE=_o.path.dirname(_o.path.abspath(__file__))+'/'; REPO=_o.path.abspath(HERE+'../..')+'/'
 import re,html,random,os,sys,json,cv2,numpy as np
 from PIL import Image
-import parse; from lautschrift import laut
-R=REPO; V=R+'assets/img/'; IM=HERE+'img/'
+import parse,cfg; from cfg import EN; sys.path.insert(0,cfg.HERE)
+from parse import laut
+R=REPO; V=R+'assets/img/'; IM=HERE+'img/'; os.chdir(cfg.WORK or HERE)
 L=parse.load(); E=html.escape
 KD=str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'); kn=lambda n:str(n).translate(KD)
-URL='https://asp-poya.com/?b='
+URL=cfg.URL
 LAT=r"A-Za-zÀ-ÖØ-öø-ÿÄÖÜäöüßî"
-run=re.compile(rf"(?:[\x01„“\"(]*[+\-–]?)(?:[{LAT}][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()·\x01]*[{LAT}\x01!?.…\-“)]|[{LAT}])")
+run=re.compile(rf"(?:[\x01„“\"(]*[+\-–]?)(?:[{LAT}][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()·\x01]*[{LAT}\x01!?.…\-“)]|[{LAT}]\d(?!\d)|[{LAT}])")
 def mix(t):
     t=t.replace('...','…').replace('**','\x01')
     def f(m):
@@ -51,15 +52,20 @@ def qr(u):
     m=cv2.QRCodeEncoder_create().encode(u); m=(m<128); h,w=m.shape; ys,xs=np.nonzero(m); y0,x0=ys.min(),xs.min(); n=ys.max()-y0+1
     d=''.join(f'M{x-x0} {y-y0}h1v1h-1z' for y,x in zip(ys,xs)); return f'<svg viewBox="-2 -2 {n+4} {n+4}" class="qr"><rect x="-2" y="-2" width="{n+4}" height="{n+4}" rx="2" fill="#fff"/><path d="{d}" fill="#061230"/></svg>'
 def gen(w):
-    a=re.match(r'(der|die|das)\b',w); 
+    a=None if EN else re.match(r'(der|die|das)\b',w); 
     return a.group(1) if a else ''
 SHOW=lambda n:True
+import more as _more
 def word(w):
+    if EN: return de(w)
     if ' / ' in w and re.search(r', (¨|-)',w): return ' / '.join(word(x) for x in w.split(' / '))
     m=re.split(r'(?<=\w), (?=¨|-)',w); base=m[0]; pl=m[1] if len(m)>1 else ''
     h=de(w if not pl else base); h=re.sub(r'\b(der|die|das)\b',lambda k:f'<i class="{k[1]}">{k[1]}</i>',h,count=2 if ' / ' in w else 1)
     return h+(f'<small>, {de(pl)}</small>' if pl else '')
-wbase=lambda w:re.sub(r', (¨?-\S*|-)','',re.sub(r' \(Pl\.\)','',w))
+wbase=(lambda w:w) if EN else lambda w:re.sub(r', (¨?-\S*|-)','',re.sub(r' \(Pl\.\)','',w))
+for _l in L:  # ➕ پتر راهێنان؛ پێداچوون ژ هەمی وانێن پشکا خۆ
+    _rv=[int(x[0]) for b in _l['blocks'] if b['k']=='rev' for x in b['items']]
+    _l['more']=_more.more(_l,[x for x in L if x['n'] in _rv] if _rv else [_l],wbase,EN)
 def clock(t):
     h,m=map(int,t.split(':')); a=(h%12+m/60)*30; b=m*6
     tick=''.join(f'<line x1="50" y1="{8 if k%3 else 7}" x2="50" y2="{12 if k%3 else 15}" transform="rotate({k*30} 50 50)" stroke="#0b2a5b" stroke-width="{2 if k%3 else 3.4}"/>' for k in range(12))
@@ -69,6 +75,7 @@ def block(b,n):
     if k=='h': return f'<h3><span>{mix(b["ku"])}</span><em class="g" dir="ltr">{de(b["de"])}</em></h3>'
     if k=='p': return f'<p>{mix(b["text"])}</p>'
     if k=='r': return f'<div class="box tip"><b class="t">بیرانین</b>{mix(b["text"])}</div>'
+    if k=='info': return f'<div class="box info"><b class="t">دزانی؟</b>{mix(b["text"])}</div>'
     if k=='warn': return f'<div class="box warn"><b class="t">هشیار بە</b>{mix(b["text"])}</div>'
     if k=='w':
         if all(x[2]=='-' for x in b['items']): return '<div class="wl">'+''.join(f'<div><b class="g" dir="ltr">{word(x[0])}</b><span class="pr">{laut(wbase(x[0]))}</span><span>{mix(x[1])}</span></div>' for x in b['items'])+'</div>'
@@ -76,7 +83,7 @@ def block(b,n):
     if k=='abc': return '<div class="abc">'+''.join(f'<div><b class="g">{x[0]} {x[0].lower()}</b><u>{x[1]}</u>{pic(x[4])}<span class="g" dir="ltr">{word(x[2])}</span><span class="m">{x[3]}</span></div>' for x in b['items'])+'</div>'
     if k=='n': return '<div class="nums">'+''.join(f'<div><b class="g">{x[0]}</b><span class="g" dir="ltr">{x[1]}</span><span class="pr">{laut(x[1])}</span><span class="m">{x[2]}</span></div>' for x in b['items'])+'</div>'
     if k=='col': return '<div class="cols">'+''.join(f'<div><i style="background:{x[2] if x[2]!="bunt" else "linear-gradient(90deg,#E53935,#FB8C00,#FBC02D,#2E9E44,#1E63D0,#8E44AD)"}"></i><b class="g">{x[0]}</b><span class="pr">{laut(x[0])}</span><span class="m">{x[1]}</span></div>' for x in b['items'])+'</div>'
-    if k=='clk': return '<div class="clks">'+''.join(f'<div>{clock(x[0])}<b class="g" dir="ltr">Es ist {x[1]}.</b><span class="pr">{laut(x[1])}</span><span class="m">{x[2]}</span></div>' for x in b['items'])+'</div>'
+    if k=='clk': return '<div class="clks">'+''.join(f'<div>{clock(x[0])}<b class="g" dir="ltr">{"It’s" if EN else "Es ist"} {x[1]}.</b><span class="pr">{laut(x[1])}</span><span class="m">{x[2]}</span></div>' for x in b['items'])+'</div>'
     if k=='art': return '<div class="art">'+''.join(f'<div class="{x[0]} {"pl" if x[1]=="کۆ" else ""}"><h4><b class="g">{x[0]}</b> {x[1]}</h4>'+''.join(f'<p><span class="g" dir="ltr">{de(y[0])}</span><span>{y[1]}</span></p>' for y in x[2])+'</div>' for x in b['items'])+'</div>'
     if k=='s': return '<div class="ss">'+''.join(f'<div><div class="g de" dir="ltr">{de(x[0])}</div>{pr(x[0]) if "€" not in x[0] else ""}<div class="m">{mix(x[1])}</div></div>' for x in b['items'])+'</div>'
     if k=='v7': return '<div class="v7"><b class="tt">ئێک رستە، چەند شێوە</b>'+''.join(f'<div><i>{x[0]}</i><span class="g" dir="ltr">{de(x[1])}</span><span class="m">{mix(x[2])}</span></div>' for x in b['items'])+'</div>'
@@ -129,16 +136,17 @@ def one(e,i):
         a=[p[0] for p in e['pairs']]; b=shuf([p[1] for p in e['pairs']])
         return f'<div class="x">{N}<div class="mt">'+''.join(f'<span class="g" dir="ltr">{E(x)}</span><i></i><i></i><span>{mix(y)}</span>' for x,y in zip(a,b))+'</div></div>'
     if t=='wr': return f'<div class="x">{N}<div>{mix(e["q"])}'+'<div class="line"></div>'*(6 if i else 8)+'</div></div>'
-T={'gap':'جهێ ڤالا تژی بکە','sel':'بەرسڤا دروست هەلبژێرە','ord':'رستێ رێز بکە','match':'ب هێلەکێ گرێدە','de':'ب ئەلمانی بنڤیسە','wr':'بنڤیسە'}
-def exs(ex,n,head=True):
+T={'gap':'جهێ ڤالا تژی بکە','sel':'بەرسڤا دروست هەلبژێرە','ord':'رستێ رێز بکە','match':'ب هێلەکێ گرێدە','de':'ب ئینگلیزی بنڤیسە' if EN else 'ب ئەلمانی بنڤیسە','wr':'بنڤیسە'}
+def exs(ex,n,head=True,start=0,cls=''):
     if not head: return ''.join(one(e,0) for e in ex)
-    o='';i=0
+    o='';i=start
     for t in('sel','gap','match','ord','de','wr'):
         g=[e for e in ex if e['t']==t]
         if not g: continue
         o+=f'<div class="grp"><h4>{T[t]}</h4>'
         for e in g: i+=1; e['i']=i; o+=one(e,i)
         o+='</div>'
+    if start: return f'<section class="ex mo"><h2>پتر راهێنان <small>بەرسڤ ل دووماهیا پەرتووکێ نە</small></h2><div class="cx">{o}</div></section>'
     return f'<section class="ex"><h2>نۆرا تە یە <small>بەرسڤ ل دووماهیا پەرتووکێ نە</small></h2><div class="cx">{o}</div></section>'
 def ans(e):
     t=e['t']
@@ -160,6 +168,7 @@ def lesson(l):
     f=FIT.get(str(n),{})
     if f.get('pre'): o+=note('رستێن من: ب پەیڤێن ڤێ وانێ چەند رستەیان بنڤیسە',f['pre'])
     if l['ex']: o+=exs(l['ex'],n)
+    if l['more']: o+=exs(l['more'],n,start=len(l['ex']))
     if f.get('end'): o+=note('تێبینیێن من',f['end'])
     return o.replace('<article ',f'<article style="zoom:{f.get("z",1)}" ',1)+'</article>'
 FIT=json.load(open('fit.json')) if os.path.exists('fit.json') else {}

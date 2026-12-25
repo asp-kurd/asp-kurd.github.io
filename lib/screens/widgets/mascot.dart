@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../../services/app_settings.dart';
 import '../../services/backend.dart';
 import '../../services/progress_service.dart';
 import '../../services/voice_service.dart';
@@ -79,8 +80,8 @@ class MascotChar {
   /// کاراکتەرێ بکارهێنەری: یێ وی هەلبژارتی، یان ل دویف ڕەگەزی
   static MascotChar forUser() {
     final id = ProgressService.instance.mascotId;
-    if (id != null) return byId(id);
-    return Backend.instance.gender == 'f' ? nazdar : hawraz;
+    if (id != null && Pro.char(id)) return byId(id);
+    return Backend.instance.gender == 'f' ? (Pro.char('nazdar') ? nazdar : avin) : hawraz;
   }
 
   static const _female = {

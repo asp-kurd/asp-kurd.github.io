@@ -5,12 +5,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../data/cast.dart';
+import '../services/app_settings.dart';
 import '../services/sfx.dart';
 import '../models.dart';
 import '../royal.dart';
 import '../ui.dart';
 import 'widgets/example_card.dart';
 import 'book_screen.dart';
+import 'pro_screen.dart';
 
 /// ⚡ «Deutsch mit Poya» — پوختەیێن رێزمانێ یێن A1: یاسا، خشتە، و شیکرنا رستان ب رەنگان.
 
@@ -172,10 +174,9 @@ class _SummaryListScreenState extends State<SummaryListScreen> {
                     padding: const EdgeInsets.only(bottom: 10),
                     child: InkWell(
                       borderRadius: BorderRadius.circular(18),
-                      onTap: () => Navigator.push(
-                        context,
-                        MaterialPageRoute(builder: (_) => SummaryCardScreen(start: A1Summary.cards.indexOf(c))),
-                      ),
+                      onTap: () => proGate(context, Pro.free('free_book', A1Summary.cards.indexOf(c) + 1))
+                          ? Navigator.push(context, MaterialPageRoute(builder: (_) => SummaryCardScreen(start: A1Summary.cards.indexOf(c))))
+                          : null,
                       child: Container(
                         padding: const EdgeInsets.all(14),
                         decoration: BoxDecoration(
@@ -289,7 +290,7 @@ class _SummaryCardScreenState extends State<SummaryCardScreen> {
         body: PageView.builder(
           controller: _pc,
           reverse: true, // RTL: بۆ چەپێ = یا دی
-          itemCount: cards.length,
+          itemCount: Pro.open ? cards.length : min(cards.length, max(widget.start + 1, Cfg.i('free_book'))),
           onPageChanged: (k) => setState(() {
             i = k;
             revealed.clear();

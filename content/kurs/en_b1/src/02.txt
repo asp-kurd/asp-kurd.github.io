@@ -1,0 +1,284 @@
+# 8 | If I Were You … | ئەگەر ئەز ل جهێ تە بام: Second Conditional | jump
+> ل سەر تشتێن نە راستی بئاخڤی؛ خەیال و شیرەتان بدەی
+== if + بۆری, would + کار | Imaginary situations
+b If I|*had|more time,|I'd read more. = ئەگەر دەمێ من پتر با، من دا پتر خوینم.
+t راستی; خەیال
+ I don't have a car.; If I **had** a car, I **would drive** to the sea.
+ I'm not rich.; If I **were** rich, I **'d travel** a lot.
+ I can't help you.; If I **could** help you, I **would**.
+r پشتی if کار ب بۆرییە، بەلێ رامانا وێ **نوکە**یە! would د پارچا if دا ناهێت: If I **had**… (نە: If I would have)
+r بۆ هەمی کەسان **were** دروستە: If I were you, If she were here. (was ژی د ئاخفتنێ دا دبیت)
+t جۆر; نموونە; ئەگەر
+ First; If it rains, I'll stay at home.; دبیت چێببیت
+ Second; If it rained in the desert, plants would grow.; خەیال، ئەگەرەکێ کێم
+s If I were you, I'd talk to her. | ئەگەر ئەز ل جهێ تە بام، دا دگەل وێ ئاخڤم.
+s What would you do if you won the lottery? | ئەگەر تە یانسیب بربا، تە دا چ کەی؟
+s I wouldn't do that if I were you. | ئەگەر ئەز ل جهێ تە بام، من ئەو نەدکر.
+w the lottery | یانسیب | e:🎟
+w invisible | نەدیتی (ناهێتە دیتن) | e:👤
+w a chance | دەرفەت | e:🍀
+w afford | شیان بکڕیت | e:💰
+w imagine | هزرکرن (خەیال) | e:💭
+w quit | دەست ژێ بەردان (کار) | e:🚪
+d
+ Avin: What would you do if you were invisible for a day, Poya? | ئەگەر تو رۆژەکێ نەهاتبایە دیتن، تە دا چ کەی، پۆیا؟
+ Poya: I'd fly to Japan without a ticket! And you? | من دا بێ بلیت فڕمە ژاپۆنێ! و تو؟
+ Avin: I'd stand in the kitchen and find out who eats my chocolate. | من دا ل مەتبەخێ راوەستم و زانم کا کی شۆکۆلاتەیا من دخۆت.
+ Poya: Er … if I knew, I'd tell you. | ئم … ئەگەر من زانیبا، من دا بێژمە تە.
+x sel Who probably eats Avin's chocolate? | *Poya | Avin | nobody
+x sel If I ___ more money, I'd buy a house. | have | would have | *had
+x sel If I ___ you, I'd say sorry. | am | *were | would be
+x sel What ___ you do if you lost your job? | will | did | *would
+x gap If she ___ here, she would help us. (be) = were / was
+x gap I ___ learn Spanish if I had time. (I'd) = would
+x gap If I ___ the answer, I'd tell you. (know) = knew
+x gap He wouldn't go ___ it was dangerous. = if
+x gap If we lived near the sea, we ___ swim every day. (دشیاین) = could / would
+x match imagine=هزرکرن (خەیال); afford=شیان بکڕیت; quit=دەست ژێ بەردان (کار); the lottery=یانسیب
+x ord If|I|were|you|,|I'd|talk|to|her|. | ئەگەر ئەز ل جهێ تە بام، دا دگەل وێ ئاخڤم.
+x ord What|would|you|do|if|you|were|rich|? | ئەگەر تو زەنگین بای، تە دا چ کەی؟
+x de ئەگەر دەمێ من هەبا، من دا هاریکاریا تە کەم. = If I had time, I would help you. / If I had time, I'd help you.
+x de ئەگەر ئەز ل جهێ تە بام، من ئەو نەدکڕی. (buy it) = If I were you, I wouldn't buy it. / I wouldn't buy it if I were you.
+
+# 9 | I Wish I Had … Regrets | خۆزی من …: پەشیمانی | think
+> پەشیمانیێ بێژی: If I had known …؛ I wish و should have ب کار بینی
+== Third Conditional: بۆری ناهێتە گوهۆڕین | Regrets
+b If I|*had known,|I would have come. = ئەگەر من زانیبا، ئەز دا هێم.
+t چ قەومی؟; خەیال
+ I didn't study. I failed.; If I **had studied**, I **would have passed**.
+ He drove too fast. He had an accident.; If he **hadn't driven** so fast, he **wouldn't have had** an accident.
+r if + **had** + سێیێ، **would have** + سێیێ.
+== wish و should have | wish and should have
+t بۆ چ؟; نموونە; رامان
+ نوکە; I wish I **had** more time.; خۆزی دەمێ من پتر با
+ نوکە; I wish I **could** fly.; خۆزی من شیابا بفڕم
+ بۆری; I wish I **had listened** to you.; خۆزی من گوهداریا تە کربا
+ بۆری; I **should have called** her.; دڤیا من تەلەفۆن بۆ کربا
+ بۆری; I **shouldn't have said** that.; نەدڤیا من ئەو گۆتبا
+! I should **have** gone (نە: should of gone). د ئاخفتنێ دا وەکی «شودەڤ» دهێتە گوهلێبوون.
+s I wish you were here. | خۆزی تو ل ڤێرێ بای.
+s If only I had taken my umbrella! | خۆزی من شەمسیا خۆ ئینابا!
+w regret | پەشیمانبوون | e:😞
+w a decision | بڕیار | e:⚖
+w warn | ئاگەهدارکرن (ژ مەترسیێ) | e:⚠
+w miss a chance | دەرفەتەک ژدەستدان | e:😩
+w blame | خەتا کرنە ستویێ | e:👉
+w luckily | خۆشبەختانە | e:🍀
+z Ten years ago Metin was offered a job in Canada. He said no because he didn't want to leave his friends. "For a long time I wished I had gone," he says. "I should have been braver." But last week he was telling the story to his son, and the boy asked, "Dad, if you had gone to Canada, would you have {met Mum~met Mom}?" Metin thought for a moment and smiled. "No," he said. "And if I hadn't {met your mum~met your mom}, you wouldn't be asking me this question. I think I made the right decision after all." | بەری دەه سالان کارەک ل کەنەدا بۆ مەتینی هاتە پێشکێشکرن. وی گۆت نە، چونکی نەدڤیا هەڤالێن خۆ بهێلیت. ئەو دبێژیت: «بۆ دەمەکێ درێژ من دگۆت خۆزی ئەز چووبام. دڤیا ئەز ب جەرگتر بام.» بەلێ حەفتیا بۆری وی چیرۆک بۆ کوڕێ خۆ دگۆت، و کوڕی پرسی: «بابۆ، ئەگەر تو چووبایە کەنەدا، تە دا دایکێ نیاسی؟» مەتینی پیچەکێ هزر کر و گرنژی. گۆت: «نەخێر. و ئەگەر من دایکا تە نەنیاسیبا، تە نوکە ئەڤ پرسیارە ژ من نەدکر. هزر دکەم د دووماهیێ دا من بڕیارا دروست دا.»
+x sel Why didn't Metin go to Canada? | He was ill. | *He didn't want to leave his friends. | He had a son.
+x sel What does Metin think now? | *He made the right decision. | He should go to Canada now. | His son is wrong.
+x sel I ___ have listened to my mother. | would | must | *should
+x sel If I had seen you, I ___ hello. | would say | *would have said | had said
+x gap I wish I ___ taller. (be) = were / was
+x gap If you had asked me, I would ___ helped you. = have
+x gap I shouldn't have ___ so much. I feel sick! (eat) = eaten
+x gap If I ___ known, I would have told you. = had
+x gap I wish I ___ speak five languages. (شیان) = could
+x match regret=پەشیمانبوون; warn=ئاگەهدارکرن (ژ مەترسیێ); luckily=خۆشبەختانە; blame=خەتا کرنە ستویێ
+x ord I|wish|I|had|more|time|. | خۆزی دەمێ من پتر با.
+x ord You|should|have|called|me|. | دڤیا تە تەلەفۆن بۆ من کربا.
+x de خۆزی تو ل ڤێرێ بای. = I wish you were here.
+x de نەدڤیا من ئەو گۆتبا. = I shouldn't have said that.
+
+# 10 | It Must Be Him: Deduction | ب راستی ئەوە: must، might، can't | think
+> گومانێن خۆ ب پلەیان بێژی؛ must be، might be و can't be
+== چەند پشتراستی؟ | How sure are you?
+t پلە; نموونە; رامان
+ ١٠٠٪; He is at home.; ل مالە
+ ٩٥٪; He must be at home. The light is on.; ب راستی ل مالە
+ ٥٠٪; He might / may / could be at home.; دبیت ل مال بیت
+ ٥٪; He can't be at home. I just saw him in town.; نابیت ل مال بیت
+r د گومانێ دا دژواتیا **must** پەیڤا **can't**ـە، نە mustn't: She **must** be ill. ↔ She **{can't** be ill~can't** be sick}.
+t دەم; نموونە; رامان
+ نوکە; She must be tired.; ب راستی یا ماندیە
+ نوکە + ing; He might be sleeping.; دبیت نڤستی بیت
+ بۆری; They must have forgotten.; ب راستی ژ بیر کرییە
+ بۆری; It can't have been the dog.; نابیت سە بووبیت
+s You must be joking! | تو ب راستی یاریان دکەی!
+s She might have missed the bus. | دبیت پاس ژ دەستێ وێ چووبیت.
+w disappear | بەرزەبوون | e:💨
+w a clue | نیشانە (بۆ چارەسەریێ) | e:🔍
+w guess | هزرکرن، ب گومان گۆتن | e:🤔
+w obvious | ئاشکرا | e:👀
+w a crumb | هویرک (یێ نانی) | e:🍞
+w a joke | یاری، پێکەنین | e:😂
+d
+ Huda: The cake has disappeared! It was here an hour ago. | کێک بەرزە بوویە! بەری دەمژمێرەکێ ل ڤێرێ بوو.
+ Samad: It might have been Metin. He was hungry. | دبیت مەتین بووبیت. ئەو یێ برسی بوو.
+ Huda: It can't have been him. He's been out since nine. | نابیت ئەو بووبیت. ئەو ژ نەهێ وەرە ل دەرڤەیە.
+ Samad: Look, there are crumbs on the sofa … and small footprints. | بنێڕە، هویرک ل سەر قەنەفێ هەنە … و شوونپێیێن بچویک.
+ Huda: Then it's obvious. It must have been the dog! | کەواتە ئاشکرایە. ب راستی سە بوو!
+x sel Who ate the cake? | Metin | Samad | *the dog
+x sel Why can't it have been Metin? | *He wasn't there. | He doesn't like cake. | He was ill.
+x sel The light is on. They ___ be at home. | can't | *must | mustn't
+x sel That ___ be Dilin. She's in Turkey! | must | might | *can't
+x gap I'm not sure, but it ___ rain later. (٥٠٪) = might / may / could
+x gap You've been working all day. You ___ be tired. = must
+x gap She isn't here. She must ___ gone home. = have
+x gap You ___ be serious! That's impossible. = can't
+x gap He might ___ sleeping. Don't call now. = be
+x match obvious=ئاشکرا; guess=هزرکرن; a clue=نیشانە (بۆ چارەسەریێ); disappear=بەرزەبوون
+x ord It|might|snow|tomorrow|. | دبیت سوبەهی بەفر ببارێت.
+x ord They|must|have|forgotten|the|meeting|. | ب راستی وان کۆمبوون ژ بیر کرییە.
+x de ب راستی تو یێ برسیی. (must) = You must be hungry.
+x de نابیت ئەڤە راست بیت. = That can't be true. / It can't be true. / This can't be true.
+
+# 11 | Renting a Place | ب کرێ گرتنا خانیەکی | wave
+> رێکلام و گرێبەستا کرێ تێبگەهی؛ ل دیتنا خانی پرسیارێن دروست بکەی
+== رێکلام | The advert
+sign {Bright 2-bed flat~Bright 2-bedroom apartment}, 3rd floor, balcony|{£950 pcm~$1,650/month}, bills not included|{Deposit: 5 weeks' rent~Deposit: one month's rent}, available 1 June|Unfurnished, no smokers, pets considered
+t پەیڤ; رامان
+ {pcm (per calendar month)~per month}; هەر هەیڤ
+ bills included / not included; خەرجی دگەل / بێ
+ furnished / unfurnished; ب کەلوپەل / بێ کەلوپەل
+ available; ڤالا، ئامادە
+ a {letting agent~realtor}; نڤیسینگەها خانیان
+== ل دیتنا خانی | At the viewing
+w a landlord | خودان خانی | e:🔑
+w a tenant | کرێدار | e:🧑
+w a deposit | پارێ زەمانەتێ | v:money
+w a contract | گرێبەست | v:letter
+w heating | گەرمکرن | e:🌡
+w damp | تەڕاتی (ل دیواران) | e:💧
+w notice | ئاگەهدارکرنا پێشوەخت | e:📅
+w repair | چاککرن | v:tools
+s Are the bills included in the rent? | خەرجی د کرێ دانە؟
+s How much notice do I have to give? | چەند پێشوەخت دڤێت ئاگەهدار بکەم؟
+s Who is responsible for repairs? | کی ژ چاککرنێ بەرپرسیارە؟
+s Would you mind if I took some photos? | ئاریشە نینە ئەگەر چەند وێنەیان بگرم؟
+d
+ Landlady: How many people will be living here? | چەند کەس دێ ل ڤێرێ ژین؟
+ Metin: My wife, our son and me. | هەڤژینا من، کوڕێ مە و ئەز.
+ Landlady: I'll need proof of income and a reference from your last landlord. | من بەلگەیا داهاتی و پشتەڤانیەک ژ خودان خانیێ هەوە یێ بەرێ دڤێت.
+ Metin: That's fine. I noticed some damp in the bathroom. Will that be fixed? | باشە. من تەڕاتیەک ل سەرشویکێ دیت. دێ هێتە چاککرن؟
+ Landlady: Yes, before you move in. I'll put it in the contract. | بەلێ، بەری هوین بهێن. ئەز دێ د گرێبەستێ دا نڤیسم.
+ Metin: Great. When do you need our decision? | گەلەک باشە. هەوە کەنگی بڕیارا مە دڤێت؟
+i هشیار بە: چ جاران بەری دیتنا خانی و گرێبەستێ پارەی نەهنێرە. ئەگەر کەسەک بێژیت «ئەز ل دەرڤەی وەلاتیمە، پارێ زەمانەتێ بهنێرە و دێ کلیلێ ب پۆستێ هنێرم»، فێلبازیە.
+x sel What's the problem in the bathroom? | the heating | *damp | the light
+x sel "Bills not included" means: | You don't pay bills. | *You pay the bills extra. | There are no bills.
+x sel Who lives in the {flat~apartment} and pays rent? | the landlord | the agent | *the tenant
+x sel پارێ تو ل دووماهیێ ڤەدگەڕینی: | *the deposit | the rent | the bills
+x gap Who is responsible ___ repairs? = for
+x gap Is the {flat~apartment} still ___? (ڤالا) = available
+x gap We have to sign the ___. (گرێبەست) = contract
+x gap The ___ is broken. It's freezing in here! = heating
+x gap Would you mind ___ I opened the window? = if
+x match a landlord=خودان خانی; damp=تەڕاتی (ل دیواران); notice=ئاگەهدارکرنا پێشوەخت; a deposit=پارێ زەمانەتێ
+x ord Are|the|bills|included|in|the|rent|? | خەرجی د کرێ دانە؟
+x ord When|do|you|need|our|decision|? | هەوە کەنگی بڕیارا مە دڤێت؟
+x de کی ژ چاککرنێ بەرپرسیارە؟ = Who is responsible for repairs?
+x de مە گرێبەست ئیمزا کر. = We signed the contract. / We've signed the contract.
+
+# 12 | Advertising and Shopping: so, such | رێکلام و کڕین: so، such | fire
+> رێکلامان ب رەخنە بخوینی؛ so، such و هەڤبەرکرنا هویر ب کار بینی
+== so و such | So good! Such a good film!
+t پەیڤ و یا پشتی وێ; نموونە
+ so + رەوش; The film was so good!
+ such a + رەوش + ناڤ (ئێک); It was such a good film!
+ such + رەوش + ناڤ (کۆ); They are such nice people!
+ so … that (ئەنجام); It was so cold that we went home.
+ such … that (ئەنجام); It was such a cold day that we went home.
+== هەڤبەرکرنا هویر | Precise comparisons
+t نموونە; رامان
+ much / a lot cheaper; گەلەک هەرزانتر
+ a bit / slightly bigger; پیچەکێ مەزنتر
+ far more expensive; گەلەک گرانتر
+ nearly as good as; هەما وەکی … باش
+ twice as big as; دو جاران هندی … مەزن
+ not nearly as good as; گەلەک کێمتر ژ … باش
+ more and more expensive; هەر گرانتر و گرانتر
+w {an advert~an ad} | رێکلام | e:📢
+w a brand | مارکە | e:🏷
+w quality | کوالیتی | e:⭐
+w a discount | داشکاندن | v:voucher
+w compare | هەڤبەرکرن | e:⚖
+w persuade | رازیکرن (ب هۆکاران) | e:💡
+w a bargain | تشتێ هەرزان و باش | v:cash
+w a customer | کڕیار | e:🛒
+z "Only today!" "Buy one, get one free!" "The best price ever!" We all know sentences like these. {Adverts~Ads} want us to decide quickly and buy more than we need. Three tips can help. First, write a list before you go shopping. Second, compare the price per kilo: the bigger packet isn't always cheaper. Third, if something is expensive, wait until the next day. If you still want it as much as you did before, buy it. If not, you've just saved a lot of money. And remember: a discount on something you don't need isn't a bargain! | «بتنێ ئەڤرۆ!» «ئێکێ بکڕە، یا دی بێ بەرامبەر!» «باشترین بها!» ڤان رستان هەمی دنیاسین. رێکلامان دڤێت ئەم زوو بڕیارێ بدەین و پتر ژ پێدڤیێ بکڕین. سێ شیرەت دشێن هاریکار بن. ئێک، بەری بچیە بازاری لیستەکێ بنڤیسە. دو، بهایێ کیلۆیێ هەڤبەر بکە: پاکێتا مەزنتر هەردەم هەرزانتر نینە. سێ، ئەگەر تشتەک یێ گران بیت، هەتا رۆژا پاشتر راوەستە. ئەگەر هێشتا هندی بەرێ تە بڤێت، بکڕە. ئەگەر نە، تە گەلەک پارە پاشەکەوت کر. و ژ بیر نەکە: داشکاندنا تشتەکێ تە پێ نەڤێت، نە هەرزانیە!
+x sel What should you do before shopping? | wait a day | *write a list | read {adverts~ads}
+x sel What's true about bigger packets? | They're always cheaper. | They're better quality. | *They aren't always cheaper.
+x sel It was ___ a beautiful day! | so | *such | very
+x sel The bag was ___ heavy that I couldn't lift it. | such | too | *so
+x gap They're ___ nice people! = such
+x gap This phone is ___ cheaper than that one. (گەلەک) = much / far
+x gap It was so late ___ we took a taxi. = that
+x gap Food is getting more and ___ expensive. = more
+x gap My new {flat~apartment} is twice ___ big as the old one. = as
+x match a brand=مارکە; persuade=رازیکرن; a bargain=تشتێ هەرزان و باش; compare=هەڤبەرکرن
+x ord It|was|such|a|good|film|! | فیلمەکێ هند باش بوو!
+x ord It|was|so|cold|that|we|went|home|. | هند سار بوو کو ئەم چووینە مال.
+x de ئەڤە گەلەک هەرزانترە. (much) = This is much cheaper. / It's much cheaper.
+x de ئەو هند خەلکێ خۆشن! (They, nice) = They're such nice people! / They are such nice people!
+
+# 13 | Healthy Living: the more, the better | ژیانا ساخلەم: the more … the better | gift
+> پەیوەندیا دو تشتان بێژی؛ ل سەر خوارن و عادەتان بئاخڤی و شیرەتان بدەی
+== the …, the … | Two things change together
+b The more|{you practise~you practice},|*the better|you get. = تو چەند پتر راهێنانێ بکەی، هند باشتر دبی.
+r the + Comparative + رستە, the + Comparative + رستە: **The older** I get, **the calmer** I am.
+s The sooner, the better! | چەند زووتر، هند باشتر!
+s The less I sleep, the worse I feel. | چەند کێمتر بنڤم، هند خرابترم.
+== عادەت | Changing habits
+t کار; رامان; نموونە
+ cut down on; کێمکرن; I'm trying to cut down on sugar.
+ give up; دەست ژێ بەردان; He gave up smoking.
+ take up; دەستپێکرن (وەرزش، هۆبی); She's taken up running.
+ work out; وەرزشکرن (ل جیمێ); I work out twice a week.
+ get used to + ing; فێربوون ل سەر; I got used to getting up early.
+! **used to do** (بەرێ من دکر) ≠ **be / get used to doing** (یێ فێربوویمە): I **used to live** alone. I**'m used to living** alone.
+w a diet | خوارن (وەک عادەت) / رژێم | e:🥗
+w vegetables | زەرزەوات | e:🥦
+w fat | چەوری | e:🧈
+w a balanced diet | خوارنا هەڤسەنگ | e:⚖
+w {fibre~fiber} | ریشال (د خوارنێ دا) | e:🌾
+w contain | تێدا هەبوون | e:📦
+w an exception | جیاوازی (بەدەر) | e:⭐
+t ل سەر پاکێتێ; رامان
+ no added sugar; شەکر لێ نەهاتییە زێدەکرن
+ best before 3 May; باشترە بەری ٣ێ گولانێ (پاشی ژی دبیت)
+ use by 3 May; دڤێت هەتا ٣ێ گولانێ بهێتە خوارن
+ may contain nuts; دبیت گویز تێدا بن
+ store in a cool, dry place; ل جهەکێ سار و هشک بپارێزە
+d
+ Huda: Aren't you having any cake? | تو کێکێ ناخۆی؟
+ Hamid: I've cut down on sugar. I haven't had any for three months. | من شەکر کێم کرییە. ئەڤە سێ هەیڤن من نەخوارییە.
+ Huda: Wasn't it hard? | نە زەحمەت بوو؟
+ Hamid: At first, yes. But the longer I do it, the easier it gets. | ل دەستپێکێ بەلێ. بەس چەند درێژتر بکەم، هند ب ساناهیتر دبیت.
+ Huda: Not even on my birthday? | نە ل رۆژبوونا من ژی؟
+ Hamid: Well … I could make an exception! | باشە … دشێم جیاوازیەکێ بکەم!
+x sel What has Hamid cut down on? | coffee | *sugar | cake and coffee
+x sel Meat says "use by 3 May". Today is 5 May. | I eat it. | *I don't eat it. | I cook it longer.
+x sel The more you read, ___ you learn. | more | most | *the more
+x sel I'm used to ___ up early. | get | *getting | got
+x gap The ___, the better! (soon) = sooner
+x gap He gave ___ smoking last year. = up
+x gap The older he gets, the ___ he is. (happy) = happier
+x gap I'm trying to cut ___ on coffee. = down
+x gap This drink ___ a lot of sugar. (تێدا هەیە) = contains
+x match give up=دەست ژێ بەردان; take up=دەستپێکرن (وەرزش، هۆبی); contain=تێدا هەبوون; an exception=جیاوازی (بەدەر)
+x ord The|more|you|practise|,|the|better|you|get|. | تو چەند پتر راهێنانێ بکەی، هند باشتر دبی.
+x ord I'm|not|used|to|getting|up|early|. | ئەز فێر نەبوویمە زوو رابم.
+x de چەند زووتر، هند باشتر! = The sooner, the better!
+x de وی دەست ژ جگارێ بەردا. = He gave up smoking. / He stopped smoking.
+
+# 14 | Review 2 | پێداچوونا ٢: وانێن ٨–١٣ | happy
+> وانێن ٨ هەتا ١٣ تاقی بکەی؛ خەیال، پەشیمانی، گومان و هەڤبەرکرن
+== ئەز دشێم … | I can …
+rev 8 ب If I were you خەیالان بێژم; 9 ب I wish و should have پەشیمانیێ بێژم; 10 ب must be و can't be گومانان بێژم; 11 خانیەکی ب کرێ بگرم; 12 so و such دروست ب کار بینم; 13 ب the more … the better بئاخڤم
+== پێکڤە بخوینە | Reading
+z Less is more. Two years ago the Koçer family decided to change their life. They sold the bigger of their two cars and moved into a smaller {flat~apartment} outside the city. "At first we were scared of missing something," says Dilhin. Their friends thought they must be crazy. But they've never regretted it. Metin now works only four days a week, so he can spend more time with the children. "The fewer things we have, the less we have to clean and repair," he laughs. If the way to work were shorter, everything would be perfect. "{But I've got used~But I've gotten used} to it," he says, "and I've read thirty books on the train!" | کێمتر پترە. بەری دو سالان مالا کۆچەر بڕیار دا ژیانا خۆ بگوهۆڕیت. ژ دو ترومبێلێن خۆ یا مەزنتر فرۆت و چوونە شوقەیەکا بچویکتر ل دەرڤەی باژێڕی. دلهین دبێژیت: «ل دەستپێکێ ئەم دترسیاین تشتەکی ژدەست بدەین.» هەڤالێن وان هزر دکر کو ب راستی دین بووینە. بەلێ ئەو چ جاران پەشیمان نەبووینە. مەتین نوکە حەفتیێ بتنێ چار رۆژان کار دکەت، لەوما دشێت پتر دەمی دگەل زارۆکان ببۆرینیت. ئەو دکەنیت: «چەند تشتێن مە کێمتر بن، هند کێمتر دڤێت پاقژ بکەین و چاک بکەین.» ئەگەر رێکا کاری کورتتر با، هەمی تشت دا تەمام بیت. ئەو دبێژیت: «بەلێ ئەز ل سەر فێر بوویمە، و من سیه پەرتووک د شەمەندەفەرێ دا خواندینە!»
+x sel Why does Metin work only four days? | because he's ill | *to spend more time with his children | to earn more
+x sel What did their friends think? | They were clever. | *They were crazy. | They were rich.
+x sel What is the one problem? | the small {flat~apartment} | the bigger car | *the long way to work
+x sel If the way to work ___ shorter, everything would be perfect. | is | *were | would be
+x gap I wish I ___ more money. (have) = had
+x gap You ___ be tired after such a long trip. (٩٥٪) = must
+x gap If I had known, I would have ___ you. (tell) = told
+x gap It was ___ a good idea! = such
+x gap The ___ you eat, the better you feel. (healthy) = healthier
+x gap Who is responsible ___ the heating? = for
+x ord I|should|have|listened|to|you|. | دڤیا من گوهداریا تە کربا.
+x ord She|can't|be|at|home|. | نابیت ئەو ل مال بیت.
+x match quality=کوالیتی; a tenant=کرێدار; imagine=هزرکرن (خەیال); a decision=بڕیار
+x de ئەگەر ئەز ل جهێ تە بام، دا وێ شوقێ گرم. (take) = If I were you, I'd take the {flat~apartment}. / If I were you, I would take the {flat~apartment}.
+x de خۆزی من شیابا بهێم. (could) = I wish I could come.

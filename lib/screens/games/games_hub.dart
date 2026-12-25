@@ -5,6 +5,8 @@ import '../../models.dart';
 import '../../services/progress_service.dart';
 import '../../royal.dart';
 import '../../ui.dart';
+import '../../services/app_settings.dart';
+import '../pro_screen.dart';
 import '../settings_screen.dart';
 import 'game_kind.dart';
 import 'extra_games.dart';
@@ -20,7 +22,7 @@ class GamesHubScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final p = ProgressService.instance;
     return ListenableBuilder(
-      listenable: p,
+      listenable: Listenable.merge([p, Cfg.instance]),
       builder: (context, _) {
         final n = p.nativeLang;
         final due = p.dueConcepts;
@@ -91,7 +93,7 @@ class GamesHubScreen extends StatelessWidget {
               ]),
               const SizedBox(height: 10),
               Row(children: [
-                Expanded(child: _bigTile(context, '🗣️', 'Aussprache', 'بێژە و ئەپ گوهداری دکەت', const Color(0xFF00C2A8), const PronunciationScreen())),
+                Expanded(child: _bigTile(context, '🗣️', 'Aussprache', 'بێژە و ئەپ گوهداری دکەت', const Color(0xFF00C2A8), const PronunciationScreen(), pro: true)),
                 const SizedBox(width: 10),
                 Expanded(child: _bigTile(context, '🏆', 'Rangliste', 'باشترینێن هەفتیێ', const Color(0xFFFFC800), const LeaderboardScreen())),
               ]),
@@ -100,7 +102,7 @@ class GamesHubScreen extends StatelessWidget {
                   'گوهداری بکە و ڕەنگێ دروست هەلبژێرە', const Color(0xFFFF9600), const ColorGameScreen(), wide: true),
               if (p.targetLang == AppLanguage.german) const SizedBox(height: 10),
               if (p.targetLang == AppLanguage.german)
-                _bigTile(context, '🎓', 'Goethe A1 — Modelltest', 'ئەزموونەکا تەمام وەکی یا ڕاستی ب دەمژمێر', const Color(0xFFFF4B4B), const GoetheMockScreen(), wide: true),
+                _bigTile(context, '🎓', 'Goethe A1 — Modelltest', 'ئەزموونەکا تەمام وەکی یا ڕاستی ب دەمژمێر', const Color(0xFFFF4B4B), const GoetheMockScreen(), wide: true, pro: true),
               const SizedBox(height: 18),
               GoldHeading(tr(n, 'رێکێن دی یێن یاریێ', 'Mehr Spiele', 'More ways to play'), padding: const EdgeInsets.only(bottom: 12)),
               LayoutBuilder(builder: (context, box) {
@@ -153,21 +155,22 @@ class GamesHubScreen extends StatelessWidget {
     );
   }
 
-  Widget _bigTile(BuildContext context, String emoji, String title, String sub, Color color, Widget page, {bool wide = false}) {
+  Widget _bigTile(BuildContext context, String emoji, String title, String sub, Color color, Widget page, {bool wide = false, bool pro = false}) {
+    final lock = pro && !Pro.open;
     final ink = AppColors.dark ? Color.lerp(color, Colors.white, .22)! : lipOf(color, .22);
     final t = Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: ink));
     final d = Text(sub, maxLines: 2, style: TextStyle(color: AppColors.fg70, fontSize: 13, height: 1.45, fontWeight: FontWeight.w600));
     return GlowCard(
       color: color,
       radius: 22,
-      onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => page)),
+      onTap: () => proGate(context, !lock) ? Navigator.push(context, MaterialPageRoute(builder: (_) => page)) : null,
       child: wide
           ? Row(children: [
               EmojiPic(emoji, size: 54),
               const SizedBox(width: 14),
               Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [t, d])),
               const SizedBox(width: 8),
-              RoundArrow(size: 30, color: ink),
+              lock ? const ProBadge() : RoundArrow(size: 30, color: ink),
             ])
           : Column(crossAxisAlignment: CrossAxisAlignment.center, children: [
               EmojiPic(emoji, size: 60),
@@ -176,7 +179,7 @@ class GamesHubScreen extends StatelessWidget {
               const SizedBox(height: 3),
               SizedBox(
                 height: 38,
-                child: Row(children: [Expanded(child: d), const SizedBox(width: 6), RoundArrow(size: 28, color: ink)]),
+                child: Row(children: [Expanded(child: d), const SizedBox(width: 6), lock ? const ProBadge(size: 12) : RoundArrow(size: 28, color: ink)]),
               ),
             ]),
     );
@@ -325,6 +328,7 @@ class GamePathScreen extends StatelessWidget {
   }
 
   void _play(BuildContext context, int i) {
+    if (!proGate(context, Pro.free('free_games', i + 1))) return;
     final u = appCurriculum[i];
     Navigator.push(
       context,
@@ -407,7 +411,9 @@ class _SnakePath extends StatelessWidget {
             border: Border.all(color: isCurrent ? kind.color : (stars == 3 ? AppColors.gold : AppColors.fg12), width: 3),
             boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.35), blurRadius: 10, offset: const Offset(0, 5))],
           ),
-          child: EmojiPic(pic, size: 58),
+          child: Pro.free('free_games', i + 1)
+              ? EmojiPic(pic, size: 58)
+              : Stack(alignment: Alignment.center, children: [Opacity(opacity: .35, child: EmojiPic(pic, size: 58)), const ProBadge()]),
         ),
         const SizedBox(height: 6),
         Directionality(

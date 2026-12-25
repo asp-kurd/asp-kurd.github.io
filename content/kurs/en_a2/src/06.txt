@@ -1,0 +1,242 @@
+# 36 | The Man Who Lives Next Door | زەلامێ ل تەنشت مە دژیت: who، which، that | think
+> کەس و تشتان ب رستەکا درێژ بنیاسینی: who، which، that، where
+== رستێن گرێدانێ | Relative clauses
+t پەیڤ; بۆ; نموونە; رامان
+ who; کەسان; the man who lives next door; زەلامێ ل تەنشت مە دژیت
+ which; تشتان; the book which I bought; پەرتووکا من کڕی
+ that; هەردووکان; the film that we saw; فیلمێ مە دیتی
+ where; جهان; the town where I was born; باژێڕێ ئەز لێ ژدایکبووی
+b That's|the woman|*who|helped me. = ئەڤە ئەو ژنە یا هاریکاریا من کری.
+r د کوردی دا «یێ / یا»: the man **who** called = زەلامێ تەلەفۆن کری. جێناڤ دووبارە نابیت: نە the man who he called
+! ئەگەر پشتی who / which / that کەسەکێ دی بهێت، دشێی نەبێژی: the film (that) **we** saw. بەلێ ئەگەر کار ئێکسەر بهێت، پێدڤییە: the man **who called**.
+s A vegetarian is a person who doesn't eat meat. | ڤیجیتێرین کەسەکە یێ گۆشتی نەخۆت.
+s This is the restaurant where we met. | ئەڤە ئەو رێستۆرانە یا ئەم لێ ئێکدو دیتین.
+s Have you seen the keys that were on the table? | تە ئەو کلیل دیتینە یێن ل سەر مێزێ؟
+== پەیڤەکێ شرۆڤە بکە | Explaining words
+p دەمێ پەیڤەک د بیرا تە دا نینە، ب رستەکێ بێژە:
+t نموونە; چیە؟
+ It's a thing that you use for cutting paper.; scissors (مەقەس)
+ It's a person who repairs cars.; a mechanic (میکانیک)
+ It's a place where you borrow books.; a library (پەرتووکخانە)
+ It's a kind of fruit.; a pear (هرمێ)
+w next door | ل تەنشت (خانیێ تەنشتێ) | e:👨
+w a library | پەرتووکخانە | e:📚
+w a mechanic | میکانیک | e:👨‍🔧
+w a customer | کڕیار | e:🛍
+w scissors | مەقەس | e:✂
+w a kind of | جۆرەک ژ | e:🧩
+d
+ Dilin: Who's the girl who's talking to Metin? | ئەو کچا دگەل مەتینی دئاخڤیت کییە؟
+ Samad: That's Huda. She's the one who works at the library. | ئەوە هودا. ئەوە یا ل پەرتووکخانێ کار دکەت.
+ Dilin: And what's that thing that she's holding? | و ئەو چیە یا ب دەستێ وێ ڤە؟
+ Samad: It's a cake which she made for Metin's birthday. | کێکەکە یا وێ بۆ رۆژبوونا مەتینی چێکری.
+x sel The woman ___ lives upstairs is a doctor. | which | *who | where
+x sel This is the house ___ I was born. | that | which | *where
+x sel The car ___ he bought is red. | *that | who | where
+x sel Where does Huda work? | at a school | *at the library | at a {cake shop~bakery}
+x gap A mechanic is a person ___ repairs cars. = who / that
+x gap It's a thing ___ you use to open doors. = that / which
+x gap The hotel ___ we stayed was expensive. = where
+x gap It's a ___ of bread. (جۆر) = kind / type
+x gap Do you know the boy ___ is singing? = who / that
+x match a customer=کڕیار; a library=پەرتووکخانە; scissors=مەقەس; a mechanic=میکانیک
+x ord That's|the|woman|who|helped|me|. | ئەڤە ئەو ژنە یا هاریکاریا من کری.
+x ord This|is|the|town|where|I|was|born|. | ئەڤە ئەو باژێڕە یێ ئەز لێ ژدایکبووی.
+x de ئەو زەلامێ ل تەنشت مە دژیت دکتۆرە. (next door) = The man who lives next door is a doctor. / The man that lives next door is a doctor.
+x de ئەڤە ئەو پەرتووکە یا من کڕی. = This is the book that I bought. / This is the book I bought. / This is the book which I bought.
+
+# 37 | Building Words | پەیڤان ئاڤا بکە | think
+> ژ پەیڤەکێ گەلەک پەیڤان چێکەی: -er، -tion، un-، -ful، -less
+== کەس و کار | People and actions
+t دووماهی; نموونە; رامان
+ -er; teach ➔ teacher; کەسێ کاری دکەت
+ -or; visit ➔ visitor; کەسێ کاری دکەت
+ -ist; art ➔ artist; هونەرمەند
+ -tion / -sion; invite ➔ invitation; داخواز
+ -ment; appoint ➔ appointment; ژڤان
+ -ness; happy ➔ happiness; کەیفخۆشی
+ -ing; build ➔ building; ئاڤاهی
+== رەوش و دژوات | Adjectives and opposites
+t پارچە; نموونە; رامان
+ un-; happy ➔ unhappy; نەکەیفخۆش
+ im- / in-; possible ➔ impossible; نەگونجای
+ dis-; like ➔ dislike; حەز ژێ نەکرن
+ -ful; help ➔ helpful; هاریکار، ب کێرهاتی
+ -less; home ➔ homeless; بێ مال
+ -able; wash ➔ washable; دشێت بهێتە شویشتن
+ -y; rain ➔ rainy; ب باران
+r -ful = تژی (careful = ب هشیاری)، -less = بێ (careless = بێ هشیاری). -ful بتنێ ب ئێک l.
+== پەیڤێن دو پارچەیی | Compound nouns
+p پەیڤا **دووماهیێ** سەرەکییە: a **bookshop** = دکانەک (shop) بۆ پەرتووکان. a **shop window** = پەنجەرەک یا دکانێ.
+t پارچە; پەیڤ; رامان
+ tooth + brush; toothbrush; فرچا ددانان
+ hair + dresser; hairdresser; سەرتاش
+ sun + glasses; sunglasses; چاڤکێن رۆژێ
+ bus + stop; bus stop; راوەستگەها پاسێ
+w impossible | نەگونجای، مەحال | e:🚫
+w helpful | هاریکار، ب کێرهاتی | e:🤝
+w careless | بێ هشیاری | e:💥
+w friendship | هەڤالینی | e:👫
+w a building | ئاڤاهی | v:apartment
+w unhealthy | نەساخلەم | e:🍟
+w a visitor | سەرەدانکەر | e:👋
+s Smoking is unhealthy. | جگارەکێشان نەساخلەمە.
+s Thank you, you've been very helpful. | سوپاس، تە گەلەک هاریکاریا من کر.
+s Nothing is impossible! | چ تشت مەحال نینە!
+z One of the longest words in English is only used in medicine and has forty-five letters. But don't worry, nobody uses it! Most long words are easy if you know the parts. Look at "unforgettable": un (not) + forget + able (can). So an unforgettable day is a day that you can't forget. Now you can understand hundreds of new words without a dictionary! | ئێک ژ درێژترین پەیڤێن ئینگلیزی بتنێ د نۆژداریێ دا دهێتە ب کار ئینان و چل و پێنج پیت هەنە. بەلێ خەما نەخۆ، کەس ب کار نائینیت! پتریا پەیڤێن درێژ ب ساناهینە ئەگەر پارچان بزانی. سەحکە unforgettable: ئان (نە) + ژبیرکرن + شیان. کەواتە رۆژەکا unforgettable رۆژەکە یا نەشێی ژ بیر بکەی. نوکە دشێی سەدان پەیڤێن نوو بێ فەرهەنگ تێبگەهی!
+x sel What does "unforgettable" mean? | You can forget it. | *You can't forget it. | You must forget it.
+x sel happy ➔ | dishappy | inhappy | *unhappy
+x sel A person who paints is an ___. | arter | *artist | artor
+x sel بێ مال: | *homeless | homeful | unhome
+x gap possible ➔ ___ (نە) = impossible
+x gap She drives without looking. She's very ___. (care) = careless
+x gap I got an ___ to the party. (invite) = invitation
+x gap Thank you! You're very ___. (help) = helpful
+x gap A person who visits is a ___. = visitor
+x match friendship=هەڤالینی; a building=ئاڤاهی; unhealthy=نەساخلەم; helpful=هاریکار، ب کێرهاتی
+x ord Nothing|is|impossible|! | چ تشت مەحال نینە!
+x ord Thank|you|,|you've|been|very|helpful|. | سوپاس، تە گەلەک هاریکاریا من کر.
+x de ئەڤە مەحالە. = This is impossible. / It's impossible. / That's impossible.
+x de هەڤالینی گرنگە. = Friendship is important.
+
+# 38 | Money, Bank and Post | پارە، بانک و پۆستە | coach
+> ل بانکێ و پۆستێ کارێ خۆ بکەی؛ ل سەر پارەی و پاشەکەوتکرنێ بئاخڤی
+== ل بانکێ | At the bank
+w an account | حیساب | v:bank
+w {a cash machine~an ATM} | ATM | v:atm
+w a PIN | ژمارا نهێنی | e:🔐
+w cash | کاش | v:cash
+w a coin | پارەیێ مەعدەنی | e:🪙
+w a {bank note~bill} | پارەیێ کاغەز | e:💵
+w a fee | کرێ (رەسم) | e:💶
+w sign | ئیمزاکرن | v:pen
+w transfer | حەوالەکرن | e:💸
+s I'd like to open an account. | من دڤێت حیسابەکێ ڤەکەم.
+s Can I pay by card or cash only? | دشێم ب کارتێ بدەم یان بتنێ کاش؟
+s My card has been stolen! | کارتا من هاتییە دزین!
+== پارە | Talking about money
+t کار; رامان; نموونە
+ spend; خەرجکرن; I spend a lot on food.
+ save; پاشەکەوتکرن; We're saving for a car.
+ earn; ب دەستڤە ئینان; She earns {£2,000~$3,000} a month.
+ owe; دەیندار بوون; I owe you ten {pounds~dollars}.
+ pay back; دەین زڤڕاندن; I'll pay you back tomorrow.
+ can afford; شیان بکڕیت; We can't afford a new house.
+ cost; بها بوون; It cost a lot of money.
+r spend + پارە + **on** تشت: I spent {£50~$50} **on** shoes. spend + دەم + -ing: I spent an hour cook**ing**.
+== ل پۆستێ | At the post office
+t ئینگلیزی; رامان
+ I'd like to send this parcel to Iraq.; من دڤێت ڤێ پاکێتێ بهنێرمە ئیراقێ.
+ How long does it take?; چەند ڤەدکێشیت؟
+ Could you weigh it, please?; دشێی کێش بکەی، ژ کەرەما خۆ؟
+ Two stamps, please.; دو پوول، ژ کەرەما خۆ.
+d
+ Clerk: Next, please! | یێ بهێت، ژ کەرەما خۆ!
+ Dilhin: Hello. I'd like to send this parcel to Duhok. | سلاڤ. من دڤێت ڤێ پاکێتێ بهنێرمە دهۆکێ.
+ Clerk: Could you put it here? It's two kilos. What's in it? | دشێی دانیە ڤێرێ؟ دو کیلۆیە. چ تێدایە؟
+ Dilhin: Clothes for my sister's baby. | جل بۆ زارۆکێ خویشکا من.
+ Clerk: That'll be {£28.40~$46}. It takes about ten days. | دبیتە {٢٨.٤٠ پاوند~٤٦ دۆلار}. نێزیکی دەه رۆژان ڤەدکێشیت.
+ Dilhin: Can I pay by card? | دشێم ب کارتێ بدەم؟
+ Clerk: Of course. Please enter your PIN. | بێگومان. ژ کەرەما خۆ PIN ـا خۆ بنڤیسە.
+i {بریتانی گەلەک جاران دبێژن quid ل جهێ pound: It's ten quid. (نە بۆ کۆ: ten quid، نە quids)~ئەمریکی گەلەک جاران دبێژن buck ل جهێ dollar: It's ten bucks}.
+x sel I ___ a lot of money on clothes. | earn | *spend | owe
+x sel We're ___ for a new car. | spending | paying | *saving
+x sel What's in the parcel? | books | *clothes | a card
+x sel I can't ___ this {flat~apartment}. It's too expensive. | *afford | cost | pay
+x gap Can I pay ___ card? = by
+x gap I ___ you ten {pounds~dollars}. (دەیندار) = owe
+x gap I spent {£20~$20} ___ a book. = on
+x gap I'd like to ___ an account. (ڤەکرن) = open
+x gap How long does it ___? = take
+x match a coin=پارەیێ مەعدەنی; a fee=کرێ (رەسم); sign=ئیمزاکرن; transfer=حەوالەکرن
+x ord We|can't|afford|a|new|house|. | ئەم نەشێین خانیەکێ نوو بکڕین.
+x ord I'd|like|to|send|this|parcel|to|Iraq|. | من دڤێت ڤێ پاکێتێ بهنێرمە ئیراقێ.
+x de ئەز گەلەک پارەی ل خوارنێ خەرج دکەم. = I spend a lot of money on food.
+x de سوبەهی دێ پارێ تە زڤڕینم. = I'll pay you back tomorrow.
+
+# 39 | Writing Messages, E-mails and Stories | نامە، ئیمەیل و چیرۆک نڤیسین | coach
+> نامەیا هەڤالی و فەرمی بنڤیسی؛ چیرۆکەکا کورت بنڤیسی؛ بۆ ئەزموونێ بەرهەڤ ببی
+== دەستپێک و دووماهی | Opening and closing
+t ; بۆ هەڤالان; فەرمی
+ دەستپێک; Hi Zana, / Dear Avin,; Dear Mr Hill, / Dear Sir or Madam,
+ سەرەتا; How are you? Thanks for your message.; I am writing to ask about …
+ کورتکرن; I'm, can't, don't; I am, cannot, do not
+ دووماهی; See you soon! / Love, / Take care,; {Yours sincerely, / Kind regards,~Sincerely, / Best regards,}
+r د نامەیا فەرمی دا کورتکرن (I'm, don't) ناهێنە نڤیسین.
+== رستێن ئامادە | Useful sentences
+t بۆ چ؟; رستە
+ سوپاسی; Thank you very much for your invitation.
+ لێبۆرین; I'm sorry, but I can't come because …
+ داخواز; Could you please send me …?
+ پرسیار; I would like to know if …
+ پێشنیار; Why don't we meet on Saturday?
+ دووماهی; I look forward to hearing from you.
+! I look forward to hear**ing** from you: پشتی look forward to هەردەم -ing!
+z Hi Dilin, thanks for inviting me to your birthday party! I'm really sorry, but I can't come on Saturday because I have to work. Why don't we meet on Sunday? We could have breakfast together. I've already bought you a little present! Love, Bnar | سلاڤ دلین، سوپاس کو تە ئەز بۆ ئاهەنگا رۆژبوونا خۆ داخواز کرم! گەلەک ببوورە، بەلێ رۆژا شەمبی نەشێم بهێم چونکی دڤێت کار بکەم. بۆچی ئێکشەمبی ئێکدو نەبینین؟ دشێین پێکڤە تێشتێ بخۆین. من هەر نوکە دیاریەکا بچویک بۆ تە کڕییە! ب خۆشەویستی، بنار
+z Dear Sir or Madam, I am writing to ask about your English course. I would like to know when the next course starts and how much it costs. Could you also tell me if there are classes in the evening? I work until five o'clock. I look forward to hearing from you. Kind regards, Samad Koçer | بەڕێزان، ئەز دنڤیسم دا ل سەر کۆرسا هەوە یا ئینگلیزی بپرسم. من دڤێت بزانم کا کۆرسا بهێت کەنگی دەست پێ دکەت و بهایێ وێ چەندە. هەروەسا دشێن بێژنە من کا ئێڤاران دەرس هەنە؟ ئەز هەتا دەمژمێر پێنجێ کار دکەم. ئەز ل هیڤیا بەرسڤا هەوەمە. ب رێزڤە، سەمەد کۆچەر
+w a subject line | بابەتێ ئیمەیلێ | v:envelope
+w an attachment | پێڤەکری | e:🗂
+w reply | بەرسڤدان | e:💬
+w unfortunately | مخابن | e:😔
+w a birthday party | ئاهەنگا رۆژبوونێ | v:birthdaycake
+w look forward to | ب کەیف ل هیڤیێ بوون | e:😄
+i د ئەزموونا A2 Key دا دو کارێن نڤیسینێ هەنە: ئیمەیلەک (٢٥ پەیڤ یان پتر) کو بەرسڤا سێ خالان بدەت، و چیرۆکەکا کورت (٣٥ پەیڤ یان پتر) ل سەر سێ وێنەیان. هەر سێ خالان بنڤیسە!
+x sel نامە بۆ کەسەکێ تو نانیاسی: | Hi there, | *Dear Sir or Madam, | Love,
+x sel Why can't Bnar come? | {She's ill.~She's sick.} | *She has to work. | She has no present.
+x sel What does Samad want to know? | *if there are evening classes | where the school is | who the teacher is
+x sel I look forward to ___ you. | see | saw | *seeing
+x gap Thank you ___ your invitation. = for
+x gap I'm ___, but I can't come. = sorry
+x gap I am writing to ask ___ your course. = about
+x gap I look ___ to hearing from you. = forward
+x gap Why ___ we meet on Sunday? = don't
+wr چیرۆکەکا کورت بنڤیسە (٣٥ پەیڤ یان پتر): دوهی تو ل پاسێ بووی؛ تە مۆبایل ژ بیر کر؛ کەسەکێ زڤڕاند. = Yesterday I was on the bus. I was listening to music when I saw an old friend.#We talked a lot and I forgot my phone on the seat. Later, a nice man called my wife and brought it back.#I was so happy!#…
+x ord I|look|forward|to|hearing|from|you|. | ئەز ل هیڤیا بەرسڤا تەمە.
+x ord Could|you|please|send|me|the|address|? | دشێی ناڤ و نیشانێن بۆ من بهنێری، ژ کەرەما خۆ؟
+x match reply=بەرسڤدان; unfortunately=مخابن; an attachment=پێڤەکری; look forward to=ب کەیف ل هیڤیێ بوون
+x de سوپاس بۆ ئیمەیلا تە. = Thank you for your email. / Thanks for your email.
+
+# 40 | Final Test A2 | ئەزموونا دووماهیێ یا A2 | fire
+> ئەزموونەکا نموونەیی یا A2 ب هەر چار بەشان تەمام بکەی
+p ئەڤ ئەزموونە ب شێوازێ ئەزموونێن A2 هاتییە چێکرن: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە (نێزیکی ٧٥ خولەکان) و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
+== بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Listening
+p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
+h Attention, please. The nine fifteen train to {Bristol~Boston} is delayed by thirty minutes because of an accident. Passengers can take the bus from outside the station.
+h Hi Huda, it's Dilin. I'm sorry, but I can't go swimming tomorrow because my daughter has a temperature. Are you free on Thursday? Call me back!
+h Hello, this is Doctor Hill's office. We are closed from the first to the fifteenth of August. If you need a doctor, please call Doctor Brown in Park Street.
+h And now the weather for the weekend. Saturday will be sunny and warm. On Sunday it's going to be cloudy, and in the evening it will rain in the south.
+h Dear customers, today all winter jackets are half price! You can find them on the second floor, next to the shoes.
+x sel 1. Why is the train late? | because of snow | *because of an accident | because it's broken
+x sel 2. When does Dilin want to go swimming? | tomorrow | on Wednesday | *on Thursday
+x sel 3. When is Doctor Hill's office closed? | *in the first half of August | the whole of August | at the end of August
+x sel 4. What will the weather be like on Saturday? | rainy | *sunny | cloudy
+x sel 5. Where are the winter jackets? | on the first floor | *on the second floor | next to the bags
+== بەشێ ٢: خواندن (٢٥ خال، ٥ بۆ هەر ئێکێ) | Reading
+sign Linden Language School|Office: Mon – Thu 9 am – 5 pm, Fri 9 am – 1 pm|Please bring your ID when you register|A2 test: first Saturday of every month
+sign {Flat~Apartment} to rent from 1 May|3 rooms, 4th floor, no {lift~elevator}|{£850~$1,400} a month + bills|Pets are allowed
+z Dear {neighbours~neighbors}, on Saturday I'm having a party for my thirtieth birthday. It might be a little noisy because we're going to play music, but we'll stop at eleven o'clock. If it bothers you, please call me. Or even better: come and celebrate with us! You don't have to bring anything. Metin Aslan, second floor | -
+x sel 6. The school office is open on Friday at 3 pm. | true | *false
+x sel 7. You can have a dog in the {flat~apartment}. | *true | false
+x sel 8. Metin is going to be thirty. | *true | false
+x sel 9. The music will stop at one o'clock. | true | *false
+x sel 10. The {neighbours~neighbors} must bring food to the party. | true | *false
+== بەشێ ٣: نڤیسین (٢٥ خال) | Writing
+p **ئا) ئیمەیلەکا کورت (٢٥–٣٥ پەیڤ).** تو نەشێی ئەڤرۆ بچیە کۆرسێ. بۆ مامۆستایا خۆ Ms Klein بنڤیسە: ١) لێبۆرین. ٢) بۆچی؟ ٣) ئەرکێ مالێ (homework) بپرسە.
+wr ئیمەیلا تە: = Dear Ms Klein,#I'm sorry, but I can't come to class today because I'm ill. Could you please send me the homework? I hope I'll feel better tomorrow.#Best wishes,#…
+p **ب) چیرۆکەکا کورت (٣٥–٥٠ پەیڤ).** ب ڤان سێ هزران بنڤیسە: ١) زەلامەک ل پارکێ. ٢) سەیەکێ بچویکێ بەرزەبووی. ٣) خودانێ سەی کەیفخۆشە.
+wr چیرۆکا تە: = Last Sunday a man was walking in the park when he saw a small dog. It was alone and it looked sad.#He asked everybody, but nobody knew the dog. Then he found a phone number on its belt and called.#Ten minutes later a girl came. She was so happy that she started to cry!#…
+t خالدان; خال
+ هەر دو دەق، سێ خال هاتینە نڤیسین; ٦ × ٢ = ١٢
+ دەستپێک و دووماهیا دروست; ٥
+ رستە و دەمێن دروست; ٨
+== بەشێ ٤: ئاخفتن (٢٥ خال) | Speaking
+p **ئا) پرسیار و بەرسڤ.** ب دەنگێ بلند بەرسڤێ بدە (٨ خال): work · family · free time · {last holiday~last vacation}.
+p **ب) ل سەر بابەتەکی بئاخڤە (١–٢ خولەک).** Which free-time activities do you like and why? پشتەڤانیا خۆ: sport · reading · music · cooking (٩ خال).
+p **پ) پێکڤە پلان بکەن.** هوین دو هەڤالن و دخوازن دیاریەکێ بکڕن. پێشنیار بکە، رازی ببە یان نە، و دەمەکی دانن (٨ خال).
+t بەش; نموونە
+ ئا; What did you do on your {last holiday~last vacation}? – I went to the mountains with my family.
+ ب; I enjoy cooking because it helps me to relax.
+ ب; I don't like running. I think it's boring.
+ پ; Are you free on Saturday morning?
+ پ; I'm afraid I'm working. How about the afternoon?
+ پ; Good idea! Let's meet at three in front of the shop.

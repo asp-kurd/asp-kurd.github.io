@@ -1,0 +1,305 @@
+# 8 | Something, Anybody, Nowhere | تشتەک، کەسەک، چ جهـ: some، any، no، every | think
+> something، anybody، nowhere و everything ب کار بینی
+== چار پارچە × سێ پارچە | The system
+t ; تشت (-thing); کەس (-body / -one); جهـ (-where)
+ some-; something; somebody / someone; somewhere
+ any-; anything; anybody / anyone; anywhere
+ no-; nothing; nobody / no one; nowhere
+ every-; everything; everybody / everyone; everywhere
+r some- بۆ بەلێ، any- بۆ پرسیار و «نە»، no- هەر ب خۆ «نە»ـیە: I did**n't** see **any**body. = I saw **no**body.
+! دو جاران «نە» نابیت: I didn't see **anybody**. (نە: I didn't see nobody)
+s There's somebody at the door. | کەسەک ل بەر دەرگەهییە.
+s I didn't buy anything. | من چ نەکڕی.
+s Nobody knows. | کەس نزانیت.
+s I looked everywhere, but I couldn't find it. | ئەز ل هەمی جهان گەڕیام، بەلێ من نەدیت.
+r everybody و nobody وەکی he / she ـنە: Everybody **is** here. Nobody **knows**.
+== ل مال | At home
+w a cupboard | دۆلاب | v:wardrobe
+w a drawer | چەکمەجە | v:drawer
+w a shelf | رەفک | e:📚
+w a pillow | بالیفک | v:bed
+w a blanket | بەتانی | e:🛏
+w a mirror | نەینک | e:🪞
+w a carpet | مەحفیر | e:🟫
+w a wall | دیوار | e:🧱
+d
+ Avin: Have you seen my glasses? I can't find them anywhere. | تە چاڤکێن من دیتینە؟ ل چ جهان نابینم.
+ Poya: Did you look in the drawer? | تو د چەکمەجێ دا گەڕیای؟
+ Avin: Yes, there's nothing there. | بەلێ، ل وێرێ چ نینە.
+ Poya: Avin, there's something on your head! | ئاڤین، تشتەک ل سەر سەرێ تەیە!
+ Avin: Oh! My glasses! | ئۆ! چاڤکێن من!
+i بۆ پێشکێشکرنێ some- دبێژین، تا کو د پرسیارێ دا ژی: Would you like **something** to drink?
+x sel There's ___ at the door. | anybody | *somebody | nothing
+x sel I didn't eat ___. | nothing | something | *anything
+x sel ___ is here. We can start. | *Everybody | Nobody | Anybody
+x sel Where are you going? – ___. (چ جهان) | Anywhere | *Nowhere | Somewhere
+x gap Would you like ___ to eat? (تشتەک) = something
+x gap Is ___ at home? (کەسەک) = anybody / anyone
+x gap ___ knows the answer. (کەس نە) = Nobody / No one
+x gap I looked ___ for my keys. (هەمی جهـ) = everywhere
+x gap Everybody ___ happy today. (be) = is
+x match a shelf=رەفک; a pillow=بالیفک; a mirror=نەینک; a blanket=بەتانی
+x ord There's|somebody|at|the|door|. | کەسەک ل بەر دەرگەهییە.
+x ord I|didn't|buy|anything|. | من چ نەکڕی.
+x de کەس نزانیت. = Nobody knows. / No one knows.
+x de هەمی تشت باشە. = Everything is good. / Everything is OK. / Everything is fine.
+
+# 9 | How Much, How Many? | چەند؟ a few، a little، a lot of | gift
+> چەندیێ ب دروستی بێژی؛ رێچەتەکێ بخوینی و بنڤیسی
+== دشێی بهژمێری یان نە؟ | Countable and uncountable
+t ; دهێتە هژمارتن; ناهێتە هژمارتن
+ پرسیار; How many eggs?; How much milk?
+ گەلەک; a lot of / many eggs; a lot of / much milk
+ هندەک; some eggs; some milk
+ کێم (بەس); a few eggs; a little milk
+ نە گەلەک; not many eggs; not much milk
+r a few بۆ کۆ (a few apples)، a little بۆ یێن ناهێنە هژمارتن (a little sugar). د رستا بەلێ دا پتر **a lot of** دبێژین.
+! ئەڤ پەیڤە د ئینگلیزی دا ناهێنە هژمارتن: bread، money، advice، information، furniture، news. بێژە: a **piece of** advice.
+== قوتی و پارچە | Containers
+t ئینگلیزی; رامان
+ a bottle of water; شویشەیەکا ئاڤێ
+ a {tin~can} of tuna; قوتیکا تونەی
+ a packet of {crisps~chips}; پاکێتەکا چپسی
+ a slice of bread; شەقەکێ نانی
+ a loaf of bread; نانەک (تەمام)
+ a kilo of rice; کیلۆیەکا برنجێ
+== رێچەتە | A recipe
+w chop | هووریکرن | v:knife
+w mix | تێکەلکرن | e:🥣
+w boil | کەلاندن | v:pot
+w fry | قەلاندن | v:pan
+w add | زێدەکرن | e:➕
+w an onion | پیڤاز | e:🥘
+w garlic | سیر | e:🌿
+w flour | ئار | e:🌾
+z Tomato {omelette~omelet} for two. You need four eggs, two tomatoes, one onion, a little oil and some salt. First, chop the onion and the tomatoes. Then heat the oil in a pan and fry the onion for a few minutes. Add the tomatoes. Mix the eggs with a little salt and pour them into the pan. Cook for five minutes. Eat it with a slice of warm bread. | هێکەڕوون ب تەماتان بۆ دو کەسان. تە چار هێک، دو تەماتە، پیڤازەک، پیچەکا زەیتێ و هندەک خوێ دڤێن. پێشی پیڤاز و تەماتان هووری بکە. پاشی زەیتێ د تاوێ دا گەرم بکە و پیڤازی چەند خولەکان بقەلینە. تەماتان زێدە بکە. هێکان دگەل پیچەکا خوێ تێکەل بکە و بکە د تاوێ دا. پێنج خولەکان بکوڵینە. دگەل شەقەکێ نانێ گەرم بخۆ.
+s {We haven't got much~We don't have much} milk. | مە گەلەک شیر نینە.
+s Can I have a little sugar, please? | دشێم پیچەکا شەکرێ وەرگرم، ژ کەرەما خۆ؟
+s There are a few apples in the fridge. | چەند سێڤەک د سەلاجێ دا هەنە.
+x sel How ___ money do you need? | many | *much | few
+x sel There are only a ___ eggs. | little | much | *few
+x sel What do you do first? (رێچەتە) | heat the oil | *chop the onion | mix the eggs
+x sel Can you give me some ___? | advices | *advice | an advice
+x gap How ___ tomatoes do we need? = many
+x gap I'd like a ___ milk in my tea. (پیچەک) = little
+x gap a ___ of bread (شەقەک) = slice
+x gap There are a lot ___ people here. = of
+x gap Can you buy a ___ of water? (شویشە) = bottle
+x match boil=کەلاندن; fry=قەلاندن; add=زێدەکرن; chop=هووریکرن
+x ord How|much|milk|do|we|need|? | مە چەند شیر دڤێت؟
+x ord There|are|a|few|apples|in|the|fridge|. | چەند سێڤەک د سەلاجێ دا هەنە.
+x de تە چەند هێک دڤێن؟ (need) = How many eggs do you need?
+x de مە گەلەک دەم نینە. = We don't have much time.
+
+# 10 | Being a Guest, Complaining Politely | مێڤانی و گازندە ب رێز | wave
+> وەک مێڤان ب رێز بئاخڤی؛ ل رێستۆرانێ گازندە بکەی و پارە بدەی
+== ل مالا هەڤالەکی | At a friend's house
+s Come in! Make yourself at home. | وەرە ژوور! خۆ ل مالا خۆ بزانە.
+s Thank you for inviting us. This is for you. | سوپاس کو تە ئەم داخواز کرین. ئەڤە بۆ تەیە.
+s Would you like some more? – No, thank you, I'm full. | هێشتا دڤێت؟ – نەخێر سوپاس، ئەز یێ تێرم.
+s It was delicious! | گەلەک ب تام بوو!
+s Can I give you a hand? | دشێم هاریکاریا تە بکەم؟
+r بۆ پێشکێشکرنێ: Would you like **a / some** … ? یان Would you like **to** …? بەرسڤ: Yes, please. / No, thank you.
+== ل رێستۆرانێ | At the restaurant
+w a starter | خوارنا دەستپێکێ | e:🥗
+w a main course | خوارنا سەرەکی | v:plate
+w a dessert | شیرینیا پشتی خوارنێ | e:🍨
+w a waiter | گارسۆن | e:🤵
+w a tip | بەخشیش | v:cash
+w delicious | گەلەک ب تام | e:😋
+w spicy | تیژ | e:🌶
+w full | تێر | e:😌
+s We have a table for four, in the name of Aslan. | مە مێزەک بۆ چار کەسان هەیە، ب ناڤێ ئەسلان.
+s I'm afraid the soup is cold. | مخابن شۆربە سارە.
+s Excuse me, this isn't what I ordered. | ببوورە، من ئەڤە داخواز نەکربوو.
+s Could we have the {bill~check}, please? | دشێین حیسابێ وەرگرین، ژ کەرەما خۆ؟
+! I'm afraid … لڤێرێ نە «دترسم»ـە، بەلکی «مخابن»: I'm afraid we're full tonight.
+d
+ Waiter: Is everything all right with your meal? | هەمی تشت دگەل خوارنا هەوە باشە؟
+ Huda: I'm afraid not. I ordered chicken, but this is fish. | مخابن نە. من مریشک داخواز کربوو، بەلێ ئەڤە ماسییە.
+ Waiter: Oh, I'm so sorry! I'll change it right away. | ئۆ، گەلەک ببوورە! ئێکسەر دێ گوهۆڕم.
+ Huda: Thank you. And could I have some more water? | سوپاس. و دشێم پتر ئاڤێ وەرگرم؟
+ Waiter: Of course. And the dessert is free today. | بێگومان. و شیرینی ئەڤرۆ بێ بەرامبەرە.
+i بەخشیش: {ل بریتانیا نێزیکی ١٠٪، و هندەک جاران د حیسابێ دا هەیە (service included)~ل ئەمریکا ١٥ هەتا ٢٠٪، و هەما پێدڤییە چونکی موچەیێ گارسۆنان کێمە}.
+x sel Would you like some more rice? تو تێری: | Yes, please! | *No, thank you, I'm full. | I'm afraid.
+x sel ___ the soup is cold. | I afraid | *I'm afraid | I'm sorry for
+x sel What did Huda order? | fish | *chicken | soup
+x sel Thank you for ___ us. | invite | invited | *inviting
+x gap Make yourself at ___. = home
+x gap Could we have the ___, please? (حیساب) = {bill~check}
+x gap Would you like ___ sit down? = to
+x gap Excuse me, this isn't what I ___. (داخوازکرن) = ordered
+x gap The food was ___! (😋) = delicious
+x match a starter=خوارنا دەستپێکێ; spicy=تیژ; a tip=بەخشیش; full=تێر
+x ord Thank|you|for|inviting|us|. | سوپاس کو تە ئەم داخواز کرین.
+x ord Can|I|give|you|a|hand|? | دشێم هاریکاریا تە بکەم؟
+x de مخابن قەهوە سارە. = I'm afraid the coffee is cold.
+x de دشێم پتر ئاڤێ وەرگرم؟ (Could) = Could I have some more water? / Could I have some more water, please?
+
+# 11 | As … As, Too, Enough | هەڤبەرکرن: as … as، too، enough | think
+> تشتان ب هویری هەڤبەر بکەی؛ too و enough دروست دانی
+== پێداچوون و زێدەکرن | Comparing
+t جۆر; نموونە; رامان
+ -er than; Trains are faster than buses.; ژ … ب لەزتر
+ more … than; It's more expensive than mine.; ژ … گرانتر
+ the -est / the most; the most beautiful city; جوانترین باژێڕ
+ as … as; I'm as tall as you.; وەکی تە بەژن بلند
+ not as … as; It isn't as cold as yesterday.; نە وەکی دوهی سارە
+ less … than; This is less important.; کێمتر گرنگ
+r good ➔ better ➔ the best. bad ➔ worse ➔ the worst. far ➔ further ➔ the furthest.
+b My phone|*isn't as good as|yours. = مۆبایلا من نە وەکی یا تە باشە.
+== too و enough | too and enough
+t ; جهـ; نموونە; رامان
+ too; بەری رەوشێ; It's too expensive.; زێدە گرانە
+ enough; پشتی رەوشێ; I'm not old enough.; ژیێ من تێرا ناکەت
+ enough; بەری ناڤی; We have enough money.; پارەیێ مە تێرا دکەت
+s These shoes are too small for me. | ئەڤ پێلاڤە بۆ من زێدە بچویکن.
+s Is the room big enough for four people? | ژوور تێرا چار کەسان مەزنە؟
+s It's much better than the old one. | گەلەک ژ یێ کەڤن باشترە.
+! too = زێدە (خرابە). very = گەلەک: The tea is **very** hot (بەلێ دشێم ڤەخۆم). The tea is **too** hot (نەشێم ڤەخۆم).
+z Three friends are looking for a {flat~apartment}. The first one is the cheapest, but it's too small and it's far from the {city centre~downtown}. The second one is bigger and more modern, but it isn't as quiet as the first. The third one is the most beautiful. It has a balcony and enough space for everybody. "It's perfect!" says Bnar. "Yes," says Samad, "but it isn't cheap enough for us." In the end they take the second one. | سێ هەڤال ل شوقەیەکێ دگەڕن. یا ئێکێ ژ هەمییان هەرزانترە، بەلێ زێدە بچویکە و ژ سەنتەرێ باژێڕی دوورە. یا دووێ مەزنتر و مۆدێرنترە، بەلێ نە وەکی یا ئێکێ بێدەنگە. یا سێیێ ژ هەمییان جوانترە. بالکۆن هەیە و جهەکێ تێرا هەمییان. بنار دبێژیت: «گەلەک باشە!» سەمەد دبێژیت: «بەلێ، بەس نە هند هەرزانە کو تێرا مە بکەت.» ل دووماهیێ ئەو یا دووێ دبەن.
+w cheap | هەرزان | e:💸
+w noisy | ب دەنگەدەنگ | e:🔊
+w modern | نوی، مۆدێرن | e:✨
+w comfortable | راحەت | v:sofa
+w heavy | گران (ب کێش) | v:dumbbells
+w light | سڤک | e:🪶
+x sel Which {flat~apartment} is the cheapest? | *the first | the second | the third
+x sel Why don't they take the third one? | It's too small. | It's noisy. | *It's too expensive.
+x sel I'm not as tall ___ my brother. | than | *as | like
+x sel This bag is ___ heavy. I can't carry it! | enough | very much | *too
+x gap My car isn't as fast ___ yours. = as
+x gap He isn't old ___ to drive. = enough
+x gap This film is ___ than the first one. (bad) = worse
+x gap It's the ___ beautiful city in the world. = most
+x gap This book is ___ interesting than that one. (پتر) = more
+x match noisy=ب دەنگەدەنگ; comfortable=راحەت; heavy=گران; light=سڤک
+x ord These|shoes|are|too|small|for|me|. | ئەڤ پێلاڤە بۆ من زێدە بچویکن.
+x ord We|have|enough|money|. | پارەیێ مە تێرا دکەت.
+x de ئەڤە زێدە گرانە. = This is too expensive. / It's too expensive.
+x de ئەز وەکی برایێ خۆ بەژن بلندم. = I'm as tall as my brother.
+
+# 12 | The Blue One, Please | یێ شین، ژ کەرەما خۆ: one، ones | fire
+> جلکان تاقی بکەی و هەلبژێری؛ تشتەکێ خراب بزڤڕینی
+== one و ones | Don't repeat the noun
+b Which jacket?|– The blue|*one. = کیژ چاکێت؟ – یێ شین.
+t ; نموونە; رامان
+ one (ئێک); I like the red one.; یێ سۆر
+ ones (کۆ); The black ones are nicer.; یێن رەش جوانترن
+ Which one?; Which one do you want?; کیژ؟
+ this one / that one; I'll take this one.; ئەز دێ ڤێ بەم
+s Can I try these on? | دشێم ڤان تاقی بکەم؟
+s The {changing rooms~fitting rooms} are over there. | ژوورێن جل گوهۆڕینێ ل وێرێنە.
+s Do you have this in a medium? | هەوە ئەڤە ب قیاسێ ناڤنجی هەیە؟
+s It fits me, but it doesn't suit me. | قیاسێ منە، بەلێ ل من ناهێت.
+r fit = قیاس دروستە. suit = ل تە دهێت (جوانە). match = پێکڤە دگونجن: The bag **matches** the shoes.
+== جل | Clothes
+w a suit | قات (بەدلە) | e:👔
+w a belt | قایش | e:👖
+w a scarf | لەفکا ستوی | e:🧶
+w gloves | دەستکێش | e:🧤
+w tight | تەنگ | e:↔
+w loose | سڤک / بەرفرەهـ (جل) | e:👕
+== زڤڕاندن | Taking things back
+w a receipt | پسوولە | v:receipt
+w a refund | زڤڕاندنا پارەی | v:money
+w exchange | گوهۆڕین | e:🔄
+w broken | شکەستی، خراب | e:💔
+w {the sales~a sale} | داشکاندن | e:🏷
+d
+ Assistant: How can I help you? | چاوا دشێم هاریکاریا هەوە بکەم؟
+ Samad: I bought this kettle last week, but it doesn't work. | من ئەڤ کەتلیە حەفتیا بۆری کڕی، بەلێ کار ناکەت.
+ Assistant: Do you have the receipt? | پسوولە ل دەف هەوەیە؟
+ Samad: Yes, here you are. I'd like a refund, please. | بەلێ، فەرموو. من پارێ خۆ دڤێت، ژ کەرەما خۆ.
+ Assistant: I'm sorry, we can only exchange it for a new one. | ببوورە، ئەم بتنێ دشێین ب ئێکا نوو بگوهۆڕین.
+ Samad: OK, that's fine. | باشە، ئاساییە.
+i {ل بریتانیا ئەگەر تشت خراب بیت، تە ٣٠ رۆژ هەنە کو پارێ خۆ وەرگری~ل ئەمریکا هەر دکانەکێ رێسایێن خۆ هەنە، لەوما بەری کڕینێ بپرسە: What's your return policy?}. پسوولەیێ هەردەم بپارێزە!
+x sel Which shoes do you like? – The black ___. | one | *ones | shoe
+x sel The jacket is too small. It doesn't ___ me. | suit | match | *fit
+x sel ژوورا جل گوهۆڕینێ ل کیڤەیە؟ تو دپرسی: | *Can I try this on? | Can I try this out? | Can I take this off?
+x sel What does Samad get? | a refund | *a new kettle | nothing
+x gap I like this shirt, but I prefer the white ___. = one
+x gap Can I try this ___? = on
+x gap Do you have the ___? (پسوولە) = receipt
+x gap I'd like a ___, please. (پارە زڤڕاندن) = refund
+x gap It's too ___. Do you have a bigger one? (تەنگ) = tight
+x match gloves=دەستکێش; a belt=قایش; exchange=گوهۆڕین; loose=بەرفرەهـ (جل)
+x ord Which|one|do|you|want|? | تە کیژ دڤێت؟
+x ord I'd|like|a|refund|,|please|. | من پارێ خۆ دڤێت، ژ کەرەما خۆ.
+x de ئەز دێ یێ رەش بەم. (نوکە بڕیار) = I'll take the black one.
+x de ئەڤ کەتلیە کار ناکەت. = This kettle doesn't work.
+
+# 13 | You Should See a Doctor | باشترە بچیە دەف دکتۆری: should | coach
+> نەساخیێ بێژی؛ شیرەتان ب should بدەی و وەرگری
+== should / shouldn't | Advice
+b You|*should|see|a doctor. = باشترە تو بچیە دەف دکتۆری.
+t ; نموونە; رامان
+ بەلێ; You should rest.; باشترە بێهنا خۆ بدەی
+ نە; You shouldn't smoke.; باشترە جگارێ نەکێشی
+ پرسیار; Should I call a doctor?; باشترە تەلەفۆنێ بۆ دکتۆری بکەم؟
+ ب رێزتر; Why don't you take a break?; بۆچی بێهنا خۆ نادەی؟
+r should وەکی can: بێ to و بێ s: She should **go**. (نە: should to go, shoulds)
+== نەساخی | Illnesses
+t I have / I've got …; رامان
+ a cold; پەرسیڤ
+ a cough; کوخک
+ a temperature; تا
+ a headache; سەرئێش
+ a stomach ache; زکئێش
+ a sore throat; ئێشانا گەوریێ
+ toothache; ددانئێش
+w medicine | دەرمان | e:💊
+w a pill | حەب | e:💊
+w a prescription | رەچەتە | v:receipt
+w {a chemist's~a pharmacy} | دەرمانخانە | v:pharmacy
+w hurt | ئێشان | e:🤕
+w rest | بێهنڤەدان | v:sofa
+s What's the matter? – I feel terrible. | چ لێ هاتییە؟ – ئەز گەلەک نەخۆشم.
+s My back hurts when I sit down. | پشتا من دئێشیت دەمێ روودنم.
+s Take one pill three times a day after meals. | رۆژێ سێ جاران حەبەکێ پشتی خوارنێ بخۆ.
+s Get well soon! | هیڤیدارم زوو ساخ ببی!
+d
+ Doctor: Good morning. What seems to be the problem? | سپێدە باش. ئاریشە چیە؟
+ Metin: I have a sore throat and a temperature. | گەوریا من دئێشیت و تا هەیە.
+ Doctor: How long have you had it? | چەندە تە ئەڤە هەیە؟
+ Metin: For three days. | سێ رۆژن.
+ Doctor: Open your mouth, please. You have an infection. You should take this medicine twice a day. | دەڤێ خۆ ڤەکە، ژ کەرەما خۆ. هەوکرنەک ل دەف تە هەیە. باشترە ڤی دەرمانی رۆژێ دو جاران بخۆی.
+ Metin: Should I stay at home? | باشترە ل مال بمینم؟
+ Doctor: Yes, you shouldn't work this week. | بەلێ، باشترە ڤێ حەفتیێ کار نەکەی.
+i {ل بریتانیا پێشی دڤێت خۆ ل دەف GP (دکتۆرێ خێزانێ) تۆمار بکەی. ژمارا تەنگاڤیێ ٩٩٩ـە، و بۆ شیرەتان ١١١~ل ئەمریکا بیمەیا ساخلەمیێ (insurance) گەلەک گرنگە، چونکی دکتۆر گرانە. ژمارا تەنگاڤیێ ٩١١ـە}.
+x sel You ___ drink more water. | should to | *should | shoulds
+x sel ددانێن تە دئێشن: | headache | *toothache | a cough
+x sel How often should Metin take the medicine? | once a day | *twice a day | three times a day
+x sel You ___ smoke. It's bad for you. | should | don't should | *shouldn't
+x gap I have a sore ___. (گەوری) = throat
+x gap What's the ___? (چ لێ هاتییە؟) = matter
+x gap Why ___ you take a break? = don't
+x gap My back ___. (ئێشان) = hurts
+x gap Get well ___! = soon
+x match a cough=کوخک; a prescription=رەچەتە; a pill=حەب; rest=بێهنڤەدان
+x ord You|should|see|a|doctor|. | باشترە تو بچیە دەف دکتۆری.
+x ord Should|I|stay|at|home|? | باشترە ل مال بمینم؟
+x de سەرێ من دئێشیت. (have) = I have a headache. / I've got a headache.
+x de باشترە تو پتر بنڤی. = You should sleep more.
+
+# 14 | Review 2 | پێداچوونا ٢: وانێن ٨–١٣ | happy
+> وانێن ٨ هەتا ١٣ تاقی بکەی؛ مال، خوارن، کڕین و ساخلەمی
+== ئەز دشێم … | I can …
+rev 8 something و nobody ب کار بینم; 9 a few و a little ژ ئێک جودا بکەم; 10 وەک مێڤان ب رێز بئاخڤم; 11 ب as … as و too هەڤبەر بکەم; 12 one و ones ب کار بینم و تشتەکی بزڤڕینم; 13 ب should شیرەتان بدەم
+== پێکڤە بخوینە | Reading
+z Dear Sir or Madam, I bought a pair of shoes in your shop last Saturday. The assistant told me that they were comfortable enough for long walks. I wore them only once, and now my feet hurt. They are too tight, and one of them is already broken! I didn't throw anything away: I have the box and the receipt. I would like to exchange them for bigger ones, or get a refund. What should I do? Yours faithfully, Hamid Aslan | بەڕێزان، من شەمبیا بۆری جووتەکێ پێلاڤان ل دکانا هەوە کڕی. فرۆشیاری گۆتە من کو ئەو تێرا رێڤەچوونا درێژ راحەتن. من بتنێ جارەکێ کرنە پێ، و نوکە پێیێن من دئێشن. ئەو زێدە تەنگن، و ئێک ژ وان هەر نوکە شکەستییە! من چ نەهاڤێتییە: قوتیک و پسوولە ل دەف منە. من دڤێت ب یێن مەزنتر بگوهۆڕم، یان پارێ خۆ وەرگرم. چ بکەم؟ ب رێزڤە، حەمید ئەسلان
+x sel What's wrong with the shoes? | They're too big. | *They're too tight. | They're too expensive.
+x sel How many times did Hamid wear them? | *once | twice | every day
+x sel What does he have? | only the box | nothing | *the box and the receipt
+x sel I didn't see ___ there. | nobody | *anybody | somebody
+x gap We only have a ___ milk. = little
+x gap You ___ eat so much sugar. (نە) = shouldn't
+x gap I don't like this one. Show me the red ___. = one
+x gap She isn't as tall ___ her sister. = as
+x gap This box is ___ heavy. Can you help me? (زێدە) = too
+x gap Is ___ all right with your meal? (هەمی تشت) = everything
+x ord He|isn't|old|enough|to|drive|. | ژیێ وی تێرا هاژۆتنێ ناکەت.
+x ord How|many|eggs|do|you|need|? | تە چەند هێک دڤێن؟
+x match a refund=زڤڕاندنا پارەی; delicious=گەلەک ب تام; a drawer=چەکمەجە; medicine=دەرمان
+x de من چ نەخوار. = I didn't eat anything.
+x de ئەڤە باشترین رێستۆرانە. = This is the best restaurant.

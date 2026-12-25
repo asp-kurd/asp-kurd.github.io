@@ -1,0 +1,97 @@
+# Ich komme zu spät | ئەز درەنگ دهێم | ⏰
+a Sie sind mit Ihrer Freundin Bnar verabredet. Schreiben Sie ihr eine Nachricht (20–30 Wörter). | ژڤانێ تە دگەل هەڤالا تە بنارێیە. نامەیەکا کورت بۆ بنڤیسە (٢٠–٣٠ پەیڤ).
+1 Entschuldigen Sie sich: Sie kommen später. | داخوازا لێبۆرینێ بکە: تو دێ درەنگ هێی.
+2 Schreiben Sie, warum. | بنڤیسە بۆچی.
+3 Nennen Sie einen neuen Ort und eine neue Uhrzeit. | جهەکێ نوو و دەمەکێ نوو بێژە.
+m Hallo Bnar,
+1 es tut mir leid, ich komme heute später.
+2 Ich habe den Bus verpasst, weil ich länger arbeiten musste.
+3 Können wir uns um halb acht im Café am Markt treffen?
+e Bis gleich! | Dilin
+k سلاڤ بنار، ببوورە، ئەڤرۆ ئەز دێ درەنگ هێم. پاس ژ دەستێ من چوو، چونکی دڤیا درێژتر کار بکەم. دشێین دەمژمێر حەفت و نیڤ ل کافێیا بازاری ئێکدو ببینین؟ هەتا پیچەکێ! دلین
+
+# Danke für das Geschenk | سوپاس بۆ دیاریێ | 🎁
+a Ihr Onkel Samad hat Ihnen ein Geschenk geschickt. Schreiben Sie ihm. | مامێ تە سەمەدی دیاریەک بۆ تە هنارتییە. بۆ وی بنڤیسە.
+1 Danken Sie für das Geschenk. | سوپاس بۆ دیاریێ.
+2 Warum gefällt es Ihnen? | بۆچی ب دلێ تەیە؟
+3 Laden Sie ihn ein. | وی داخواز بکە.
+m Lieber Onkel Samad,
+1 vielen Dank für das schöne Buch! Ich habe mich sehr gefreut.
+2 Es gefällt mir besonders gut, weil ich so gern Geschichten aus unserer Heimat lese.
+3 Möchtest du uns am nächsten Sonntag besuchen? Ich koche Dolma.
+e Liebe Grüße | Huda
+k مامێ سەمەدێ هێژا، گەلەک سوپاس بۆ پەرتووکا جوان! ئەز گەلەک کەیفخۆش بووم. ب تایبەت ب دلێ منە، چونکی گەلەک حەز ژ خواندنا چیرۆکێن وەلاتێ مە دکەم. تە دڤێت ئێکشەمبیا بهێت سەرەدانا مە بکەی؟ ئەز دێ دۆلمێ لێ نێم. سلاڤێن گەرم، هودا
+
+# Einladung von der Kollegin | داخواز ژ هەڤکارێ | 🍽
+a Ihre Kollegin Frau Berger lädt Sie zum Grillen ein. Antworten Sie (30–40 Wörter). | هەڤکارا تە خاتوون بێرگەر تە داخوازی گۆشت‌پاتنێ دکەت. بەرسڤێ بدە (٣٠–٤٠ پەیڤ).
+1 Danken Sie und sagen Sie zu. | سوپاس بکە و بێژە دێ هێی.
+2 Fragen Sie, ob Sie jemanden mitbringen können. | بپرسە کا دشێی کەسەکی بینی.
+3 Sagen Sie, was Sie nicht essen. | بێژە تو چ ناخۆی.
+m Sehr geehrte Frau Berger,
+1 vielen Dank für die nette Einladung. Ich komme sehr gern.
+2 Darf ich meinen Mann mitbringen? Er würde Sie gern kennenlernen.
+3 Ich möchte Ihnen auch sagen, dass wir kein Schweinefleisch essen. Wir bringen gern einen großen Salat mit.
+e Mit freundlichen Grüßen | Dilhin Koçer
+k خاتوون بێرگەرا بەڕێز، گەلەک سوپاس بۆ داخوازا خۆش. ب کەیف دێ هێم. دشێم زەلامێ خۆ دگەل خۆ بینم؟ ئەو حەز دکەت هەوە بنیاسیت. من دڤێت هەروەسا بێژمە هەوە کو ئەم گۆشتێ بەرازی ناخۆین. ئەم ب کەیف زەلاتەیەکا مەزن دگەل خۆ دئینین. ب رێزڤە، دلهین کۆچەر
+
+# Etwas verloren | تشتەکێ بەرزەبووی | 🔍
+a Sie haben gestern im Zug Ihren Rucksack vergessen. Schreiben Sie an das Fundbüro. | تە دوهی چەنتێ خۆ یێ پشتێ د شەمەندەفەرێ دا ژ بیر کر. بۆ نڤیسینگەها تشتێن بەرزە بنڤیسە.
+1 Wann und wo haben Sie ihn vergessen? | کەنگی و ل کیڤە تە ژ بیر کر؟
+2 Beschreiben Sie ihn. | وەسف بکە.
+3 Fragen Sie, was Sie tun sollen. | بپرسە تو چ بکەی.
+m Sehr geehrte Damen und Herren,
+1 ich habe gestern im Zug von Köln nach Bonn meinen Rucksack vergessen. Der Zug ist um 17:20 Uhr abgefahren.
+2 Der Rucksack ist klein und blau. Darin sind ein Deutschbuch und eine Brille.
+3 Können Sie mir bitte sagen, ob jemand ihn gefunden hat und wo ich ihn abholen kann?
+e Mit freundlichen Grüßen | Metin Aslan
+k بەڕێزان، دوهی د شەمەندەفەرا ژ کۆلنێ بۆ بۆنێ دا من چەنتێ خۆ یێ پشتێ ژ بیر کر. شەمەندەفەر دەمژمێر ١٧:٢٠ ب رێ کەفت. چەنتە یێ بچویک و شینە. پەرتووکەکا ئەلمانی و چاڤکەک تێدانە. دشێن بێژنە من کا کەسەکی دیتییە و ل کیڤە دشێم وەرگرم؟ ب رێزڤە، مەتین ئەسلان
+
+# Neue Wohnung | خانیێ نوو | 🏡
+a Sie sind umgezogen. Schreiben Sie Ihrer Freundin Avin. | تە مال ڤەگوهاستییە. بۆ هەڤالا خۆ ئاڤینێ بنڤیسە.
+1 Wie ist die neue Wohnung? | خانیێ نوو چاوانە؟
+2 Was gefällt Ihnen nicht so gut? | چ هند ب دلێ تە نینە؟
+3 Laden Sie sie zum Essen ein. | وێ داخوازی خوارنێ بکە.
+m Liebe Avin,
+1 endlich sind wir umgezogen! Die neue Wohnung ist hell und viel größer als die alte. Von der Küche kann man den Park sehen.
+2 Leider ist die Straße ein bisschen laut, und wir wohnen im vierten Stock ohne Aufzug.
+3 Hast du am Samstagabend Zeit? Wir möchten dich gern zum Essen einladen.
+e Liebe Grüße | Bnar
+k ئاڤینا هێژا، ل دووماهیێ مە مال ڤەگوهاست! خانیێ نوو رۆناهییە و گەلەک ژ یێ کەڤن مەزنترە. ژ مەتبەخێ مرۆڤ دشێت پارکێ ببینیت. مخابن جادە پیچەکێ ب دەنگەدەنگە، و ئەم ل قاتێ چارێینە بێ ئاسانسێر. شەمبیێ ئێڤاری دەمێ تە هەیە؟ مە دڤێت تە داخوازی خوارنێ بکەین. سلاڤێن گەرم، بنار
+
+# Heizung kaputt | گەرمکرن خرابە | 🌡
+a In Ihrer Wohnung ist es kalt. Schreiben Sie Ihrem Vermieter Herrn Schulz. | خانیێ تە سارە. بۆ خودان خانی بەڕێز شۆلتس بنڤیسە.
+1 Was ist das Problem und seit wann? | ئاریشە چیە و ژ کەنگی وەرە؟
+2 Warum ist es wichtig? | بۆچی گرنگە؟
+3 Bitten Sie um schnelle Hilfe und sagen Sie, wann Sie zu Hause sind. | داخوازا هاریکاریا زوو بکە و بێژە کەنگی ل مالی.
+m Sehr geehrter Herr Schulz,
+1 seit drei Tagen funktioniert unsere Heizung nicht mehr.
+2 Es ist sehr kalt, und wir haben ein kleines Kind. Unser Sohn ist schon krank geworden.
+3 Könnten Sie bitte schnell jemanden schicken? Wir sind jeden Tag ab 16 Uhr zu Hause.
+0 Vielen Dank für Ihre Hilfe.
+e Mit freundlichen Grüßen | Hamid Koçer
+k بەڕێز شۆلتس، ژ سێ رۆژان وەرە گەرمکرنا مە کار ناکەت. گەلەک سارە، و زارۆکەکێ مە یێ بچویک هەیە. کوڕێ مە هەر نوکە نەساخ کەفتییە. دشێن ب لەز کەسەکی بهنێرن، ژ کەرەما خۆ؟ ئەم هەر رۆژ ژ دەمژمێر ١٦ێ پێڤە ل مالین. گەلەک سوپاس بۆ هاریکاریا هەوە. ب رێزڤە، حەمید کۆچەر
+
+# Urlaub beantragen | داخوازا بێهنڤەدانێ | 🏖
+a Sie möchten im August Urlaub nehmen. Schreiben Sie Ihrer Chefin Frau Klein. | تە دڤێت ل تەباخێ بێهنڤەدانێ وەرگری. بۆ رێڤەبەرا خۆ بنڤیسە.
+1 Wann möchten Sie Urlaub haben? | کەنگی تە بێهنڤەدان دڤێت؟
+2 Warum genau dann? | بۆچی هەر وی دەمی؟
+3 Wer macht Ihre Arbeit? | کی کارێ تە دکەت؟
+m Sehr geehrte Frau Klein,
+1 ich möchte gern vom 3. bis zum 14. August Urlaub nehmen.
+2 Meine Schwester heiratet in Duhok, und ich möchte meiner Familie bei der Hochzeit helfen.
+3 Ich habe schon mit meinem Kollegen Zana gesprochen. Er kann in dieser Zeit meine Aufgaben übernehmen.
+0 Ist das für Sie in Ordnung?
+e Mit freundlichen Grüßen | Samad Aslan
+k خاتوون کلاینا بەڕێز، من دڤێت ژ ٣ێ هەتا ١٤ێ تەباخێ بێهنڤەدانێ وەرگرم. خویشکا من ل دهۆکێ زەواجێ دکەت، و من دڤێت هاریکاریا خێزانا خۆ بکەم د داوەتێ دا. من هەر نوکە دگەل هەڤکارێ خۆ زانای ئاخڤتییە. ئەو دشێت وی دەمی ئەرکێن من بگریتە سەر خۆ. ئەڤە بۆ هەوە باشە؟ ب رێزڤە، سەمەد ئەسلان
+
+# Tipps für einen Freund | شیرەت بۆ هەڤالەکی | 💡
+a Ihr Freund Safin lernt seit zwei Monaten Deutsch und ist traurig: Er spricht noch nicht gut. Antworten Sie ihm. | هەڤالێ تە سەفین ژ دو هەیڤان وەرە فێری ئەلمانی دبیت و خەمگینە: هێشتا باش نائاخڤیت. بەرسڤێ بدە.
+1 Machen Sie ihm Mut. | جەرگی بدەیێ.
+2 Was hat Ihnen geholfen? | چ هاریکاریا تە کر؟
+3 Schlagen Sie vor, zusammen zu lernen. | پێشنیار بکە پێکڤە فێر ببن.
+m Lieber Safin,
+1 sei nicht traurig! Am Anfang war es für mich auch schwer. Zwei Monate sind noch nicht viel.
+2 Mir hat geholfen, dass ich jeden Tag laut gelesen habe. Du solltest auch deutsche Serien sehen und mit deinen Nachbarn sprechen.
+3 Wenn du willst, können wir jeden Mittwoch zusammen lernen. Hast du ab 18 Uhr Zeit?
+e Viele Grüße | Zana
+k سەفینێ هێژا، خەمگین نەبە! ل دەستپێکێ بۆ من ژی زەحمەت بوو. دو هەیڤ هێشتا گەلەک نینن. یا هاریکاریا من کری ئەو بوو کو من هەر رۆژ ب دەنگێ بلند دخواند. باشترە تو ژی زنجیرەیێن ئەلمانی ببینی و دگەل جیرانێن خۆ بئاخڤی. ئەگەر تە بڤێت، دشێین هەر چارشەمبی پێکڤە فێر ببین. ژ دەمژمێر ١٨ێ دەمێ تە هەیە؟ گەلەک سلاڤ، زانا

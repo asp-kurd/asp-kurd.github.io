@@ -1,0 +1,298 @@
+# 1 | Was ist passiert? Perfekt | چ قەومی؟ دەمێ بۆری | wave
+> بێژی دوهی تە چ کر؛ بزانی کەنگی haben و کەنگی sein دهێت
+== ب خێر بێی بۆ ئاستا A2 | Willkommen
+p تە A1 تەمام کر، دەستخۆش! د A2 دا تو دێ پتر ئاخڤی: ل سەر بۆری، کاری، تەندروستیێ و پلانان. ئەم ب Perfekt دەست پێ دکەین، چونکی ئەلمان د ئاخفتنێ دا بۆ بۆری هەردەم وێ ب کار دئینن.
+b 1 Ich|2* habe|gestern|einen Kuchen|gebacken. = من دوهی کێکەک چێکر.
+r haben یان sein ل جهێ دووێ یە، و Partizip (gebacken) ل دووماهیا رستێ. ئەڤە وەکی دو دەستێن دەرگەهی نە.
+== haben یان sein؟ | haben oder sein
+t هاریکار; کەنگی؟; نموونە; رامان
+ haben; پتریا کاران; Ich habe gearbeitet.; من کار کر.
+ sein; لڤین: ژ جهەکی بۆ جهەکی; Er ist nach Hause gefahren.; ئەو چوو مال.
+ sein; گوهۆڕین; Sie ist eingeschlafen.; ئەو نڤست.
+ sein; sein, bleiben, passieren; Was ist passiert?; چ قەومی؟
+== Partizip: سێ جۆر | Drei Typen
+t جۆر; رێک; نموونە; رامان
+ رێکوپێک; ge- … -t; gemacht, gekauft, geputzt; کر، کڕی، پاقژکر
+ نەرێکوپێک; ge- … -en; gegessen, gelesen, getroffen; خوار، خواند، دیت
+ تێکەل; ge- … -t + گوهۆڕین; gebracht, gedacht, gewusst; ئینا، هزرکر، زانی
+w passieren | قەومین | e:❗
+w verpassen | ژدەستدان (پاس، دەم) | v:bus
+w verlieren | بەرزەکرن | e:🔍
+w finden | دیتن | v:key
+w fallen | کەفتن | e:🍂
+w vergessen | ژبیرکرن | e:🤔
+s Was hast du am Wochenende gemacht? | تە دووماهیا حەفتیێ چ کر؟
+s Ich habe Freunde getroffen und wir sind ins Kino gegangen. | من هەڤال دیتن و ئەم چووینە سینەمایێ.
+s Ich habe meinen Schlüssel verloren! | من کلیلا خۆ بەرزە کر!
+d
+ Zana: Du siehst müde aus. Was ist passiert? | تو ماندی دیار دکەی. چ قەومی؟
+ Dilin: Ich habe den Bus verpasst und bin zu Fuß gegangen. | پاس ژ دەستێ من چوو و ئەز ب پێیان چووم.
+ Zana: Oh nein! Wie lange hat es gedauert? | ئۆ نا! چەند ڤەکێشا؟
+ Dilin: Eine Stunde. Und dann hat es auch noch geregnet! | دەمژمێرەک. و پاشی باران ژی باری!
+i د ئاخفتنێ دا ئەلمان Perfekt دبێژن، د پەرتووک و رۆژنامان دا Präteritum (ging, kam) دنڤیسن. تو د ئاخفتنێ دا بتنێ Perfekt پێدڤی، ژبلی war، hatte و کارێن هاریکار.
+x sel Ich ___ gestern gearbeitet. | bin | *habe | war
+x sel Er ___ nach Berlin gefahren. | hat | *ist | wird
+x sel Was ___ passiert? | hat | *ist | habt
+x sel kaufen ➔ | gekaufen | kauft | *gekauft
+x gap Wir haben einen Film ___. (sehen) = gesehen
+x gap Sie hat ihre Tasche ___. (vergessen) = vergessen
+x gap Ich ___ zu Hause geblieben. = bin
+x gap Hast du schon ___? (essen) = gegessen
+x gap Er hat mir Blumen ___. (bringen) = gebracht
+x match verlieren=بەرزەکرن; finden=دیتن; passieren=قەومین; vergessen=ژبیرکرن
+x ord Was|hast|du|am|Wochenende|gemacht|? | تە دووماهیا حەفتیێ چ کر؟
+x ord Wir|sind|ins|Kino|gegangen|. | ئەم چووینە سینەمایێ.
+x de من کلیلا خۆ بەرزە کر. = Ich habe meinen Schlüssel verloren.
+x de پاس ژ دەستێ من چوو. = Ich habe den Bus verpasst.
+
+# 2 | Perfekt: aufgestanden, besucht, telefoniert | Perfekt: کارێن دو پارچە و یێن بێ ge | coach
+> Partizip ـێ کارێن دو پارچە چێکەی؛ بزانی کیژ کار ge وەرناگرن
+== کارێن دو پارچە: ge د ناڤدا | Trennbare Verben
+b 1 Ich|2* bin|um sechs Uhr|aufgestanden. = ئەز دەمژمێر شەش رابووم.
+t کار; Partizip; رامان
+ aufstehen; ist aufgestanden; رابوون
+ einkaufen; hat eingekauft; بازارکرن
+ anrufen; hat angerufen; تەلەفۆنکرن
+ ankommen; ist angekommen; گەهشتن
+ abfahren; ist abgefahren; رێکەفتن
+ mitbringen; hat mitgebracht; دگەل خۆ ئینان
+ aufräumen; hat aufgeräumt; پاقژکرن و رێکخستن
+== بێ ge | Ohne ge-
+p دو جۆرێن کاران ge وەرناگرن:
+t جۆر; نموونە; رامان
+ be-, er-, ver-, ent-, zer-; besucht, erklärt, verkauft, bezahlt; سەرەدان، شرۆڤەکرن، فرۆتن، پارەدان
+ -ieren; telefoniert, repariert, studiert; تەلەفۆن، چاککرن، خواندن
+w besuchen | سەرەدان | e:👥
+w erklären | شرۆڤەکرن | v:teacher
+w bekommen | وەرگرتن | v:gift
+w verkaufen | فرۆتن | v:cash
+w reparieren | چاککرن | v:tools
+w umziehen | مال ڤەگوهاستن | v:movebox
+! bekommen رامانا become یا ئینگلیزی نینە! bekommen = وەرگرتن: Ich habe einen Brief bekommen.
+s Meine Oma hat mich gestern besucht. | داپیرا من دوهی سەرەدانا من کر.
+s Der Lehrer hat die Grammatik gut erklärt. | مامۆستای رێزمان باش شرۆڤە کر.
+s Wann bist du angekommen? | تو کەنگی گەهشتی؟
+z Letzten Samstag sind wir umgezogen. Wir sind um sechs Uhr aufgestanden und haben alle Kartons ins Auto getragen. Um zehn Uhr sind unsere Freunde gekommen und haben uns geholfen. Mein Bruder hat die Lampen repariert und meine Mutter hat Essen mitgebracht. Am Abend haben wir zusammen gegessen und viel gelacht. | شەمبیا بۆری مە مال ڤەگوهاست. ئەم دەمژمێر شەش رابووین و مە هەمی کارتۆن برنە ترومبێلێ. دەمژمێر دەه هەڤالێن مە هاتن و هاریکاریا مە کر. برایێ من چرا چاک کرن و دایکا من خوارن دگەل خۆ ئینا. ئێڤاری مە پێکڤە خوار و گەلەک کەنین.
+x sel Wann ist die Familie umgezogen? | am Sonntag | *am Samstag | gestern
+x sel Wer hat die Lampen repariert? | die Mutter | *der Bruder | die Freunde
+x sel besuchen ➔ | gebesucht | *besucht | besuchen
+x sel telefonieren ➔ | *telefoniert | getelefoniert | telefonieret
+x gap Ich habe gestern ___. (einkaufen) = eingekauft
+x gap Der Zug ist schon ___. (abfahren) = abgefahren
+x gap Hast du die Rechnung ___? (bezahlen) = bezahlt
+x gap Sie hat mich nicht ___. (anrufen) = angerufen
+x gap Wir haben das Auto ___. (verkaufen) = verkauft
+x match besuchen=سەرەدان; verkaufen=فرۆتن; erklären=شرۆڤەکرن; bekommen=وەرگرتن
+x ord Ich|bin|um|sechs|Uhr|aufgestanden|. | ئەز دەمژمێر شەش رابووم.
+x ord Wann|bist|du|angekommen|? | تو کەنگی گەهشتی؟
+x de من پارێ حیسابێ دا. = Ich habe die Rechnung bezahlt.
+x de مە بەری سالەکێ مال ڤەگوهاست. = Wir sind vor einem Jahr umgezogen.
+
+# 3 | Früher: war, hatte, musste | بەرێ: war، hatte، musste | think
+> بێژی بەرێ چاوا بوو؛ کارێن هاریکار د بۆری دا ب کار بینی
+== war و hatte | Präteritum
+t کەس; sein; haben; رامان
+ ich; war; hatte; بووم / من هەبوو
+ du; warst; hattest; بووی / تە هەبوو
+ er / sie / es; war; hatte; بوو / وی هەبوو
+ wir; waren; hatten; بووین / مە هەبوو
+ ihr; wart; hattet; بوون / هەوە هەبوو
+ sie / Sie; waren; hatten; بوون / وان هەبوو
+== کارێن هاریکار: -te | Modalverben
+t نوکە; بۆری (ich / er); رامان
+ kann; konnte; شیا
+ muss; musste; دڤیا (ناچار)
+ will; wollte; ڤیا
+ darf; durfte; دەستوور هەبوو
+ soll; sollte; دڤیا
+r د بۆری دا Umlaut نامینیت: können ➔ konnte، müssen ➔ musste، dürfen ➔ durfte.
+b 1 Als Kind|2* durfte|ich|nicht lange|fernsehen. = دەمێ زارۆک بووم، من دەستوور نەبوو گەلەک سەحکەمە تەلەڤزیۆنێ.
+s Früher musste ich um fünf Uhr aufstehen. | بەرێ دڤیا ئەز دەمژمێر پێنج رابم.
+s Ich wollte Arzt werden. | من دڤیا ببمە دکتۆر.
+s Wir konnten gestern nicht kommen. | ئەم دوهی نەشیاین بهێین.
+w die Kindheit | زارۆکینی | e:🧒
+w früher | بەرێ | e:⏪
+w das Dorf, ¨-er | گوند | v:village
+w streng | توند (مامۆستا، دایک و باب) | e:😠
+w erlaubt | رێپێدای | e:✅
+w verboten | قەدەغە | e:🚫
+d
+ Avin: Was wolltest du als Kind werden, Poya? | دەمێ زارۆک بووی، تە دڤیا ببیە چ، پۆیا؟
+ Poya: Ich wollte Pilot werden. Und du? | من دڤیا ببمە فرۆکەڤان. و تو؟
+ Avin: Ich wollte Lehrerin werden. Durftest du lange draußen spielen? | من دڤیا ببمە مامۆستا. تە دەستوور هەبوو گەلەک ل دەرڤە یاریان بکەی؟
+ Poya: Ja, aber ich musste um acht zu Hause sein. | بەلێ، بەس دڤیا هەشتێ ل مال بم.
+i بۆ sein، haben و کارێن هاریکار ئەلمان د ئاخفتنێ دا ژی Präteritum دبێژن: Ich war krank. نە Ich bin krank gewesen.
+x sel Gestern ___ ich krank. | bin | *war | hatte
+x sel Er ___ kein Geld. | war | *hatte | hattet
+x sel müssen ➔ | müsste | *musste | gemusst
+x sel Wir ___ nicht kommen. (نەشیاین) | *konnten | könnten | können
+x gap Als Kind ___ ich nicht allein in die Stadt gehen. (dürfen) = durfte
+x gap Ihr ___ gestern nicht da. (sein) = wart
+x gap Du ___ doch keine Zeit! (haben) = hattest
+x gap Sie ___ gestern lange arbeiten. (müssen, sie = ئێک) = musste
+x gap Was ___ du werden? (wollen) = wolltest
+x match verboten=قەدەغە; erlaubt=رێپێدای; früher=بەرێ; die Kindheit=زارۆکینی
+x ord Früher|musste|ich|um|fünf|Uhr|aufstehen|. | بەرێ دڤیا ئەز دەمژمێر پێنج رابم.
+x ord Ich|wollte|Arzt|werden|. | من دڤیا ببمە دکتۆر.
+x de دوهی دەمێ من نەبوو. = Gestern hatte ich keine Zeit. / Ich hatte gestern keine Zeit.
+x de ئەم ل مالێ بووین. = Wir waren zu Hause.
+
+# 4 | Die große Familie | خێزانا مەزن | gift
+> خزم و کەسوکارێن خۆ ب ناڤ بکەی؛ بێژی تشتەک یێ کێیە؛ von و -s ب کار بینی
+== خزم | Verwandte
+w der Schwiegervater, ¨- | خەزویر | e:👴
+w die Schwiegermutter, ¨- | خەسوو | e:👵
+w der Schwager, ¨- | زاڤا / برایێ ژنێ | e:👨
+w die Schwägerin, -nen | ژنبرا / خویشکا ژنێ | e:👩
+w der Neffe, -n | برازا / خوارزا (کوڕ) | v:boy
+w die Nichte, -n | برازا / خوارزا (کچ) | v:girl
+w der Enkel, - | نەڤی (کوڕ) | v:baby
+w die Enkelin, -nen | نەڤی (کچ) | v:baby
+w verheiratet | یێ ژنئینایی / یا ب شوی | v:weddingrings
+w ledig | سەلت | e:🧍
+w geschieden | ژێکڤەبووی | e:💔
+== یێ کێیە؟ | Wem gehört das?
+t ئەلمانی; رامان
+ Avins Bruder; برایێ ئاڤینێ
+ der Bruder von Avin; برایێ ئاڤینێ
+ das Auto von meinem Vater; ترومبێلا بابێ من
+ die Tasche von meiner Schwester; چەنتێ خویشکا من
+r ناڤ + s بێ ': Avins Auto (د ئینگلیزی دا Avin's). پشتی von هەردەم Dativ دهێت: von meinem Vater، von meiner Mutter، von meinen Eltern.
+== mein د سێ حالەتان دا | mein, meinen, meinem
+t حالەت; نێر; مێ; بێلایەن; کۆ
+ Nominativ; mein; meine; mein; meine
+ Akkusativ; meinen; meine; mein; meine
+ Dativ; meinem; meiner; meinem; meinen
+s Das ist mein Bruder. Ich besuche meinen Bruder. Ich helfe meinem Bruder. | ئەڤە برایێ منە. ئەز سەرەدانا برایێ خۆ دکەم. ئەز هاریکاریا برایێ خۆ دکەم.
+z Meine Familie ist sehr groß. Meine Eltern haben fünf Kinder und schon acht Enkel. Der Mann von meiner Schwester heißt Metin. Er ist mein Schwager und auch ein guter Freund. Jeden Freitag treffen wir uns alle bei meiner Großmutter. Dann kocht meine Schwiegermutter Dolma und die Kinder spielen im Garten. | خێزانا من گەلەک مەزنە. دایک و بابێن من پێنج زارۆک و هەر نوکە هەشت نەڤی هەنە. ناڤێ زەلامێ خویشکا من مەتینە. ئەو زاڤایێ مەیە و هەڤالەکێ باشە ژی. هەر ئەینی ئەم هەمی ل مالا داپیرا من کۆم دبین. هنگێ خەسوویا من دۆلمێ چێدکەت و زارۆک د باخچەی دا یاریان دکەن.
+i ل ئەلمانیا خێزان پتریا جاران بچویکە: دایک، باب و ئێک یان دو زارۆک. دەمێ تو دبێژی تە هەشت خویشک و برا هەنە، دێ حێبەتی بن!
+x sel Der Bruder von meiner Frau ist mein ___. | Onkel | *Schwager | Neffe
+x sel Die Tochter von meinem Bruder ist meine ___. | Enkelin | Tante | *Nichte
+x sel Wie viele Enkel haben die Eltern? | fünf | *acht | drei
+x sel das Auto von ___ Vater | mein | meinen | *meinem
+x gap Ich helfe ___ Mutter. (mein) = meiner
+x gap Ich besuche ___ Bruder. (mein) = meinen
+x gap Das ist das Haus ___ meinen Eltern. = von
+x gap ___ Auto ist neu. (یا ئاڤینێ) = Avins
+x gap Er hat keine Frau. Er ist ___. = ledig
+x match die Schwiegermutter=خەسوو; der Enkel=نەڤی; geschieden=ژێکڤەبووی; verheiratet=یێ ژنئینایی
+x ord Der|Mann|von|meiner|Schwester|heißt|Metin|. | ناڤێ زەلامێ خویشکا من مەتینە.
+x ord Ich|helfe|meinem|Bruder|. | ئەز هاریکاریا برایێ خۆ دکەم.
+x de ئەڤە ترومبێلا دایکا منە. = Das ist das Auto von meiner Mutter.
+x de ئەز سەرەدانا دایک و بابێن خۆ دکەم. = Ich besuche meine Eltern.
+
+# 5 | Zu Hause: Wo? oder Wohin? | ل مال: ل کیڤە؟ یان بۆ کیڤە؟ | think
+> ب پێشناڤێن جهی بێژی تشتەک ل کیڤەیە (Dativ) و بۆ کیڤە دچیت (Akkusativ)
+== نەه پێشناڤێن دو حالەتی | Wechselpräpositionen
+p in, an, auf, über, unter, vor, hinter, neben, zwischen. ئەڤ نەهە هەم Dativ وەردگرن هەم Akkusativ. پرسیار بڕیارێ ددەت:
+t پرسیار; حالەت; نموونە; رامان
+ Wo? (ل کیڤە؟); Dativ; Das Buch ist auf dem Tisch.; پەرتووک ل سەر مێزێیە.
+ Wohin? (بۆ کیڤە؟); Akkusativ; Ich lege das Buch auf den Tisch.; ئەز پەرتووکێ ددانمە سەر مێزێ.
+r لڤین ژ جهەکی بۆ جهەکی ➔ Akkusativ. بێ لڤین ➔ Dativ.
+t ; Dativ (Wo?); Akkusativ (Wohin?)
+ نێر; auf dem Tisch; auf den Tisch
+ مێ; an der Wand; an die Wand
+ بێلایەن; im Zimmer; ins Zimmer
+ کۆ; unter den Stühlen; unter die Stühle
+== د ژووران دا | In der Wohnung
+w das Regal, -e | رەفک | e:📚
+w der Teppich, -e | مەحفیر | e:🟫
+w die Wand, ¨-e | دیوار | e:🧱
+w der Spiegel, - | نەینک | e:🪞
+w das Bild, -er | وێنە | e:🖼
+w die Decke, -n | بان / بەتانی | v:lamp
+w der Keller, - | ژێرزەمین | v:stairs
+w der Boden, ¨- | ئەرد | e:⬇
+s Wo ist die Katze? – Sie schläft unter dem Sofa. | پشیک ل کیڤەیە؟ – ل بن قەنەفێ نڤستییە.
+s Wohin gehst du? – Ich gehe in die Küche. | تو دچیە کیڤە؟ – ئەز دچمە مەتبەخێ.
+s Häng das Bild bitte über das Sofa! | ژ کەرەما خۆ وێنەی ل سەر قەنەفێ ڕا هەلاویسە!
+d
+ Huda: Wohin kommt der Spiegel? | نەینک دێ چیتە کیڤە؟
+ Samad: An die Wand, neben die Tür. | ب دیواری ڤە، ل تەنشت دەرگەهی.
+ Huda: Und wo ist der Teppich? | و مەحفیر ل کیڤەیە؟
+ Samad: Er liegt noch im Auto. Ich hole ihn. | هێشتا د ترومبێلێ دایە. ئەز دێ وی ئینم.
+! کورتکرن: in + dem = im، in + das = ins، an + dem = am، an + das = ans. بەلێ in + die نابیتە کورت: in die Küche.
+x sel Das Handy liegt auf ___ Tisch. | den | *dem | das
+x sel Ich lege das Handy auf ___ Tisch. | *den | dem | der
+x sel Wir gehen ___ Garten. | im | *in den | in dem
+x sel Das Bild hängt an ___ Wand. | die | den | *der
+x gap ___ gehst du? – In die Küche. = Wohin
+x gap ___ ist der Hund? – Im Garten. = Wo
+x gap Die Kinder spielen ___ Zimmer. (in + dem) = im
+x gap Ich gehe ___ Bett. (in + das) = ins
+x gap Die Katze springt auf ___ Stuhl. (der) = den
+x match das Regal=رەفک; der Spiegel=نەینک; die Wand=دیوار; der Boden=ئەرد
+x ord Die|Katze|schläft|unter|dem|Sofa|. | پشیک ل بن قەنەفێ دنڤیت.
+x ord Ich|gehe|in|die|Küche|. | ئەز دچمە مەتبەخێ.
+x de پەرتووک ل سەر مێزێیە. = Das Buch ist auf dem Tisch. / Das Buch liegt auf dem Tisch.
+x de ئەز دچمە باخچەی. = Ich gehe in den Garten.
+
+# 6 | stellen – stehen, legen – liegen | دانان و بوون: stellen – stehen | coach
+> بێژی تشتەکی ددانیە کیڤە و نوکە ل کیڤەیە؛ hin و her ب کار بینی
+== دو کار بۆ هەر رەوشەکێ | Zwei Verben
+t چالاکی (Wohin? + Akk.); رەوش (Wo? + Dat.); چاوا؟
+ stellen; stehen; راست، ل سەر پێیان (شویشە، مێز)
+ legen; liegen; ل سەر رەخی (پەرتووک، مرۆڤ)
+ hängen; hängen; هەلاویستی (وێنە، چاکێت)
+ setzen; sitzen; روونشتی (زارۆک)
+ stecken; stecken; د ناڤ دا (کلیل، دەست)
+s Ich stelle die Flasche auf den Tisch. Jetzt steht sie auf dem Tisch. | ئەز شویشێ ددانمە سەر مێزێ. نوکە ل سەر مێزێیە.
+s Leg das Buch ins Regal! – Es liegt schon im Regal. | پەرتووکێ دانە رەفکێ! – هەر نوکە د رەفکێ دایە.
+s Ich hänge die Jacke in den Schrank. | ئەز چاکێتی د دۆلابێ دا هەلاویسم.
+s Der Schlüssel steckt in der Tür. | کلیل د دەرگەهی دایە.
+! کوردی بۆ هەمییان «دادنێم» و «ل …یە» دبێژیت. ئەلمانی دپرسیت: راوەستیایە یان درێژکرییە؟ بەرداخ steht، مەحفیر liegt.
+t کار; Perfekt; رامان
+ stellen; hat gestellt; دانان (راست)
+ legen; hat gelegt; دانان (درێژکری)
+ stehen; hat gestanden; راوەستیان
+ liegen; hat gelegen; درێژکری بوون
+ hängen; hat gehängt / hat gehangen; هەلاویستن / هەلاویستی بوون
+== hin و her | rein, raus, rauf, runter
+t پەیڤ; رامان; نموونە
+ rein; ژوور; Komm rein!
+ raus; دەرڤە; Geh raus!
+ rauf; سەری; Komm rauf!
+ runter; خوارێ; Geh runter!
+ rüber; لایێ دی; Komm rüber!
+r rein ژ herein / hinein هاتییە. د ئاخفتنێ دا هەمی کەس rein، raus، rauf، runter دبێژن.
+d
+ Bnar: Wohin soll ich die Lampe stellen? | چرایێ دانمە کیڤە؟
+ Metin: Stell sie bitte neben das Bett. | ژ کەرەما خۆ وێ دانە تەنشت تەختی.
+ Bnar: Und die Decke? | و بەتانی؟
+ Metin: Leg sie aufs Sofa. Danke für deine Hilfe! | وێ دانە سەر قەنەفێ. سوپاس بۆ هاریکاریا تە!
+x sel Die Flasche ___ auf dem Tisch. | liegt | *steht | stellt
+x sel Ich ___ das Buch auf den Tisch. | *lege | liege | stehe
+x sel Das Baby ___ im Bett. | *liegt | legt | steckt
+x sel Komm bitte ___! (ژوور) | raus | runter | *rein
+x gap Er ___ das Bild an die Wand. (hängen) = hängt
+x gap Der Teppich ___ auf dem Boden. = liegt
+x gap Hast du die Milch in den Kühlschrank ___? (stellen) = gestellt
+x gap Ich setze das Kind auf ___ Stuhl. (der) = den
+x gap Das Kind sitzt auf ___ Stuhl. (der) = dem
+x match stellen=دانان (راست); liegen=درێژکری بوون; sitzen=روونشتی بوون; hängen=هەلاویستن
+x ord Ich|stelle|die|Flasche|auf|den|Tisch|. | ئەز شویشێ ددانمە سەر مێزێ.
+x ord Der|Schlüssel|steckt|in|der|Tür|. | کلیل د دەرگەهی دایە.
+x de وەرە ژوور! = Komm rein!
+x de چاکێت د دۆلابێ دا هەلاویستییە. = Die Jacke hängt im Schrank.
+
+# 7 | Wiederholung 1 | پێداچوونا ١: وانێن ١–٦ | happy
+> وانێن ١ هەتا ٦ تاقی بکەی؛ بۆری و پێشناڤێن جهی دروست ب کار بینی
+== ئەز دشێم … | Ich kann …
+rev 1 ب Perfekt بێژم من چ کر; 2 aufgestanden و besucht دروست بێژم; 3 war، hatte و musste ب کار بینم; 4 خێزانا خۆ یا مەزن بدەمە ناسین; 5 Wo و Wohin ژ ئێک جودا بکەم; 6 stellen و stehen دروست ب کار بینم
+== پێکڤە بخوینە | Lesen
+z Liebe Dilin, letzte Woche sind wir endlich umgezogen! Die neue Wohnung liegt im dritten Stock und ist sehr hell. Zuerst haben wir das Sofa ins Wohnzimmer gestellt und die Bilder an die Wand gehängt. Mein Schwager hat uns geholfen, denn Zana hatte Rückenschmerzen und durfte nichts tragen. Gestern waren meine Eltern da und haben einen großen Teppich mitgebracht. Er liegt jetzt unter dem Tisch. Wann besuchst du uns? Liebe Grüße, Dilhin | دلینا هێژا، حەفتیا بۆری ل دووماهیێ مە مال ڤەگوهاست! خانیێ نوو ل قاتێ سێیێیە و گەلەک روناهییە. پێشی مە قەنەفە دانا ژوورا روونشتنێ و وێنە ب دیواری ڤە هەلاویستن. زاڤایێ مە هاریکاریا مە کر، چونکی پشتا زانای دئێشیا و دەستوور نەبوو چ هەلگریت. دوهی دایک و بابێن من ل ڤێرێ بوون و مەحفیرەکێ مەزن ئینا. نوکە ل بن مێزێیە. کەنگی دێ سەرەدانا مە کەی؟ دلهین
+x sel Wo liegt die Wohnung? | im ersten Stock | im zweiten Stock | *im dritten Stock
+x sel Warum hat Zana nichts getragen? | Er war im Büro. | *Er hatte Rückenschmerzen. | Er wollte nicht.
+x sel Wer hat den Teppich mitgebracht? | der Schwager | *die Eltern | Dilin
+x sel Wo liegt der Teppich? | *unter dem Tisch | unter den Tisch | an der Wand
+x gap Wir ___ gestern ins Kino gegangen. = sind
+x gap Ich habe meine Oma ___. (besuchen) = besucht
+x gap Früher ___ ich kein Auto. (haben) = hatte
+x gap Häng die Jacke in ___ Schrank! (der) = den
+x gap Das ist der Bruder von ___ Frau. (mein) = meiner
+x gap Die Bücher ___ im Regal. (راست) = stehen
+x ord Mein|Schwager|hat|uns|geholfen|. | زاڤایێ مە هاریکاریا مە کر.
+x ord Als|Kind|wollte|ich|Pilot|werden|. | دەمێ زارۆک بووم من دڤیا ببمە فرۆکەڤان.
+x match die Nichte=برازا (کچ); der Teppich=مەحفیر; verlieren=بەرزەکرن; rein=ژوور
+x de چ قەومی؟ = Was ist passiert?
+x de بەرێ دڤیا ئەز گەلەک کار بکەم. = Früher musste ich viel arbeiten.

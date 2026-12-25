@@ -1,0 +1,433 @@
+# 6 | Pronouns and "to be" | جهێناڤ و am، is، are | think
+> جهێناڤان (I، you، he …) ب کار بینی؛ کارێ «بوون» ب هەمی کەسان بێژی؛ «نە» و پرسیارێ پێ چێکەی
+== جهێناڤ | Pronouns
+t جهێناڤ; رامان; نموونە; رامان
+ I; ئەز; I'm Poya.; ئەز پۆیامە.
+ you; تو / هوین; You're my friend.; تو هەڤالێ منی.
+ he; ئەو (نێر); He's a doctor.; ئەو نوژدارە.
+ she; ئەو (مێ); She's from Zakho.; ئەو ژ زاخۆیە.
+ it; ئەو (تشت، گیانەوەر); It's cold.; سارە.
+ we; ئەم; We're at home.; ئەم ل مالێنە.
+ they; ئەو (کۆ); They're students.; ئەو قوتابینە.
+r د ئینگلیزی دا بۆ تشتان نێر و مێ نینە: هەر تشتەک it ە. he بتنێ بۆ زەلامانە و she بۆ ژنان. ئەڤە ژ ئەلمانی گەلەک ساناهیترە!
+== کارێ «بوون» | The verb "to be"
+t کەس; درێژ; کورت; نە
+ I; I am; I'm; I'm not
+ you; you are; you're; you aren't
+ he / she / it; he is; he's; he isn't
+ we; we are; we're; we aren't
+ they; they are; they're; they aren't
+b I|*am|happy = ئەز یێ کەیفخۆشم.
+! د کوردی دا «م» ب پەیڤێ ڤە دنویسیت: ئەز ماندیمە. د ئینگلیزی دا am پەیڤەکا جودایە و دڤێت هەردەم بهێتە گۆتن: I am tired. نەبێژە I tired.
+== تو چاوانی؟ هەست و حال | Feelings
+w happy | کەیفخۆش | e:😃
+w sad | خەمگین | e:😢
+w tired | ماندی | e:🥱
+w hungry | برسی | e:🍽
+w thirsty | تێهنی | v:waterglass
+w cold | سار (سەرما) | e:🥶
+w hot | گەرم | e:🥵
+w ill | نەساخ | e:🤒
+s I'm hungry and he's thirsty. | ئەز یێ برسیمە و ئەو یێ تێهنییە.
+s She isn't tired. | ئەو یا ماندی نینە.
+s We're ready! | ئەم بەرهەڤین!
+== پرسیار: جهێ وان بگوهۆڕە | Questions
+p بۆ پرسیارێ، am، is یان are دهێنە پێشیا کەسی:
+b You|*are|ready. = تو بەرهەڤی.
+b *Are|you|ready? = ئەرێ تو بەرهەڤی؟
+s Are you from Duhok? – Yes, I am. | تو ژ دهۆکێیی؟ – بەلێ.
+s Is she your sister? – No, she isn't. | ئەو خویشکا تە یە؟ – نەخێر.
+s Are they at work? – Yes, they are. | ئەو ل سەر کارینە؟ – بەلێ.
+! د بەرسڤا کورت یا Yes دا کورتکرن نابیت: Yes, I am. نەبێژە Yes, I'm.
+d
+ Dilin: Hi, Bnar! Are you OK? | سلاڤ بنار! تو باشی؟
+ Bnar: No, I'm not. I'm very tired. | نەخێر، ئەز گەلەک یا ماندیمە.
+ Dilin: Are you ill? | تو نەساخی؟
+ Bnar: No, I'm not ill. I'm just hungry! | نەخێر، ئەز نەساخ نینم. ئەز بتنێ برسیمە!
+i ل بریتانیا و ئەمریکا، خەلک گەلەک جاران ل بەرسڤا How are you? دبێژن I'm fine، هەتا ئەگەر باش نەبن ژی. ئەڤە پتر سلاڤەکە ژ پرسیارەکا ڕاستی.
+x sel ___ is my brother. | She | *He | They
+x sel ئەو (کۆ) ل مالێنە. | He's at home. | *They're at home. | We're at home.
+x sel Are you hungry? – Yes, ___. | I'm | *I am | you are
+x gap I ___ from Kurdistan. = am
+x gap She ___ a nurse. = is
+x gap They ___ at school. = are
+x gap He's not here. = He ___ here. (کورت) = isn't
+x gap ___ you tired? = Are
+x match I=ئەز; we=ئەم; they=ئەو (کۆ); she=ئەو (مێ)
+x ord Are|you|from|Duhok|? | تو ژ دهۆکێیی؟
+x ord She|isn't|my|sister|. | ئەو خویشکا من نینە.
+x de ئەز یێ ماندیمە. = I'm tired. / I am tired.
+x de ئەم ل مالێنە. = We're at home. / We are at home.
+
+# 7 | Review 1 | پێداچوونا ١: وانێن ١–٦ | happy
+> ببینی کا تە چەند ژ وانێن ١ هەتا ٦ ل بیرە؛ ئەو تشتێ هێشتا زەحمەت، دووبارە بخوینی
+== ئەز دشێم … | I can …
+rev 1 پیت ب پیت ناڤێ خۆ بێژم; 2 سلاڤێ بکەم و خاترێ بخوازم; 3 خۆ بدەمە ناسین; 4 هەتا ٢٠ بژمێرم; 5 هەتا ١٠٠ بژمێرم و بهایان بێژم; 6 am، is و are ب کار بینم
+p ئەگەر چارگۆشەیەک ڤالا ما، بزڤڕە وێ وانێ. لەز نەکە: بناغەیەکێ بهێز ژ لەزێ گرنگترە.
+== پێکڤە بخوینە | Reading
+z Good morning! My name's Dilhin. I'm twenty-four and I'm from Akre. I'm a nurse. Now I live in {Manchester~Chicago}. My phone number is 0750 445 1290. This is my friend Hamid. He's thirty and he's from Erbil. He isn't a nurse, he's a teacher. We're very happy here! | سپێدە باش! ناڤێ من دلهینە. ژیێ من بیست و چار سالە و ئەز ژ ئاکرێمە. ئەز پەرستارم. نوکە ئەز ل {مانچێستەرێ~شیکاگۆیێ} دژیم. ژمارا تەلەفۆنا من ٠٧٥٠ ٤٤٥ ١٢٩٠ ە. ئەڤە هەڤالێ منە حەمید. ژیێ وی سیه سالە و ئەو ژ هەولێرێیە. ئەو پەرستار نینە، ئەو مامۆستایە. ئەم ل ڤێرێ گەلەک کەیفخۆشین!
+x sel Where is Dilhin from? | Erbil | *Akre | Duhok
+x sel How old is Hamid? | 24 | *30 | 13
+x sel Is Hamid a nurse? | Yes, he is. | *No, he isn't. | No, she isn't.
+x sel بەری نڤستنێ دێ چ بێژی؟ | Good evening! | *Good night! | Good afternoon!
+x gap How do you ___ your name? (پیت ب پیت) = spell
+x gap Where ___ you from? = are
+x gap twenty, thirty, ___, fifty = forty
+x gap I live ___ Duhok. = in
+x gap Nice to ___ you! = meet
+x ord How|much|is|it|? | بهایێ وێ چەندە؟
+x ord What's|your|phone|number|? | ژمارا تەلەفۆنا تە چەندە؟
+x match thirteen=١٣; thirty=٣٠; three=٣; thirty-three=٣٣
+x de ئەو مامۆستایە. (نێر) = He's a teacher. / He is a teacher.
+x de سوپاس، ئەز باشم. = I'm fine, thank you. / I'm fine, thanks.
+
+# 8 | Having Things | هەبوون: have | gift
+> بێژی چ تە هەیە و چ تە نینە؛ پرسیار بکەی «تە … هەیە؟»
+== have و has | have / has
+t کەس; کار; رامان
+ I; have; من هەیە
+ you; have; تە / هەوە هەیە
+ he / she / it; has; وی / وێ هەیە
+ we; have; مە هەیە
+ they; have; وان هەیە
+r بتنێ دگەل he، she و it دبیتە has. یێن دی هەمی have.
+b I|*have|a car = من ترومبێلەک هەیە.
+== تشتێن من | My things
+w a phone | مۆبایل | v:phone
+w a key | کلیل | v:key
+w a bag | چەنتە | v:bag
+w a book | پەرتووک | v:book
+w a pen | پێنووس | v:pen
+w a car | ترومبێل | v:car
+w a dog | سە | v:dog
+w a passport | پاسپۆرت | v:passport
+s I have a brother and two sisters. | من برایەک و دو خویشک هەنە.
+s She has a new phone. | وێ مۆبایلەکا نوو هەیە.
+s We have a big house. | مە خانیەکێ مەزن هەیە.
+== تە هەیە؟ | Do you have …?
+p {ل بریتانیا دو شێوە هەنە: have got (ئاخفتنا رۆژانە) و have. هەردوو دروستن.~ل ئەمریکا بۆ پرسیارێ و «نینە» do ب کار دئینن. ئەڤە شێوازێ بەربەلاڤە.}
+t پرسیار; بەرسڤ; رامان
+ Do you have a pen?; Yes, I do.; بەلێ، من هەیە.
+ Do you have a car?; No, I don't.; نەخێر، من نینە.
+ Does he have a dog?; Yes, he does.; بەلێ، وی هەیە.
+s {Have you got a pen? – Yes, I have.~Do you have time? – Yes, I do.} | {پێنووسەک ل دەف تە هەیە؟ – بەلێ.~دەمێ تە هەیە؟ – بەلێ.}
+== من نینە | Negatives
+s I don't have a car. | من ترومبێل نینە.
+s He doesn't have a passport. | وی پاسپۆرت نینە.
+s We don't have time. | دەمێ مە نینە.
+! پشتی doesn't هەردەم have دهێت، نە has: He doesn't have a car. نەبێژە He doesn't has.
+d
+ Zana: Do you have a pen, please? | پێنووسەک ل دەف تە هەیە، ژ کەرەما خۆ؟
+ Huda: Yes, I do. Here you are. | بەلێ، فەرموو.
+ Zana: Thanks! And do you have paper? | سوپاس! و کاغەز ل دەف تە هەیە؟
+ Huda: No, sorry, I don't. | نەخێر، ببوورە، ل دەف من نینە.
+i Here you are ئەو رستەیە یا دبێژی دەمێ تشتەکی ددەیە دەستێ کەسەکی. رامانا وێ «فەرموو» یە.
+x sel She ___ a new car. | have | *has | is
+x sel Do you have a key? – No, I ___. | haven't | *don't | am not
+x sel He doesn't ___ a passport. | has | *have | having
+x gap I ___ two brothers. = have
+x gap My sister ___ a dog. = has
+x gap We ___ have time. (نە) = don't
+x gap ___ you have a pen? = Do
+x gap Here you ___. (فەرموو) = are
+x match key=کلیل; bag=چەنتە; dog=سە; pen=پێنووس
+x ord I|don't|have|a|car|. | من ترومبێل نینە.
+x ord She|has|a|new|phone|. | وێ مۆبایلەکا نوو هەیە.
+x de من خویشکەک هەیە. = I have a sister. / I have one sister.
+x de تە ترومبێل هەیە؟ = Do you have a car?
+
+# 9 | Days of the Week | رۆژێن حەفتیێ | wave
+> رۆژێن حەفتیێ بێژی؛ بێژی ئەڤرۆ، دوهی و سوبەهی چ رۆژە؛ دەمێن رۆژێ ب ناڤ بکەی
+== حەفت رۆژ | Seven days
+w Monday | دووشەمبی | -
+w Tuesday | سێشەمبی | -
+w Wednesday | چارشەمبی | -
+w Thursday | پێنجشەمبی | -
+w Friday | ئەینی | -
+w Saturday | شەمبی | -
+w Sunday | ئێکشەمبی | -
+w the weekend | دووماهیا حەفتیێ | -
+! رۆژ هەردەم ب پیتا مەزن دهێنە نڤیسین. د Wednesday دا پیتا d ناهێتە خواندن: «وێنزدێی».
+== ئەڤرۆ، دوهی، سوبەهی | today, yesterday, tomorrow
+w today | ئەڤرۆ | e:📅
+w tomorrow | سوبەهی | e:🌅
+w yesterday | دوهی | e:⏪
+w every day | هەر رۆژ | e:🔁
+s What day is it today? – It's Monday. | ئەڤرۆ چ رۆژە؟ – دووشەمبییە.
+s Tomorrow is Tuesday. | سوبەهی سێشەمبییە.
+s See you on Friday! | هەتا ئەینیێ!
+== دەمێن رۆژێ | Parts of the day
+w in the morning | سپێدێ | v:sun
+w in the afternoon | پشتی نیڤرۆ | e:🌞
+w in the evening | ئێڤاری | e:🌆
+w at night | ب شەڤ | v:moon
+r on دگەل رۆژێ دهێت: on Monday. in دگەل پشکێن رۆژێ: in the morning. بتنێ شەڤ یا تایبەتە: at night.
+t ب ئینگلیزی; رامان
+ on Monday; رۆژا دووشەمبی
+ on Monday morning; سپێدەیا دووشەمبی
+ {at the weekend~on the weekend}; دووماهیا حەفتیێ
+ on Mondays; هەمی دووشەمبیان
+s I work on Monday and Tuesday. | ئەز دووشەمبی و سێشەمبی کار دکەم.
+s I'm at home in the evening. | ئێڤاری ئەز ل مالێمە.
+s Are you free on Saturday? | تو شەمبی یێ ڤالایی؟
+d
+ Metin: Are you free on Friday evening? | تو ئێڤارا ئەینیێ یێ ڤالایی؟
+ Samad: No, sorry. I'm at work. | نەخێر، ببوورە. ئەز ل سەر کارێمە.
+ Metin: And on Saturday? | و شەمبی؟
+ Samad: Yes! On Saturday I'm free. | بەلێ! شەمبی ئەز یێ ڤالامە.
+ Metin: Great! See you on Saturday! | گەلەک باشە! هەتا شەمبی!
+i ل بریتانیا و ئەمریکا، حەفتیا کاری ژ دووشەمبی هەتا ئەینیێیە، و شەمبی و ئێکشەمبی بێهنڤەدانن. لەوما خەلک ئێڤارا ئەینیێ دبێژن: Have a nice weekend!
+x sel پشتی Tuesday چ دهێت؟ | Thursday | *Wednesday | Monday
+x sel بەری Sunday چ دهێت؟ | *Saturday | Friday | Monday
+x sel ___ Monday | in | *on | at
+x sel ___ night | in | on | *at
+x gap Monday, ___, Wednesday = Tuesday
+x gap Thursday, ___, Saturday = Friday
+x gap I'm at home ___ the evening. = in
+x gap See you ___ Sunday! = on
+x gap What ___ is it today? (رۆژ) = day
+x match today=ئەڤرۆ; tomorrow=سوبەهی; yesterday=دوهی; the weekend=دووماهیا حەفتیێ
+x ord Are|you|free|on|Saturday|? | تو شەمبی یێ ڤالایی؟
+x de ئەڤرۆ ئەینییە. = It's Friday today. / Today is Friday.
+x de ئەز سپێدێ ل مالێمە. = I'm at home in the morning.
+
+# 10 | Months and Seasons | هەیڤ و وەرز | gift
+> ١٢ هەیڤان و ٤ وەرزان بێژی؛ رۆژا ژدایکبوونا خۆ و مێژوویێ بێژی
+== دوازدە هەیڤ | Twelve months
+w January | کانوونا دووێ | -
+w February | شوبات | -
+w March | ئادار | -
+w April | نیسان | -
+w May | گولان | -
+w June | خزیران | -
+w July | تیرمەه | -
+w August | تەباخ | -
+w September | ئیلوون | -
+w October | چریا ئێکێ | -
+w November | چریا دووێ | -
+w December | کانوونا ئێکێ | -
+! هەیڤ ژی وەکی رۆژان هەردەم ب پیتا مەزن دهێنە نڤیسین.
+== چار وەرز | Four seasons
+w spring | بهار | e:🌷
+w summer | هاڤین | v:sun
+w {autumn~fall} | پاییز | e:🍂
+w winter | زڤستان | v:snow
+r in دگەل هەیڤ و وەرز و سالێ دهێت: in May، in summer، in 2026.
+i {ل بریتانیا پاییز autumn ە، ل ئەمریکا fall ە.~ل ئەمریکا پاییز fall ە، ل بریتانیا autumn ە.}
+== رێزبەندی: یێ ئێکێ، یێ دووێ … | Ordinal numbers
+t ژمارە; رێزبەندی; کورت; رامان
+ one; first; 1st; یێ ئێکێ
+ two; second; 2nd; یێ دووێ
+ three; third; 3rd; یێ سێیێ
+ four; fourth; 4th; یێ چارێ
+ five; fifth; 5th; یێ پێنجێ
+ twenty; twentieth; 20th; یێ بیستێ
+ twenty-one; twenty-first; 21st; یێ بیست و ئێکێ
+p بتنێ first، second و third یێن تایبەتن. یێن دی: ژمارە + th.
+== مێژوو | Dates
+s What's the date today? | ئەڤرۆ چەندێ هەیڤێیە؟
+s It's {the fifth of May~May fifth}. | پێنجێ گولانێیە.
+s When's your birthday? | رۆژا ژدایکبوونا تە کەنگییە؟
+s My birthday is on {the tenth of June~June tenth}. | رۆژا ژدایکبوونا من ١٠ێ خزیرانێیە.
+! {د نڤیسینێ دا بریتانی رۆژێ ددانن پێشیێ: 5/6 = پێنجێ خزیرانێ. ئەمریکی هەیڤێ: 5/6 = شەشێ گولانێ. هشیار بە!~د نڤیسینێ دا ئەمریکی هەیڤێ ددانن پێشیێ: 5/6 = شەشێ گولانێ. بریتانی رۆژێ: 5/6 = پێنجێ خزیرانێ. هشیار بە!}
+r رۆژ on وەردگریت، هەیڤ in: My birthday is in June. و My birthday is on {10 June~June 10}.
+d
+ Avin: When's your birthday, Poya? | رۆژا ژدایکبوونا تە کەنگییە، پۆیا؟
+ Poya: It's in March. And yours? | د ئادارێ دایە. و یا تە؟
+ Avin: It's on {the second of August~August second}. | ٢ێ تەباخێیە.
+ Poya: Oh, that's tomorrow! Happy birthday! | ئۆ، ئەو سوبەهییە! ژدایکبوونا تە پیرۆز بیت!
+x sel پشتی March چ دهێت؟ | May | *April | June
+x sel ___ July | *in | on | at
+x sel 3 = ؟ | threeth | *third | three
+x sel کیژ هەیڤ د زڤستانێ دایە؟ | July | *January | May
+x gap June, ___, August = July
+x gap My birthday is ___ May. = in
+x gap one – first, two – ___ = second
+x gap five – ___ = fifth
+x gap spring, ___, {autumn~fall}, winter = summer
+x match spring=بهار; summer=هاڤین; winter=زڤستان; March=ئادار
+x ord When's|your|birthday|? | رۆژا ژدایکبوونا تە کەنگییە؟
+x ord My|birthday|is|in|June|. | رۆژا ژدایکبوونا من د خزیرانێ دایە.
+x de ژدایکبوونا تە پیرۆز بیت! = Happy birthday!
+
+# 11 | Articles | a، an، the | coach
+> بزانی کەنگی a، an یان the بێژی و کەنگی چ نەبێژی
+== a یان an؟ | a / an
+p a و an هەردوو رامانا «ئێک، …ەک» ددەن: a book = پەرتووکەک. جوداهی بتنێ د دەنگێ دەستپێکێ دایە:
+t دەستپێک; ئارتیکل; نموونە; رامان
+ دەنگێ نەدەنگدار; a; a car; ترومبێلەک
+ دەنگدار (a e i o u); an; an apple; سێڤەک
+ دەنگدار; an; an egg; هێکەک
+w an apple | سێڤەک | v:apple
+w an egg | هێکەک | v:egg
+w an umbrella | سیوانەک | v:umbrella
+w an island | گزیرتەیەک | v:island
+w a banana | مۆزەک | v:banana
+w a hotel | هۆتێلەک | v:hotel
+w a teacher | مامۆستایەک | v:teacher
+w a ticket | بلیتەک | v:ticket
+! دەنگ گرنگە، نە پیت: an hour (پیتا h ناهێتە خواندن)، بەلێ a university (ب «یوو» دەستپێدکەت).
+== the: یا دیارە | the
+p the دبێژین دەمێ هەردوو دزانین کیژ تشتە. د کوردی دا هندەک جاران «ی، ێ» ڤی کاری دکەن.
+s I have a car. The car is red. | من ترومبێلەک هەیە. ترومبێل یا سۆرە.
+s Where's the key? | کلیل ل کیڤەیە؟
+s Close the door, please. | دەرگەهی بگرە، ژ کەرەما خۆ.
+s The sun is hot. | رۆژ یا گەرمە.
+r جارا ئێکێ a/an، پاشی the: There's a dog in the garden. The dog is big.
+== بێ ئارتیکل | No article
+t کەنگی؟; نموونە; رامان
+ کۆ، ب گشتی; I like cats.; ئەز حەز ژ پشیکان دکەم.
+ زمان و وەلات; I speak English.; ئەز ب ئینگلیزی دئاخڤم.
+ ناڤێ کەسان; This is Zana.; ئەڤە زانایە.
+ دانێن خوارنێ; Breakfast is ready.; تێشت بەرهەڤە.
+== پیشە: هەردەم a | Jobs
+s I'm a student. | ئەز قوتابیمە.
+s She's an engineer. | ئەو ئەندازیارە.
+! د ئینگلیزی دا پیشە هەردەم a یان an وەردگریت: I'm a teacher. نەبێژە I'm teacher. (د ئەلمانی دا بەرەڤاژییە!)
+d
+ Hamid: What's this? | ئەڤە چییە؟
+ Dilin: It's a present for you! | دیاریەکە بۆ تە!
+ Hamid: Wow! Is it an umbrella? | واو! ئەرێ سیوانەکە؟
+ Dilin: Yes! The umbrella is blue. | بەلێ! سیوان یا شینە.
+i دەنگێ the ب دو رەنگانە: «ذە» بەری دەنگێ نەدەنگدار (the car) و «ذی» بەری دەنگدارێ (the apple).
+x sel ___ apple | a | *an | -
+x sel ___ university | *a | an | -
+x sel ___ hour | a | *an | -
+x sel I have a cat. ___ cat is black. | A | An | *The
+x gap She's ___ doctor. = a
+x gap It's ___ egg. = an
+x gap Where's ___ key? = the
+x gap I'm ___ engineer. = an
+x match a book=پەرتووکەک; the book=پەرتووک (یا دیار); books=پەرتووک (کۆ); an egg=هێکەک
+x ord The|sun|is|hot|. | رۆژ یا گەرمە.
+x ord Close|the|door|, please|. | دەرگەهی بگرە، ژ کەرەما خۆ.
+x de ئەز مامۆستامە. = I'm a teacher. / I am a teacher.
+x de ئەڤە سێڤەکە. = It's an apple. / This is an apple.
+
+# 12 | Plurals | کۆ: پتری ژ ئێکێ | talk
+> تشتان ب کۆ بێژی؛ یاسایێن s، es و ies؛ هندەک کۆیێن تایبەت ژبەر بکەی
+== یاسا | The rules
+t دووماهیا پەیڤێ; کۆ; نموونە; رامان
+ پتریا پەیڤان; -s; car ➔ cars; ترومبێل
+ -s، -sh، -ch، -x; -es; bus ➔ buses; پاس
+ نەدەنگدار + y; -ies; baby ➔ babies; ساڤا
+ -f / -fe; -ves; knife ➔ knives; کێر
+r دەنگێ s ب سێ رەنگانە: books «بوکس»، cars «کارز»، buses «بەسیز».
+w two books | دو پەرتووک | v:book
+w three keys | سێ کلیل | v:key
+w four boxes | چار سندوق | e:📦
+w five babies | پێنج ساڤا | v:baby
+w six glasses | شەش پەرداخ | v:glass
+w seven cities | حەفت باژێڕ | v:city
+== یێن تایبەت: ژبەر بکە | Irregular plurals
+t تاک; رامان; کۆ; رامان
+ man; زەلام; men; زەلام (کۆ)
+ woman; ژن; women; ژن (کۆ)
+ child; زارۆک; children; زارۆک (کۆ)
+ person; کەس; people; خەلک
+ foot; پێ; feet; پێ (کۆ)
+ tooth; ددان; teeth; ددان (کۆ)
+ mouse; مشک; mice; مشک (کۆ)
+! women «ویمین» دهێتە خواندن. پیتا o ل ڤێرێ وەکی «ی» یە.
+== یێن ناهێنە ژمارتن | Uncountable nouns
+p هندەک تشت ناهێنە ژمارتن: ئاڤ، شیر، نان، برنج، پارە. ئەو کۆ نابن و a وەرناگرن.
+w water | ئاڤ | v:water
+w milk | شیر | v:milk
+w bread | نان | v:bread
+w rice | برنج | v:rice
+w money | پارە | v:money
+w sugar | شەکر | v:sugar
+s a glass of water | پەرداخەکا ئاڤێ
+s two bottles of milk | دو شویشەیێن شیری
+s a kilo of rice | کیلۆیەکا برنجی
+! نەبێژە two breads یان a money. بێژە some bread (پیچەکا نانی)، some money (پیچەکا پارەی).
+== چەند؟ | How many? How much?
+t پرسیار; بۆ چ؟; نموونە; رامان
+ How many?; دهێنە ژمارتن; How many children?; چەند زارۆک؟
+ How much?; ناهێنە ژمارتن; How much water?; چەند ئاڤ؟
+d
+ Huda: How many people are in your family? | مالباتا تە چەند کەسن؟
+ Zana: Six. I have two brothers and one sister. | شەش. من دو برا و خویشکەک هەنە.
+ Huda: Do they have children? | وان زارۆک هەنە؟
+ Zana: Yes! Three boys. They're very loud! | بەلێ! سێ کوڕ. گەلەک ب دەنگن!
+x sel one bus, two ___ | buss | *buses | busies
+x sel one child, two ___ | childs | childrens | *children
+x sel one city, two ___ | citys | *cities | cityes
+x sel How ___ water? | many | *much | old
+x gap one man, two ___ = men
+x gap one tooth, many ___ = teeth
+x gap one box, three ___ = boxes
+x gap How ___ sisters do you have? = many
+x gap a glass ___ water = of
+x match people=خەلک; women=ژن; feet=پێ; money=پارە
+x ord How|many|children|do|you|have|? | تە چەند زارۆک هەنە؟
+x de دو ژن = two women / 2 women
+x de پەرداخەکا شیری = a glass of milk
+
+# 13 | This, That and Colours | ئەڤە و ئەو: this، that، و رەنگ | wave
+> تشتێن نێزیک و دوور نیشان بدەی؛ رەنگان بێژی؛ تشتان ب رەنگ و مەزناهیێ وەسف بکەی
+== this، that، these، those | Near and far
+t ; نێزیک; دوور
+ ئێک; this (ئەڤە); that (ئەو)
+ گەلەک; these (ئەڤە); those (ئەو)
+s This is my phone. | ئەڤە مۆبایلا منە.
+s That's your bus! | ئەو پاسا تە یە!
+s These shoes are new. | ئەڤ پێلاڤە یێن نوونە.
+s Those people are from Zakho. | ئەو خەلک ژ زاخۆنە.
+! this «ذیس» کورتە، these «ذیز» درێژە. گوه لێ بدە، چونکی رامانێ دگوهۆڕن.
+== رەنگ | {Colours~Colors}
+col red:سۆر:#E53935; blue:شین:#1E63D0; green:کەسک:#2E9E44; yellow:زەر:#FBC02D; orange:پرتەقالی:#FB8C00; black:رەش:#1c1c1c; white:سپی:#ffffff; brown:قەهوەیی:#7B4B2A; {grey~gray}:رەساسی:#8d99a6; pink:پەمبەیی:#F48FB1; purple:مۆر:#8E44AD; {colourful~colorful}:رەنگاورەنگ:bunt
+r رەنگ د ئینگلیزی دا قەت ناهێتە گوهۆڕین و هەردەم بەری ناڤی دهێت: a red car، two red cars. نەبێژە reds.
+b a|*red|car = ترومبێلەکا سۆر
+== رەوش: مەزن، بچویک … | Adjectives
+t پەیڤ; رامان; بەرەڤاژی; رامان
+ big; مەزن; small; بچویک
+ new; نوو; old; کەڤن
+ good; باش; bad; خراب
+ long; درێژ; short; کورت
+ easy; ب ساناهی; difficult; زەحمەت
+ expensive; گران; cheap; هەرزان
+ beautiful; جوان; ugly; کرێت
+s What {colour~color} is your car? – It's white. | رەنگێ ترومبێلا تە چییە؟ – سپییە.
+s It's a small, old house. | خانیەکێ بچویک و کەڤنە.
+s My {favourite~favorite} {colour~color} is green. | رەنگێ ب دلێ من کەسکە.
+i دەمێ چەند رەوش پێکڤە بن، رەنگ ل نێزیکی ناڤی دهێت: a big black dog (سەیەکێ مەزن یێ رەش)، نە a black big dog.
+d
+ Bnar: Is this your bag? | ئەرێ ئەڤە چەنتێ تە یە؟
+ Dilhin: No, my bag is red. That's my bag, over there. | نەخێر، چەنتێ من سۆرە. ئەو چەنتێ منە، ل وێرێ.
+ Bnar: The big one? | یێ مەزن؟
+ Dilhin: Yes, the big red one. | بەلێ، یێ مەزن یێ سۆر.
+x sel ___ books are mine. (نێزیک) | This | *These | That
+x sel ___ is my house. (دوور) | *That | Those | These
+x sel Two ___ cars | reds | *red | a red
+x sel The sun is ___. | blue | *yellow | black
+x gap Milk is ___. (سپی) = white
+x gap big ↔ ___ = small
+x gap expensive ↔ ___ = cheap
+x gap What {colour~color} ___ your car? = is
+x match red=سۆر; green=کەسک; black=رەش; brown=قەهوەیی
+x ord These|shoes|are|new|. | ئەڤ پێلاڤە یێن نوونە.
+x ord It's|a|big|black|dog|. | سەیەکێ مەزن یێ رەشە.
+x de ئەڤە مۆبایلا منە. = This is my phone.
+x de ترومبێلەکا سۆر = a red car
+
+# 14 | Review 2 | پێداچوونا ٢: وانێن ٨–١٣ | happy
+> وانێن ٨ هەتا ١٣ تاقی بکەی؛ دەقەکێ درێژتر بخوینی و تێ بگەهی
+== ئەز دشێم … | I can …
+rev 8 بێژم چ من هەیە و چ من نینە; 9 رۆژێن حەفتیێ ب کار بینم; 10 هەیڤ و مێژوویێ بێژم; 11 a، an و the ژ ئێک جودا بکەم; 12 تشتان ب کۆ بێژم; 13 رەنگ و رەوشان بێژم
+== پێکڤە بخوینە | Reading
+z This is my family. We're five people. My father is a driver. He has an old blue car. My mother is a teacher. She's free on Friday and Saturday. I have a brother and a sister. My brother's birthday is in May and my sister's birthday is in December. We don't have a big house, but we have a small garden with red and yellow flowers. | ئەڤە مالباتا منە. ئەم پێنج کەسین. بابێ من شوفێرە. وی ترومبێلەکا کەڤن یا شین هەیە. دایکا من مامۆستایە. ئەو ئەینی و شەمبی یا ڤالایە. من برایەک و خویشکەک هەنە. رۆژا ژدایکبوونا برایێ من د گولانێ دایە و یا خویشکا من د کانوونا ئێکێ دا. مە خانیەکێ مەزن نینە، بەلێ مە باخچەیەکێ بچویک ب گولێن سۆر و زەر هەیە.
+x sel What {colour~color} is the father's car? | red | *blue | yellow
+x sel Is the mother free on Friday? | *Yes, she is. | No, she isn't. | Yes, he is.
+x sel The brother's birthday is in ___. | December | *May | March
+x sel Do they have a big house? | Yes, they do. | *No, they don't. | No, they aren't.
+x gap She ___ a small garden. = has
+x gap See you ___ Monday! = on
+x gap ___ apple and a banana = an
+x gap one woman, three ___ = women
+x gap ___ shoes are black. (ئەڤە، کۆ) = These
+x ord We|don't|have|a|big|house|. | مە خانیەکێ مەزن نینە.
+x ord My|mother|is|a|teacher|. | دایکا من مامۆستایە.
+x match Wednesday=چارشەمبی; August=تەباخ; children=زارۆک; cheap=هەرزان
+x de من سەیەکێ رەش هەیە. = I have a black dog.
+x de رۆژا ژدایکبوونا من د ئادارێ دایە. = My birthday is in March.

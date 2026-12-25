@@ -1,11 +1,12 @@
 import os as _o; HERE=_o.path.dirname(_o.path.abspath(__file__))+'/'; REPO=_o.path.abspath(HERE+'../..')+'/'
-import re,glob,random,json
-from lautschrift import laut
+import re,glob,random,json,cfg
+if cfg.EN: from en_laut import laut
+else: from lautschrift import laut
 def load():
     L=[];cur=None;mode=None
-    for f in sorted(glob.glob(HERE+'src/*.txt')):
+    for f in sorted(glob.glob(cfg.SRC+'*.txt')):
         for no,l in enumerate(open(f),1):
-            l=l.rstrip('\n'); w=f'{f[-6:]}:{no}'
+            l=cfg.pick(l.rstrip('\n')); w=f'{f[-6:]}:{no}'
             if not l.strip(): mode=None; continue
             sp=lambda s:[x.strip() for x in s.split('|')]
             if l[0]==' ':
@@ -30,7 +31,7 @@ def load():
                 last['items'].append(a)
             elif k=='t': cur['blocks'].append(dict(k='t',head=[x.strip() for x in r.split(';')],rows=[])); mode='t'
             elif k=='d': cur['blocks'].append(dict(k='d',lines=[])); mode='d'
-            elif k in('p','r','!'): cur['blocks'].append(dict(k={'p':'p','r':'r','!':'warn'}[k],text=r))
+            elif k in('p','r','!','i'): cur['blocks'].append(dict(k={'p':'p','r':'r','!':'warn','i':'info'}[k],text=r))
             elif k=='b':
                 a,ku=r.rsplit(' = ',1); cur['blocks'].append(dict(k='b',parts=a.split('|'),ku=ku))
             elif k=='z': de,ku=sp(r); cur['blocks'].append(dict(k='z',de=de,ku='' if ku=='-' else ku))

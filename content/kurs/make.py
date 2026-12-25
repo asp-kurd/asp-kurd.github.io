@@ -6,12 +6,18 @@ names=[(l['n'],f"وانە {kn(l['n'])} · {re.sub('[“„\"]','',l['ku'])}") fo
 sel=L if which=='all' else [l for l in L if str(l['n']) in which.split(',')]
 body=''.join(lesson(l) for l in sel)
 if which=='all':
-    import front; body=front.start(L)+body+front.end(L,ans)
-open('buch.html','w').write(f'<!doctype html><html lang="ckb"><meta charset="utf-8"><title>Deutsch mit Poya</title><style>{css(names)}</style><body>{body}</body></html>')
+    import mails; ML=mails.html(E,mix,kn,qr)
+    if cfg.LEVEL!='A1':
+        import stufe; body=stufe.start(L)+body+ML+stufe.end(L,ans)
+    elif EN:
+        import en_front as F; body=F.start(L)+body+ML+F.end(L,ans)
+    else:
+        import front; body=front.start(L)+body+ML+front.end(L,ans)
+open('buch.html','w').write(f'<!doctype html><html lang="ckb"><meta charset="utf-8"><title>{cfg.TITLE}</title><style>{css(names)}</style><body>{body}</body></html>')
 from playwright.sync_api import sync_playwright
 out='buch.pdf' if which=='all' else 'probe.pdf'
 with sync_playwright() as p:
-    b=p.chromium.launch(channel='chrome',args=['--no-sandbox','--allow-file-access-from-files']); pg=b.new_page(); pg.goto('file://'+HERE+'buch.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(800)
+    b=p.chromium.launch(channel='chrome',args=['--no-sandbox','--allow-file-access-from-files']); pg=b.new_page(); pg.goto('file://'+os.getcwd()+'/buch.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(800)
     pg.pdf(path=out,prefer_css_page_size=True,print_background=True,outline=True,tagged=True); b.close()
 print(out,os.path.getsize(out)//1024,'KB',subprocess.run(f'pdfinfo {out} | grep Pages',shell=True,capture_output=True,text=True).stdout.strip())
 if which=='all':

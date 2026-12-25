@@ -10,6 +10,7 @@ import '../data/lesson_resume.dart';
 import '../data/path.dart';
 import '../data/pics.dart';
 import '../models.dart';
+import '../services/app_settings.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
 import '../royal.dart';
@@ -20,7 +21,9 @@ import 'exam_coin.dart';
 import 'grammar_screen.dart';
 import 'lesson_screen.dart';
 import 'plan_screen.dart';
+import 'pro_screen.dart';
 import 'widgets/combo.dart' show kuNum;
+import 'widgets/hearts_ui.dart';
 import 'widgets/living.dart';
 import 'widgets/mascot.dart' show MascotChar;
 
@@ -526,7 +529,11 @@ class PathFx {
   static bool goldFailed = false;
 }
 
+/// ⭐ قۆناغ بۆ کەسێ بێ Pro ڤەکرییە؟ (ئەلفوبێ هەردەم)
+bool stageFree(PathStage s) => Pro.free('free_path', stageNumber(s));
+
 void openLessonSheet(BuildContext context, PathLesson l) {
+  if (!proGate(context, stageFree(l.stage))) return;
   final p = ProgressService.instance;
   final n = p.nativeLang;
   final done = p.lessonDone(l), gold = p.lessonGold(l);
@@ -668,11 +675,7 @@ class _CourseSteps extends StatelessWidget {
 void startPathLesson(BuildContext context, PathLesson l) {
   final p = ProgressService.instance;
   final n = p.nativeLang;
-  if (p.hearts <= 0) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-        content: Text(tr(n, 'دلێن تە نەمان 💔 ${heartEvery()} دلەک دزڤڕیت', 'Keine Herzen mehr 💔', 'Out of hearts 💔'))));
-    return;
-  }
+  if (!heartGate(context)) return;
   final done = p.lessonDone(l);
   final c = p.coursesDone(l);
   Future<void> after(int pct) async {
@@ -1157,7 +1160,7 @@ class _StageGrid extends StatelessWidget {
               color: _darken(st.color, 0.12),
               size: size * 0.86,
               icon: Icons.replay_rounded,
-              onTap: () => open ? _openReview(context, st) : _lockedTip(context, n),
+              onTap: () => !proGate(context, stageFree(st)) ? null : (open ? _openReview(context, st) : _lockedTip(context, n)),
             );
           case _Kind.exam:
             final id = lekTest != null ? 'lek_${lekTest!.n}' : 'st_${st.id}';
@@ -1172,7 +1175,7 @@ class _StageGrid extends StatelessWidget {
               color: _darken(st.color, 0.22),
               size: size * 0.92,
               icon: Icons.flag_rounded,
-              onTap: () => stageDone ? _openExam(context, st, lekTest) : _lockedTip(context, n, exam: true),
+              onTap: () => !proGate(context, stageFree(st)) ? null : (stageDone ? _openExam(context, st, lekTest) : _lockedTip(context, n, exam: true)),
             );
             if (best != null) bubble = '$best%';
         }
@@ -1514,12 +1517,7 @@ void _lockedTip(BuildContext context, AppLanguage n, {bool exam = false}) {
 void _openReview(BuildContext context, PathStage st) {
   final p = ProgressService.instance;
   final cs = reviewConcepts(st);
-  if (cs.isEmpty || p.hearts <= 0) {
-    if (p.hearts <= 0) {
-      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr(p.nativeLang, 'دلێن تە نەمان 💔', 'Keine Herzen 💔', 'Out of hearts 💔'))));
-    }
-    return;
-  }
+  if (cs.isEmpty || !heartGate(context)) return;
   Navigator.push(
     context,
     MaterialPageRoute(
@@ -1543,10 +1541,7 @@ void _openExam(BuildContext context, PathStage st, LektionInfo? lek) {
     openLektionTest(context, lek);
     return;
   }
-  if (p.hearts <= 0) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr(p.nativeLang, 'دلێن تە نەمان 💔', 'Keine Herzen 💔', 'Out of hearts 💔'))));
-    return;
-  }
+  if (!heartGate(context)) return;
   final all = [for (final l in st.lessons) ...l.concepts]..shuffle();
   Navigator.push(
     context,
@@ -1566,6 +1561,7 @@ void _openExam(BuildContext context, PathStage st, LektionInfo? lek) {
 }
 
 void _tapLesson(BuildContext context, PathLesson l) {
+  if (!proGate(context, stageFree(l.stage))) return;
   final p = ProgressService.instance;
   final n = p.nativeLang;
   final st = l.stage;
@@ -1831,7 +1827,9 @@ class _StageHeader extends StatelessWidget {
             ]),
           ),
           const SizedBox(width: 10),
-          if (!unlocked && st.section > 0)
+          if (!stageFree(st))
+            const ProBadge(size: 15)
+          else if (!unlocked && st.section > 0)
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
               decoration: BoxDecoration(color: Colors.black26, borderRadius: BorderRadius.circular(12)),
@@ -1972,7 +1970,7 @@ class _LektionHeader extends StatelessWidget {
         ]),
         const SizedBox(height: 8),
         Row(children: [
-          Expanded(child: _lekBtn('💬', tr(n, 'دیالۆگ', 'Dialog', 'Dialogue'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => DialogScreen(lektion: lek))))),
+          Expanded(child: _lekBtn('💬', tr(n, 'دیالۆگ', 'Dialog', 'Dialogue'), () => proGate(context, pathStages.where((s) => s.lektion == lek.n).every(stageFree)) ? Navigator.push(context, MaterialPageRoute(builder: (_) => DialogScreen(lektion: lek))) : null)),
           const SizedBox(width: 10),
           Expanded(child: _lekBtn('📘', tr(n, 'رێزمان', 'Grammatik', 'Grammar'), () => Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarLektionScreen(n: lek.n))))),
         ]),

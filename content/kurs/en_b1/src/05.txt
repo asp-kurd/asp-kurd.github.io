@@ -1,0 +1,265 @@
+# 29 | When Travel Goes Wrong | دەمێ گەشت تێک دچیت | jump
+> ئاریشەیێن گەشتێ چارەسەر بکەی؛ ب رێز ل سەر مافێ خۆ راوەستی
+== ئاریشە | Travel problems
+w a delay | درەنگکەفتن | e:⏳
+w a connection | گەشتا گرێدای (یا دی) | v:train
+w {cancelled~canceled} | هەلوەشاندی | e:❌
+w compensation | قەرەبوو | e:💶
+w accommodation | جهێ مانێ | v:hotel
+w an itinerary | پلانا گەشتێ | e:🗺
+w overbooked | زێدە حجزکری | e:👥
+w a complaint | گازندە | e:😤
+w a sight | جهێ دیتنێ (گەشتیاری) | e:🏛
+t کار; رامان
+ set off; ب رێ کەفتن
+ check in / out; خۆ تۆمارکرن / دەرکەفتن (هۆتێل)
+ miss a connection; گەشتا دی ژدەستدان
+ get stranded; ل جهەکی ئاسێبوون
+ be held up; هاتنە گیرۆکرن
+ pick somebody up; ئینانا کەسەکی (ب ترومبێلێ)
+ look around; گەڕیان و سەحکرن
+s I missed my connection because of the delay. | ژ بەر درەنگکەفتنێ من گەشتا دی ژدەستدا.
+s What are my options now? | نوکە چ دەرفەت بۆ من هەنە؟
+s This isn't what I booked. The description said there was a sea view. | ئەڤە نە ئەوە یا من حجزکری. د وەسفێ دا نڤیسی بوو کو دیمەنێ دەریایێ هەیە.
+== ب رێز بەلێ ب هێز | Polite but firm
+t رستە; رامان
+ I'm afraid that's not good enough.; مخابن ئەڤە تێرا ناکەت
+ I'd appreciate it if you could …; سوپاسدار دبم ئەگەر بشێن …
+ Could I speak to the manager, please?; دشێم دگەل رێڤەبەری بئاخڤم؟
+ What are you going to do about it?; هوین دێ چ ل سەر کەن؟
+d
+ Bnar: Excuse me, my flight from {London~Boston} was three hours late and I've missed my connection. | ببوورە، فرۆکا من ژ {لەندەنێ~بۆستنێ} سێ دەمژمێران درەنگ بوو و من گەشتا دی ژدەستدا.
+ Agent: I'm sorry about that. Where were you flying to? | ببوورە بۆ وێ. هوین کیڤە دچوون؟
+ Bnar: To Istanbul. I have to be there tomorrow morning. | ستەنبۆلێ. دڤێت سوبەهی سپێدێ ل وێرێ بم.
+ Agent: The next flight with free seats leaves at 6:20 tomorrow morning. | فرۆکا بهێت یا جهـ تێدا هەین سوبەهی دەمژمێر ٦:٢٠ێ سپێدێ ب رێ دکەڤیت.
+ Bnar: And where am I supposed to sleep? | و دڤێت ئەز ل کیڤە بنڤم؟
+ Agent: We'll put you up in a hotel, and here's a voucher for dinner. | ئەم دێ هۆتێلەکێ بۆ هەوە گرین، و ئەڤە کۆپۆنەکە بۆ شیڤێ.
+ Bnar: Thank you. I'd appreciate it if you could give me that in writing. | سوپاس. سوپاسدار دبم ئەگەر ب نڤیسین بدەنە من.
+x sel Why did Bnar miss her connection? | She overslept. | *Her first flight was late. | She lost her ticket.
+x sel Where will Bnar sleep? | at the airport | at a friend's house | *in a hotel
+x sel The hotel had sold too many rooms. It was ___. | {cancelled~canceled} | *overbooked | delayed
+x sel ب رێز بەلێ ب هێز: | This is terrible! | Whatever. | *I'm afraid that's not good enough.
+x gap What are my ___ now? (دەرفەت) = options
+x gap I'd ___ it if you could help me. = appreciate
+x gap We set ___ at five in the morning. = off
+x gap Can you ___ me up from the airport? = pick
+x gap Passengers can ask for ___ after a long delay. (قەرەبوو) = compensation
+x match accommodation=جهێ مانێ; a sight=جهێ دیتنێ (گەشتیاری); a complaint=گازندە; an itinerary=پلانا گەشتێ
+x ord Could|I|speak|to|the|manager|,|please|? | دشێم دگەل رێڤەبەری بئاخڤم، ژ کەرەما خۆ؟
+x ord What|are|you|going|to|do|about|it|? | هوین دێ چ ل سەر کەن؟
+x de من گەشتا خۆ یا دی ژدەستدا. = I missed my connection. / I've missed my connection.
+x de ئەڤە نە ئەوە یا من حجزکری. = This isn't what I booked. / This is not what I booked.
+
+# 30 | The Environment: Cause and Effect | ژینگەهـ: هۆکار و ئەنجام | gift
+> هۆکار و ئەنجامان ب due to، therefore و as a result بێژی
+== هۆکار و ئەنجام | Cause and effect
+t پەیڤ; پشتی چ؟; نموونە
+ because of / due to; ناڤ; The match was {cancelled~canceled} due to rain.
+ because / as / since; رستە; As it was raining, we stayed in.
+ so / therefore; ئەنجام; It rained. Therefore, we stayed in.
+ as a result; ئەنجام; There was no rain. As a result, the river dried up.
+ lead to / cause; ناڤ; Pollution causes illness.
+ so … that; ئەنجام; It was so hot that we couldn't sleep.
+r since دشێت «چونکی» ژی بیت: **Since** you're here, let's eat together. = چونکی تو ل ڤێرێی…
+w climate change | گوهۆڕینا کەشی | e:🌍
+w a drought | هشکاتی | v:desert
+w a flood | لەهی | e:🌊
+w pollution | پیسبوون | e:🏭
+w renewable | نوودەهیتە (وزە) | e:♻
+w reduce | کێمکرن | e:📉
+w avoid | خۆ ژێ پاراستن | e:🚫
+w consume | مەزاختن | e:🔌
+w solar power | وزەیا رۆژێ | e:🌞
+z The river where Samad grew up used to have water all year round. "When we were kids, we swam here every summer," he says. Now it rains less often. As a result, the river is almost dry from July on, and many farmers have had to leave their fields. But there is good news too. In the next village, people have planted trees and built small pools in which rainwater is collected. Since the ground stays wet for longer, pomegranates are growing there again. "One person can't change much," says Samad, "but a whole village can." | ئەو رووبارێ سەمەد ل دەڤ مەزن بووی بەرێ هەمی سالێ ئاڤ تێدا بوو. ئەو دبێژیت: «دەمێ زارۆک بووین هەر هاڤین مە ل ڤێرێ مەلەڤانی دکر.» نوکە کێمتر باران دبارێت. د ئەنجام دا رووبار ژ تیرمەهێ پێڤە هەما هشکە، و گەلەک جۆتیار نەچار بووینە زەڤیێن خۆ بهێلن. بەلێ نوچەیێن خۆش ژی هەنە. ل گوندێ دی خەلکی دار چاندینە و حەوزێن بچویک ئاڤاکرینە یێن ئاڤا بارانێ تێدا کۆم دبیت. چونکی ئاخ پتر تەڕ دمینیت، ل وێرێ دیسا هنار شین دبن. سەمەد دبێژیت: «ئێک کەس نەشێت گەلەک بگوهۆڕیت، بەلێ گوندەکێ تەمام دشێت.»
+s We should reduce the amount of plastic we use. | باشترە ئەم رێژا پلاستیکا ب کار دئینین کێم بکەین.
+x sel Why is the river dry in summer? | *It rains less often. | People drink it. | A bridge was built.
+x sel What did people in the next village do? | They moved away. | *They planted trees. | They bought water.
+x sel The flight was delayed ___ fog. | because | therefore | *due to
+x sel There was no rain. ___, the plants died. | Although | *As a result | Due to
+x gap The accident was ___ by bad weather. (cause) = caused
+x gap Smoking can lead ___ serious illnesses. = to
+x gap It was ___ loud that I couldn't hear you. = so
+x gap Wind power is ___ energy. (نوودەهیتە) = renewable
+x gap We should try to ___ wasting water. (خۆ ژێ پاراستن) = avoid
+x match a drought=هشکاتی; a flood=لەهی; reduce=کێمکرن; consume=مەزاختن
+x ord It|was|so|hot|that|we|couldn't|sleep|. | هند گەرم بوو کو ئەم نەشیاین بنڤین.
+x ord We|should|use|less|plastic|. | باشترە ئەم کێمتر پلاستیکی ب کار بینین.
+x de یاری ژ بەر بارانێ هاتە هەلوەشاندن. (match, due to) = The match was {cancelled~canceled} due to rain. / The match was {cancelled~canceled} due to the rain. / The match was {cancelled~canceled} because of the rain.
+x de دڤێت ئەم ژینگەهێ بپارێزین. (must) = We must protect the environment.
+
+# 31 | City or Country? While, Until, As Soon As | باژێڕ یان گوند؟ while، until | think
+> دەمان ب رستێن گرێدای بێژی؛ ژیانا باژێڕی و گوندی هەڤبەر بکەی
+== گرێدەرێن دەمی | Time linkers
+t پەیڤ; رامان; نموونە
+ while; د دەمێ … دا; While she cooks, he lays the table.
+ until; هەتا کو; Wait here until I come back.
+ as soon as; هەر کو; Call me as soon as you arrive.
+ since; ژ هنگێ وەرە; Since we moved, I've been happier.
+ before / after; بەری / پشتی; Lock the door before you leave.
+ as long as; هندی کو / ب مەرجەکێ; You can stay as long as you like.
+ once; پشتی کو (جارەکێ); Once you try it, you'll love it.
+ whenever; هەر دەمێ; Whenever I see him, he's smiling.
+r بۆ پاشەرۆژێ پشتی ڤان **Present** دهێت: I'll wait **until** you **come**.
+! **during** + ناڤ: during the film. **while** + رستە: while I was watching the film. **for** + ماوە: for two hours.
+== باژێڕ و گوند | Places to live
+w a suburb | رەخێ باژێڕی | v:road
+w the countryside | گوندنشینی، سروشت | e:🌾
+w crowded | قەرەبالغ | e:👥
+w peaceful | ئارام | e:🌿
+w lively | زیندی، تژی ژیان | e:🎉
+w public transport | هاتن و چوونا گشتی | v:bus
+w commute | هەر رۆژ هاتن و چوون (بۆ کاری) | e:🔁
+w settle in | فێربوون ل سەر جهێ نوو | e:🏡
+w convenient | راحەت، ب کێرهاتی | e:👌
+z Since Metin and Dilhin moved to the countryside, their life has changed completely. Before they moved, Metin needed twenty minutes to get to work; now he commutes for an hour and a half every day. While he's sitting on the train, he reads or learns English. "As soon as I get off here, I can hear the birds," he says. At first Dilhin missed the shops and her friends, and it took a long time until she had settled in. Now she runs a cooking course in the village. "As long as the children are small, we'll stay here," she says. "After that, we'll see." | ژ هنگێ وەرە کو مەتین و دلهین چووینە گوندی، ژیانا وان ب تەمامی هاتییە گوهۆڕین. بەری مالێ ڤەگوهێزن، بیست خولەک بۆ مەتینی پێدڤی بوون هەتا بگەهیتە کاری. نوکە هەر رۆژ دەمژمێر و نیڤەکێ دچیت و دهێت. دەمێ د شەمەندەفەرێ دا روونشتی، ئەو دخوینیت یان فێری ئینگلیزی دبیت. دبێژیت: «هەر کو ل ڤێرێ پەیا دبم، دەنگێ چویچکان دبهیزم.» ل دەستپێکێ دلهین بیرا دکان و هەڤالێن خۆ دکر، و دەمەکێ درێژ ڤەکێشا هەتا فێر بووی. نوکە ئەو ل گوندی کۆرسەکا خوارنچێکرنێ ب رێڤە دبەت. ئەو دبێژیت: «هندی زارۆک بچویک بن، ئەم دێ ل ڤێرێ مینین. پشتی وێ، دێ بینین.»
+x sel How long does Metin commute every day? | twenty minutes | *an hour and a half | two hours
+x sel What does Dilhin do in the village? | She learns English. | She looks for a job. | *She runs a cooking course.
+x sel I fell asleep ___ the film. | while | *during | until
+x sel I'll wait here until you ___ back. | *come | will come | came
+x gap Call me as ___ as you arrive. = soon
+x gap ___ I was cooking, the phone rang. = While / When / As
+x gap I haven't seen him ___ he moved to Erbil. = since
+x gap The city {centre~center} is very ___ on Saturdays. (قەرەبالغ) = crowded
+x gap You can borrow my car as ___ as you drive carefully. = long
+x match lively=زیندی، تژی ژیان; peaceful=ئارام; the countryside=گوندنشینی، سروشت; convenient=راحەت، ب کێرهاتی
+x ord Wait|here|until|I|come|back|. | ل ڤێرێ راوەستە هەتا ئەز بزڤڕم.
+x ord Lock|the|door|before|you|leave|. | بەری دەربکەڤی دەرگەهی کلیل بکە.
+x de هەر کو ئەز بگەهم، دێ تەلەفۆنێ بۆ تە کەم. (arrive) = I'll call you as soon as I arrive. / As soon as I arrive, I'll call you.
+x de ژ هنگێ وەرە کو ئەم ل ڤێرێ دژین، ئەز کەیفخۆشترم. (Since) = Since we've lived here, I've been happier. / Since we have lived here, I have been happier.
+
+# 32 | History: The Night the Titanic Sank | دیرۆک: شەڤا تایتانیک نقۆ بووی | think
+> دەقێن دیرۆکی تێبگەهی؛ دەمێن بۆری پێکڤە ب کار بینی؛ سال و ژماران بێژی
+== رۆژژمێر | Timeline
+t رۆژ; چ قەومی؟; ب کوردی
+ 1909; Work on the ship began in Belfast.; کار ل سەر پاپۆرێ ل بێلفاستێ دەست پێ کر
+ 10 April 1912; The Titanic left Southampton for New York.; تایتانیک ژ ساوثهامپتۆنێ بەرەڤ نیویۆرکێ ب رێ کەفت
+ 14 April, 11:40 pm; The ship hit an iceberg.; پاپۆر ل چیایەکێ بەفرێ دا
+ 15 April, 2:20 am; The Titanic sank.; تایتانیک نقۆ بوو
+ 1985; The wreck was found on the sea floor.; پاشمایێن پاپۆرێ ل بنێ دەریایێ هاتنە دیتن
+r سال: 1912 = nineteen twelve. 2026 = twenty twenty-six. 1905 = nineteen oh five. رۆژ: 14 April = {the fourteenth of April~April fourteenth}.
+w sink | نقۆ بوون | e:🌊
+w a passenger | رێڤینگ | e:🧳
+w an iceberg | چیایێ بەفرێ (د دەریایێ دا) | e:🧊
+w a lifeboat | بەلەما رزگارکرنێ | e:⛑
+w survive | ژیان مان (رزگاربوون) | e:💪
+w rescue | رزگارکرن | e:🚑
+w a warning | ئاگەهدارکرن (ژ مەترسیێ) | e:⚠
+w a disaster | کارەسات | e:💥
+z When the Titanic left England on 10 April 1912, it was the largest ship in the world. There were more than 2,200 people on board. Some of them were very rich, but most were {travelling~traveling} to America to start a new life. On the night of 14 April the sea was calm and the sky was full of stars. The crew had received several warnings about ice, but the ship was still going fast. Shortly before midnight it hit an iceberg. There were only twenty lifeboats, enough for about half of the people, and many of them left half empty because passengers couldn't believe that the ship would really sink. Two hours and forty minutes later the Titanic had disappeared. More than 1,500 people died; about 700 were rescued by another ship, the Carpathia. After the disaster the rules were changed: since then every ship has had to carry enough lifeboats for everybody. | دەمێ تایتانیک ل ١٠ێ نیسانا ١٩١٢ ژ ئینگلتەرا دەرکەفتی، مەزنترین پاپۆرا جیهانێ بوو. پتر ژ ٢٢٠٠ کەسان ل سەر بوون. هندەک ژ وان گەلەک زەنگین بوون، بەلێ پتریا وان دچوونە ئەمریکا دا ژیانەکا نوو دەست پێ بکەن. شەڤا ١٤ێ نیسانێ دەریا یا هێمن بوو و ئەسمان تژی ستێر بوو. کارمەندێن پاپۆرێ چەند ئاگەهداری ل سەر بەفرێ وەرگرتبوون، بەلێ پاپۆر هێشتا ب لەز دچوو. پیچەکێ بەری نیڤا شەڤێ ل چیایەکێ بەفرێ دا. بتنێ بیست بەلەمێن رزگارکرنێ هەبوون، تێرا نێزیکی نیڤا خەلکی، و گەلەک ژ وان نیڤ ڤالا دەرکەفتن چونکی رێڤینگان باوەر نەدکر کو پاپۆر ب راستی دێ نقۆ بیت. پشتی دو دەمژمێر و چل خولەکان تایتانیک بەرزە ببوو. پتر ژ ١٥٠٠ کەسان مرن. نێزیکی ٧٠٠ ژ لایێ پاپۆرەکا دی ڤە، کارپاتیا، هاتنە رزگارکرن. پشتی کارەساتێ رێسا هاتنە گوهۆڕین: ژ هنگێ وەرە دڤێت هەر پاپۆرەک تێرا هەمییان بەلەمێن رزگارکرنێ هەبن.
+x sel Why were most passengers {travelling~traveling} to America? | for a holiday | *to start a new life | to visit family
+x sel Why were some lifeboats half empty? | There weren't enough people. | *People didn't believe the ship would sink. | The boats were broken.
+x sel What changed after the disaster? | Ships became slower. | *Every ship needs enough lifeboats. | Nobody {travelled~traveled} by ship.
+x sel The wreck ___ in 1985. | found | has found | *was found
+x gap The ship ___ an iceberg. (hit) = hit
+x gap The crew ___ received several warnings. (بەری) = had
+x gap About 700 people were ___ by the Carpathia. (rescue) = rescued
+x gap The Titanic ___ at 2:20 in the morning. (sink) = sank
+x gap Most people were ___ when it happened. (sleep) = sleeping
+x match survive=ژیان مان (رزگاربوون); a passenger=رێڤینگ; a warning=ئاگەهدارکرن; a disaster=کارەسات
+x ord The|ship|had|received|several|warnings|. | پاپۆرێ چەند ئاگەهداری وەرگرتبوون.
+x ord It|was|the|largest|ship|in|the|world|. | مەزنترین پاپۆرا جیهانێ بوو.
+x de پاپۆر ل چیایەکێ بەفرێ دا. = The ship hit an iceberg.
+x de پتر ژ هزار کەسان مرن. = More than a thousand people died. / More than one thousand people died.
+
+# 33 | Society: Vote, Help, Join In | جڤاک: دەنگدان، هاریکاری، پشکداری | talk
+> ل سەر جڤاک، دەنگدان و کارێ خۆبەخش بئاخڤی؛ پێشنیارێن خۆ بێژی
+== دەولەت | Government and voting
+t پەیڤ; رامان
+ {the Prime Minister~the President}; {سەرۆکوەزیر~سەرۆک}
+ {Parliament~Congress}; {پەرلەمان~کۆنگرێس}
+ an election; هەلبژارتن
+ vote for; دەنگدان بۆ
+ a political party; پارتیەکا سیاسی
+ a law; یاسا
+ a citizen; هاوولاتی
+ the right to …; مافێ …
+s In {the UK~the US} you can vote in national elections from the age of eighteen. | ل {بریتانیا~ئەمریکا} مرۆڤ ژ هەژدە سالیێ پێڤە دشێت د هەلبژارتنێن نیشتیمانی دا دەنگی بدەت.
+s Everybody is equal before the law. | هەمی کەس ل بەر یاسایێ وەکی ئێکن.
+== خۆبەخشی | Volunteering
+w a volunteer | خۆبەخش | e:🙋
+w a charity | رێکخراوا خێرخواز | e:🤲
+w a community | جڤاک (یێ دەڤەرەکێ) | e:👥
+w donate | بەخشین (پارە، خوین) | v:piggybank
+w equal | وەکی ئێک (د مافان دا) | e:⚖
+w homeless | بێ مال | e:😔
+w raise money | پارە کۆمکرن (بۆ خێرێ) | v:money
+w make a difference | گوهۆڕینەک چێکرن | e:🌟
+z Without volunteers many things simply wouldn't work: sports clubs, food banks, festivals, visits to old people. Hamid moved to {Leeds~Denver} four years ago and now coaches a children's {football~soccer} team every Wednesday. "At first I didn't understand why anybody would work for nothing," he admits. "Then I {realised~realized} that I was getting something too. I've made friends here, and my English has improved a lot." If you'd like to help, ask at your local library or contact a charity directly. Even two hours a month can make a difference, and nobody expects your grammar to be perfect. | بێ خۆبەخشان گەلەک تشت ب سادەیی دا کار نەکەن: یانەیێن وەرزشێ، بانکێن خوارنێ، فێستیڤال، سەرەدانا دانعەمران. حەمید بەری چار سالان هاتە {لیدزێ~دێنڤەرێ} و نوکە هەر چارشەمبی تیمەکا زارۆکان یا تەپا پێ راهێنان دکەت. ئەو دان پێ ددەت: «ل دەستپێکێ من تێنەدگەهشت بۆچی کەسەک بێ بەرامبەر کار دکەت. پاشی ئەز پێ حەسیام کو ئەز ژی تشتەکی وەردگرم. من ل ڤێرێ هەڤال چێکرینە، و ئینگلیزیا من گەلەک باشتر بوویە.» ئەگەر تە بڤێت هاریکاریێ بکەی، ل پەرتووکخانەیا دەڤەرا خۆ بپرسە یان ئێکسەر پەیوەندیێ ب رێکخراوەکا خێرخواز بکە. تا کو هەیڤێ دو دەمژمێر ژی دشێن گوهۆڕینەکێ چێکەن، و کەس ل هیڤیێ نینە رێزمانا تە تەمام بیت.
+x sel What does Hamid do on Wednesdays? | He studies English. | *He coaches children. | He visits old people.
+x sel What has Hamid got from it? | money | a new house | *friends and better English
+x sel Volunteers work ___. | for a high salary | *without pay | only {at weekends~on weekends}
+x sel Who can vote in national elections? | everybody over 16 | *citizens over 18 | only men
+x gap Everybody has the ___ to be heard. (ماف) = right
+x gap They're ___ money for a new hospital. (raise) = raising
+x gap Who did you vote ___? = for
+x gap Every small action can make a ___. = difference
+x gap The library is run by ___. (خۆبەخش، کۆ) = volunteers
+x match donate=بەخشین (پارە، خوین); equal=وەکی ئێک (د مافان دا); homeless=بێ مال; a charity=رێکخراوا خێرخواز
+x ord Everybody|is|equal|before|the|law|. | هەمی کەس ل بەر یاسایێ وەکی ئێکن.
+x ord I've|made|a|lot|of|friends|here|. | من ل ڤێرێ گەلەک هەڤال چێکرینە.
+x de من دڤێت هاریکاریا خەلکی بکەم. (I'd like) = I'd like to help people. / I would like to help people.
+x de ئینگلیزیا من باشتر بوویە. (improve) = My English has improved.
+
+# 34 | Culture: Bored or Boring? | کەلتوور: bored یان boring؟ | gift
+> رەوشێن -ed و -ing ژ ئێک جودا بکەی؛ the دروست دانی؛ ل سەر جەژن و هونەری بئاخڤی
+== -ed یان -ing؟ | Feelings and things
+t -ed (هەستا کەسی); -ing (تشت چاوایە)
+ I'm **bored**. (ئەز بێزارم); The film is **boring**. (فیلم بێزارکەرە)
+ She's **interested**.; It's an **interesting** book.
+ We were **surprised**.; The news was **surprising**.
+ I'm **tired**.; It was a **tiring** day.
+ He's **confused**.; The map is **confusing**.
+! I'm boring = ئەز مرۆڤەکێ بێزارکەرم! هشیار بە: I'm **bored**.
+== the یان بێ the؟ | The or no article
+t دگەل the; بێ the
+ the sun, the Internet, the world; Kurdistan, Europe, Mount Everest
+ the USA, the UK, the Netherlands; Germany, Iraq, France
+ the Tigris, the Black Sea; Lake Dukan
+ the best film, the first day; at home, at school, by bus
+ The book you gave me …; I love books. (ب گشتی)
+r بۆ تشتان ب گشتی the ناهێت: **Life** is short. **Music** makes me happy. (نە: the music)
+w an exhibition | پێشانگەهـ | e:🖼
+w a painting | تابلۆ (وێنە) | e:🎨
+w an author | نڤیسەر | e:🖊
+w a play | شانۆ | e:🎭
+w a custom | دابونەریت | e:📜
+w fireworks | ئاگرباریا جەژنان | e:🎆
+w celebrate | پیرۆزکرن | e:🥳
+w fascinating | گەلەک سەرنجراکێش | e:🤩
+z The Christmas market smells of hot chocolate and freshly baked cookies. Between the brightly lit stalls people are laughing and warming their hands on steaming cups. For Bnar it's the first winter in {England~America}. "In March we celebrate Newroz with fire and dancing; here people light candles in December," she says. "I was surprised how similar it feels. When it's dark and cold, people need light, and they need each other." Next year she's going to invite her {neighbours~neighbors} to Newroz, with stuffed vine leaves and Kurdish music. "They'll be exhausted from dancing," she laughs, "but they won't be bored!" | بازارێ کریسمسێ بێهنا شۆکۆلاتەیا گەرم و کێکێن تازە پێتی ژێ دهێت. د ناڤبەرا دکانکێن رۆناهیکری دا خەلک دکەنن و دەستێن خۆ ب فنجانێن هلمێ گەرم دکەن. بۆ بنارێ ئەڤە زڤستانا ئێکێیە ل {ئینگلتەرا~ئەمریکا}. ئەو دبێژیت: «ل ئادارێ ئەم نەورۆزێ ب ئاگری و گۆڤەندێ پیرۆز دکەین. ل ڤێرێ خەلک ل کانوونا ئێکێ شەمالکان هەلدکەن. ئەز حێبەتی مام کا چەند وەکی ئێکن. دەمێ تاری و سار بیت، مرۆڤ پێدڤی رۆناهیێنە، و پێدڤی ئێکدونە.» سالا بهێت ئەو دێ جیرانێن خۆ بۆ نەورۆزێ داخواز کەت، ب ئیپراخ و موزیکا کوردی. ئەو دکەنیت: «ئەو دێ ژ گۆڤەندێ گەلەک ماندی بن، بەلێ بێزار نابن!»
+x sel What is Bnar going to do next year? | light candles | open a stall | *invite her {neighbours~neighbors}
+x sel When is Newroz? | in December | *in March | in summer
+x sel This film is so ___! I'm falling asleep. | bored | *boring | bore
+x sel ___ is important to me. (موزیک ب گشتی) | The music | A music | *Music
+x gap I'm really ___ in history. (interest) = interested
+x gap It was a very ___ day. I need to rest. (tire) = tiring
+x gap We were ___ by the news. (surprise) = surprised
+x gap She lives in ___ USA. = the
+x gap The instructions were ___. I didn't understand anything. (confuse) = confusing
+x match a painting=تابلۆ (وێنە); an author=نڤیسەر; a custom=دابونەریت; celebrate=پیرۆزکرن
+x ord I'm|not|interested|in|politics|. | ئەز گرنگیێ نادەمە سیاسەتێ.
+x ord It|was|the|best|exhibition|ever|. | باشترین پێشانگەهـ بوو.
+x de ئەز بێزارم. (نوکە) = I'm bored. / I am bored.
+x de پەرتووک گەلەک سەرنجراکێش بوو. (interesting) = The book was very interesting.
+
+# 35 | Review 5 | پێداچوونا ٥: وانێن ٢٩–٣٤ | happy
+> وانێن ٢٩ هەتا ٣٤ تاقی بکەی؛ گەشت، ژینگەهـ، دەم، دیرۆک و کەلتوور
+== ئەز دشێم … | I can …
+rev 29 ئاریشەیێن گەشتێ ب رێز چارەسەر بکەم; 30 ب due to و as a result ئەنجامان بێژم; 31 while و until و as soon as ب کار بینم; 32 دەقێن دیرۆکی تێبگەهم; 33 ل سەر جڤاک و خۆبەخشیێ بئاخڤم; 34 bored و boring ژ ئێک جودا بکەم
+== پێکڤە بخوینە | Reading
+z A village saves its shop. When the last shop in Oldfield closed three years ago, people had to drive twelve {kilometres~miles} to buy bread. As a result, some of the older residents were thinking of moving away. Before it came to that, sixty families started a club. Everybody paid a hundred {pounds~dollars}, and the empty building was repaired by volunteers. Since the new village shop opened, it has sold not only food but also coffee and home-made cake. "Whenever I come here, I meet somebody I know," says Samad, who is 78. "We won't get rich," admits the manager, Petra Klein, "but people are talking to each other again. That's worth more." | گوندەک دکانا خۆ رزگار دکەت. دەمێ بەری سێ سالان دکانا دووماهیێ ل ئۆلدفیلدێ هاتیە گرتن، خەلکی دڤیا دوازدە {کیلۆمەتران~میلان} بهاژۆن دا نانی بکڕن. د ئەنجام دا هندەک ژ ئاکنجیێن دانعەمر هزرا دەرکەفتنێ دکر. بەری بگەهیتە وێ، شێست خێزانان یانەیەک دامەزراند. هەر ئێکێ سەد {پاوند~دۆلار} دان، و ئاڤاهیێ ڤالا ژ لایێ خۆبەخشان ڤە هاتە چاککرن. ژ هنگێ وەرە کو دکانا نوو یا گوندی ڤەبووی، نە بتنێ خوارن بەلکی قەهوە و کێکێ مالێ ژی دفرۆشیت. سەمەد، یێ ٧٨ سالی، دبێژیت: «هەر دەمێ ئەز دهێمە ڤێرێ، کەسەکێ نیاس دبینم.» رێڤەبەر پێترا کلاین دان پێ ددەت: «ئەم زەنگین نابین، بەلێ خەلک دیسا دگەل ئێکدو دئاخڤن. ئەڤە پتر دهێژیت.»
+x sel Why was life difficult without the shop? | The shop was expensive. | *The next shop was far away. | There was no coffee.
+x sel Who repaired the building? | the city | a company | *volunteers
+x sel What can you buy there now besides food? | *coffee and cake | clothes | stamps
+x sel ___ the shop opened, people have been talking again. | Until | During | *Since
+x gap It rained a lot. As a ___, the river got higher. = result
+x gap Wait here ___ I come back. = until
+x gap The film was so ___ that I fell asleep. (bore) = boring
+x gap I'd appreciate it ___ you could help me. = if
+x gap The ship ___ in 1912. (sink) = sank
+x gap The match was {cancelled~canceled} ___ to the weather. = due
+x ord The|building|was|repaired|by|volunteers|. | ئاڤاهی ژ لایێ خۆبەخشان ڤە هاتە چاککرن.
+x ord Call|me|as|soon|as|you|arrive|. | هەر کو گەهشتی، تەلەفۆنێ بۆ من بکە.
+x match crowded=قەرەبالغ; avoid=خۆ ژێ پاراستن; rescue=رزگارکرن; fascinating=گەلەک سەرنجراکێش
+x de ئەز گرنگیێ ددەمە دیرۆکێ. = I'm interested in history. / I am interested in history.
+x de دەمێ ئەز چایێ ڤەدخۆم، ئەز نوچەیان دخوینم. (While, drink) = While I drink tea, I read the news. / While I'm drinking tea, I read the news.

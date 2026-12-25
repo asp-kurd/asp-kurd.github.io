@@ -1,0 +1,368 @@
+# 29 | Making Plans | ژڤان: in، on، at | talk
+> ژڤانەکی دابنی، پاش بێخی یان بەتال بکەی؛ in، on و at بۆ دەمی دروست ب کار بینی
+== ژڤان و ڤەخواندن | Appointments and invitations
+w an appointment | ژڤان (دکتۆر، فەرمی) | v:checklist
+w a meeting | کۆمبوون | v:handshake
+w a party | ئاهەنگ | e:🎉
+w free | ڤالا | e:👌
+w busy | مژوول | e:💼
+w on time | د دەمێ خۆ دا | v:clock
+s I'd like to make an appointment, please. | ئەز دخوازم ژڤانەکی دابنم، ژ کەرەما خۆ.
+s Are you free on Monday at ten? | تو دووشەمبی دەمژمێر دەه یێ ڤالایی؟
+s Yes, that's fine. | بەلێ، باشە.
+s Sorry, I'm busy then. How about Tuesday? | ببوورە، هنگێ ئەز یێ مژوولم. سێشەمبی چاوایە؟
+s Can we change the time? | دشێین دەمی بگوهۆڕین؟
+s I'm sorry, I have to cancel. | ببوورە، دڤێت ئەز بەتال بکەم.
+== in، on، at | Time words
+t پەیڤ; کەنگی؟; نموونە
+ at; دەمژمێر; at 10:30, at night, {at the weekend~at noon}
+ on; رۆژ و مێژوو; on Friday, on {5 May~May 5}, {on my birthday~on the weekend}
+ in; هەیڤ، وەرز، سال، پشکێن رۆژێ; in July, in winter, in 2027, in the morning
+ from … to; ژ … هەتا; from 9 to 12
+ before / after; بەری / پشتی; before lunch, after work
+r کلیلا ژبەرکرنێ: **at** خالەکا بچویکە (دەمژمێر)، **on** رۆژەکە، **in** پارچەیەکا مەزنە (هەیڤ، سال).
+! دگەل today، tomorrow، this week و next Monday چ پەیڤ ناهێن: See you next Monday. نەبێژە on next Monday.
+== ڤەخواندن | Inviting friends
+s Let's go to the cinema! | دا بچینە سینەمایێ!
+s Do you want to come to my party? | تە دڤێت بهێیە ئاهەنگا من؟
+s Would you like to have dinner with us? | تە دڤێت (ب رێز) دگەل مە شیڤێ بخۆی؟
+s Yes, I'd love to! | بەلێ، ب کەیفخۆشی!
+s Sorry, I can't. Maybe another time. | ببوورە، ئەز نەشێم. بەلکی جارەکا دی.
+d
+ Zana: Hi Huda! Are you free on Saturday evening? | سلاڤ هودا! تو ئێڤارا شەمبی یا ڤالایی؟
+ Huda: Saturday? Let me see … Yes, I am. Why? | شەمبی؟ دا ببینم … بەلێ. بۆچی؟
+ Zana: It's my birthday. I'm having a party. | رۆژا ژدایکبوونا منە. ئەز ئاهەنگەکێ چێدکەم.
+ Huda: Great! What time does it start? | گەلەک باشە! دەمژمێر چەند دەستپێدکەت؟
+ Zana: At seven. Can you bring some music? | دەمژمێر حەفت. دشێی پیچەکا مۆسیقایێ بینی؟
+ Huda: No problem. See you on Saturday! | چو کێشە نینە. هەتا شەمبی!
+i دەم ل بریتانیا و ئەمریکا گەلەک گرنگە. بۆ دکتۆر و کاری ٥ خولەک زوو بگەهە. ئەگەر ١٠ خولەکان درەنگ بکەڤی، تەلەفۆن بکە.
+x sel ___ Friday | in | at | *on
+x sel ___ half past nine | *at | on | in
+x sel ___ August | on | *in | at
+x sel کەسەک تە داخواز دکەت و تە دڤێت بچی: | Sorry, I can't. | *Yes, I'd love to! | I'm busy.
+x gap My birthday is ___ March. = in
+x gap I work ___ nine to five. = from
+x gap See you ___ Sunday! = on
+x gap ___ go to the cinema! (دا …) = Let's
+x gap I'd like to make an ___. (ژڤان) = appointment
+x match busy=مژوول; free=ڤالا; on time=د دەمێ خۆ دا; before=بەری
+x ord Are|you|free|on|Saturday|evening|? | تو ئێڤارا شەمبی یێ ڤالایی؟
+x ord Can|we|change|the|time|? | دشێین دەمی بگوهۆڕین؟
+x de دا بچینە پارکێ! = Let's go to the park!
+x de ببوورە، ئەز یێ مژوولم. = Sorry, I'm busy.
+
+# 30 | Directions and Transport | رێک و هاتن و چوون | wave
+> بپرسی کا جهەک ل کیڤەیە و چاوا بچیێ؛ رێکێ نیشا کەسەکی بدەی؛ هاتن و چوونێ بێژی
+== ب چ دچی؟ | How do you get there?
+w the car | ترومبێل | v:car
+w the bus | پاس | v:bus
+w the train | شەمەندەفەر | v:train
+w the {underground~subway} | مێترۆ | v:subway
+w the bike | پایسکل | v:bicycle
+w the taxi | تەکسی | v:taxi
+w the plane | فرۆکە | v:plane
+w on foot | ب پێیان | e:🚶
+s I go to work by bus. | ئەز ب پاسێ دچمە سەر کاری.
+s How do you get to school? – I walk. | تو چاوا دچیە قوتابخانێ؟ – ب پێیان.
+r by + ئامراز، بێ the: by bus، by car، by train. بەلێ: on foot.
+== ل باژێڕی | In the city
+w the bank | بانک | v:bank
+w the post office | پۆستە | v:stamp
+w the hospital | نەخۆشخانە | v:hospital
+w the station | وێستگەها شەمەندەفەرێ | v:station
+w the bridge | پر | v:bridge
+w the street | جادە | v:road
+w the {traffic lights~traffic light} | ترافیک | v:trafficlight
+w the airport | فرۆکەخانە | v:airport
+== رێکێ بپرسە | Asking the way
+s Excuse me, where's the station? | ببوورە، وێستگەها شەمەندەفەرێ ل کیڤەیە؟
+s How do I get to the post office? | چاوا بگەهمە پۆستێ؟
+s Is there a bank near here? | بانکەک ل نێزیکی ڤێرێ هەیە؟
+s Is it far? – No, it's five minutes on foot. | یا دوورە؟ – نەخێر، ب پێیان پێنج خولەکە.
+== رێکێ نیشان بدە | Giving directions
+t ئینگلیزی; رامان
+ Go straight {on~ahead}.; راست و راست هەرە.
+ Turn left.; بزڤڕە لایێ چەپێ.
+ Turn right.; بزڤڕە لایێ راستێ.
+ Take the first street on the left.; کۆلانا ئێکێ یا چەپێ بگرە.
+ Go past the bank.; ل بەر بانکێ ڕا دەرباز ببە.
+ Cross the bridge.; ژ پرێ دەرباز ببە.
+ It's on the right.; ل لایێ راستێیە.
+ It's opposite the hotel.; ل بەرانبەر هۆتێلێیە.
+ It's on the corner.; ل گوشەییە.
+r بۆ فەرمانێ بتنێ کار دهێت، بێ you: Go! Turn! Stop! نەرێنی: Don't go! Don't stop!
+d
+ Hamid: Excuse me, is there a {chemist's~pharmacy} near here? | ببوورە، دەرمانخانەیەک ل نێزیکی ڤێرێ هەیە؟
+ Woman: Yes. Go straight {on~ahead} and turn left at the {traffic lights~traffic light}. | بەلێ. راست و راست هەرە و ل ترافیکێ بزڤڕە چەپێ.
+ Hamid: Left at the {traffic lights~traffic light}. And then? | چەپ ل ترافیکێ. و پاشی؟
+ Woman: It's on the right, next to the bank. | ل لایێ راستێیە، ل تەنشت بانکێ.
+ Hamid: Thank you so much! | گەلەک سوپاس!
+i {ل بریتانیا ترومبێل ل لایێ **چەپێ** دچن! بەری دەرباز ببی، ئێکەم ل لایێ راستێ بنێڕە.~ل ئەمریکا باژێڕ ب «block» دهێنە پیڤان: It's two blocks away = دو کۆلان دوورە.}
+x sel I go to work ___ bus. | with | on | *by
+x sel ⬅ | Turn right. | *Turn left. | Go straight {on~ahead}.
+x sel ل بەرانبەر | next to | *opposite | behind
+x sel فرۆکە ل کیڤە دفڕن؟ | at the station | *at the airport | at the post office
+x gap Go ___ the bank and turn right. (ل بەر … ڕا) = past
+x gap Excuse me, how do I ___ to the station? = get
+x gap I don't have a car, I go ___ foot. = on
+x gap Take the ___ street on the left. (ئێکێ) = first
+x gap ___ there a bank near here? = Is
+x match bridge=پر; street=جادە; corner=گوشە; station=وێستگەها شەمەندەفەرێ
+x ord Turn|left|at|the|bank|. | ل بانکێ بزڤڕە لایێ چەپێ.
+x ord Is|there|a|hotel|near|here|? | هۆتێلەک ل نێزیکی ڤێرێ هەیە؟
+x de ببوورە، پۆستە ل کیڤەیە؟ = Excuse me, where's the post office? / Excuse me, where is the post office?
+x de ئەز ب ترومبێلێ دچم. = I go by car.
+
+# 31 | The Weather | کەش و هەوا | think
+> بێژی کەش چاوایە؛ ل دۆر وەرزان بئاخڤی؛ and، but، or، because و so ب کار بینی
+== کەش چاوایە؟ | What's the weather like?
+w It's sunny. | رۆژە. | v:sun
+w It's raining. | باران دبارێت. | v:rain
+w It's snowing. | بەفر دبارێت. | v:snow
+w It's windy. | با هەیە. | e:💨
+w It's cloudy. | عەورە. | e:☁
+w It's foggy. | مژە. | v:fog
+w It's hot. | گەرمە. | e:🥵
+w It's cold. | سارە. | e:🥶
+w a storm | باهۆز | v:thunderstorm
+r بۆ کەشی هەردەم It's: It's cold. نەبێژە Is cold.
+s What's the weather like today? | ئەڤرۆ کەش چاوایە؟
+s It's warm and sunny. | گەرم و رۆژە.
+s It's {25 degrees~77 degrees}. | {٢٥ پلەنە.~٧٧ پلەیێن فارنهایتنە.}
+i {ل بریتانیا گەرماتی وەکی کوردستانێ ب سیلسیوسە (°C)، و خەلک هەر رۆژ ل سەر کەشی دئاخڤن. Lovely day, isn't it? رێکەکا باشە بۆ دەستپێکا ئاخفتنێ.~ل ئەمریکا گەرماتی ب فارنهایتە (°F): 32°F = ٠°C، 77°F = ٢٥°C، 100°F = ٣٨°C.}
+== کەش و وەرز | Weather and seasons
+s In Kurdistan it's very hot in summer. | ل کوردستانێ هاڤینان گەلەک گەرمە.
+s In winter it often snows in the mountains. | زڤستانان گەلەک جاران ل چیایان بەفر دبارێت.
+s Spring is my {favourite~favorite} season because everything is green. | بهار وەرزێ ب دلێ من یێ ئێکێیە، چونکی هەمی تشت کەسکن.
+t نوکە; هەر سال
+ It's raining. (باران نوکە دبارێت); It often rains here. (گەلەک جاران)
+ It's snowing.; It snows in January.
+== رستان گرێدە | Joining sentences
+t پەیڤ; رامان; نموونە
+ and; و; It's cold and windy.
+ but; بەلێ (نە «ئەرێ»); It's sunny, but it's cold.
+ or; یان; Do you want tea or coffee?
+ because; چونکی; I'm at home because it's raining.
+ so; لەوما; It's raining, so I'm at home.
+! because ئەگەری ددەت، so ئەنجامی: I'm tired, **so** I go to bed. = I go to bed **because** I'm tired.
+d
+ Dilin: What's the weather like in {London~Chicago}? | کەش ل {لەندەنێ~شیکاگۆیێ} چاوایە؟
+ Samad: It's raining again! And in Duhok? | دیسا باران دبارێت! و ل دهۆکێ؟
+ Dilin: It's hot and sunny. We're going to the lake. | گەرم و رۆژە. ئەم دچینە گۆلێ.
+ Samad: Lucky you! I need my umbrella every day. | خۆزی ب تە! ئەز هەر رۆژ پێدڤی سیوانێمە.
+x sel ☁ | It's sunny. | *It's cloudy. | It's windy.
+x sel It's raining, ___ take your umbrella. | because | but | *so
+x sel It's sunny, ___ it's cold. | or | *but | because
+x sel کیژ دروستە؟ | Is cold today. | *It's cold today. | It cold today.
+x gap What's the ___ like? (کەش) = weather
+x gap Look! It's ___. (snow) = snowing
+x gap I stay at home ___ it's foggy. = because
+x gap Tea ___ coffee? = or
+x gap In ___ it's very hot. (هاڤین) = summer
+x match windy=با هەیە; hot=گەرم; foggy=مژ; cloudy=عەور
+x ord What's|the|weather|like|today|? | ئەڤرۆ کەش چاوایە؟
+x ord It|often|snows|in|winter|. | زڤستانان گەلەک جاران بەفر دبارێت.
+x de ئەڤرۆ گەلەک سارە. = It's very cold today.
+x de باران دبارێت، بەلێ گەرمە. = It's raining, but it's warm.
+
+# 32 | Body and Doctor | لەش و دکتۆر | think
+> پشکێن لەشی بێژی؛ ل دەف دکتۆری بێژی چ ل تە دئێشیت؛ شیرەتێ ب should بدەی
+== لەش | The body
+w head | سەر | e:🗣
+w eye | چاڤ | v:eye
+w ear | گوه | v:ear
+w nose | دفن | v:nose
+w mouth | دەڤ | e:👄
+w tooth | ددان | v:tooth
+w arm | باسک | e:💪
+w hand | دەست | v:hand
+w back | پشت | e:🧍
+w stomach | زک | v:belly
+w leg | لنگ | v:leg
+w foot | پێ | v:foot
+r د ئینگلیزی دا پشکێن لەشی خودانێ خۆ هەیە: Wash **your** hands. My head hurts. نەبێژە the head.
+== ئەز نەساخم | I'm ill
+s What's the matter? | چ ل تە قەومییە؟ / تە چییە؟
+s I don't feel well. | ئەز نە باشم.
+t ئینگلیزی; رامان
+ I have a headache.; سەرێ من دئێشیت.
+ I have a stomach ache.; زکێ من دئێشیت.
+ I have a toothache.; ددانێ من دئێشیت.
+ I have a sore throat.; گەوریا من دئێشیت.
+ I have a cold.; ئەز یێ گرتیمە (سەرما گرتییە).
+ I have a cough.; من کۆخک هەیە.
+ I have a {temperature~fever}.; من تا هەیە.
+s My back hurts. / My feet hurt. | پشتا من دئێشیت. / پێیێن من دئێشن.
+! I have a cold = من سەرما گرتییە. I'm cold = من سارە. تێکەل نەکە!
+== ل دەف دکتۆری | At the doctor's
+w a doctor | دکتۆر | v:doctor
+w a nurse | پەرستار | v:nurse
+w a hospital | نەخۆشخانە | v:hospital
+w a {chemist's~pharmacy} | دەرمانخانە | v:pharmacy
+w medicine | دەرمان | e:💊
+w a prescription | رەچەتە | e:📋
+== شیرەت: should | Advice
+b You|*should|drink|a lot of water. = دڤێت تو گەلەک ئاڤێ ڤەخۆی. (شیرەت)
+s You should stay in bed. | باشترە تو د جهێ خۆ دا بمینی.
+s You shouldn't smoke. | باشترە تو جگارە نەکێشی.
+s Take this medicine three times a day. | ڤی دەرمانی رۆژێ سێ جاران بخۆ.
+d
+ Doctor: Good morning. What's the matter? | سپێدە باش. تە چییە؟
+ Metin: I have a headache and a cough. | سەرێ من دئێشیت و من کۆخک هەیە.
+ Doctor: Do you have a {temperature~fever}? | تە تا هەیە؟
+ Metin: Yes, thirty-nine degrees. | بەلێ، سیه و نەه پلە.
+ Doctor: You have the flu. You should stay in bed and drink a lot of tea. | تە ئەنفلۆنزا هەیە. باشترە تو د جهێ خۆ دا بمینی و گەلەک چایێ ڤەخۆی.
+ Metin: And can I go to work? | و دشێم بچمە سەر کاری؟
+ Doctor: No, you shouldn't. Get well soon! | نەخێر، باشتر نەچی. خودێ ساخیێ بدەتە تە!
+i ژمارا تەنگاڤیێ: {ل بریتانیا **999** (یان 112). ل بریتانیا سەرەدانا دکتۆری (GP) ب رێکا NHS پتریا جاران بێ پارەیە.~ل ئەمریکا **911**. ل ئەمریکا دکتۆر گەلەک گرانە؛ بێ بیمە (insurance) نەچە.}
+x sel My feet ___. | hurts | *hurt | hurting
+x sel ددانێ من دئێشیت. | I have a headache. | *I have a toothache. | I have a cold.
+x sel You ___ stay in bed. | shouldn't to | *should | are
+x sel ب چ دبینی؟ | with your ears | with your mouth | *with your eyes
+x gap What's the ___? (تە چییە) = matter
+x gap I ___ a headache. = have
+x gap You ___ smoke. It's bad for you. (نە) = shouldn't
+x gap Wash ___ hands before lunch, Safin! = your
+x gap Take this three ___ a day. = times
+x match head=سەر; back=پشت; stomach=زک; hand=دەست
+x ord I|have|a|sore|throat|. | گەوریا من دئێشیت.
+x ord You|should|drink|a|lot|of|water|. | باشترە تو گەلەک ئاڤێ ڤەخۆی.
+x de سەرێ من دئێشیت. = I have a headache. / My head hurts.
+x de خودێ ساخیێ بدەتە تە! = Get well soon!
+
+# 33 | Free Time and "can" | دەمێ ڤالا، و شیان: can | happy
+> هوایەتێن خۆ بێژی؛ بێژی چ دشێی و چ نەشێی؛ ب can دەستووریێ و هاریکاریێ بخوازی
+== هوایەت | Hobbies
+w play football | یاریا فوتبۆلێ کرن | v:ball
+w listen to music | گوهداریا مۆسیقایێ | e:🎧
+w read | خواندن | v:book
+w cook | خوارن چێکرن | v:pot
+w swim | مەلەڤانی | v:swimmer
+w {go hiking~hike} | گەڕیان ل چیای | v:mountains
+w take photos | وێنەگرتن | v:camera
+w travel | گەشتکرن | v:suitcase
+w play the guitar | گیتار لێدان | v:guitar
+w ride a bike | پایسکل هاژۆتن | v:cyclist
+w paint | وێنەکێشان | e:🎨
+w meet friends | دیتنا هەڤالان | e:👥
+r یاری بێ the: play football. ئامێرێن مۆسیقایێ {ب the: play the guitar~پتریا جاران ب the: play the guitar}.
+== حەز ژێ کرن + ing | like + -ing
+s What do you do in your free time? | تو د دەمێ ڤالا دا چ دکەی؟
+s I like swimming and reading. | ئەز حەز ژ مەلەڤانیێ و خواندنێ دکەم.
+s She loves taking photos. | ئەو گەلەک حەز ژ وێنەگرتنێ دکەت.
+s He hates getting up early! | ئەو نەڤیانا زوو رابوونێ هەیە!
+r پشتی like، love، hate کار ب ing دهێت: I like cook**ing**.
+== can: شیان | Ability
+b I|*can|swim. = ئەز دشێم مەلەڤانیێ بکەم.
+t ; هەمی کەس; رامان
+ بەلێ; I / he / we can swim.; دشێم / دشێت / دشێین
+ نە; I / he / we can't swim.; نەشێم / نەشێت / نەشێین
+ پرسیار; Can you swim?; دشێی؟
+! can قەت s وەرناگریت و to پشتی وێ ناهێت: He can swim. نەبێژە He cans swim یان He can to swim.
+s Can you drive? – Yes, I can. / No, I can't. | تو دزانی ترومبێلێ بهاژۆی؟ – بەلێ. / نەخێر.
+s My son can count to a hundred in English. | کوڕێ من دشێت ب ئینگلیزی هەتا سەدێ بژمێریت.
+s Dilin can speak three languages. | دلین دشێت ب سێ زمانان بئاخڤیت.
+== can: دەستووری و هاریکاری | Permission and help
+s Can I sit here? | دشێم ل ڤێرێ روونم؟
+s Can you help me, please? | دشێی هاریکاریا من بکەی، ژ کەرەما خۆ؟
+s You can't park here. | تو نەشێی ل ڤێرێ ترومبێلێ راوەستینی. (قەدەغەیە)
+r Could you …? ژ Can you …? ب رێزترە: Could you help me, please?
+d
+ Samad: What do you do {at the weekend~on the weekend}, Dilhin? | دووماهیا حەفتیێ تو چ دکەی، دلهین؟
+ Dilhin: I love hiking. I go to the mountains with my sister. | ئەز گەلەک حەز ژ گەڕیانا چیای دکەم. دگەل خویشکا خۆ دچمە چیای.
+ Samad: Nice! Can you play the guitar, too? | یا خۆشە! تو دزانی گیتارێ ژی لێبدەی؟
+ Dilhin: No, I can't, but I can sing! And you? | نەخێر، بەلێ دزانم سترانان بێژم! و تو؟
+ Samad: I can cook very well. Come to dinner on Friday! | ئەز دزانم گەلەک باش خوارنێ چێبکەم. ئەینیێ وەرە شیڤێ!
+i {ل بریتانیا football یاریا ب پێیانە. ل ئەمریکا دبێژنێ soccer.~ل ئەمریکا یاریا ب پێیان soccer ە! football ل وێرێ یاریەکا دییە، ب تۆپەکا درێژ و ب دەستان.}
+x sel I like ___. | cook | *cooking | to cooking
+x sel She can ___ English. | speaks | to speak | *speak
+x sel He ___ swim. (نەشێت) | don't can | *can't | doesn't can
+x sel ب رێز داخواز بکە: | Open the window! | *Could you open the window, please? | You open the window.
+x gap ___ I sit here? = Can
+x gap I can ___ the guitar. = play
+x gap What do you do in your free ___? = time
+x gap She loves ___ books. (read) = reading
+x gap Can you drive? – No, I ___. = can't
+x match swim=مەلەڤانی; travel=گەشتکرن; take photos=وێنەگرتن; ride a bike=پایسکل هاژۆتن
+x ord Can|you|help|me|, please|? | دشێی هاریکاریا من بکەی، ژ کەرەما خۆ؟
+x ord He|can|speak|three|languages|. | ئەو دشێت ب سێ زمانان بئاخڤیت.
+x de ئەز نەشێم مەلەڤانیێ بکەم. = I can't swim.
+x de ئەز حەز ژ گوهداریا مۆسیقایێ دکەم. = I like listening to music.
+
+# 34 | Jobs and Work | پیشە و کار | coach
+> پیشەیان بێژی؛ ل سەر کارێ خۆ بئاخڤی؛ have to ب کار بینی؛ ل دیدارا کاری خۆ بدەیە ناسین
+== پیشە | Jobs
+w a doctor | دکتۆر | v:doctor
+w a teacher | مامۆستا | v:teacher
+w an engineer | ئەندازیار | e:🏗
+w a {cook~cook} | ئاشپێژ | e:🧑‍🍳
+w a police officer | پۆلیس | e:👮
+w a {shop assistant~salesperson} | فرۆشیار | v:supermarket
+w a nurse | پەرستار | v:nurse
+w a driver | شوفێر | v:taxi
+w a {hairdresser~hairdresser} | بەربەر | e:💇
+w a farmer | جۆتیار | e:🚜
+w a student | قوتابی | v:gradcap
+w a {builder~construction worker} | کارکەرێ ئاڤاهیان | v:worker
+r گەلەک پیشە ب er- چێدبن: teach ➔ teacher، drive ➔ driver، bake ➔ baker، farm ➔ farmer.
+== پیشەیێ تە چییە؟ | What do you do?
+s What do you do? – I'm a cook. | پیشەیێ تە چییە؟ – ئەز ئاشپێژم.
+s Where do you work? – I work for a small company. | تو ل کیڤە کار دکەی؟ – ئەز بۆ کۆمپانیەکا بچویک کار دکەم.
+s I work full-time. / I work part-time. | ئەز دەوامێ تەمام دکەم. / ئەز نیڤ دەوام کار دکەم.
+s I'm looking for a job. | ئەز ل کارەکی دگەڕم.
+s I don't have a job at the moment. | نوکە کارێ من نینە.
+s I like my job because my colleagues are nice. | ئەز حەز ژ کارێ خۆ دکەم، چونکی هەڤالێن کاری باشن.
+== have to: دڤێت | Rules at work
+b I|*have to|start|at seven. = دڤێت ئەز دەمژمێر حەفت دەست پێ بکەم.
+t کەس; بەلێ; نە پێدڤییە
+ I / you / we / they; have to work; don't have to work
+ he / she; has to work; doesn't have to work
+s Nurses often have to work at night. | پەرستار گەلەک جاران دڤێت ب شەڤ کار بکەن.
+s He has to wear a uniform. | دڤێت ئەو جلکێن کاری بکەتە بەر خۆ.
+s You don't have to come tomorrow. | پێدڤی ناکەت تو سوبەهی بهێی.
+! don't have to = پێدڤی ناکەت (تو ئازادی). mustn't / can't = قەدەغەیە. جوداهی مەزنە!
+== دیدارا کاری | A job interview
+d
+ Mrs{~.} Hill: Good morning. Please sit down. Tell me about yourself. | سپێدە باش. ژ کەرەما خۆ روونە. ل سەر خۆ بۆ من بێژە.
+ Hamid: My name's Hamid and I'm twenty-eight. I'm a driver. | ناڤێ من حەمیدە و ژیێ من بیست و هەشت سالە. ئەز شوفێرم.
+ Mrs{~.} Hill: Do you have a {driving licence~driver's license}? | مۆلەتا هاژۆتنێ ل دەف تە هەیە؟
+ Hamid: Yes, I do. And I have five years' experience. | بەلێ. و پێنج سالێن شارەزاییێ هەنە.
+ Mrs{~.} Hill: Can you work {at the weekend~on the weekend}? | تو دشێی دووماهیا حەفتیێ کار بکەی؟
+ Hamid: Yes, no problem. When can I start? | بەلێ، چو کێشە نینە. کەنگی دشێم دەست پێ بکەم؟
+i CV ({ل بریتانیا CV، ل ئەمریکا résumé~ل ئەمریکا résumé، ل بریتانیا CV}): کورت بیت، ئێک هەتا دو لاپەڕ. {ل بریتانیا~ل ئەمریکا} وێنە، ژی و رەوشا خێزانێ تێدا نانڤیسن.
+x sel ل قوتابخانێ کار دکەت: | a driver | a cook | *a teacher
+x sel She ___ to work at night. | have | *has | is
+x sel It's Sunday. I ___ to get up early! | *don't have | haven't | am not
+x sel What do you do? رامانا وێ چییە؟ | تو نوکە چ دکەی؟ | *پیشەیێ تە چییە؟ | تو چاوانی؟
+x gap teach ➔ a ___ = teacher
+x gap I'm ___ for a job. (گەڕیان ل) = looking
+x gap Doctors ___ to wash their hands. = have
+x gap I work ___ a small company. = for
+x gap He's ___ engineer. = an
+x match nurse=پەرستار; farmer=جۆتیار; cook=ئاشپێژ; driver=شوفێر
+x ord I|have|to|start|at|seven|. | دڤێت ئەز دەمژمێر حەفت دەست پێ بکەم.
+x ord I'm|looking|for|a|job|. | ئەز ل کارەکی دگەڕم.
+x de دڤێت ئەز ئەڤرۆ کار بکەم. = I have to work today.
+x de پیشەیێ تە چییە؟ = What do you do? / What's your job?
+
+# 35 | Review 5 | پێداچوونا ٥: وانێن ٢٩–٣٤ | happy
+> وانێن ٢٩ هەتا ٣٤ تاقی بکەی؛ خۆ بۆ دووماهیا کتێبێ بەرهەڤ بکەی
+== ئەز دشێم … | I can …
+rev 29 ژڤانەکی دابنم; 30 رێکێ بپرسم و نیشان بدەم; 31 ل سەر کەشی بئاخڤم; 32 ل دەف دکتۆری بئاخڤم; 33 بێژم چ دشێم و چ حەز ژێ دکەم; 34 ل سەر کارێ خۆ بئاخڤم
+== پێکڤە بخوینە | Reading
+z Dear Avin, how are you? I'm in {Scotland~Colorado} with my family. The weather is cold and windy, but the mountains are beautiful! We go hiking every morning. My brother can't walk today because his foot hurts, so he's reading in the hotel. In the afternoon we usually have tea in a small {café~coffee shop} next to the station. We have to go home on Sunday. See you next week! Love, Huda | ئاڤینا هێژا، تو چاوانی؟ ئەز دگەل خێزانا خۆ ل {سکۆتلاندێ~کۆلۆرادۆیێ}مە. کەش سار و ب بایە، بەلێ چیا گەلەک جوانن! ئەم هەر سپێدە دچینە گەڕیانا چیای. برایێ من ئەڤرۆ نەشێت ب رێڤە بچیت چونکی پێیێ وی دئێشیت، لەوما ل هۆتێلێ دخوینیت. پشتی نیڤرۆ ئەم پتریا جاران ل کافێیەکا بچویک ل تەنشت وێستگەهێ چایێ ڤەدخۆین. دڤێت ئەم ئێکشەمبی بزڤڕینە مال. هەتا حەفتیا بهێت! هودا
+x sel What's the weather like? | hot and sunny | *cold and windy | It's raining.
+x sel Why can't her brother walk today? | He's tired. | *His foot hurts. | He's at work.
+x sel Where is the café? | in the hotel | in the mountains | *next to the station
+x sel When do they have to go home? | *on Sunday | on Monday | next month
+x gap Are you free ___ Friday? = on
+x gap Go straight {on~ahead} and ___ left. (زڤڕین) = turn
+x gap It's raining, ___ I have my umbrella. = so
+x gap You ___ see a doctor. (شیرەت) = should
+x gap She can ___ very well. (مەلەڤانی) = swim
+x gap He ___ to work on Saturday. (دڤێت) = has
+x ord How|do|I|get|to|the|station|? | چاوا بگەهمە وێستگەهێ؟
+x ord You|should|stay|in|bed|. | باشترە تو د جهێ خۆ دا بمینی.
+x match a headache=سەرئێشان; an appointment=ژڤان; opposite=ل بەرانبەر; windy=با هەیە
+x de تو دشێی هاریکاریا من بکەی؟ = Can you help me?
+x de ئەز شەمبی یێ مژوولم. = I'm busy on Saturday.

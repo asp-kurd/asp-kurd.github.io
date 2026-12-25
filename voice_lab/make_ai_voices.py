@@ -221,6 +221,11 @@ def collect():
     if kf.exists():
         for t in kurs_texts(json.loads(kf.read_text(encoding="utf-8"))):
             jobs["de"].setdefault(t, t)
+    # 📚 کتێبێن دی: assets/kurs/<de|en>-<ئاست>[-uk|us].json
+    for kf in sorted((ROOT / "assets/kurs").glob("*.json")):
+        lang = kf.stem[:2]
+        for t in kurs_texts(json.loads(kf.read_text(encoding="utf-8")), lang == "en"):
+            jobs[lang].setdefault(t, t)
     # 🧮 رستەیێن کو ئەپ ب خۆ چێدکەت (جهێناڤ، گۆهۆڕینا کاران، خشتێن رێزمانێ، ئەزموون …)
     for lang, ts in generated(cur).items():
         for t in ts:
@@ -230,21 +235,21 @@ def collect():
     return jobs
 
 
-def kurs_texts(k):
+def kurs_texts(k, en=False):
     """هەمان دەقێن kurs_screen.dart (say…) دخوینیت"""
     out = []
-    base = lambda w: re.sub(r", (¨?-\S*|-)", "", re.sub(r" \(Pl\.\)", "", w))
+    base = (lambda w: w) if en else lambda w: re.sub(r", (¨?-\S*|-)", "", re.sub(r" \(Pl\.\)", "", w))
     for l in k["lessons"]:
         for b in l["blocks"]:
             t = b["k"]
             if t in ("w", "s"): out += [base(x[0]) for x in b["items"]]
             elif t in ("n", "v7"): out += [x[1] for x in b["items"]]
-            elif t == "clk": out += [f"Es ist {x[1]}." for x in b["items"]]
+            elif t == "clk": out += [f"It's {x[1]}." if en else f"Es ist {x[1]}." for x in b["items"]]
             elif t == "col": out += [x[0] for x in b["items"]]
             elif t == "abc": out += [x[2] for x in b["items"]] + [x[0] for x in b["items"]]
             elif t == "d": out += [x[1] for x in b["lines"]]
-            elif t == "z": out += re.split(r"(?<=[.?!]) +", b["de"])
-            elif t == "mail": out += [s for p in b["body"] for s in re.split(r"(?<=[.?!]) +", p)]
+            elif t == "z": out += re.split(r"(?<=[.?!])(?<!\d\.) +", b["de"])
+            elif t == "mail": out += [s for p in b["body"] for s in re.split(r"(?<=[.?!])(?<!\d\.) +", p)]
             elif t == "art": out += [y[0] for x in b["items"] for y in x[2]]
             elif t == "b": out.append(re.sub(r"\d+\*? |\*", "", " ".join(b["parts"])))
             elif t == "t": out += [c for r in b["rows"] for c in r if german_only(c) and "→" not in c and not c.startswith("-")]
@@ -252,7 +257,9 @@ def kurs_texts(k):
             out += [x for x in (q.get("audio"), q.get("explain")) if x]
             a = q["answer"] if q["type"] in ("type", "order") else q["options"][q["answer"]]
             if german_only(a) and not q.get("audio"): out.append(a)
-    return [t for t in (plain(x) for x in out) if t]
+    for m in k.get("mails", []):
+        out += [m["hi"], m["bye"]] + [s for _, t in m["body"] for s in re.split(r"(?<=[.?!])(?<!\d\.) +", t)]
+    return [t for t in (plain(x) for x in out) if t and "↔" not in t]  # «big ↔ small»: ئەپ پەیڤ ب پەیڤ دخوینیت
 
 
 def _strs(s):

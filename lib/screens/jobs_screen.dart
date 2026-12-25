@@ -8,12 +8,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../data/exams.dart';
 import '../data/tr_fixes.dart';
 import '../models.dart';
+import '../services/app_settings.dart';
 import '../services/progress_service.dart';
 import '../services/sfx.dart';
 import '../services/speech_stub.dart' if (dart.library.js_interop) '../services/speech_web.dart' show speechSupported;
 import '../services/voice_service.dart';
 import '../royal.dart';
 import '../ui.dart';
+import 'pro_screen.dart';
 import 'quiz_screen.dart';
 import 'widgets/example_card.dart';
 import 'widgets/mascot.dart';
@@ -199,7 +201,7 @@ class _JobsScreenState extends State<JobsScreen> {
                   crossAxisSpacing: 12,
                   childAspectRatio: 1.05,
                   children: [
-                    for (var i = 0; i < jobs!.length; i++) _tile(jobs![i], _jobColors[i % _jobColors.length], n),
+                    for (var i = 0; i < jobs!.length; i++) _tile(jobs![i], _jobColors[i % _jobColors.length], n, Pro.free('free_jobs', i + 1)),
                   ],
                 ),
               ]),
@@ -207,19 +209,22 @@ class _JobsScreenState extends State<JobsScreen> {
     );
   }
 
-  Widget _tile(JobInfo j, List<Color> c, AppLanguage n) {
+  Widget _tile(JobInfo j, List<Color> c, AppLanguage n, bool free) {
     final done = stagesDone[j.id] ?? 0;
     final badge = badges[j.id] ?? false;
     return GlowCard(
       color: badge ? const Color(0xFFF2B630) : c.first,
       radius: 22,
-      onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => JobDetailScreen(job: j, colors: c)))
-          .then((_) => _load()),
+      onTap: () => proGate(context, free)
+          ? Navigator.push(context, MaterialPageRoute(builder: (_) => JobDetailScreen(job: j, colors: c))).then((_) => _load())
+          : null,
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
             EmojiPic(j.emoji, size: 62),
             const Spacer(),
-            if (badge)
+            if (!free)
+              const ProBadge()
+            else if (badge)
               const EmojiPic('🏅', size: 31)
             else if (done > 0)
               Container(

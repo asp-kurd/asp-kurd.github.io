@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../data/cast.dart';
 import '../data/curriculum.dart';
 import '../models.dart';
+import '../services/app_settings.dart';
 import '../services/progress_service.dart';
 import '../services/sfx.dart';
 import '../services/voice_service.dart';
@@ -15,7 +16,8 @@ import '../royal.dart';
 import '../ui.dart';
 import 'widgets/example_card.dart';
 import 'book_screen.dart' show BookTable;
-import 'widgets/combo.dart' show showXpPop;
+import 'pro_screen.dart';
+import 'widgets/combo.dart' show kuNum, showXpPop;
 import 'widgets/mascot.dart';
 import 'widgets/reorder_wrap.dart';
 
@@ -184,7 +186,8 @@ class GrammarBanner extends StatelessWidget {
 class GrammarListScreen extends StatefulWidget {
   /// ل ناڤ تابێ رێزمانێ (بێ AppBar)
   final bool embedded;
-  const GrammarListScreen({super.key, this.embedded = false});
+  final Widget? top;
+  const GrammarListScreen({super.key, this.embedded = false, this.top});
   @override
   State<GrammarListScreen> createState() => _GrammarListScreenState();
 }
@@ -206,6 +209,7 @@ class _GrammarListScreenState extends State<GrammarListScreen> {
         : ListView(
             padding: const EdgeInsets.fromLTRB(16, 8, 16, 40),
             children: [
+              if (widget.top != null) ...[widget.top!, const SizedBox(height: 16)],
               if (widget.embedded) ...[
                 Text(Grammar.en ? '📘 English Grammar A1' : '📘 رێزمان ل دویف وانێ',
                     textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900)),
@@ -360,7 +364,7 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
                   padding: const EdgeInsets.only(top: 8, bottom: 6),
                   child: Text('${g.emoji} ${g.ku} · ${g.de}', style: TextStyle(fontWeight: FontWeight.bold, color: color)),
                 ),
-                for (final l in g.lines) _example(l, color),
+                for (final l in Pro.open ? g.lines : g.lines.take(Cfg.i('free_gram'))) _example(l, color),
               ],
             ]),
           ),
@@ -444,9 +448,10 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
         Text(ku ? '🔊 نموونە — بکە تپ دا گوهداری بکەی' : (Grammar.en ? '🔊 Examples — tap to listen' : '🔊 Beispiele — tippen zum Anhören'),
             textDirection: dir, style: TextStyle(color: AppColors.fg60, fontSize: 13, fontWeight: FontWeight.bold)),
         const SizedBox(height: 6),
-        for (final e in t.examples) _example(e, color),
-        if (t.more.isNotEmpty) _MoreExamples(more: t.more, color: color, ku: ku, item: (e) => _example(e, color)),
-        if (t.practice.length >= 2)
+        for (final e in Pro.open ? t.examples : t.examples.take(Cfg.i('free_gram'))) _example(e, color),
+        if (!Pro.open) ProMore('${kuNum(t.examples.length + t.more.length - min(t.examples.length, Cfg.i('free_gram')))} نموونەیێن دی و راهێنان'),
+        if (Pro.open && t.more.isNotEmpty) _MoreExamples(more: t.more, color: color, ku: ku, item: (e) => _example(e, color)),
+        if (Pro.open && t.practice.length >= 2)
           Padding(
             padding: const EdgeInsets.only(top: 6, bottom: 4),
             child: BigButton(

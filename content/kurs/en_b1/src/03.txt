@@ -1,0 +1,274 @@
+# 15 | On the One Hand … Discussing | ژ لایەکی … ژ لایێ دی: گەنگەشە | talk
+> هزرا خۆ ب هۆکاران بپارێزی؛ لایەنێن باش و خراب بێژی؛ ب رێز نەرازی بی
+== هزرا خۆ بێژە | Giving your opinion
+t رستە; رامان
+ In my opinion, this is wrong.; ب دیتنا من ئەڤە خەلەتە
+ As far as I'm concerned, …; ب قەد من تێکەلی هەیە، …
+ I'm convinced that …; ئەز یێ پشتراستم کو …
+ It depends (on …).; ل دویف رەوشێیە
+ I see your point, but …; ئەز ژ تە تێدگەهم، بەلێ …
+ I couldn't agree more.; ئەز ب تەمامی دگەل تەمە
+ I'm afraid I disagree.; مخابن ئەز نەرازیمە
+== دو لایەن | Pros and cons
+t پەیڤ; رامان
+ On the one hand … On the other hand …; ژ لایەکی … ژ لایێ دی …
+ One advantage is that …; لایەنەکێ باش ئەوە کو …
+ One disadvantage is that …; لایەنەکێ خراب ئەوە کو …
+ Besides, / What's more,; سەرەرای وێ
+ For example, / For instance,; بۆ نموونە
+ To sum up, / In conclusion,; ب کورتی، ل دووماهیێ
+r In my opinion و I think پێکڤە ناهێن (نە: In my opinion, I think …). ئێک ژ وان تێرا دکەت.
+s On the one hand phones are useful, but on the other hand they distract us. | ژ لایەکی مۆبایل ب کێرهاتینە، بەلێ ژ لایێ دی هزرا مە بەلاڤ دکەن.
+w an advantage | لایەنێ باش | e:➕
+w a disadvantage | لایەنێ خراب | e:➖
+w distract | هزر بەلاڤکرن | e:📵
+w in {favour~favor} of | دگەل (هزرەکێ) | e:👍
+w against | دژی | e:👎
+w convince | رازیکرن (ب هۆکاران) | e:💡
+w ban | قەدەغەکرن | e:🚫
+z Should phones be banned in schools? Petra Klein, a teacher: "I'm in {favour~favor} of a ban. Without phones, children concentrate better. What's more, they talk to each other again during the break." Hamid Koçer, a father: "It depends. On the one hand I understand the teachers. On the other hand I want to be able to reach my daughter in an emergency." Safin, a student: "I'm against it. We should learn how to use phones in a sensible way. A ban doesn't solve the problem, it just hides it." | دڤێت مۆبایل ل قوتابخانان بهێنە قەدەغەکرن؟ پێترا کلاین، مامۆستا: «ئەز دگەل قەدەغەکرنێمە. بێ مۆبایل زارۆک باشتر هزرا خۆ کۆم دکەن. سەرەرای وێ، ل بێهنڤەدانێ دیسا دگەل ئێکدو دئاخڤن.» حەمید کۆچەر، باب: «ل دویف رەوشێیە. ژ لایەکی ئەز مامۆستایان تێدگەهم. ژ لایێ دی من دڤێت د تەنگاڤیێ دا بشێم بگەهمە کچا خۆ.» سەفین، قوتابی: «ئەز دژیمە. باشترە ئەم فێر ببین چاوا ب ژیری مۆبایلێ ب کار بینین. قەدەغەکرن ئاریشێ چارەسەر ناکەت، بتنێ ڤەدشێریت.»
+x sel Who is in {favour~favor} of the ban? | Hamid | *Petra | Safin
+x sel Why does Hamid have doubts? | *because of emergencies | because phones are expensive | because of homework
+x sel ژ لایێ دی: | in the other side | from other hand | *on the other hand
+x sel ب رێز نەرازی: | You're wrong! | *I see your point, but … | No way!
+x gap It ___ on the situation. (ل دویف رەوشێ) = depends
+x gap One ___ is that it saves time. (لایەنێ باش) = advantage
+x gap I'm ___ it because it's too expensive. (دژی) = against
+x gap In my ___, children need more sleep. = opinion
+x gap To ___ up, I think it's a good idea. = sum
+x match ban=قەدەغەکرن; distract=هزر بەلاڤکرن; convince=رازیکرن (ب هۆکاران); a disadvantage=لایەنێ خراب
+x ord I|see|your|point|,|but|I|disagree|. | ئەز ژ تە تێدگەهم، بەلێ ئەز نەرازیمە.
+x ord One|advantage|is|that|it's|free|. | لایەنەکێ باش ئەوە کو بێ بەرامبەرە.
+x de ل دویف رەوشێیە. = It depends. / It depends on the situation.
+x de ئەز دگەل تە رازیمە. (agree) = I agree with you.
+
+# 16 | It Has Been Repaired: Passive 2 | هاتییە چاککرن: Passive ٢ | think
+> Passive ـێ د هەمی دەمان دا ب کار بینی؛ have something done بێژی
+== دەمێن Passive | All the tenses
+t دەم; نموونە; رامان
+ Present; It is repaired.; دهێتە چاککرن
+ Present Continuous; It is being repaired.; نوکە دهێتە چاککرن
+ Past; It was repaired.; هاتە چاککرن
+ Present Perfect; It has been repaired.; هاتییە چاککرن
+ Future; It will be repaired.; دێ هێتە چاککرن
+ must / can / should; It must be repaired.; دڤێت بهێتە چاککرن
+r هەردەم **be** د وی دەمی دا + شێوازێ سێیێ. Passive د نوچەیان و نامەیێن فەرمی دا گەلەک دهێت.
+== have something done | ب کەسەکی دانە کرن
+b I|*had|my hair|cut. = من پرچا خۆ دا برین.
+t نموونە; رامان
+ I cut my hair.; من ب خۆ بری
+ I had my hair cut.; سەرتاشی بری
+ We're having the kitchen painted.; ئەم مەتبەخێ ددەینە بۆیاخکرن
+ You should have your eyes tested.; باشترە چاڤێن خۆ بدەیە پشکنین
+s The road has been closed because of an accident. | رێک ژ بەر رویدانەکێ هاتییە گرتن.
+s Smoking is not allowed here. | ل ڤێرێ جگارە قەدەغەیە.
+w destroy | وێرانکرن | e:💥
+w discover | دیتن (تشتێ نوو) | e:🔎
+w found | دامەزراندن | e:🏗
+w paint | بۆیاخکرن | e:🎨
+w surround | دۆرپێچکرن | e:🔄
+w protect | پاراستن | e:🛡
+z The Citadel of Erbil is one of the oldest towns in the world where people have lived without a break. It was built on a hill which is about thirty {metres~meters} high. For thousands of years houses were built, destroyed and rebuilt on the same place, so the hill became higher and higher. In 2014 the Citadel was made a World Heritage Site by UNESCO. Many of the old houses are being restored at the moment, and some of them can already be visited. If you go there in the evening, you can see the whole city from the top. | کەلەها هەولێرێ ئێک ژ کەڤنترین باژێڕێن جیهانێیە کو مرۆڤ بێ راوەستیان لێ ژیاینە. ل سەر گرەکی هاتییە ئاڤاکرن کو نێزیکی سیه مەتران بلندە. ب هزاران سالان خانی ل هەمان جهی هاتنە ئاڤاکرن، وێرانکرن و دیسا ئاڤاکرن، لەوما گر هەر بلندتر بوو. سالا ٢٠١٤ کەلەهـ ژ لایێ یونسکۆ ڤە بوو میراتێ جیهانی. نوکە گەلەک ژ خانیێن کەڤن دهێنە نووکرن، و هندەک ژ وان دشێن بهێنە دیتن. ئەگەر ئێڤاری بچیە وێرێ، دشێی هەمی باژێڕی ژ سەری ببینی.
+x sel Why is the hill so high? | It's a mountain. | *People built on the same place again and again. | UNESCO made it higher.
+x sel What's happening to the old houses now? | They're being destroyed. | They're being sold. | *They're being restored.
+x sel My car ___ at the moment. | is repaired | *is being repaired | has repaired
+x sel سەرتاشی پرچا من بری: | I cut my hair. | *I had my hair cut. | I have cut my hair.
+x gap The new bridge will ___ opened next year. = be
+x gap The letters have already ___ sent. = been
+x gap This book was written ___ my teacher. = by
+x gap We had our car ___. (wash) = washed
+x gap The windows must be ___ today. (clean) = cleaned
+x match destroy=وێرانکرن; discover=دیتن (تشتێ نوو); paint=بۆیاخکرن; found=دامەزراندن
+x ord The|road|has|been|closed|. | رێک هاتییە گرتن.
+x ord I|must|have|my|eyes|tested|. | دڤێت ئەز چاڤێن خۆ بدەمە پشکنین.
+x de ئەڤ خانیە سالا ١٩٨٠ هاتە ئاڤاکرن. = This house was built in 1980.
+x de من پرچا خۆ دا برین. = I had my hair cut.
+
+# 17 | At the Doctor's: Describing Problems | ل دەف دکتۆری | wave
+> نیشانان ب هویری بێژی؛ پرسیارێن دکتۆری تێبگەهی؛ سیستەمێ ساخلەمیێ بزانی
+== نیشان | Symptoms
+t پرسیار; بەرسڤ
+ How long have you had the pain?; For about a week.
+ Where exactly does it hurt?; Here, on the left side.
+ How bad is it, from one to ten?; About seven, especially at night.
+ Are you taking any medicine?; Yes, for high blood pressure.
+ Are you allergic to anything?; I'm allergic to penicillin.
+t تو دشێی بێژی; رامان
+ I feel dizzy.; سەرێ من دزڤڕیت
+ I feel sick.; دلێ من یێ خرابە
+ I've been coughing a lot.; ئەز گەلەک دکوخم
+ My ankle is swollen.; گۆزەکا من وەرمییە
+ I can't bend my knee.; نەشێم چۆکێ خۆ بچەمینم
+ {I've got a rash~I have a rash}.; خوروکەک ل سەر چەرمێ من هەیە
+== چارەسەری | Treatment
+w a treatment | چارەسەری | e:🏥
+w a side effect | کاریگەریا لاوەکی | e:⚠
+w a specialist | دکتۆرێ پسپۆر | v:doctor
+w an injection | دەرزی | e:💉
+w pain | ئێشان | e:🤕
+w recover | ساخبوون | e:💪
+w health insurance | بیما ساخلەمیێ | v:idcard
+w a check-up | پشکنینا گشتی | e:🩺
+d
+ Doctor: What can I do for you? | چ دشێم بۆ هەوە بکەم؟
+ Samad: I've had terrible back pain for two weeks and I can't sleep properly. | ئەڤە دو حەفتینە پشتا من گەلەک دئێشیت و ب دروستی نەشێم بنڤم.
+ Doctor: Do you sit a lot at work? | تو ل کاری گەلەک دروودنی؟
+ Samad: Yes, eight hours a day at a computer. | بەلێ، رۆژێ هەشت دەمژمێران ل بەر کۆمپیوتەری.
+ Doctor: That could be the reason. I'd recommend physiotherapy, and you should stand up every hour. | دبیت ئەو هۆکار بیت. ئەز فیزیۆتێراپیێ پێشنیار دکەم، و باشترە هەر دەمژمێر رابی.
+ Samad: Should I see a specialist? | باشترە بچمە دەف پسپۆری؟
+ Doctor: Not yet. If it hasn't improved in four weeks, come back and see me. | هێشتا نە. ئەگەر د چار حەفتیان دا باشتر نەبیت، ڤەگەڕە دەف من.
+i {ل بریتانیا NHS بۆ پتریا خەلکی بێ بەرامبەرە. پێشی بچە دەف GP یێ خۆ. بۆ شیرەتان ژمارە ١١١، بۆ مەترسیا ژیانێ ٩٩٩~ل ئەمریکا بیما ساخلەمیێ پتریا جاران ژ لایێ کاری ڤە دهێت. بەری بچی، بپرسە: Do you take my insurance? بۆ مەترسیا ژیانێ ٩١١}.
+x sel How long has Samad had back pain? | eight hours | *two weeks | four weeks
+x sel What does the doctor recommend? | an injection | a specialist | *physiotherapy
+x sel سەرێ تە دزڤڕیت: | *I feel dizzy. | I feel sick. | I feel cold.
+x sel How long ___ you had the pain? | do | are | *have
+x gap I'm allergic ___ nuts. = to
+x gap Does this medicine have any side ___? = effects
+x gap I hope you ___ soon. (ساخبوون) = recover
+x gap My ankle is ___. It's twice as big as normal! (وەرمی) = swollen
+x gap Where ___ does it hurt? (ب دروستی) = exactly
+x match a specialist=دکتۆرێ پسپۆر; a treatment=چارەسەری; a check-up=پشکنینا گشتی; pain=ئێشان
+x ord How|long|have|you|had|the|pain|? | چەندە ئێشان ل دەف تە هەیە؟
+x ord Are|you|allergic|to|anything|? | تە حەساسیەت ژ تشتەکی هەیە؟
+x de ئەڤە حەفتیەکە سەرێ من دئێشیت. (had a headache) = I've had a headache for a week. / I have had a headache for a week.
+x de پشتا من دئێشیت. (hurt) = My back hurts.
+
+# 18 | Stop Smoking, Stop to Smoke | راوەستاندن یان راوەستیان؟ -ing و to | think
+> کارێن رامانا وان ب -ing و to دگوهۆڕیت ژ ئێک جودا بکەی؛ ل سەر سترێسێ بئاخڤی
+== دو رامان | Same verb, different meaning
+t کار; ب -ing; ب to
+ stop; I stopped **smoking**. (دەست ژێ بەردا); I stopped **to smoke**. (راوەستیام دا بکێشم)
+ remember; I remember **locking** the door. (د بیرا من دایە کو من کر); Remember **to lock** the door! (ژ بیر نەکە بکەی)
+ forget; I'll never forget **meeting** her. (چ جاران ژ بیر ناکەم); I forgot **to call** her. (ژ بیر کر بکەم)
+ try; Try **drinking** some water. (تاقی بکە، بەلکی باش بیت); I tried **to sleep**. (هەول دا)
+== دگەل کەسەکی | Verb + person + to
+t کار; نموونە; رامان
+ want; I want you to help me.; من دڤێت تو هاریکاریا من بکەی
+ ask; She asked him to wait.; داخواز ژ وی کر راوەستیت
+ tell; They told us to be quiet.; گۆتنە مە بێدەنگ بین
+ let (بێ to); Let me go!; بهێلە بچم
+ make (بێ to); It made me laugh.; ئەز ئینامە پێکەنینێ
+! I want you **to help** me. (نە: I want that you help me ✗) ئەڤە شاشیا هەرە بەربەلاڤە ل دەف مە.
+s I'm thinking of changing my job. | ئەز هزرا گوهۆڕینا کارێ خۆ دکەم.
+s It's no use worrying about it. | چ مفا د خەم خوارنێ دا نینە.
+w stress | سترێس | e:🤯
+w relax | ئارامبوون | e:🧘
+w pressure | فشار | e:📈
+w switch off | ڤەمراندن / بێهنا خۆ دان | e:📵
+w a break | بێهنڤەدان | v:coffee
+w manage to | شیان (پشتی هەولدانێ) | e:✅
+z Five tips against stress. 1. Take regular breaks and try to do nothing at all for ten minutes. 2. Get some fresh air: even a short walk helps. 3. Learn to say no. Nobody can do everything. 4. Stop looking at your phone an hour before you go to bed. 5. Talk to somebody about the things which worry you. And remember to sleep! If you've tried changing your habits and you still feel exhausted for weeks, it's a good idea to see your doctor. | پێنج شیرەت دژی سترێسێ. ١. ب بەردەوامی بێهنا خۆ بدە و هەول بدە بۆ دەه خولەکان چ نەکەی. ٢. هەوایەکێ تازە بکێشە: گەڕیانەکا کورت ژی هاریکارە. ٣. فێر ببە بێژی نە. کەس نەشێت هەمی تشتان بکەت. ٤. دەمژمێرەکێ بەری نڤستنێ سەحکرنا مۆبایلێ راوەستینە. ٥. دگەل کەسەکی ل سەر وان تشتان بئاخڤە یێن تە خەمگین دکەن. و ژ بیر نەکە بنڤی! ئەگەر تە گوهۆڕینا عادەتان تاقی کربیت و هێشتا چەند حەفتیان هەست ب ماندیبوونێ بکەی، باشە بچیە دەف دکتۆری.
+x sel What should you do before bed? | go for a walk | *stop using your phone | call a friend
+x sel What does tip 3 mean? | Never help people. | *You can't do everything. | Work harder.
+x sel I want ___ me. | that you help | you helping | *you to help
+x sel ژ بیر نەکە دەرگەهی بگری: | Remember closing the door! | *Remember to close the door! | Remember close the door!
+x gap He stopped ___ two years ago. Now he feels great. (smoke) = smoking
+x gap I forgot ___ buy milk. = to
+x gap The film made me ___. (cry) = cry
+x gap Let me ___ you with your bag. (help) = help
+x gap I'm thinking of ___ a new car. (buy) = buying
+x match relax=ئارامبوون; pressure=فشار; a break=بێهنڤەدان; manage to=شیان (پشتی هەولدانێ)
+x ord I|want|you|to|help|me|. | من دڤێت تو هاریکاریا من بکەی.
+x ord I|remember|locking|the|door|. | د بیرا من دایە کو من دەرگەهـ کلیل کر.
+x de من ژ بیر کر تەلەفۆنێ بۆ وێ بکەم. = I forgot to call her.
+x de ئەو فیلمە ئەز ئینامە پێکەنینێ. (That film, make) = That film made me laugh.
+
+# 19 | However, Despite, In Spite Of | بەلێ، سەرەرای: however، despite | think
+> دژواتان ب چار رێکان بێژی و د نڤیسینێ دا ب کار بینی
+== چار رێک | Four ways to show contrast
+t پەیڤ; پشتی چ؟; نموونە
+ although; رستە; Although it was raining, we went out.
+ despite / in spite of; ناڤ یان -ing; Despite the rain, we went out.
+ however; رستەیەکا نوو، فاریزە; It was raining. However, we went out.
+ even though; رستە (بهێزتر); Even though it was raining, we went out.
+ while / whereas; هەڤبەرکرن; I like tea, while she prefers coffee.
+! despite **بێ of**: despite the rain. in spite **of** the rain. (نە: despite of ✗)
+r despite the fact **that** + رستە: Despite the fact that {he was ill~he was sick}, he worked.
+t رێزکرن د نڤیسینێ دا; رامان
+ Firstly, … Secondly, … Finally, …; ئێک … دو … ل دووماهیێ …
+ In addition, / Moreover,; سەرەرای وێ
+ Therefore, / As a result,; لەوما، د ئەنجام دا
+ Instead,; ل جهێ وێ
+ In fact,; د راستیێ دا
+s Despite feeling tired, she finished the race. | سەرەرای هەستا ماندیبوونێ، وێ پێشبڕکێ تەمام کر.
+s The hotel was cheap. However, the rooms were very clean. | هۆتێل یا هەرزان بوو. بەلێ ژوور گەلەک پاقژ بوون.
+w a race | پێشبڕکێیا بەزینێ | e:🏃
+w a challenge | تەحەدا، کارەکێ زەحمەت | e:⛰
+w achieve | ب دەستڤە ئینان | e:🏆
+w effort | هەولدان، ماندیبوون | e:💪
+w proud of | سەربلند ب | e:😊
+w an injury | برینداربوون | e:🩹
+z When Bnar told her friends that she was going to run a marathon, they laughed. She had never enjoyed sport at school. However, she started training last January. At first she couldn't even run for five minutes. Despite the cold weather, she went out three times a week, and in spite of a small injury in May, she didn't give up. Last Sunday she finished the race in just under five hours. "Even though I was one of the last, I felt like a winner," she says. "In fact, I've already signed up for next year. And this time two of my friends are running with me!" | دەمێ بنارێ گۆتە هەڤالێن خۆ کو دێ ماراسۆنەکێ بەزیت، ئەو کەنین. وێ چ جاران ل قوتابخانێ حەز ژ وەرزشێ نەکربوو. بەلێ ل کانوونا دووێ وێ دەست ب راهێنانێ کر. ل دەستپێکێ نەدشیا پێنج خولەکان ژی ببەزیت. سەرەرای کەشێ سار، حەفتیێ سێ جاران چوو دەرڤە، و سەرەرای بریندارییەکا بچویک ل گولانێ، دەست ژێ بەرنەدا. ئێکشەمبیا بۆری وێ پێشبڕکێ د کێمتر ژ پێنج دەمژمێران دا تەمام کر. ئەو دبێژیت: «هەرچەندە ئەز ئێک ژ یێن دووماهیێ بووم، من هەست دکر سەرکەفتیمە. د راستیێ دا من هەر نوکە بۆ سالا بهێت ناڤێ خۆ نڤیسییە. و ڤێ جارێ دو هەڤالێن من دگەل من دبەزن!»
+x sel What was the weather like when she trained? | hot | *cold | always sunny
+x sel How long did she need for the race? | exactly five hours | *a little less than five hours | more than five hours
+x sel ___ the rain, we went out. | Although | However | *Despite
+x sel ___ she was tired, she kept running. | *Although | Despite | In spite
+x gap In spite ___ the noise, he slept well. = of
+x gap It was expensive. ___, we bought it. (بەلێ) = However
+x gap Despite ___ ill, he went to work. (be) = being
+x gap Even ___ it was late, the shop was open. = though
+x gap She's very proud ___ her son. = of
+x match a challenge=تەحەدا، کارەکێ زەحمەت; effort=هەولدان، ماندیبوون; achieve=ب دەستڤە ئینان; an injury=برینداربوون
+x ord Despite|the|rain|,|we|went|out|. | سەرەرای بارانێ، ئەم چووینە دەرڤە.
+x ord She|didn't|give|up|. | وێ دەست ژێ بەرنەدا.
+x de هەرچەندە ئەز ماندی بووم، من خواند. (study) = Although I was tired, I studied. / Even though I was tired, I studied.
+x de سەرەرای کەشی، ئەم چووینە گەڕیانێ. (Despite, go for a walk) = Despite the weather, we went for a walk.
+
+# 20 | Both … And, Neither … Nor | هەم … هەم، نە … نە | think
+> ب پەیڤێن دو پارچەیی هزران گرێ بدەی؛ ل سەر زمانان بئاخڤی
+== دو پارچە | Two-part linkers
+t پەیڤ; رامان; نموونە
+ both … and; هەم … هەم; She speaks both Kurdish and Arabic.
+ not only … but also; نە بتنێ … بەلکی … ژی; He's not only clever but also kind.
+ neither … nor; نە … نە; I have neither time nor money.
+ either … or; یان … یان; We can go either today or tomorrow.
+ whether … or; چ … چ; I don't know whether to laugh or cry.
+! neither … nor هەر ب خۆ «نە»یە: I have **neither** a car **nor** a bike. (نە: I don't have neither)
+t ئەز ژی; بۆ رستا بەلێ; بۆ رستا نە
+ هەمان تشت; So do I. / So am I. / Me too.; Neither do I. / Neither am I. / Me neither.
+ بەروڤاژی; I don't. / I'm not.; I do. / I am.
+r کارێ هاریکار ژ رستا وی دهێت: I **can** swim. – So **can** I. | I **haven't** eaten. – Neither **have** I.
+w bilingual | دو زمانی | e:💬
+w a mother tongue | زمانێ دایکێ | e:👩
+w a dialect | زاراڤ | e:🗣
+w an accent | لەهجە (دەنگ) | e:🎙
+w translate | وەرگێڕان | e:🔤
+w fluent | رەوان (د ئاخفتنێ دا) | e:🌊
+w communicate | تێگەهشتن دگەل ئێکدو | e:🤝
+z Bnar grew up with three languages. At home she spoke both Badini and Arabic, and at school she learned English as well. "When I came to {Britain~the United States}, I could neither understand the people on the bus nor make jokes," she remembers. "I knew the grammar, but nobody spoke like my book!" She decided either to give up or to talk to somebody every day, and she chose the second. Today she works as a translator in a hospital. "It's not only about words but also about trust." With her children she speaks only Kurdish. "They'll learn English from everybody. They can learn our language only from us." | بنار ب سێ زمانان مەزن بوو. ل مال هەم بادینی و هەم عەرەبی دئاخڤت، و ل قوتابخانێ فێری ئینگلیزی ژی بوو. ئەو ژ بیرا خۆ دبێژیت: «دەمێ ئەز هاتیمە {بریتانیا~ئەمریکا}، من نە دشیا خەلکێ د پاسێ دا تێبگەهم و نە یاریان بکەم. من رێزمان دزانی، بەلێ کەس وەکی پەرتووکا من نەدئاخڤت!» وێ بڕیار دا یان دەست ژێ بەردەت یان هەر رۆژ دگەل کەسەکی بئاخڤیت، و یا دووێ هەلبژارت. ئەڤرۆ ئەو وەک وەرگێڕ ل نەخۆشخانەیەکێ کار دکەت. «نە بتنێ ل سەر پەیڤانە، بەلکی ل سەر باوەریێ ژییە.» دگەل زارۆکێن خۆ بتنێ کوردی دئاخڤیت. «ئینگلیزی دێ ژ هەمی کەسان فێر بن. زمانێ مە بتنێ ژ مە دشێن فێر ببن.»
+x sel What's Bnar's job? | teacher | *translator | nurse
+x sel What did Bnar decide to do? | to give up | to read more books | *to talk to somebody every day
+x sel "I can't swim." – "___" | So can I. | *Neither can I. | Neither I can.
+x sel I like neither tea ___ coffee. | or | and | *nor
+x gap She speaks ___ Kurdish and English. = both
+x gap We can eat ___ at home or in a restaurant. = either
+x gap It's not ___ cheap but also good. = only
+x gap "I'm hungry." – "So ___ I." = am
+x gap "I don't like fish." – "Neither ___ I." = do
+x match fluent=رەوان (د ئاخفتنێ دا); translate=وەرگێڕان; an accent=لەهجە (دەنگ); bilingual=دو زمانی
+x ord I|have|neither|time|nor|money|. | نە دەمێ من هەیە نە پارە.
+x ord She|speaks|both|Kurdish|and|Arabic|. | ئەو هەم کوردی و هەم عەرەبی دئاخڤیت.
+x de یان ئەڤرۆ یان سوبەهی. = Either today or tomorrow.
+x de کوردی زمانێ دایکا منە. (mother tongue) = Kurdish is my mother tongue.
+
+# 21 | Review 3 | پێداچوونا ٣: وانێن ١٥–٢٠ | happy
+> وانێن ١٥ هەتا ٢٠ تاقی بکەی؛ گەنگەشە، Passive، ساخلەمی و گرێدان
+== ئەز دشێم … | I can …
+rev 15 هزرا خۆ ب هۆکاران بپارێزم; 16 Passive ـێ د هەمی دەمان دا ب کار بینم; 17 ل دەف دکتۆری ب هویری بئاخڤم; 18 stop doing و stop to do ژ ئێک جودا بکەم; 19 however و despite ب کار بینم; 20 both … and و neither … nor ب کار بینم
+== پێکڤە بخوینە | Reading
+z Four days of work, three days off? In some companies this idea is already being tested. The manager of a small printing company says: "At first I had my doubts. However, our employees are not only happier but {also ill less often~also sick less often}. The same amount of work is done, although we work one day less, because less time is lost in long meetings." Metin, who works there, also sees disadvantages. "On those four days there's more pressure, and you have to get used to planning everything carefully. Despite that, I'd never want to go back to five days. Last Friday I took my son fishing. You can't buy that." | چار رۆژ کار، سێ رۆژ بێهنڤەدان؟ ل هندەک کۆمپانیان ئەڤ هزرە هەر نوکە دهێتە تاقیکرن. رێڤەبەرا کۆمپانیەکا بچویک یا چاپکرنێ دبێژیت: «ل دەستپێکێ گومانێن من هەبوون. بەلێ کارمەندێن مە نە بتنێ کەیفخۆشترن، بەلکی کێمتر نەساخ دبن ژی. هەمان کار دهێتە کرن، هەرچەندە ئەم رۆژەکێ کێمتر کار دکەین، چونکی کێمتر دەم د کۆمبوونێن درێژ دا بەرزە دبیت.» مەتین، یێ ل وێرێ کار دکەت، لایەنێن خراب ژی دبینیت. «د وان چار رۆژان دا فشار پترە، و دڤێت فێر ببی هەمی تشتان ب هشیاری پلان بکەی. سەرەرای وێ، چ جاران من نەڤێت ڤەگەڕمە پێنج رۆژان. ئەینیا بۆری من کوڕێ خۆ برە ماسیگرتنێ. ئەو ب پارەی ناهێتە کڕین.»
+x sel What does the manager say about the employees? | They're ill more often. | *They're happier. | They work more slowly.
+x sel What disadvantage does Metin mention? | less money | long meetings | *more pressure
+x sel What did Metin do last Friday? | He worked. | *He went fishing. | He had a meeting.
+x sel The kitchen ___ painted at the moment. | is | *is being | has
+x gap ___ the noise, she slept well. (سەرەرای) = Despite
+x gap I want you ___ listen to me. = to
+x gap He speaks neither English ___ German. = nor
+x gap The car has ___ repaired. = been
+x gap On the other ___, it's very expensive. = hand
+x gap I've ___ a cough for a week. (have) = had
+x ord He's|not|only|clever|but|also|kind|. | ئەو نە بتنێ زیرەکە، بەلکی دلۆڤانە ژی.
+x ord The|letter|must|be|sent|today|. | دڤێت نامە ئەڤرۆ بهێتە هنارتن.
+x match achieve=ب دەستڤە ئینان; against=دژی; recover=ساخبوون; protect=پاراستن
+x de ئەو دەست ژ جگارێ بەردا. (stop, نێر) = He stopped smoking.
+x de من دڤێت تو بهێی. = I want you to come.

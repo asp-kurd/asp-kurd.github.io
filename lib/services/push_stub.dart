@@ -16,6 +16,8 @@ bool get isAdminPage => false;
 void prepareAdminHomeScreen() {}
 
 void openUrl(String url) {}
+Future<String> loadLockedBook(String url, String key, String name, void Function(int) on) async => 'net';
+void saveLockedBook() {}
 void downloadFile(String url, String name) {}
 bool get canScan => false;
 Future<String> scanBook(Map<String, String> labels) async => 'manual';

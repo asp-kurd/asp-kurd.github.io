@@ -9,7 +9,6 @@ import '../services/backend.dart';
 import '../services/rewards_service.dart';
 import '../ui.dart';
 import '../services/app_settings.dart';
-import '../services/progress_service.dart' show heartEvery;
 import 'admin_cast.dart';
 import 'admin_settings.dart';
 import 'admin_translations.dart';
@@ -167,11 +166,11 @@ class _AdminDashboardState extends State<AdminDashboard> {
               AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () => open('📢 نامە بۆ هەمییان', const _BroadcastTab())),
             ]),
             ('ڕێکخستن', [
-              AdminTile('❤️', 'دل', Cfg.flag('hearts_free') ? 'بێ سنۆر بۆ هەمییان' : '${Cfg.i('hearts_max')} دل · ${heartEvery()} ئێک',
-                  () => go(const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts)]))),
+              AdminTile('❤️', 'دل', Cfg.flag('hearts_free') ? 'بێ سنۆر بۆ هەمییان' : 'هەر رۆژ ${Cfg.i('hearts_day')} دل',
+                  () => go(const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts), ('دیاریا پیکۆی: دروست ل دویڤ ئێک', Cfg.heartGifts)]))),
               AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () => go(const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]))),
               AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () => go(const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]))),
-              AdminTile('⭐', 'ASP Pro', Pro.shown ? 'ڤەکرییە' : 'گرتییە', () => go(ProAdminPage(learners: learners))),
+              AdminTile('👑', 'Super ASP', Pro.shown ? 'ڤەکرییە' : 'گرتییە', () => go(ProAdminPage(learners: learners))),
             ]),
             ('ناڤەرۆک', [
               AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () => open('✏️ ناڤەرۆک', const ContentEditor())),

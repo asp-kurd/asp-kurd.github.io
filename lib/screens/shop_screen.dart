@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 
 import '../models.dart';
+import '../services/app_settings.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
 import '../royal.dart';
 import '../ui.dart';
 import 'pro_screen.dart';
+import 'widgets/combo.dart' show kuNum;
 import 'widgets/reward_fx.dart';
 
 /// 🪙 دووکانا دیناران: بووست، پاراستنا Streak، ئارمانجا XP، و چاوا دینار کۆم بکەی
@@ -51,7 +53,7 @@ class _ShopScreenState extends State<ShopScreen> {
           appBar: AppBar(title: Text(tr(n, '🪙 دووکانا دیناران', '🪙 Dinar-Laden', '🪙 Dinar shop'))),
           body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 40), children: [
             _balance(),
-            if (n == AppLanguage.badini) const ProTile(),
+            const ProTile(),
             const SizedBox(height: 16),
             _section(tr(n, '🎯 ئەرکێن ئەڤرۆ', '🎯 Heutige Aufgaben', "🎯 Today's tasks")),
             const QuestList(),
@@ -71,8 +73,40 @@ class _ShopScreenState extends State<ShopScreen> {
             _item('boost_gold', tr(n, 'XP ×٢ بۆ ١٠ خولەکان', 'XP ×2 für 10 Min.', 'XP ×2 for 10 min'),
                 tr(n, 'دەمەکێ درێژتر بۆ وانەیێن زێدەتر', 'Mehr Zeit für mehr Lektionen', 'More time, more lessons'), RewardsService.priceBoost10,
                 () => _buy(() => r.buyBoost(10, n))),
+            _how([
+              (Icons.check_circle_rounded, tr(n, 'هەر بەرسڤەکا دروست', 'Jede richtige Antwort', 'Every right answer'), '2 XP'),
+              (Icons.bolt_rounded, tr(n, '١٠ ل دویڤ ئێک', 'ab 10 am Stück', '10 in a row'), '4 XP'),
+              (Icons.bolt_rounded, tr(n, '٢٥ ل دویڤ ئێک', 'ab 25 am Stück', '25 in a row'), '5 XP'),
+              (Icons.workspace_premium_rounded, tr(n, '٥٠ ل دویڤ ئێک', 'ab 50 am Stück', '50 in a row'), '7 XP'),
+              (Icons.flag_rounded, tr(n, 'دووماهیا وانێ', 'Lektion geschafft', 'Lesson finished'), '+10 XP'),
+              (Icons.rocket_launch_rounded, tr(n, 'دگەل بووستێ', 'mit Boost', 'with a boost'), '×2'),
+            ]),
+            const SizedBox(height: 10),
+            _section(tr(n, '❤️ دل', '❤️ Herzen', '❤️ Hearts')),
+            _how(Cfg.freeHearts
+                ? [
+                    (Icons.all_inclusive_rounded, tr(n, 'دلێن تە بێ سنۆرن', 'Deine Herzen sind endlos', 'Your hearts are endless'), '∞'),
+                    for (final (k, v) in [(3, Cfg.i('hg3')), (5, Cfg.i('hg5')), (10, Cfg.i('hg10')), (20, Cfg.i('hg20')), (25, Cfg.i('hg25'))])
+                      (Icons.card_giftcard_rounded, tr(n, '${kuNum(k)} دروست ل دویڤ ئێک', '$k richtige am Stück', '$k right in a row'), '+${v * Cfg.i('hg_xp')} XP'),
+                  ]
+                : [
+                    (Icons.today_rounded, tr(n, 'هەر رۆژ دلێن نوو', 'Jeden Tag neu', 'New every day'), '${Cfg.i('hearts_day')}'),
+                    (Icons.help_rounded, tr(n, 'هەر پرسیارەک د وانێ دا', 'Jede Frage in der Lektion', 'Every question in a lesson'), '−1'),
+                    (Icons.card_giftcard_rounded, tr(n, '٣ دروست ل دویڤ ئێک', '3 richtige am Stück', '3 right in a row'), '+${Cfg.i('hg3')} / +${Cfg.i('hg3h')}'),
+                    (Icons.card_giftcard_rounded, tr(n, '٥ ل دویڤ ئێک', '5 am Stück', '5 in a row'), '+${Cfg.i('hg5')}'),
+                    (Icons.card_giftcard_rounded, tr(n, '١٠ ل دویڤ ئێک', '10 am Stück', '10 in a row'), '+${Cfg.i('hg10')} / +${Cfg.i('hg10h')}'),
+                    (Icons.card_giftcard_rounded, tr(n, '٢٠ ل دویڤ ئێک', '20 am Stück', '20 in a row'), '+${Cfg.i('hg20')}'),
+                    (Icons.card_giftcard_rounded, tr(n, '٢٥ ل دویڤ ئێک', '25 am Stück', '25 in a row'), '+${Cfg.i('hg25')}'),
+                  ]),
+            Text(
+                tr(n, 'یاری، پەرتووک و ئەزموون دلان نابەن.${Cfg.freeHearts ? '' : ' ژمارا دووێ بۆ پرسیارێن زەحمەت (گوهداری + نڤیسین) یە.'}', 'Spiele, Buch und Prüfungen kosten keine Herzen.', 'Games, the book and exams cost no hearts.'),
+                style: TextStyle(fontSize: 13, height: 1.6, color: AppColors.fg60)),
             const SizedBox(height: 10),
             _section(tr(n, '🧊 پاراستنا Streak', '🧊 Serienschutz', '🧊 Streak freeze')),
+            if (!RewardsService.freezeOpen)
+              ProMore(tr(n, 'قەشا ئاگرێ تە دپارێزیت دەمێ رۆژەکێ نەخوینی. تنێ ب Super ASP${r.freezes > 0 ? ' (تە ${r.freezes} یێن بەرێ هەنە، هەر کار دکەن)' : ''}', 'Der Serienschutz rettet deine Serie, wenn du einen Tag verpasst. Nur mit Super ASP.',
+                  'A freeze saves your streak when you miss a day. Only with Super ASP.'))
+            else
             _item(
                 'freeze_cube',
                 tr(n, 'قەشایا ئاگری', 'Feuer einfrieren', 'Freeze your fire'),
@@ -125,6 +159,27 @@ class _ShopScreenState extends State<ShopScreen> {
       ),
     );
   }
+
+  /// خشتەکا سادە: چ ➔ چەند
+  Widget _how(List<(IconData, String, String)> l) => Container(
+        margin: const EdgeInsets.only(bottom: 8),
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+        decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.fg12)),
+        child: Column(children: [
+          for (final (i, (ic, t, v)) in l.indexed) ...[
+            if (i > 0) Divider(height: 1, color: AppColors.fg10),
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 8),
+              child: Row(children: [
+                Icon(ic, size: 21, color: AppColors.accent),
+                const SizedBox(width: 10),
+                Expanded(child: Text(t, style: TextStyle(fontSize: 14.5, height: 1.4, fontWeight: FontWeight.w700, color: AppColors.fg))),
+                Text(v, textDirection: TextDirection.ltr, style: TextStyle(fontSize: 15.5, fontWeight: FontWeight.w900, color: AppColors.goldText)),
+              ]),
+            ),
+          ],
+        ]),
+      );
 
   Widget _logRow(String l, Color c) => Padding(
         padding: const EdgeInsets.symmetric(vertical: 3),

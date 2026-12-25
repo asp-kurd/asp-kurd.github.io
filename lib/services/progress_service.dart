@@ -19,14 +19,11 @@ class ProgressService extends ChangeNotifier {
   ProgressService._();
   static final ProgressService instance = ProgressService._();
 
-  static int get maxHearts => Cfg.i('hearts_max'); // ⚙️ ئەدمین
-
-  /// هەر خولەکەکێ دلەک ب ئۆتۆماتیکی زێدە دبیت
-  static Duration get heartRegen => Duration(minutes: Cfg.i('heart_min'));
+  /// ❤️ هەر رۆژ ٢٤ دلێن نوو (⚙️ ئەدمین). هەر پرسیارەک ١ دل؛ د ناڤبەرێ دا نوو نابن، تنێ دیاریا پیکۆی.
+  static int get maxHearts => Cfg.i('hearts_day');
 
   /// ❤️ بێ سنۆر (Pro یان ئەدمین بۆ هەمییان ڤەکرییە)
   String get heartsText => Cfg.freeHearts ? '∞' : '$hearts';
-  Timer? _heartTimer;
   late SharedPreferences _p;
 
   AppLanguage nativeLang = AppLanguage.badini;
@@ -37,6 +34,10 @@ class ProgressService extends ChangeNotifier {
   int combo = 0, bestCombo = 0; // ⚡ بەرسڤێن دروست ل دویڤ ئێک
   (int, int)? streakEvent; // 🔥 ستریک ژ ٣ بوو ٤ ➔ شاشا ئاهەنگێ
   int hearts = maxHearts;
+
+  /// 🎁 دروست ل دویڤ ئێک د پرسیارێن وانان دا (٣ · ٥ · ١٠ · ٢٠ · ٢٥ ➔ دیاری، پاشی ژ سفرێ)
+  int heartRun = 0;
+  final List<bool?> _runKinds = []; // true = گوهداری · false = نڤیسین · null = یێن دی
   Set<String> completedUnits = {};
   Map<String, int> mistakes = {}; // conceptId -> ژمارا خەلەتیان (بۆ دووبارەکرنێ)
 
@@ -74,6 +75,14 @@ class ProgressService extends ChangeNotifier {
   /// 🦜 پیکۆ د وانان دا ل جهێ کاراکتەری
   bool piko = true;
   bool paleLetters = true;
+  /// 👑 جلکێ پیکۆی (Super ASP)
+  String? pikoWear;
+  Future<void> setPikoWear(String? id) async {
+    pikoWear = id;
+    id == null ? await _p.remove('piko_wear') : await _p.setString('piko_wear', id);
+    notifyListeners();
+  }
+
   String? mascotId; // 🦸 کاراکتەرێ هەلبژارتی
 
   Future<void> setMascot(String id) async {
@@ -198,6 +207,7 @@ class ProgressService extends ChangeNotifier {
     piko = _p.getBool('set_piko') ?? true;
     paleLetters = _p.getBool('set_pale') ?? true;
     mascotId = _p.getString('mascot');
+    pikoWear = _p.getString('piko_wear');
     _loadPair();
     _refreshDaily();
   }
@@ -394,12 +404,26 @@ class ProgressService extends ChangeNotifier {
     return gold;
   }
 
-  /// دل هەر رۆژ دبنە ٥، و Streak ئەگەر رۆژەک هاتە بەرزەکرن دبیتە ٠
+  /// 🌙 رۆژەکا نوو هات و ئەپ ڤەکری مایە ➔ دل و ئامارێن رۆژانە نوو دبن
+  void checkDay() {
+    if (!_ready || _p.getString('last_open') == _day(DateTime.now())) return;
+    _refreshDaily();
+    notifyListeners();
+  }
+
+  /// دەم هەتا دلێن نوو (نیڤا شەڤێ)
+  Duration get heartsIn {
+    final n = DateTime.now();
+    return DateTime(n.year, n.month, n.day + 1).difference(n);
+  }
+
+  /// دل هەر رۆژ تژی دبن، و Streak ئەگەر رۆژەک هاتە بەرزەکرن دبیتە ٠
   void _refreshDaily() {
     final today = _day(DateTime.now());
     final lastOpen = _p.getString('last_open');
     if (lastOpen != today) {
       hearts = maxHearts;
+      _p.setInt('hearts', hearts);
       todayXp = 0;
       _p.setString('last_open', today);
       _p.setInt('today_xp', 0);
@@ -407,8 +431,13 @@ class ProgressService extends ChangeNotifier {
       hearts = _p.getInt('hearts') ?? maxHearts;
       todayXp = _p.getInt('today_xp') ?? 0;
     }
-    _regenHearts();
-    if (hearts < maxHearts) _startHeartTimer();
+    // asp 3: دلێن کەڤن (١٥، هەر خولەکەکێ ئێک) ➔ سیستەمێ رۆژانە
+    if (!(_p.getBool('hearts_v3') ?? false)) {
+      _p.setBool('hearts_v3', true);
+      hearts = maxHearts;
+      _p.setInt('hearts', hearts);
+    }
+    heartRun = _p.getInt('heart_run') ?? 0;
     final lastStudy = _p.getString('last_study');
     if (lastStudy != null) {
       final diff = DateTime.parse(today).difference(DateTime.parse(lastStudy)).inDays;
@@ -461,52 +490,50 @@ class ProgressService extends ChangeNotifier {
   bool isUnlocked(int unitIndex) =>
       unitIndex == 0 || completedUnits.contains(appCurriculum[unitIndex - 1].id);
 
-  Future<void> loseHeart() async {
-    if (Cfg.freeHearts) return;
-    _regenHearts();
-    if (hearts >= maxHearts) {
-      // دەمژمێر ژ دەمێ ژ دەستدانا ئێکەمین دلی دەستپێدکەت
-      await _p.setInt('heart_clock', DateTime.now().millisecondsSinceEpoch);
-    }
-    if (hearts > 0) hearts--;
-    await _p.setInt('hearts', hearts);
-    _startHeartTimer();
+  /// ❤️ هەر پرسیارەک ١ دل (دروست یان خەلەت)
+  void spendHeart() {
+    checkDay();
+    if (Cfg.freeHearts || hearts <= 0) return;
+    hearts--;
+    _p.setInt('hearts', hearts);
     notifyListeners();
   }
 
-  /// دلێن بەرزەبووی ل دویف دەمی ڤەدگەڕینە
-  bool _regenHearts() {
-    if (hearts > maxHearts || (Cfg.freeHearts && hearts < maxHearts)) hearts = maxHearts;
-    if (hearts >= maxHearts) return false;
-    final clock = _p.getInt('heart_clock') ?? DateTime.now().millisecondsSinceEpoch;
-    final elapsed = DateTime.now().millisecondsSinceEpoch - clock;
-    final gained = elapsed ~/ heartRegen.inMilliseconds;
-    if (gained <= 0) return false;
-    hearts = (hearts + gained).clamp(0, maxHearts);
-    _p.setInt('hearts', hearts);
-    _p.setInt('heart_clock', clock + gained * heartRegen.inMilliseconds);
-    return true;
-  }
+  /// پرسیارەک د وانێ دا هاتە بەرسڤدان ➔ دیاری (دل)، یان ٠.
+  /// [heard]: true = گوهداری/ئاخفتن · false = نڤیسین · null = هەلبژارتن
+  int heartAnswer(bool ok, {bool? heard}) {
+    if (!ok) {
+      heartRun = 0;
+      _runKinds.clear();
+      _p.setInt('heart_run', 0);
+      return 0;
+    }
+    if (heartRun >= 25) {
+      heartRun = 0;
+      _runKinds.clear();
+    }
+    heartRun++;
+    _runKinds.add(heard);
+    _p.setInt('heart_run', heartRun);
+    bool hard(int n) {
+      final l = _runKinds.length > n ? _runKinds.sublist(_runKinds.length - n) : _runKinds;
+      return l.contains(true) && l.contains(false);
+    }
 
-  /// دەمێ مای هەتا دلێ بهێت (null ئەگەر هەمی دل تژی بن)
-  Duration? get nextHeartIn {
-    if (hearts >= maxHearts || Cfg.freeHearts) return null;
-    final clock = _p.getInt('heart_clock') ?? DateTime.now().millisecondsSinceEpoch;
-    final left = clock + heartRegen.inMilliseconds - DateTime.now().millisecondsSinceEpoch;
-    return Duration(milliseconds: left < 0 ? 0 : left);
-  }
-
-  void _startHeartTimer() {
-    if (_heartTimer != null) return;
-    _heartTimer = Timer.periodic(const Duration(seconds: 1), (_) {
-      final changed = _regenHearts();
-      if (hearts >= maxHearts) {
-        _heartTimer?.cancel();
-        _heartTimer = null;
-      }
-      // هەر چرکەیەکێ بۆ دەمژمێرا نیشاندانێ
-      if (changed || hearts < maxHearts) notifyListeners();
-    });
+    final gift = switch (heartRun) {
+      3 => Cfg.i(hard(3) ? 'hg3h' : 'hg3'),
+      5 => Cfg.i('hg5'),
+      10 => Cfg.i(hard(10) ? 'hg10h' : 'hg10'),
+      20 => Cfg.i('hg20'),
+      25 => Cfg.i('hg25'),
+      _ => 0,
+    };
+    if (gift > 0 && !Cfg.freeHearts) {
+      hearts += gift;
+      _p.setInt('hearts', hearts);
+      notifyListeners();
+    }
+    return gift;
   }
 
   Future<void> recordMistake(String conceptId) async {
@@ -747,14 +774,8 @@ class ProgressService extends ChangeNotifier {
 
   /// خەلات بۆ تۆمارکرنا دەنگی: +١ دل
   Future<void> addHeart() async {
-    if (hearts >= maxHearts) return;
+    if (Cfg.freeHearts) return;
     hearts++;
-    await _p.setInt('hearts', hearts);
-    notifyListeners();
-  }
-
-  Future<void> refillHearts() async {
-    hearts = maxHearts;
     await _p.setInt('hearts', hearts);
     notifyListeners();
   }
@@ -784,10 +805,4 @@ class ProgressService extends ChangeNotifier {
     await init();
     notifyListeners();
   }
-}
-
-/// «هەر خولەکەکێ» / «هەر ١٥ خولەکان»
-String heartEvery() {
-  final m = ProgressService.heartRegen.inMinutes;
-  return m == 1 ? 'هەر خولەکەکێ' : 'هەر \u2066$m\u2069 خولەکان';
 }

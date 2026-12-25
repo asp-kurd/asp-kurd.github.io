@@ -8,13 +8,15 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import os
 os.chdir(HERE)
-import parse
-from lautschrift import laut
+import cfg, mails, parse
+from parse import laut
+WORK = Path(cfg.WORK or HERE)
+OUT = f"assets/kurs/en-{cfg.LEVEL.lower()}-{cfg.ED}.json" if cfg.EN else ("assets/kurs.json" if cfg.LEVEL == "A1" else f"assets/kurs/de-{cfg.LEVEL.lower()}.json")
 
 ROOT = HERE.parent.parent
 AR = re.compile("[\u0620-\u06d5]")
 LAT = "A-Za-zÀ-ÖØ-öø-ÿ"
-RUN = re.compile(rf"(?:[„“\"(]*[+\-–]?)(?:[{LAT}*][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()·*]*[{LAT}*!?.…\-“)]|[{LAT}])")
+RUN = re.compile(rf"(?:[„“\"(]*[+\-–]?)(?:[{LAT}*][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()·*]*[{LAT}*!?.…\-“)]|[{LAT}]\d(?!\d)|[{LAT}])")
 
 
 def iso(t):
@@ -44,13 +46,14 @@ def iso(t):
 
 
 def wbase(w):
+    if cfg.EN: return w
     return re.sub(r", (¨?-\S*|-)", "", re.sub(r" \(Pl\.\)", "", w))
 
 
 def pages():
     """لاپەڕێ هەر پارچەیەکێ د PDF ـێ دا — ب نڤیسینا ئەلمانی دهێتە دیتن"""
     from pypdf import PdfReader
-    r = PdfReader(ROOT / "branding/web/Deutsch-mit-Poya.pdf")
+    r = PdfReader(WORK / "buch.pdf")
     nz = lambda s: re.sub(r"[^a-zäöüß0-9]", "", s.lower())
     return [nz(p.extract_text()) for p in r.pages], nz
 
@@ -74,7 +77,7 @@ def first_de(b):
     if k == "art": return [y[0] for x in b["items"] for y in x[2]]
     if k == "t": return [c for r in b["rows"] for c in r if not AR.search(c) and re.search(f"[{LAT}]", c)]
     if k == "sign": return b["lines"][:1]
-    if k in ("p", "r", "warn"): return sorted(re.findall(rf"[{LAT}][{LAT} ,.?!]+[{LAT}]", b["text"].replace("**", "")), key=len, reverse=True)
+    if k in ("p", "r", "warn", "info"): return sorted(re.findall(rf"[{LAT}][{LAT} ,.?!]+[{LAT}]", b["text"].replace("**", "")), key=len, reverse=True)
     if k == "b": return [re.sub(r"\d+\*? |\*", "", " ".join(b["parts"]))]
     return []
 
@@ -85,18 +88,21 @@ def quiz(l, rng):
     ex = l["ex"] or [b["ex"] for b in l["blocks"] if b["k"] == "ex"]
     listen = [x for b in l["blocks"] if b["k"] == "listen" for x in b["items"]]
     signs = [b["lines"] for b in l["blocks"] if b["k"] == "sign"]
-    rev = any(b["k"] == "rev" for b in l["blocks"])
+    rev = any(b["k"] == "rev" for b in l["blocks"]) or cfg.LEVEL != "A1"
+    SIGN = 7 if cfg.LEVEL == "A1" else 6  # پرسیارا ئێکێ یا نیشانا دووێ د ئەزموونا دووماهیێ دا
     text = next((b["de"] for b in l["blocks"] if b["k"] == "z"), "\n".join(f"{x[0]}: {x[1]}" for b in l["blocks"] if b["k"] == "d" for x in b["lines"]))
+    if cfg.LEVEL != "A1":
+        text = "\n\n".join([b["de"] for b in l["blocks"] if b["k"] == "z"] or (["\n".join(x) for x in signs] if l["n"] != 40 else []) + ["\n".join(f"{x[0]}: {x[1]}" for b in l["blocks"] if b["k"] == "d" for x in b["lines"])])
     for i, e in enumerate(ex):
         t = e["t"]
         if t == "sel":
             d = dict(type="choice", q=iso(e["q"]).replace("___", "_____"), options=[iso(o) for o in e["o"]], answer=e["a"])
             if listen and i < len(listen): d.update(type="listen", audio=listen[i])
-            elif l["n"] == 40: d["prompt"] = "\n".join(signs[0] if i < 7 else signs[1]) if i < 8 else text
+            elif l["n"] == 40: d["prompt"] = "\n".join(signs[0] if i < SIGN else signs[1]) if i <= SIGN else text
             elif rev and re.match(r"[A-ZÄÖÜ][^_.\u0620-\u06d5]*\?(?: \(|$)", e["q"]): d.update(prompt=text, q=re.sub(r" \([^)]*\)$", "", e["q"]))
             q.append(d)
         elif t == "gap":
-            if AR.search(e["a"]) or " " in e["a"] or e["q"].count("___") > 1:
+            if AR.search(e["a"]) or " " in e["a"].replace(" / ", "/") or e["q"].count("___") > 1:
                 if AR.search(e["a"]):
                     q.append(dict(type="choice", q="ناڤێ پیتا J ب ئەلمانی چییە؟", options=["جێی", "یۆت", "یا"], answer=1))
                 elif e["a"] == "am um":
@@ -104,13 +110,13 @@ def quiz(l, rng):
                 else:
                     q.append(dict(type="type", q=iso(e["q"]).replace("___", "_____"), options=[], answer=e["a"]))
             else:
-                full = re.sub(r"\s*\([^)]*\)\s*$", "", e["q"]).replace("___", e["a"], 1)
+                full = re.sub(r"\s*\([^)]*\)\s*$", "", e["q"]).replace("___", e["a"].split(" / ")[0], 1)
                 d = dict(type="type", q=iso(e["q"]).replace("___", "_____"), options=[], answer=e["a"])
                 if not AR.search(full) and not re.search(r"[=+]|\(", full): d["explain"] = full
                 q.append(d)
         elif t in ("ord", "de"):
             s = re.sub(r" ([.?!,])", r"\1", " ".join(e["tok"])) if t == "ord" else e["a"][0]
-            if "…" in s: continue
+            if "…" in s or "," in s.split()[0]: continue
             q.append(dict(type="order", q="|".join(re.sub(r"[.?!]$", "", s).split()), options=[], answer=s, prompt=iso(e["ku"] if t == "ord" else e["q"])))
         elif t == "match":
             ps = e["pairs"]
@@ -134,9 +140,9 @@ def quiz(l, rng):
 def main():
     L, out = parse.load(), []
     PG, nz = pages()
-    start = json.loads((HERE / "pages.json").read_text())
+    start = json.loads((WORK / "pages.json").read_text())
     start = {int(k): v for k, v in start.items() if k.isdigit()}
-    start[41] = json.loads((HERE / "pages.json").read_text())["A1"]
+    start[41] = json.loads((WORK / "pages.json").read_text())["A7"]
     for l in L:
         rng = random.Random(l["n"])
         bl = []
@@ -149,7 +155,7 @@ def main():
                 if hit: cur = hit[0]; break
             c["pg"] = cur
             if k == "ex": continue
-            if k in ("p", "r", "warn"): c["text"] = iso(b["text"])
+            if k in ("p", "r", "warn", "info"): c["text"] = iso(b["text"])
             if k in ("w",): c["items"] = [[x[0], iso(x[1]), x[2], laut(wbase(x[0]))] for x in b["items"]]
             if k == "s": c["items"] = [[x[0], iso(x[1]), laut(x[0]) if "€" not in x[0] else ""] for x in b["items"]]
             if k == "n": c["items"] = [[*x, laut(x[1])] for x in b["items"]]
@@ -164,7 +170,8 @@ def main():
         for i in range(len(bl) - 2, -1, -1):  # سەردێڕ دگەل پارچەیا پشتی خۆ یە
             if bl[i]["k"] == "h": bl[i]["pg"] = bl[i + 1]["pg"]
         out.append(dict(n=l["n"], de=l["de"], ku=iso(l["ku"]), pose=l["pose"], goal=[iso(g) for g in l["goal"]], page=a, exPage=max(ex_page(l, a, z, PG, nz), bl[-1]["pg"]), blocks=bl, quiz=quiz(l, rng)))
-    (ROOT / "assets/kurs.json").write_text(json.dumps(dict(version=1, lessons=out), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (ROOT / OUT).parent.mkdir(exist_ok=True)
+    (ROOT / OUT).write_text(json.dumps(dict(version=1, lessons=out, mailPage=start[41], mails=[dict(m, taskKu=iso(m["taskKu"]), tr=iso(m["tr"])) for m in mails.load()]), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     from collections import Counter
     print(len(out), "lessons", Counter(q["type"] for l in out for q in l["quiz"]), min(len(l["quiz"]) for l in out), max(len(l["quiz"]) for l in out))
 

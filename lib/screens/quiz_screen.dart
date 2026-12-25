@@ -31,6 +31,9 @@ class QuizScreen extends StatefulWidget {
   final List<String> partTitles; // بۆ ئەزموونا A1: ناڤێ پشکێ بۆ هەر پرسیارەکێ
   final void Function(BuildContext context, List<bool> results)? onDone;
 
+  /// زمانێ پرسیاران (کتێبا ئینگلیزی د دەمێ فێربوونا ئەلمانی دا ژی دهێتە ڤەکرن)
+  final AppLanguage? lang;
+
   const QuizScreen({
     super.key,
     required this.examId,
@@ -38,6 +41,7 @@ class QuizScreen extends StatefulWidget {
     required this.questions,
     this.partTitles = const [],
     this.onDone,
+    this.lang,
   });
 
   @override
@@ -48,6 +52,8 @@ class _QuizScreenState extends State<QuizScreen> {
   final voice = VoiceService.instance;
   final progress = ProgressService.instance;
   AppLanguage get ui => progress.nativeLang;
+  AppLanguage get tl => widget.lang ?? (progress.targetLang == AppLanguage.english ? AppLanguage.english : AppLanguage.german);
+  bool get en => tl == AppLanguage.english;
 
   int i = 0;
   int? picked;
@@ -95,7 +101,7 @@ class _QuizScreenState extends State<QuizScreen> {
 
   void _play([double rate = 1.0]) {
     final a = q.audio;
-    if (a != null) voice.speakText(a, AppLanguage.german, rate: rate);
+    if (a != null) voice.speakText(a, tl, rate: rate);
   }
 
   static String _norm(String s) =>
@@ -108,11 +114,15 @@ class _QuizScreenState extends State<QuizScreen> {
       };
 
   void _check() {
-    final lang = progress.targetLang;
+    final lang = tl;
     AnswerResult? v;
     switch (q.type) {
       case QType.type:
-        v = judgeAnswer(typeCtrl.text, q.answer.toString(), lang, typed: true, ui: ui);
+        // «although / though»: هەر ئێک ژ وان دروستە
+        for (final a in q.answer.toString().split(' / ')) {
+          final r = judgeAnswer(typeCtrl.text, a, lang, typed: true, ui: ui);
+          if (v == null || (r.accepted && !v.accepted)) v = r;
+        }
       case QType.order:
         v = _norm(order.map((k) => tiles[k]).join(' ')) == _norm(q.answer.toString()) ? const AnswerResult(Verdict.exact) : null;
       case QType.choice || QType.imgchoice || QType.listen:
@@ -258,9 +268,9 @@ class _QuizScreenState extends State<QuizScreen> {
         QType.picture => tr(ui, 'وێنەیێ دروست هەلبژێرە 🖼️', 'Wähle das richtige Bild 🖼️', 'Pick the right picture 🖼️'),
         QType.imgchoice => _phraseOptions
             ? tr(ui, 'کیژ رستە دگەل ڤی وێنەی دگونجیت؟ 🖼️', 'Welcher Satz passt zum Bild? 🖼️', 'Which sentence fits the picture? 🖼️')
-            : tr(ui, 'ئەڤ وێنەیە چییە ب ئەلمانی؟', 'Was ist das auf Deutsch?', 'What is this in German?'),
+            : en ? tr(ui, 'ئەڤ وێنەیە چییە ب ئینگلیزی؟', 'Was ist das auf Englisch?', 'What is this in English?') : tr(ui, 'ئەڤ وێنەیە چییە ب ئەلمانی؟', 'Was ist das auf Deutsch?', 'What is this in German?'),
         QType.listen => tr(ui, 'گوهداری بکە و هەلبژێرە 🎧', 'Hör zu und wähle 🎧', 'Listen and choose 🎧'),
-        QType.type => tr(ui, 'ب ئەلمانی بنڤیسە ⌨️', 'Schreib auf Deutsch ⌨️', 'Write in German ⌨️'),
+        QType.type => en ? tr(ui, 'ب ئینگلیزی بنڤیسە ⌨️', 'Schreib auf Englisch ⌨️', 'Write in English ⌨️') : tr(ui, 'ب ئەلمانی بنڤیسە ⌨️', 'Schreib auf Deutsch ⌨️', 'Write in German ⌨️'),
         QType.order => tr(ui, 'رستێ رێک بێخە 🧩', 'Bilde den Satz 🧩', 'Put the sentence in order 🧩'),
       };
 
@@ -424,7 +434,7 @@ class _QuizScreenState extends State<QuizScreen> {
             style: const TextStyle(fontSize: 20),
             onChanged: (_) => setState(() {}),
             decoration: InputDecoration(
-              hintText: 'Deutsch …',
+              hintText: en ? 'English …' : 'Deutsch …',
               filled: true,
               fillColor: AppColors.card,
               contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
@@ -605,11 +615,11 @@ class _QuizScreenState extends State<QuizScreen> {
           Directionality(
             textDirection: TextDirection.ltr,
             child: Row(children: [
-              SoundButton(size: 40, color: _stateColor, onTap: () => voice.speakText(q.audio ?? correct, AppLanguage.german)),
+              SoundButton(size: 40, color: _stateColor, onTap: () => voice.speakText(q.audio ?? correct, tl)),
               const SizedBox(width: 12),
               Expanded(
                 child: KaraokeText(line,
-                    lang: AppLanguage.german,
+                    lang: tl,
                     color: _stateColor,
                     style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, height: 1.4, color: AppColors.fg)),
               ),

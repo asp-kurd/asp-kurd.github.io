@@ -1,0 +1,212 @@
+# 36 | Giving a Presentation | پێشکێشکرنەک | talk
+> بابەتەکی د ٣–٤ خولەکان دا پێشکێش بکەی؛ بەرسڤا پرسیاران بدەی؛ وێنەیەکی وەسف بکەی
+== پێنج گاڤ | Five steps
+t گاڤ; چ بێژی؟; رستێن ئامادە
+ ١; دەستپێک; Today I'd like to talk about … First, …, then …, and finally …
+ ٢; ئەزموونا من; In my own experience, … / I remember when …
+ ٣; ل وەلاتێ من; Where I come from, things are different / similar: …
+ ٤; باش و خراب + هزرا من; One advantage is that … A disadvantage is that … In my opinion, …
+ ٥; دووماهی; To sum up, … Thank you for listening. Do you have any questions?
+r ژبەر نەکە! بتنێ پەیڤێن سەرەکی بنڤیسە. ئەگەر پەیڤەکێ ژ بیر بکەی: What's the word …? It's a thing that you use for … / I can't think of the word right now.
+== وێنەیەکی وەسف بکە | Describing a photo
+p د ئەزموونا B1 دا تو نێزیکی خولەکەکێ ل سەر وێنەیەکی دئاخڤی:
+t پشک; رستە
+ گشتی; The photo shows a family in a kitchen.
+ ل کیڤە؟; In the foreground / background, … On the left / right, …
+ چ دکەن؟; The woman is cooking, while the children are laying the table.
+ گومان; They look happy. Perhaps it's somebody's birthday.
+ هەست; It reminds me of my grandmother's house.
+w an experience | ئەزموون | e:⭐
+w similar | وەکی ئێک (نێزیک) | e:↔
+w the background | پشتوێنە (پاشیێ) | e:🖼
+w the foreground | پێشیا وێنەی | e:📷
+w remind somebody of | ئینانە بیرێ | e:💭
+w feedback | بەرسڤدان (ل سەر کارەکی) | e:💬
+w take turns | ب نۆرە کرن | e:🔄
+z Today I'd like to talk about this question: should children have pets? First, I'll tell you about myself, then about my country, and finally I'll give you my opinion. When I was a child, I had a cat. Because of her I learned to look after somebody. In Kurdistan animals usually live in the garden or in the village, and not often in a {flat~apartment}. {In Britain~In the US}, on the other hand, a dog is almost a member of the family. One advantage is that children learn to be responsible. A disadvantage is that animals cost time and money. In my opinion, a pet is a good idea if the whole family helps. Thank you for listening. Do you have any questions? | ئەڤرۆ من دڤێت ل سەر ڤێ پرسیارێ بئاخڤم: دڤێت زارۆکان گیانەوەرێن مالێ هەبن؟ پێشی دێ ل سەر خۆ بێژم، پاشی ل سەر وەلاتێ خۆ، و ل دووماهیێ دێ بیر و رایا خۆ دەم. دەمێ ئەز زارۆک، پشیکەکا من هەبوو. ژ بەر وێ ئەز فێر بووم چاڤدێریا کەسەکی بکەم. ل کوردستانێ گیانەوەر پتریا جاران د باخچەی دا یان ل گوندی دژین، و نە گەلەک جاران د شوقەیەکێ دا. ل {بریتانیا~ئەمریکا}، ژ لایێ دی، سە هەما ئەندامەکێ خێزانێیە. لایەنەکێ باش ئەوە کو زارۆک فێری بەرپرسیاریێ دبن. لایەنەکێ خراب ئەوە کو گیانەوەر دەم و پارەی دخوازن. ب دیتنا من گیانەوەر هزرەکا باشە ئەگەر هەمی خێزان هاریکاریێ بکەت. سوپاس بۆ گوهداریێ. پرسیارێن هەوە هەنە؟
+x sel What did the speaker have as a child? | a dog | *a cat | no pet
+x sel What is the disadvantage? | Animals are loud. | Animals are dangerous. | *Animals cost time and money.
+x sel How do you start a presentation? | To sum up, … | *Today I'd like to talk about … | Any questions?
+x sel پەیڤەک نائێتە بیرا تە: | I don't have words. | *I can't think of the word right now. | The word is lost.
+x gap Thank you for ___. (listen) = listening
+x gap The photo ___ two men in an office. (show) = shows
+x gap In the ___ there are some trees. (پاشیێ) = background
+x gap This song reminds me ___ my childhood. = of
+x gap They ___ happy. Perhaps it's a party. (look) = look
+x match similar=وەکی ئێک (نێزیک); feedback=بەرسڤدان; the foreground=پێشیا وێنەی; an experience=ئەزموون
+x ord Do|you|have|any|questions|? | پرسیارێن هەوە هەنە؟
+x ord It|reminds|me|of|my|childhood|. | زارۆکینیا من دئینیتە بیرا من.
+wr سێ رستان بۆ بابەتێ «مۆبایل ل قوتابخانێ» بنڤیسە: دەستپێک، لایەنەکێ باش، هزرا تە. = Today I'd like to talk about phones in schools.#One advantage is that children can call their parents.#In my opinion, students should only use their phones during the break.
+x de ئەڤرۆ من دڤێت ل سەر دو تشتان بئاخڤم. (things) = Today I'd like to talk about two things. / Today I would like to talk about two things.
+
+# 37 | Planning Something Together | پێکڤە پلاندانان | jump
+> دگەل هەڤالەکی پلان دانی؛ پێشنیار، رازیبوون و هەلبژارتن؛ بۆ ئەزموونا ئاخفتنێ
+== رستێن پلاندانانێ | Useful language
+t بۆ چ؟; رستە
+ پێشنیار; What about having it in the park? / How about …?
+ پێشنیار; Why don't we ask …? / We could … / Shall we …?
+ رازی; Good idea! / That sounds great. / I'm happy with that.
+ نەرازی; I'm not sure about that. / The problem is that …
+ هەڤبەرکرن; I'd rather … than … / … would be better because …
+ دابەشکرنا کاری; I'll take care of … Could you …?
+ خلاسکرن; So, we've decided to … / Let's go with …
+r How about / What about + **-ing**: How about **meeting** at six? | I'd rather + کار بێ to: I'd rather **stay** at home.
+w suggest | پێشنیارکرن | e:💡
+w prefer | پتر حەز ژێ کرن | e:👍
+w {organise~organize} | رێکخستن | e:📋
+w borrow | ب ئەمانەت وەرگرتن | e:🤝
+w decide on | بڕیاردان ل سەر | e:✅
+w instead | ل جهێ وێ | e:🔄
+w suitable | گونجای | e:👌
+d
+ Dilin: Our teacher is retiring in June. We should {organise~organize} a party for her. | مامۆستایا مە ل خزیرانێ خانەنشین دبیت. باشترە ئاهەنگەکێ بۆ رێک بێخین.
+ Zana: That sounds great. How about having it in the classroom? | گەلەک باش دیار دکەت. چاوایە ل پۆلێ بکەین؟
+ Dilin: I'm not sure about that. It's quite small. Why don't we go to the park? | ئەز نە یا پشتراستم. پیچەکێ بچویکە. بۆچی ناچینە پارکێ؟
+ Zana: The problem is that it might rain. I'd rather ask the café next door. | ئاریشە ئەوە کو دبیت باران ببارێت. من پتر دڤێت ژ کافێیا تەنشتێ بپرسین.
+ Dilin: Good idea. I'll call them. Could you take care of the present? | هزرەکا باش. ئەز دێ تەلەفۆنێ بۆ وان کەم. دشێی دیاریێ بگریە سەر خۆ؟
+ Zana: Sure. Everybody could give five {pounds~dollars} and bring some food. | بێگومان. هەر ئێک دشێت پێنج {پاوندان~دۆلاران} بدەت و هندەک خوارنێ بینیت.
+ Dilin: So, we've decided: 20 June at four in the café. You buy the present and I write the invitation. | کەواتە مە بڕیار دا: ٢٠ێ خزیرانێ دەمژمێر چار ل کافێیێ. تو دیاریێ دکڕی و ئەز داخوازنامێ دنڤیسم.
+x sel Where will the party be? | in the park | in the classroom | *in the café
+x sel Who will buy the present? | Dilin | *Zana | the teacher
+x sel How about ___ at six? | meet | to meet | *meeting
+x sel I'd rather ___ at home tonight. | *stay | to stay | staying
+x gap Why ___ we ask the others? = don't
+x gap The problem is ___ it might rain. = that
+x gap I'll take ___ of the music. = care
+x gap The park is too far. Let's go to the café ___. (ل جهێ وێ) = instead
+x gap ___ we meet at seven? (پێشنیار) = Shall / Could
+x match suggest=پێشنیارکرن; prefer=پتر حەز ژێ کرن; suitable=گونجای; borrow=ب ئەمانەت وەرگرتن
+x ord How|about|having|it|in|the|park|? | چاوایە ل پارکێ بکەین؟
+x ord I'd|rather|go|by|train|. | من پتر دڤێت ب شەمەندەفەرێ بچم.
+x de بۆچی سوبەهی ئێکدو نەبینین؟ (Why don't we, meet) = Why don't we meet tomorrow?
+x de ئەز دێ خوارنێ گرمە سەر خۆ. (take care of) = I'll take care of the food.
+
+# 38 | Writing for the Exam | نڤیسین بۆ ئەزموونێ | coach
+> ئیمەیلەکێ، گۆتارەکێ و چیرۆکەکێ (هەر ئێک نێزیکی ١٠٠ پەیڤ) بنڤیسی
+== ئەزموون چ دخوازیت؟ | What the exam wants
+t دەق; چاوا؟; پەیڤ
+ ئیمەیل; بەرسڤا هەر چار تێبینیان بدە; نێزیکی ١٠٠
+ گۆتار; پرسیارێن رێکلامێ بەرسڤ بدە، هزرا خۆ بێژە; نێزیکی ١٠٠
+ چیرۆک; ب رستەیا دایی دەست پێ بکە; نێزیکی ١٠٠
+== ئیمەیل | An e-mail
+z Hi Sam, great to hear from you! I'm so happy that you're coming to Duhok in April. That's the best time, because everything is green and it isn't too hot yet. You asked about places to visit. I'd definitely recommend the old town of Amedi, which is built on top of a mountain. We could go there by car on Saturday. About the food: don't worry, my mother already knows that you don't eat meat, and she's planning ten different dishes! You don't need to bring much, just comfortable shoes and a warm jacket for the evening. Let me know when your plane lands and I'll pick you up. See you soon, Dilin | سلاڤ سام، خۆشە کو من نامەیا تە وەرگرت! ئەز گەلەک کەیفخۆشم کو تو ل نیسانێ دێ هێیە دهۆکێ. ئەڤە باشترین دەمە، چونکی هەمی تشت کەسکە و هێشتا نە زێدە گەرمە. تە ل سەر جهێن دیتنێ پرسی. ئەز ب راستی باژێڕکێ کەڤن یێ ئامێدیێ پێشنیار دکەم، یێ ل سەر چیایەکی هاتییە ئاڤاکرن. ئەم دشێین رۆژا شەمبی ب ترومبێلێ بچینە وێرێ. ل دۆر خوارنێ: خەما نەخۆ، دایکا من هەر نوکە دزانیت کو تو گۆشتی ناخۆی، و ئەو پلانا دەه خوارنێن جودا ددانیت! پێدڤی نینە گەلەک تشتان بینی، بتنێ پێلاڤێن راحەت و چاکێتەکێ گەرم بۆ ئێڤارێ. بێژە من کا فرۆکا تە کەنگی دنیشیت و دێ هێمە پێشیا تە. هەتا نێزیک، دلین
+== گۆتار | An article
+z Is a phone the best teacher? When I started learning English, I carried a heavy dictionary everywhere. Today I have it in my pocket, together with thousands of songs, films and people to talk to. On the one hand, that's wonderful, because I can {practise~practice} anywhere, even on the bus. On the other hand, my phone also loves to distract me. One message, and my lesson is over! So what works best? In my opinion, it's a mixture: a good book for the rules, a phone for listening, and a real person for speaking. What about you? How do you learn? | مۆبایل باشترین مامۆستایە؟ دەمێ من دەست ب فێربوونا ئینگلیزی کری، من فەرهەنگەکا گران ل هەمی جهان دگەل خۆ دبر. ئەڤرۆ ئەو د بەریکا من دایە، دگەل هزاران ستران، فیلم و کەسێن ئەز دشێم دگەل بئاخڤم. ژ لایەکی ئەڤە گەلەک خۆشە، چونکی دشێم ل هەمی جهان راهێنانێ بکەم، تا کو د پاسێ دا. ژ لایێ دی، مۆبایلا من حەز دکەت هزرا من بەلاڤ بکەت. ئێک نامە، و دەرسا من خلاس! کەواتە چ باشترین کار دکەت؟ ب دیتنا من تێکەلیەکە: پەرتووکەکا باش بۆ رێسایان، مۆبایلەک بۆ گوهداریێ، و مرۆڤەکێ راستی بۆ ئاخفتنێ. و تو؟ تو چاوا فێر دبی؟
+== چیرۆک | A story
+z As soon as I opened the door, I knew that something was wrong. The lights were off, but I could hear somebody breathing. My heart was beating fast. "Who's there?" I shouted. Nobody answered. I took my umbrella and walked slowly into the living room. Something moved behind the sofa! I was about to run away when two green eyes looked at me. It was a small {grey~gray} cat. I had forgotten to close the window that morning. She came over, sat on my foot and fell asleep. That was three years ago, and she still sleeps there every evening. | هەر کو من دەرگەهـ ڤەکر، من زانی کو تشتەکێ نەدروست هەیە. چرا ڤەمرتی بوون، بەلێ من دەنگێ بێهنا کەسەکی دبهیست. دلێ من ب لەز لێددا. من کرە هەوار: «کی ل وێرێیە؟» کەسێ بەرسڤ نەدا. من شەمسیا خۆ گرت و هێدی چوومە ژوورا روونشتنێ. تشتەک ل پشت قەنەفێ لڤی! ئەز هەر نوکە دا رەڤم دەمێ دو چاڤێن کەسک سەحکرینە من. پشیکەکا بچویک و رەساسی بوو. من سپێدێ ژ بیر کربوو پەنجەرێ بگرم. ئەو هات، ل سەر پێ من روونشت و نڤست. ئەڤە بەری سێ سالان بوو، و هێشتا هەر ئێڤار ل وێرێ دنڤیت.
+w a paragraph | پەرەگراف | e:📄
+w recommend | پێشنیارکرن | e:👍
+w a title | ناڤونیشان (یێ دەقی) | e:📰
+w a mixture | تێکەلی | e:🥣
+w let somebody know | ئاگەهدارکرن | e:📢
+i بەری تەمامکرنێ ٣ خولەکان سەح بکە: ١) هەمی خال هاتینە نڤیسین؟ ٢) دەمێن کاری دروستن؟ ٣) -s ل he / she هەیە؟ ٤) پەرەگراف هەنە؟ ٥) دەستپێک و دووماهی هەنە؟
+x sel When is Sam coming? | in summer | *in April | on Saturday
+x sel What does the writer say is the best way to learn? | only a phone | only a book | *a mixture
+x sel What was behind the sofa? | a burglar | *a cat | an umbrella
+x sel چیرۆک پتریا جاران ب کیژ دەمی دهێت؟ | Present Simple | Future | *Past Simple
+x gap Let me ___ when you arrive. (ئاگەهدارکرن) = know
+x gap I'd definitely ___ this restaurant. (پێشنیارکرن) = recommend
+x gap Great to ___ from you! = hear
+x gap I ___ forgotten to close the window. (بەری) = had
+x gap I was ___ to leave when the phone rang. (هەر نوکە) = about
+wr چیرۆکەکێ (٥–٦ رستە) ب ڤێ رستێ دەست پێ بکە: «When I looked in my bag, I couldn't believe my eyes.» = When I looked in my bag, I couldn't believe my eyes. My phone was gone!#I had used it on the bus ten minutes before. I ran back to the bus stop, but the bus had already left.#While I was standing there, an old man came up to me. "Is this yours?" he asked. I was so happy that I invited him for a coffee.
+x ord I'll|pick|you|up|from|the|airport|. | ئەز دێ ل فرۆکەخانێ هێمە پێشیا تە.
+x match a paragraph=پەرەگراف; a title=ناڤونیشان (یێ دەقی); recommend=پێشنیارکرن; let somebody know=ئاگەهدارکرن
+x de ژ کەرەما خۆ من ئاگەهدار بکە. (let) = Please let me know. / Let me know, please.
+
+# 39 | Real Spoken English | ئینگلیزییا راستی یا ئاخفتنێ | happy
+> question tags و پەیڤێن ئاخفتنێ ب کار بینی؛ گۆتنێن بەربەلاڤ تێبگەهی
+== وەیە، نە؟ | Question tags
+t رستە; دووماهی; رامان
+ It's cold today,; isn't it?; سارە، وەیە نە؟
+ You like tea,; don't you?; حەز ژ چایێ دکەی، وەیە نە؟
+ She didn't call,; did she?; تەلەفۆن نەکر، وەیە نە؟
+ You can swim,; can't you?; دشێی مەلەڤانیێ بکەی، وەیە نە؟
+ They've left,; haven't they?; چووینە، وەیە نە؟
+r بەلێ ➔ دووماهیا **نە**. نە ➔ دووماهیا **بەلێ**. کارێ هاریکار هەمان ئێکە. تایبەت: I'm late, **aren't I**?
+== پەیڤێن ئاخفتنێ | Little words
+t پەیڤ; بۆ چ؟; نموونە
+ actually; راستکرن / د راستیێ دا; Actually, I'm from Duhok, not Erbil.
+ by the way; بابەتەکێ نوو; By the way, how's {your mum~your mom}?
+ anyway; زڤڕین بۆ بابەتی; Anyway, as I was saying …
+ I mean; شرۆڤەکرن; It's nice. I mean, it's small but nice.
+ you know; دزانی; It was, you know, a bit strange.
+ to be honest; ب راستی; To be honest, I don't like it.
+ kind of; پیچەکێ; I'm kind of tired.
+! actually نە «نوکە»یە! نوکە = now / currently. actually = د راستیێ دا.
+== گۆتن | Idioms
+t گۆتن; پەیڤ ب پەیڤ; رامان
+ It's a piece of cake.; شەقەکێ کێکیە; گەلەک ب ساناهیە
+ I'm under the weather.; ل بن کەشیمە; پیچەکێ نەساخم
+ Break a leg!; پێ خۆ بشکێنە!; هیڤیدارم سەربکەڤی!
+ It costs an arm and a leg.; دەست و پێیەکی دکەت; گەلەک گرانە
+ Better late than never.; درەنگ ژ چ جاران باشترە; درەنگ بیت ژ نەبوونێ باشترە
+ Practice makes perfect.; راهێنان تەمام دکەت; ب راهێنانێ مرۆڤ دبیتە وەستا
+ I'll keep my fingers crossed.; تبلێن خۆ دێ ل سەر ئێک گرم; هیڤیا سەرکەفتنێ بۆ تە دخوازم
+d
+ Hamid: You look worried. You've got your exam tomorrow, haven't you? | تو یا ب خەم دیار دکەی. سوبەهی ئەزموونا تەیە، وەیە نە؟
+ Huda: Yes! To be honest, I'm kind of scared. | بەلێ! ب راستی ئەز پیچەکێ یا ترسیایم.
+ Hamid: Come on, you've studied for months. It'll be a piece of cake! | دێ وەرە، تە چەند هەیڤان خواندییە. دێ گەلەک ب ساناهی بیت!
+ Huda: What if I forget everything? | ئەگەر هەمی تشتان ژ بیر بکەم؟
+ Hamid: Then take a deep breath and start with the easy questions. I'll keep my fingers crossed. By the way, have you eaten yet? | هنگێ بێهنەکا کویر بکێشە و ب پرسیارێن ب ساناهی دەست پێ بکە. هیڤیا سەرکەفتنێ بۆ تە دخوازم. راستی، تە خوارن خوارییە؟
+ Huda: Actually, no. I completely forgot! | د راستیێ دا نەخێر. من ب تەمامی ژ بیر کر!
+x sel Why is Huda worried? | {She's ill.~She's sick.} | *She has an exam tomorrow. | She has eaten too much.
+x sel "It's a piece of cake" means: | It's delicious. | It's expensive. | *It's very easy.
+x sel You're from Zakho, ___? | isn't it | don't you | *aren't you
+x sel بابەتەکێ نوو دەست پێ دکەی: | Actually | *By the way | I mean
+x gap It's hot today, isn't ___? = it
+x gap You don't smoke, ___ you? = do
+x gap ___ makes perfect. = Practice
+x gap Better late than ___. = never
+x gap She can drive, ___ she? = can't
+x match actually=د راستیێ دا; by the way=راستی (بابەتەکێ نوو); to be honest=ب راستی; kind of=پیچەکێ
+x ord You|like|tea|,|don't|you|? | تو حەز ژ چایێ دکەی، وەیە نە؟
+x ord To|be|honest|,|I|don't|like|it|. | ب راستی ئەز حەز ژێ ناکەم.
+x de سارە، وەیە نە؟ (It's) = It's cold, isn't it?
+x de ب راستی ئەز نزانم. (To be honest) = To be honest, I don't know.
+
+# 40 | Final Test B1 | ئەزموونا دووماهیێ یا B1 | fire
+> ئەزموونەکا نموونەیی یا B1 ب هەر چار بەشان تەمام بکەی
+p ئەڤ ئەزموونە ب شێوازێ ئەزموونێن B1 هاتییە چێکرن: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە (نێزیکی ١٢٠ خولەکان) و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
+== بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Listening
+p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
+h Good morning, this is Radio West with the traffic news. Due to a fallen tree, the main road between Oldfield and Linden is closed. The {fire service~fire department} expects it to open again around noon. Drivers should use the {motorway~highway} instead.
+h Hi Bnar, it's Petra from the sports club. You asked if there were any places left on the swimming course. I'm afraid Monday is full. However, because so many people have signed up, we've decided to offer a second course on Thursday evenings. Please let me know by Friday if you'd like to join.
+h Welcome to the city museum. Our tour takes about an hour. You can take photos, but please don't use a flash. If you have some time after the tour, I'd recommend our café in the garden. If you show your ticket there, you'll get {ten per cent~ten percent} off.
+h I came to this country when I was nineteen. At first I worked in a kitchen, although I had always wanted to be a teacher. After I had passed my language exam, I was finally able to go to university. Now I teach {maths~math}. I always tell my students: don't give up, even if it takes a long time.
+h According to a new survey, young people are drinking less coffee than they used to. Tea has become more popular instead. The main reason they give is that they can't sleep well after drinking coffee. Among people over sixty, however, almost nothing has changed.
+x sel 1. What should drivers do? | wait until noon | *take another road | call the {fire service~fire department}
+x sel 2. Why is there a second course? | The teacher is ill. | Monday {was cancelled~was canceled}. | *Many people wanted to join.
+x sel 3. What do you get with your ticket? | *cheaper food and drinks | a free photo | a second tour
+x sel 4. What is the man's job now? | a cook | *a teacher | a student
+x sel 5. Why do many young people drink less coffee? | It's too expensive. | They don't like the taste. | *They sleep badly after it.
+== بەشێ ٢: خواندن (٢٥ خال، ٥ بۆ هەر ئێکێ) | Reading
+sign Library rules|Food and drink only in the entrance area|Books can be borrowed for four weeks and renewed once|Late books cost {50p~50 cents} a day
+sign {Lift~Ride} wanted!|I travel from Linden to the city {centre~center} Mon – Fri at 6:30 am|Happy to share the cost of {petrol~gas}, non-smoker|Call Huda: {020 5550 1234~555-0134}
+z Metin Aslan used to work in a bank. He earned good money, wore a suit every day and always had his phone in his hand. When he was thirty-eight, he became ill and his doctor told him to change his life. "At first I was angry with the doctor," he remembers. But then he took six months off and helped his uncle, who repairs old furniture. Those six months have turned into six years. Today Metin runs the workshop on his own. He earns much less than he used to; even so, he doesn't want to go back. "When I look at a finished table in the evening, I know what I've done that day. In the bank I never knew." | -
+x sel 6. You can eat anywhere in the library. | true | *false
+x sel 7. Huda wants to pay part of the cost. | *true | false
+x sel 8. Metin changed his job because he didn't earn enough. | true | *false
+x sel 9. Metin has worked with furniture for six years. | *true | false
+x sel 10. Metin would like to work in a bank again. | true | *false
+== بەشێ ٣: نڤیسین (٢٥ خال) | Writing
+p **ئا) ئیمەیلەک بۆ هەڤالەکی (نێزیکی ١٠٠ پەیڤ).** تو ژ دو هەیڤان وەرە ل باژێڕەکێ نوو دژی. ١) بێژە باژێڕ چاوانە. ٢) بێژە چ ب دلێ تەیە و چ نە، و بۆچی. ٣) هەڤالێ خۆ داخواز بکە و دەمەکی پێشنیار بکە.
+wr ئیمەیلا تە: = Hi Dilin,#I've been living in {York~Portland} for two months now. The city isn't very big, but it's beautiful and there are lots of parks. What I like most is that I can walk to work. The only problem is that I don't know many people yet, so I sometimes feel a bit lonely.#Why don't you come and visit me? I'm free on the second weekend in June. We could go for a walk along the river and I'll cook something special. Let me know soon!#Love,#…
+p **ب) چیرۆکەک (نێزیکی ١٠٠ پەیڤ).** ب ڤێ رستێ دەست پێ بکە: «It was raining when I found the old key.»
+wr چیرۆکا تە: = It was raining when I found the old key. It was lying on the ground in front of our house, and it looked very old. I had never seen it before, so I showed it to my grandfather.#He went white and sat down. "I lost this key sixty years ago," he said. "It opens a box that belonged to my mother." We went up to the roof together and found the box under some old clothes. Inside there was only one thing: a photo of a young woman who looked exactly like me.
+t خالدان; خال
+ هەمی خال هاتینە نڤیسین; ٨
+ رێکخستن: پەرەگراف، گرێدان، دووماهی; ٧
+ دەمێن کاری و پەیڤ دروستن; ١٠
+== بەشێ ٤: ئاخفتن (٢٥ خال) | Speaking
+p **ئا) پرسیار (٥ خال).** Tell us about your home town. · What do you enjoy doing in your free time? · What did you do last weekend?
+p **ب) وێنەیەکی وەسف بکە (٨ خال).** وێنەیەکی خێزانی د مۆبایلا خۆ دا ڤەکە و خولەکەکێ ل سەر بئاخڤە ب رستێن وانا ٣٦.
+p **پ) پێکڤە پلان بکەن (٧ خال).** هەڤالەک ل نەخۆشخانێیە: چ دیاری باشترە؟ a book · flowers · fruit · a game · headphones.
+p **ت) گەنگەشە (٥ خال).** Is it better to live in a city or in the country? Why?
+t بەش; نموونە
+ ئا; I enjoy {playing football~playing soccer}, but I haven't had much time lately.
+ ب; The photo shows my family at Newroz. In the background you can see the mountains.
+ ب; They look happy. It reminds me of my childhood.
+ پ; How about flowers? – I'm not sure. Some hospitals don't allow them.
+ پ; I'd rather take a book because he'll have a lot of time to read.
+ ت; It depends. If you have children, the country might be better.

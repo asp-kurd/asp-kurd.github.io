@@ -5,6 +5,7 @@ import 'chat_screen.dart';
 
 import '../data/curriculum.dart';
 import '../models.dart';
+import '../services/app_settings.dart';
 import '../services/progress_service.dart';
 import '../services/voice_service.dart';
 import '../services/backend.dart';
@@ -17,6 +18,9 @@ import 'onboarding_screen.dart';
 import 'settings_screen.dart';
 import 'social_links.dart';
 import 'path_view.dart' show FinishedSectionScreen;
+import 'piko_wear_screen.dart';
+import 'pro_screen.dart';
+import 'widgets/piko_wear.dart';
 import 'stats_section.dart';
 
 class ProfileScreen extends StatelessWidget {
@@ -64,7 +68,7 @@ class ProfileScreen extends StatelessWidget {
                   const SizedBox(width: 14),
                   Expanded(
                     child: Column(children: [
-                      const EmojiPic('👑', size: 34),
+                      if (Pro.crown) const Padding(padding: EdgeInsets.only(bottom: 4), child: SuperChip(size: 14)) else const EmojiPic('👑', size: 34),
                       FittedBox(
                         fit: BoxFit.scaleDown,
                         child: Text(nm, style: TextStyle(fontFamily: 'Sarchia', fontSize: 30, height: 1.25, fontWeight: FontWeight.bold, color: AppColors.fg)),
@@ -136,6 +140,13 @@ class ProfileScreen extends StatelessWidget {
               title: 'کاراکتەرێ من: ${MascotChar.forUser().name}',
               subtitle: 'بگوهۆڕە',
               onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const CharacterPickerScreen())),
+            ),
+            const SizedBox(height: 12),
+            RowCard(
+              leading: Image.asset('assets/piko/wear/${PikoWear.current?.id ?? 'crown'}.webp', width: 54, height: 54, fit: BoxFit.contain),
+              title: tr(n, 'جلکێن پیکۆی', 'Outfits für Piko', 'Piko’s outfits'),
+              subtitle: tr(n, 'تاج، جەمەدانی، چاڤک …', 'Krone, Turban, Brille …', 'Crown, turban, shades …'),
+              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const PikoWearScreen())),
             ),
             // 📚 بەشێن تەمامکری (ژ رێکێ هاتنە ڤێرێ)
             ListenableBuilder(
@@ -301,7 +312,7 @@ class ProfileScreen extends StatelessWidget {
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
               decoration: BoxDecoration(color: AppColors.chip, borderRadius: BorderRadius.circular(20)),
-              child: Text('asp 2.25', textDirection: TextDirection.ltr,
+              child: Text('asp 3', textDirection: TextDirection.ltr,
                   style: TextStyle(color: AppColors.fg60, fontWeight: FontWeight.bold, letterSpacing: 0.5)),
             ),
           ),

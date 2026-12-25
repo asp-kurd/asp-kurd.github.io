@@ -1,0 +1,285 @@
+# 1 | The Train Had Already Left | شەمەندەفەر چووبوو: Past Perfect | wave
+> بێژی کیژ رویدان بەری یا دی قەومییە؛ had + شێوازێ سێیێ ب کار بینی
+== ب خێر بێی بۆ ئاستا B1 | Welcome
+p د B1 دا تو سەربەخۆ دبی: دێ چیرۆکان ڤەگێڕی، بیر و رایێن خۆ بپارێزی و دەقێن راستی تێبگەهی. ئەم ب چیرۆکان دەست پێ دکەین: چ بەری چ قەومی؟
+b When we arrived,|the train|*had already left. = دەمێ ئەم گەهشتین، شەمەندەفەر هەر نوکە چووبوو.
+t بەری (Past Perfect); پاشی (Past Simple)
+ I **had forgotten** my keys.; I **couldn't** get in.
+ She **had studied** hard.; She **passed** the exam.
+ The film **had started**.; We **missed** the beginning.
+r had + شێوازێ سێیێ بۆ هەمی کەسان ئێکە: I had seen، she had seen. کورت: I'**d** seen. نە: I **hadn't** seen.
+t پەیڤ; نموونە; رامان
+ before; I had never flown before that day.; بەری وێ رۆژێ
+ after; After he had eaten, he went out.; پشتی کو
+ by the time; By the time I got there, they had gone.; هەتا ئەز گەهشتیم
+ because; I was tired because I hadn't slept.; چونکی
+w {realise~realize} | پێ حەسیان | e:💡
+w a burglar | دز (یێ مالان) | e:🕵
+w lock | کلیلکرن | e:🔒
+w relieved | دل ئارام بوون | e:😌
+w scared | ترسیای | e:😱
+w whisper | ب پستەپست گۆتن | e:🤫
+z It was after midnight when Huda got home. The front door was open, although she had locked it that morning. Her heart started to beat faster. Had somebody broken in? She took her phone and whispered to her brother, "I think there's a burglar in my {flat~apartment}." Then she heard a noise in the kitchen. She walked slowly towards the door and turned on the light. "Surprise!" shouted twenty voices. Her friends had made a cake, and her brother had given them his key. She had completely forgotten her own birthday! | پشتی نیڤا شەڤێ بوو دەمێ هودا هاتیە مال. دەرگەهێ پێشیێ ڤەکری بوو، هەرچەندە وێ سپێدێ کلیل کربوو. دلێ وێ زووتر لێدا. کەسەک شکاندبوو و هاتبوو ژوور؟ وێ مۆبایل گرت و ب پستەپست گۆتە برایێ خۆ: «هزر دکەم دزەک د شوقا من دایە.» پاشی دەنگەک ل مەتبەخێ بهیست. هێدی چوو بەرەڤ دەرگەهی و چرا هەلکر. بیست دەنگان کرە هەوار: «سۆپرایز!» هەڤالێن وێ کێکەک چێکربوو، و برایێ وێ کلیلا خۆ دابوو وان. وێ ب تەمامی رۆژبوونا خۆ ژ بیر کربوو!
+s I {realised~realized} that I had left my phone on the bus. | ئەز پێ حەسیام کو من مۆبایلا خۆ د پاسێ دا هێلابوو.
+s He was relieved because nothing had happened. | دلێ وی ئارام بوو چونکی چ نەقەومیبوو.
+i د چیرۆکان دا هەمی رویدانان ب Past Perfect نەبێژە! بتنێ یێن **بەری** رویدانا سەرەکی. یێن دی هەمی ب Past Simple.
+x sel Why was the door open? | A burglar had broken in. | *Her friends had come in. | She had forgotten to lock it.
+x sel Who had given them the key? | Huda | a burglar | *her brother
+x sel By the time I arrived, they ___. | eat | *had eaten | have eaten
+x sel She was tired because she ___ well. | didn't slept | hasn't slept | *hadn't slept
+x gap I ___ never seen snow before that day. = had
+x gap After he had ___ his homework, he went out. (finish) = finished
+x gap When I got to the shop, it had already ___. (close) = closed
+x gap She ___ her keys, so she couldn't get in. (lose, بەری) = 'd lost / had lost
+x gap He ran because he ___ scared. (be) = was
+x match lock=کلیلکرن; relieved=دل ئارام بوون; whisper=ب پستەپست گۆتن; a burglar=دز (یێ مالان)
+x ord The|film|had|already|started|. | فیلمی هەر نوکە دەست پێ کربوو.
+x ord I|had|never|flown|before|. | بەری وێ ئەز چ جاران نەفڕیبووم.
+x de من کلیلێن خۆ ژ بیر کربوون. = I had forgotten my keys. / I'd forgotten my keys.
+x de دەمێ ئەم گەهشتین، ئەو چووبوون. (arrive, leave) = When we arrived, they had left. / When we arrived, they had already left.
+
+# 2 | My Uncle, Who Lives in Duhok, … | مامێ من، یێ ل دهۆکێ دژیت: whose، which | think
+> زانیاریێن زێدە ب فاریزەیێ بدەی؛ whose و which ب کار بینی
+== پێدڤی یان زێدە؟ | Defining or extra information
+t جۆر; نموونە; رامان
+ پێدڤی (بێ فاریزە); The man who called is my uncle.; کیژ زەلام؟ یێ تەلەفۆن کری
+ زێدە (ب فاریزە); My uncle, who lives in Duhok, called.; ناڤبەرەکە، دشێی ژێ ببەی
+r د رستا زێدە دا **that** ناهێت، و who / which نابیت بهێنە ژێبرن: My car, **which** is ten years old, still runs well.
+t پەیڤ; بۆ; نموونە
+ who; کەسان; Avin, who is a nurse, helped us.
+ which; تشتان; The book, which I bought in Erbil, is great.
+ whose; یێ وی / وێ; That's the man whose car was stolen.
+ where; جهان; Zakho, where I was born, has a famous bridge.
+ which; هەمی رستە; He called me, which made me happy.
+s The teacher whose class I enjoyed most was Mr Hill. | مامۆستایێ من ژ هەمییان پتر حەز ژ دەرسا وی دکر مستەر هیل بوو.
+s She passed the exam, which surprised everyone. | ئەو ژ ئەزموونێ دەرچوو، ئەڤە بۆ هەمییان سۆپرایز بوو.
+w a bridge | پر | v:bridge
+w ancient | گەلەک کەڤن (دیرۆکی) | e:🏛
+w a legend | ئەفسانە | e:📜
+w surprise | سۆپرایزکرن | v:gift
+w belong to | یێ کەسەکی بوون | e:🔑
+w nearby | ل نێزیک | e:📍
+z Zakho, which is a small city near the border, is known for the Delal Bridge. The bridge, whose stones are huge, is more than a hundred {metres~meters} long, and nobody knows exactly who built it. There is an old legend about it, which every child in the city has heard. Today families come here on Fridays, when the weather is good, to have a picnic by the river. My grandfather, who has lived nearby all his life, says the same thing every time: "People come and go, but the bridge stays." | زاخۆ، کو باژێڕەکێ بچویکە ل نێزیکی سنووری، ب پرا دەلال یێ ب ناڤ و دەنگە. پر، یا بەرێن وێ مەزن، پتر ژ سەد مەتران درێژە، و کەس ب دروستی نزانیت کێ ئاڤاکرییە. ئەفسانەیەکا کەڤن ل سەر هەیە، یا هەر زارۆکەکێ باژێڕی بهیستی. ئەڤرۆ خێزان رۆژێن ئەینی، دەمێ کەش یێ خۆش بیت، دهێنە ڤێرێ دا ل بەر رووباری سەیرانێ بکەن. باپیرێ من، یێ هەمی ژیانا خۆ ل نێزیک ژیای، هەر جار هەمان تشتی دبێژیت: «مرۆڤ دهێن و دچن، بەلێ پر دمینیت.»
+x sel What is Zakho known for? | its river | its food | *its bridge
+x sel Who built the bridge? | the grandfather | *Nobody knows exactly. | the city
+x sel That's the woman ___ son is in my class. | who | which | *whose
+x sel کیژ دروستە؟ | My phone, that is new, broke. | *My phone, which is new, broke. | My phone, who is new, broke.
+x gap Erbil, ___ I studied, is a big city. = where
+x gap He forgot my birthday, ___ made me sad. = which
+x gap My aunt, ___ is a doctor, lives in Germany. = who
+x gap The man ___ house we bought was very kind. = whose
+x gap This bag belongs ___ Dilin. = to
+x match ancient=گەلەک کەڤن (دیرۆکی); a legend=ئەفسانە; nearby=ل نێزیک; belong to=یێ کەسەکی بوون
+x ord That's|the|man|whose|car|was|stolen|. | ئەڤە ئەو زەلامە یێ ترومبێلا وی هاتییە دزین.
+x ord He|called|me|,|which|made|me|happy|. | وی تەلەفۆن بۆ من کر، و ئەڤێ ئەز کەیفخۆش کرم.
+x de خویشکا من، یا ل بەرلینێ دژیت، دکتۆرە. = My sister, who lives in Berlin, is a doctor.
+x de ئەو ژنا کوڕێ وێ د پۆلا من دایە … (the woman) = the woman whose son is in my class
+
+# 3 | I've Been Waiting for an Hour | ئەڤە دەمژمێرەکە ئەز ل هیڤیێ: Present Perfect Continuous | think
+> بێژی تشتەک چەندە بەردەوامە؛ Present Perfect Simple و Continuous ژ ئێک جودا بکەی
+== have been + ing | How long has it been going on?
+b I|*have been waiting|for an hour. = ئەڤە دەمژمێرەکە ئەز ل هیڤیێ.
+t شێواز; گرنگی ل سەر چیە؟; نموونە
+ Continuous; ماوە، چالاکی; I've been reading this book all day.
+ Simple; ئەنجام، ژمارە; I've read 100 pages.
+t پرسیار; بەرسڤ
+ How long have you been learning English?; For two years.
+ Why are you so dirty?; I've been working in the garden.
+ How many e-mails have you written?; I've written twenty.
+r know، be، have (هەبوون)، like د Continuous دا ناهێن: I**'ve known** her for years. (نە: I've been knowing)
+s It's been raining since this morning. | ژ سپێدێ وەرە باران دبارێت.
+s You look tired. Have you been working too hard? | تو یێ ماندی دیار دکەی. تە زێدە کار کرییە؟
+s She's been looking for a job for months. | ئەڤە چەند هەیڤن ئەو ل کارەکی دگەڕیت.
+w recently | ل ڤێ دووماهیێ | e:📅
+w lately | ل ڤان رۆژان | e:🗓
+w all day | هەمی رۆژێ | e:🌞
+w {practise~practice} | راهێنان کرن | e:🎸
+w improve | باشتر کرن / بوون | e:📈
+w exhausted | گەلەک ماندی | e:😩
+d
+ Zana: Sorry I'm late! Have you been waiting long? | ببوورە ئەز درەنگ مام! تو دەمەکێ درێژە ل هیڤیێیی؟
+ Dilin: Only since quarter to six. What have you been doing? | بتنێ ژ شەش کێم چارێک وەرە. تە چ دکر؟
+ Zana: I've been trying to fix my bike. I've been working on it since lunch. | من هەول دا پایسکلا خۆ چاک بکەم. ژ نیڤرۆ وەرە ئەز کار ل سەر دکەم.
+ Dilin: And have you fixed it? | و تە چاک کر؟
+ Zana: No! I've broken two more things. | نەخێر! من دو تشتێن دی ژی شکاندن.
+x sel How long has Dilin been waiting? | since lunch | *since 5:45 | since six o'clock
+x sel Has Zana fixed the bike? | Yes, he has. | *No, he hasn't. | He didn't try.
+x sel I ___ for you since two o'clock! | wait | am waiting | *have been waiting
+x sel I've ___ three cups of coffee today. | been drinking | *drunk | drank
+x gap It has ___ snowing all day. = been
+x gap How long have you been ___ here? (work) = working
+x gap She has ___ five letters this morning. (write) = written
+x gap They've been living here ___ 2019. = since
+x gap I've ___ him for ten years. (know) = known
+x match recently=ل ڤێ دووماهیێ; improve=باشتر کرن / بوون; exhausted=گەلەک ماندی; all day=هەمی رۆژێ
+x ord How|long|have|you|been|learning|English|? | ژ کەنگی وەرە تو فێری ئینگلیزی دبی؟
+x ord It's|been|raining|since|this|morning|. | ژ سپێدێ وەرە باران دبارێت.
+x de ئەڤە سێ سالە ئەز فێری ئینگلیزی دبم. = I've been learning English for three years. / I have been learning English for three years.
+x de تە چ دکر؟ (ل ڤان رۆژان) = What have you been doing? / What have you been doing lately?
+
+# 4 | Getting On with People | لێکهاتن دگەل خەلکی | gift
+> خوویێ کەسان ب هویری وەسف بکەی؛ ل سەر پەیوەندیان ب کارێن دو پەیڤی بئاخڤی
+== خوو | Personality
+t باش; رامان; بەروڤاژی; رامان
+ generous; دەستڤەکری; mean / selfish; دەستگرتی / خۆپەرست
+ patient; بێهنفرەهـ; impatient; بێهنتەنگ
+ brave; ب جەرگ; cowardly; ترسنۆک
+ reliable; جهێ باوەریێ; unreliable; نەجهێ باوەریێ
+ polite; ب رێز; rude; بێ رێز
+ modest; خۆ مەزن ناکەت; arrogant; خۆمەزن
+ confident; باوەری ب خۆ هەیە; shy; شەرمین
+s She's one of the most reliable people I know. | ئەو ئێک ژ وان کەسانە یێن ئەز پتر پشتا خۆ پێ گرێ ددەم.
+== پەیوەندی ب phrasal verbs | Relationships
+t کار; رامان; نموونە
+ get on (well) with; لێکهاتن; I get on well with my colleagues.
+ fall out with; زیزبوون دگەل; He fell out with his brother.
+ make up; پێکهاتن; They argued, but they made up.
+ look up to; رێز لێ گرتن; I look up to my father.
+ let somebody down; نائومێدکرن; You promised! Don't let me down.
+ rely on; پشت پێ گرێدان; You can rely on her.
+ grow up; مەزنبوون; I grew up in a village.
+ break up with; ژێکڤەبوون; She broke up with him.
+w an argument | هەڤڕکی، شەڕێ دەڤی | e:💥
+w trust | باوەری پێ ئینان | e:🤝
+w support | پشتەڤانیکرن | e:💪
+w jealous of | ب چاڤکێشی (حەسویدی) | e:😒
+w {apologise~apologize} | داخوازا لێبۆرینێ کرن | e:🙏
+w a secret | نهێنی | e:🤫
+z What makes a good friendship? We asked three people. Huda, 24: "A good friend listens without giving advice straight away." Metin, 41: "For me honesty is the most important thing. My best friend tells me things I don't want to hear." Samad, 67: "I've known my friend Hamid for fifty years. We've fallen out many times, but we've always made up. That's the secret: don't be too proud to {apologise~apologize} first." | هەڤالینیەکا باش ب چ دهێتە چێکرن؟ مە ژ سێ کەسان پرسی. هودا، ٢٤ سالی: «هەڤالەکێ باش گوهداریێ دکەت بێی کو ئێکسەر شیرەتان بدەت.» مەتین، ٤١ سالی: «بۆ من راستگۆیی ژ هەمییان گرنگترە. هەڤالێ من یێ هەرە باش تشتێن من نەڤێن ببهیزم دبێژیتە من.» سەمەد، ٦٧ سالی: «ئەز پێنجی سالە هەڤالێ خۆ حەمیدی دنیاسم. گەلەک جاران ئەم زیز بووینە، بەلێ هەردەم ئەم پێکهاتینە. نهێنی ئەڤەیە: خۆ زێدە مەزن نەکە کو پێشیێ داخوازا لێبۆرینێ بکەی.»
+x sel What's most important for Metin? | patience | *honesty | money
+x sel What is Samad's advice? | Never argue. | Give advice quickly. | *{Apologise~Apologize} first.
+x sel He never pays for anything. He's ___. | generous | modest | *mean
+x sel They argued, but they ___ up the next day. | grew | *made | fell
+x gap I get on well ___ my {neighbours~neighbors}. = with
+x gap You can always rely ___ me. = on
+x gap I ___ up in a small town. (grow) = grew
+x gap Don't let me ___! I need your help. = down
+x gap He always says please and thank you. He's very ___. (ب رێز) = polite
+x match patient=بێهنفرەهـ; selfish=خۆپەرست; reliable=جهێ باوەریێ; a secret=نهێنی
+x ord I|get|on|well|with|my|colleagues|. | ئەز دگەل هەڤکارێن خۆ باش لێک دهێم.
+x ord You|can|always|rely|on|her|. | تو هەردەم دشێی پشتا خۆ ب وێ گرێبدەی.
+x de ئەز دگەل برایێ خۆ باش لێک دهێم. = I get on well with my brother. / I get along well with my brother.
+x de راستگۆیی گەلەک گرنگە. = Honesty is very important.
+
+# 5 | She Said That … Reported Speech | وێ گۆت کو …: گۆتنا ڤەگوهاستی | talk
+> گۆتنا کەسەکێ دی ڤەگێڕی؛ دەمان دروست پاش بێخی
+== دەم گاڤەکێ دزڤڕیت | One step back
+t راستەوخۆ; ڤەگوهاستی
+ "I **am** tired."; She said (that) she **was** tired.
+ "I **work** here."; He said he **worked** there.
+ "I'm **waiting**."; She said she **was waiting**.
+ "I **have finished**."; He said he **had finished**.
+ "I **saw** her."; He said he **had seen** her.
+ "I **will** call you."; She said she **would** call me.
+ "I **can** help."; He said he **could** help.
+ "I **must** go."; She said she **had to** go.
+r کەس و دەم ژی دگوهۆڕن: my ➔ her، here ➔ there، today ➔ that day، tomorrow ➔ the next day، yesterday ➔ the day before.
+! **say** و **tell**: She **said** (that) … (بێ کەس). She **told me** (that) … (ب کەس). نە: She said me ✗
+s He told me that he was moving to {Leeds~Denver}. | وی گۆتە من کو دێ چیتە {لیدزێ~دێنڤەرێ}.
+s They said they had already eaten. | وان گۆت کو وان هەر نوکە خواربوو.
+== کارێن گۆتنێ | Reporting verbs
+t کار; نموونە; رامان
+ promise; He promised to help.; سۆز دا
+ admit; She admitted that she was wrong.; دان پێ دا
+ explain; He explained why he was late.; شرۆڤە کر
+ suggest; She suggested going by train.; پێشنیار کر
+ refuse; He refused to answer.; رەتکر
+ agree; They agreed to wait.; رازی بوون
+w promise | سۆزدان | e:🤞
+w admit | دان پێ دان | e:🙋
+w refuse | رەتکرن | e:✋
+w gossip | گۆتگۆتک | e:🗣
+w exactly | ب تەمامی، ب دروستی | e:🎯
+w mention | ئینانە سەر زمانی | e:💬
+d
+ Bnar: I saw Samad yesterday. He said he was looking for a new job. | دوهی من سەمەد دیت. گۆت کو ئەو ل کارەکێ نوو دگەڕیت.
+ Hamid: Really? He told me last week that he loved his job! | ب راستی؟ حەفتیا بۆری گۆتە من کو ئەو حەز ژ کارێ خۆ دکەت!
+ Bnar: He said his boss had changed all the rules. | گۆت کو رێڤەبەرێ وی هەمی رێسا گوهۆڕینە.
+ Hamid: Did he say when he would leave? | وی گۆت کا دێ کەنگی دەرکەڤیت؟
+ Bnar: No, and he asked me not to tell anybody. Oh! | نەخێر، و داخواز ژ من کر کو نەبێژمە کەسێ. ئۆ!
+x sel What is Samad looking for? | a new boss | *a new job | new rules
+x sel She ___ me that s{he was ill~he was sick}. | said | *told | spoke
+x sel "I will help you." – He said he ___ help me. | will | can | *would
+x sel "I'm hungry." – She said she ___ hungry. | is | *was | had
+x gap "I can swim." – He said he ___ swim. = could
+x gap "I have lost my key." – She said she ___ lost her key. = had
+x gap He ___ to help me, and he did. (promise) = promised
+x gap They told ___ that the shop was closed. (مە) = us
+x gap "I live here." – He said he lived ___. = there
+x match admit=دان پێ دان; refuse=رەتکرن; exactly=ب تەمامی; mention=ئینانە سەر زمانی
+x ord She|said|that|she|was|tired|. | وێ گۆت کو یا ماندیە.
+x ord He|told|me|that|he|was|moving|. | وی گۆتە من کو دێ مالێ ڤەگوهێزیت.
+x de وی گۆت کو ئەو یێ نەساخە. (ill) = He said that {he was ill~he was sick}. / He said {he was ill~he was sick}.
+x de وێ گۆتە من کو دێ تەلەفۆنێ کەت. (call) = She told me that she would call. / She told me she would call.
+
+# 6 | He Asked Me If … | وی ژ من پرسی کا …: پرسیار و داخوازێن ڤەگوهاستی | talk
+> پرسیار و داخوازێن کەسەکێ دی ڤەگێڕی؛ ئاریشەیان ب هێمنی چارەسەر بکەی
+== پرسیارێن ڤەگوهاستی | Reported questions
+t راستەوخۆ; ڤەگوهاستی
+ "Where do you live?"; She asked me where I **lived**.
+ "What are you doing?"; He asked me what I **was doing**.
+ "Are you married?"; They asked me **if** I was married.
+ "Did you call?"; She asked **if** I had called.
+r رێزا رستا **ئاسایی** (کەس بەری کاری)، بێ do / does / did، و بێ نیشانا پرسیارێ: He asked where I **lived**. (نە: where did I live)
+== داخواز و فەرمان | Requests and orders
+t راستەوخۆ; ڤەگوهاستی
+ "Please sit down."; She **asked me to sit** down.
+ "Turn it off!"; He **told me to turn** it off.
+ "Don't touch it!"; She **told us not to touch** it.
+b She|*asked|me|to help her. = وێ داخواز ژ من کر هاریکاریا وێ بکەم.
+s The police officer asked me what I had seen. | پۆلیسی ژ من پرسی کا من چ دیتبوو.
+s My mother told me not to worry. | دایکا من گۆتە من خەما نەخۆم.
+== ب هێمنی بئاخڤە | Solving problems calmly
+t نە هۆسا; بەلکی هۆسا
+ You never listen!; I feel you're not listening to me.
+ It's your fault!; How can we solve this problem?
+ You're wrong.; I see it differently.
+w a fault | خەلەتی، خەتا | e:👉
+w solve | چارەسەرکرن | e:🧩
+w a misunderstanding | تێنەگەهشتن | e:🤷
+w calm | هێمن | e:🧘
+w shout | قیژیکرن | e:📢
+w wonder | ژ خۆ پرسین | e:🤔
+d
+ Dilhin: I asked you three times to take the {rubbish~trash} out. | من سێ جاران داخواز ژ تە کر گلێشی ببەیە دەرڤە.
+ Metin: I'm sorry, I completely forgot. | ببوورە، من ب تەمامی ژ بیر کر.
+ Dilhin: I feel I'm doing everything on my own. | ئەز هەست دکەم کو هەمی تشتان ب تنێ دکەم.
+ Metin: You're right. Why don't we make a plan? | تو یێ دروستی. بۆچی پلانەکێ دانەنین؟
+ Dilhin: Good idea. You could do the kitchen and I'll do the bathroom. | هزرەکا باش. تو دشێی مەتبەخێ بکەی و ئەز دێ سەرشویکێ کەم.
+i د ئاخفتنا رۆژانە دا گەلەک جاران ئینگلیز ب was like گۆتنێ ڤەدگێڕن: She was like, "No way!" ئەڤە بەربەلاڤە، بەلێ د ئەزموونێ دا said یان told بنڤیسە.
+x sel What does Metin suggest? | a holiday | *making a plan | buying a new bin
+x sel He asked me where I ___. | do I live | did live | *lived
+x sel She told us ___ noise. | don't make | *not to make | to not making
+x sel "Do you like tea?" – He asked me ___ I liked tea. | that | what | *if
+x gap She asked me ___ close the window. = to
+x gap They asked me ___ I had seen the film. = if / whether
+x gap The teacher told us ___ to talk. (نە) = not
+x gap He asked me what I was ___. (do) = doing
+x gap It's not my ___! (خەتا) = fault
+x match solve=چارەسەرکرن; calm=هێمن; shout=قیژیکرن; wonder=ژ خۆ پرسین
+x ord My|mother|told|me|not|to|worry|. | دایکا من گۆتە من خەما نەخۆم.
+x ord He|asked|me|where|I|worked|. | وی ژ من پرسی کا ل کیڤە کار دکەم.
+x de وێ ژ من پرسی کا ئەز زەواجکریمە. = She asked me if I was married. / She asked if I was married.
+x de دکتۆری گۆتە من جگارێ نەکێشم. (smoke) = The doctor told me not to smoke.
+
+# 7 | Review 1 | پێداچوونا ١: وانێن ١–٦ | happy
+> وانێن ١ هەتا ٦ تاقی بکەی؛ چیرۆک، پەیوەندی و گۆتنا ڤەگوهاستی
+== ئەز دشێم … | I can …
+rev 1 ب had done بێژم چ بەری چ قەومییە; 2 ب whose و which زانیاریان زێدە بکەم; 3 have been doing ب کار بینم; 4 ل سەر پەیوەندیان ب get on with بئاخڤم; 5 گۆتنا کەسەکێ دی ڤەگێڕم; 6 پرسیار و داخوازان ڤەگێڕم
+== پێکڤە بخوینە | Reading
+z The Letter. When Mrs Aslan was cleaning the {cellar~basement} in March, she found a letter which was forty years old. Her husband had written it before they got engaged, but he had never sent it. "Dear Bnar," it said, "I've been seeing you on the bus every day for six months, but I haven't had the courage to speak to you." Mrs Aslan laughed and went to the kitchen, where her husband was making tea. She told him that the answer was yes, and gave him the letter. He went as red as a boy of twenty and asked her where she had found it. | نامە. دەمێ خاتوون ئەسلانێ ل ئادارێ ژێرزەمین پاقژ دکر، وێ نامەیەک دیت کو چل سالی بوو. زەلامێ وێ بەری دەستگرتی ببن نڤیسیبوو، بەلێ چ جاران نەهنارتبوو. تێدا نڤیسی بوو: «بنارا هێژا، ئەڤە شەش هەیڤن ئەز هەر رۆژ تە د پاسێ دا دبینم، بەلێ جەرگێ من نەبووە دگەل تە بئاخڤم.» خاتوون ئەسلان کەنی و چوو مەتبەخێ، جهێ زەلامێ وێ چای چێدکر. وێ گۆتە وی کو بەرسڤ بەلێیە، و نامە دا وی. ئەو وەکی کوڕەکێ بیست سالی سۆر بوو و ژ وێ پرسی کا ل کیڤە دیتبوو.
+x sel Where did Mrs Aslan find the letter? | on the bus | in the kitchen | *in the {cellar~basement}
+x sel Why had her husband never sent it? | He had lost it. | *He wasn't brave enough. | He didn't know her address.
+x sel How long had he been seeing her on the bus? | *for six months | for forty years | for one day
+x sel He asked her where she ___ it. | has found | did find | *had found
+x gap When I got home, the children had already ___ to bed. (go) = gone
+x gap I've ___ waiting for you for an hour! = been
+x gap That's the girl ___ father is a pilot. = whose
+x gap He ___ me that he was busy. (tell) = told
+x gap I don't get on ___ my boss. = with
+x gap She asked me ___ I could help. = if / whether
+x ord She|had|never|been|abroad|before|. | بەری وێ ئەو چ جاران نەچووبوو دەرڤەی وەلاتی.
+x ord He|told|me|not|to|be|late|. | وی گۆتە من درەنگ نەمینم.
+x match generous=دەستڤەکری; ancient=گەلەک کەڤن; an argument=هەڤڕکی، شەڕێ دەڤی; lately=ل ڤان رۆژان
+x de ئەڤە پێنج سالە ئەز ل ڤێرێ کار دکەم. (been working) = I've been working here for five years. / I have been working here for five years.
+x de وێ گۆت کو وێ خواربوو. (already) = She said that she had already eaten. / She said she had already eaten.

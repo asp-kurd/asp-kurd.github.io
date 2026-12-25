@@ -1,0 +1,273 @@
+# 22 | Working Life: Rights and Duties | ژیانا کاری: ماف و ئەرک | wave
+> گرێبەستا کاری تێبگەهی؛ ل سەر موچەی و مافان ب رێز بئاخڤی
+== گرێبەستا کاری | The job contract
+w an employer | خودان کار | e:👔
+w an employee | کارمەند | e:🧑‍💼
+w a contract | گرێبەست | v:letter
+w permanent / temporary | هەردەمی / دەمدیار | e:📅
+w {probation~a trial period} | دەمێ تاقیکرنێ | e:⏳
+w a shift | گەڕا کاری (شەفت) | e:🔁
+w the minimum wage | کێمترین موچە | v:money
+w tax | باج | e:💶
+w a pension | موچەیێ خانەنشینیێ | e:👴
+w overtime | دەمژمێرێن زێدە | e:⏱
+t کار; رامان
+ get promoted; پلا وی بلند بوو
+ get a {pay rise~raise}; موچە زێدە بوو
+ be {made redundant~laid off}; ژ بەر کێمبوونا کاری هاتە دەرکرن
+ be fired; هاتە دەرکرن (ژ بەر خەتایەکێ)
+ hand in your notice; دەست ژ کاری بەردان (ب نڤیسین)
+ take a day off; رۆژەکێ بێهنڤەدانێ وەرگرتن
+ be in charge of; بەرپرسیار بوون ژ
+== داخوازەک ب رێز | A polite request
+s Could I have a word with you? | دشێم پیچەکێ دگەل هەوە بئاخڤم؟
+s I was wondering if we could talk about my salary. | من دگۆت خۆزی ئەم شیابا ل سەر موچەیێ من بئاخڤین.
+d
+ Huda: Mr Hill, could I have a word with you? | مستەر هیل، دشێم پیچەکێ دگەل هەوە بئاخڤم؟
+ Boss: Of course. What's it about? | بێگومان. ل سەر چیە؟
+ Huda: I've been working here for two years, and I've been in charge of the new team since March. I was wondering if we could talk about my salary. | ئەڤە دو سالە ئەز ل ڤێرێ کار دکەم، و ژ ئادارێ وەرە ئەز ژ تیما نوو بەرپرسیارم. من دگۆت خۆزی ئەم شیابا ل سەر موچەیێ من بئاخڤین.
+ Boss: What did you have in mind? | تە هزرا چ کرییە؟
+ Huda: I was thinking of {five per cent~five percent} more. | من هزرا پێنج ژ سەدێ پتر کرییە.
+ Boss: That sounds fair. Let me look at the numbers, and we'll talk again next week. | ئەڤە دادپەروەرانە دیار دکەت. بهێلە سەحکەمە ژماران، و حەفتیا بهێت دێ دیسا ئاخڤین.
+i بەری داخوازا موچەی: نموونەیێن کارێ خۆ یێ باش بنڤیسە، ژمارەکا دیار بێژە، و دەمەکێ گونجای هەلبژێرە (نە دووماهیا رۆژەکا ب سترێس!).
+x sel How long has Huda been in charge of the team? | for two years | *since March | since last week
+x sel What will the boss do next? | He'll fire her. | He'll give her a day off. | *He'll check the numbers.
+x sel A job that ends on a certain date is ___. | permanent | *temporary | overtime
+x sel He did a great job, so he got ___. | fired | *promoted | off
+x gap I'm in ___ of the kitchen. (بەرپرسیار) = charge
+x gap I was ___ if you could help me. = wondering
+x gap Can I take a day ___ on Friday? = off
+x gap She works the night ___ this week. (شەفت) = shift
+x gap Could I have a ___ with you? = word
+x match overtime=دەمژمێرێن زێدە; tax=باج; a pension=موچەیێ خانەنشینیێ; an employer=خودان کار
+x ord I'd|like|to|take|a|day|off|. | من دڤێت رۆژەکێ بێهنڤەدانێ وەربگرم.
+x ord What's|it|about|? | ل سەر چیە؟
+x de من دڤێت ل سەر موچەیێ خۆ بئاخڤم. = I'd like to talk about my salary. / I would like to talk about my salary.
+x de ئەز ژ تیمێ بەرپرسیارم. (in charge) = I'm in charge of the team. / I am in charge of the team.
+
+# 23 | Cover Letter and CV | نامەیا داخوازیا کاری و CV | coach
+> نامەیا داخوازیێ یا بهێز بنڤیسی؛ ژیاننامەیا خۆ رێک بێخی
+== نامە پارچە ب پارچە | Structure
+t پارچە; رستەیا نموونە
+ Greeting; Dear Ms Klein, / Dear Hiring Manager,
+ Why you're writing; I am writing to apply for the position of {shop assistant~store clerk}.
+ Experience; I have been working in a bakery for the past four years.
+ Skills; I am reliable, friendly and good at working under pressure.
+ Why them?; I would love to join your team because …
+ Ending; I look forward to hearing from you.
+ Closing; {Yours sincerely,~Sincerely,}
+r د نامەیا فەرمی دا: I am (نە I'm)، position (نە job)، I would like (نە I want). و هەر رستەکێ ب I دەست پێ نەکە!
+== ژیاننامە | Your {CV~résumé}
+t پشک; ناڤەرۆک
+ Contact details; Name, phone, e-mail, city
+ Profile; Two sentences about you
+ Work experience; 2023 – now: Sales assistant, Linden Store
+ Education; 2016 – 2020: BA in Accounting, University of Duhok
+ Languages; Kurdish (native), Arabic (fluent), English (B1)
+ Skills; Excel, driving {licence~license}, first aid
+w a position | جهێ کاری (فەرمی) | e:💼
+w a strength | خالا بهێز | e:💪
+w a weakness | خالا لاواز | e:📉
+w independent | سەربەخۆ | e:🧍
+w experienced | شارەزا | e:⭐
+w available | ئامادە، بەردەست | e:📅
+w a reference | پشتەڤانی (ژ خودان کارێ بەرێ) | e:📝
+w attach | پێڤەکرن (فایل) | e:📤
+z Dear Ms Klein, I am writing to apply for the position of {shop assistant~store clerk} in your bakery, which I saw on your website. In Duhok I worked in my family's bakery for four years, where I was responsible for both the shop and the money. I really enjoy talking to customers, and I am used to starting work early. At the moment I am taking an English course at B1 level. My previous employer would be happy to give you a reference. I am available for an interview any day after 2 pm. Please find my {CV~résumé} attached. I look forward to hearing from you. {Yours sincerely~Sincerely}, Dilhin Koçer | بەڕێز خاتوون کلاین، ئەز دنڤیسم دا داخوازیا جهێ فرۆشیاریێ ل نانپێژخانا هەوە بکەم، یێ من ل سەر مالپەڕێ هەوە دیتی. ل دهۆکێ من چار سالان ل نانپێژخانا خێزانا خۆ کار کر، ل وێرێ ئەز هەم ژ دکانێ و هەم ژ پارەی بەرپرسیار بووم. ئەز ب راستی حەز ژ ئاخفتنا دگەل کڕیاران دکەم، و ئەز فێربوویمە زوو دەست ب کاری بکەم. نوکە ئەز کۆرسەکا ئینگلیزی ل ئاستێ B1 دخوینم. خودان کارێ من یێ بەرێ ب کەیف دێ پشتەڤانیێ دەتە هەوە. ئەز هەر رۆژ پشتی دەمژمێر ٢ یێ ئامادەمە بۆ چاڤپێکەفتنێ. ژیاننامەیا من یا پێڤەکرییە. ئەز ل هیڤیا بەرسڤا هەوەمە. ب رێزڤە، دلهین کۆچەر
+x sel Where did Dilhin see the job? | in a newspaper | *on the website | in the shop
+x sel When can she come for an interview? | in the morning | any time | *in the afternoon
+x sel What comes first in a {CV~résumé}'s work experience? | the first job | *the latest job | school
+x sel دەستپێکا دروست: | Hi Ms Klein! | *Dear Ms Klein, | Hello there,
+x gap I am writing to apply ___ the position of cook. = for
+x gap I was responsible ___ the money. = for
+x gap I look forward to ___ from you. (hear) = hearing
+x gap I can work alone. I'm very ___. (سەربەخۆ) = independent
+x gap Please find my photo ___. (پێڤەکری) = attached
+x match a strength=خالا بهێز; a weakness=خالا لاواز; experienced=شارەزا; a reference=پشتەڤانی (ژ خودان کارێ بەرێ)
+x ord I|am|good|at|working|under|pressure|. | ئەز د کارکرنا ل بن فشارێ دا یێ باشم.
+x ord I|am|available|from|Monday|. | ئەز ژ دوشەمبی پێڤە یێ ئامادەمە.
+wr رستەیا دەستپێکێ و رستەیەکێ ل سەر شارەزاییا خۆ بنڤیسە: = I am writing to apply for the position of driver.#I have worked as a driver for five years, and I know the city very well.
+x de ئەز جهێ باوەریێ و سەربەخۆمە. = I am reliable and independent. / I'm reliable and independent.
+
+# 24 | Learning: by doing, in order to, so that | فێربوون: ب رێکا، دا کو | think
+> شێوازێ کارەکی و مەبەستا وی بێژی؛ ل سەر فێربوونێ بئاخڤی
+== چاوا؟ و بۆ چ؟ | How and why
+t پەیڤ; پشتی چ؟; نموونە
+ by + ing; چاوا؟; You learn a language by speaking it.
+ without + ing; بێی کو; He left without saying goodbye.
+ to / in order to; بۆ چ؟ (هەمان کەس); I'm saving money in order to study.
+ so that; بۆ چ؟ (کەسەکێ دی، یان can); Speak slowly so that I can understand you.
+ in case; نەکو; Take an umbrella in case it rains.
+b You learn a language|*by speaking|it. = مرۆڤ فێری زمانەکی دبیت ب ئاخفتنا وی.
+r بۆ مەبەستێ **for + ing** ناهێت: I came here **to learn** English. (نە: for learning ✗)
+== فێربوون | Learning
+w {memorise~memorize} | ژبەرکرن | e:🧠
+w {revise~review} | دووبارە خواندن (بۆ ئەزموونێ) | e:🔁
+w by heart | ژبەر | e:❤
+w progress | پێشکەفتن | e:🚀
+w concentrate on | هزرا خۆ کۆمکرن ل سەر | e:🎯
+w pronunciation | گۆتن (دەنگ) | e:🗣
+w an evening class | کۆرسا ئێڤاران | v:school
+w a mistake | خەلەتی | e:❌
+z Forgetting is a normal part of learning. In 1885 the psychologist Hermann Ebbinghaus studied how quickly we forget new things. His result: we lose most of it on the very first day. But you can fight against this by repeating what you have learned after one day, after one week and after one month. Each time more stays in your head. So it's much better to study for twenty minutes every day than for three hours on Sunday. And here's another tip: explain what you've learned to somebody else. By teaching, you learn twice. | ژبیرکرن پشکەکا ئاسایی یا فێربوونێیە. سالا ١٨٨٥ دەرووننیاس هێرمان ئیبینگهاوس ڤەکۆلی کا ئەم چەند زوو تشتێن نوو ژ بیر دکەین. ئەنجامێ وی: پتریا وێ ئەم هەر رۆژا ئێکێ بەرزە دکەین. بەلێ تو دشێی دژی وێ بشەڕی ب دووبارەکرنا تشتێ فێربووی پشتی رۆژەکێ، پشتی حەفتیەکێ و پشتی هەیڤەکێ. هەر جار پتر د سەرێ تە دا دمینیت. کەواتە گەلەک باشترە هەر رۆژ بیست خولەکان بخوینی، نە کو ئێکشەمبی سێ دەمژمێران. و شیرەتەکا دی: تشتێ فێربووی بۆ کەسەکێ دی شرۆڤە بکە. ب فێرکرنێ، تو دو جاران فێر دبی.
+s I write new words on cards so that I don't forget them. | ئەز پەیڤێن نوو ل سەر کارتان دنڤیسم دا ژ بیر نەکەم.
+s Don't be afraid of making mistakes. | ژ کرنا شاشیان نەترسە.
+x sel When do we forget most? | after a month | after a week | *on the first day
+x sel What is better? | three hours on Sunday | *twenty minutes every day | never repeating
+x sel I came here ___ English. | for learn | for learning | *to learn
+x sel Take some water ___ you get thirsty. | so that | *in case | by
+x gap You can save money ___ cooking at home. = by
+x gap He left without ___ goodbye. (say) = saying
+x gap Speak up so ___ everybody can hear you. = that
+x gap I can't concentrate ___ my work. = on
+x gap You've made a lot of ___ this year! (پێشکەفتن) = progress
+x match pronunciation=گۆتن (دەنگ); by heart=ژبەر; an evening class=کۆرسا ئێڤاران; a mistake=خەلەتی
+x ord You|learn|by|making|mistakes|. | مرۆڤ ب کرنا شاشیان فێر دبیت.
+x ord Take|an|umbrella|in|case|it|rains|. | شەمسیەکێ دگەل خۆ ببە، نەکو باران ببارێت.
+x de ئەز فێر دبم دا کارەکێ باشتر ببینم. (I'm learning, find) = I'm learning to find a better job. / I'm learning in order to find a better job.
+x de وی چوو بێی کو تشتەکی بێژیت. (leave) = He left without saying anything.
+
+# 25 | News and Fake News | نوچە و نوچەیێن درەو | talk
+> نوچەیان ب رەخنە بخوینی؛ گۆتگۆتکان ب هشیاری ڤەگێڕی: apparently، is said to
+== «دبێژن …» | Reporting carefully
+t شێواز; نموونە; رامان
+ apparently; Apparently, he's moved to Canada.; دیارە، دبێژن
+ according to; According to the report, prices are rising.; ل دویف راپۆرتێ
+ is said to; She is said to be very rich.; دبێژن گەلەک زەنگینە
+ It is believed that; It is believed that he is ill.; دهێتە باوەرکرن کو
+ claim; He claims he saw everything.; دبێژیت (بێ بەلگە)
+ supposed to; The film is supposed to be great.; دبێژن گەلەک باشە
+! according to **me** ناهێت: بۆ هزرا خۆ بێژە In **my opinion**.
+== راست یان درەو؟ | Checking facts
+w a source | ژێدەر | e:🔎
+w a {rumour~rumor} | گۆتگۆتک | e:🗣
+w a headline | مانشێت | e:📢
+w publish | بەلاڤکرن | e:📤
+w share | پارڤەکرن (شێرکرن) | e:🔗
+w fake | ساختە | e:❌
+w reliable | جهێ باوەریێ | e:✅
+w evidence | بەلگە | e:📁
+t بەری شێرکرنێ بپرسە; بۆچی؟
+ Who wrote it?; بێ ناڤ = هشیار بە
+ When?; نوچەیێن کەڤن وەک نوو دهێنە بەلاڤکرن
+ Can I find it anywhere else?; دو ژێدەرێن جودا سەح بکە
+ Does it make me angry?; نوچەیێن درەو ب مەبەست هەستان دهەژینن
+d
+ Zana: Have you heard? Buses are going to be free from Monday! | تە بهیستییە؟ ژ دوشەمبی پێڤە پاس دێ بێ بەرامبەر بن!
+ Dilin: Who says so? | کی هۆسا دبێژیت؟
+ Zana: Somebody shared it in our group. | کەسەکی د گرووپێ مە دا شێر کرییە.
+ Dilin: That's not a source. According to the city's website, nothing has changed. | ئەڤە ژێدەر نینە. ل دویف مالپەڕێ باژێڕی، چ نەهاتییە گوهۆڕین.
+ Zana: Oh, you're right. The article was published in 2019! | ئۆ، تو یێ دروستی. گۆتار سالا ٢٠١٩ هاتییە بەلاڤکرن!
+ Dilin: Always check the date before you share something. | هەردەم بەری تشتەکی شێر بکەی رۆژێ سەح بکە.
+x sel Why isn't the news true? | The bus is broken. | *The article is old. | Monday is a holiday.
+x sel "He's said to be very rich." means: | He must become rich. | He says he's rich. | *People say he's rich.
+x sel ___ the police, nobody was hurt. | In my opinion | *According to | Apparently
+x sel هزرا خۆ دبێژی: | According to me, … | *In my opinion, … | It is said …
+x gap The new film is ___ to be great. (دبێژن) = supposed / said
+x gap Is this source ___? (جهێ باوەریێ) = reliable
+x gap He ___ that he saw a lion, but nobody believes him. (بێ بەلگە) = claims
+x gap ___ to the weather report, it's going to snow. = According
+x gap Don't ___ this message with everybody! (شێرکرن) = share
+x match evidence=بەلگە; a headline=مانشێت; fake=ساختە; publish=بەلاڤکرن
+x ord She|is|said|to|be|very|rich|. | دبێژن ئەو گەلەک یا زەنگینە.
+x ord Always|check|the|date|first|. | هەردەم پێشی رۆژێ سەح بکە.
+x de کێ ئەڤە نڤیسییە؟ (Past) = Who wrote this?
+x de ل دویف راپۆرتێ، کەس بریندار نەبوو. = According to the report, nobody was hurt. / According to the report, no one was hurt.
+
+# 26 | Writing a Letter of Complaint | نامەیا گازندێ بنڤیسە | fire
+> ب نڤیسین گازندە بکەی؛ داخواز و دەمەکی دیار بکەی؛ رێزێ بپارێزی
+== پێنج گاڤ | Five steps
+t گاڤ; رستە
+ ١. بۆچی دنڤیسی؟; I am writing to complain about a desk I ordered on 2 May.
+ ٢. ئاریشە چیە؟; Unfortunately, it arrived damaged. In addition, two screws are missing.
+ ٣. تە چ کرییە؟; I have already contacted you twice, but I have not received a reply.
+ ٤. چ دڤێت؟; I would like you to send me a new desk or give me a refund.
+ ٥. هەتا کەنگی؟; I expect to hear from you by 20 May.
+r **by** Friday = درەنگترین ئەینی. **until** Friday = هەتا ئەینیێ بەردەوام: Send it **by** Friday. | I'm here **until** Friday.
+w complain about | گازندەکرن ژ | e:😤
+w order | داخوازکرن (کەلوپەل) | e:📝
+w damaged | زیان پێکەفتی | e:📦
+w missing | کێم، بەرزە | e:❓
+w a replacement | جهگر (تشتەکێ نوو ل شوونێ) | e:🔄
+w a refund | زڤڕاندنا پارەی | v:money
+w receive | وەرگرتن | e:📥
+w disappointed with | نائومێد ژ | e:😞
+w a customer service | خزمەتا کڕیاران | e:🎧
+z Dear Sir or Madam, I am writing to complain about a desk (order number 4471) which I ordered from your online shop on 2 May. Not only did it arrive a week late, but it was also damaged: one of the legs is broken and two screws are missing. I have already written to you twice, but I have not received a reply. I am very disappointed with your customer service. I would like you to send me a replacement by 20 May. If this is not possible, I would like a full refund. I have attached some photos. I look forward to hearing from you soon. {Yours faithfully~Sincerely}, Hamid Aslan | بەڕێزان، ئەز دنڤیسم دا گازندێ ژ مێزەکا نڤیسینێ (ژمارا داخوازیێ ٤٤٧١) بکەم یا من ل ٢ێ گولانێ ژ دکانا هەوە یا ئۆنلاین داخواز کری. نە بتنێ حەفتیەکێ درەنگ گەهشت، بەلکی زیان پێکەفتی ژی بوو: ئێک ژ پێیان شکەستییە و دو بورغی کێمن. من هەر نوکە دو جاران بۆ هەوە نڤیسییە، بەلێ بەرسڤ وەرنەگرتییە. ئەز گەلەک ژ خزمەتا هەوە یێ نائومێدم. من دڤێت هەوە هەتا ٢٠ێ گولانێ ئێکا نوو بۆ من بهنێرن. ئەگەر ئەڤە نەبیت، من هەمی پارێ خۆ دڤێت. من چەند وێنە پێڤەکرینە. ئەز ل هیڤیا بەرسڤەکا زوو یا هەوەمە. ب رێزڤە، حەمید ئەسلان
+x sel What's wrong with the desk? | It's too small. | *It's damaged. | It's the wrong {colour~color}.
+x sel How many times has Hamid written? | once | *twice | never
+x sel What does he want first? | *a new desk | his money | an apology
+x sel Please reply ___ Friday. (درەنگترین) | until | *by | since
+x gap I am writing to ___ about your service. (گازندە) = complain
+x gap I would like ___ to send me a new one. (هوین) = you
+x gap I have not ___ a reply. (receive) = received
+x gap Two screws are ___. (کێم) = missing
+x gap I am very ___ with the quality. (نائومێد) = disappointed
+x match damaged=زیان پێکەفتی; a replacement=جهگر (تشتەکێ نوو ل شوونێ); order=داخوازکرن (کەلوپەل); a refund=زڤڕاندنا پارەی
+x ord I|would|like|a|full|refund|. | من هەمی پارێ خۆ دڤێت.
+x ord Unfortunately|,|it|arrived|damaged|. | مخابن ب زیان پێکەفتی گەهشت.
+wr گازندەیەکا کورت بنڤیسە: مۆبایلەکا تە کڕی، شاشە شکەستییە، تە ئێکا نوو دڤێت. = Dear Sir or Madam,#I am writing to complain about a phone I bought from your shop on 5 June. Unfortunately, the screen was broken when I opened the box.#I would like you to send me a new one by the end of the month.#{Yours faithfully~Sincerely},#…
+x de من بەرسڤ وەرنەگرتییە. (reply) = I have not received a reply. / I haven't received a reply.
+
+# 27 | What Will Life Be Like? The Future | ژیان دێ چاوا بیت؟ پاشەرۆژ | jump
+> پێشبینیان بکەی؛ will be doing و be about to ب کار بینی؛ ل سەر تەکنۆلۆژیایێ بئاخڤی
+== پاشەرۆژ ب هویری | Future forms
+t شێواز; نموونە; رامان
+ will be + ing; This time tomorrow I'll be flying to Rome.; سوبەهی ڤی دەمی دێ د فڕینێ دا بم
+ will have + سێیێ; By 2030 I'll have finished my studies.; هەتا ٢٠٣٠ من دێ خواندن تەمام کربیت
+ be about to; Hurry! The train is about to leave.; هەر نوکە دێ ب رێ کەڤیت
+ might / may; Robots might do this job.; دبیت
+ be likely to; It's likely to rain.; ئەگەرەکێ مەزنە
+r پشتی when، as soon as، before، until، by the time بۆ پاشەرۆژێ **Present** دهێت: I'll call you **when I arrive**. (نە: when I will arrive ✗)
+t پلە; پەیڤ
+ ١٠٠٪; will definitely
+ ٨٠٪; will probably
+ ٥٠٪; might / may
+ ٢٠٪; probably won't
+ ٠٪; definitely won't
+! will **definitely / probably** بەلێ **definitely / probably** won't.
+w a robot | رۆبۆت | e:🤖
+w artificial intelligence | زیرەکیا دەستکرد | e:🧠
+w replace | جهـ گرتن | e:🔄
+w predict | پێشبینیکرن | e:🔮
+w invent | داهێنان | e:💡
+w a device | ئامێر | v:laptop
+w develop | پێشڤەبرن | e:📈
+z In 1968 most people would have laughed at the idea of a phone in every pocket. So what will life be like in fifty years? Bnar, 19, is optimistic: "Cars will probably drive themselves, and we'll be living longer." Samad, 67, isn't so sure. "Robots may be able to cook and clean, but they'll never replace a good {neighbour~neighbor}." Doctors, teachers and nurses will still be needed, experts predict, although their work is likely to change. One thing seems certain: people who keep learning will find it easier, whatever happens. | سالا ١٩٦٨ پتریا خەلکی دا ب هزرا مۆبایلەکێ د هەر بەریکەکێ دا کەنن. کەواتە ژیان پشتی پێنجی سالان دێ چاوا بیت؟ بنار، ١٩ سالی، گەشبینە: «ترومبێل بەلکی ب خۆ بهاژۆن، و ئەم دێ درێژتر ژین.» سەمەد، ٦٧ سالی، هند یێ پشتراست نینە. «دبیت رۆبۆت بشێن خوارنێ چێکەن و پاقژ بکەن، بەلێ چ جاران جهێ جیرانەکێ باش ناگرن.» شارەزا پێشبینی دکەن کو دکتۆر، مامۆستا و پەرستار دێ هەر پێدڤی بن، هەرچەندە ئەگەرەکێ مەزنە کارێ وان بهێتە گوهۆڕین. تشتەک مسۆگەر دیار دکەت: کەسێن بەردەوام فێر ببن دێ ب ساناهیتر بیت بۆ وان، چ بقەومیت.
+s I'll text you as soon as I land. | هەر کو فرۆکە بنیشیت، دێ نامەیەکێ بۆ تە هنێرم.
+x sel What does Samad think about robots? | They'll replace {neighbours~neighbors}. | *They can't replace a good {neighbour~neighbor}. | They can't cook.
+x sel What do experts predict about doctors? | They won't be needed. | They'll be robots. | *Their work will change.
+x sel I'll call you when I ___ home. | will get | *get | got
+x sel Quick! The film is ___ to start. | going | likely | *about
+x gap This time next week we'll be ___ on the beach. (lie) = lying
+x gap By 2030 she will have ___ university. (finish) = finished
+x gap It's ___ to snow tonight. (ئەگەرەکێ مەزن) = likely
+x gap He ___ definitely come. He promised. = will
+x gap I ___ be late, I'm not sure yet. (٥٠٪) = might / may
+x match replace=جهـ گرتن; predict=پێشبینیکرن; develop=پێشڤەبرن; a device=ئامێر
+x ord The|train|is|about|to|leave|. | شەمەندەفەر هەر نوکە دێ ب رێ کەڤیت.
+x ord I'll|call|you|when|I|arrive|. | دەمێ ئەز گەهشتم دێ تەلەفۆنێ بۆ تە کەم.
+x de دبیت باران ببارێت. (might) = It might rain.
+x de سوبەهی ڤی دەمی ئەز دێ کار کەم. (This time tomorrow) = This time tomorrow I'll be working. / This time tomorrow I will be working.
+
+# 28 | Review 4 | پێداچوونا ٤: وانێن ٢٢–٢٧ | happy
+> وانێن ٢٢ هەتا ٢٧ تاقی بکەی؛ کار، نڤیسینا فەرمی، میدیا و پاشەرۆژ
+== ئەز دشێم … | I can …
+rev 22 ل سەر موچەی و مافان ب رێز بئاخڤم; 23 نامەیا داخوازیا کاری بنڤیسم; 24 by doing و so that ب کار بینم; 25 نوچەیان ب رەخنە بخوینم; 26 نامەیا گازندێ بنڤیسم; 27 ل سەر پاشەرۆژێ ب پلەیان بئاخڤم
+== پێکڤە بخوینە | Reading
+z Working from home: a dream or a nightmare? According to a survey, many employees would like to work from home at least two days a week. Dilin, 31, works for an insurance company: "I save two hours a day by not {travelling~traveling}. It's quieter at home, so I can concentrate better." Her colleague Zana sees it differently. "I miss chatting during the coffee break. Besides, I often work until late in the evening without noticing it." An expert recommends agreeing on fixed hours and finishing the day with a clear signal, for example by switching off the computer and going for a walk. In ten years, she predicts, most office workers will probably be doing a mix of both. | کارێ ژ مالێ: خەون یان کابووس؟ ل دویف راپرسیەکێ، گەلەک کارمەند حەز دکەن حەفتیێ ب کێمی دو رۆژان ژ مالێ کار بکەن. دلین، ٣١ سالی، بۆ کۆمپانیەکا بیمێ کار دکەت: «ئەز رۆژێ دو دەمژمێران پاشەکەوت دکەم ب نەچوونا رێکێ. ل مال بێدەنگترە، لەوما دشێم باشتر هزرا خۆ کۆم بکەم.» هەڤکارێ وێ زانا ب رەنگەکێ دی دبینیت. «ئەز بیرا ئاخفتنا دەمێ قەهوێ دکەم. سەرەرای وێ، گەلەک جاران ئەز هەتا درەنگیا ئێڤاری کار دکەم بێی کو پێ بحەسیێم.» شارەزایەک پێشنیار دکەت دەمێن دیارکری بهێنە دانان و رۆژ ب نیشانەکا زەلال خلاس ببیت، بۆ نموونە ب ڤەمراندنا کۆمپیوتەری و چوونا گەڕیانێ. ئەو پێشبینی دکەت کو پشتی دەه سالان پتریا کارمەندێن نڤیسینگەهان دێ هەردووکان تێکەل کەن.
+x sel How does Dilin save time? | *She doesn't travel. | She works less. | She drinks no coffee.
+x sel What does Zana miss? | the office chair | *talking to people | the long evenings
+x sel What does the expert recommend? | working longer | never working at home | *fixed hours
+x sel ___ a survey, many people want this. | Despite | *According to | In case
+x gap You learn by ___ mistakes. (make) = making
+x gap I am writing to ___ for the position of cook. = apply
+x gap The film is about to ___. (دەستپێکرن) = start / begin
+x gap I'll wait here until you ___ back. (come) = come
+x gap I would like a full ___. (پارە زڤڕاندن) = refund
+x gap He's said ___ be a genius. = to
+x ord Write|it|down|so|that|you|don't|forget|. | بنڤیسە دا ژ بیر نەکەی.
+x ord She|will|probably|be|late|. | ئەگەرەکێ مەزنە ئەو درەنگ بمینیت.
+x match an employee=کارمەند; progress=پێشکەفتن; a source=ژێدەر; independent=سەربەخۆ
+x de دەمێ ئەز گەهشتم، دێ نامەیەکێ بۆ تە هنێرم. (text you, arrive) = I'll text you when I arrive. / When I arrive, I'll text you.
+x de ئەو (نێر) شەش هەیڤە ل ڤێرێ کار دکەت. (been working) = He's been working here for six months. / He has been working here for six months.
