@@ -16,7 +16,7 @@ a Your uncle Samad has sent you a present. Write to him. | مامێ تە سەم�
 2 Say why you like it. | بێژە بۆچی ب دلێ تەیە.
 3 Invite him. | وی داخواز بکە.
 m Dear Uncle Samad,
-1 thank you so much for the beautiful book! It was a lovely surprise.
+1 Thank you so much for the beautiful book! It was a lovely surprise.
 2 I've already read half of it. I love it because the stories are about our home town.
 3 Would you like to visit us next Sunday? I'm going to make dolma.
 e Lots of love, | Huda
@@ -28,7 +28,7 @@ a Your colleague Ms Berger invites you to a barbecue. Answer her. | هەڤکار
 2 Ask if you can bring somebody. | بپرسە کا دشێی کەسەکی بینی.
 3 Say what you don't eat. | بێژە تو چ ناخۆی.
 m Dear Ms Berger,
-1 thank you very much for your kind invitation. I would love to come.
+1 Thank you very much for your kind invitation. I would love to come.
 2 Is it OK if I bring my husband? He would like to meet you.
 3 I should also tell you that we don't eat pork, but we can bring a big salad for everybody.
 e Best wishes, | Dilhin Koçer
@@ -52,7 +52,7 @@ a You have moved. Write to your friend Avin. | تە مال ڤەگوهاستیی�
 2 Say what you don't like so much. | بێژە چ هند ب دلێ تە نینە.
 3 Invite her to dinner. | وێ داخوازی شیڤێ بکە.
 m Hi Avin,
-1 we've finally moved! The new {flat~apartment} is much bigger than the old one, and you can see the park from the kitchen.
+1 We've finally moved! The new {flat~apartment} is much bigger than the old one, and you can see the park from the kitchen.
 2 The street is a bit noisy, and there's no {lift~elevator}, so I'm getting very fit!
 3 Are you free on Saturday evening? We'd love to have you over for dinner.
 e Love, | Bnar
@@ -90,7 +90,7 @@ a Your friend Safin has been learning English for two months and he's sad becaus
 2 Say what helped you. | بێژە چ هاریکاریا تە کر.
 3 Suggest studying together. | پێشنیار بکە پێکڤە بخوینن.
 m Hi Safin,
-1 don't be sad! It was hard for me at the beginning, too. Two months isn't very long.
+1 Don't be sad! It was hard for me at the beginning, too. Two months isn't very long.
 2 I used to read aloud every day, and that helped me a lot. You should watch films in English and talk to your {neighbours~neighbors}.
 3 If you like, we can study together every Wednesday. Are you free after six?
 e See you soon, | Zana

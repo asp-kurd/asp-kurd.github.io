@@ -111,6 +111,7 @@ extension _ItemsUi on _FriendsScreenState {
   Future<void> _act(Buddy b, String kind) async {
     switch (kind) {
       case 'gift':
+        if (!proGate(context, RewardsService.freezeOpen)) return;
         if (RewardsService.instance.freezes < 1) return _toast('تە چ قەشا نینن. ل دووکانێ دشێی بکڕی.', bad: true);
         final y = await showDialog<bool>(
           context: context,

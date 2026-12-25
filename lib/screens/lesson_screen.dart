@@ -14,7 +14,9 @@ import '../data/pics.dart';
 import '../data/pronouns.dart';
 import '../data/replies.dart';
 import '../models.dart';
+import '../services/app_settings.dart';
 import '../services/progress_service.dart';
+import '../services/rewards_service.dart';
 import '../services/sfx.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
@@ -23,6 +25,7 @@ import 'widgets/combo.dart';
 import 'widgets/confetti.dart';
 import 'widgets/example_card.dart';
 import 'widgets/feedback_sheet.dart';
+import 'widgets/hearts_ui.dart';
 import 'widgets/reward_fx.dart';
 import 'widgets/living.dart';
 import 'widgets/mascot.dart';
@@ -110,6 +113,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   int index = 0;
   int correctCount = 0;
   int firstCorrect = 0;
+  int giftXp = 0; // ⚡ Super: ل جهێ دلان
   int answerXp = 0; // XP ژ بەرسڤان (ل دویف کۆمبۆیێ) // بەرسڤێن دروست ژ جارا ئێکێ (بۆ ڕێژا ٪)
   int totalInitial = 0; // پرسیارێن ب پلە (بێ کارتێن «پەیڤا نوو»)
   int _firstRound = 0; // درێژیا لیستێ بەری دووبارەکرنا خەلەتیان
@@ -161,6 +165,14 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   @override
   void initState() {
     super.initState();
+    progress.checkDay();
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      // 💔 چ دل نەماینە (ژ هەر جهەکی هاتبیت)
+      if (!mounted || Cfg.freeHearts || progress.hearts > 0) return;
+      final nav = Navigator.of(context);
+      await showNoHearts(context);
+      if (mounted) nav.pop();
+    });
     queue = _buildQueue();
     // 👤 جهێناڤ: د ناڤ کۆرسێ دا بەلاڤ دبن (نە هەمی ل دوماهیێ)
     if (widget.pronounTier >= 0 && widget.pronounCount > 0 && widget.onlyType == null) {
@@ -195,6 +207,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     correctCount = (m['cc'] as num?)?.toInt() ?? 0;
     firstCorrect = (m['fc'] as num?)?.toInt() ?? 0;
     answerXp = (m['xp'] as num?)?.toInt() ?? 0;
+    giftXp = (m['gx'] as num?)?.toInt() ?? 0;
     totalInitial = (m['ti'] as num?)?.toInt() ?? queue.length;
     _firstRound = (m['fr'] as num?)?.toInt() ?? totalInitial;
     _requeued.addAll([for (final x in (m['rq'] as List? ?? const [])) '$x']);
@@ -209,6 +222,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       'cc': correctCount,
       'fc': firstCorrect,
       'xp': answerXp,
+      'gx': giftXp,
       'ti': totalInitial,
       'fr': _firstRound,
       'rq': _requeued.toList(),
@@ -775,7 +789,19 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     if (widget.redo && gained > 0) gained = 1; // 🔁 دووبارەکرن: XP ١ بۆ هەر بەرسڤەکێ
     answerXp += gained;
     if (gained > 0) showXpPop(context, gained, combo: progress.combo);
-    if (ok && ex.type != ExerciseType.speak && progress.combo > 0 && progress.combo % 5 == 0) {
+    // ❤️ هەر پرسیارەک ١ دل؛ ٣/٥/١٠/٢٠/٢٥ دروست ل دویڤ ئێک ➔ پیکۆ دیاریێ ددەت (Super: XP)
+    progress.spendHeart();
+    final gift = progress.heartAnswer(ok, heard: switch (ex.type) {
+      ExerciseType.listen || ExerciseType.listenPic || ExerciseType.audioPick || ExerciseType.speak || ExerciseType.reply => true,
+      ExerciseType.write || ExerciseType.spell || ExerciseType.wordBank => false,
+      ExerciseType.dictation || ExerciseType.listenBank => progress.heartRun.isEven, // گوهداری و نڤیسین پێکڤە
+      _ => null,
+    });
+    if (gift > 0) {
+      final x = Cfg.freeHearts ? gift * Cfg.i('hg_xp') : 0;
+      if (x > 0) giftXp += widget.redo ? 0 : x;
+      if (!(widget.redo && Cfg.freeHearts)) showHeartGift(context, progress.heartRun, gift, xp: x);
+    } else if (ok && ex.type != ExerciseType.speak && progress.combo > 0 && progress.combo % 5 == 0) {
       Sfx.star();
       showComboToast(context, progress.combo, native);
     }
@@ -816,7 +842,6 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       correctCount++;
       await progress.clearMistake(ex.concept.id);
     } else {
-      await progress.loseHeart();
       await progress.recordMistake(ex.concept.id);
       // 🏅 زێڕ: پتر ژ ٢ پرسیارێن زێدە نا (دا هەژمار درێژ نەبیت)
       final room = widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2;
@@ -833,7 +858,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   }
 
   Future<void> _continue() async {
-    if (progress.hearts <= 0) {
+    if (!Cfg.freeHearts && progress.hearts <= 0 && index + 1 < queue.length) {
+      _saveResume();
       await _outOfHearts();
       return;
     }
@@ -852,23 +878,19 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   }
 
   Future<void> _outOfHearts() async {
-    await showDialog(
-      context: context,
-      builder: (_) => AlertDialog(
-        title: Text(tr(native, 'دلێن تە نەمان 💔', 'Keine Herzen mehr 💔', 'Out of hearts 💔')),
-        content: Text(tr(native, '${heartEvery()} دلەک ب خۆ دزڤڕیت ❤️ هندەکێ بێهنا خۆ ڤەدە و بزڤڕە!',
-            'Alle ${ProgressService.heartRegen.inMinutes} Min. kommt ein Herz zurück ❤️', 'A heart comes back every ${ProgressService.heartRegen.inMinutes} min ❤️')),
-        actions: [TextButton(onPressed: () => Navigator.pop(context), child: const Text('OK'))],
-      ),
-    );
+    await showNoHearts(context);
     if (mounted) Navigator.pop(context);
   }
 
   Future<void> _finish() async {
-    final xp = (widget.redo ? 0 : 10) + answerXp;
+    final mult = RewardsService.instance.xpMultiplier, base = widget.redo ? 0 : 10;
+    final xp = base + answerXp + giftXp;
     final percent = totalInitial == 0 ? 100 : (firstCorrect * 100 / totalInitial).round().clamp(0, 100);
     final perfect = percent >= 100;
     await progress.completeLesson(unitId: widget.countUnit ? widget.unit?.id : null, earnedXp: xp, perfect: perfect, percent: percent);
+    // 🪙 هەر پرسیارەکا دروست ٢ دینار
+    final coins = lessonDinars(firstCorrect.clamp(0, totalInitial), redo: widget.redo || !widget.countUnit);
+    await payLesson(coins);
     widget.onDone?.call(percent);
     perfect ? Sfx.perfect() : Sfx.done();
     if (!mounted) return;
@@ -878,6 +900,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       MaterialPageRoute(
         builder: (_) => _ResultScreen(
           xp: xp,
+          parts: (base, answerXp, giftXp, mult),
+          coins: coins,
           perfect: perfect,
           lang: native,
           percent: percent,
@@ -935,7 +959,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           ),
           actions: [
             const SizedBox(width: 12),
-            ListenableBuilder(listenable: progress, builder: (_, __) => _HeartCount(progress.heartsText)),
+            ListenableBuilder(listenable: progress, builder: (_, __) => HeartCount(progress.heartsText)),
             const SizedBox(width: 14),
           ],
         ),
@@ -2200,24 +2224,6 @@ class _WavePainter extends CustomPainter {
 }
 
 /// ❤️ ژمارا دلان — دەمێ دلەک دچیت، لێددەت
-class _HeartCount extends StatelessWidget {
-  final String n;
-  const _HeartCount(this.n);
-  @override
-  Widget build(BuildContext context) => Row(children: [
-        TweenAnimationBuilder<double>(
-          key: ValueKey(n),
-          tween: Tween(begin: 1.5, end: 1),
-          duration: const Duration(milliseconds: 600),
-          curve: Curves.elasticOut,
-          builder: (_, v, child) => Transform.scale(scale: v, child: child),
-          child: const Icon(Icons.favorite_rounded, color: AppColors.red, size: 26),
-        ),
-        const SizedBox(width: 5),
-        Text(n, style: const TextStyle(color: AppColors.red, fontWeight: FontWeight.w900, fontSize: 18)),
-      ]);
-}
-
 /// 🪶 وێنەیێ پەیڤا نوو ب نەرمی دلڤیت + سێبەر
 class _Floating extends StatefulWidget {
   final Widget child;
@@ -2317,7 +2323,10 @@ class _PulseSoundState extends State<_PulseSound> with SingleTickerProviderState
 
 /// شاشەیا ئەنجامێ: کاراکتەر + کۆنفێتی 🎊 + سێ کارت (XP · دروستی · دەم)
 class _ResultScreen extends StatefulWidget {
-  final int xp;
+  final int xp, coins;
+
+  /// (وانە، بەرسڤ، دیاری، بووست)
+  final (int, int, int, int) parts;
   final bool perfect;
   final AppLanguage lang;
   final int percent, correct, total;
@@ -2325,6 +2334,8 @@ class _ResultScreen extends StatefulWidget {
   final void Function(BuildContext context) onRetry;
   const _ResultScreen({
     required this.xp,
+    required this.parts,
+    required this.coins,
     required this.perfect,
     required this.lang,
     required this.percent,
@@ -2344,7 +2355,9 @@ class LessonResultDemo extends StatelessWidget {
   const LessonResultDemo({super.key, this.perfect = false});
   @override
   Widget build(BuildContext context) => _ResultScreen(
-      xp: perfect ? 46 : 31,
+      xp: perfect ? 61 : 31,
+      parts: perfect ? (10, 36, 15, 2) : (10, 21, 0, 1),
+      coins: perfect ? 28 : 22,
       perfect: perfect,
       lang: AppLanguage.badini,
       percent: perfect ? 100 : 79,
@@ -2425,6 +2438,16 @@ class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderS
     );
   }
 
+  Widget _part(String t, String v) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 5),
+        decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(14), border: Border.all(color: AppColors.fg12)),
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          Text(t, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.fg60)),
+          const SizedBox(width: 6),
+          Text(v, textDirection: TextDirection.ltr, style: TextStyle(fontSize: 14, fontWeight: FontWeight.w900, color: AppColors.goldText)),
+        ]),
+      );
+
   @override
   Widget build(BuildContext context) {
     final lang = widget.lang;
@@ -2470,15 +2493,24 @@ class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderS
                   ),
                   const SizedBox(height: 24),
                   Row(children: [
-                    _stat(0, const Color(0xFFF5B400), tr(lang, 'خال', 'XP', 'XP'), Icons.bolt_rounded, (v) => '+${_n((widget.xp * v).round())}'),
+                    _stat(0, const Color(0xFFF5B400), tr(lang, 'خال', 'XP', 'XP'), Icons.bolt_rounded, (v) => '+${_n((widget.xp * widget.parts.$4 * v).round())}'),
                     const SizedBox(width: 10),
                     _stat(1, pc, tr(lang, 'دروستی', 'Genau', 'Accuracy'), Icons.track_changes_rounded, (v) => '${_n((p * v).round())}٪'),
                     const SizedBox(width: 10),
-                    _stat(2, AppColors.blue, tr(lang, 'دەم', 'Zeit', 'Time'), Icons.timer_rounded, (v) {
-                      final x = (secs * v).round();
-                      return '${_n(x ~/ 60)}:${x % 60 < 10 ? _n(0) : ''}${_n(x % 60)}';
-                    }),
+                    _stat(2, const Color(0xFFE08A00), tr(lang, 'دینار', 'Dinar', 'Dinars'), Icons.monetization_on_rounded, (v) => '+${_n((widget.coins * v).round())}'),
                   ]),
+                  const SizedBox(height: 13),
+                  // ⚡ XP ژ کیڤە هاتینە؟
+                  Appear(
+                    index: 7,
+                    child: Wrap(alignment: WrapAlignment.center, spacing: 7, runSpacing: 7, children: [
+                      if (widget.parts.$1 > 0) _part(tr(lang, 'وانە', 'Lektion', 'Lesson'), '+${_n(widget.parts.$1)}'),
+                      _part(tr(lang, 'بەرسڤ', 'Antworten', 'Answers'), '+${_n(widget.parts.$2)}'),
+                      if (widget.parts.$3 > 0) _part(tr(lang, 'ل دویڤ ئێک', 'Serie', 'Streaks'), '+${_n(widget.parts.$3)}'),
+                      if (widget.parts.$4 > 1) _part(tr(lang, 'بووست', 'Boost', 'Boost'), '×${_n(widget.parts.$4)}'),
+                      _part(tr(lang, 'دەم', 'Zeit', 'Time'), '${_n(secs ~/ 60)}:${secs % 60 < 10 ? _n(0) : ''}${_n(secs % 60)}'),
+                    ]),
+                  ),
                   const Spacer(flex: 3),
                   SizedBox(
                     width: double.infinity,
@@ -2597,7 +2629,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
   }.toList();
 
   late List<(WordConcept, _LetterQ)> queue;
-  int index = 0, firstTry = 0, total = 0, answerXp = 0;
+  int index = 0, firstTry = 0, total = 0, answerXp = 0, giftXp = 0;
   final Set<String> _requeued = {};
   final Set<String> _recent = <String>{}; // وێنەیێن پرسیارێن داوی
 
@@ -2611,6 +2643,14 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
   @override
   void initState() {
     super.initState();
+    progress.checkDay();
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      // 💔 چ دل نەماینە (ژ هەر جهەکی هاتبیت)
+      if (!mounted || Cfg.freeHearts || progress.hearts > 0) return;
+      final nav = Navigator.of(context);
+      await showNoHearts(context);
+      if (mounted) nav.pop();
+    });
     final ls = [...letters]..shuffle(_rng);
     const types = _LetterQ.values;
     queue = [for (var k = 0; k < ls.length; k++) (ls[k], types[k % types.length])];
@@ -2650,6 +2690,16 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
   void _sayLetter(WordConcept c, [double rate = 1.0]) => voice.speakText(c.letter!.upper, target, rate: rate);
   void _sayWord(WordConcept c) => voice.speak(c, target);
 
+  /// ❤️ ١ دل بۆ هەر پیتەکێ + دیاریا پیکۆی
+  void _heart(bool ok) {
+    progress.spendHeart();
+    final gift = progress.heartAnswer(ok, heard: cur.$2 == _LetterQ.listenToLetter ? true : null);
+    if (gift <= 0) return;
+    final x = Cfg.freeHearts ? gift * Cfg.i('hg_xp') : 0;
+    giftXp += x;
+    showHeartGift(context, progress.heartRun, gift, xp: x);
+  }
+
   Future<void> _pick(WordConcept o) async {
     if (solved || wrong.contains(o.id)) return;
     final c = cur.$1;
@@ -2660,6 +2710,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
         // ٣ ژ ٤ خەلەت: چ XP نینە، و ل دوماهیێ دووبارە دبیت
         setState(() => solved = true);
         progress.registerAnswer(false);
+        _heart(false);
         if (!_requeued.contains(c.id)) {
           _requeued.add(c.id);
           final next = _LetterQ.values[(cur.$2.index + 1) % _LetterQ.values.length];
@@ -2684,6 +2735,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
     }
     answerXp += gained;
     if (gained > 0) showXpPop(context, gained, combo: progress.combo);
+    _heart(wrong.isEmpty);
     final t = _tok;
     Future.delayed(const Duration(milliseconds: 350), () {
       if (mounted && t == _tok) _sayWord(c);
@@ -2691,6 +2743,11 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
   }
 
   Future<void> _continue() async {
+    if (!Cfg.freeHearts && progress.hearts <= 0 && index + 1 < queue.length) {
+      await showNoHearts(context);
+      if (mounted) Navigator.pop(context);
+      return;
+    }
     if (index + 1 < queue.length) {
       setState(() {
         index++;
@@ -2698,9 +2755,12 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
       });
       return;
     }
-    final xp = 10 + answerXp;
+    final mult = RewardsService.instance.xpMultiplier;
+    final xp = 10 + answerXp + giftXp;
+    final coins = lessonDinars(firstTry.clamp(0, total), redo: !widget.countUnit);
     final percent = total == 0 ? 100 : (firstTry * 100 / total).round().clamp(0, 100);
     await progress.completeLesson(unitId: widget.countUnit ? widget.unit.id : null, earnedXp: xp, perfect: percent >= 100, percent: percent);
+    await payLesson(coins);
     widget.onDone?.call(percent);
     percent >= 100 ? Sfx.perfect() : Sfx.done();
     if (!mounted) return;
@@ -2710,6 +2770,8 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
       MaterialPageRoute(
         builder: (_) => _ResultScreen(
           xp: xp,
+          parts: (10, answerXp, giftXp, mult),
+          coins: coins,
           perfect: percent >= 100,
           lang: native,
           percent: percent,
@@ -2747,6 +2809,10 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
               ComboBadge(combo: progress.combo),
             ]),
           ),
+          actions: [
+            ListenableBuilder(listenable: progress, builder: (_, __) => HeartCount(progress.heartsText)),
+            const SizedBox(width: 14),
+          ],
         ),
         body: SafeArea(
           child: Padding(

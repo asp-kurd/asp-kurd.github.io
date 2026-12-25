@@ -4,7 +4,7 @@ a Your friend Dilin is in {hospital~the hospital}. Write to her. | هەڤالا 
 2 When can you visit? | کەنگی دشێی سەرەدانێ بکەی؟
 3 What will you bring? | دێ چ دگەل خۆ ئینی؟
 m Hi Dilin,
-1 how are you today? Zana says you are in {hospital~the hospital}. I'm so sorry!
+1 How are you today? Zana says you are in {hospital~the hospital}. I'm so sorry!
 2 I can visit you on Saturday at four o'clock.
 3 I'll bring some flowers and chocolate.
 0 Get well soon!
@@ -17,7 +17,7 @@ a It's your birthday on Friday. Invite your friend Metin. | رۆژا ئەینی 
 2 Where is the party? | ئاهەنگ ل کیڤەیە؟
 3 What can he bring? | ئەو دشێت چ بینیت؟
 m Hi Metin,
-1 it's my birthday on Friday and I'm having a party. It starts at seven o'clock.
+1 It's my birthday on Friday and I'm having a party. It starts at seven o'clock.
 2 It's at my house, 12 Garden Street.
 3 Can you bring some music, please?
 0 I hope you can come!
@@ -30,7 +30,7 @@ a Your friend Huda invites you to a party. Answer her. | هەڤالا تە هو�
 2 Ask what you can bring. | بپرسە دشێی چ بینی.
 3 Ask how to get there. | ل سەر رێکێ بپرسە.
 m Hi Huda,
-1 thank you for the invitation! I'd love to come.
+1 Thank you for the invitation! I'd love to come.
 2 What can I bring? I can make a salad.
 3 How do I get to your house? Is there a bus?
 0 See you on Saturday!

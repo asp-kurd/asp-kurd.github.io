@@ -7,6 +7,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../../services/progress_service.dart';
+import 'piko_wear.dart';
 import '../../services/piko_stream_stub.dart' if (dart.library.js_interop) '../../services/piko_stream_web.dart';
 
 /// 🦜 لڤینێن پیکۆی (ژ ڤیدیۆیێن Poya)
@@ -21,7 +23,10 @@ class Piko extends StatefulWidget {
   final double size;
   final int seq;
   final bool shadow;
-  const Piko({super.key, required this.clip, this.then = PikoClip.idle, this.size = 130, this.seq = 0, this.shadow = true});
+
+  /// بۆ تاقیکرنا جلکان: ئەگەر null بیت، یێ هەلبژارتی
+  final PikoWear? wear;
+  const Piko({super.key, required this.clip, this.then = PikoClip.idle, this.size = 130, this.seq = 0, this.shadow = true, this.wear});
 
   static final Map<PikoClip, Future<Uint8List>> _data = {};
   static Future<Uint8List> _load(PikoClip c) => _data[c] ??= rootBundle.load('assets/piko/${c.name}.bin').then(
@@ -67,19 +72,33 @@ class _PikoState extends State<Piko> with SingleTickerProviderStateMixin {
   @override
   void initState() {
     super.initState();
+    _wearOn();
+    ProgressService.instance.addListener(_wearOn);
     _tick.start();
     _play(widget.clip);
+  }
+
+  PikoWear? _w;
+  void _wearOn() {
+    final w = widget.wear ?? PikoWear.current;
+    if (w?.id == _w?.id) return;
+    _w = w;
+    PikoWear.load(w).then((_) {
+      if (mounted) setState(() {});
+    });
   }
 
   @override
   void didUpdateWidget(Piko old) {
     super.didUpdateWidget(old);
+    _wearOn();
     if (old.clip != widget.clip || old.seq != widget.seq) _play(widget.clip);
   }
 
   @override
   void dispose() {
     _tok++;
+    ProgressService.instance.removeListener(_wearOn);
     _tick.dispose();
     for (final l in _layers) {
       l.s.dispose();
@@ -169,6 +188,17 @@ class _PikoState extends State<Piko> with SingleTickerProviderStateMixin {
     if (mounted) setState(() {});
   }
 
+  /// جهێ جلکی: د گوهۆڕینا لڤینان دا ب نەرمی ژ یا کەڤن بۆ یا نوو
+  (double, double, double, double)? _wearAt() {
+    if (_w == null || _layers.isEmpty) return null;
+    final a = _layers.last, p = PikoWear.at(a.clip.index, a.pos.floor());
+    if (p == null || _layers.length < 2) return p;
+    final b = _layers[_layers.length - 2], q = PikoWear.at(b.clip.index, b.pos.floor()), u = a.fade;
+    if (q == null) return p;
+    double m(double x, double y) => x + (y - x) * u;
+    return (m(q.$1, p.$1), m(q.$2, p.$2), m(q.$3, p.$3), m(q.$4, p.$4));
+  }
+
   @override
   Widget build(BuildContext context) {
     // کانڤاسێ وێنەیان: 608×576؛ لەش 400 بلند، پێ ل 547، ناڤەند 302
@@ -196,10 +226,13 @@ class _PikoState extends State<Piko> with SingleTickerProviderStateMixin {
                         child: Transform(
                           alignment: const Alignment(0, .9),
                           transform: Matrix4.diagonal3Values(1, _static ? 1 + .010 * sin(_t * 2.6) : 1, 1),
-                          child: img,
+                          child: () {
+                            final w = _w, p = w == null ? null : PikoWear.at(widget.clip.index, null);
+                            return w == null || p == null ? img : CustomPaint(foregroundPainter: PikoWearPainter(w, k, p), child: img);
+                          }(),
                         ),
                       )
-                    : CustomPaint(size: Size(w, h), painter: _PikoPainter([for (final l in _layers) (l.s.at(l.pos.floor()), l.fade)], k, widget.shadow)),
+                    : CustomPaint(size: Size(w, h), painter: _PikoPainter([for (final l in _layers) (l.s.at(l.pos.floor()), l.fade)], k, widget.shadow, _w, _wearAt())),
               ),
             ),
           ]),
@@ -230,7 +263,9 @@ class _PikoPainter extends CustomPainter {
   final List<(ui.Image?, double)> layers;
   final double k;
   final bool shadow;
-  _PikoPainter(this.layers, this.k, this.shadow);
+  final PikoWear? wear;
+  final (double, double, double, double)? wearAt;
+  _PikoPainter(this.layers, this.k, this.shadow, this.wear, this.wearAt);
 
   // کەمەک کۆنتراست: ڕەشێ ڤیدیۆیێ (١-٢ ژ ٢٥٥) نەبیتە چارگۆشەکا کال
   static const _luma = ColorFilter.matrix([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.07, 0, 0, 0, -9]);
@@ -266,6 +301,7 @@ class _PikoPainter extends CustomPainter {
       canvas.restore();
     }
     if (many) canvas.restore();
+    if (wear != null && wearAt != null) wear!.paint(canvas, k, wearAt!);
   }
 
   @override

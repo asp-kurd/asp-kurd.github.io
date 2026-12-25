@@ -8,6 +8,7 @@ import '../../services/rewards_service.dart';
 import '../../services/sfx.dart';
 import '../../ui.dart';
 import '../../wide.dart';
+import 'daily_tasks.dart';
 import 'mascot.dart';
 import 'piko.dart';
 
@@ -464,6 +465,7 @@ Future<void> showPendingRewards(BuildContext context) async {
 }
 
 Future<void> _showEvent(BuildContext context, RewardEvent ev) {
+  if (ev.fx == FxKind.quests) return showDailyTasks(context); // 🌤️ ئەرکێن ئەڤرۆ
   final n = ProgressService.instance.nativeLang;
   final dark = ev.fx != FxKind.reward;
   Widget art = switch (ev.fx) {

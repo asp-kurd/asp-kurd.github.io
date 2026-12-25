@@ -1,5 +1,9 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
+import '../data/check/check.dart';
+import '../data/check/explain.dart';
 import '../data/exams.dart';
 import '../data/kurs.dart';
 import '../data/pics.dart' show picAsset;
@@ -16,7 +20,9 @@ import 'install_gate.dart';
 import 'pro_screen.dart';
 import 'quiz_screen.dart';
 import 'streak_screen.dart' show maybeShowStreak;
+import 'widgets/combo.dart' show showXpPop;
 import 'widgets/confetti.dart';
+import 'widgets/hearts_ui.dart' show payLesson;
 import 'widgets/mascot.dart';
 import 'widgets/piko.dart';
 import 'widgets/speak_check.dart';
@@ -575,7 +581,7 @@ class _BookDownloadState extends State<BookDownload> {
           _btn(ready ? Icons.save_alt_rounded : Icons.download_rounded,
               ready ? tr(_ui, 'بەرهەڤە: پاشەکەفت بکە', 'Fertig: jetzt sichern', 'Ready: save it') : tr(_ui, 'کتێبێ داگرە (PDF، ~١٢ MB)', 'Buch laden (PDF, ~12 MB)', 'Download (PDF, ~12 MB)'), _get)
         else ...[
-          _btn(Icons.lock_rounded, tr(_ui, 'کتێبا تەمام (Pro)', 'Ganzes Buch (Pro)', 'Full book (Pro)'), () => proGate(context, false)),
+          _btn(Icons.lock_rounded, tr(_ui, 'کتێبا تەمام (Super)', 'Ganzes Buch (Super)', 'Full book (Super)'), () => proGate(context, false)),
           const SizedBox(height: 8),
           _btn(Icons.menu_book_rounded, tr(_ui, 'نموونەیا بێ پارە (PDF)', 'Gratis-Probe (PDF)', 'Free sample (PDF)'), () => downloadFile(Kurs.book.probe, Kurs.book.probe.substring(1)), gold: false),
         ],
@@ -710,7 +716,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                         const SizedBox(height: 12),
                         // ⭐ بێ Pro: دەستپێکا وانێ دهێتە دیتن، یا مای د Pro دا یە
                         for (final b in free ? x.blocks : x.blocks.take(x.blocks.length > 3 && x.blocks[2]['k'] == 'h' ? 2 : 3)) KursBlock(b),
-                        if (!free) const ProMore('یا مایی یا ڤێ وانێ، راهێنان و مامۆستا د Pro دا نە'),
+                        if (!free) const ProMore('یا مایی یا ڤێ وانێ، راهێنان و مامۆستا د Super ASP دا نە'),
                       ]),
                     ),
                     if (free)

@@ -19,11 +19,23 @@ class Cfg extends ChangeNotifier {
   static final Cfg instance = Cfg._();
 
   static const hearts = [
-    CfgItem('hearts_max', '❤️', 'ژمارا دلان بۆ هەر کەسەکی', 15, 3, 50, 1, unit: 'دل'),
-    CfgItem('heart_min', '⏳', 'هەر چەند خولەکان دلەک نوو دبیت؟', 1, 1, 240, 1, unit: 'خولەک'),
+    CfgItem('hearts_day', '❤️', 'دلێن هەر رۆژێ', 24, 5, 200, 1, unit: 'دل', hint: 'هەر پرسیارەک ١ دل. ب شەڤ دیسا تژی دبن'),
+  ];
+
+  /// 🎁 دیاریا پیکۆی: چەند دروست ل دویڤ ئێک ➔ چەند دل (h = پرسیارێن تێکەل: دەنگ + نڤیسین)
+  static const heartGifts = [
+    CfgItem('hg3', '3️⃣', '٣ ل دویڤ ئێک', 1, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg3h', '3️⃣', '٣ ل دویڤ ئێک (زەحمەت)', 2, 0, 20, 1, unit: 'دل', hint: 'زەحمەت = گوهداری و نڤیسین تێدا هەنە'),
+    CfgItem('hg5', '5️⃣', '٥ ل دویڤ ئێک', 3, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg10', '🔟', '١٠ ل دویڤ ئێک', 3, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg10h', '🔟', '١٠ ل دویڤ ئێک (زەحمەت)', 4, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg20', '🔥', '٢٠ ل دویڤ ئێک', 3, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg25', '👑', '٢٥ ل دویڤ ئێک', 4, 0, 20, 1, unit: 'دل', hint: 'پاشی هەژمار ژ سفرێ دەستپێدکەت'),
+    CfgItem('hg_xp', '⚡', 'Super: ل جهێ هەر دلەکێ', 5, 0, 50, 1, unit: 'XP'),
   ];
   static const rewards = [
     CfgItem('gift_welcome', '🎁', 'دیاریا دەستپێکێ بۆ کەسێ نوو', 100, 0, 1000, 10, unit: 'دینار'),
+    CfgItem('lesson_dinar', '📚', 'بۆ هەر پرسیارەکا دروست د وانێ دا', 2, 0, 50, 1, unit: 'دینار', hint: 'دەمێ وانە تەمام دبیت. دووبارەکرن: نیڤ'),
     CfgItem('quest_pct', '🎯', 'خەلاتێ ئەرکێن رۆژانە', 100, 0, 500, 25, unit: '٪', hint: '١٠٠٪ = وەکی نوکە، ٢٠٠٪ = دوجار'),
     CfgItem('goal_250', '⚡', 'ئارمانجا ٢٥٠ XP', 15, 0, 500, 5, unit: 'دینار'),
     CfgItem('goal_400', '⚡', 'ئارمانجا ٤٠٠ XP', 25, 0, 500, 5, unit: 'دینار'),
@@ -32,9 +44,9 @@ class Cfg extends ChangeNotifier {
     CfgItem('exam_coin', '🪙', 'پرسیارا دیاریێ ل ئەزموونێ', 10, 0, 200, 5, unit: 'دینار'),
   ];
   static const shop = [
-    CfgItem('price_boost5', '⚡', 'XP ×٢ بۆ ٥ خولەکان', 35, 0, 2000, 5, unit: 'دینار'),
-    CfgItem('price_boost10', '⚡', 'XP ×٢ بۆ ١٠ خولەکان', 70, 0, 2000, 5, unit: 'دینار'),
-    CfgItem('price_freeze', '🧊', 'قەشایا ئاگری', 50, 0, 2000, 5, unit: 'دینار'),
+    CfgItem('price_boost5', '⚡', 'XP ×٢ بۆ ٥ خولەکان', 35, 0, 20000, 5, unit: 'دینار'),
+    CfgItem('price_boost10', '⚡', 'XP ×٢ بۆ ١٠ خولەکان', 70, 0, 20000, 5, unit: 'دینار'),
+    CfgItem('price_freeze', '🧊', 'قەشایا ئاگری', 50, 0, 20000, 5, unit: 'دینار'),
     CfgItem('freeze_week', '🧊', 'د هەفتیێ دا چەند قەشا دشێت بکڕیت', 3, 0, 20, 1),
     CfgItem('freeze_max', '🧊', 'پترین قەشا ل دەف کەسەکی', 3, 1, 20, 1),
   ];
@@ -50,7 +62,7 @@ class Cfg extends ChangeNotifier {
     CfgItem('gift_freeze_week', '🧊', 'د هەفتیێ دا چەند قەشا دشێت بکەتە دیاری', 1, 0, 20, 1),
   ];
   static const pro = [
-    CfgItem('pro_mult', '🪙', 'دینارێن ئەرکان بۆ Pro', 200, 100, 500, 50, unit: '٪', hint: '٢٠٠٪ = دوجار'),
+    CfgItem('pro_mult', '🪙', 'دینارێن ئەرکان بۆ Super', 200, 100, 500, 50, unit: '٪', hint: '٢٠٠٪ = دوجار'),
   ];
   /// 🔓 چەند بێ پارە بۆ کەسێ بێ Pro (تنێ دەمێ Pro ڤەکری بیت)
   static const free = [
@@ -60,7 +72,7 @@ class Cfg extends ChangeNotifier {
     CfgItem('free_gram', '📘', 'نموونە ل هەر بابەتەکێ رێزمانێ', 2, 1, 20, 1, unit: 'نموونە'),
     CfgItem('free_jobs', '💼', 'پەیڤێن کاری', 1, 0, 15, 1, unit: 'کار'),
   ];
-  static const all = [...hearts, ...rewards, ...shop, ...friends, ...pro, ...free];
+  static const all = [...hearts, ...heartGifts, ...rewards, ...shop, ...friends, ...pro, ...free];
   static final Map<String, CfgItem> _by = {for (final c in all) c.key: c};
 
   Map<String, dynamic> raw = {};
@@ -74,7 +86,7 @@ class Cfg extends ChangeNotifier {
   static String text(String k, [String def = '']) => instance.raw[k] is String ? instance.raw[k] as String : def;
 
   // ───────── ❤️ دل ─────────
-  static bool get freeHearts => flag('hearts_free') || (Pro.active && flag('pro_hearts', true));
+  static bool get freeHearts => flag('hearts_free') || ((Pro.test ?? Pro.active) && flag('pro_hearts', true));
 
   static void _parse(String? s) {
     try {
@@ -133,8 +145,14 @@ class Pro {
 
   static bool get shown => Cfg.flag('pro_on');
 
-  /// 🧪 ?pro=0 / ?pro=1 — تنێ بۆ تاقیکرنێ
+  /// 🧪 ?pro=0 / ?pro=1، یان ئەدمین «ئەپێ وەکی … ببینە» (تنێ ل سەر ڤێ مۆبایلێ)
   static bool? test;
+  static Future<void> view(bool? v) async {
+    test = v;
+    final p = await SharedPreferences.getInstance();
+    v == null ? await p.remove('asp_view') : await p.setBool('asp_view', v);
+    Cfg.instance.notifyListeners();
+  }
 
   /// سێرڤەری بەرسڤ دایە (دەمێ Pro ڤەکری): هەتا هینگێ کەس ناهێتە راوەستاندن
   static bool _checked = false;
@@ -142,6 +160,13 @@ class Pro {
   /// 🔓 هەمی تشت ڤەکرینە؟ (Pro گرتییە، یان ئەندام، یان ئەدمین)
   static bool get open => test ?? (!shown || active || Backend.instance.isAdmin || (Backend.instance.registered && !_checked));
   static bool free(String key, int n) => open || n <= Cfg.i(key);
+
+  /// 🦸 کاراکتەرێن بێ پارە: هەوراز، شاهۆ، ئاڤین، پۆیا. یێن دی ب Super
+  static const freeChars = {'hawraz', 'shaho', 'avin', 'poya'};
+  static bool char(String id) => open || freeChars.contains(id);
+
+  /// 👑 ناڤ و تاجا Super ASP
+  static bool get crown => test ?? active;
 
   /// ژمارا واتسابێ یا ئەدمینی ➔ ب شێوازێ wa.me (964750…)
   static String waNumber(String s) {
@@ -161,6 +186,7 @@ class Pro {
   static Future<void> load() async {
     final p = await SharedPreferences.getInstance();
     until = DateTime.tryParse(p.getString('pro_until') ?? '');
+    test ??= p.getBool('asp_view');
     _checked = p.getBool('pro_checked') ?? false;
   }
 

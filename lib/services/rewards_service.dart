@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models.dart';
 import '../ui.dart' show tr;
 import 'app_settings.dart';
+import 'progress_service.dart';
 
 /// 🪙 خەلات: دینار، بووست (XP ×٢/×٣)، و پاراستنا Streak (قەشا)
 /// - ١٠٠ دینار دیاریا دەستپێکێ
@@ -108,6 +109,8 @@ class RewardsService extends ChangeNotifier {
   static int get priceFreeze => Cfg.i('price_freeze');
   static int get maxFreezes => Cfg.i('freeze_max');
   static int get freezesPerWeek => Cfg.i('freeze_week');
+  /// 🧊 قەشا تنێ ب Super ASP (یێن بەری نوکە هاتینە کڕین هەر کار دکەن)
+  static bool get freezeOpen => Pro.open;
   static const xpGoals = [250, 400, 500, 750];
 
   late SharedPreferences _p;
@@ -256,6 +259,7 @@ class RewardsService extends ChangeNotifier {
   }
 
   Future<String?> buyFreeze(AppLanguage n) async {
+    if (!freezeOpen) return tr(n, 'قەشا تنێ ب Super ASP', 'Nur mit Super ASP', 'Only with Super ASP');
     if (freezesBoughtThisWeek >= freezesPerWeek) {
       return tr(n, 'ئەڤ حەفتی تە $freezesPerWeek قەشا کڕین — حەفتیا بهێت دیسا', 'Diese Woche schon $freezesPerWeek gekauft',
           'Already bought $freezesPerWeek this week');
@@ -456,6 +460,8 @@ class RewardsService extends ChangeNotifier {
       } else if (roll < 0.92) {
         const mins = [10, 15, 20];
         r = Reward.boost(rng.nextDouble() < 0.7 ? 2 : 3, mins[rng.nextInt(mins.length)]);
+      } else if (!freezeOpen) {
+        r = Reward.dinar(_scaled(30));
       } else {
         r = const Reward.freeze();
       }
@@ -476,6 +482,7 @@ class RewardsService extends ChangeNotifier {
   /// 🎁 دوو جاران د رۆژەکێ دا: ئەگەر ٣+ دەمژمێر پشتی جارا ئێکێ دیسا هات ➔ «١٠ خولەکێن دی بخوینە» + دیاری
   void checkVisit() {
     if (!_ready) return;
+    ProgressService.instance.checkDay();
     final now = DateTime.now().millisecondsSinceEpoch;
     if (_p.getString('visit_day') != _today) {
       _p.setString('visit_day', _today);

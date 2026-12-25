@@ -246,11 +246,6 @@ class _SettingsPageState extends State<SettingsPage> {
     _snack(context, e);
   }
 
-  String get _full {
-    final m = v['hearts_max']! * v['heart_min']!;
-    return m < 60 ? '$m خولەک' : '${m ~/ 60} دەمژمێر${m % 60 == 0 ? '' : ' و ${m % 60} خولەک'}';
-  }
-
   @override
   Widget build(BuildContext context) => Directionality(
         textDirection: TextDirection.rtl,
@@ -259,7 +254,7 @@ class _SettingsPageState extends State<SettingsPage> {
           bottomNavigationBar: _SaveBar(dirty: dirty, busy: busy, onSave: _save),
           body: ListView(padding: const EdgeInsets.fromLTRB(16, 10, 16, 20), children: [
             if (widget.hearts) ...[
-              _Switch('❤️', 'دل بێ سنۆر بۆ هەمییان', 'کەس نەراوەستیت، خەلەتی ژی دلان کێم ناکەن', free, (x) => setState(() {
+              _Switch('❤️', 'دل بێ سنۆر بۆ هەمییان', 'کەس ناراوەستیت', free, (x) => setState(() {
                     free = x;
                     dirty = true;
                   })),
@@ -286,7 +281,7 @@ class _SettingsPageState extends State<SettingsPage> {
             if (widget.hearts && !free)
               Padding(
                 padding: const EdgeInsets.only(top: 4),
-                child: Text('ئەگەر هەمی دل نەمینن، د $_full دا دیسا هەمی تژی دبن. هەر رۆژەکا نوو ژی هەمی دل تژی دبن.', style: TextStyle(color: AppColors.fg60, height: 1.6)),
+                child: Text('هەر پرسیارەک ١ دل دبەت. د رۆژێ دا دل نوو نابن، تنێ دیاریا پیکۆی. رۆژا پاشتر هەمی تژی دبن. یاری، پەرتووک و هەڤال دلان نابەن.', style: TextStyle(color: AppColors.fg60, height: 1.6)),
               ),
           ]),
         ),
@@ -302,7 +297,7 @@ Future<String?> _pickMonths(BuildContext context, String name, DateTime? from) {
     context: context,
     builder: (c) => Directionality(
       textDirection: TextDirection.rtl,
-      child: SimpleDialog(title: Text('⭐ Pro بۆ $name'), children: [
+      child: SimpleDialog(title: Text('👑 Super ASP بۆ $name'), children: [
         for (final (m, t) in const [(1, 'هەیڤەک'), (3, '٣ هەیڤ'), (6, '٦ هەیڤ'), (12, 'سالەک'), (1200, 'هەر و هەر')])
           SimpleDialogOption(
               onPressed: () => Navigator.pop(c, m == 1200 ? '2099-12-31' : _date(DateTime(base.year, base.month + m, min(base.day, 28)))),
@@ -441,11 +436,24 @@ class _ProAdminPageState extends State<ProAdminPage> {
     return Directionality(
       textDirection: TextDirection.rtl,
       child: Scaffold(
-        appBar: AppBar(title: const Text('ASP Pro')),
+        appBar: AppBar(title: const Text('Super ASP')),
         bottomNavigationBar: _SaveBar(dirty: dirty, busy: busy, onSave: _save),
         body: ListView(padding: const EdgeInsets.fromLTRB(16, 10, 16, 20), children: [
-          _Switch('⭐', 'Pro و قفل', on ? 'ڤەکرییە: کەسێن نوو تنێ پشکا بێ پارە دبینن' : 'گرتییە: هەمی تشت بۆ هەمییان ڤەکرییە', on, (x) => ch(() => on = x)),
-          Text('ئەو کەسێن بەری ڤەکرنێ د ئەپی دا بوون، هەر و هەر Pro دمینن.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
+          _Switch('⭐', 'Super ASP و قفل', on ? 'ڤەکرییە: کەسێن نوو تنێ پشکا بێ پارە دبینن' : 'گرتییە: هەمی تشت بۆ هەمییان ڤەکرییە', on, (x) => ch(() => on = x)),
+          Text('ئەو کەسێن بەری ڤەکرنێ د ئەپی دا بوون، هەر و هەر Super دمینن.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
+          head('ئەپێ وەکی … ببینە'),
+          SegmentedButton<int>(
+            segments: const [ButtonSegment(value: 2, label: Text('وەکی خۆ')), ButtonSegment(value: 0, label: Text('ئاسایی')), ButtonSegment(value: 1, label: Text('Super'))],
+            selected: {Pro.test == null ? 2 : Pro.test! ? 1 : 0},
+            onSelectionChanged: (x) async {
+              await Pro.view(x.first == 2 ? null : x.first == 1);
+              if (mounted) setState(() {});
+            },
+          ),
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Text('تنێ ل سەر ڤێ مۆبایلێ: دا تو ببینی کەسێ ئاسایی و کەسێ Super چ دبینن. پاشی بزڤڕینە «وەکی خۆ».', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
+          ),
           head('واتساب'),
           field('ژمارا واتسابێ', '0750 000 0000', wa, 1),
           Align(
@@ -454,22 +462,22 @@ class _ProAdminPageState extends State<ProAdminPage> {
               icon: const Icon(Icons.chat_rounded, color: Color(0xFF1FAF55)),
               label: const Text('تاقی بکە'),
               onPressed: () {
-                final l = Pro.waLink(wa.text, 'سلاڤ، ئەز ASP Pro دخوازم ⭐');
+                final l = Pro.waLink(wa.text, 'سلاڤ، ئەز Super ASP دخوازم ⭐');
                 l.isEmpty ? ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('پێشی ژمارەکا دروست بنڤیسە.'))) : openExternal(l);
               },
             ),
           ),
-          head('بێ Pro چەند ڤەکرییە؟'),
+          head('بێ Super چەند ڤەکرییە؟'),
           for (final c in Cfg.free) CfgRow(c: c, value: free[c.key]!, onChanged: (x) => ch(() => free[c.key] = x)),
-          head('Pro چ ددەت؟'),
+          head('Super چ ددەت؟'),
           _Switch('❤️', 'دل بێ سنۆر', '', freeHearts, (x) => ch(() => freeHearts = x)),
           CfgRow(c: Cfg.pro.first, value: mult, onChanged: (x) => ch(() => mult = x)),
-          Text('+ هەمی وانە، کتێب، یاری، رێزمان و ئەزموون، و نیشانا ⭐ د لیستا هەڤالان دا.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
+          Text('+ هەمی وانە، کتێب، یاری، رێزمان و ئەزموون، هەمی کاراکتەر، جلکێن پیکۆی، قەشا، دەنگ ل سەر مۆبایلێ، و تاجا 👑 ل رەخ ناڤی.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
           head('پارەدان'),
           field('بها', 'بۆ نموونە: ٥٬٠٠٠ دینار / هەیڤ', price, 1),
           field('چاوا پارە بدەن؟', 'بۆ نموونە: FastPay بۆ ژمارا … بهنێرە، و وێنەیێ وەسلێ بۆ مە فرێکە.', pay, 3),
-          Text('فێرخواز ل دوگمەیێ ددەت، واتساب ب نامەیەکا بەرهەڤ ڤەدبیت، و داخواز ل «گفتوگۆ» ژی دیار دبیت. پاشی تو ل ڤێرێ Pro ددەیێ.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
-          head('ئەندامێن Pro${members == null ? '' : ' (${members!.length})'}'),
+          Text('فێرخواز ل دوگمەیێ ددەت، واتساب ب نامەیەکا بەرهەڤ ڤەدبیت، و داخواز ل «گفتوگۆ» ژی دیار دبیت. پاشی تو ل ڤێرێ Super ددەیێ.', style: TextStyle(fontSize: 13, color: AppColors.fg60, height: 1.6)),
+          head('ئەندامێن Super${members == null ? '' : ' (${members!.length})'}'),
           if (err != null) const Text('ئەندام نەهاتنە خواندن.', style: TextStyle(color: AppColors.red)),
           for (final m in members ?? const <Map<String, dynamic>>[])
             Card(
@@ -501,7 +509,7 @@ class _ProAdminPageState extends State<ProAdminPage> {
               ),
             ),
           const SizedBox(height: 8),
-          BigButton(label: 'Pro بدە فێرخوازەکێ', icon: Icons.person_add_rounded, color: AppColors.gold, onPressed: _add),
+          BigButton(label: 'Super بدە فێرخوازەکێ', icon: Icons.person_add_rounded, color: AppColors.gold, onPressed: _add),
         ]),
       ),
     );
@@ -537,7 +545,7 @@ class _ProLearnerCardState extends State<ProLearnerCard> {
         color: AppColors.card,
         child: ListTile(
           leading: const EmojiPic('⭐', size: 34),
-          title: const Text('ASP Pro'),
+          title: const Text('Super ASP'),
           subtitle: Text(until == null ? 'نینە' : (until!.startsWith('2099') ? 'هەر و هەر' : 'هەتا \u2066$until\u2069')),
           trailing: FilledButton(
             onPressed: () async {

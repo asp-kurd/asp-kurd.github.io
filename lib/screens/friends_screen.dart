@@ -18,6 +18,7 @@ import '../services/speech_stub.dart' if (dart.library.js_interop) '../services/
 import '../services/voice_service.dart';
 import '../royal.dart';
 import '../ui.dart';
+import 'pro_screen.dart' show SuperCrown, proGate;
 import 'jobs_screen.dart' show JobInfo, loadJobs;
 import 'widgets/combo.dart' show kuNum;
 import 'widgets/confetti.dart';
@@ -215,7 +216,7 @@ class _FriendsScreenState extends State<FriendsScreen> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
                 Flexible(child: Text(b.me ? '${b.name} (تو)' : b.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: AppColors.fg))),
-                if (b.pro) const Padding(padding: EdgeInsetsDirectional.only(start: 5), child: EmojiPic('⭐', size: 17)),
+                if (b.pro) const Padding(padding: EdgeInsetsDirectional.only(start: 5), child: SuperCrown(size: 25)),
               ]),
               Row(children: [
                 Icon(Icons.local_fire_department_rounded, size: 17, color: b.streak > 0 ? AppColors.orange : AppColors.fg30),

@@ -59,6 +59,9 @@ import 'screens/plan_screen.dart';
 import 'screens/quiz_screen.dart';
 import 'screens/widgets/mascot.dart' show MascotChar;
 import 'screens/widgets/piko.dart';
+import 'screens/piko_wear_screen.dart';
+import 'screens/widgets/daily_tasks.dart';
+import 'screens/widgets/hearts_ui.dart';
 import 'screens/games/game_session.dart';
 import 'screens/games/game_kind.dart';
 import 'screens/book_screen.dart' show ChapterScreen;
@@ -150,6 +153,10 @@ Future<void> main() async {
   // ?target=en — بۆ تاقیکرنا رێکا ئینگلیزی
   if (Uri.base.queryParameters['demo'] != null && Uri.base.queryParameters['target'] == 'en') {
     ProgressService.instance.targetLang = AppLanguage.english;
+  }
+  // ?native=en|de — زمانێ ڕووکاری
+  if (Uri.base.queryParameters['demo'] != null && Uri.base.queryParameters['native'] != null) {
+    ProgressService.instance.nativeLang = Uri.base.queryParameters['native'] == 'de' ? AppLanguage.german : AppLanguage.english;
   }
   if (Uri.base.queryParameters['demo'] != null) Pro.test = const {'0': false, '1': true}[Uri.base.queryParameters['pro']];
   final qt = Uri.base.queryParameters['theme'];
@@ -375,6 +382,10 @@ class ZimanProApp extends StatelessWidget {
       'chat' => ChatScreen(demo: Uri.base.queryParameters['e'] == '1' ? const [] : const [('سلاڤ! ئەز چاوا دەنگی هێدی دکەم؟', true), ('سلاڤ! ل 🐢 بدە، دێ پەیڤ ب پەیڤ خوینیت 😊', false), ('گەلەک سوپاس!', true), ('ب خێر بێی، هەر پرسیارەک هەبیت بنڤیسە.', false)]),
       'piko' => const _PikoDemo(),
       'bookpractice' => QuizScreen(examId: 'demo', title: '🏋️ demo', questions: bookPractice(bookChapters[int.tryParse(Uri.base.queryParameters['ch'] ?? '') ?? 5], seed: 3)),
+      'daily' => Scaffold(backgroundColor: AppColors.bg, body: const DailyTasksCard()),
+      'heartgift' => const _HeartGiftDemo(),
+      'nohearts' => const _HeartGiftDemo(empty: true),
+      'wear' => const PikoWearScreen(),
       'renametest' => Scaffold(
           body: SafeArea(
               child: ListView(padding: const EdgeInsets.all(16), children: [
@@ -394,10 +405,10 @@ class ZimanProApp extends StatelessWidget {
               appBar: AppBar(title: const Text('🛡️ رێڤەبەریا ASP')),
               body: AdminHome(loading: false, stats: [(45, 'هەمی', AppColors.accent), (7, 'ئەڤرۆ', AppColors.green), (18, '٧ رۆژ', AppColors.gold), (5, 'نوو', AppColors.orange)], groups: [
                 ('خەلک', [AdminTile('🎓', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () {}), AdminTile('💬', 'گفتوگۆ', '3 نەخواندی', () {}, badge: 3), AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () {})]),
-                ('ڕێکخستن', [AdminTile('❤️', 'دل', '15 دل · هەر خولەکەکێ ئێک', () {}), AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () {}), AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () {}), AdminTile('⭐', 'ASP Pro', 'گرتییە', () {})]),
+                ('ڕێکخستن', [AdminTile('❤️', 'دل', 'هەر رۆژ 24 دل', () {}), AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () {}), AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () {}), AdminTile('⭐', 'ASP Pro', 'گرتییە', () {})]),
                 ('ناڤەرۆک', [AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () {}), AdminTile('🌳', 'دار', 'ناڤێن دارێ', () {}), AdminTile('🎨', 'کاراکتەر', 'ناڤ و وێنە', () {}), AdminTile('✅', 'وەرگێڕان', 'پشکنینا وەرگێڕانان', () {}), AdminTile('🔗', 'لینک', 'سۆشیال میدیا و پەیوەندی', () {})]),
               ]))),
-      'sethearts' => const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts)]),
+      'sethearts' => const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts), ('دیاریا پیکۆی: دروست ل دویڤ ئێک', Cfg.heartGifts)]),
       'setrewards' => const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]),
       'setfriends' => const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]),
       'proadmin' => const ProAdminPage(learners: [], demo: true),
@@ -627,4 +638,27 @@ class _PikoDemoState extends State<_PikoDemo> {
           ]),
         ),
       );
+}
+
+/// 🧪 ?demo=heartgift&run=5 · ?demo=nohearts
+class _HeartGiftDemo extends StatefulWidget {
+  final bool empty;
+  const _HeartGiftDemo({this.empty = false});
+  @override
+  State<_HeartGiftDemo> createState() => _HeartGiftDemoState();
+}
+
+class _HeartGiftDemoState extends State<_HeartGiftDemo> {
+  @override
+  void initState() {
+    super.initState();
+    Future.delayed(const Duration(milliseconds: 1500), () {
+      if (!mounted) return;
+      final r = int.tryParse(Uri.base.queryParameters['run'] ?? '') ?? 5;
+      widget.empty ? showNoHearts(context) : showHeartGift(context, r, 3, xp: Cfg.freeHearts ? 15 : 0);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => Scaffold(appBar: AppBar(actions: [HeartCount(ProgressService.instance.heartsText), const SizedBox(width: 14)]));
 }

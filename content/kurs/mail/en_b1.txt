@@ -4,7 +4,7 @@ a You spent the weekend in the mountains with friends. Your friend Safin couldn'
 2 Say what you liked best and why. | بێژە چ ژ هەمییان پتر ب دلێ تە بوو و بۆچی.
 3 Suggest meeting soon. | پێشنیار بکە زوو ئێکدو ببینن.
 m Hi Safin,
-0 it's such a pity you couldn't come with us {at the weekend!~last weekend!}
+0 It's such a pity you couldn't come with us {at the weekend!~last weekend!}
 1 We set off early on Saturday and walked for five hours. Although it was raining in the morning, everybody was in a good mood. In the evening we made a fire and cooked meat on it.
 2 The best part was the sunrise on Sunday, because we could see the whole valley from the top. I had never seen anything so beautiful before. I wish you had been there!
 3 Why don't we meet next week so that I can show you the photos? I'm free on Wednesday after six.
@@ -18,7 +18,7 @@ a You started a new job a month ago. Write to your friend Bnar (about 100 words)
 2 Explain why it's better than your old one. | شرۆڤە بکە بۆچی ژ یێ کەڤن باشترە.
 3 Ask for her advice. | داخوازا شیرەتا وێ بکە.
 m Hi Bnar,
-0 guess what? I've finally found a new job!
+0 Guess what? I've finally found a new job!
 1 I've been working in a travel agency in the city {centre~center} for a month. I help customers, book flights and answer e-mails.
 2 I like it much more than my old job because I talk to people all day. What's more, I don't have to work {at weekends~on weekends} any more.
 3 There's only one problem: one of my colleagues hardly speaks to me, and I don't know why. What would you do if you were me? Should I ask her directly, or would it be better to wait?
@@ -32,7 +32,7 @@ a You went to your cousin's wedding. Your friend Avin was {ill~sick} and couldn'
 2 Tell her something funny that happened. | تشتەکێ پێکەنینئینەر یێ قەومی بێژێ.
 3 Say when you'd like to visit her. | بێژە تە دڤێت کەنگی سەرەدانا وێ بکەی.
 m Dear Avin,
-0 how are you feeling? I hope you're getting better. Everybody asked about you!
+0 How are you feeling? I hope you're getting better. Everybody asked about you!
 1 The wedding was wonderful. There were almost three hundred guests, and we danced until midnight.
 2 The funniest moment was when we {realised~realized} that the groom had left the ring at home. His brother had to drive back while all of us were waiting. Luckily, the bride just laughed and asked for some more tea.
 3 I'd love to visit you on Sunday afternoon and bring you some cake. Would that be OK, or are you still too tired?

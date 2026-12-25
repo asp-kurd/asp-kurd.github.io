@@ -23,6 +23,7 @@ import 'lesson_screen.dart';
 import 'plan_screen.dart';
 import 'pro_screen.dart';
 import 'widgets/combo.dart' show kuNum;
+import 'widgets/hearts_ui.dart';
 import 'widgets/living.dart';
 import 'widgets/mascot.dart' show MascotChar;
 
@@ -674,11 +675,7 @@ class _CourseSteps extends StatelessWidget {
 void startPathLesson(BuildContext context, PathLesson l) {
   final p = ProgressService.instance;
   final n = p.nativeLang;
-  if (p.hearts <= 0) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-        content: Text(tr(n, 'دلێن تە نەمان 💔 ${heartEvery()} دلەک دزڤڕیت', 'Keine Herzen mehr 💔', 'Out of hearts 💔'))));
-    return;
-  }
+  if (!heartGate(context)) return;
   final done = p.lessonDone(l);
   final c = p.coursesDone(l);
   Future<void> after(int pct) async {
@@ -1520,12 +1517,7 @@ void _lockedTip(BuildContext context, AppLanguage n, {bool exam = false}) {
 void _openReview(BuildContext context, PathStage st) {
   final p = ProgressService.instance;
   final cs = reviewConcepts(st);
-  if (cs.isEmpty || p.hearts <= 0) {
-    if (p.hearts <= 0) {
-      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr(p.nativeLang, 'دلێن تە نەمان 💔', 'Keine Herzen 💔', 'Out of hearts 💔'))));
-    }
-    return;
-  }
+  if (cs.isEmpty || !heartGate(context)) return;
   Navigator.push(
     context,
     MaterialPageRoute(
@@ -1549,10 +1541,7 @@ void _openExam(BuildContext context, PathStage st, LektionInfo? lek) {
     openLektionTest(context, lek);
     return;
   }
-  if (p.hearts <= 0) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr(p.nativeLang, 'دلێن تە نەمان 💔', 'Keine Herzen 💔', 'Out of hearts 💔'))));
-    return;
-  }
+  if (!heartGate(context)) return;
   final all = [for (final l in st.lessons) ...l.concepts]..shuffle();
   Navigator.push(
     context,

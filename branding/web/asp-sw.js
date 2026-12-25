@@ -10,7 +10,7 @@ const MEDIA = 'asp-media-v2';
 const PICS = 'asp-pics-v1'; // وێنە (دبیت بهێنە گوهۆڕین ➔ ل پشتێ نوو دبن)
 const SHELL = 'asp-shell-v2'; // index.html, main.dart.js, JSON …
 const META = 'asp-meta-v1'; // ناسناما وەشانێ
-const MAX_MEDIA = 4000; // ~٧٠ MB
+const MAX_MEDIA = 14000; // ~١٩٠ MB: دەنگ ل سەر مۆبایلێ دمینن، دا سێرڤەر سڤک بیت
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {

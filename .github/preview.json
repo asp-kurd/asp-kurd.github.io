@@ -1,29 +1,11 @@
 [
  [
-  "kursD",
-  "demo=kurs&theme=dark&quiet=1",
+  "mail1",
+  "demo=mail&m=1&theme=dark&quiet=1",
   [
    [
     "wait",
-    2
-   ],
-   [
-    "wheel",
-    420
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "mailD",
-  "demo=mail&n=41&theme=dark&quiet=1",
-  [
-   [
-    "wait",
-    2
+    5
    ],
    [
     "shot",
@@ -31,7 +13,11 @@
    ],
    [
     "wheel",
-    800
+    700
+   ],
+   [
+    "wait",
+    1
    ],
    [
     "shot",
@@ -39,7 +25,11 @@
    ],
    [
     "wheel",
-    900
+    700
+   ],
+   [
+    "wait",
+    1
    ],
    [
     "shot",
@@ -48,16 +38,84 @@
   ]
  ],
  [
-  "mailI",
-  "demo=mail&n=i41&theme=dark&quiet=1",
+  "mail2",
+  "demo=mail&m=2&theme=light&quiet=1",
   [
    [
     "wait",
-    2
+    5
+   ],
+   [
+    "shot",
+    "a"
    ],
    [
     "wheel",
-    800
+    650
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "wheel",
+    650
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "c"
+   ]
+  ]
+ ],
+ [
+  "mailE",
+  "demo=mail&n=e41&m=2&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    5
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    650
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "mailO",
+  "demo=mail&m=0&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "wheel",
+    900
+   ],
+   [
+    "wait",
+    1
    ],
    [
     "shot",
@@ -66,9 +124,90 @@
   ]
  ],
  [
-  "mailL",
-  "b=f41&quiet=1",
+  "dailyD",
+  "demo=daily&theme=dark&quiet=1",
   [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "dailyL",
+  "demo=daily&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "gift5",
+  "demo=heartgift&run=5&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "burst",
+    6,
+    350
+   ]
+  ]
+ ],
+ [
+  "giftP",
+  "demo=heartgift&run=10&pro=1&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "burst",
+    4,
+    350
+   ]
+  ]
+ ],
+ [
+  "nohe",
+  "demo=nohearts&pro=0&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "wearP",
+  "demo=wear&pro=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "click",
+    215,
+    620
+   ],
    [
     "wait",
     3
@@ -80,20 +219,48 @@
   ]
  ],
  [
-  "g17",
-  "demo=kurslock&n=g17&pro=1&theme=dark&quiet=1",
+  "wear0",
+  "demo=wear&pro=0&theme=light&quiet=1",
   [
    [
     "wait",
-    2
+    3
+   ],
+   [
+    "click",
+    340,
+    620
+   ],
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "pick0",
+  "demo=pick&pro=0&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    3
    ],
    [
     "shot",
     "a"
    ],
    [
-    "wheel",
-    900
+    "click",
+    215,
+    640
+   ],
+   [
+    "wait",
+    1
    ],
    [
     "shot",
@@ -102,56 +269,210 @@
   ]
  ],
  [
-  "i40",
-  "demo=kurslock&n=i40&pro=1&theme=dark&quiet=1",
+  "pro0",
+  "demo=pro&pro=0&theme=dark&quiet=1",
   [
    [
     "wait",
-    2
+    4
+   ],
+   [
+    "shot",
+    "a"
    ],
    [
     "wheel",
     700
    ],
    [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "proE",
+  "demo=pro&pro=1&native=en&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
     "shot",
     "a"
    ]
   ]
  ],
  [
-  "teachI",
-  "demo=teach&n=i9&theme=dark&quiet=1",
+  "shop0",
+  "demo=shop&pro=0&theme=dark&quiet=1",
   [
    [
     "wait",
-    2
+    3
    ],
    [
-    "click",
-    150,
-    860
+    "wheel",
+    500
    ],
    [
     "wait",
-    2
+    1
    ],
    [
     "shot",
     "a"
    ],
    [
-    "click",
-    150,
-    860
+    "wheel",
+    600
    ],
    [
     "wait",
-    2
+    1
    ],
    [
     "shot",
     "b"
+   ]
+  ]
+ ],
+ [
+  "res1",
+  "demo=result&p=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    5
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "les0",
+  "demo=lesson&pro=0&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "les1",
+  "demo=lesson&pro=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "home1",
+  "demo=home&pro=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    5
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "prof1",
+  "demo=profile&pro=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "sets",
+  "demo=settings&pro=0&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "wheel",
+    700
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "adm",
+  "demo=proadmin&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "admh",
+  "demo=sethearts&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "fri1",
+  "demo=friends&pro=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
    ]
   ]
  ]
