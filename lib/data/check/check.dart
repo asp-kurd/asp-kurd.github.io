@@ -68,7 +68,7 @@ class WriteCheck {
       if (!hi) r.insert(0, Finding('nohi', -1, -1, m.hi, false, const []));
       if (!bye) {
         r.removeWhere((f) => f.k == 'sign');
-        r.add(Finding('nobye', -1, -1, '${m.bye}${german ? '' : ','}', false, const []));
+        r.add(Finding('nobye', -1, -1, m.bye, false, const []));
       }
       if (german && hi && _formal.hasMatch(m.hi) && !_formal.hasMatch(text.trimLeft())) r.add(Finding('hiformal', -1, -1, m.hi, true, const []));
     }

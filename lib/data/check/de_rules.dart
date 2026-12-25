@@ -10,6 +10,7 @@ typedef _Det = ({String b, List<String> c});
 const P = {'ich': 0, 'du': 1, 'er': 2, 'es': 2, 'man': 2, 'wir': 3};
 const PN = {'ich': 0, 'du': 1, 'er': 2, 'wir': 3};
 const GD = {'mich': 'mir', 'dich': 'dir', 'ihn': 'ihm'}, GA = {'mir': 'mich', 'dir': 'dich', 'ihm': 'ihn'};
+const TEND = {'Woche': 'e', 'Monat': 'en', 'Jahr': 'es', 'Tag': 'en', 'Mal': 'es', 'Montag': 'en', 'Dienstag': 'en', 'Mittwoch': 'en', 'Donnerstag': 'en', 'Freitag': 'en', 'Samstag': 'en', 'Sonntag': 'en', 'Wochenende': 'es', 'Sommer': 'en', 'Winter': 'en', 'Abend': 'en', 'Morgen': 'en'};
 const FUS = {'im': 'DM DN', 'am': 'DM DN', 'zum': 'DM DN', 'beim': 'DM DN', 'vom': 'DM DN', 'zur': 'DF', 'ins': 'AN', 'ans': 'AN', 'aufs': 'AN'};
 final HABEN = setOf('gemacht gekauft gegessen getrunken gelernt gearbeitet gespielt gesehen gelesen geschrieben gehört gehabt gekocht geschlafen getroffen bekommen gefunden gesagt gefragt telefoniert besucht vergessen verloren verstanden gewohnt geholfen angerufen eingekauft eingeladen mitgebracht mitgenommen geputzt studiert gebraucht genommen gegeben gebracht gewartet getanzt gesucht bezahlt bestellt');
 final CONJ=setOf('weil dass wenn ob obwohl'), CONJ2=setOf('weil dass wenn ob obwohl damit bevor nachdem falls sodass');
@@ -31,7 +32,7 @@ final QV=setOf('kannst hast bist möchtest willst darfst musst magst weißt komm
 
 final abbr = setOf('Dr Nr usw bzw ca z B Str Tel Hr Fr Prof St inkl evtl');
 final HI = RegExp(r'^\s*(liebe[rs]?|hallo|hi|hey|sehr geehrte[rns]?|geehrte[r]?|guten (tag|morgen|abend)|servus|moin)(?![a-zäöüß])', caseSensitive: false);
-final BYE = RegExp(r'(gr(ü|u|ue)(ß|ss|s)e?n?(?![a-zäöüß])|bis (bald|dann|morgen|später|samstag|sonntag|montag|dienstag|mittwoch|donnerstag|freitag)|tschüss|tschüß|deine?[r]?$|ihre?$)', caseSensitive: false);
+final BYE = RegExp(r'(gr(ü|u|ue)(ß|ss|s)e?n?(?![a-zäöüß])|bis (bald|dann|gleich|nachher|dahin|morgen|später|samstag|sonntag|montag|dienstag|mittwoch|donnerstag|freitag)|tschüss?(?![a-zäöüß])|tschüß|^alles (gute|liebe)|^(lg|vg|mfg)$|deine?[r]?$|ihre?$)', caseSensitive: false);
 String ADJF(String w) => w == 'teuer' ? 'teur' : w;
 final _dbl = RegExp(r'(.)\1');
 String fold(String s) => s.replaceAll(_r('ae|ä'), 'a').replaceAll(_r('oe|ö'), 'o').replaceAll(_r('ue|ü'), 'u').replaceAll(_r('ß|ss'), 's').replaceAllMapped(_dbl, (x) => x[1]!);
@@ -87,7 +88,7 @@ class GermanCheck {
       }
     }
     SEIN = setOf(D['sein'] as String);
-    lex.add([...F_NAMES, ...M_NAMES, 'Bnar','Zana','Duhok','Zakho','Erbil','Akre','Kurdistan','Badini','WhatsApp','Koçer','Nerweyi','Duski','Amedi','Slemani','Simele','okay','ok','wäre','geht\'s','gibt\'s','hab\'','Newroz','Nauroz','Instagram','ca','rauf','runter','Mo','Di','Mi','Do','Fr','Sa','So','Burger','Döner','WLAN','Homeoffice','Jeans','Sandwich','Pizza','Kebab','Falafel','Selfie','Chat','Podcast','Smartphone','Netflix','YouTube','Facebook','sei','seien','super','lecker','nen','Wiederhören','Hauptspeise','Dönerladen','hallo']);
+    lex.add([...F_NAMES, ...M_NAMES, 'Bnar','Zana','Duhok','Zakho','Erbil','Akre','Kurdistan','Badini','WhatsApp','Koçer','Nerweyi','Duski','Amedi','Slemani','Simele','okay','ok','wäre','geht\'s','gibt\'s','hab\'','Newroz','Nauroz','Instagram','ca','rauf','runter','Mo','Di','Mi','Do','Fr','Sa','So','Burger','Döner','WLAN','Homeoffice','Jeans','Sandwich','Pizza','Kebab','Falafel','Selfie','Chat','Podcast','Smartphone','Netflix','YouTube','Facebook','sei','seien','super','lecker','nen','Wiederhören','Hauptspeise','Joghurt','Ciao','Dönerladen','hallo']);
     const der = {'der': 'NM DF GF GP', 'die': 'NF AF NP AP', 'das': 'NN AN', 'den': 'AM DP', 'dem': 'DM DN', 'des': 'GM GN'};
     const ein = {'': 'NM NN AN', 'e': 'NF AF NP AP', 'en': 'AM DP', 'em': 'DM DN', 'er': 'DF GF GP', 'es': 'GM GN'};
     const dies = {'er': 'NM DF GF GP', 'e': 'NF AF NP AP', 'es': 'NN AN GM GN', 'en': 'AM DP', 'em': 'DM DN'};
@@ -161,6 +162,19 @@ class GermanCheck {
     return null;
   }
 
+  /// gefahrt، geschreibt، gegeht ➔ Partizip ـێ دروست
+  String? wrongPart(String w) {
+    final q = RegExp(r'^(.*?)ge(.{2,})t$').firstMatch(w);
+    if (q == null) return null;
+    for (final i in ['${q[1]}${q[2]}en', '${q[1]}${q[2]}n']) {
+      final f = LM[i];
+      if (f != null && f.length > 12 && f[12].isNotEmpty && f[12] != w) return f[12];
+    }
+    return null;
+  }
+
+  bool near1(String w) => lex.rank.keys.any((x) => x.length >= w.length - 1 && x.length <= w.length + 1 && !isCap(x) && Lex.dist(w, x, 1) <= 1);
+
   String? detFor(String b, String c) {
     for (final e in DET.entries) {
       if (e.value.b == b && e.value.c.contains(c)) return e.key;
@@ -211,8 +225,10 @@ class GermanCheck {
       else if(!c&&(si>0||greet==null)&&!_m(r'^(z|u)$', l)){final p=si>0?ss[si-1].$3:'';if(p!=':')add('cap1',x.s,x.e,cap(w));}}
     if(w.length<2)continue;
     final known=lex.has(w)||lex.has(l)||isV(l)||(c&&isN(w))||(first&&lex.has(cap(l)))||isV(l+'en')||isV(l+'n')||c&&_m(r's$', l)&&(F_NAMES.has(w.slice(0,-1))||M_NAMES.has(w.slice(0,-1))||lex.has(w.slice(0,-1)));
+    if(_m(r'^e-?mails?$', l)&&!_m(r'^E-Mails?$', w)){add('noun',x.s,x.e,_m(r's$', l)?'E-Mails':'E-Mail');continue;}
     if(!known){if(_m(r'-', w))continue;
-      if(!c&&(N.has(cap(l))||lex.has(cap(l))||isN(cap(l)))){final m=nounOf(cap(l));add(m!=null?'noun':'name',x.s,x.e,cap(l));continue;}
+      {final p2=wrongPart(l);if(p2!=null){add('part',x.s,x.e,p2,false,[p2]);continue;}}
+      if(!c&&(N.has(cap(l))||lex.has(cap(l))||isN(cap(l))&&!near1(l))){final m=nounOf(cap(l));add(m!=null?'noun':'name',x.s,x.e,cap(l));continue;}
       if(_m(r'[-îûêâ]', w)||_m(r'\d', w)||w==w.toUpperCase())continue;
       final g=lex.suggest(w,fold);
       if(g!=null){final f=c||first||isN(g)&&!lex.has(g.toLowerCase())?cap(g):g;final mid=c&&!first;
@@ -338,6 +354,9 @@ class GermanCheck {
     for(var i=a;i<b;i++){if(!(_m(r'^(habe|hast|haben|bin|bist|sind)$', l(i))&&(PN[l(i-1)]!=null||PN[l(i+1)]!=null))||hasConj(cs(i),i))continue;final e=ce(i);var q=e;for(var k=i+1;k<e;k++)if(_m(r'^(und|oder|aber|denn|als|wie|weil|dass)$', l(k))){q=k;break;}
       for(var k=i+1;k<q-1;k++)if((HABEN.has(l(k))||SEIN.has(l(k)))&&!isCap(T(k))){if((DET.has(l(k+1))||PW.has(l(k+1))||PD.has(l(k+1))||PA.has(l(k+1))||FUS[l(k+1)]!=null||ADV.has(l(k+1))||isN(T(k+1))||tk[k+1].n)&&tk[q-1].w)add('partend',tk[k].s,tk[q-1].e,text.slice(tk[k+1].s,tk[q-1].e)+' '+T(k),true,[T(k)]);break;}}
     // determiner + noun
+    for(var i=a;i<b;i++)if(_m(r'^(im|am|zum|beim|vom)$', l(i))&&_m(r'^(ein|einem|eine|einen|einer|mein|meinem|meine|meiner|dein|deinem|deine)$', l(i+1))){final m=nounOf(T(i+2)),st=l(i+1).replaceAll(_r(r'(em|en|er|e)$'),''),pp=const {'im':'in','am':'an','zum':'zu','beim':'bei','vom':'von'}[l(i)]!;add('fused',tk[i].s,tk[i+1].e,(isCap(T(i))?cap(pp):pp)+' '+st+(m!=null&&m['F']!=null&&m['M']==null&&m['N']==null?'er':'em'),false,[T(i)]);}
+    for(var i=a;i<b;i++){final q=_r(r'^(nächst|letzt|jed|dies)(e|en|es|er)$').firstMatch(l(i)),z=TEND[T(i+1)];if(q!=null&&z!=null&&q[2]!=z&&!(i>a&&(DET.has(l(i-1))||FUS[l(i-1)]!=null||PD.has(l(i-1))||PA.has(l(i-1))||PW.has(l(i-1))))&&!(q[2]=='er')&&!(q[2]=='es'&&q[1]=='dies'))add('zeit',tk[i].s,tk[i].e,isCap(T(i))?cap(q[1]!+z):q[1]!+z,false,[T(i+1)]);}
+    for(var i=a+1;i+1<b;i++)if(l(i)=='aber'&&(ADJ.has(l(i-1))||isPart(l(i-1))&&!isInf(l(i-1))&&!isCap(T(i-1))||isN(T(i-1))&&isCap(T(i-1))&&(PN[l(i+1)]!=null||_m(r'^(kein|keine|keinen|nicht|leider)$', l(i+1)))))add('comma',tk[i-1].s,tk[i-1].e,T(i-1)+',',true,['aber']);
     for(var i=a;i<b;i++){final w=l(i),d=DET.at(T(i)=='Ihr'&&i==a?'Ihr':T(i))??DET.at(w),fu=FUS[w];if(d==null&&fu==null)continue;
       if(i>a&&l(i-1)==','&&d!=null&&_m(r'^(der|die|das|den|dem)$', w))continue;
       var j=i+1,ad=0;while(j<b&&ad<3&&tk[j].w&&!isCap(T(j))&&(_m(r'(e|en|er|es|em)$', l(j))&&lex.has(l(j))&&!isInf(l(j))&&PN[l(j)]==null&&!_m(r'^(er|es|sie|der|die|das|den|dem|des|eine|einen|ohne|aber|oder|bitte|heute|gerne|gerade|habe|werde|wegen|gegen|zwischen|neben|unter|über|hier|immer)$', l(j))&&!DET.has(l(j))||l(j)=='ganz'||l(j)=='sehr'||ADJ.has(l(j)))){j++;ad++;}
@@ -353,7 +372,9 @@ class GermanCheck {
         // Ich habe ein Hund ➔ einen
         if(pc==null&&fu==null&&have.contains('NM')&&!have.contains('AM')&&cells.contains('NM')&&!cells.any((q)=>_m(r'[FNP]', q[1])&&have.contains(q))&&_m(r'^(ein|mein|dein|kein|sein|unser|der)$', w)){
           var vk=-1;for(var k=i-1;k>=cs(i)&&k>=i-3;k--)if(verbish(k)&&lem(l(k)).any((z)=>AKKV.has(z))&&!_m(r'^(ist|sind|war)$', l(k))){vk=k;break;}
-          if(vk>=0&&(PN[l(vk-1)]!=null||PN[l(vk+1)]!=null||T(vk+1)=='Sie'||l(vk-1)=='sie')){var ok2=true;for(var k=vk+1;k<i;k++)if(!(PN[l(k)]!=null||ADV.has(l(k))||_m(r'^(sie|dir|mir|auch|noch)$', l(k))))ok2=false;if(ok2)add('akk',tk[i].s,tk[i].e,(w=='der'?'den':T(i)+'en'),false,[x.t]);}}
+          final zi=l(ce(i)-1),mo=i-1>=a&&(isModal(l(i-1))||PN[l(i-1)]!=null&&isModal(l(i-2)))&&isInf(zi)&&lem(zi).any((z)=>AKKV.has(z));
+          final gibt=l(i-1)=='es'&&l(i-2)=='gibt'||l(i-1)=='gibt'&&l(i-2)=='es',hat=i>=a+3&&_m(r'^(hat|haben|hast)$', l(i-3))&&DET.has(l(i-2))&&isN(T(i-1));if(w!='der'&&(mo||gibt||hat))add('akk',tk[i].s,tk[i].e,T(i)+'en',false,[x.t]);
+          else if(vk>=0&&(PN[l(vk-1)]!=null||PN[l(vk+1)]!=null||T(vk+1)=='Sie'||l(vk-1)=='sie')){var ok2=true;for(var k=vk+1;k<i;k++)if(!(PN[l(k)]!=null||ADV.has(l(k))||_m(r'^(sie|dir|mir|auch|noch)$', l(k))))ok2=false;if(ok2)add('akk',tk[i].s,tk[i].e,(w=='der'?'den':T(i)+'en'),false,[x.t]);}}
         // ich wohne in ein Haus ➔ einem
         if(pc=='DA'&&pv=='in'&&!have.any((h)=>h[0]=='D'&&cells.contains(h))){var st=false,mv=false;for(var k=cs(i);k<ce(i);k++){if(k<i&&k>=i-5&&_m(r'^(wohn(e|st|t|en)|arbeit(e|est|et|en)|leb(e|st|t|en)|bin|bist|ist|sind|war|waren|bleib(e|st|t|en)|sitz(e|t|en))$', l(k)))st=true;if(isPart(l(k))||_m(r'^(geh|komm|fahr)', l(k)))mv=true;}
           if(st&&!mv)for(final gg in <String>{for(final q in cells)if(q[0]=='A')q[1]}){String? f;if(cells.contains('D'+gg))f=detFor(d!.b,'D'+gg);if(f!=null){add('wo',tk[i].s,tk[i].e,f,false,[x.t]);break;}}}
@@ -380,7 +401,7 @@ class GermanCheck {
     for(var i=a;i<b;i++)if((isModal(l(i))||_m(r'^(habe|hast|haben)$', l(i)))&&(PN[l(i-1)]!=null||PN[l(i+1)]!=null)){final k=PN[l(i+1)]!=null?i+2:i+1,o2=l(k),z=ce(i)-1;if(!_m(r'^(mir|dir|ihm|mich|dich|ihn)$', o2)||z<=k)continue;var nn=false;for(var q=k+1;q<z;q++)if(isN(T(q))&&!DAYS.has(T(q))||DET.has(l(q))||PD.has(l(q))||PW.has(l(q)))nn=true;if(nn)continue;final le=(V[l(z)]??const <(String,int)>[]).where((x)=>x.$2==12||x.$2==19).map((x)=>x.$1).toList();
       if(GA[o2]!=null&&le.any((q)=>VAKK.has(q)&&q!='brauchen'||q=='anrufen'||q=='abholen'))add('objA',tk[k].s,tk[k].e,GA[o2],false,[le[0]]);if(GD[o2]!=null&&le.any((q)=>VDAT.has(q)&&!_m(r'^(geben|schenken|schreiben)$', q)))add('objD',tk[k].s,tk[k].e,GD[o2],false,[le[0]]);}
     // question mark
-    final q1=Q.has(l(a))&&(verbish(a+1)||l(a)=='wieviel')||QV.has(l(a))&&l(a+1)=='du'||_m(r'^(können|haben|sind|möchten|wollen|dürfen)$', l(a))&&T(a+1)=='Sie';
+    final q1=Q.has(l(a))&&(verbish(a+1)||l(a)=='wieviel')||QV.has(l(a))&&l(a+1)=='du'||l(a)=='gibt'&&l(a+1)=='es'||_m(r'^(ist|hat|kann|geht|kommt|darf|muss|will)$', l(a))&&_m(r'^(es|er|sie|das|dein|deine|ihr|ihre)$', l(a+1))||_m(r'^(können|haben|sind|möchten|wollen|dürfen)$', l(a))&&T(a+1)=='Sie';
     if(q1&&end!='?'&&!(end=='!'&&Q.has(l(a)))&&!L.slice(a,b).contains(':')){final z=tk[b-1];if(end=='.')add('qm',z.e,z.e+1,'?');else add('qm',z.s,z.e,z.t+'?');}
     else if((end==''||end=='\n')&&b-a>=3&&tk[b-1].t!=':'&&tk[b-1].t!=','&&L.slice(a,b).any((x)=>isFin(x)))add('dot',tk[b-1].s,tk[b-1].e,tk[b-1].t+'.',true);
   }
