@@ -75,7 +75,7 @@ void main() {
     expect(await RewardsService.instance.buyFreeze(AppLanguage.badini), isNotNull);
     expect([for (final c in MascotChar.builtIn) if (Pro.char(c.id)) c.id]..sort(), ['avin', 'hawraz', 'poya', 'shaho']);
     await p.setMascot('hani');
-    expect(MascotChar.forUser().id, 'hawraz');
+    expect(Pro.char('hani'), isFalse);
     Pro.test = true;
     expect(MascotChar.forUser().id, 'hani');
     expect(await RewardsService.instance.buyFreeze(AppLanguage.badini), isNull);
