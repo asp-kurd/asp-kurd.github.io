@@ -23,8 +23,13 @@ class WriteCheck {
     german ? _de = de.GermanCheck(j) : _en = en.EnglishCheck(j);
   }
 
-  static List<Finding> text(String t, {required bool german, bool mail = true, bool? uk}) =>
-      german ? _de!.check(t, mail: mail) : _en!.check(t, mail: mail, uk: uk);
+  static List<Finding> text(String t, {required bool german, bool mail = true, bool? uk}) {
+    try {
+      return german ? _de!.check(t, mail: mail) : _en!.check(t, mail: mail, uk: uk);
+    } on RangeError {
+      return const []; // چ جاران شاشێ نە ڕاوەستینیت
+    }
+  }
 
   static bool _greets(String t, bool german) => (german ? de.HI : en.HI).hasMatch(t);
   static bool _closes(String t, bool german) => (german ? de.BYE : en.BYE).hasMatch(t);

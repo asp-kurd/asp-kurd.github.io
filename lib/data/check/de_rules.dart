@@ -360,7 +360,7 @@ class GermanCheck {
     for(var i=a;i<b;i++){final w=l(i),d=DET.at(T(i)=='Ihr'&&i==a?'Ihr':T(i))??DET.at(w),fu=FUS[w];if(d==null&&fu==null)continue;
       if(i>a&&l(i-1)==','&&d!=null&&_m(r'^(der|die|das|den|dem)$', w))continue;
       var j=i+1,ad=0;while(j<b&&ad<3&&tk[j].w&&!isCap(T(j))&&(_m(r'(e|en|er|es|em)$', l(j))&&lex.has(l(j))&&!isInf(l(j))&&PN[l(j)]==null&&!_m(r'^(er|es|sie|der|die|das|den|dem|des|eine|einen|ohne|aber|oder|bitte|heute|gerne|gerade|habe|werde|wegen|gegen|zwischen|neben|unter|über|hier|immer)$', l(j))&&!DET.has(l(j))||l(j)=='ganz'||l(j)=='sehr'||ADJ.has(l(j)))){j++;ad++;}
-      final x=tk[j];if(j>=b||!x.w||!isCap(x.t))continue;final m=nounOf(x.t);
+      if(j>=b)continue;final x=tk[j];if(!x.w||!isCap(x.t))continue;final m=nounOf(x.t);
       final pv=i>a?l(i-1):'',pc=PD.has(pv)?'D':PA.has(pv)?'A':PW.has(pv)?'DA':null;
       if(x.t=='Uhr'||w=='das'&&_m(r'^(nächste|letzte|diese|jede)$', l(i+1)))continue;if(lex.has(l(j))&&_m(r'(e|en|er|es)$', l(j))&&rank(l(j))<rank(x.t))continue;if(j+1<b&&tk[j+1].w&&isCap(T(j+1))&&isN(T(j+1)))continue;
       var have=fu!=null?fu.split(' '):d!.c; if(pc!=null)have=have.where((y)=>pc.contains(y[0])).toList();

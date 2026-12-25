@@ -38,7 +38,7 @@ void main() {
       for (final k in ks) {
         expect(hasWhy(k, p.contains('de_')), isTrue, reason: '$p: $k');
         for (final ui in AppLanguage.values) {
-          final (t, b) = explain(Finding(k, 0, 1, 'x', false, const ['a', 'b', 'c']), german: p.contains('de_'), ui: ui, old: 'o');
+          final (t, b) = explain(Finding(k, 0, 1, 'x', false, const ['a', 'F', 'c']), german: p.contains('de_'), ui: ui, old: 'o');
           expect(t.trim().isNotEmpty && b.trim().isNotEmpty, isTrue, reason: '$k $ui');
           expect(b.contains(RegExp(r'\{[a-z]')), isFalse, reason: '$k: $b');
         }
@@ -65,5 +65,18 @@ void main() {
     const t = 'liebe Dilin,\nMorgen ich komme zu dir weil ich habe Zeit. Ich habe ein hund.\nViele Grüßen\nPoya';
     final r = WriteCheck.fixAll(t, (s) => g.check(s));
     expect(r, 'Liebe Dilin,\nMorgen komme ich zu dir, weil ich Zeit habe. Ich habe einen Hund.\nViele Grüße\nPoya');
+  });
+
+  test('تێکستێن نەتەمام و نەرێک شاشێ ناڕاوەستینن', () {
+    const t = ['', ' ', '.', ',', '?!', 'Liebe', 'Liebe ', 'Liebe Dilin,', 'Hallo\n', 'ich', 'Ich habe ein', 'weil ich', 'im ein', 'Wie geht es', 'mit der', 'Am', 'Viele Grüße', '😀 ich', 'سلاڤ ئەز پۆیامە', 'I', 'Dear', 'Dear Sir', 'he', 'does', 'more', 'there is', 'to', 'I am', 'Thank', '5', '5.', 'a a a a', '\n\n\n', '„Ja“, sagt', "I'm", "'ll"];
+    const full = 'Liebe Dilin,\nwie geht es dir? Ich habe gestern einen Kuchen gekauft, weil du am Samstag kommst. Am 5. Juli um 8 Uhr fahre ich mit dem Bus nach Hause.\nViele Grüße\nPoya';
+    const fen = "Dear Sir,\nI am 20 years old and I would like to visit you next week. There are two rooms, aren't there? He doesn't know.\nBest wishes\nPoya";
+    for (final x in [...t, for (var k = 0; k <= full.length; k++) full.substring(0, k), for (var k = 0; k <= fen.length; k++) fen.substring(0, k), for (var k = 0; k < full.length; k += 3) full.substring(k)]) {
+      for (final mail in [true, false]) {
+        for (final f in [...g.check(x, mail: mail), ...e.check(x, mail: mail, uk: true)]) {
+          expect(f.s >= -1 && f.e <= x.length && f.s <= f.e, isTrue, reason: '$x ${f.k}');
+        }
+      }
+    }
   });
 }

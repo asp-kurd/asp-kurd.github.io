@@ -14,7 +14,7 @@ const CONTR = {'dont':"don't",'doesnt':"doesn't",'didnt':"didn't",'cant':"can't"
 const MASSP = {'informations':'information','advices':'advice','homeworks':'homework','furnitures':'furniture','luggages':'luggage','childs':'children','peoples':'people','mans':'men','womans':'women','foots':'feet','tooths':'teeth','persons':'people','equipments':'equipment','knowledges':'knowledge'};
 final abbr = setOf('Mr Mrs Ms Dr St etc e g i eg ie p m a No');
 final HI = RegExp(r'^\s*(dear|hi|hello|hey|good (morning|afternoon|evening))\b', caseSensitive: false);
-final BYE = RegExp(r'(regards?\b|best wish|sincerely|sincerly|faithfully|^\s*love\b|see you|wishes|take care|^\s*yours\b|^\s*thanks\W*$|speak soon|bye\W*$|hugs)', caseSensitive: false);
+final BYE = RegExp(r'(regards?\b|best wish|sincerely|sincerly|faithfully|^\s*love\b|see you|wishes|take care|^\s*yours\b|^\s*thanks\W*$|speak soon|bye\W*$|hugs|\blove,?\W*$)', caseSensitive: false);
 final _dbl = RegExp(r'(.)\1'), _vow = RegExp('[aeiou]+'), _ise = RegExp('is(e|ing|ed|ation)');
 String fold(String s) => s.replaceAll(_r('ie|ei'), 'i').replaceAllMapped(_dbl, (x) => x[1]!).replaceAll('ph', 'f').replaceAllMapped(_vow, (x) => x[0]![0]);
 String foldOE(String s) => s.replaceAll('our', 'or').replaceAll(_r(r're$'), 'er').replaceAllMapped(_ise, (x) => 'iz${x[1]}').replaceAll('ll', 'l').replaceAll(_r(r'ence$'), 'ense').replaceAll(_r(r'ogue$'), 'og').replaceAll(_r(r'mm?e?$'), 'm');
