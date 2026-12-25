@@ -148,6 +148,8 @@ const Map<String, Why> _en = {
   'bytr2': ('by {0}، بێ the', 'پشتی by بۆ ئامرازێن چوونێ ئارتیکل ناهێت: by {0}.', 'No article after by: by {0}.', 'Nach by steht kein Artikel: by {0}.'),
   'dosg': ('do یان does؟', 'دگەل he، she، it پەیڤا does دهێت؛ دگەل I، you، we، they پەیڤا do. ل ڤێرێ: {1}.', 'does with he, she, it; do with I, you, we, they. Here: {1}.', 'does bei he, she, it; do bei I, you, we, they. Hier: {1}.'),
   'doyou': ('پرسیار ب do', 'د ئاخفتنێ دا دهێتە گۆتن، بەلێ د نڤیسینێ دا پرسیار ب do دەستپێدکەت: {y} …?', 'You may say it, but in writing a question starts with do: {y} …?', 'Gesprochen geht das, geschrieben beginnt die Frage mit do: {y} …?'),
+  'eachother': ('each other', 'دەمێ هوین ئێکودو {0}، د ئینگلیزی دا each other دهێت، نە us: We {0} each other.', 'For one another say each other, not us: We {0} each other.', 'Für „uns (gegenseitig)“ steht each other: We {0} each other.'),
+  'future': ('پاشەرۆژ', '«{0}» یانی پاشەرۆژە، لەوما will یان going to دهێت: {y}.', '“{0}” is in the future: {y}.', '„{0}“ ist Zukunft: {y}.'),
   'enjoy': ('{0} + -ing', 'پشتی {0} فرمان -ing وەردگریت، نە to: {0} {1}.', 'After {0} use -ing, not to: {0} {1}.', 'Nach {0} steht -ing, nicht to: {0} {1}.'),
   'fewer': ('fewer', 'درستە د ئاخفتنێ دا. بۆ تشتێن دهێنە هژمارتن دروستتر: fewer {0}. less بۆ یێن ناهێنە هژمارتن: less water.', 'Better with things you can count: fewer {0}. less is for water, time, money.', 'Bei Zählbarem besser: fewer {0}. less bei water, time, money.'),
   'geo': ('پێشگر بەری جهی', 'بەری ناڤێ جهی پێشگرەک دڤێت: live in، come from، go to. ل ڤێرێ: {0}.', 'A place needs a preposition: live in, come from, go to. Here: {0}.', 'Vor dem Ort steht eine Präposition: live in, come from, go to. Hier: {0}.'),

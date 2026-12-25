@@ -71,7 +71,8 @@ void grammarEn(EnglishCheck E, String text, List<Tok> tk, List<String> L, List<(
       if(emb&&_m(r'^(is|are|was|were|am|can|will|should)$', l(k))&&subj(k+1)>0){final e2=subj(k+1);R('askind',k,e2,txt(k+1,e2)+' '+T(k),false,[txt(i,k)]);continue;}
       if(emb&&_m(r'^(do|does|did)$', l(k))&&subj(k+1)>0){final e2=subj(k+1);final v=l(e2);if(base(v)){final n=num(k+1,e2);R('askind',k,e2+1,txt(k+1,e2)+' '+(l(k)=='did'?ed(v):n==3?s3(v):v),false,[txt(i,k)]);continue;}}}
     // ── subject + …
-    for(var i=a;i<b;i++){if(!start(i))continue;final e=subj(i);if(e<0)continue;final n=num(i,e),w=l(e),w2=l(e+1);if(e>=b)continue;final sT=txt(i,e);
+    for(var i=a;i<b;i++){if(!start(i))continue;final e0=subj(i);if(e0<0)continue;var e=e0;if(!isP(i)&&_m(r'^(in|at|of|on|from|with)$', l(e0))){final g=_m(r'^(my|your|his|her|our|their|the|this)$', l(e0+1))?subj(e0+1):-1;if(g>0&&(auxE.has(l(g))||l(g)=='not'))e=g;}
+      final n=num(i,e0),w=l(e),w2=l(e+1);if(e>=b)continue;final sT=txt(i,e);
       if(i>a&&_m(r'^(see|var|make|help|and)$', l(i-1))&&!(l(i-1)=='and'&&isP(i)))continue;
       final nb=nextB(i);var hasVerb=false;for(var j=e;j<nb;j++)if(verbW(l(j))&&!(ADJ.has(l(j))&&!auxE.has(l(j)))||_m(r'^(been|born)$', l(j))&&false)hasVerb=true;
       final q0=i>a&&_m(r'^(am|is|are|was|were|do|does|did|can|could|will|would|should|have|has|what|where|when|why|how|if)$', l(i-1))&&l(i-1)!='if'&&l(i-1)!='when';if(q0)continue;
@@ -85,13 +86,13 @@ void grammarEn(EnglishCheck E, String text, List<Tok> tk, List<String> L, List<(
       // interested without be
       if(_m(r'^(interested|born|bored|tired|excited|married|worried)$', l(j))&&j<=e+1&&n>0&&(j==e||_m(r'^(very|not|so|really)$', w))){final f=l(j)=='born'||past?(n==2?'were':'was'):be(n);R(l(j)=='born'?'born':'nobe',e-1,e,T(e-1)+' '+f,false,[sT,f]);continue;}
       // number in the verb after a noun
-      if(!isP(i)&&n==2){final f=at(mapOf('has:have|is:are|was:were|doesn\'t:don\'t|isn\'t:aren\'t|does:do'),w)??(S3.has(w)&&!pn(w)?S3[w]:S3.has(w)&&_m(r'^(in|at|the|a|my|to|very|football|on|with|every)$', w2)?S3[w]:null)??null;if(f!=null){R('subpl',e,e+1,f,false,[sT,f]);continue;}}
+      if(!isP(i)&&n==2){final f=at(mapOf('has:have|is:are|was:were|doesn\'t:don\'t|isn\'t:aren\'t|does:do'),w)??(S3.has(w)&&!pn(w)?S3[w]:S3.has(w)&&_m(r'^(in|at|the|a|my|to|very|football|on|with|every|me|us|him|her|them|you|their|his|our|your|it)$', w2)?S3[w]:null)??null;if(f!=null){R('subpl',e,e+1,f,false,[sT,f]);continue;}}
       if(!isP(i)&&n==3&&_m(r"^(are|were|don't|have|aren't)$", w)&&!(l(i-1)=='and')){final f=at(mapOf('are:is|were:was|don\'t:doesn\'t|have:has|aren\'t:isn\'t'),w)??w;R('subsg',e,e+1,f,false,[sT,f]);continue;}
       if(!isP(i)&&w=='and'&&l(e+1)=='i'&&_m(r'^(am|is|was)$', l(e+2))){R('subpl',e+2,e+3,l(e+2)=='was'?'were':'are',false,[txt(i,e+2),l(e+2)=='was'?'were':'are']);continue;}
       // I no have · I not understand · I am not have
       if(_m(r'^(no|not)$', w)&&(base(w2)||S3.has(w2))&&n>0&&!ADJ.has(w2)){final v0=base(w2)?w2:S3[w2]??w2;final f=past?"didn't":n==3?"doesn't":"don't";R('neg',e,e+2,f+' '+v0,false,[sT,f]);continue;}
       if(_m(r'^(am|is|are)$', w)&&w2=='not'&&!(l(e+2)=='like'&&n==3)&&_m(r'^(have|like|want|need|know|understand|go|work|live|speak|eat|drink|think)$', l(e+2))){final f=n==3?"doesn't":"don't";R('neg',e,e+3,f+' '+l(e+2),false,[sT,f]);continue;}
-      if(_m(r'^(have|has)$', w)&&n>0&&e+1<b&&tk[e+1].n&&_m(r'^years?$', l(e+2))&&(e+3>=b||!wd(e+3)||l(e+3)=='and')){R('age',e,e+3,be(n)+' '+T(e+1)+' years old',false,[]);continue;}
+      if(_m(r'^(have|has)$', w)&&n>0&&e+1<b&&(tk[e+1].n||_m(r'^(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty)$', w2))&&_m(r'^years?$', l(e+2))&&(e+3>=b||!wd(e+3)&&!_m(r"^['’]", T(e+3))||l(e+3)=='and')){R('age',e,e+3,be(n)+' '+T(e+1)+' years old',false,[]);continue;}
       if(_m(r'^(am|is|are)$', w)&&n>0&&_m(r'^(here|in|at|married|sick|ill)$', w2)&&(_m(r' (since|for) (\w+ )?(year|years|month|months|week|weeks|day|days)', ' '+Z.join(' '))||_m(r' since (\d|january|february|march|april|june|july|august|september|october|november|december|monday)', ' '+Z.join(' ')))){R('sincepp',e,e+1,n==3?'has been':'have been',false,[n==3?'has been':'have been']);continue;}
       // I am live
       if(l(e-1)!='hobby'&&_m(r'^(am|is|are)$', w)&&(stateV.has(w2)&&!(w2=='like'&&(!isP(i)||n==3||_m(r'^(a|an|the|this|that|no|my|you|him|her)$', l(e+2))))||_m(r'^(live|speak|come|know)$', w2)||_m(r'^(work|study|play|stay)$', w2)&&_m(r'^(in|at|as|with|the|football|english|here|for)$', l(e+2)))&&w2!='agree'){R('twobe',e,e+2,n==3?s3(w2):w2,false,[w2,sT]);continue;}
@@ -101,6 +102,7 @@ void grammarEn(EnglishCheck E, String text, List<Tok> tk, List<String> L, List<(
       if(_m(r'^(have|has)$', w)&&past&&!Z.contains('since')){final p0=IR.entries.where((z)=>z.value[1]==w2&&z.value[0]!=w2).firstOrNull;var v0=p0!=null?p0.key:'';if(v0==''&&PST.has(w2))v0=PST[w2]??'';if(v0=='be'||w2=='been'){if(l(e+2)=='to'){R('pastno',e,e+2,'went',false,['went']);continue;}else if(!ING.has(l(e+2))){R('pastno',e,e+2,n==2?'were':'was',false,[n==2?'were':'was']);continue;}}else if(v0!=''&&!_m(r'^(just|already|never)$', w2)){R('pastno',e,e+2,ed(v0),false,[ed(v0)]);continue;}}
       if((base(w)||S3.has(w))&&w!='have'&&n>0&&_m(r'^(live|lives|work|works|study|studies|learn|learns|know|knows)$', w)&&(Z.contains('since')||_m(r' for \w+ (years|months|weeks|year)', ' '+Z.join(' '))&&!past)&&!Z.contains('if')){final v0=S3[w]??w;final pp=IR[v0]!=null?(IR[v0]?? ['',''])[1]:ed(v0);R('sincepp',e,e+1,(n==3?'has ':'have ')+pp,false,[(n==3?'has ':'have ')+pp]);continue;}
       if(!isP(i)&&!past&&n==3&&_m(r'^(cook|work|live|help|play|visit|call|study|phone|drink|love|like|travel|need|want|smoke|study)$', w)&&!(sn(w)&&(sn(w2)||auxE.has(w2)||w2==''))&&!_m(r'^(and|var|make|help|see)$', l(i-1))&&!q0){R('s3',e,e+1,s3(w),false,[sT,w,s3(w)]);continue;}
+      if(past&&_m(r'^(already|also|just|then|only)$', w)&&base(w2)&&!PST.has(w2)&&n>0){R('past',e+1,e+2,ed(w2),false,[w2,ed(w2)]);continue;}
       if(!isP(i)&&past&&base(w)&&!PST.has(w)&&n>0&&!sn(w)&&w!='have'){R('past',e,e+1,ed(w),false,[w,ed(w)]);continue;}}
     // ── word by word
     for(var i=a;i<b;i++){final w=l(i),n=l(i+1),n2=l(i+2),p=l(i-1);
@@ -120,13 +122,22 @@ void grammarEn(EnglishCheck E, String text, List<Tok> tk, List<String> L, List<(
       if(w=='near'&&n=='to'&&wd(i+2))R('nearto',i,i+2,T(i),false,[]);
       if(_m(r'^(in|to|near|from|at)$', p)&&(_m(r'^(city|town)$', w)&&_m(r'^(centre|center)$', n)||w=='mountains'))R('articleP',i,i+1,'the '+T(i),false,[w=='mountains'?T(i):txt(i,i+2),'the']);
       if((i==a||T(i-1)==',')&&_m(r'^(live|work|study|learn|eat|play|cook|read|travel|smoke|swim|drive|speak)$', w)&&end!='?'&&!(sn(w)&&_m(r'^(is|was)$', n))){var k2=-1;for(var k=i+1;k<min<int>(b,i+6)&&wd(k)&&!isP(k)&&!bnd.has(l(k));k++)if(l(k)=='is'){k2=k;break;}if(k2>0&&(ADJ.has(l(k2+1))||_m(r'^(better|very|not|good|bad|more|my|a)$', l(k2+1))))R('gerund',i,i+1,C(i,ing(w)),false,[ing(w)]);}
+      if((_m(r'^(want|wants|wanted|need|needs|hope|hopes|plan|decided)$', w)||w=='like'&&(p=='would'||_m(r"'d$", p)))&&base(n)&&!sn(n)&&!ADJ.has(n)&&!_m(r'^(like|love|help|experience|document|vary|change|email|contact|support|access)$', n)&&n!='be'&&!_m(r'^(the|a|these|this|my|your|his|her|our|their|new)$', p))R('to',i,i+2,T(i)+' to '+T(i+1),false,[T(i),T(i+1)]);
+      if(i==a&&w=='have'&&_m(r'^(you|they|we)$', n)&&end=='?'&&(n2=='a'||n2=='an'||n2=='any'||sn(n2)||ADJ.has(n2))&&!PST.has(n2)&&!Z.any((x)=>_m(r'^(been|got|seen|done|ever|already|had|gone|eaten|taken|written)$', x)))R('doyou',i,i+2,'Do '+n+' have',true,[]);
+      if(w=='that'&&_m(r'^(said|says|say|think|thinks|know|hope|me|us|him|her)$', p)&&_m(r'^(is|was|cost|costs|takes|will|looks|works)$', n)&&!(n=='is'&&!(ADJ.has(n2)||n2=='very'||n2=='not')))R('itis2',i,i+2,'that it '+(n=='cost'?'costs':n),false,['that']);
+      if(p=='we'&&_m(r'^(see|meet|saw|met|love|help|know)$', w)&&n=='us')R('eachother',i+1,i+2,'each other',false,[T(i)]);
+      if(w=='very'&&ADJ.has(n)&&cntE.has(n2)&&_m(r"^(is|was|am|are|'s|have|has|had|it's|she's|he's|i'm|in|with)$", p)&&!pn(n2)&&!(sn(l(i+3))&&!base(l(i+3)))&&!pn(l(i+3)))R('article',i,i+1,'a very',false,[txt(i,i+3)]);
+      if(i==a&&w=='not'&&base(n)&&n!='be'&&!(sn(n)&&!_m(r'^(forget|help|call|visit)$', n)))R('neg',i,i+2,"Don't "+n,false,["","Don't"]);
+      if(_m(r'^(tomorrow)$', l(a))&&isP(i)&&i<=a+2&&PST.has(n)&&!base(n)&&!auxE.has(n))R('future',i+1,i+2,'will '+(PST[n]??n),false,['tomorrow']);
+      if(_m(r'^(he|she|it)$', p)&&_m(r'^(likes|loves|hates|prefers)$', w)&&base(n)&&_m(r'^(play|go|eat|drink|read|write|learn|swim|cook|travel|listen|dance|sing|run|meet|visit|speak|see|watch|study|sleep|stay|work)$', n))R('likeing',i+1,i+2,ing(n),false,[T(i),ing(n)]);
       // articles
       final own=i>a&&(detE.has(p)||_m(r"'s$", p)||tk[i-1].n);final adjB=ADJ.has(w)&&w!='good'||w=='good'||_m(r'^(new|old|big|small|nice|little|large)$', w);
       if((cntE.has(w)||adjB&&cntE.has(n))&&!own&&wd(i)&&!isCap(T(i))){final h=cntE.has(w)&&!(adjB&&cntE.has(n))?i:i+1,hw=l(h),nx=l(h+1),ad=h>i;
-        final okN=!(sn(nx)&&!base(nx))&&!pn(nx)&&!(hw=='room'&&_m(r'^(got|make|made|get)$', p)&&!ad)&&!(hw=='email'&&_m(r'^(get|got)$', p))&&l(i)!='very'&&!_m(r'^(number|one|two|three)$', nx)&&!(h+1<b&&tk[h+1].n)&&!_m(r'^-$', T(h+1))&&!(nx=='and'&&(cntE.has(l(h+2))||MASS.has(l(h+2))))&&!(_m(r'^(and|or|,)$', T(i-1)))&&hw!='nice';
+        final okN=!(sn(nx)&&!base(nx))&&!pn(nx)&&!(hw=='room'&&_m(r'^(got|make|made|get)$', p)&&!ad)&&!(hw=='email'&&_m(r'^(get|got)$', p))&&l(i)!='very'&&!_m(r'^(number|one|two|three)$', nx)&&!(h+1<b&&tk[h+1].n)&&!_m(r'^-$', T(h+1))&&!(nx=='and'&&(cntE.has(l(h+2))||MASS.has(l(h+2))))&&!(_m(r'^(or|,)$', T(i-1))||p=='and'&&!(ad&&i>=a+3&&pn(l(i-2))&&_m(r'^(have|has|two|three|four|five)$', l(i-4)+'')))&&hw!='nice';
         if(okN&&!_m(r'^(week|month|year|person|man|word|text|break|visit|game|address|answer|stop|watch|cook|test|exam|ring|family|table)$', hw)||okN&&ad&&_m(r'^(family|week|person|man|game|visit|word|text|break|answer)$', hw)&&_m(r'^(have|had|has|is|was|am|are)$', p)){
           final an=_m(r'^[aeiou]', w)&&!_m(r'^(uni|use|euro|one)', w)?'an ':'a ';
-          if(_m(r'^(have|has|had|buy|bought|want|need|needs|find|found|rent|bring|brought|see|saw|got|get|give|send|sent|make|made|write|wrote|book|booked|looking-for|take|took|bake|with-a)$', p)&&!(hw=='school')&&!(_m(r'^(have|has)$', p)&&_m(r'^(course|class)$', hw)&&!ad)&&!(_m(r'^(take|took)$', p)&&!ad&&false))R('article',i,i+1,an+T(i),false,[txt(i,h+1)]);
+          if(_m(r'^(have|has|had|buy|bought|want|need|needs|find|found|know|rent|bring|brought|see|saw|got|get|give|send|sent|make|made|write|wrote|book|booked|looking-for|take|took|bake|with-a)$', p)&&!(hw=='school')&&!(_m(r'^(have|has)$', p)&&_m(r'^(course|class)$', hw)&&!ad)&&!(_m(r'^(take|took)$', p)&&!ad&&false))R('article',i,i+1,an+T(i),false,[txt(i,h+1)]);
+          else if(p=='and'&&ad)R('article',i,i+1,an+T(i),false,[txt(i,h+1)]);
           else if(_m(r"^(am|is|was|i'm|he's|she's|it's|become|became|as)$", p)&&(profE.has(hw)||ad)&&!(p=='is'&&i-1==a)&&!(ad&&_m(r'^(home|time)$', hw)))R('article',i,i+1,an+T(i),false,[txt(i,h+1)]);
           else if(_m(r'^(in|at|to|near|from)$', p)&&!noArt.has(hw)&&!(p=='from'&&!placeE.has(hw))&&!(p=='to'&&(base(w)||!placeE.has(hw)))){final gen=ad||_m(r'^(village|company|factory|flat|house|apartment|hotel|restaurant|office|shop|city)$', hw)&&p=='in';R('articleP',i,i+1,(gen?an:'the ')+T(i),false,[txt(i,h+1),gen?an.trim():'the']);}
           else if(p=='with'&&_m(r'^(bus|train|taxi|car|bike)$', hw)&&!ad)R('bytr',i-1,i,'by',false,[w]);}}
