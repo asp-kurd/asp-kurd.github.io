@@ -188,7 +188,7 @@ class _HeartGiftState extends State<_HeartGift> with SingleTickerProviderStateMi
                       ),
                       child: Column(mainAxisSize: MainAxisSize.min, children: [
                         Text(tr(n, '${kuNum(widget.run)} دروست ل دویڤ ئێک!', '${widget.run} richtige am Stück!', '${widget.run} right in a row!'),
-                            textDirection: n.direction, style: const TextStyle(decoration: TextDecoration.none, fontFamily: ku ? 'Sarchia' : 'Roboto', fontSize: 20, fontWeight: FontWeight.w900, color: Colors.white)),
+                            textDirection: n.direction, style: TextStyle(decoration: TextDecoration.none, fontFamily: ku ? 'Sarchia' : 'Roboto', fontSize: 20, fontWeight: FontWeight.w900, color: Colors.white)),
                         const SizedBox(height: 5),
                         Row(mainAxisSize: MainAxisSize.min, textDirection: TextDirection.ltr, children: [
                           Text('+${ku ? kuNum(num) : num}', style: const TextStyle(decoration: TextDecoration.none, fontFamily: 'Roboto', fontSize: 34, height: 1.2, fontWeight: FontWeight.w900, color: Colors.white)),
