@@ -16,7 +16,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final g = de.GermanCheck(_j('assets/check/de.json')), e = en.EnglishCheck(_j('assets/check/en.json'));
 
-  test('ئەنجامێن راستکرنێ وەکی یێن پشکنین (٤٨٩ تێکست)', () {
+  test('ئەنجامێن راستکرنێ وەکی یێن پشکنین ', () {
     final bad = <String>[];
     for (final c in jsonDecode(File('test/check_gold.json').readAsStringSync()) as List) {
       final mail = c[1] == 1, t = c[3] as String;
@@ -30,8 +30,8 @@ void main() {
 
   test('هەر یاسایەک شلوڤەکرن ب سێ زمانان هەیە', () {
     final keys = {
-      for (final p in ['lib/data/check/de_rules.dart', 'lib/data/check/en_rules.dart'])
-        p: {for (final m in RegExp(r"(?<![.\w])(?:add|R)\((?:[^()',]*\?)?'(\w+)'").allMatches(File(p).readAsStringSync())) m[1]!}
+      for (final p in ['lib/data/check/de_rules.dart', 'lib/data/check/en_rules.dart', 'lib/data/check/de_grammar.dart', 'lib/data/check/en_grammar.dart'])
+        p: {for (final m in RegExp(r"(?<![.\w])(?:add|R|put)\((?:[^()',]*\?)?'(\w+)'").allMatches(File(p).readAsStringSync())) m[1]!}
     };
     for (final (p, ks) in [for (final x in keys.entries) (x.key, x.value)]) {
       expect(ks.length, greaterThan(30));

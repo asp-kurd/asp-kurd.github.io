@@ -170,12 +170,17 @@ class _KursMailTaskState extends State<KursMailTask> {
       c.text = _en
           ? 'Hi Dilin,\nhow are you? I recieve you message yesterday. I can to come on saturday, but my brother have no time. I will bring a apple cake.\nBest wishes\nPoya'
           : 'Liebe Dilin,\nwie geht es dich? Ich habe gestern nach Duhok gefahren. Morgen ich komme zu dir, weil ich habe Zeit. Ich bringe ein kuchen mit\nViele Grüßen\nPoya';
+      if (q == '3') {
+        c.text = _en
+            ? 'Hi Dilin,\nI hear you sick. Why your brother not tell me? I come tomorrow and I bring nice flower for you. What you need?\nBest wish\nPoya'
+            : 'Liebe Dilin,\nIch höre du krank bist, warum dein Bruder sagt nicht mich? Ich komme morgen für dich um zwanzig Uhr. Ich bringe schön Blume.\nViele Großer\nPoya';
+      }
       if (q == '0') {
         show = true;
       } else {
         WidgetsBinding.instance.addPostFrameCallback((_) async {
           await _check();
-          if (q == '2') await _check();
+          if (q == '2' || q == '3') await _check();
         });
       }
     }
@@ -262,7 +267,7 @@ class _KursMailTaskState extends State<KursMailTask> {
     if (cheer) return;
     cheer = true;
     final first = !Kurs.mailDone(widget.i);
-    if (widget.demo || !first || (found ?? const []).any((f) => f.k == 'point' || f.k == 'short')) return;
+    if (widget.demo || !first || (found ?? const []).any((f) => f.k == 'point' || f.k == 'short' || f.k == 'unklar' || f.k == 'noverb')) return;
     Kurs.setMailDone(widget.i);
     ProgressService.instance.earn(15);
     payLesson(Cfg.i('lesson_dinar') * m.points.length);
@@ -392,7 +397,7 @@ class _KursMailTaskState extends State<KursMailTask> {
           Expanded(
             child: Text(
               f.soft
-                  ? (info ? title : tr(_ui, 'درستە، بەلێ دروستتر:', 'Richtig, aber besser:', 'Right, but better:'))
+                  ? (info || f.fix == null ? title : tr(_ui, 'درستە، بەلێ دروستتر:', 'Richtig, aber besser:', 'Right, but better:'))
                   : open
                       ? tr(_ui, 'راستکرن', 'Korrektur', 'Correction')
                       : tr(_ui, 'خەلەتیەک ل ڤێرێ هەیە. دیسا هەول بدە!', 'Hier stimmt etwas nicht. Versuch es noch einmal!', 'Something is wrong here. Try again!'),
@@ -438,6 +443,8 @@ class _KursMailTaskState extends State<KursMailTask> {
     final r = found!, err = [for (final f in r) if (!f.soft) f], soft = [for (final f in r) if (f.soft) f];
     final miss = {for (final f in r) if (f.k == 'point') int.parse(f.a[1])};
     final ok = err.isEmpty, all = ok && soft.isEmpty;
+    // رستێن مە باش تێنەگەهشتین: ناشێین بێژین «درستە»
+    final dim = [for (final f in soft) if (f.k == 'unklar' || f.k == 'noverb') f].length;
     String n(int x) => _ui == AppLanguage.badini ? _ar(x) : '$x';
     return _box(
         KeyedSubtree(
@@ -454,12 +461,16 @@ class _KursMailTaskState extends State<KursMailTask> {
                   Text(
                       all
                           ? tr(_ui, 'نایاب! مە چ خەلەتی نەدیتن', 'Super! Keine Fehler gefunden', 'Great! No mistakes found')
+                          : ok && dim > 0
+                              ? tr(_ui, '${n(dim)} رستە بۆ مە نە یا دیارە', '$dim ${dim == 1 ? 'Satz ist' : 'Sätze sind'} nicht klar', '$dim ${dim == 1 ? 'sentence is' : 'sentences are'} not clear')
                           : ok
                               ? tr(_ui, 'درستە! تنێ ${n(soft.length)} پێشنیار هەنە', 'Richtig! Nur ${soft.length} Tipps', 'Correct! Just ${soft.length} tips')
                               : tr(_ui, '${n(err.length)} خەلەتی هەنە', '${err.length} ${err.length == 1 ? 'Fehler' : 'Fehler'}', '${err.length} ${err.length == 1 ? 'mistake' : 'mistakes'}'),
                       style: TextStyle(fontFamily: 'Sarchia', fontSize: 20, height: 1.45, fontWeight: FontWeight.w900, color: ok ? AppColors.green : AppColors.fg)),
                   Text(
-                      ok
+                      ok && dim > 0
+                          ? tr(_ui, 'وێ رستێ کورتتر بنڤیسە، پاشی بەراوردی نموونەیێ بکە.', 'Schreib den Satz kürzer und vergleich dann mit der Lösung.', 'Write it shorter, then compare it with the model.')
+                          : ok
                           ? tr(_ui, 'نوکە بەراوردی نموونەیێ بکە.', 'Vergleich jetzt mit der Lösung.', 'Now compare it with the model.')
                           : _fixed > 0
                               ? tr(_ui, 'تە ${n(_fixed)} ب خۆ راست کرن. بەردەوام بە!', 'Du hast $_fixed selbst korrigiert. Weiter so!', 'You fixed $_fixed yourself. Keep going!')

@@ -1,12 +1,14 @@
 // ignore_for_file: curly_braces_in_flow_control_structures, non_constant_identifier_names, constant_identifier_names, prefer_interpolation_to_compose_strings, no_leading_underscores_for_local_identifiers, prefer_contains, type=lint, unused_local_variable, unnecessary_non_null_assertion, dead_code, dead_null_aware_expression, unused_element, prefer_final_locals, unnecessary_brace_in_string_interps
 // ⚙️ ئەڤ فایلە ژ یاسایێن تاقیکری هاتییە چێکرن؛ هەر یاسایەک ل test/check_test.dart دهێتە پشکنین.
 import 'base.dart';
+import 'de_grammar.dart';
 
 bool _m(String p, String s) => m(p, s);
 bool _mi(String p, String s) => mi(p, s);
 RegExp _r(String p) => reg(p);
 
-typedef _Det = ({String b, List<String> c});
+typedef Det = ({String b, List<String> c});
+typedef _Det = Det;
 const P = {'ich': 0, 'du': 1, 'er': 2, 'es': 2, 'man': 2, 'wir': 3};
 const PN = {'ich': 0, 'du': 1, 'er': 2, 'wir': 3};
 const GD = {'mich': 'mir', 'dich': 'dir', 'ihn': 'ihm'}, GA = {'mir': 'mich', 'dir': 'dich', 'ihm': 'ihn'};
@@ -32,7 +34,7 @@ final QV=setOf('kannst hast bist möchtest willst darfst musst magst weißt komm
 
 final abbr = setOf('Dr Nr usw bzw ca z B Str Tel Hr Fr Prof St inkl evtl');
 final HI = RegExp(r'^\s*(liebe[rs]?|hallo|hi|hey|sehr geehrte[rns]?|geehrte[r]?|guten (tag|morgen|abend)|servus|moin)(?![a-zäöüß])', caseSensitive: false);
-final BYE = RegExp(r'(gr(ü|u|ue)(ß|ss|s)e?n?(?![a-zäöüß])|bis (bald|dann|gleich|nachher|dahin|morgen|später|samstag|sonntag|montag|dienstag|mittwoch|donnerstag|freitag)|tschüss?(?![a-zäöüß])|tschüß|^alles (gute|liebe)|^(lg|vg|mfg)$|deine?[r]?$|ihre?$)', caseSensitive: false);
+final BYE = RegExp(r'(gr(ü|u|ue)(ß|ss|s)e?n?(?![a-zäöüß])|bis (bald|dann|gleich|nachher|dahin|morgen|später|samstag|sonntag|montag|dienstag|mittwoch|donnerstag|freitag)|tschüss?(?![a-zäöüß])|tschüß|^alles (gute|liebe)|^(lg|vg|mfg)$|^\s*(viel|lieb|best|herzlich|schön|freundlich)[a-zäöüß]*\s+gr[a-zäöüß]+[,.!]?\s*$|^\s*mit\s+(viel|lieb|best|herzlich|freundlich)[a-zäöüß]*\s+gr[a-zäöüß]+[,.!]?\s*$|deine?[r]?$|ihre?$)', caseSensitive: false);
 String ADJF(String w) => w == 'teuer' ? 'teur' : w;
 final _dbl = RegExp(r'(.)\1');
 String fold(String s) => s.replaceAll(_r('ae|ä'), 'a').replaceAll(_r('oe|ö'), 'o').replaceAll(_r('ue|ü'), 'u').replaceAll(_r('ß|ss'), 's').replaceAllMapped(_dbl, (x) => x[1]!);
@@ -45,7 +47,8 @@ class GermanCheck {
   final Map<String, List<String>?> LM = {};
   final Map<String, String> SEP = {};
   final Map<String, _Det> DET = {};
-  late final Set<String> SEIN;
+  late final Set<String> SEIN, ADJL, ADVL, PLV;
+  final Map<String, String> PL = {}; // ئێک ➔ کۆم
 
   GermanCheck(Map<String, dynamic> D) {
     final W = <String>[];
@@ -87,7 +90,15 @@ class GermanCheck {
         }
       }
     }
+    addV('hab', 'haben', 0);
     SEIN = setOf(D['sein'] as String);
+    ADJL = setOf(D['a'] as String);
+    ADVL = setOf(D['b'] as String);
+    for (final t in (D['p'] as String).split(' ')) {
+      final i = t.indexOf(':');
+      PL[t.substring(0, i)] = t.substring(i + 1);
+    }
+    PLV = PL.values.toSet();
     lex.add([...F_NAMES, ...M_NAMES, 'Bnar','Zana','Duhok','Zakho','Erbil','Akre','Kurdistan','Badini','WhatsApp','Koçer','Nerweyi','Duski','Amedi','Slemani','Simele','okay','ok','wäre','geht\'s','gibt\'s','hab\'','Newroz','Nauroz','Instagram','ca','rauf','runter','Mo','Di','Mi','Do','Fr','Sa','So','Burger','Döner','WLAN','Homeoffice','Jeans','Sandwich','Pizza','Kebab','Falafel','Selfie','Chat','Podcast','Smartphone','Netflix','YouTube','Facebook','sei','seien','super','lecker','nen','Wiederhören','Hauptspeise','Joghurt','Ciao','Dönerladen','hallo']);
     const der = {'der': 'NM DF GF GP', 'die': 'NF AF NP AP', 'das': 'NN AN', 'den': 'AM DP', 'dem': 'DM DN', 'des': 'GM GN'};
     const ein = {'': 'NM NN AN', 'e': 'NF AF NP AP', 'en': 'AM DP', 'em': 'DM DN', 'er': 'DF GF GP', 'es': 'GM GN'};
@@ -125,7 +136,7 @@ class GermanCheck {
   /// هەمان فرمان ب کەسێ [p]
   String? conj(String w, int? p) {
     final a = V[w];
-    if (a == null || p == null) return null;
+    if (a == null || p == null || p < 0) return null;
     (String, int)? find(bool Function(int) f) {
       for (final x in a) {
         if (f(x.$2)) return x;
@@ -149,6 +160,9 @@ class GermanCheck {
     if (q != null) return q;
     final hy = w.lastIndexOf('-');
     if (hy > 0 && hy < w.length - 3) return nounOf(cap(w.substring(hy + 1)));
+    if (w.length < 5) return null;
+    if (w.startsWith('Lieblings') && w.length > 12) return nounOf(cap(w.substring(9)));
+    if (w.length > 6 && _m(r'(ung|heit|keit|schaft|tion|sion|tät|tage|rage|ette)$', w)) return const {'F': 15};
     if (w.length < 8) return null;
     final l = w.toLowerCase();
     for (var i = 3; i <= l.length - 3; i++) {
@@ -218,10 +232,11 @@ class GermanCheck {
   // ── body
   final raw=text.slice(sp.bodyS,sp.bodyE);final tk=tokens(raw).map((x)=>x.shift(sp.bodyS)).toList();
   final L=tk.map((x)=>x.t.toLowerCase()).toList(), ss=sentences(tk,text,abbr);
+  for(var i=1;i<tk.length;i++)if(L[i]=='er'&&tk[i-1].n&&tk[i-1].e==tk[i].s)L[i]='-er';
   // spelling + capitals
   for(final (si,(a,b,end)) in ss.indexed)for(var i=a;i<b;i++){final x=tk[i];if(!x.w||i>0&&_m(r'^[@]$', tk[i-1].t)||i+1<tk.length&&(tk[i+1].t=='@'||tk[i+1].t=='.'&&i+2<tk.length&&tk[i+2].s==tk[i+1].e&&tk[i+2].w))continue;final w=x.t.replaceAll('’',"'"),l=w.toLowerCase(),first=i==a,c=isCap(w);
     if(i>0&&L[i-1]==l&&tk[i-1].w&&l!='sie'&&l!='die'&&l!='der'&&l!='das')add('twice',tk[i-1].s,x.e,x.t,false,[w]);
-    if(first){ if(si==0&&greet!=null&&mail){if(c&&!(l=='dass'&&i+1<b&&isN(tk[i+1].t))&&!isN(w)&&!F_NAMES.has(w)&&!M_NAMES.has(w)&&(lex.has(l)||P[l]!=null)&&!_m(r'^(Sie|Ihr|Ihre|Ihnen|Ihren|Ihrem|Ihrer)$', w)&&text.slice(greet.s,greet.e).trim().endsWith(','))add('low1',x.s,x.e,l,true);}
+    if(first){ if(si==0&&greet!=null&&mail){if(c&&!(l=='dass'&&i+1<b&&isN(tk[i+1].t))&&(P[l]!=null||!isN(w))&&!F_NAMES.has(w)&&!M_NAMES.has(w)&&(lex.has(l)||P[l]!=null)&&!_m(r'^(Sie|Ihr|Ihre|Ihnen|Ihren|Ihrem|Ihrer)$', w)&&text.slice(greet.s,greet.e).trim().endsWith(','))add('low1',x.s,x.e,l,true);}
       else if(!c&&(si>0||greet==null)&&!_m(r'^(z|u)$', l)){final p=si>0?ss[si-1].$3:'';if(p!=':')add('cap1',x.s,x.e,cap(w));}}
     if(w.length<2)continue;
     final known=lex.has(w)||lex.has(l)||isV(l)||(c&&isN(w))||(first&&lex.has(cap(l)))||isV(l+'en')||isV(l+'n')||c&&_m(r's$', l)&&(F_NAMES.has(w.slice(0,-1))||M_NAMES.has(w.slice(0,-1))||lex.has(w.slice(0,-1)));
@@ -237,7 +252,8 @@ class GermanCheck {
         add(_m(r'[äöüß]', f)&&fold(f.toLowerCase())==fold(l)?'umlaut':'spell',x.s,x.e,f,mid&&!isN(f),[w,f]);}
       else if(!c)add('unknown',x.s,x.e,null,true,[w]);
       continue;}
-    if(!c&&!lex.has(w)&&!isV(w)&&lex.has(cap(l)))add('noun',x.s,x.e,cap(l));
+    if(l=='antwort'&&i+1<b&&_m(r'^(mir|mich|uns|bitte|schnell|auf)$', L[i+1])){}
+    else if(!c&&!lex.has(w)&&!isV(w)&&lex.has(cap(l)))add('noun',x.s,x.e,cap(l));
     else if(!c&&i>a&&!first){final pv=L[i-1],nx=i+1<b?tk[i+1]:null;
       // das essen, am abend, beim lernen
       if((FUS[pv]!=null||pv=='das'||pv=='ein'||pv=='mein'||pv=='kein')&&N.has(cap(l))&&!_m(r'^(ist|war|sind|bin|hat|haben|habe|ganze|erste|nächste|andere|beste|gute)$', l)&&!ADJ.has(l)&&!(isFin(l)&&!isInf(l))&&(nx==null||!nx.w||_m(r'^(ist|war|sind|hat|und|oder|mit|in|für|um|von|zu|am|im|bei|kann|muss|sehr|nicht)$', nx.t))&&!_m(r'sten$', l)&&(FUS[pv]!=null||isInf(l)&&nx!=null&&_m(r'^(ist|war|sehr)$', nx.t)))add('noun',x.s,x.e,cap(l));}
@@ -247,6 +263,7 @@ class GermanCheck {
   // punctuation
   for(var i=1;i<tk.length;i++)if(_m(r'^[,.!?]$', tk[i].t)){if(tk[i].s>tk[i-1].e&&!_m(r'\n', text.slice(tk[i-1].e,tk[i].s)))add('space',tk[i-1].e,tk[i].e,tk[i].t,true);
     else if(tk[i].t==','&&i+1<tk.length&&tk[i+1].s==tk[i].e&&tk[i+1].w)add('space',tk[i].s,tk[i].e,', ',true);}
+  grammarDe(this,text,tk,L,ss,add,mail,out);
   var du=-1,sie=-1;
   for(final (si,(a,b,end)) in ss.indexed){
     String T(int k)=>k>=a&&k<b?tk[k].t:'';
@@ -336,9 +353,8 @@ class GermanCheck {
           {final z=firstFin(l(t))??V[l(t)]![0].$1;if(SEP.has(z)&&!sub){final pre=SEP[z]!;add('sep',tk[t].s,tk[t].e,null,false,[T(i),f.slice(pre.length),pre]);continue;}}
           add('verb',tk[t].s,tk[t].e,isCap(T(t))?cap(f):f,false,[T(i),isCap(T(t))?cap(f):f]);}}
       else if(!ok&&c1-c0>=2&&i==c0&&(p<3)&&!lv&&L[i+1]!='auch'&&!L.slice(c0,c1).indexed.any((y){final (q,x)=y;return !isCap(T(c0+q))&&(_m(r'e$', x)&&!DET.has(x)&&!ADV.has(x)&&!ADJ.has(x.slice(0,-1)))||!lex.has(x)&&!lex.has(cap(x))&&_m(r'^[a-zà-ÿ]', x)||x=='sei';})){ // no verb at all
-        add('noverb',tk[i].s,tk[i].e,null,true,[T(i)]);}
+        if(false)add('noverb',tk[i].s,tk[i].e,null,true,[T(i)]);}
     }
-    {final d=DET.at(T(a)=='Ihr'?'Ihr':l(a)),m=d==null?null:nounOf(T(a+1));if(m!=null&&verbish(a+2)&&!isCap(T(a+2))&&!fin(l(a+2),2)&&(fin(l(a+2),0)||fin(l(a+2),5))){final g=['M','F','N'].where((x)=>_bit(m,x,0)&&d!.c.contains('N'+x)).toList(),pl=_bit(m,'P',0)&&d!.c.contains('NP');var o3=false;for(var k=a+3;k<b;k++)if(verbish(k)&&fin(l(k),2))o3=true;final f=conj(l(a+2),2);if(g.isNotEmpty&&!pl&&!o3&&b-a>3&&!_m(r'^(ich|du|er|sie|es|wir|ihr|bitte)$', l(a+3))&&f!=null&&!isPart(l(a+2)))add('verb3',tk[a+2].s,tk[a+2].e,f,false,[text.slice(tk[a].s,tk[a+1].e),f]);}}
     // modals
     for(var i=a;i<b;i++)if(isModal(l(i))&&(!isCap(T(i))||i==a)&&isFin(l(i))){final e=ce(i);var q=e;for(var k=i+1;k<e;k++)if(_m(r'^(und|oder|aber|denn)$', l(k))){q=k;break;}
       if(l(q-1)==l(i)&&q-1==i)continue; var inf=-1;for(var k=i+1;k<q;k++)if(isInf(l(k))&&!isCap(T(k))&&!(DET.has(l(k)))&&!ADJ.has(l(k))){inf=k;break;}
@@ -358,7 +374,7 @@ class GermanCheck {
     for(var i=a;i<b;i++){final q=_r(r'^(nächst|letzt|jed|dies)(e|en|es|er)$').firstMatch(l(i)),z=TEND[T(i+1)];if(q!=null&&z!=null&&q[2]!=z&&!(i>a&&(DET.has(l(i-1))||FUS[l(i-1)]!=null||PD.has(l(i-1))||PA.has(l(i-1))||PW.has(l(i-1))))&&!(q[2]=='er')&&!(q[2]=='es'&&q[1]=='dies'))add('zeit',tk[i].s,tk[i].e,isCap(T(i))?cap(q[1]!+z):q[1]!+z,false,[T(i+1)]);}
     for(var i=a+1;i+1<b;i++)if(l(i)=='aber'&&(ADJ.has(l(i-1))||isPart(l(i-1))&&!isInf(l(i-1))&&!isCap(T(i-1))||isN(T(i-1))&&isCap(T(i-1))&&(PN[l(i+1)]!=null||_m(r'^(kein|keine|keinen|nicht|leider)$', l(i+1)))))add('comma',tk[i-1].s,tk[i-1].e,T(i-1)+',',true,['aber']);
     for(var i=a;i<b;i++){final w=l(i),d=DET.at(T(i)=='Ihr'&&i==a?'Ihr':T(i))??DET.at(w),fu=FUS[w];if(d==null&&fu==null)continue;
-      if(i>a&&l(i-1)==','&&d!=null&&_m(r'^(der|die|das|den|dem)$', w))continue;
+      if(i>a&&l(i-1)==','&&d!=null&&_m(r'^(der|die|das|den|dem)$', w)||T(i+1)=='Ich')continue;
       var j=i+1,ad=0;while(j<b&&ad<3&&tk[j].w&&!isCap(T(j))&&(_m(r'(e|en|er|es|em)$', l(j))&&lex.has(l(j))&&!isInf(l(j))&&PN[l(j)]==null&&!_m(r'^(er|es|sie|der|die|das|den|dem|des|eine|einen|ohne|aber|oder|bitte|heute|gerne|gerade|habe|werde|wegen|gegen|zwischen|neben|unter|über|hier|immer)$', l(j))&&!DET.has(l(j))||l(j)=='ganz'||l(j)=='sehr'||ADJ.has(l(j)))){j++;ad++;}
       if(j>=b)continue;final x=tk[j];if(!x.w||!isCap(x.t))continue;final m=nounOf(x.t);
       final pv=i>a?l(i-1):'',pc=PD.has(pv)?'D':PA.has(pv)?'A':PW.has(pv)?'DA':null;
@@ -402,7 +418,7 @@ class GermanCheck {
       if(GA[o2]!=null&&le.any((q)=>VAKK.has(q)&&q!='brauchen'||q=='anrufen'||q=='abholen'))add('objA',tk[k].s,tk[k].e,GA[o2],false,[le[0]]);if(GD[o2]!=null&&le.any((q)=>VDAT.has(q)&&!_m(r'^(geben|schenken|schreiben)$', q)))add('objD',tk[k].s,tk[k].e,GD[o2],false,[le[0]]);}
     // question mark
     final q1=Q.has(l(a))&&(verbish(a+1)||l(a)=='wieviel')||QV.has(l(a))&&l(a+1)=='du'||l(a)=='gibt'&&l(a+1)=='es'||_m(r'^(ist|hat|kann|geht|kommt|darf|muss|will)$', l(a))&&_m(r'^(es|er|sie|das|dein|deine|ihr|ihre)$', l(a+1))||_m(r'^(können|haben|sind|möchten|wollen|dürfen)$', l(a))&&T(a+1)=='Sie';
-    if(q1&&end!='?'&&!(end=='!'&&Q.has(l(a)))&&!L.slice(a,b).contains(':')){final z=tk[b-1];if(end=='.')add('qm',z.e,z.e+1,'?');else add('qm',z.s,z.e,z.t+'?');}
+    if(q1&&end!='?'&&!(L.slice(a,b).contains(',')&&isV(l(a+L.slice(a,b).lastIndexOf(',')+1)))&&!(end=='!'&&Q.has(l(a)))&&!L.slice(a,b).contains(':')){final z=tk[b-1];if(end=='.')add('qm',z.e,z.e+1,'?');else add('qm',z.s,z.e,z.t+'?');}
     else if((end==''||end=='\n')&&b-a>=3&&tk[b-1].t!=':'&&tk[b-1].t!=','&&L.slice(a,b).any((x)=>isFin(x)))add('dot',tk[b-1].s,tk[b-1].e,tk[b-1].t+'.',true);
   }
   if(mail&&formal&&du>=0){final x=tk[du];final m=const {'du':'Sie','dir':'Ihnen','dich':'Sie','dein':'Ihr','deine':'Ihre','deinen':'Ihren','deinem':'Ihrem','deiner':'Ihrer'};add('formal',x.s,x.e,m[L[du]]);}
