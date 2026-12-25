@@ -3,7 +3,7 @@
 import 'dart:math';
 
 import 'base.dart';
-import 'de_grammar.dart' show ListJs, mapOf;
+import 'de_grammar.dart' show mapOf;
 import 'en_rules.dart';
 
 bool _m(String p, String s) => m(p, s);
