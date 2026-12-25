@@ -18,3 +18,6 @@ jobs:
           done
           curl -sL -m 60 https://asp-poya.com/assets/assets/goethe.json | grep -c "Modelltest" | sed 's/^/::notice title=osd::modelltests /'
           curl -sL -m 90 https://asp-poya.com/main.dart.js | grep -o "asp 3" | sort | uniq -c | sed 's/^/::notice title=version::/'
+          curl -sL -m 90 https://asp-poya.com/main.dart.js -o /tmp/m.js
+          for w in dassfehlt askorder zudir; do echo "::notice title=version::$w $(grep -c "$w" /tmp/m.js)"; done
+          for f in de en; do echo "::notice title=version::check/$f.json $(curl -sL -m 60 -o /tmp/x -w '%{http_code} %{size_download}' "https://asp-poya.com/assets/assets/check/$f.json")"; done
