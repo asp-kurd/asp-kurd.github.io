@@ -99,7 +99,7 @@ class WriteCheck {
 
   /// هەمی راستکرن پێکڤە (چەند گەڕان، چونکی راستکرنەک دشێت یا دی دیار بکەت)
   static String fixAll(String t, List<Finding> Function(String) check) {
-    for (var k = 0; k < 6; k++) {
+    for (var k = 0; k < 10; k++) {
       final f = [for (final x in check(t)) if (x.fix != null && x.s >= 0) x]..sort((a, b) => b.s - a.s);
       if (f.isEmpty) return t;
       final before = t;

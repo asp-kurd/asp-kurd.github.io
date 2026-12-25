@@ -1,6 +1,7 @@
 // ignore_for_file: curly_braces_in_flow_control_structures, non_constant_identifier_names, constant_identifier_names, prefer_interpolation_to_compose_strings, no_leading_underscores_for_local_identifiers, prefer_contains, type=lint, unused_local_variable, unnecessary_non_null_assertion, dead_code, dead_null_aware_expression, unused_element, prefer_final_locals, unnecessary_brace_in_string_interps
 // ⚙️ ئەڤ فایلە ژ یاسایێن تاقیکری هاتییە چێکرن؛ هەر یاسایەک ل test/check_test.dart دهێتە پشکنین.
 import 'base.dart';
+import 'en_grammar.dart';
 
 bool _m(String p, String s) => m(p, s);
 bool _mi(String p, String s) => mi(p, s);
@@ -11,7 +12,7 @@ final DAYS = setOf('monday tuesday wednesday thursday friday saturday sunday'), 
 final LANG = setOf('english german kurdish french arabic turkish spanish american british italian persian england germany london kurdistan iraq christmas europe america');
 final MD = setOf("can could will would should must may might can't cannot couldn't won't wouldn't shouldn't mustn't 'll"), DO = setOf("do does did don't doesn't didn't"), PRO = setOf('i you he she it we they'), SG = setOf('he she it');
 const CONTR = {'dont':"don't",'doesnt':"doesn't",'didnt':"didn't",'cant':"can't",'isnt':"isn't",'arent':"aren't",'wasnt':"wasn't",'werent':"weren't",'im':"I'm",'ive':"I've",'youre':"you're",'theyre':"they're",'thats':"that's",'wouldnt':"wouldn't",'couldnt':"couldn't",'shouldnt':"shouldn't",'havent':"haven't",'hasnt':"hasn't",'whats':"what's",'theres':"there's",'hes':"he's",'shes':"she's",'itll':"it'll",'youll':"you'll"};
-const MASSP = {'informations':'information','advices':'advice','homeworks':'homework','furnitures':'furniture','luggages':'luggage','childs':'children','peoples':'people','mans':'men','womans':'women','foots':'feet','tooths':'teeth','persons':'people','equipments':'equipment','knowledges':'knowledge'};
+const MASSP = {'informations':'information','advices':'advice','homeworks':'homework','furnitures':'furniture','luggages':'luggage','childs':'children','peoples':'people','mans':'men','womans':'women','foots':'feet','tooths':'teeth','persons':'people','equipments':'equipment','knowledges':'knowledge','staffs':'staff'};
 final abbr = setOf('Mr Mrs Ms Dr St etc e g i eg ie p m a No');
 final HI = RegExp(r'^\s*(dear|hi|hello|hey|good (morning|afternoon|evening))\b', caseSensitive: false);
 final BYE = RegExp(r'(regards?\b|best wish|sincerely|sincerly|faithfully|^\s*love\b|see you|wishes|take care|^\s*yours\b|^\s*thanks\W*$|speak soon|bye\W*$|hugs|\blove,?\W*$)', caseSensitive: false);
@@ -26,7 +27,7 @@ class EnglishCheck {
   late final Lex lex;
   final Map<String, String> OE = {}; // g = بریتانی، u = ئەمریکی
   final Map<String, List<String>> IR = {};
-  late final Set<String> BASE, NOUN;
+  late final Set<String> BASE, NOUN, V2, N2, ADJ;
   final Map<String, String> S3 = {}, PST = {}, ING = {}, BAD = {};
 
   EnglishCheck(Map<String, dynamic> D) {
@@ -56,6 +57,14 @@ class EnglishCheck {
         if (!lex.has(r)) BAD[r] = v;
         if (_m(r'^[^aeiou]*[aeiou][bdgmnpt]$', v)) BAD['$v${v[v.length - 1]}ed'] = v;
       }
+    }
+    V2 = setOf(D['v2'] as String);
+    N2 = setOf(D['n2'] as String);
+    ADJ = setOf(D['aj'] as String);
+    for (final v in V2) {
+      S3.putIfAbsent(s3(v), () => v);
+      PST.putIfAbsent(ed(v), () => v);
+      ING.putIfAbsent(ing(v), () => v);
     }
     lex.add('Safin Avin Poya Dilin Dilhin Huda Metin Samad Bnar Zana Hamid Lana Sherwan Duhok Zakho Erbil Akre Koçer Nerweyi Duski dolma café kebab falafel Newroz Kurdistan Badini WhatsApp Instagram YouTube Netflix okay ok selfie yoghurt yoghurts'.split(' '));
   }
@@ -119,6 +128,7 @@ class EnglishCheck {
     else if(c&&!first&&(tk[i-1].w||tk[i-1].t==',')&&w.length>1&&!lex.has(w)&&_m(r'^(the|and|is|are|to|my|your|a|an|in|on|at|for|with|have|can|you|we|he|she|it|they|will|go|come|very|good|bring|when|because|but|that|this|friend|party|house|tomorrow|today|yesterday|morning|evening|thank|please|not|because)$', l)&&!isCap(tk[i-1].t))add('low',x.s,x.e,l,true,[w]);
   }
   for(var i=1;i<tk.length;i++)if(_m(r'^[,.!?]$', tk[i].t)){if(tk[i].s>tk[i-1].e&&!_m(r'\n', text.slice(tk[i-1].e,tk[i].s)))add('space',tk[i-1].e,tk[i].e,tk[i].t,true);else if(tk[i].t==','&&i+1<tk.length&&tk[i+1].s==tk[i].e&&tk[i+1].w)add('space',tk[i].s,tk[i].e,', ',true);}
+  grammarEn(this,text,tk,L,ss,add);
   for(final (a,b,end) in ss){String l(int k)=>k>=a&&k<b?L[k]:'';
     String T(int k)=>k>=a&&k<b?tk[k].t:'';
     void R(String k,int s,int e,String? f,[bool soft=false,List<String> g=const []])=>add(k,tk[s].s,tk[e].e,f,soft,g);
