@@ -652,11 +652,10 @@ class _HeartGiftDemoState extends State<_HeartGiftDemo> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(const Duration(milliseconds: 1500), () {
-      if (!mounted) return;
-      final r = int.tryParse(Uri.base.queryParameters['run'] ?? '') ?? 5;
-      widget.empty ? showNoHearts(context) : showHeartGift(context, r, 3, xp: Cfg.freeHearts ? 15 : 0);
-    });
+    final r = int.tryParse(Uri.base.queryParameters['run'] ?? '') ?? 5;
+    void go() => mounted ? (widget.empty ? showNoHearts(context) : showHeartGift(context, r, 3, xp: Cfg.freeHearts ? 15 : 0)) : null;
+    Future.delayed(const Duration(milliseconds: 1500), go);
+    if (!widget.empty) Timer.periodic(const Duration(milliseconds: 3300), (_) => go());
   }
 
   @override

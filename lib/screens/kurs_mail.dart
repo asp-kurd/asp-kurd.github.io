@@ -414,7 +414,7 @@ class _KursMailTaskState extends State<KursMailTask> {
         ] else if (!open)
           InkWell(onTap: () => _find(f), child: _around(f))
         else if (f.fix != null)
-          Align(alignment: Alignment.centerLeft, child: _change(old, f.fix!, f.soft, 17))
+          InkWell(onTap: () => _find(f), child: Align(alignment: Alignment.centerLeft, child: _change(old, f.fix!, f.soft, 17)))
         else ...[
           InkWell(onTap: () => _find(f), child: _around(f)),
           const SizedBox(height: 4),
@@ -425,10 +425,8 @@ class _KursMailTaskState extends State<KursMailTask> {
           Wrap(spacing: 8, runSpacing: 8, children: [
             if (open)
               _pill(tr(_ui, 'راست بکە', 'Übernehmen', 'Fix it'), AppColors.green, () => _apply(f), icon: Icons.check_rounded, fill: true)
-            else ...[
-              if (f.s >= 0) _pill(tr(_ui, 'نیشا من بدە ل کیرێ', 'Wo?', 'Where?'), AppColors.accent, () => _find(f), icon: Icons.search_rounded),
+            else
               _pill(tr(_ui, 'نزانم، بۆ من راست بکە', 'Ich weiß es nicht', 'I don’t know, fix it'), AppColors.fg60, () => setState(() => _open.add(_id(f))), icon: Icons.lightbulb_rounded),
-            ],
           ]),
         ],
       ]),

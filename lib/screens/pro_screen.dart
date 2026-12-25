@@ -188,7 +188,7 @@ class _ProScreenState extends State<ProScreen> {
       textDirection: _n.direction,
       child: Scaffold(
         appBar: AppBar(title: const Text('Super ASP')),
-        body: ListView(padding: const EdgeInsets.fromLTRB(20, 0, 20, 30), children: [
+        body: ListView(padding: const EdgeInsets.fromLTRB(20, 30, 20, 30), children: [
           Center(child: pikoOn ? Piko(clip: PikoClip.happy, then: PikoClip.idle, size: 170, wear: PikoWear.of('crown')) : const SuperCrown(size: 130)),
           const SizedBox(height: 14),
           Text(
@@ -198,7 +198,7 @@ class _ProScreenState extends State<ProScreen> {
                       ? _t('ئەڤە د Super ASP دا یە', 'Das gehört zu Super ASP', 'This is part of Super ASP')
                       : _t('هەمی ASP ڤەکە', 'Schalte alles frei', 'Unlock all of ASP'),
               textAlign: TextAlign.center,
-              style: TextStyle(fontFamily: 'Sarchia', fontSize: 26, fontWeight: FontWeight.w900, color: AppColors.goldText)),
+              style: TextStyle(fontFamily: _n == AppLanguage.badini ? 'Sarchia' : null, fontSize: 26, fontWeight: FontWeight.w900, color: AppColors.goldText)),
           if (Pro.active && Pro.until!.year < 2090)
             Text('${_t('هەتا', 'bis', 'until')} \u2066${Pro.until!.year}-${Pro.until!.month}-${Pro.until!.day}\u2069', textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg60)),
           const SizedBox(height: 14),
