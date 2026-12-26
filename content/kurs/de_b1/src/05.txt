@@ -233,7 +233,7 @@ x gap das ___ Fahrrad (stehlen) = gestohlene
 x gap Ich bin von der Ausstellung ___. (ب کەیف) = begeistert
 x gap Der ___ ins Museum kostet acht Euro. = Eintritt
 x match der Brauch=دابونەریت; das Gemälde=تابلۆ (وێنە); der Schriftsteller=نڤیسەر; die Ausstellung=پێشانگەهـ
-x ord Die|spielenden|Kinder|sind|sehr|laut|. | زارۆکێن یاریان دکەن گەلەک دەنگ هەیە.
+x ord Die|spielenden|Kinder|sind|sehr|laut|. | زارۆکێن یاریان دکەن گەلەک ب دەنگن.
 x ord Nächstes|Jahr|lade|ich|meine|Nachbarn|ein|. | سالا بهێت ئەز دێ جیرانێن خۆ داخواز کەم.
 x de پەنجەرەیا شکەستی (kaputt) = das kaputte Fenster
 x de ئەز ب کەیفم ب فیلمی. (begeistert) = Ich bin von dem Film begeistert. / Ich bin begeistert von dem Film. / Ich bin vom Film begeistert.

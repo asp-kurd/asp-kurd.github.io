@@ -104,6 +104,19 @@ class _QuizScreenState extends State<QuizScreen> {
     if (a != null) voice.speakText(a, tl, rate: rate);
   }
 
+  static final _ku = RegExp(r'[\u0600-\u06FF]');
+
+  /// 🔊 رستا تەمام و دروست (نە بتنێ پەیڤا کێم)
+  String? get _full {
+    final s = q.say ??
+        switch (q.type) {
+          QType.type when q.explain.isNotEmpty && !_ku.hasMatch(q.explain) => q.explain,
+          QType.order => q.answer.toString(),
+          _ => null,
+        };
+    return s != null && voice.hasAi(s, tl) ? s : null;
+  }
+
   static String _norm(String s) =>
       s.toLowerCase().replaceAll(RegExp(r'[.,!?;:„“"«»]'), '').replaceAll(RegExp(r'\s+'), ' ').trim();
 
@@ -151,7 +164,14 @@ class _QuizScreenState extends State<QuizScreen> {
     quizXp += gained;
     if (gained > 0) showXpPop(context, gained, combo: progress.combo);
     if (good && progress.combo % 5 == 0) showComboToast(context, progress.combo, ui);
-    if (q.audio != null && q.type != QType.listen) _play();
+    if (_full case final f?) {
+      final k = i;
+      Future.delayed(const Duration(milliseconds: 550), () {
+        if (mounted && checked && i == k) voice.speakText(f, tl);
+      });
+    } else if (q.audio != null && q.type != QType.listen) {
+      _play();
+    }
   }
 
   Future<void> _next() async {
@@ -607,6 +627,8 @@ class _QuizScreenState extends State<QuizScreen> {
     };
     final german = _dir(correct) == TextDirection.ltr && q.type != QType.truefalse && q.type != QType.picture;
     final line = ok && q.type == QType.choice && !german ? '' : correct;
+    final full = _full;
+    final btn = !ok || q.type != QType.type; // دوگما دەنگی ل رێزا ئێکێ هەیە؟
     final notes = <Widget>[
       if (!ok || (german && ok && q.type != QType.type))
         if (q.type == QType.picture)
@@ -615,7 +637,7 @@ class _QuizScreenState extends State<QuizScreen> {
           Directionality(
             textDirection: TextDirection.ltr,
             child: Row(children: [
-              SoundButton(size: 40, color: _stateColor, onTap: () => voice.speakText(q.audio ?? correct, tl)),
+              SoundButton(size: 40, color: _stateColor, onTap: () => voice.speakText(full ?? q.audio ?? correct, tl)),
               const SizedBox(width: 12),
               Expanded(
                 child: KaraokeText(line,
@@ -634,7 +656,20 @@ class _QuizScreenState extends State<QuizScreen> {
         SpellDiff(verdict!.fixes)
       else if (!ok && q.type == QType.type && looksClose(typeCtrl.text, correct))
         SpellDiff([(typeCtrl.text.trim(), correct)]),
-      if (q.explain.isNotEmpty)
+      if (full != null && (full != line || !btn))
+        InkWell(
+          onTap: () => voice.speakText(full, tl),
+          borderRadius: BorderRadius.circular(12),
+          child: Directionality(
+            textDirection: TextDirection.ltr,
+            child: Row(children: [
+              if (!(german && btn)) SoundButton(size: 38, color: _stateColor, onTap: () => voice.speakText(full, tl)) else Icon(Icons.volume_up_rounded, size: 21, color: _stateColor),
+              const SizedBox(width: 10),
+              Expanded(child: KaraokeText(full, lang: tl, color: _stateColor, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700, height: 1.45, color: AppColors.fg))),
+            ]),
+          ),
+        ),
+      if (q.explain.isNotEmpty && q.explain != full)
         Text(q.type == QType.type ? '🔊 ${q.explain}' : q.explain, style: TextStyle(color: AppColors.fg70, fontSize: 15.5, height: 1.55, fontWeight: FontWeight.w600)),
     ];
     if (notes.isEmpty) return null;

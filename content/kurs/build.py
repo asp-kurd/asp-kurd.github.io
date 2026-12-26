@@ -103,7 +103,7 @@ def block(b,n):
     if k=='rev': return '<div class="rev">'+''.join(f'<div><b>{kn(x[0])}</b><span>{mix(x[1])}</span><i></i></div>' for x in b['items'])+'</div>'
     if k=='mail': return f'<div class="mail"><div class="hd g" dir="ltr"><i></i><i></i><i></i><span>{E(b["to"])}</span><span>{E(b["sub"])}</span></div><div class="g bd" dir="ltr">'+''.join(f'<p>{de(x)}</p>' for x in b['body'])+f'</div><div class="m">{mix(b["ku"])}</div></div>'
     if k=='sign': return '<div class="sign g" dir="ltr">'+''.join(f'<p>{E(x)}</p>' for x in b['lines'])+'</div>'
-    if k=='listen': return f'<a class="lis" href="{URL}{n}"><b>گوهداری</b><span>QR ـا دەستپێکا ڤێ وانێ سکان بکە، پاشی ل ئەپی دەنگێ ١ هەتا {kn(len(b["items"]))} لێبدە.</span></a>'
+    if k=='listen': return f'<a class="lis" href="{URL}{n}"><b>گوهداری</b><span>QR ـا دەستپێکا ڤێ وانێ سکان بکە، پاشی د ئەپی دا دەنگێ ١ هەتا {kn(len(b["items"]))} لێبدە.</span></a>'
     if k=='ex': return exs([b['ex']],n,False)
     raise SystemExit(k)
 RN=random.Random(5)
@@ -147,7 +147,7 @@ def exs(ex,n,head=True,start=0,cls=''):
         for e in g: i+=1; e['i']=i; o+=one(e,i)
         o+='</div>'
     if start: return f'<section class="ex mo"><h2>پتر راهێنان <small>بەرسڤ ل دووماهیا پەرتووکێ نە</small></h2><div class="cx">{o}</div></section>'
-    return f'<section class="ex"><h2>نۆرا تە یە <small>بەرسڤ ل دووماهیا پەرتووکێ نە</small></h2><div class="cx">{o}</div></section>'
+    return f'<section class="ex"><h2 class="hq"><span>نۆرا تە یە <small>بەرسڤ ل دووماهیا پەرتووکێ نە</small></span><a href="{URL}{n}q"><i>سکان بکە: راهێنان<br>ب دەنگ و راستکرن</i>{qr(URL+str(n)+"q")}</a></h2><div class="cx">{o}</div></section>'
 def ans(e):
     t=e['t']
     if t=='sel': return cell(e['o'][e['a']])
@@ -158,7 +158,7 @@ def ans(e):
     return '<span class="g" dir="ltr">'+' '.join(E(x) for x in e['a'])+'</span>'
 def lesson(l):
     n=l['n']; part='پشکا ١' if n<=21 else 'پشکا ٢'; rv='rv' if any(b['k']=='rev' for b in l['blocks']) else ''
-    o=f'<article class="l{n} {rv}" id="L{n}"><header><div class="num">{kn(n)}</div><div class="ti"><small>{part} · وانە {kn(n)}</small><h1>{mix(l["ku"])}</h1><div class="g gt" dir="ltr">{E(l["de"])}</div></div><img class="pk" src="{piko(l["pose"],420)}"><a class="q" href="{URL}{n}">{qr(URL+str(n))}<span>گوهداری و راهێنان</span></a></header>'
+    o=f'<article class="l{n} {rv}" id="L{n}"><header><div class="num">{kn(n)}</div><div class="ti"><small>{part} · وانە {kn(n)}</small><h1>{mix(l["ku"])}</h1><div class="g gt" dir="ltr">{E(l["de"])}</div></div><img class="pk" src="{piko(l["pose"],420)}"><a class="q" href="{URL}{n}">{qr(URL+str(n))}<span><b>سکان بکە</b>هەمی وانە ب دەنگ</span></a></header>'
     o+='<div class="goal"><b>پشتی ڤێ وانێ تو دشێی:</b><ul>'+''.join(f'<li>{mix(g)}</li>' for g in l['goal'])+'</ul></div>'
     # سەردێڕ دگەل بلۆکا ئێکێ پێکڤە دمینیت
     bl=l['blocks']; i=0

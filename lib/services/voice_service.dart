@@ -176,7 +176,12 @@ class VoiceService {
       _baseGender[lang.code] == g || (_ai['${lang.code}_$g']?.isNotEmpty ?? false);
 
   String aiAsset(String text, AppLanguage lang, [String? gender]) {
-    final g = gender ?? aiGender;
+    var g = gender ?? aiGender;
+    // 🎭 m2 / f2: دەنگێ دووێ یێ هەمان رەگەزی (دیالۆگا دو ژنان یان دو زەلامان)
+    if (g.length > 1) {
+      if (_aiHas('${lang.code}_$g', text)) return 'assets/tts/${lang.code}_$g/${textKey(text)}.mp3';
+      g = g[0];
+    }
     final base = 'assets/tts/${lang.code}/${textKey(text)}.mp3';
     if (_baseGender[lang.code] == g) return base;
     final alt = 'assets/tts/${lang.code}_$g/${textKey(text)}.mp3';
@@ -534,7 +539,7 @@ class VoiceService {
   /// هەر پەیڤەک ب تنێ و ب زەلالی دهێتە خواندن، ب بێهنڤەدانەکا کورت د ناڤبەرێ دا.
   /// false ➔ دەنگێ هەمی پەیڤان نینە (هنگێ رستە ب هێدی دهێتە لێدان)
   Future<bool> _playWords(String text, AppLanguage lang, String? gender, {double gapK = 1}) async {
-    final g = gender ?? aiGender;
+    final g = (gender ?? aiGender)[0];
     final folder = '${_baseGender[lang.code] == g ? lang.code : '${lang.code}_$g'}_w';
     final ws = tokenRe.allMatches(text).toList();
     if (ws.length < 2 || ws.any((m) => !_aiHas(folder, m.group(0)!))) return false;

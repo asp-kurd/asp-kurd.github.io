@@ -152,7 +152,7 @@ t پرسیار بەری شێرکرنێ; بۆچی؟
  Steht es auch woanders?; دو ژێدەرێن جودا سەح بکە
  Macht es mich wütend?; نوچەیێن درەو ب مەبەست هەستان دهەژینن
 d
- Zana: Hast du gelesen? Ab Montag soll Busfahren kostenlos sein! | تە خواندییە؟ دبێژن ژ دوشەمبی پێڤە پاس دێ بێ بەرامبەر بیت!
+ Zana: Hast du gelesen? Ab Montag soll Busfahren kostenlos sein! | تە خواندییە؟ دبێژن ژ دووشەمبی پێڤە پاس دێ بێ بەرامبەر بیت!
  Dilin: Wo steht das? | ل کیڤە نڤیسییە؟
  Zana: Ein Freund hat es in der Gruppe geteilt. | هەڤالەکی د گرووپێ دا شێر کرییە.
  Dilin: Das ist keine Quelle. Auf der Seite der Stadt steht nichts davon. | ئەڤە ژێدەر نینە. ل سەر مالپەڕێ شارەوانیێ چ ل سەر وێ نینە.
@@ -181,7 +181,7 @@ t گاڤ; رستە
  ٣. چ دڤێت؟; Ich bitte Sie, die Maschine zu reparieren oder umzutauschen.
  ٤. هەتا کەنگی؟; Ich erwarte Ihre Antwort bis zum 20. Mai.
  ٥. ئەگەر نە؟; Sonst möchte ich vom Kauf zurücktreten.
-r داخواز: Ich bitte Sie, … **zu** + کار. | Ich bitte Sie **um** + ناڤ: Ich bitte Sie um eine schnelle Antwort.
+r داخواز: Ich bitte Sie, … **zu** + کار · Ich bitte Sie **um** + ناڤ: Ich bitte Sie um eine schnelle Antwort.
 w sich beschweren | گازندەکرن | e:😤
 w feststellen | دیتن / زانین (پشتی پشکنینێ) | e:🔍
 w das Gerät, -e | ئامێر | v:laptop

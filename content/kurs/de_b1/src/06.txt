@@ -58,13 +58,13 @@ w zusammenfassen | کورتکرن | e:📝
 w sich etwas leihen | ب ئەمانەت وەرگرتن | e:🤝
 w der Vorschlag, ¨-e | پێشنیار | e:💬
 d
- Dilin: Unsere Lehrerin geht im Juni in Rente. Wir sollten ihr eine Abschiedsparty machen. | مامۆستایا مە ل خزیرانێ خانەنشین دبیت. باشترە ئاهەنگەکا خاترخواستنێ بۆ بکەین.
+ Dilin: Unsere Lehrerin geht im Juni in Rente. Wir sollten ihr eine Abschiedsparty machen. | مامۆستایا مە ل حوزەیرانێ خانەنشین دبیت. باشترە ئاهەنگەکا خاترخواستنێ بۆ بکەین.
  Zana: Gute Idee! Wie wäre es, wenn wir im Kursraum feiern? | هزرەکا باش! چاوایە ئەگەر ل ژوورا کۆرسێ ئاهەنگێ بگێڕین؟
  Dilin: Ich bin nicht sicher, ob der groß genug ist. Was hältst du davon, im Park zu feiern? | ئەز یا پشتراست نینم کا تێرا مەزنە. تو چ دبێژی ل پارکێ ئاهەنگێ بگێڕین؟
  Zana: Und wenn es regnet? Lass uns lieber das Café nebenan fragen. | و ئەگەر باران ببارێت؟ باشترە ژ کافێیا تەنشتێ بپرسین.
  Dilin: Einverstanden. Ich rufe dort an. Übernimmst du das Geschenk? | ئەز رازیمە. ئەز دێ تەلەفۆنێ کەمە وێرێ. تو دیاریێ دگریە سەر خۆ؟
  Zana: Gern. Jeder könnte fünf Euro geben. Und jeder bringt etwas zu essen mit. | ب کەیف. هەر ئێک دشێت پێنج یۆرۆیان بدەت. و هەر ئێک خوارنەکێ دگەل خۆ دئینیت.
- Dilin: Dann fasse ich zusammen: am 20. Juni um 16 Uhr im Café, du kaufst das Geschenk, ich schreibe die Einladung. | کەواتە ب کورتی: ٢٠ێ خزیرانێ دەمژمێر ١٦ ل کافێیێ، تو دیاریێ دکڕی، ئەز داخوازنامێ دنڤیسم.
+ Dilin: Dann fasse ich zusammen: am 20. Juni um 16 Uhr im Café, du kaufst das Geschenk, ich schreibe die Einladung. | کەواتە ب کورتی: ٢٠ێ حوزەیرانێ دەمژمێر ١٦ ل کافێیێ، تو دیاریێ دکڕی، ئەز داخوازنامێ دنڤیسم.
 x sel Wo wird gefeiert? | im Park | im Kursraum | *im Café
 x sel Wer kauft das Geschenk? | Dilin | *Zana | die Lehrerin
 x sel ___ wäre es, wenn wir grillen? | Was | *Wie | Wo
@@ -93,7 +93,7 @@ z Lieber Zana, stell dir vor, was mir letzte Woche passiert ist! Ich war auf der
 z Ich finde das Thema „Online oder im Laden einkaufen?“ sehr interessant. Einerseits ist es bequem, zu Hause am Computer einzukaufen, weil man Zeit spart und Preise vergleichen kann. Andererseits kann man die Sachen nicht anfassen oder anprobieren, sodass viele Pakete zurückgeschickt werden. Das ist schlecht für die Umwelt. Außerdem schließen in unserer Stadt immer mehr kleine Geschäfte. Meiner Meinung nach sollte man Kleidung lieber im Laden kaufen und nur Dinge bestellen, die es in der Nähe nicht gibt. | ئەز بابەتێ «ئۆنلاین یان ل دکانێ بکڕین؟» گەلەک خۆش دبینم. ژ لایەکی راحەتە ل مال ل بەر کۆمپیوتەری بکڕی، چونکی دەمی پاشەکەوت دکەی و دشێی بهایان هەڤبەر بکەی. ژ لایێ دی مرۆڤ نەشێت دەستێ خۆ بدەتە تشتان یان تاقی بکەت، لەوما گەلەک پاکێت دهێنە زڤڕاندن. ئەڤە بۆ ژینگەهێ خرابە. هەروەسا ل باژێڕێ مە پتر و پتر دکانێن بچویک دهێنە گرتن. ب دیتنا من باشترە مرۆڤ جلان ل دکانێ بکڕیت و بتنێ وان تشتان داخواز بکەت یێن ل نێزیک نینن.
 r رێکا ئەرکێ ٢: **بابەت** ➔ einerseits (+ weil) ➔ andererseits (+ sodass) ➔ außerdem ➔ **Meiner Meinung nach**.
 == ئەرکێ ٣: فەرمی | Aufgabe 3
-z Sehr geehrte Frau Weber, leider kann ich am Montag nicht zum Unterricht kommen, weil ich einen wichtigen Termin bei der Ausländerbehörde habe. Diesen Termin konnte ich nicht verschieben. Könnten Sie mir bitte sagen, welche Seiten ich zu Hause lernen soll? Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Samad Koçer | بەڕێز خاتوون ڤێبەر، مخابن رۆژا دوشەمبی نەشێم بهێمە وانێ، چونکی ژڤانەکێ گرنگ ل دائیرا بیانیان هەیە. من نەشیا ڤی ژڤانی پاش بێخم. دشێن بێژنە من کا کیژ لاپەڕان ل مال بخوینم؟ گەلەک سوپاس بۆ تێگەهشتنا هەوە. ب رێزڤە، سەمەد کۆچەر
+z Sehr geehrte Frau Weber, leider kann ich am Montag nicht zum Unterricht kommen, weil ich einen wichtigen Termin bei der Ausländerbehörde habe. Diesen Termin konnte ich nicht verschieben. Könnten Sie mir bitte sagen, welche Seiten ich zu Hause lernen soll? Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Samad Koçer | بەڕێز خاتوون ڤێبەر، مخابن رۆژا دووشەمبی نەشێم بهێمە وانێ، چونکی ژڤانەکێ گرنگ ل دائیرا بیانیان هەیە. من نەشیا ڤی ژڤانی پاش بێخم. دشێن بێژنە من کا کیژ لاپەڕان ل مال بخوینم؟ گەلەک سوپاس بۆ تێگەهشتنا هەوە. ب رێزڤە، سەمەد کۆچەر
 w Bescheid sagen | ئاگەهدارکرن | e:📢
 w verschieben | پاشئێخستن (ژڤان) | e:📅
 w der Beitrag, ¨-e | پۆست / نڤیسین (ل فۆرۆمێ) | e:💬

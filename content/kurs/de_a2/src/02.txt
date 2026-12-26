@@ -88,7 +88,7 @@ x gap Die Suppe ist leider ___. (سار) = kalt
 x gap Hat es Ihnen ___? (schmecken) = geschmeckt
 x gap Wir möchten bitte ___. (پارەدان) = zahlen
 x match lecker=ب تام; satt=تێر; das Trinkgeld=بەخشیش; bestellen=داخوازکرن
-x ord Schön|, dass|du|da|bist|! | گەلەک خۆشە کو تو هاتی!
+x ord Schön|,|dass|du|da|bist|! | گەلەک خۆشە کو تو هاتی!
 x ord Wir|möchten|bitte|zahlen|. | مە دڤێت حیسابێ بدەین.
 x de سوپاس، ئەز یێ تێرم. = Danke, ich bin satt.
 x de ئەڤ جهە ڤالایە؟ = Ist hier noch frei? / Ist hier frei?
@@ -96,7 +96,7 @@ x de ئەڤ جهە ڤالایە؟ = Ist hier noch frei? / Ist hier frei?
 # 10 | Ein großer Tisch: Adjektive 1 | رەوش پشتی ein: ein großer Tisch | think
 > تشتان وەسف بکەی ب ein + رەوش + ناڤ؛ دووماهیێن دروست بنیاسی
 == رەوش کەنگی دگوهۆڕیت؟ | Wann ändert sich das Adjektiv?
-p پشتی ناڤی رەوش ناگوهۆڕیت: Der Tisch ist groß. **بەری** ناڤی دووماهیەکێ وەردگریت: ein großer Tisch.
+p پشتی ناڤی رەوش (سالۆخ: groß، neu …) ناگوهۆڕیت: Der Tisch ist groß. **بەری** ناڤی دووماهیەکێ وەردگریت: ein großer Tisch.
 t حالەت; نێر; مێ; بێلایەن; کۆ
  Nominativ; ein groß**er** Tisch; eine groß**e** Lampe; ein groß**es** Bett; groß**e** Stühle
  Akkusativ; einen groß**en** Tisch; eine groß**e** Lampe; ein groß**es** Bett; groß**e** Stühle
@@ -283,7 +283,7 @@ x de من پارێ خۆ دڤێت. = Ich möchte mein Geld zurück.
 == ئەز دشێم … | Ich kann …
 rev 8 einer، eins و welche ب کار بینم; 9 ل مێڤانیێ و رێستۆرانێ بئاخڤم; 10 رەوشێ پشتی ein دروست بێژم; 11 رەوشێ پشتی der دروست بێژم; 12 تشتان هەڤبەر بکەم; 13 تشتەکێ خراب بزڤڕینم
 == پێکڤە بخوینە | Lesen
-z Zu verkaufen! Wir ziehen um und brauchen nicht mehr alles. Ein großer Esstisch aus Holz mit sechs bequemen Stühlen: 120 Euro. Ein kleiner Kühlschrank, zwei Jahre alt, funktioniert sehr gut: 80 Euro. Eine schöne Lampe aus Glas: 15 Euro. Der Tisch ist schwerer als er aussieht, bitte bringen Sie einen Freund mit! Abholung am Samstag ab 10 Uhr. Rufen Sie uns an: Familie Koçer, 0170 – 22 33 44. | بۆ فرۆتنێ! ئەم مالێ ڤەدگوهێزین و ئێدی پێدڤی هەمی تشتان نینین. مێزەکا مەزن یا خوارنێ ژ داری دگەل شەش کورسیێن راحەت: ١٢٠ یۆرۆ. سەلاجەیەکا بچویک، دو سالی، گەلەک باش کار دکەت: ٨٠ یۆرۆ. چرایەکا جوان ژ شویشەی: ١٥ یۆرۆ. مێز ژ دیتنێ گرانترە، ژ کەرەما خۆ هەڤالەکی دگەل خۆ بینن! وەرگرتن رۆژا شەمبی ژ دەمژمێر ١٠ێ. تەلەفۆنێ بۆ مە بکەن: مالا کۆچەر.
+z Zu verkaufen! Wir ziehen um und brauchen nicht mehr alles. Ein großer Esstisch aus Holz mit sechs bequemen Stühlen: 120 Euro. Ein kleiner Kühlschrank, zwei Jahre alt, funktioniert sehr gut: 80 Euro. Eine schöne Lampe aus Glas: 15 Euro. Der Tisch ist schwerer, als er aussieht. Bitte bringen Sie einen Freund mit! Abholung am Samstag ab 10 Uhr. Rufen Sie uns an: Familie Koçer, 0170 – 22 33 44. | بۆ فرۆتنێ! ئەم مالێ ڤەدگوهێزین و ئێدی پێدڤی هەمی تشتان نینین. مێزەکا مەزن یا خوارنێ ژ داری دگەل شەش کورسیێن راحەت: ١٢٠ یۆرۆ. سەلاجەیەکا بچویک، دو سالی، گەلەک باش کار دکەت: ٨٠ یۆرۆ. چرایەکا جوان ژ شویشەی: ١٥ یۆرۆ. مێز ژ دیتنێ گرانترە، ژ کەرەما خۆ هەڤالەکی دگەل خۆ بینن! وەرگرتن رۆژا شەمبی ژ دەمژمێر ١٠ێ. تەلەفۆنێ بۆ مە بکەن: مالا کۆچەر.
 x sel Warum verkauft die Familie die Sachen? | Sie sind kaputt. | *Sie zieht um. | Sie braucht Geld.
 x sel Was ist am billigsten? | der Tisch | der Kühlschrank | *die Lampe
 x sel Wie ist der Tisch? | *schwer | leicht | kaputt

@@ -82,6 +82,68 @@ def first_de(b):
     return []
 
 
+# 🔊 هەمی تشتێ بیانی د وانێ دا دهێتە خواندن: رستێن ناڤ شرۆڤەیان ژی (نە یێن خەلەت: «نەبێژە …»)
+OK = re.compile(rf"[{LAT}][{LAT}0-9 ,.'’:!?–„“\"-]*")
+NO = re.compile(r"(?:نەبێژە|نابێژن|نابێژیت|خەلەت\S*)[\s:(«]*$|\(نە:?\s*$|(?:^|\s)نە\s*$")
+RHO = re.compile(r"^\s*(?:✗|خەلەت|\)?\s*ناهێت|رامانا وێ ناکەت)")
+
+
+DROP = {"ing", "nach, dass", "e – st – t – en – t – en", "Sie", "halb neun!", "halb neun"} if cfg.EN else {"nach, dass", "e – st – t – en – t – en"}
+
+
+def sayable(s):
+    """دەقێ خواندنێ یێ پاک، یان «»: «the: by bus» ➔ «by bus» · «who / which» ➔ «who, which» · «thirTEEN» ➔ «thirteen»"""
+    s = s.replace("**", "").strip()
+    if re.search(r"\w\(|\)\w|[_=]|^-|\+ s$|/n?s?$", s): return ""
+    s = re.sub(r"\(([^()]*)$", "", s) if s.count("(") > s.count(")") else s   # «sechzehn (s»
+    s = re.sub(r"^([^()]*)\)$", r"\1", s)
+    s = re.sub(r"\s*\(-[^)]*\)", "", s)
+    s = re.sub(r"(?<=\S) \(([^()]*)\)(?=$| [·/→])", r", \1", s); s = re.sub(r"[()„“”\"]", "", s)
+    s = re.sub(r"(?<=[.?!]) [/·] ", " ", s); s = re.sub(r" [/·→] ", ", ", s)
+    s = re.sub(r"\s*…\s*[?!]?$", "", s).strip(" …:+"); s = re.sub(r" … ", ", ", s)
+    s = re.sub(r"^[\w' +]{1,24}: (?=.)", "", s).replace(" + ", ", ").replace(", ing", "")
+    s = re.sub(r"([.?!,]), ", r"\1 ", re.sub(r"^s\. ", "", s))
+    s = re.sub(r"^(.*\w[.?!]) [a-zäöü]+(?: [a-zäöü]+)?$", r"\1", s).replace("?.", "?")
+    s = re.sub(r", [-¨][-\w]*$", "", s)
+    if re.search(r"[a-z][A-Z]|[A-Z]{2}[a-z]", s): s = s.lower()
+    return s if OK.fullmatch(s) and len(s) > 2 and not s.endswith("-") and "_" not in s and s not in DROP and "er, es Auto" not in s and len(s) < 170 else ""
+
+
+def inline(t):
+    """پارچێن بیانی د شرۆڤەیێ دا (د ناڤ ⁦…⁩ دا)، بێ نموونێن خەلەت. جودا بیت ➔ [نڤیسین، خواندن]"""
+    t, out, bad, end = t.replace("**", ""), [], False, 0
+    def add(raw):
+        s = sayable(raw)
+        if s and s not in [x if isinstance(x, str) else x[1] for x in out]: out.append(s if s == raw else [raw, s])
+    if not AR.search(t):
+        add(t.strip()); return out
+    for m in re.finditer("\u2066([^\u2069]*)\u2069", t):
+        b0 = re.search(r"\sنە\s*$", t[:m.start()]) and re.match(r"\w+: \w", m[1])   # «نە has: He doesn't have a car»
+        bad = not b0 and bool(NO.search(t[:m.start()]) or RHO.search(t[m.end():]) or (bad and t[end:m.start()].strip() in ("یان", "،", "و")))
+        end = m.end()
+        if not bad or m[1] in ("I never smoke.", "he works"): add(m[1].strip())
+    return out
+
+
+# 🎭 دەنگێ هەر کەسەکی د دیالۆگێ دا: f · m، و f2 · m2 ئەگەر هەردوو ژن یان هەردوو زەلام بن
+FEM = re.compile(r"(Frau|Mrs|Ms|Woman|Grandmother|Landlady|Bnar|Avin|Dilin|Dilhin|Huda|Petra|Lana)\b|\w+in$|B$")
+FEM_NOT = {"Safin", "Metin"}
+NEUTRAL = {"Praxis", "Rezeption", "Notruf", "Shop assistant", "Assistant", "Officer", "Teacher", "Doctor", "Boss", "Operator", "Manager", "Clerk", "Agent"}
+
+
+def voices(lines):
+    who = list(dict.fromkeys(x[0] for x in lines)); g = {}
+    for w in who:
+        if w not in NEUTRAL: g[w] = "f" if w not in FEM_NOT and FEM.match(w) else "m"
+    for w in who:
+        if w not in g: g[w] = "m" if "f" in g.values() else "f"
+    seen = set()
+    for w in who:
+        if g[w] in seen: g[w] += "2"
+        seen.add(g[w])
+    return g
+
+
 def quiz(l, rng):
     """پرسیارێن وانێ ب جۆرێن ExamQuestion"""
     q = []
@@ -97,6 +159,9 @@ def quiz(l, rng):
         t = e["t"]
         if t == "sel":
             d = dict(type="choice", q=iso(e["q"]).replace("___", "_____"), options=[iso(o) for o in e["o"]], answer=e["a"])
+            full = re.sub(r"\s*\([^)]*\)\s*$", "", e["q"])
+            full = full.replace("___", e["o"][e["a"]], 1) if full.count("___") == 1 else e["o"][e["a"]]
+            if sayable(re.sub(r" ([.?!,])", r"\1", full)): d["say"] = sayable(re.sub(r" ([.?!,])", r"\1", full))
             if listen and i < len(listen): d.update(type="listen", audio=listen[i])
             elif l["n"] == 40: d["prompt"] = "\n".join(signs[0] if i < SIGN else signs[1]) if i <= SIGN else text
             elif rev and re.match(r"[A-ZÄÖÜ][^_.\u0620-\u06d5]*\?(?: \(|$)", e["q"]): d.update(prompt=text, q=re.sub(r" \([^)]*\)$", "", e["q"]))
@@ -155,21 +220,23 @@ def main():
                 if hit: cur = hit[0]; break
             c["pg"] = cur
             if k == "ex": continue
-            if k in ("p", "r", "warn", "info"): c["text"] = iso(b["text"])
+            if k in ("p", "r", "warn", "info"): c["text"] = iso(b["text"]); c["say"] = inline(c["text"])
             if k in ("w",): c["items"] = [[x[0], iso(x[1]), x[2], laut(wbase(x[0]))] for x in b["items"]]
             if k == "s": c["items"] = [[x[0], iso(x[1]), laut(x[0]) if "€" not in x[0] else ""] for x in b["items"]]
             if k == "n": c["items"] = [[*x, laut(x[1])] for x in b["items"]]
             if k == "col": c["items"] = [[*x, laut(x[0])] for x in b["items"]]
             if k == "t": c["head"], c["rows"] = [iso(x) for x in b["head"]], [[iso(x) for x in r] for r in b["rows"]]
-            if k == "d": c["lines"] = [[x[0], x[1], iso(x[2])] for x in b["lines"]]
+            if k == "d": V = voices(b["lines"]); c["lines"] = [[x[0], x[1], iso(x[2]), V[x[0]]] for x in b["lines"]]
             if k == "v7": c["items"] = [[x[0], x[1], iso(x[2])] for x in b["items"]]
             if k == "rev": c["items"] = [[x[0], iso(x[1])] for x in b["items"]]
-            if k == "h": c["ku"] = iso(b["ku"])
+            if k == "h":
+                c["ku"] = iso(b["ku"])
+                if sayable(b["de"]): c["say"] = 1
             if k in ("b", "z", "mail") and b.get("ku"): c["ku"] = iso(b["ku"])
             bl.append(c)
         for i in range(len(bl) - 2, -1, -1):  # سەردێڕ دگەل پارچەیا پشتی خۆ یە
             if bl[i]["k"] == "h": bl[i]["pg"] = bl[i + 1]["pg"]
-        out.append(dict(n=l["n"], de=l["de"], ku=iso(l["ku"]), pose=l["pose"], goal=[iso(g) for g in l["goal"]], page=a, exPage=max(ex_page(l, a, z, PG, nz), bl[-1]["pg"]), blocks=bl, quiz=quiz(l, rng)))
+        out.append(dict(n=l["n"], de=l["de"], ku=iso(l["ku"]), pose=l["pose"], goal=[iso(g) for g in l["goal"]], page=a, exPage=max(ex_page(l, a, z, PG, nz), bl[-1]["pg"]), blocks=bl, quiz=quiz(l, rng), **({"say": 1} if sayable(l["de"]) else {})))
     (ROOT / OUT).parent.mkdir(exist_ok=True)
     (ROOT / OUT).write_text(json.dumps(dict(version=1, lessons=out, mailPage=start[41], mails=[dict(m, taskKu=iso(m["taskKu"]), tr=iso(m["tr"])) for m in mails.load()]), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     from collections import Counter

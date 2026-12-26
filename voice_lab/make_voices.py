@@ -11,8 +11,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 TTS = ROOT / "assets/tts"
 VERSION = "5-st3"
-VOICE = {"de": ("M4", "de"), "de_f": ("F1", "de"), "en": ("F1", "en"), "en_m": ("M4", "en")}
-F0 = {"M4": (78, 158), "F1": (145, 290)}
+VOICE = {"de": ("M4", "de"), "de_f": ("F1", "de"), "en": ("F1", "en"), "en_m": ("M4", "en"),
+         "de_m2": ("M1", "de"), "de_f2": ("F2", "de"), "en_m2": ("M1", "en"), "en_f2": ("F2", "en")}  # 🎭 کەسێ دووێ د دیالۆگێ دا
+F0 = {"M4": (78, 158), "F1": (145, 290), "M1": (80, 230), "F2": (150, 340)}
 TOKEN = re.compile(r"[A-Za-zÀ-ÿ]+(?:['’-][A-Za-zÀ-ÿ]+)*|\d+(?:[.,:]\d+)*")  # هەمان tokenRe د VoiceService دا
 SR = 24000
 
@@ -40,7 +41,7 @@ def fixed(k, lang):
 
 def tasks():
     """[(فۆلدەر، کلیل، دەقێ خواندنێ، پەیڤە؟)]"""
-    jobs = g["collect"]()
+    jobs = {**g["collect"](), **{f: {} for f in VOICE if f[-1] == "2"}, **g["second_voices"]()}
     out = []
     for f in VOICE:
         lang = VOICE[f][1]
@@ -51,7 +52,7 @@ def tasks():
             if not c:
                 continue
             out.append((f, k, c, False))
-            for w in TOKEN.findall(k):
+            for w in TOKEN.findall(k) if f[-1] != "2" else ():
                 words[w] = g["LETTER_NAMES"][lang].get(w, w) if len(w) == 1 and w.isupper() and not (lang == "en" and w in "AI") else g["say_as"](w, lang)
         out += [(f + "_w", w, fixed(w, lang) or s, True) for w, s in words.items()]
     return out
@@ -104,7 +105,7 @@ def gen(shard, shards, out):
     import numpy as np, soundfile as sf
     from faster_whisper import WhisperModel
     from supertonic import TTS as ST
-    st = ST(auto_download=True); sty = {v: st.get_voice_style(voice_name=v) for v in ("M4", "F1")}
+    st = ST(auto_download=True); sty = {v: st.get_voice_style(voice_name=v) for v in F0}
     wm = WhisperModel("small", device="cpu", compute_type="int8")
     todo = [t for t in tasks() if int(fnv(t[0] + "|" + t[1]), 16) % shards == shard
             and not (version(t[0]) == VERSION and (TTS / t[0] / f"{fnv(t[1])}.mp3").exists())]

@@ -111,47 +111,47 @@ x de حەفتیێ جارەکێ = once a week
 == ژ سپێدێ هەتا شەڤێ | From morning to night
 w wake up | هشیاربوون | e:😴
 w get up | رابوون | e:⏰
-w have a shower | خۆشویشتن | e:🚿
+w {have~take} a shower | خۆشویشتن | e:🚿
 w get dressed | جلک کرنە بەر خۆ | v:shirt
 w have breakfast | تێشت خوارن | v:coffee
 w go to work | چوونا سەر کاری | v:worker
 w have lunch | فراڤین خوارن | v:plate
 w come home | هاتنا مال | v:house
 w cook dinner | شیڤ چێکرن | v:pan
-w do the washing-up | ئامان شویشتن | e:🧽
+w do the {washing-up~dishes} | ئامان شویشتن | e:🧽
 w watch TV | سەحکرنا تەلەڤزیۆنێ | e:📺
 w go to bed | چوونا نڤستنێ | v:bed
 ! go home و come home بێ to نە: I go home. نەبێژە I go to home. بەلێ: go to work، go to school، go to bed.
 == رۆژا من | A normal day
 s I wake up at half past six. | ئەز دەمژمێر شەش و نیڤ هشیار دبم.
-s I have a shower and get dressed. | ئەز خۆ دشۆم و جلکان دکەمە بەر خۆ.
+s I {have~take} a shower and get dressed. | ئەز خۆ دشۆم و جلکان دکەمە بەر خۆ.
 s I leave the house at quarter to eight. | ئەز چارێک بۆ هەشتێ ژ مال دەردکەڤم.
 s I start work at eight and finish at four. | ئەز هەشتێ دەست ب کاری دکەم و چارێ خلاس دکەم.
 s In the evening I relax with my family. | ئێڤاری ئەز دگەل خێزانا خۆ بێهنا خۆ ڤەددەم.
 s I go to bed at eleven. | ئەز دەمژمێر یازدە دچمە نڤستنێ.
 == رێز: پێشی، پاشی … | First, then, after that
 t پەیڤ; رامان; نموونە
- first; پێشی; First I have a shower.
+ first; پێشی; First I {have~take} a shower.
  then; پاشی; Then I have breakfast.
  after that; پشتی وێ; After that I go to work.
  finally; ل دووماهیێ; Finally I go to bed.
  before; بەری; I read before dinner.
  after; پشتی; I sleep after lunch.
 == پێکڤە بخوینە | Reading
-z My name's Bnar and I'm a baker. My day starts very early! I get up at three o'clock in the morning. First I have a quick shower, then I drink a coffee. I go to work by bike, because there are no buses at night. We make bread, cakes and pizza. I finish work at eleven. After that I go home, have lunch and sleep for two hours. In the evening I meet my friends, but I always go to bed at nine. | ناڤێ من بنارە و ئەز نانپێژم. رۆژا من گەلەک زوو دەستپێدکەت! ئەز دەمژمێر سێ یێ سپێدێ رادبم. پێشی ب لەز خۆ دشۆم، پاشی قەهوەیەکێ ڤەدخۆم. ئەز ب پایسکلێ دچمە سەر کاری، چونکی ب شەڤ پاس نینن. ئەم نان، کێک و پیتزا چێدکەین. ئەز دەمژمێر یازدە کاری خلاس دکەم. پشتی وێ دچمە مال، فراڤینێ دخۆم و دو دەمژمێران دنڤم. ئێڤاری هەڤالێن خۆ دبینم، بەلێ هەردەم دەمژمێر نەه دچمە نڤستنێ.
+z My name's Bnar and I'm a baker. My day starts very early! I get up at three o'clock in the morning. First I {have~take} a quick shower, then I drink a coffee. I go to work by bike, because there are no buses at night. We make bread, cakes and pizza. I finish work at eleven. After that I go home, have lunch and sleep for two hours. In the evening I meet my friends, but I always go to bed at nine. | ناڤێ من بنارە و ئەز نانپێژم. رۆژا من گەلەک زوو دەستپێدکەت! ئەز دەمژمێر سێ یێ سپێدێ رادبم. پێشی ب لەز خۆ دشۆم، پاشی قەهوەیەکێ ڤەدخۆم. ئەز ب پایسکلێ دچمە سەر کاری، چونکی ب شەڤ پاس نینن. ئەم نان، کێک و پیتزا چێدکەین. ئەز دەمژمێر یازدە کاری خلاس دکەم. پشتی وێ دچمە مال، فراڤینێ دخۆم و دو دەمژمێران دنڤم. ئێڤاری هەڤالێن خۆ دبینم، بەلێ هەردەم دەمژمێر نەه دچمە نڤستنێ.
 i {do the washing-up بریتانی یە. ل ئەمریکا دبێژن do the dishes.~ل ئەمریکا گەلەک جاران do the dishes دبێژن. do the washing-up بریتانی یە.} have a shower ل بریتانیا، take a shower ل ئەمریکا.
 x sel What does Bnar do? | *She's a baker. | She's a teacher. | She's a driver.
 x sel What time does she get up? | at nine | at eleven | *at three
 x sel How does she go to work? | by bus | *by bike | by car
 x sel کیژ دروستە؟ | I go to home. | *I go home. | I go at home.
 x gap First I get up, ___ I have breakfast. (پاشی) = then
-x gap I have a ___ every morning. (🚿) = shower
+x gap I {have~take} a ___ every morning. (🚿) = shower
 x gap I go ___ bed at eleven. = to
 x gap I ___ work at eight. (دەستپێکرن) = start
 x gap I read a book ___ I go to bed. (بەری) = before
 x match get up=رابوون; go to bed=چوونا نڤستنێ; have lunch=فراڤین خوارن; come home=هاتنا مال
 x ord I|go|to|bed|at|eleven|. | ئەز دەمژمێر یازدە دچمە نڤستنێ.
-x ord First|I|have|a|shower|. | پێشی ئەز خۆ دشۆم.
+x ord First|I|{have~take}|a|shower|. | پێشی ئەز خۆ دشۆم.
 x de ئەز دەمژمێر حەفت رادبم. = I get up at seven. / I get up at seven o'clock.
 x de ئەز دچمە مال. = I go home.
 
@@ -350,7 +350,7 @@ x gap My sister ___ in a shop. (work) = works
 x gap Be quiet! The baby is ___. (sleep) = sleeping
 x gap There ___ two windows in the room. = are
 x gap I ___ up at six every day. = get
-x gap How ___ do you go to the cinema? = often
+x gap How ___ do you go to the {cinema~movies}? = often
 x gap She ___ eat meat. (نە) = doesn't
 x ord He|is|talking|on|the|phone|. | ئەو ب تەلەفۆنێ دئاخڤیت.
 x ord We|never|watch|TV|. | ئەم قەت سەحناکەینە تەلەڤزیۆنێ.

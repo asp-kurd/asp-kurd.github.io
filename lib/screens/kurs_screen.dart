@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/gestures.dart' show TapGestureRecognizer;
 import 'package:flutter/material.dart';
 
 import '../data/check/check.dart';
@@ -32,6 +33,7 @@ import 'widgets/speak_check.dart';
 part 'kurs_teacher.dart';
 part 'kurs_mail.dart';
 part 'kurs_buy.dart';
+part 'kurs_reader.dart';
 
 /// 📗 کتێب: پەرتووکا «Deutsch mit ASP» — ٤٠ وانە، ٣ پلان، ئەزموونێن حەفتیێ، ئەزموونا دووماهیێ و باوەرنامە.
 /// QR ـێن پەرتووکێ (?b=<وانە>) ئێکسەر وانێ ڤەدکەن.
@@ -44,7 +46,10 @@ AppLanguage get _ui => ProgressService.instance.nativeLang;
 String _ar(Object n) => _ui == AppLanguage.badini
     ? '$n'.replaceAllMapped(RegExp(r'\d'), (m) => String.fromCharCode(0x0660 + int.parse(m[0]!)))
     : '$n';
-Future<void> _say(String t, {double rate = 1, String? gender}) => VoiceService.instance.speakText(t.trim(), Kurs.book.lang, rate: rate, gender: gender);
+Future<void> _say(String t, {double rate = 1, String? gender}) => VoiceService.instance.speakText(_plain(t), Kurs.book.lang, rate: rate, gender: gender);
+
+/// دەقێ خواندنێ: بێ **ستوور** و نیشانێن ئاراستەیێ (هەمان plain د make_ai_voices.py دا)
+String _plain(String t) => t.replaceAll(RegExp('[\u2066\u2069]|\\*\\*'), '').trim();
 
 /// «der Tisch, -e» ➔ «der Tisch» (هەمان رێک د make_ai_voices.py: kurs_texts)
 String _base(String w) => _en ? w : w.replaceAll(RegExp(r' \(Pl\.\)'), '').replaceAll(RegExp(r', (¨?-\S*|-)'), '');
@@ -134,7 +139,7 @@ Future<void> scanKurs(BuildContext context) async {
   if (hit == null || !context.mounted) return;
   Sfx.correct();
   Kurs.book = hit.$1; // 📚 QR دبێژیت کیژ کتێبە
-  await Navigator.push(context, MaterialPageRoute(builder: (_) => kursPage(hit.$2)));
+  await Navigator.push(context, MaterialPageRoute(builder: (_) => kursPage(hit.$2, quiz: Kurs.wantsQuiz(r))));
 }
 
 /// 📷 دوگمەیا زێڕی یا سکانکرنێ
@@ -602,14 +607,18 @@ class KursLessonScreen extends StatefulWidget {
 
   /// دەمێ ژ QR ـێ ڤەدبیت (نە د ناڤ ئەپی دا): دوگمەیا داخستنێ دچیتە ڤێ پەڕێ
   final WidgetBuilder? exit;
-  const KursLessonScreen({super.key, required this.n, this.exit});
+
+  /// QR ـا «نۆرا تە یە»: ئێکسەر راهێنان ڤەدبن
+  final bool quiz;
+  const KursLessonScreen({super.key, required this.n, this.exit, this.quiz = false});
   @override
   State<KursLessonScreen> createState() => _KursLessonScreenState();
 }
 
 class _KursLessonScreenState extends State<KursLessonScreen> {
   KursLesson? l;
-  bool failed = false;
+  KursReader? rd; // 🔊 هەمی وانێ دخوینیت
+  bool failed = false, _quizOpened = false;
 
   @override
   void initState() {
@@ -623,12 +632,22 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
     if (!mounted) return;
     setState(() {
       l = Kurs.lessons.where((x) => x.n == widget.n).firstOrNull;
+      if (l != null && rd == null && !l!.isFinal) rd = KursReader(readList(l!.blocks, title: l!.say ? l!.de : null))..addListener(_tick);
       failed = l == null;
     });
+    if (widget.quiz && l != null && !_quizOpened && Books.free(Kurs.book.lock, widget.n)) {
+      _quizOpened = true;
+      WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? _quiz() : null);
+    }
+  }
+
+  void _tick() {
+    if (mounted) setState(() {});
   }
 
   @override
   void dispose() {
+    rd?.dispose();
     VoiceService.instance.stopPlayback();
     super.dispose();
   }
@@ -644,6 +663,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
   /// 👨‍🏫 مامۆستا: پێنگاڤ ب پێنگاڤ دگەل پەرتووکێ
   Future<void> _teach() async {
     var quiz = false;
+    rd?.close();
     VoiceService.instance.stopPlayback();
     await Navigator.push(context, MaterialPageRoute(builder: (_) => KursTeacherScreen(lesson: l!, onQuiz: () => quiz = true)));
     if (!mounted) return;
@@ -665,6 +685,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
 
   Future<void> _quiz() async {
     final x = l!;
+    rd?.close();
     VoiceService.instance.stopPlayback();
     final fin = x.isFinal;
     await Navigator.push(
@@ -721,16 +742,18 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                 ? const Center(child: CircularProgressIndicator())
                 : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                     Expanded(
-                      child: ListView(padding: const EdgeInsets.fromLTRB(18, 4, 18, 26), children: [
+                      child: ListView(padding: const EdgeInsets.fromLTRB(18, 4, 18, 26), cacheExtent: rd?.open ?? false ? 40000 : null, children: [
                         if (widget.exit != null && needsInstall && !Books.any) _inApp(x),
                         if (free && widget.exit != null && !Backend.instance.registered) BuyCard(n: widget.n, exit: widget.exit, slim: true),
                         _title(x),
                         const SizedBox(height: 12),
+                        if (free && rd != null && !rd!.open) ReadAllCard(rd!),
                         // ⭐ بێ Pro: دەستپێکا وانێ دهێتە دیتن، یا مای د Pro دا یە
-                        for (final b in free ? x.blocks : x.blocks.take(x.blocks.length > 3 && x.blocks[2]['k'] == 'h' ? 2 : 3)) KursBlock(b),
+                        for (final (i, b) in (free ? x.blocks : x.blocks.take(x.blocks.length > 3 && x.blocks[2]['k'] == 'h' ? 2 : 3)).indexed) KursBlock(b, id: i),
                         if (!free) BuyCard(n: widget.n, exit: widget.exit),
                       ]),
                     ),
+                    if (free && (rd?.open ?? false)) ReadBar(rd!),
                     if (free)
                     Container(
                       padding: EdgeInsets.fromLTRB(18, 10, 18, 12 + MediaQuery.paddingOf(context).bottom * .6),
@@ -767,7 +790,18 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(x.ku, style: const TextStyle(fontFamily: 'Sarchia', fontSize: 23, height: 1.45, fontWeight: FontWeight.w900, color: Colors.white)),
-                Text(x.de, textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: Color(0xFFFFD97A))),
+                _Lit(
+                  id: -2,
+                  t: _plain(x.de),
+                  r: 8,
+                  child: InkWell(
+                    onTap: x.say ? () => _tap(x.de) : null,
+                    child: Row(mainAxisSize: MainAxisSize.min, children: [
+                      if (x.say) const Padding(padding: EdgeInsets.only(left: 6), child: Icon(Icons.volume_up_rounded, size: 18, color: Color(0xFFFFD97A))),
+                      Flexible(child: Text(x.de, textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: Color(0xFFFFD97A)))),
+                    ]),
+                  ),
+                ),
               ]),
             ),
             if (pikoOn) Piko(clip: PikoClip.values.asNameMap()[x.pose] ?? PikoClip.wave, size: 96),
@@ -789,7 +823,12 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
 /// ئێک پارچە ژ وانێ
 class KursBlock extends StatelessWidget {
   final Map<String, dynamic> b;
-  const KursBlock(this.b, {super.key});
+  /// ژمارا پارچێ (بۆ خواندنا هەمی وانێ: کیژ پارچە نوکە دهێتە خواندن)
+  final int id;
+  const KursBlock(this.b, {super.key, this.id = -1});
+
+  Widget _lit(String t, Widget w, {double r = 16}) => _Lit(id: id, t: _plain(t), r: r, child: w);
+  Widget _boxText(String s, {double size = 16, double h = 1.75}) => _SayText(s, says: {for (final x in (b['say'] as List?) ?? const []) x is List ? '${x[0]}' : '$x': x is List ? '${x[1]}' : '$x'}, id: id, size: size, h: h);
 
   List<List<dynamic>> _rows(String k) => [for (final x in b[k] as List) x as List];
 
@@ -800,7 +839,7 @@ class KursBlock extends StatelessWidget {
     return p.startsWith('v:') ? Image.asset(picAsset(v), width: s, height: s, errorBuilder: (_, __, ___) => SizedBox(width: s, height: s)) : EmojiPic(v, size: s);
   }
 
-  Widget _card(Widget child, {VoidCallback? onTap, Color? border, EdgeInsets pad = const EdgeInsets.all(10)}) => Pressable(
+  Widget _card(Widget child, {String? lit, VoidCallback? onTap, Color? border, EdgeInsets pad = const EdgeInsets.all(10)}) => lit != null ? _lit(lit, _card(child, onTap: onTap, border: border, pad: pad)) : Pressable(
         onTap: onTap,
         sound: false,
         face: AppColors.card,
@@ -845,7 +884,7 @@ class KursBlock extends StatelessWidget {
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           Text(label, style: TextStyle(fontFamily: 'Sarchia', fontWeight: FontWeight.w900, fontSize: 14.5, color: c)),
           const SizedBox(height: 3),
-          _tx(text, size: 15.5, h: 1.7),
+          _boxText(text, size: 15.5, h: 1.7),
         ]),
       );
 
@@ -856,10 +895,19 @@ class KursBlock extends StatelessWidget {
           Container(width: 9, height: 9, margin: const EdgeInsets.only(left: 9, bottom: 9), decoration: const BoxDecoration(shape: BoxShape.circle, color: goldDeep)),
           Expanded(child: Text('${b['ku']}', style: const TextStyle(fontFamily: 'Sarchia', fontSize: 20, height: 1.4, fontWeight: FontWeight.w900))),
           const SizedBox(width: 8),
-          Text('${b['de']}', textDirection: TextDirection.ltr, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.fg54)),
+          _lit(
+              '${b['de']}',
+              InkWell(
+                onTap: b['say'] == null ? null : () => _tap('${b['de']}'),
+                child: Row(mainAxisSize: MainAxisSize.min, children: [
+                  if (b['say'] != null) Padding(padding: const EdgeInsets.symmetric(horizontal: 4), child: Icon(Icons.volume_up_rounded, size: 16, color: AppColors.accent)),
+                  Text('${b['de']}', textDirection: TextDirection.ltr, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.fg54)),
+                ]),
+              ),
+              r: 8),
         ]);
       case 'p':
-        return _tx('${b['text']}', size: 16, h: 1.75);
+        return _boxText('${b['text']}');
       case 'r':
         return _box('بیرانین', goldDeep, '${b['text']}');
       case 'info':
@@ -877,7 +925,8 @@ class KursBlock extends StatelessWidget {
                 _pr('${x[3]}'),
                 _tx('${x[1]}', size: 14, align: TextAlign.center, h: 1.45),
               ]),
-              onTap: () => _say(_base('${x[0]}')),
+              lit: _base('${x[0]}'),
+              onTap: () => _tap(_base('${x[0]}')),
               border: _gen('${x[0]}') == AppColors.fg12 ? null : _gen('${x[0]}').withValues(alpha: .55),
             ),
         ]);
@@ -886,18 +935,19 @@ class KursBlock extends StatelessWidget {
           for (final x in _rows('items'))
             _card(
               Column(children: [
-                InkWell(
-                  onTap: () => _say('${x[0]}'),
+                _lit('${x[0]}', InkWell(
+                  onTap: () => _tap('${x[0]}'),
                   child: Column(children: [
                     FittedBox(child: _deT('${x[0]} ${'${x[0]}'.toLowerCase()}', size: 22, color: AppColors.fg)),
                     _pr('${x[1]}'),
                   ]),
-                ),
+                )),
                 _pic('${x[4]}', 40),
                 FittedBox(child: _deT('${x[2]}', size: 13, color: _gen('${x[2]}'))),
                 _tx('${x[3]}', size: 12.5, align: TextAlign.center, h: 1.4),
               ]),
-              onTap: () => _say('${x[2]}'),
+              lit: '${x[2]}',
+              onTap: () => _tap('${x[2]}'),
               pad: const EdgeInsets.all(6),
             ),
         ]);
@@ -911,7 +961,8 @@ class KursBlock extends StatelessWidget {
                 _pr('${x[3]}'),
                 _tx('${x[2]}', size: 13, h: 1.4),
               ]),
-              onTap: () => _say('${x[1]}'),
+              lit: '${x[1]}',
+              onTap: () => _tap('${x[1]}'),
               pad: const EdgeInsets.all(7),
             ),
         ]);
@@ -934,7 +985,8 @@ class KursBlock extends StatelessWidget {
                 _pr('${x[3]}'),
                 _tx('${x[1]}', size: 13, h: 1.4),
               ]),
-              onTap: () => _say('${x[0]}'),
+              lit: '${x[0]}',
+              onTap: () => _tap('${x[0]}'),
               pad: const EdgeInsets.all(7),
             ),
         ]);
@@ -948,7 +1000,8 @@ class KursBlock extends StatelessWidget {
                 _deT(_clk('${x[1]}'), size: 13.5, align: TextAlign.center),
                 _tx('${x[2]}', size: 13, align: TextAlign.center, h: 1.4),
               ]),
-              onTap: () => _say(_clk('${x[1]}')),
+              lit: _clk('${x[1]}'),
+              onTap: () => _tap(_clk('${x[1]}')),
             ),
         ]);
       case 'art':
@@ -963,15 +1016,15 @@ class KursBlock extends StatelessWidget {
               child: Column(children: [
                 Text('\u2066${x[0]}\u2069 ${x[1]}', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: x[1] == 'کۆ' ? goldDeep : _gen('${x[0]} '))),
                 for (final y in x[2] as List)
-                  InkWell(
-                    onTap: () => _say('${y[0]}'),
+                  _lit('${y[0]}', r: 8, InkWell(
+                    onTap: () => _tap('${y[0]}'),
                     child: Padding(
                       padding: const EdgeInsets.symmetric(vertical: 4),
                       child: Row(children: [
                         Expanded(child: _tx('${y[1]}', size: 13.5, h: 1.4)),
                         _deT('${y[0]}', size: 14),
                       ]),
-                    ),
+                    )),
                   ),
               ]),
             ),
@@ -988,8 +1041,8 @@ class KursBlock extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Text('ئێک رستە، چەند شێوە', style: TextStyle(fontFamily: 'Sarchia', fontWeight: FontWeight.w900, fontSize: 15.5, color: AppColors.fg)),
             for (final x in _rows('items'))
-              InkWell(
-                onTap: () => _say('${x[1]}'),
+              _lit('${x[1]}', r: 10, InkWell(
+                onTap: () => _tap('${x[1]}'),
                 child: Padding(
                   padding: const EdgeInsets.symmetric(vertical: 6),
                   child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -998,7 +1051,7 @@ class KursBlock extends StatelessWidget {
                     Icon(Icons.volume_up_rounded, size: 19, color: AppColors.accent),
                   ]),
                 ),
-              ),
+              )),
           ]),
         );
       case 't':
@@ -1024,7 +1077,8 @@ class KursBlock extends StatelessWidget {
                       _deT('${x[1]}', size: 15.5),
                       _tx('${x[2]}', size: 14, color: AppColors.fg70, h: 1.5),
                     ]),
-                    onTap: () => _say('${x[1]}', gender: female(who, '${x[0]}') ? 'f' : 'm'),
+                    lit: '${x[1]}',
+                    onTap: () => _tap('${x[1]}', gender: voice(who, x)),
                     border: (who.indexOf('${x[0]}').isEven ? AppColors.accent : goldDeep).withValues(alpha: .5),
                     pad: const EdgeInsets.fromLTRB(13, 7, 13, 9),
                   ),
@@ -1041,7 +1095,7 @@ class KursBlock extends StatelessWidget {
             Directionality(
               textDirection: TextDirection.ltr,
               child: Wrap(children: [
-                for (final s in ss) InkWell(onTap: () => _say(s), child: Padding(padding: const EdgeInsets.only(right: 5, bottom: 3), child: _deT(s, size: 16.5))),
+                for (final s in ss) _lit(s, r: 8, InkWell(onTap: () => _tap(s), child: Padding(padding: const EdgeInsets.only(right: 5, bottom: 3), child: _deT(s, size: 16.5)))),
               ]),
             ),
             if ('${b['ku'] ?? ''}'.isNotEmpty) ...[Divider(color: AppColors.fg12, height: 22), _tx('${b['ku']}', size: 14.5, color: AppColors.fg70, h: 1.75)],
@@ -1065,7 +1119,7 @@ class KursBlock extends StatelessWidget {
                     textDirection: TextDirection.ltr,
                     child: Wrap(children: [
                       for (final s in '$p'.split(RegExp(r'(?<=[.?!])(?<!\d\.) +')))
-                        InkWell(onTap: () => _say(s), child: Padding(padding: const EdgeInsets.only(right: 5, bottom: 4), child: _deT(s, size: 15.5))),
+                        _lit(s, r: 8, InkWell(onTap: () => _tap(s), child: Padding(padding: const EdgeInsets.only(right: 5, bottom: 4), child: _deT(s, size: 15.5)))),
                     ]),
                   ),
                 Divider(color: AppColors.fg12, height: 22),
@@ -1100,13 +1154,17 @@ class KursBlock extends StatelessWidget {
               width: 96,
               child: _card(
                 Column(children: [Icon(Icons.volume_up_rounded, color: AppColors.accent, size: 28), Text('دەنگێ ${_ar(i + 1)}', style: const TextStyle(fontWeight: FontWeight.w800))]),
-                onTap: () => _say('$s'),
+                lit: '$s',
+                onTap: () => _tap('$s'),
               ),
             ),
         ]);
     }
     return const SizedBox.shrink();
   }
+
+  /// 🎭 دەنگێ ئاخفتنکەری: f · m · f2 · m2 (ژ کتێبێ دهێت)
+  static String voice(List<String> who, List<dynamic> x) => x.length > 3 ? '${x[3]}' : (female(who, '${x[0]}') ? 'f' : 'm');
 
   static bool female(List<String> who, String w) {
     if (RegExp(r'^(Frau|Mrs|Ms|Woman|Shop assistant|Assistant|Bnar|Avin|Dilin|Dilhin|Huda|Ärztin|Kellnerin|Verkäuferin|Chefin|Praxis|Rezeption|Lana)').hasMatch(w)) return true;
@@ -1125,7 +1183,8 @@ class KursBlock extends StatelessWidget {
           const SizedBox(width: 8),
           Icon(Icons.volume_up_rounded, size: 22, color: AppColors.accent),
         ]),
-        onTap: () => _say(de),
+        lit: de,
+        onTap: () => _tap(de),
         pad: const EdgeInsets.fromLTRB(13, 8, 13, 9),
       );
 
@@ -1140,7 +1199,7 @@ class KursBlock extends StatelessWidget {
         padding: EdgeInsets.symmetric(horizontal: small ? 9 : (n >= 4 ? 5 : 8), vertical: 8),
         child: _tx(s, size: fs, h: 1.45, w: top || de ? FontWeight.w800 : null, color: top ? Colors.white : (de ? AppColors.germanText : null)),
       );
-      return top || !de || s.contains('→') || s.startsWith('-') ? w : InkWell(onTap: () => _say(s), child: w);
+      return top || !de || s.contains('→') || s.startsWith('-') ? w : _lit(s, r: 6, InkWell(onTap: () => _tap(s), child: w));
     }
 
     return Container(
@@ -1180,8 +1239,8 @@ class KursBlock extends StatelessWidget {
     final ps = [for (final p in b['parts'] as List) '$p'];
     String text(String p) => p.replaceAll('*', '').replaceFirst(RegExp(r'^\d+ '), '');
     return Column(children: [
-      GestureDetector(
-        onTap: () => _say(ps.map(text).join(' ')),
+      _lit(ps.map(text).join(' '), GestureDetector(
+        onTap: () => _tap(ps.map(text).join(' ')),
         child: Directionality(
           textDirection: TextDirection.ltr,
           child: Wrap(alignment: WrapAlignment.center, spacing: 6, runSpacing: 6, children: [
@@ -1196,7 +1255,7 @@ class KursBlock extends StatelessWidget {
               ),
           ]),
         ),
-      ),
+      )),
       const SizedBox(height: 6),
       _tx('${b['ku']}', size: 14.5, color: AppColors.fg70, align: TextAlign.center),
     ]);

@@ -16,7 +16,7 @@ t دەم; ب ژماران; رامان
 t نیشان; کەنگی؟; نموونە; رامان
  am; ژ نیڤا شەڤێ هەتا نیڤرۆ; 7 am; حەفتێ سپێدێ
  pm; ژ نیڤرۆ هەتا نیڤا شەڤێ; 7 pm; حەفتێ ئێڤاری
-i د ئاخفتنێ دا کەس نابێژیت «ھەژدە و سیه». ل بریتانیا ٢٤ دەمژمێر بتنێ د خشتێن شەمەندەفەر و فرۆکان دا دهێن، و ل ئەمریکا گەلەک کێم.
+i د ئاخفتنێ دا کەس نابێژیت «هەژدە و سیه». ل بریتانیا ٢٤ دەمژمێر بتنێ د خشتێن شەمەندەفەر و فرۆکان دا دهێن، و ل ئەمریکا گەلەک کێم.
 == کەنگی دەستپێدکەت؟ | What time does it start?
 w the clock | دەمژمێرا دیواری | v:clock
 w the watch | دەمژمێرا دەستی | e:⌚
@@ -40,7 +40,7 @@ x sel 3:15 | *quarter past three | quarter to three | three fifty
 x sel سپێدێ دەمژمێر ٧ | *7 am | 7 pm | 7 at night
 x gap 10:10 = ten ___ ten = past
 x gap 10:50 = ten ___ eleven = to
-x gap The film starts ___ eight o'clock. = at
+x gap The {film~movie} starts ___ eight o'clock. = at
 x gap What ___ is it? = time
 x gap I work ___ nine to five. = from
 x match early=زوو; late=درەنگ; minute=خولەک; hour=دەمژمێرەک
@@ -73,7 +73,7 @@ t پرسیار; رامان; بەرسڤ
 == بۆچی؟ – چونکی | Why? – Because
 s Why are you tired? – Because it's late. | بۆچی تو یێ ماندیی؟ – چونکی یا درەنگە.
 s Why are you happy? – Because it's Friday! | بۆچی تو یێ کەیفخۆشی؟ – چونکی ئەینییە!
-s I'm at home because I'm ill. | ئەز ل مالێمە چونکی ئەز نەساخم.
+s I'm at home because I'm {ill~sick}. | ئەز ل مالێمە چونکی ئەز نەساخم.
 ! why بۆ پرسیارێیە، because بۆ بەرسڤێ. تێکەل نەکە!
 == Who's یان Whose؟ | Same sound!
 p ئەڤ هەردوو وەکی ئێک دهێنە خواندن («هووز»)، بەلێ رامانا وان جودایە:
@@ -101,7 +101,7 @@ x match Who?=کی؟; When?=کەنگی؟; Why?=بۆچی؟; Which?=کیژ؟
 x ord Where|is|my|phone|? | مۆبایلا من ل کیڤەیە؟
 x ord Why|are|you|here|? | بۆچی تو ل ڤێرێیی؟
 x de ئەو کییە؟ = Who's that? / Who is that?
-x de چونکی ئەز نەساخم. = Because I'm ill.
+x de چونکی ئەز نەساخم. = Because I'm {ill~sick}.
 
 # 17 | Questions with do / does | پرسیار ب do و does | coach
 > ب هەمی کاران پرسیار بکەی؛ بەرسڤا کورت بدەی؛ پرسیارێن درێژ ب where، when و what چێکەی

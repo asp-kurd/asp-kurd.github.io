@@ -157,7 +157,7 @@ s These shoes are too small for me. | ئەڤ پێلاڤە بۆ من زێدە ب�
 s Is the room big enough for four people? | ژوور تێرا چار کەسان مەزنە؟
 s It's much better than the old one. | گەلەک ژ یێ کەڤن باشترە.
 ! too = زێدە (خرابە). very = گەلەک: The tea is **very** hot (بەلێ دشێم ڤەخۆم). The tea is **too** hot (نەشێم ڤەخۆم).
-z Three friends are looking for a {flat~apartment}. The first one is the cheapest, but it's too small and it's far from the {city centre~downtown}. The second one is bigger and more modern, but it isn't as quiet as the first. The third one is the most beautiful. It has a balcony and enough space for everybody. "It's perfect!" says Bnar. "Yes," says Samad, "but it isn't cheap enough for us." In the end they take the second one. | سێ هەڤال ل شوقەیەکێ دگەڕن. یا ئێکێ ژ هەمییان هەرزانترە، بەلێ زێدە بچویکە و ژ سەنتەرێ باژێڕی دوورە. یا دووێ مەزنتر و مۆدێرنترە، بەلێ نە وەکی یا ئێکێ بێدەنگە. یا سێیێ ژ هەمییان جوانترە. بالکۆن هەیە و جهەکێ تێرا هەمییان. بنار دبێژیت: «گەلەک باشە!» سەمەد دبێژیت: «بەلێ، بەس نە هند هەرزانە کو تێرا مە بکەت.» ل دووماهیێ ئەو یا دووێ دبەن.
+z Three friends are looking for a {flat~apartment}. The first one is the cheapest, but it's too small and it's far from {the city centre~downtown}. The second one is bigger and more modern, but it isn't as quiet as the first. The third one is the most beautiful. It has a balcony and enough space for everybody. "It's perfect!" says Bnar. "Yes," says Samad, "but it isn't cheap enough for us." In the end they take the second one. | سێ هەڤال ل شوقەیەکێ دگەڕن. یا ئێکێ ژ هەمییان هەرزانترە، بەلێ زێدە بچویکە و ژ سەنتەرێ باژێڕی دوورە. یا دووێ مەزنتر و مۆدێرنترە، بەلێ نە وەکی یا ئێکێ بێدەنگە. یا سێیێ ژ هەمییان جوانترە. بالکۆن هەیە و جهەکێ تێرا هەمییان. بنار دبێژیت: «گەلەک باشە!» سەمەد دبێژیت: «بەلێ، بەس نە هند هەرزانە کو تێرا مە بکەت.» ل دووماهیێ ئەو یا دووێ دبەن.
 w cheap | هەرزان | e:💸
 w noisy | ب دەنگەدەنگ | e:🔊
 w modern | نوی، مۆدێرن | e:✨
@@ -170,7 +170,7 @@ x sel I'm not as tall ___ my brother. | than | *as | like
 x sel This bag is ___ heavy. I can't carry it! | enough | very much | *too
 x gap My car isn't as fast ___ yours. = as
 x gap He isn't old ___ to drive. = enough
-x gap This film is ___ than the first one. (bad) = worse
+x gap This {film~movie} is ___ than the first one. (bad) = worse
 x gap It's the ___ beautiful city in the world. = most
 x gap This book is ___ interesting than that one. (پتر) = more
 x match noisy=ب دەنگەدەنگ; comfortable=راحەت; heavy=گران; light=سڤک
@@ -216,7 +216,7 @@ d
 i {ل بریتانیا ئەگەر تشت خراب بیت، تە ٣٠ رۆژ هەنە کو پارێ خۆ وەرگری~ل ئەمریکا هەر دکانەکێ رێسایێن خۆ هەنە، لەوما بەری کڕینێ بپرسە: What's your return policy?}. پسوولەیێ هەردەم بپارێزە!
 x sel Which shoes do you like? – The black ___. | one | *ones | shoe
 x sel The jacket is too small. It doesn't ___ me. | suit | match | *fit
-x sel ژوورا جل گوهۆڕینێ ل کیڤەیە؟ تو دپرسی: | *Can I try this on? | Can I try this out? | Can I take this off?
+x sel تە دڤێت جلەکی تاقی بکەی. تو دپرسی: | *Can I try this on? | Can I try this out? | Can I take this off?
 x sel What does Samad get? | a refund | *a new kettle | nothing
 x gap I like this shirt, but I prefer the white ___. = one
 x gap Can I try this ___? = on
@@ -243,9 +243,9 @@ r should وەکی can: بێ to و بێ s: She should **go**. (نە: should to go
 t I have / I've got …; رامان
  a cold; پەرسیڤ
  a cough; کوخک
- a temperature; تا
+ a {temperature~fever}; تا
  a headache; سەرئێش
- a stomach ache; زکئێش
+ a {stomach ache~stomachache}; زکئێش
  a sore throat; ئێشانا گەوریێ
  toothache; ددانئێش
 w medicine | دەرمان | e:💊
@@ -260,7 +260,7 @@ s Take one pill three times a day after meals. | رۆژێ سێ جاران حەب
 s Get well soon! | هیڤیدارم زوو ساخ ببی!
 d
  Doctor: Good morning. What seems to be the problem? | سپێدە باش. ئاریشە چیە؟
- Metin: I have a sore throat and a temperature. | گەوریا من دئێشیت و تا هەیە.
+ Metin: I have a sore throat and a {temperature~fever}. | گەوریا من دئێشیت و تا هەیە.
  Doctor: How long have you had it? | چەندە تە ئەڤە هەیە؟
  Metin: For three days. | سێ رۆژن.
  Doctor: Open your mouth, please. You have an infection. You should take this medicine twice a day. | دەڤێ خۆ ڤەکە، ژ کەرەما خۆ. هەوکرنەک ل دەف تە هەیە. باشترە ڤی دەرمانی رۆژێ دو جاران بخۆی.
@@ -287,7 +287,7 @@ x de باشترە تو پتر بنڤی. = You should sleep more.
 == ئەز دشێم … | I can …
 rev 8 something و nobody ب کار بینم; 9 a few و a little ژ ئێک جودا بکەم; 10 وەک مێڤان ب رێز بئاخڤم; 11 ب as … as و too هەڤبەر بکەم; 12 one و ones ب کار بینم و تشتەکی بزڤڕینم; 13 ب should شیرەتان بدەم
 == پێکڤە بخوینە | Reading
-z Dear Sir or Madam, I bought a pair of shoes in your shop last Saturday. The assistant told me that they were comfortable enough for long walks. I wore them only once, and now my feet hurt. They are too tight, and one of them is already broken! I didn't throw anything away: I have the box and the receipt. I would like to exchange them for bigger ones, or get a refund. What should I do? Yours faithfully, Hamid Aslan | بەڕێزان، من شەمبیا بۆری جووتەکێ پێلاڤان ل دکانا هەوە کڕی. فرۆشیاری گۆتە من کو ئەو تێرا رێڤەچوونا درێژ راحەتن. من بتنێ جارەکێ کرنە پێ، و نوکە پێیێن من دئێشن. ئەو زێدە تەنگن، و ئێک ژ وان هەر نوکە شکەستییە! من چ نەهاڤێتییە: قوتیک و پسوولە ل دەف منە. من دڤێت ب یێن مەزنتر بگوهۆڕم، یان پارێ خۆ وەرگرم. چ بکەم؟ ب رێزڤە، حەمید ئەسلان
+z Dear Sir or Madam, I bought a pair of shoes in your shop last Saturday. The assistant told me that they were comfortable enough for long walks. I wore them only once, and now my feet hurt. They are too tight, and one of them is already broken! I didn't throw anything away: I have the box and the receipt. I would like to exchange them for bigger ones, or get a refund. What should I do? {Yours faithfully~Sincerely}, Hamid Aslan | بەڕێزان، من شەمبیا بۆری جووتەکێ پێلاڤان ل دکانا هەوە کڕی. فرۆشیاری گۆتە من کو ئەو تێرا رێڤەچوونا درێژ راحەتن. من بتنێ جارەکێ کرنە پێ، و نوکە پێیێن من دئێشن. ئەو زێدە تەنگن، و ئێک ژ وان هەر نوکە شکەستییە! من چ نەهاڤێتییە: قوتیک و پسوولە ل دەف منە. من دڤێت ب یێن مەزنتر بگوهۆڕم، یان پارێ خۆ وەرگرم. چ بکەم؟ ب رێزڤە، حەمید ئەسلان
 x sel What's wrong with the shoes? | They're too big. | *They're too tight. | They're too expensive.
 x sel How many times did Hamid wear them? | *once | twice | every day
 x sel What does he have? | only the box | nothing | *the box and the receipt

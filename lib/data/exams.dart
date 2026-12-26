@@ -17,6 +17,7 @@ class ExamQuestion {
   final String? pic;
   final int level; // بۆ تاقیکرنا ئاستی
   final String? prompt; // دەقێ خواندنێ یان رامانا رستێ ل سەر پرسیارێ
+  final String? say; // 🔊 رستا تەمام و دروست: پشتی بەرسڤێ دهێتە خواندن
 
   const ExamQuestion({
     required this.type,
@@ -28,6 +29,7 @@ class ExamQuestion {
     this.pic,
     this.level = 0,
     this.prompt,
+    this.say,
   });
 
   factory ExamQuestion.fromJson(Map<String, dynamic> j) => ExamQuestion(
@@ -40,6 +42,7 @@ class ExamQuestion {
         pic: j['pic'] as String?,
         level: (j['level'] as num?)?.toInt() ?? 0,
         prompt: j['prompt'] as String?,
+        say: j['say'] as String?,
       );
 }
 

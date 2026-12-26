@@ -175,7 +175,7 @@ d
  Hamid: Ich habe Halsschmerzen und Fieber. | گەوریا من دئێشیت و من تا هەیە.
  Ärztin: Seit wann? | ژ کەنگی ڤە؟
  Hamid: Seit gestern. | ژ دوهی ڤە.
- Ärztin: Öffnen Sie bitte den Mund. … Sie haben eine Grippe. | ژ کەرەما خۆ دەڤێ خۆ ڤەکەن. … هەوە پەرسیڤە.
+ Ärztin: Öffnen Sie bitte den Mund. … Sie haben eine Grippe. | ژ کەرەما خۆ دەڤێ خۆ ڤەکەن. … هەوە ئەنفلۆنزا هەیە.
  Hamid: Was soll ich machen? | دڤێت ئەز چ بکەم؟
  Ärztin: Nehmen Sie die Tabletten dreimal am Tag und trinken Sie viel Tee. Gute Besserung! | سێ جاران د رۆژێ دا حەبان ببەن و گەلەک چایێ ڤەخۆن. ب سلامەتی!
 r ل حالەتێن بلەز ل ئەلمانیا و ئەورۆپا: 112 (ئیسعاف و ئاگرڤەمراندن) · 110 (پۆلیسێ ئەلمانیا).
@@ -287,7 +287,7 @@ x ord Ich|arbeite|in|einem|Restaurant|. | ئەز ل خوارنگەهەکێ کا�
 > ژڤان، رێک، کەش، لەش، هوایەت و کاری بزڤڕینی؛ خۆ تاقی بکەی
 rev 29 ژڤان: am / um / im; 30 رێک: mit dem, zum, zur; 31 کەش + weil; 32 لەش و دکتۆر; 33 هوایەت + gern; 34 پیشە + war / hatte
 == بخوینە | Lesetext
-z Liebe Dilin, wie geht es dir? Ich bin seit zwei Wochen in Berlin. Das Wetter ist nicht gut: Es regnet oft und es ist kalt. Aber die Stadt ist toll! Ich habe eine Arbeit. Ich arbeite als Köchin in einem Restaurant. Ich fahre jeden Tag mit der U-Bahn. Am Wochenende gehe ich gern ins Kino. Gestern hatte ich Kopfschmerzen, aber heute geht es mir gut. Hast du im Mai Zeit? Dann komm nach Berlin! Viele Grüße, Huda | دلینا هێژا، تو چاوانی؟ ئەز دو حەفتییە ل بەرلینێ مە. کەش نە یێ باشە: گەلەک جاران باران دبارێت و سارە. بەلێ باژێڕ گەلەک یێ خۆشە! من کارەک هەیە. ئەز وەکی ئاشپێژ ل خوارنگەهەکێ کار دکەم. هەر رۆژ ب مێترۆیێ دچم. ل دووماهیا حەفتیێ حەز دکەم بچمە سینەمایێ. دوهی سەرێ من دئێشا، بەلێ ئەڤرۆ ئەز باشم. تە د ئایارێ دا دەم هەیە؟ ئینا وەرە بەرلینێ! گەلەک سلاڤ، هودا
+z Liebe Dilin, wie geht es dir? Ich bin seit zwei Wochen in Berlin. Das Wetter ist nicht gut: Es regnet oft und es ist kalt. Aber die Stadt ist toll! Ich habe eine Arbeit. Ich arbeite als Köchin in einem Restaurant. Ich fahre jeden Tag mit der U-Bahn. Am Wochenende gehe ich gern ins Kino. Gestern hatte ich Kopfschmerzen, aber heute geht es mir gut. Hast du im Mai Zeit? Dann komm nach Berlin! Viele Grüße, Huda | دلینا هێژا، تو چاوانی؟ ئەز دو حەفتییە ل بەرلینێ مە. کەش نە یێ باشە: گەلەک جاران باران دبارێت و سارە. بەلێ باژێڕ گەلەک یێ خۆشە! من کارەک هەیە. ئەز وەکی ئاشپێژ ل خوارنگەهەکێ کار دکەم. هەر رۆژ ب مێترۆیێ دچم. ل دووماهیا حەفتیێ حەز دکەم بچمە سینەمایێ. دوهی سەرێ من دئێشا، بەلێ ئەڤرۆ ئەز باشم. تە د گولانێ دا دەم هەیە؟ ئینا وەرە بەرلینێ! گەلەک سلاڤ، هودا
 x sel Wo arbeitet Huda? | im Kino | *in einem Restaurant | in der U-Bahn
 x sel Wie ist das Wetter? | sonnig und warm | *kalt, es regnet oft | es schneit
 x sel Wann soll Dilin kommen? | am Wochenende | gestern | *im Mai
@@ -360,7 +360,7 @@ r nicht müssen = پێدڤی نینە · nicht dürfen = قەدەغەیە. Du mu
 d
  Safin: Kannst du mir helfen? Ich muss einen Brief schreiben. | تو دشێی هاریکاریا من بکەی؟ دڤێت نامەیەکێ بنڤیسم.
  Dilhin: Klar! Auf Deutsch? | بێگومان! ب ئەلمانی؟
- Safin: Ja. Ich will im Mai die Prüfung machen. | بەلێ. ئەز دخوازم د ئایارێ دا ئەزموونێ بکەم.
+ Safin: Ja. Ich will im Mai die Prüfung machen. | بەلێ. ئەز دخوازم د گولانێ دا ئەزموونێ بکەم.
  Dilhin: Super! Dann musst du jeden Tag lernen. | گەلەک باشە! ئینا دڤێت هەر رۆژ بخوینی.
 x gap Er ___ gut kochen. (können) = kann
 x gap Wir ___ heute arbeiten. (müssen) = müssen

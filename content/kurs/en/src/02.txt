@@ -27,7 +27,7 @@ w hungry | برسی | e:🍽
 w thirsty | تێهنی | v:waterglass
 w cold | سار (سەرما) | e:🥶
 w hot | گەرم | e:🥵
-w ill | نەساخ | e:🤒
+w {ill~sick} | نەساخ | e:🤒
 s I'm hungry and he's thirsty. | ئەز یێ برسیمە و ئەو یێ تێهنییە.
 s She isn't tired. | ئەو یا ماندی نینە.
 s We're ready! | ئەم بەرهەڤین!
@@ -42,8 +42,8 @@ s Are they at work? – Yes, they are. | ئەو ل سەر کارینە؟ – ب�
 d
  Dilin: Hi, Bnar! Are you OK? | سلاڤ بنار! تو باشی؟
  Bnar: No, I'm not. I'm very tired. | نەخێر، ئەز گەلەک یا ماندیمە.
- Dilin: Are you ill? | تو نەساخی؟
- Bnar: No, I'm not ill. I'm just hungry! | نەخێر، ئەز نەساخ نینم. ئەز بتنێ برسیمە!
+ Dilin: Are you {ill~sick}? | تو نەساخی؟
+ Bnar: No, I'm not {ill~sick}. I'm just hungry! | نەخێر، ئەز نەساخ نینم. ئەز بتنێ برسیمە!
 i ل بریتانیا و ئەمریکا، خەلک گەلەک جاران ل بەرسڤا How are you? دبێژن I'm fine، هەتا ئەگەر باش نەبن ژی. ئەڤە پتر سلاڤەکە ژ پرسیارەکا ڕاستی.
 x sel ___ is my brother. | She | *He | They
 x sel ئەو (کۆ) ل مالێنە. | He's at home. | *They're at home. | We're at home.
@@ -199,7 +199,7 @@ w February | شوبات | -
 w March | ئادار | -
 w April | نیسان | -
 w May | گولان | -
-w June | خزیران | -
+w June | حوزەیران | -
 w July | تیرمەه | -
 w August | تەباخ | -
 w September | ئیلوون | -
@@ -228,8 +228,8 @@ p بتنێ first، second و third یێن تایبەتن. یێن دی: ژمار�
 s What's the date today? | ئەڤرۆ چەندێ هەیڤێیە؟
 s It's {the fifth of May~May fifth}. | پێنجێ گولانێیە.
 s When's your birthday? | رۆژا ژدایکبوونا تە کەنگییە؟
-s My birthday is on {the tenth of June~June tenth}. | رۆژا ژدایکبوونا من ١٠ێ خزیرانێیە.
-! {د نڤیسینێ دا بریتانی رۆژێ ددانن پێشیێ: 5/6 = پێنجێ خزیرانێ. ئەمریکی هەیڤێ: 5/6 = شەشێ گولانێ. هشیار بە!~د نڤیسینێ دا ئەمریکی هەیڤێ ددانن پێشیێ: 5/6 = شەشێ گولانێ. بریتانی رۆژێ: 5/6 = پێنجێ خزیرانێ. هشیار بە!}
+s My birthday is on {the tenth of June~June tenth}. | رۆژا ژدایکبوونا من ١٠ێ حوزەیرانێیە.
+! {د نڤیسینێ دا بریتانی رۆژێ ددانن پێشیێ: 5/6 = پێنجێ حوزەیرانێ. ئەمریکی هەیڤێ: 5/6 = شەشێ گولانێ. هشیار بە!~د نڤیسینێ دا ئەمریکی هەیڤێ ددانن پێشیێ: 5/6 = شەشێ گولانێ. بریتانی رۆژێ: 5/6 = پێنجێ حوزەیرانێ. هشیار بە!}
 r رۆژ on وەردگریت، هەیڤ in: My birthday is in June. و My birthday is on {10 June~June 10}.
 d
  Avin: When's your birthday, Poya? | رۆژا ژدایکبوونا تە کەنگییە، پۆیا؟
@@ -247,7 +247,7 @@ x gap five – ___ = fifth
 x gap spring, ___, {autumn~fall}, winter = summer
 x match spring=بهار; summer=هاڤین; winter=زڤستان; March=ئادار
 x ord When's|your|birthday|? | رۆژا ژدایکبوونا تە کەنگییە؟
-x ord My|birthday|is|in|June|. | رۆژا ژدایکبوونا من د خزیرانێ دایە.
+x ord My|birthday|is|in|June|. | رۆژا ژدایکبوونا من د حوزەیرانێ دایە.
 x de ژدایکبوونا تە پیرۆز بیت! = Happy birthday!
 
 # 11 | Articles | a، an، the | coach

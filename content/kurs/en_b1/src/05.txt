@@ -100,7 +100,7 @@ t پەیڤ; رامان; نموونە
  once; پشتی کو (جارەکێ); Once you try it, you'll love it.
  whenever; هەر دەمێ; Whenever I see him, he's smiling.
 r بۆ پاشەرۆژێ پشتی ڤان **Present** دهێت: I'll wait **until** you **come**.
-! **during** + ناڤ: during the film. **while** + رستە: while I was watching the film. **for** + ماوە: for two hours.
+! **during** + ناڤ: during the {film~movie}. **while** + رستە: while I was watching the {film~movie}. **for** + ماوە: for two hours.
 == باژێڕ و گوند | Places to live
 w a suburb | رەخێ باژێڕی | v:road
 w the countryside | گوندنشینی، سروشت | e:🌾
@@ -114,7 +114,7 @@ w convenient | راحەت، ب کێرهاتی | e:👌
 z Since Metin and Dilhin moved to the countryside, their life has changed completely. Before they moved, Metin needed twenty minutes to get to work; now he commutes for an hour and a half every day. While he's sitting on the train, he reads or learns English. "As soon as I get off here, I can hear the birds," he says. At first Dilhin missed the shops and her friends, and it took a long time until she had settled in. Now she runs a cooking course in the village. "As long as the children are small, we'll stay here," she says. "After that, we'll see." | ژ هنگێ وەرە کو مەتین و دلهین چووینە گوندی، ژیانا وان ب تەمامی هاتییە گوهۆڕین. بەری مالێ ڤەگوهێزن، بیست خولەک بۆ مەتینی پێدڤی بوون هەتا بگەهیتە کاری. نوکە هەر رۆژ دەمژمێر و نیڤەکێ دچیت و دهێت. دەمێ د شەمەندەفەرێ دا روونشتی، ئەو دخوینیت یان فێری ئینگلیزی دبیت. دبێژیت: «هەر کو ل ڤێرێ پەیا دبم، دەنگێ چویچکان دبهیزم.» ل دەستپێکێ دلهین بیرا دکان و هەڤالێن خۆ دکر، و دەمەکێ درێژ ڤەکێشا هەتا فێر بووی. نوکە ئەو ل گوندی کۆرسەکا خوارنچێکرنێ ب رێڤە دبەت. ئەو دبێژیت: «هندی زارۆک بچویک بن، ئەم دێ ل ڤێرێ مینین. پشتی وێ، دێ بینین.»
 x sel How long does Metin commute every day? | twenty minutes | *an hour and a half | two hours
 x sel What does Dilhin do in the village? | She learns English. | She looks for a job. | *She runs a cooking course.
-x sel I fell asleep ___ the film. | while | *during | until
+x sel I fell asleep ___ the {film~movie}. | while | *during | until
 x sel I'll wait here until you ___ back. | *come | will come | came
 x gap Call me as ___ as you arrive. = soon
 x gap ___ I was cooking, the phone rang. = While / When / As
@@ -132,11 +132,11 @@ x de ژ هنگێ وەرە کو ئەم ل ڤێرێ دژین، ئەز کەیفخۆ
 == رۆژژمێر | Timeline
 t رۆژ; چ قەومی؟; ب کوردی
  1909; Work on the ship began in Belfast.; کار ل سەر پاپۆرێ ل بێلفاستێ دەست پێ کر
- 10 April 1912; The Titanic left Southampton for New York.; تایتانیک ژ ساوثهامپتۆنێ بەرەڤ نیویۆرکێ ب رێ کەفت
- 14 April, 11:40 pm; The ship hit an iceberg.; پاپۆر ل چیایەکێ بەفرێ دا
- 15 April, 2:20 am; The Titanic sank.; تایتانیک نقۆ بوو
+ {10 April 1912~April 10, 1912}; The Titanic left Southampton for New York.; تایتانیک ژ ساوثهامپتۆنێ بەرەڤ نیویۆرکێ ب رێ کەفت
+ {14 April~April 14}, 11:40 pm; The ship hit an iceberg.; پاپۆر ل چیایەکێ بەفرێ دا
+ {15 April~April 15}, 2:20 am; The Titanic sank.; تایتانیک نقۆ بوو
  1985; The wreck was found on the sea floor.; پاشمایێن پاپۆرێ ل بنێ دەریایێ هاتنە دیتن
-r سال: 1912 = nineteen twelve. 2026 = twenty twenty-six. 1905 = nineteen oh five. رۆژ: 14 April = {the fourteenth of April~April fourteenth}.
+r سال: 1912 = nineteen twelve. 2026 = twenty twenty-six. 1905 = nineteen oh five. رۆژ: {14 April~April 14} = {the fourteenth of April~April fourteenth}.
 w sink | نقۆ بوون | e:🌊
 w a passenger | رێڤینگ | e:🧳
 w an iceberg | چیایێ بەفرێ (د دەریایێ دا) | e:🧊
@@ -145,8 +145,8 @@ w survive | ژیان مان (رزگاربوون) | e:💪
 w rescue | رزگارکرن | e:🚑
 w a warning | ئاگەهدارکرن (ژ مەترسیێ) | e:⚠
 w a disaster | کارەسات | e:💥
-z When the Titanic left England on 10 April 1912, it was the largest ship in the world. There were more than 2,200 people on board. Some of them were very rich, but most were {travelling~traveling} to America to start a new life. On the night of 14 April the sea was calm and the sky was full of stars. The crew had received several warnings about ice, but the ship was still going fast. Shortly before midnight it hit an iceberg. There were only twenty lifeboats, enough for about half of the people, and many of them left half empty because passengers couldn't believe that the ship would really sink. Two hours and forty minutes later the Titanic had disappeared. More than 1,500 people died; about 700 were rescued by another ship, the Carpathia. After the disaster the rules were changed: since then every ship has had to carry enough lifeboats for everybody. | دەمێ تایتانیک ل ١٠ێ نیسانا ١٩١٢ ژ ئینگلتەرا دەرکەفتی، مەزنترین پاپۆرا جیهانێ بوو. پتر ژ ٢٢٠٠ کەسان ل سەر بوون. هندەک ژ وان گەلەک زەنگین بوون، بەلێ پتریا وان دچوونە ئەمریکا دا ژیانەکا نوو دەست پێ بکەن. شەڤا ١٤ێ نیسانێ دەریا یا هێمن بوو و ئەسمان تژی ستێر بوو. کارمەندێن پاپۆرێ چەند ئاگەهداری ل سەر بەفرێ وەرگرتبوون، بەلێ پاپۆر هێشتا ب لەز دچوو. پیچەکێ بەری نیڤا شەڤێ ل چیایەکێ بەفرێ دا. بتنێ بیست بەلەمێن رزگارکرنێ هەبوون، تێرا نێزیکی نیڤا خەلکی، و گەلەک ژ وان نیڤ ڤالا دەرکەفتن چونکی رێڤینگان باوەر نەدکر کو پاپۆر ب راستی دێ نقۆ بیت. پشتی دو دەمژمێر و چل خولەکان تایتانیک بەرزە ببوو. پتر ژ ١٥٠٠ کەسان مرن. نێزیکی ٧٠٠ ژ لایێ پاپۆرەکا دی ڤە، کارپاتیا، هاتنە رزگارکرن. پشتی کارەساتێ رێسا هاتنە گوهۆڕین: ژ هنگێ وەرە دڤێت هەر پاپۆرەک تێرا هەمییان بەلەمێن رزگارکرنێ هەبن.
-x sel Why were most passengers {travelling~traveling} to America? | for a holiday | *to start a new life | to visit family
+z When the Titanic left England on {10 April 1912~April 10, 1912}, it was the largest ship in the world. There were more than 2,200 people on board. Some of them were very rich, but most were {travelling~traveling} to America to start a new life. On the night of {14 April~April 14} the sea was calm and the sky was full of stars. The crew had received several warnings about ice, but the ship was still going fast. Shortly before midnight it hit an iceberg. There were only twenty lifeboats, enough for about half of the people, and many of them left half empty because passengers couldn't believe that the ship would really sink. Two hours and forty minutes later the Titanic had disappeared. More than 1,500 people died; about 700 were rescued by another ship, the Carpathia. After the disaster the rules were changed: since then every ship has had to carry enough lifeboats for everybody. | دەمێ تایتانیک ل ١٠ێ نیسانا ١٩١٢ ژ ئینگلتەرا دەرکەفتی، مەزنترین پاپۆرا جیهانێ بوو. پتر ژ ٢٢٠٠ کەسان ل سەر بوون. هندەک ژ وان گەلەک زەنگین بوون، بەلێ پتریا وان دچوونە ئەمریکا دا ژیانەکا نوو دەست پێ بکەن. شەڤا ١٤ێ نیسانێ دەریا یا هێمن بوو و ئەسمان تژی ستێر بوو. کارمەندێن پاپۆرێ چەند ئاگەهداری ل سەر بەفرێ وەرگرتبوون، بەلێ پاپۆر هێشتا ب لەز دچوو. پیچەکێ بەری نیڤا شەڤێ ل چیایەکێ بەفرێ دا. بتنێ بیست بەلەمێن رزگارکرنێ هەبوون، تێرا نێزیکی نیڤا خەلکی، و گەلەک ژ وان نیڤ ڤالا دەرکەفتن چونکی رێڤینگان باوەر نەدکر کو پاپۆر ب راستی دێ نقۆ بیت. پشتی دو دەمژمێر و چل خولەکان تایتانیک بەرزە ببوو. پتر ژ ١٥٠٠ کەسان مرن. نێزیکی ٧٠٠ ژ لایێ پاپۆرەکا دی ڤە، کارپاتیا، هاتنە رزگارکرن. پشتی کارەساتێ رێسا هاتنە گوهۆڕین: ژ هنگێ وەرە دڤێت هەر پاپۆرەک تێرا هەمییان بەلەمێن رزگارکرنێ هەبن.
+x sel Why were most passengers {travelling~traveling} to America? | for a {holiday~vacation} | *to start a new life | to visit family
 x sel Why were some lifeboats half empty? | There weren't enough people. | *People didn't believe the ship would sink. | The boats were broken.
 x sel What changed after the disaster? | Ships became slower. | *Every ship needs enough lifeboats. | Nobody {travelled~traveled} by ship.
 x sel The wreck ___ in 1985. | found | has found | *was found
@@ -204,7 +204,7 @@ x de ئینگلیزیا من باشتر بوویە. (improve) = My English has i
 > رەوشێن -ed و -ing ژ ئێک جودا بکەی؛ the دروست دانی؛ ل سەر جەژن و هونەری بئاخڤی
 == -ed یان -ing؟ | Feelings and things
 t -ed (هەستا کەسی); -ing (تشت چاوایە)
- I'm **bored**. (ئەز بێزارم); The film is **boring**. (فیلم بێزارکەرە)
+ I'm **bored**. (ئەز بێزارم); The {film~movie} is **boring**. (فیلم بێزارکەرە)
  She's **interested**.; It's an **interesting** book.
  We were **surprised**.; The news was **surprising**.
  I'm **tired**.; It was a **tiring** day.
@@ -215,7 +215,7 @@ t دگەل the; بێ the
  the sun, the Internet, the world; Kurdistan, Europe, Mount Everest
  the USA, the UK, the Netherlands; Germany, Iraq, France
  the Tigris, the Black Sea; Lake Dukan
- the best film, the first day; at home, at school, by bus
+ the best {film~movie}, the first day; at home, at school, by bus
  The book you gave me …; I love books. (ب گشتی)
 r بۆ تشتان ب گشتی the ناهێت: **Life** is short. **Music** makes me happy. (نە: the music)
 w an exhibition | پێشانگەهـ | e:🖼
@@ -226,10 +226,10 @@ w a custom | دابونەریت | e:📜
 w fireworks | ئاگرباریا جەژنان | e:🎆
 w celebrate | پیرۆزکرن | e:🥳
 w fascinating | گەلەک سەرنجراکێش | e:🤩
-z The Christmas market smells of hot chocolate and freshly baked cookies. Between the brightly lit stalls people are laughing and warming their hands on steaming cups. For Bnar it's the first winter in {England~America}. "In March we celebrate Newroz with fire and dancing; here people light candles in December," she says. "I was surprised how similar it feels. When it's dark and cold, people need light, and they need each other." Next year she's going to invite her {neighbours~neighbors} to Newroz, with stuffed vine leaves and Kurdish music. "They'll be exhausted from dancing," she laughs, "but they won't be bored!" | بازارێ کریسمسێ بێهنا شۆکۆلاتەیا گەرم و کێکێن تازە پێتی ژێ دهێت. د ناڤبەرا دکانکێن رۆناهیکری دا خەلک دکەنن و دەستێن خۆ ب فنجانێن هلمێ گەرم دکەن. بۆ بنارێ ئەڤە زڤستانا ئێکێیە ل {ئینگلتەرا~ئەمریکا}. ئەو دبێژیت: «ل ئادارێ ئەم نەورۆزێ ب ئاگری و گۆڤەندێ پیرۆز دکەین. ل ڤێرێ خەلک ل کانوونا ئێکێ شەمالکان هەلدکەن. ئەز حێبەتی مام کا چەند وەکی ئێکن. دەمێ تاری و سار بیت، مرۆڤ پێدڤی رۆناهیێنە، و پێدڤی ئێکدونە.» سالا بهێت ئەو دێ جیرانێن خۆ بۆ نەورۆزێ داخواز کەت، ب ئیپراخ و موزیکا کوردی. ئەو دکەنیت: «ئەو دێ ژ گۆڤەندێ گەلەک ماندی بن، بەلێ بێزار نابن!»
+z The Christmas market smells of hot chocolate and freshly baked {biscuits~cookies}. Between the brightly lit stalls people are laughing and warming their hands on steaming cups. For Bnar it's the first winter in {England~America}. "In March we celebrate Newroz with fire and dancing; here people light candles in December," she says. "I was surprised how similar it feels. When it's dark and cold, people need light, and they need each other." Next year she's going to invite her {neighbours~neighbors} to Newroz, with stuffed vine leaves and Kurdish music. "They'll be exhausted from dancing," she laughs, "but they won't be bored!" | بازارێ کریسمسێ بێهنا شۆکۆلاتەیا گەرم و کێکێن تازە پێتی ژێ دهێت. د ناڤبەرا دکانکێن رۆناهیکری دا خەلک دکەنن و دەستێن خۆ ب فنجانێن هلمێ گەرم دکەن. بۆ بنارێ ئەڤە زڤستانا ئێکێیە ل {ئینگلتەرا~ئەمریکا}. ئەو دبێژیت: «ل ئادارێ ئەم نەورۆزێ ب ئاگری و گۆڤەندێ پیرۆز دکەین. ل ڤێرێ خەلک ل کانوونا ئێکێ شەمالکان هەلدکەن. ئەز حێبەتی مام کا چەند وەکی ئێکن. دەمێ تاری و سار بیت، مرۆڤ پێدڤی رۆناهیێنە، و پێدڤی ئێکدونە.» سالا بهێت ئەو دێ جیرانێن خۆ بۆ نەورۆزێ داخواز کەت، ب ئیپراخ و موزیکا کوردی. ئەو دکەنیت: «ئەو دێ ژ گۆڤەندێ گەلەک ماندی بن، بەلێ بێزار نابن!»
 x sel What is Bnar going to do next year? | light candles | open a stall | *invite her {neighbours~neighbors}
 x sel When is Newroz? | in December | *in March | in summer
-x sel This film is so ___! I'm falling asleep. | bored | *boring | bore
+x sel This {film~movie} is so ___! I'm falling asleep. | bored | *boring | bore
 x sel ___ is important to me. (موزیک ب گشتی) | The music | A music | *Music
 x gap I'm really ___ in history. (interest) = interested
 x gap It was a very ___ day. I need to rest. (tire) = tiring
@@ -254,7 +254,7 @@ x sel What can you buy there now besides food? | *coffee and cake | clothes | st
 x sel ___ the shop opened, people have been talking again. | Until | During | *Since
 x gap It rained a lot. As a ___, the river got higher. = result
 x gap Wait here ___ I come back. = until
-x gap The film was so ___ that I fell asleep. (bore) = boring
+x gap The {film~movie} was so ___ that I fell asleep. (bore) = boring
 x gap I'd appreciate it ___ you could help me. = if
 x gap The ship ___ in 1912. (sink) = sank
 x gap The match was {cancelled~canceled} ___ to the weather. = due

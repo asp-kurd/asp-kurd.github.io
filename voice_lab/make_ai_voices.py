@@ -240,8 +240,11 @@ def kurs_texts(k, en=False):
     out = []
     base = (lambda w: w) if en else lambda w: re.sub(r", (¨?-\S*|-)", "", re.sub(r" \(Pl\.\)", "", w))
     for l in k["lessons"]:
+        if l.get("say"): out.append(l["de"])
         for b in l["blocks"]:
             t = b["k"]
+            if t == "h" and b.get("say"): out.append(b["de"])
+            if t in ("p", "r", "warn", "info"): out += [x if isinstance(x, str) else x[1] for x in b.get("say", [])]
             if t in ("w", "s"): out += [base(x[0]) for x in b["items"]]
             elif t in ("n", "v7"): out += [x[1] for x in b["items"]]
             elif t == "clk": out += [f"It's {x[1]}." if en else f"Es ist {x[1]}." for x in b["items"]]
@@ -254,12 +257,25 @@ def kurs_texts(k, en=False):
             elif t == "b": out.append(re.sub(r"\d+\*? |\*", "", " ".join(b["parts"])))
             elif t == "t": out += [c for r in b["rows"] for c in r if german_only(c) and "→" not in c and not c.startswith("-")]
         for q in l["quiz"]:
-            out += [x for x in (q.get("audio"), q.get("explain")) if x]
+            out += [x for x in (q.get("audio"), q.get("explain"), q.get("say")) if x]
             a = q["answer"] if q["type"] in ("type", "order") else q["options"][q["answer"]]
             if german_only(a) and not q.get("audio"): out.append(a)
     for m in k.get("mails", []):
         out += [m["hi"], m["bye"]] + [s for _, t in m["body"] for s in re.split(r"(?<=[.?!])(?<!\d\.) +", t)]
     return [t for t in (plain(x) for x in out) if t and "↔" not in t]  # «big ↔ small»: ئەپ پەیڤ ب پەیڤ دخوینیت
+
+
+def second_voices():
+    """🎭 دیالۆگێن دو ژنان یان دو زەلامان: کەسێ دووێ ب دەنگەکێ دی (de_m2، de_f2، en_m2، en_f2)"""
+    out = {}
+    for kf in [ROOT / "assets/kurs.json", *sorted((ROOT / "assets/kurs").glob("*.json"))]:
+        lang = "en" if kf.stem.startswith("en") else "de"
+        for l in json.loads(kf.read_text(encoding="utf-8"))["lessons"]:
+            for b in l["blocks"]:
+                if b["k"] == "d":
+                    for x in b["lines"]:
+                        if len(x) > 3 and x[3].endswith("2"): out.setdefault(f"{lang}_{x[3]}", {})[x[1]] = x[1]
+    return out
 
 
 def _strs(s):
@@ -354,7 +370,7 @@ def german_only(s: str) -> bool:
 
 
 def plain(s: str) -> str:
-    return s.replace("**", "").strip()
+    return re.sub("[\u2066\u2069]", "", s.replace("**", "")).strip()
 
 
 def quiz_filled(q: str, a: str) -> str:

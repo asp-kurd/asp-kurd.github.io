@@ -522,7 +522,7 @@ class ZimanProApp extends StatelessWidget {
     final r = Kurs.parse(Uri.base.queryParameters['b']);
     if (r == null) return null;
     Kurs.book = r.$1;
-    return kursPage(r.$2, exit: (_) => _start());
+    return kursPage(r.$2, exit: (_) => _start(), quiz: Kurs.wantsQuiz(Uri.base.queryParameters['b']));
   }
 
   static Widget _start() =>

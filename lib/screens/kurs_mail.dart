@@ -3,7 +3,7 @@ part of 'kurs_screen.dart';
 /// ✉️ ئیمەیل بۆ ئەزموونێ: ئەرک ب ٣ خالان ➔ قوتابی دنڤیسیت ➔ نموونە ب رەنگێن خالان، و خۆ دپشکنیت.
 
 /// QR ➔ وانە (١–٤٠) یان بەشێ ئیمەیلان (٤١)
-Widget kursPage(int n, {WidgetBuilder? exit}) => n == Kurs.mailN ? KursMailScreen(exit: exit) : KursLessonScreen(n: n, exit: exit);
+Widget kursPage(int n, {WidgetBuilder? exit, bool quiz = false}) => n == Kurs.mailN ? KursMailScreen(exit: exit) : KursLessonScreen(n: n, exit: exit, quiz: quiz);
 
 /// رەنگێن خالان (هەمان رەنگ د پەرتووکێ دا: mails.py)، ڕوونتر بۆ پشتەکا تاری
 Color _pc(int i) {
