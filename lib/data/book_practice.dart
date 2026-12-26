@@ -3,7 +3,7 @@ import 'dart:math';
 import 'book.dart';
 import 'exams.dart';
 
-/// 🏋️ راهێنان بۆ هەر بەشەکێ رێزمانێ (پەرتووکا «Deutsch mit Poya») — ژ ناڤەرۆکا بەشی ب خۆ:
+/// 🏋️ راهێنان بۆ هەر بەشەکێ رێزمانێ (پەرتووکا «Deutsch mit ASP») — ژ ناڤەرۆکا بەشی ب خۆ:
 ///  - خشتە: ئەلمانی ⇄ بادینی (رامان)، و فۆرم (ich + helfen ➔ helfe · نێر + Akkusativ ➔ den Tisch)
 ///  - لیست: «German — بادینی»
 ///  - راهێنانێن جهێ ڤالا (quiz) و ئارتیکل (der/die/das)

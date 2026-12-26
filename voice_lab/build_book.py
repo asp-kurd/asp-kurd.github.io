@@ -141,7 +141,7 @@ def main(src, dst):
         if ch["title"].startswith("راهێنان"):
             to_quiz(ch)
         result.append({"id": f"ch{idx}", "part": part, "icon": icon, "color": color, **ch})
-    data = {"version": 1, "title": "A1.1 mit Poya", "parts": PARTS, "chapters": result}
+    data = {"version": 1, "title": "A1.1 mit ASP", "parts": PARTS, "chapters": result}
     with open(dst, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     print(f"{len(result)} بەش ➔ {dst}")

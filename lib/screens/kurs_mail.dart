@@ -29,6 +29,7 @@ class _KursMailScreenState extends State<KursMailScreen> {
   @override
   void initState() {
     super.initState();
+    Kurs.fitOwned();
     Kurs.load().then((_) {
       if (mounted) setState(() {});
     });
@@ -48,6 +49,8 @@ class _KursMailScreenState extends State<KursMailScreen> {
         body: ms.isEmpty
             ? const Center(child: CircularProgressIndicator())
             : ListView(padding: const EdgeInsets.fromLTRB(18, 6, 18, 40), children: [
+                if (!Books.open(Kurs.book.lock) || (widget.exit != null && !Backend.instance.registered))
+                  BuyCard(n: Kurs.mailN, exit: widget.exit, slim: Books.open(Kurs.book.lock)),
                 Text(
                     tr(_ui, 'د ئەزموونێ دا هەر ئەرکەک سێ خال هەنە. ل ڤێرێ هەر خالەک ب رەنگەکیە، و د نموونەیێ دا دبینی کیژ رستە بەرسڤا کیژ خالێیە.',
                         'Jede Prüfungsaufgabe hat drei Punkte. Jeder Punkt hat hier eine Farbe, und die Lösung zeigt dir, welcher Satz zu welchem Punkt gehört.',
@@ -67,7 +70,7 @@ class _KursMailScreenState extends State<KursMailScreen> {
                     padding: const EdgeInsets.only(bottom: 9),
                     child: Pressable(
                       onTap: () async {
-                        if (!proGate(context, Pro.open || i < 2)) return;
+                        if (!bookGate(context, Books.open(Kurs.book.lock) || i < 2)) return;
                         await Navigator.push(context, MaterialPageRoute(builder: (_) => KursMailTask(i: i)));
                         if (mounted) setState(() {});
                       },
@@ -85,8 +88,8 @@ class _KursMailScreenState extends State<KursMailScreen> {
                             Text(m.title, textDirection: TextDirection.ltr, style: TextStyle(fontSize: 13, color: AppColors.fg60)),
                           ]),
                         ),
-                        if (!Pro.open && i >= 2)
-                          const ProBadge()
+                        if (!Books.open(Kurs.book.lock) && i >= 2)
+                          const BookLock()
                         else if (Kurs.mailDone(i))
                           Icon(Icons.check_circle_rounded, color: AppColors.green, size: 27)
                         else if (Kurs.draft(i).isNotEmpty)

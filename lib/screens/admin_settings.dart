@@ -1,11 +1,15 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 
+import '../data/kurs.dart' show Kurs;
 import '../services/app_settings.dart';
 import '../services/backend.dart';
 import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show openExternal;
 import '../ui.dart';
+
+part 'admin_buyers.dart';
 
 // ⚙️ ڕێکخستنێن ئەدمینی: مال، ژمارە (خەلات / دل / هەڤال)، و Pro
 

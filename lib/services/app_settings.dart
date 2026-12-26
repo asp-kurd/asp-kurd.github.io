@@ -187,11 +187,13 @@ class Pro {
     final p = await SharedPreferences.getInstance();
     until = DateTime.tryParse(p.getString('pro_until') ?? '');
     test ??= p.getBool('asp_view');
+    Books.load(p);
     _checked = p.getBool('pro_checked') ?? false;
   }
 
   /// ژ سێرڤەری (تنێ یێ من دهێتە خواندن)
   static Future<void> refresh() async {
+    await Books.refresh();
     final r = await Backend.instance.myPro();
     if (r == null) return; // بێ ئینتەرنێت ➔ یێ کەڤن
     final p = await SharedPreferences.getInstance();
@@ -203,5 +205,48 @@ class Pro {
       await p.setBool('pro_checked', shown);
     }
     if (was != open || wasPro != active) Cfg.instance.notifyListeners();
+  }
+}
+
+/// 📗 کتێبێن کڕی: ئەدمین ددەتە ئیمەیلەکێ. تنێ ئەو کتێب ڤەدبن، نە Super.
+class Books {
+  Books._();
+  static Map<String, String> mine = {};
+
+  /// قفلێ کتێبان کار دکەت؟ (Super ڤەکرییە، یان «کتێب بتنێ بۆ کڕیاران»)
+  static bool get gated => Pro.shown || Cfg.flag('books_lock');
+
+  static bool has(String lock) {
+    final u = DateTime.tryParse(mine[lock] ?? ''), n = DateTime.now();
+    return u != null && !u.isBefore(DateTime(n.year, n.month, n.day));
+  }
+
+  static bool get any => mine.keys.any(has);
+
+  /// ئەڤ کتێبە بۆ من ڤەکرییە؟
+  static bool open(String lock) {
+    if (has(lock)) return true;
+    if (Pro.test != null) return Pro.test!;
+    if (!gated || Pro.active || Backend.instance.isAdmin) return true;
+    return Pro.shown && Pro.open;
+  }
+
+  /// وانا [n] یا ڤێ کتێبێ: یا کڕی، یان د پشکا بێ پارە دا
+  static bool free(String lock, int n) => open(lock) || n <= Cfg.i('free_book');
+
+  static void load(SharedPreferences p) {
+    try {
+      mine = {for (final e in (jsonDecode(p.getString('asp_books') ?? '{}') as Map).entries) '${e.key}': '${e.value}'};
+    } catch (_) {
+      mine = {};
+    }
+  }
+
+  static Future<void> refresh() async {
+    final m = await Backend.instance.myBooks();
+    if (m == null || mapEquals(m, mine)) return; // بێ ئینتەرنێت ➔ یێن کەڤن
+    mine = m;
+    await (await SharedPreferences.getInstance()).setString('asp_books', jsonEncode(m));
+    Cfg.instance.notifyListeners();
   }
 }

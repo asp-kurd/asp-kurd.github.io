@@ -1,4 +1,4 @@
-"""📗 پەرتووکا «Deutsch mit Poya» ➔ assets/kurs.json (بەشێ «کتێب» د ئەپی دا).
+"""📗 پەرتووکا «Deutsch mit ASP» ➔ assets/kurs.json (بەشێ «کتێب» د ئەپی دا).
 python3 content/kurs/export.py
 هەمان ژێدەر (src/*.txt) بۆ PDF ـێ و بۆ ئەپی ➔ هەردەم وەکهەڤن. دەنگ: voice_lab/make_ai_voices.py ڤی فایلی دخوینیت."""
 import json, random, re, sys

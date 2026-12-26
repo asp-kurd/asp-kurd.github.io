@@ -404,7 +404,7 @@ class ZimanProApp extends StatelessWidget {
           child: Scaffold(
               appBar: AppBar(title: const Text('🛡️ رێڤەبەریا ASP')),
               body: AdminHome(loading: false, stats: [(45, 'هەمی', AppColors.accent), (7, 'ئەڤرۆ', AppColors.green), (18, '٧ رۆژ', AppColors.gold), (5, 'نوو', AppColors.orange)], groups: [
-                ('خەلک', [AdminTile('🎓', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () {}), AdminTile('💬', 'گفتوگۆ', '3 نەخواندی', () {}, badge: 3), AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () {})]),
+                ('خەلک', [AdminTile('🎓', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () {}), AdminTile('💬', 'گفتوگۆ', '3 نەخواندی', () {}, badge: 3), AdminTile('🛒', 'کتێب کرین', 'کڕیار، ئیمەیل و کتێبێن وان', () {}), AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () {})]),
                 ('ڕێکخستن', [AdminTile('❤️', 'دل', 'هەر رۆژ 24 دل', () {}), AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () {}), AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () {}), AdminTile('⭐', 'ASP Pro', 'گرتییە', () {})]),
                 ('ناڤەرۆک', [AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () {}), AdminTile('🌳', 'دار', 'ناڤێن دارێ', () {}), AdminTile('🎨', 'کاراکتەر', 'ناڤ و وێنە', () {}), AdminTile('✅', 'وەرگێڕان', 'پشکنینا وەرگێڕانان', () {}), AdminTile('🔗', 'لینک', 'سۆشیال میدیا و پەیوەندی', () {})]),
               ]))),
@@ -412,6 +412,19 @@ class ZimanProApp extends StatelessWidget {
       'setrewards' => const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]),
       'setfriends' => const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]),
       'proadmin' => const ProAdminPage(learners: [], demo: true),
+      'buyers' => const BuyersPage(demo: true),
+      'buyer' => const BuyerEditPage(),
+      'booklogin' => () {
+          Kurs.book = Kurs.parse(Uri.base.queryParameters['n'] ?? '1')!.$1;
+          return const BookLoginScreen();
+        }(),
+      'booklock' => () {
+          final r = Kurs.parse(Uri.base.queryParameters['n'] ?? '9')!;
+          Kurs.book = r.$1;
+          Cfg.instance.raw = {...Cfg.instance.raw, 'books_lock': true, 'pro_wa': '0750 000 0000'};
+          Books.mine = {for (final k in (Uri.base.queryParameters['own'] ?? '').split(',')) k: '2099-12-31'};
+          return Uri.base.queryParameters['list'] == '1' ? const KursScreen() : kursPage(r.$2);
+        }(),
       'pro' => () {
           Cfg.instance.raw = {'pro_on': true, 'pro_wa': '0750 000 0000', 'pro_price': '٥٬٠٠٠ دینار / هەیڤ', 'pro_pay': 'نموونە: ل ڤێرێ دێ ڕێکا پارەدانێ یا تە دیار بیت.'};
           return const ProScreen();
@@ -514,7 +527,8 @@ class ZimanProApp extends StatelessWidget {
 
   static Widget _start() =>
       // 📲 بەری هەر تشتەکی: ئەپ ل سەر شاشێ (Home Screen)
-      (installGateNeeded ? const InstallGateScreen() : null) ??
+      // 🛒 کڕیارێ کتێبێ: ئەپ نە فەرە، د براوزەری دا ژی کتێبا خۆ دخوینیت
+      (installGateNeeded ? (Backend.instance.registered && Books.any ? const KursScreen(home: true) : const InstallGateScreen()) : null) ??
       (handoffEmail != null && !Backend.instance.registered ? LoginScreen(next: const HomeScreen(), prefillEmail: handoffEmail) : null) ??
       (!ProgressService.instance.onboarded
           ? const LanguageOnboardingScreen()

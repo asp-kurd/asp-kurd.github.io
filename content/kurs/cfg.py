@@ -10,7 +10,7 @@ WORK = HERE + ((f"en/work_{ED}/" if EN else "") if LEVEL == "A1" else f"{LANG}_{
 os.makedirs(WORK, exist_ok=True)
 CODE = {"deA1": "", "enA1": "e", "deA2": "f", "deB1": "g", "enA2": "h", "enB1": "i"}[LANG + LEVEL]   # هەمان کۆد د kurs.dart دا
 URL = "https://asp-poya.com/?b=" + CODE
-TITLE = "English with Poya" if EN else "Deutsch mit Poya"
+TITLE = "English with ASP" if EN else "Deutsch mit ASP"
 
 
 def pick(s, ed=None):

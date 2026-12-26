@@ -14,7 +14,7 @@ import 'widgets/example_card.dart';
 import 'book_screen.dart';
 import 'pro_screen.dart';
 
-/// ⚡ «Deutsch mit Poya» — پوختەیێن رێزمانێ یێن A1: یاسا، خشتە، و شیکرنا رستان ب رەنگان.
+/// ⚡ «Deutsch mit ASP» — پوختەیێن رێزمانێ یێن A1: یاسا، خشتە، و شیکرنا رستان ب رەنگان.
 
 class SumPart {
   final String text, kind;
@@ -43,7 +43,7 @@ class SumCard {
 }
 
 class A1Summary {
-  static String title = 'Deutsch mit Poya', subtitle = '';
+  static String title = 'Deutsch mit ASP', subtitle = '';
   static Map<String, (String ku, String de, Color color)> legend = {};
   static List<SumCard> cards = [];
   static Future<void>? _loading;
@@ -103,7 +103,7 @@ class SummaryBanner extends StatelessWidget {
             const FittedBox(
               fit: BoxFit.scaleDown,
               child: Text.rich(
-                TextSpan(children: [TextSpan(text: 'Deutsch mit '), TextSpan(text: 'Poya', style: TextStyle(color: Color(0xFFFFE23D)))]),
+                TextSpan(children: [TextSpan(text: 'Deutsch mit '), TextSpan(text: 'ASP', style: TextStyle(color: Color(0xFFFFE23D)))]),
                 textDirection: TextDirection.ltr,
                 style: TextStyle(fontSize: 25, fontWeight: FontWeight.w900, color: Colors.white),
               ),
@@ -150,7 +150,7 @@ class _SummaryListScreenState extends State<SummaryListScreen> {
     return Directionality(
       textDirection: TextDirection.rtl,
       child: Scaffold(
-        appBar: AppBar(title: const Text('⚡ Deutsch mit Poya')),
+        appBar: AppBar(title: const Text('⚡ Deutsch mit ASP')),
         body: A1Summary.cards.isEmpty
             ? const Center(child: CircularProgressIndicator())
             : ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 40), children: [

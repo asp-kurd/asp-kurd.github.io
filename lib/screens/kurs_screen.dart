@@ -12,10 +12,12 @@ import '../royal.dart';
 import '../services/app_settings.dart';
 import '../services/backend.dart';
 import '../services/progress_service.dart';
-import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show downloadFile, loadLockedBook, saveLockedBook, scanBook, canScan, canPromptInstall, promptInstall, carryToHomeScreen, platformKind;
+import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart' show downloadFile, loadLockedBook, saveLockedBook, scanBook, canScan, canPromptInstall, promptInstall, carryToHomeScreen, openExternal, platformKind;
 import '../services/sfx.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
+import 'account_screens.dart' show RegisterScreen, SetupScreen, authDec, validateEmailPass;
+import 'home_screen.dart' show HomeScreen;
 import 'install_gate.dart';
 import 'pro_screen.dart';
 import 'quiz_screen.dart';
@@ -29,8 +31,9 @@ import 'widgets/speak_check.dart';
 
 part 'kurs_teacher.dart';
 part 'kurs_mail.dart';
+part 'kurs_buy.dart';
 
-/// 📗 کتێب: پەرتووکا «Deutsch mit Poya» — ٤٠ وانە، ٣ پلان، ئەزموونێن حەفتیێ، ئەزموونا دووماهیێ و باوەرنامە.
+/// 📗 کتێب: پەرتووکا «Deutsch mit ASP» — ٤٠ وانە، ٣ پلان، ئەزموونێن حەفتیێ، ئەزموونا دووماهیێ و باوەرنامە.
 /// QR ـێن پەرتووکێ (?b=<وانە>) ئێکسەر وانێ ڤەدکەن.
 bool get _en => Kurs.book.en;
 
@@ -232,7 +235,9 @@ class _KursBannerState extends State<KursBanner> {
 
 // ═════════════════════════ 📗 پەڕێ سەرەکی یێ پەرتووکێ ═════════════════════════
 class KursScreen extends StatefulWidget {
-  const KursScreen({super.key});
+  /// کڕیارێ کتێبێ د براوزەری دا (بێی ئەپ): ئەڤە پەڕێ ئێکێ یە
+  final bool home;
+  const KursScreen({super.key, this.home = false});
   @override
   State<KursScreen> createState() => _KursScreenState();
 }
@@ -256,6 +261,7 @@ class _KursScreenState extends State<KursScreen> {
   }
 
   Future<void> _load() async {
+    Kurs.fitOwned(pick: widget.home);
     await Kurs.load();
     if (mounted) setState(() => ready = true);
   }
@@ -275,8 +281,10 @@ class _KursScreenState extends State<KursScreen> {
               : Kurs.lessons.isEmpty
                   ? Center(child: BigButton(label: tr(_ui, 'دووبارە تاقی بکە', 'Nochmal', 'Try again'), onPressed: _load))
                   : ListView(padding: const EdgeInsets.fromLTRB(18, 6, 18, 40), children: [
+                      if (widget.home) const InstallHint(),
                       _head(),
                       const SizedBox(height: 14),
+                      if (Books.gated && !Books.open(Kurs.book.lock)) const BuyCard(),
                       ScanButton(after: () => mounted ? setState(() {}) : null),
                       const SizedBox(height: 14),
                       if (Kurs.book.en) _editions(),
@@ -312,8 +320,8 @@ class _KursScreenState extends State<KursScreen> {
   Widget _levels() {
     final mine = [for (final b in kursBooks) if (b.lang == Kurs.book.lang) b];
     return Row(children: [
-      for (final (i, l) in const ['A1', 'A2', 'B1'].indexed) ...[
-        if (i > 0) const SizedBox(width: 10),
+      for (final (i, l) in const ['A1', 'A2', 'B1', 'B2'].indexed) ...[
+        if (i > 0) const SizedBox(width: 8),
         Expanded(
           child: () {
             final b = mine.where((x) => x.level == l).firstOrNull, on = b != null && b.id == Kurs.book.id;
@@ -324,7 +332,7 @@ class _KursScreenState extends State<KursScreen> {
               border: on ? AppColors.gold : AppColors.fg12,
               radius: 16,
               depth: 3,
-              padding: const EdgeInsets.symmetric(vertical: 9),
+              padding: const EdgeInsets.symmetric(horizontal: 3, vertical: 9),
               alignment: Alignment.center,
               child: Column(children: [
                 Text(l, style: TextStyle(fontSize: 19, height: 1.3, fontWeight: FontWeight.w900, color: on ? AppColors.goldText : (b == null ? AppColors.fg38 : AppColors.fg))),
@@ -510,8 +518,8 @@ class _KursScreenState extends State<KursScreen> {
                   Text(l.de, textDirection: TextDirection.ltr, style: TextStyle(fontSize: 13, color: AppColors.fg60)),
                 ]),
               ),
-              if (!Pro.free('free_book', l.n))
-                const ProBadge()
+              if (!Books.free(Kurs.book.lock, l.n))
+                const BookLock()
               else if (Kurs.best(l.n) != null)
                 Text('\u2066${Kurs.best(l.n)}%\u2069', style: TextStyle(fontWeight: FontWeight.w900, color: Kurs.done(l.n) ? AppColors.green : AppColors.orange))
               else if (p != null)
@@ -550,7 +558,7 @@ class _BookDownloadState extends State<BookDownload> {
     });
     if (r == 'ok') return;
     if (r == 'pro') {
-      proGate(context, false);
+      bookGate(context, false);
       return;
     }
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(
@@ -577,11 +585,11 @@ class _BookDownloadState extends State<BookDownload> {
 
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        if (Pro.open)
+        if (Books.open(Kurs.book.lock))
           _btn(ready ? Icons.save_alt_rounded : Icons.download_rounded,
               ready ? tr(_ui, 'بەرهەڤە: پاشەکەفت بکە', 'Fertig: jetzt sichern', 'Ready: save it') : tr(_ui, 'کتێبێ داگرە (PDF، ~١٢ MB)', 'Buch laden (PDF, ~12 MB)', 'Download (PDF, ~12 MB)'), _get)
         else ...[
-          _btn(Icons.lock_rounded, tr(_ui, 'کتێبا تەمام (Super)', 'Ganzes Buch (Super)', 'Full book (Super)'), () => proGate(context, false)),
+          _btn(Icons.lock_rounded, tr(_ui, 'کتێبا تەمام', 'Ganzes Buch', 'Full book'), () => bookGate(context, false)),
           const SizedBox(height: 8),
           _btn(Icons.menu_book_rounded, tr(_ui, 'نموونەیا بێ پارە (PDF)', 'Gratis-Probe (PDF)', 'Free sample (PDF)'), () => downloadFile(Kurs.book.probe, Kurs.book.probe.substring(1)), gold: false),
         ],
@@ -610,6 +618,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
   }
 
   Future<void> _load() async {
+    Kurs.fitOwned();
     await Kurs.load();
     if (!mounted) return;
     setState(() {
@@ -688,8 +697,10 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
   }
 
   @override
-  Widget build(BuildContext context) {
-    final x = l, free = Pro.free('free_book', widget.n);
+  Widget build(BuildContext context) => ListenableBuilder(listenable: Cfg.instance, builder: (context, _) => _page(context));
+
+  Widget _page(BuildContext context) {
+    final x = l, free = Books.free(Kurs.book.lock, widget.n);
     return Directionality(
       textDirection: TextDirection.rtl,
       child: Scaffold(
@@ -711,12 +722,13 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                 : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                     Expanded(
                       child: ListView(padding: const EdgeInsets.fromLTRB(18, 4, 18, 26), children: [
-                        if (widget.exit != null && needsInstall) _inApp(x),
+                        if (widget.exit != null && needsInstall && !Books.any) _inApp(x),
+                        if (free && widget.exit != null && !Backend.instance.registered) BuyCard(n: widget.n, exit: widget.exit, slim: true),
                         _title(x),
                         const SizedBox(height: 12),
                         // ⭐ بێ Pro: دەستپێکا وانێ دهێتە دیتن، یا مای د Pro دا یە
                         for (final b in free ? x.blocks : x.blocks.take(x.blocks.length > 3 && x.blocks[2]['k'] == 'h' ? 2 : 3)) KursBlock(b),
-                        if (!free) const ProMore('یا مایی یا ڤێ وانێ، راهێنان و مامۆستا د Super ASP دا نە'),
+                        if (!free) BuyCard(n: widget.n, exit: widget.exit),
                       ]),
                     ),
                     if (free)

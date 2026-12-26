@@ -13,8 +13,13 @@ jobs:
             echo "::notice title=site::$u $r"
           done
           echo "::notice title=site::build_id $(curl -sL -m 20 -w " [%{http_code}]" https://asp-poya.com/build_id.txt) title=$(curl -sL -m 20 https://asp-poya.com/ | grep -o "<title>[^<]*")"
-          for f in asp-scan.js asp-jsqr.js Deutsch-mit-Poya-Probe.pdf asp-book.js books/de-a1.bin books/de-a2.bin books/de-b1.bin books/en-a1-uk.bin books/en-a1-us.bin books/en-a2-uk.bin books/en-a2-us.bin books/en-b1-uk.bin books/en-b1-us.bin English-with-Poya-UK-Probe.pdf assets/assets/kurs.json assets/assets/kurs/en-a1-uk.json assets/assets/kurs/de-b1.json assets/assets/jobs.json assets/assets/goethe.json "?b=3"; do
+          for f in asp-scan.js asp-jsqr.js Deutsch-mit-ASP-Probe.pdf asp-book.js books/de-a1.bin books/de-a2.bin books/de-b1.bin books/en-a1-uk.bin books/en-a1-us.bin books/en-a2-uk.bin books/en-a2-us.bin books/en-b1-uk.bin books/en-b1-us.bin English-with-ASP-UK-Probe.pdf assets/assets/kurs.json assets/assets/kurs/en-a1-uk.json assets/assets/kurs/de-b1.json assets/assets/jobs.json assets/assets/goethe.json assets/assets/img/ui/buch.webp Deutsch-mit-ASP-B1-Probe.pdf "?b=3"; do
             echo "::notice title=file::$f $(curl -sL -m 60 -o /tmp/x -w '%{http_code} %{size_download}' "https://asp-poya.com/$f")"
           done
           curl -sL -m 60 https://asp-poya.com/assets/assets/goethe.json | grep -c "Modelltest" | sed 's/^/::notice title=osd::modelltests /'
           curl -sL -m 90 https://asp-poya.com/main.dart.js | grep -o "asp 3" | sort | uniq -c | sed 's/^/::notice title=version::/'
+          curl -sL -m 90 https://asp-poya.com/main.dart.js -o /tmp/m.js
+          for w in book-account books_lock admin_buyers my_books "Deutsch mit ASP" "Deutsch mit Poya"; do echo "::notice title=version::$w $(grep -c "$w" /tmp/m.js)"; done
+          for f in de en; do echo "::notice title=version::check/$f.json $(curl -sL -m 60 -o /tmp/x -w '%{http_code} %{size_download}' "https://asp-poya.com/assets/assets/check/$f.json")"; done
+          echo "::notice title=server::book-account without login: $(curl -s -m 20 -w ' [%{http_code}]' -X POST https://pecnuohpxraoxvfjsngm.supabase.co/functions/v1/book-account -H 'Content-Type: application/json' -d '{"action":"add"}')"
+          echo "::notice title=server::book-account fake token: $(curl -s -m 20 -w ' [%{http_code}]' -X POST https://pecnuohpxraoxvfjsngm.supabase.co/functions/v1/book-account -H 'Content-Type: application/json' -H 'Authorization: Bearer x.y.z' -d '{"action":"add","email":"a@b.cd","password":"123456"}')"
