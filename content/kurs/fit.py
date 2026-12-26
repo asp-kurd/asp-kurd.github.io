@@ -22,8 +22,8 @@ with sync_playwright() as p:
             F[k]={'z':z}; n=run(l)
             if n<best[0]: best=(n,z); break
         n,z=best; F[k]={'z':z}; run(l); fr=[free(TMP,i) for i in range(1,n+1)]
-        if l['ex'] and n>1 and fr[-2]>42: F[k]['pre']=round((min(fr[-2],90)-7)/z,1)
-        if fr[-1]>32: F[k]['end']=round((min(fr[-1],135)-7)/z,1)
+        if l['ex'] and n>1 and fr[-2]>42: F[k]['pre']=round((min(fr[-2],90)-9)/z,1)
+        if fr[-1]>32: F[k]['end']=round((min(fr[-1],135)-13)/z,1)
         n2=run(l)
         if n2!=n: F[k].pop('pre',0); n2=run(l)
         if n2!=n: F[k].pop('end',0); n2=run(l)

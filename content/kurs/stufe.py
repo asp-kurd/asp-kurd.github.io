@@ -53,8 +53,8 @@ def end(L, ans):
     o += '</section>'
     v = [pick(x).split('|') for x in D.VERBEN.replace('\n', '').split(';')]
     for x in v: assert len(x) == 4, x
-    o += f'<section class="fm" id="A2"><h2 class="big">{kn(len(v))} کارێن هەرە گرنگ</h2>' + tb(D.VKOPF, v).replace('<table', '<table style="break-inside:auto"') + '</section>'
-    o += '<section class="fm" id="A3"><h2 class="big">دوازدە شاشیێن بەربەلاڤ</h2><p>ئەم ب کوردی هزر دکەین، لەوما ئەڤ شاشییە گەلەک جاران دهێنە کرن. یێن دروست ب دەنگێ بلند بخوینە.</p><div class="mis">' + ''.join(f'<div><s class="g">{E(pick(a))}</s><b class="g">{E(pick(b))}</b><span>{mix(c)}</span></div>' for a, b, c in D.FEHLER) + f'</div><div style="text-align:center;margin-top:6mm"><img src="{piko("think",420)}" style="height:46mm"></div></section>'
+    o += f'<section class="fm" id="A2"><h2 class="big">{kn(len(v))} کارێن هەرە گرنگ</h2>' + tb(D.VKOPF, v).replace('<table', '<table data-vt style="break-inside:auto"') + '</section>'
+    o += '<section class="fm" id="A3"><h2 class="big">دوازدە شاشیێن بەربەلاڤ</h2><p>ئەم ب کوردی هزر دکەین، لەوما ئەڤ شاشییە گەلەک جاران دهێنە کرن. یێن دروست ب دەنگێ بلند بخوینە.</p><div class="mis">' + ''.join(f'<div><s class="g">{E(pick(a))}</s><b class="g">{E(pick(b))}</b><span>{mix(c)}</span></div>' for a, b, c in D.FEHLER) + f'</div><div style="text-align:center;margin-top:3mm"><img src="{piko("think",420)}" style="height:25mm"></div></section>'
     assert len(D.FEHLER) == 12
     o += '<section class="fm" id="A4"><h2 class="big">بەرسڤێن راهێنانان</h2><div class="ans">'
     for l in L:
