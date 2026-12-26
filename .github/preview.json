@@ -8,13 +8,9 @@
     5
    ],
    [
-    "shot",
-    "a"
-   ],
-   [
     "click",
-    215,
-    430
+    200,
+    310
    ],
    [
     "wait",
@@ -22,7 +18,7 @@
    ],
    [
     "shot",
-    "b"
+    "a"
    ],
    [
     "wait",
@@ -30,11 +26,19 @@
    ],
    [
     "shot",
+    "b"
+   ],
+   [
+    "wait",
+    25
+   ],
+   [
+    "shot",
     "c"
    ],
    [
     "wait",
-    12
+    25
    ],
    [
     "shot",
@@ -44,11 +48,58 @@
  ],
  [
   "r4",
-  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=light&quiet=1&n=e4",
+  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=light&quiet=1&n=e8",
   [
    [
     "wait",
     5
+   ],
+   [
+    "click",
+    200,
+    330
+   ],
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wait",
+    30
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "wait",
+    30
+   ],
+   [
+    "shot",
+    "c"
+   ],
+   [
+    "wait",
+    25
+   ],
+   [
+    "shot",
+    "d"
+   ]
+  ]
+ ],
+ [
+  "q2",
+  "b=2q&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    7
    ],
    [
     "shot",
@@ -56,8 +107,57 @@
    ],
    [
     "click",
-    215,
-    430
+    200,
+    330
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "click",
+    200,
+    820
+   ],
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "c"
+   ]
+  ]
+ ],
+ [
+  "q1",
+  "b=e1q&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    7
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "click",
+    200,
+    330
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "click",
+    200,
+    820
    ],
    [
     "wait",
@@ -68,40 +168,9 @@
     "b"
    ],
    [
-    "wait",
-    14
-   ],
-   [
-    "shot",
-    "c"
-   ]
-  ]
- ],
- [
-  "b9q",
-  "b=3q&theme=dark&quiet=1",
-  [
-   [
-    "wait",
-    6
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
     "click",
-    215,
-    420
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "click",
-    215,
-    870
+    200,
+    820
    ],
    [
     "wait",
@@ -109,27 +178,35 @@
    ],
    [
     "shot",
-    "b"
-   ]
-  ]
- ],
- [
-  "b9",
-  "b=9&theme=light&quiet=1",
-  [
+    "c"
+   ],
+   [
+    "click",
+    200,
+    330
+   ],
    [
     "wait",
-    6
+    1
+   ],
+   [
+    "click",
+    200,
+    820
+   ],
+   [
+    "wait",
+    3
    ],
    [
     "shot",
-    "a"
+    "d"
    ]
   ]
  ],
  [
   "t9",
-  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=dark&quiet=1&n=9",
+  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=dark&quiet=1&n=8",
   [
    [
     "wait",
@@ -145,13 +222,22 @@
     3
    ],
    [
+    "click",
+    215,
+    820
+   ],
+   [
+    "wait",
+    3
+   ],
+   [
     "shot",
     "a"
    ],
    [
     "click",
-    215,
-    860
+    170,
+    820
    ],
    [
     "wait",
@@ -160,6 +246,27 @@
    [
     "shot",
     "b"
+   ],
+   [
+    "wait",
+    8
+   ],
+   [
+    "shot",
+    "c"
+   ],
+   [
+    "click",
+    170,
+    820
+   ],
+   [
+    "wait",
+    5
+   ],
+   [
+    "shot",
+    "d"
    ]
   ]
  ]
