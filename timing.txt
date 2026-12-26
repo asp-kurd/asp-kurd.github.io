@@ -1,0 +1,24 @@
+first-frame=8078ms bytes-until-then=3.42MB
+first-frame=8076ms bytes-until-then=3.41MB
+    1637K http://127.0.0.1:8080/main.dart.js
+    1568K askit/9cd60c2018612c4602571f959abc20236181c996/chromium/canvaskit.wasm
+     146K http://127.0.0.1:8080/
+      25K http://127.0.0.1:8080/splash/intro.mp3
+      24K nvaskit/9cd60c2018612c4602571f959abc20236181c996/chromium/canvaskit.js
+       6K http://127.0.0.1:8080/flutter_bootstrap.js
+       3K http://127.0.0.1:8080/asp-scan.js
+       1K http://127.0.0.1:8080/asp-book.js
+       1K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       1K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       1K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       1K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       1K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K http://127.0.0.1:8080/assets/FontManifest.json
+       0K http://127.0.0.1:8080/build_id.txt
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K https://pecnuohpxraoxvfjsngm.supabase.co/rest/v1/content
+       0K http://127.0.0.1:8080/splash/intro.mp3
