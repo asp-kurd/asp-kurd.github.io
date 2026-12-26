@@ -21,3 +21,5 @@ jobs:
           curl -sL -m 90 https://asp-poya.com/main.dart.js -o /tmp/m.js
           for w in book-account books_lock admin_buyers my_books "Deutsch mit ASP" "Deutsch mit Poya"; do echo "::notice title=version::$w $(grep -c "$w" /tmp/m.js)"; done
           for f in de en; do echo "::notice title=version::check/$f.json $(curl -sL -m 60 -o /tmp/x -w '%{http_code} %{size_download}' "https://asp-poya.com/assets/assets/check/$f.json")"; done
+          echo "::notice title=server::book-account without login: $(curl -s -m 20 -w ' [%{http_code}]' -X POST https://pecnuohpxraoxvfjsngm.supabase.co/functions/v1/book-account -H 'Content-Type: application/json' -d '{"action":"add"}')"
+          echo "::notice title=server::book-account fake token: $(curl -s -m 20 -w ' [%{http_code}]' -X POST https://pecnuohpxraoxvfjsngm.supabase.co/functions/v1/book-account -H 'Content-Type: application/json' -H 'Authorization: Bearer x.y.z' -d '{"action":"add","email":"a@b.cd","password":"123456"}')"

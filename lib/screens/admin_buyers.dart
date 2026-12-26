@@ -148,7 +148,7 @@ class _BuyersPageState extends State<BuyersPage> {
                 child: TextField(onChanged: (v) => setState(() => q = v), decoration: const InputDecoration(hintText: 'ناڤ یان ئیمەیل…', prefixIcon: Icon(Icons.search))),
               ),
             if (err != null) ...[
-              Text('لیست نەهاتە خواندن. ئینتەرنێتێ بپشکنە و دیسا تاقی بکە.', textAlign: TextAlign.center, style: const TextStyle(color: AppColors.red, fontWeight: FontWeight.w700)),
+              Text(err!.contains('404') ? 'ئەڤ پشکە ل سێرڤەری هێشتا نەهاتییە ڤەکرن. هەتا هینگێ کڕیار ناهێنە زێدەکرن.' : 'لیست نەهاتە خواندن. ئینتەرنێتێ بپشکنە و دیسا تاقی بکە.', textAlign: TextAlign.center, style: const TextStyle(color: AppColors.red, fontWeight: FontWeight.w700)),
               TextButton(onPressed: _load, child: const Text('دیسا')),
             ] else if (list == null)
               const Padding(padding: EdgeInsets.all(30), child: Center(child: CircularProgressIndicator()))
