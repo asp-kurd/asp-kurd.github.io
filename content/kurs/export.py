@@ -88,7 +88,7 @@ NO = re.compile(r"(?:نەبێژە|نابێژن|نابێژیت|خەلەت\S*)[\s:
 RHO = re.compile(r"^\s*(?:✗|خەلەت|\)?\s*ناهێت|رامانا وێ ناکەت)")
 
 
-DROP = {"ing", "nach, dass", "e – st – t – en – t – en", "Sie", "halb neun!", "halb neun"} if cfg.EN else {"nach, dass", "e – st – t – en – t – en"}
+DROP = {"ing", "nach, dass", "e – st – t – en – t – en", "Sie", "halb neun!", "halb neun"} if cfg.EN else {"become", "nach, dass", "e – st – t – en – t – en"}
 
 
 def sayable(s):
@@ -231,7 +231,7 @@ def main():
             if k == "rev": c["items"] = [[x[0], iso(x[1])] for x in b["items"]]
             if k == "h":
                 c["ku"] = iso(b["ku"])
-                if sayable(b["de"]): c["say"] = 1
+                if sayable(b["de"]) and not b["de"].startswith("Wh-"): c["say"] = 1
             if k in ("b", "z", "mail") and b.get("ku"): c["ku"] = iso(b["ku"])
             bl.append(c)
         for i in range(len(bl) - 2, -1, -1):  # سەردێڕ دگەل پارچەیا پشتی خۆ یە
