@@ -1,11 +1,11 @@
 [
  [
-  "mailde",
-  "demo=mail&m=3&theme=dark&quiet=1",
+  "lockA",
+  "demo=booklock&n=9&theme=dark&quiet=1",
   [
    [
     "wait",
-    3
+    4
    ],
    [
     "shot",
@@ -13,20 +13,37 @@
    ],
    [
     "wheel",
-    620
+    900
    ],
    [
     "wait",
     1
    ],
    [
-    "click",
-    265,
-    711
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "lockL",
+  "demo=booklock&n=9&list=1&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    700
    ],
    [
     "wait",
-    3
+    1
    ],
    [
     "shot",
@@ -34,11 +51,20 @@
    ],
    [
     "wheel",
-    -900
+    700
    ],
    [
     "wait",
     1
+   ],
+   [
+    "click",
+    200,
+    400
+   ],
+   [
+    "wait",
+    2
    ],
    [
     "shot",
@@ -47,12 +73,12 @@
   ]
  ],
  [
-  "mailen",
-  "demo=mail&m=3&n=e41&theme=light&quiet=1",
+  "ownUS",
+  "demo=booklock&n=e9&own=en-a1-us&list=1&theme=dark&quiet=1",
   [
    [
     "wait",
-    3
+    4
    ],
    [
     "shot",
@@ -60,7 +86,156 @@
    ],
    [
     "wheel",
-    620
+    900
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "ownL",
+  "demo=booklock&n=9&own=de-a1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "blogin",
+  "demo=booklogin&n=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "click",
+    200,
+    700
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "buyers",
+  "demo=buyers&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "buyer",
+  "demo=buyer&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    700
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "ahome",
+  "demo=adminhome&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "sum",
+  "demo=summary&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "book",
+  "demo=book&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "home",
+  "demo=home&reg=1&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    5
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    900
    ],
    [
     "wait",

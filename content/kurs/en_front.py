@@ -1,7 +1,8 @@
-"""📘 «English with Poya»: بەرگ، رێنمایی، پلان و ناڤەرۆک"""
+"""📘 «English with ASP»: بەرگ، رێنمایی، پلان و ناڤەرۆک"""
 import cfg
 from build import *
-from front import im, ring
+from front import im
+import cover as C
 
 UK = cfg.ED == 'uk'
 FLAG = '🇬🇧' if UK else '🇺🇸'
@@ -59,10 +60,10 @@ dday = lambda n, d: 1 + (n - 1) * d // 40
 
 def start(L, draft=False):
     g = lambda s: f'<bdi class="g">{s}</bdi>'
-    c = f'''<div class="full cover"><img class="logo" src="{im(V+'ui/hero.webp','hero.png',900)}"><h1 style="font-size:43pt">English <b>with Poya</b></h1><div class="s">ئینگلیزی ژ سفرێ هەتا ئەزموونێ، ب بادینی</div>
-<div style="position:absolute;top:72mm;left:9mm;background:#E9A21B;color:#061230;border-radius:4mm;padding:1.4mm 4mm;font:900 21pt Rb;z-index:3">A1</div><img class="ring" src="{ring()}"><img class="pi" src="{piko('wave',620)}"><div class="bd"><span>{FLAG} {EDK}</span><span>٤٠ وانە</span><span>٤ پلان</span></div></div>'''
+    c = C.cover('en', 'A1', cfg.ED, 'ئینگلیزی ژ سفرێ هەتا ئەزموونێ، ب بادینی', ['ئینگلیزییا ' + ('بریتانی' if UK else 'ئەمریکی'), '٤٠ وانە', 'دەنگ و راهێنان د ئەپی دا'])
     c += f'''<section class="fm"><h2 class="big">چاوا ڤێ پەرتووکێ ب کار بینی؟</h2><p>ئەڤ پەرتووکە و ئەپا {g('ASP')} پێکڤە کار دکەن: پەرتووک شرۆڤە دکەت، ئەپ دەنگ و راهێنانان ددەتە تە. هەر وانەیەک ب ڤی رەنگی بخوینە:</p>
-<div class="how"><div><img src="{piko('coach',300)}"><b>١. بخوینە</b>شرۆڤەیێ ب هێمنی بخوینە و نموونەیان ب دەنگێ بلند بێژە.</div><div><img src="{piko('talk',300)}"><b>٢. گوهداری بکە</b>ASP ڤەکە و ل «سکان بکە» بدە. مامۆستا د ئەپی دا وانێ دگەل تە دخوینیت. ئەپ نینە؟ ب کامیرا مۆبایلێ سکان بکە.</div><div><img src="{piko('happy',300)}"><b>٣. تاقی بکە</b>«نۆرا تە یە» چارسەر بکە، پاشی بەرسڤێن خۆ ل دووماهیا پەرتووکێ ببینە.</div></div>
+<div class="how eng"><div><img src="{piko('coach',300)}"><b>١. بخوینە</b>شرۆڤەیێ ب هێمنی بخوینە و نموونەیان ب دەنگێ بلند بێژە.</div><div><img src="{piko('talk',300)}"><b>٢. گوهداری بکە</b>ASP ڤەکە و ل «سکان بکە» بدە. مامۆستا د ئەپی دا وانێ دگەل تە دخوینیت. ئەپ نینە؟ ب کامیرا مۆبایلێ سکان بکە.</div><div><img src="{piko('happy',300)}"><b>٣. تاقی بکە</b>«نۆرا تە یە» چارسەر بکە، پاشی بەرسڤێن خۆ ل دووماهیا پەرتووکێ ببینە.</div></div>
+{C.OEFFNEN}
 <h3><span>ئەڤ چاپە: {EDK} {FLAG}</span><em class="g" dir="ltr">{EDE}</em></h3><p>ئینگلیزی ل بریتانیا و ل ئەمریکا ئێک زمانە. بتنێ هندەک پەیڤ، نڤیسین و دەنگ جودانە. ئەڤ پەرتووکە هەمی ب {EDK} هاتییە نڤیسین، دا تو تێکەل نەکەی.</p>
 <table><tr><th>رامان</th><th>بریتانی</th><th>ئەمریکی</th></tr>''' + ''.join(f'<tr><td>{k}</td><td>{cell(a)}</td><td>{cell(b)}</td></tr>' for k, a, b in [('رەنگ', 'colour', 'color'), ('شوقە', 'flat', 'apartment'), ('پانتۆل', 'trousers', 'pants'), ('مۆبایل', 'mobile phone', 'cell phone'), ('پیتا Z', 'zed (زێد)', 'zee (زی)')]) + f'''</table>
 <div class="box tip"><b class="t">بیرانین</b>خواندن ب پیتێن کوردی ({'<span class="pr" style="display:inline;font-size:10pt">گود ' + ('مۆنینگ' if UK else 'مۆرنینگ') + '</span>'}) بتنێ هاریکارە. دەنگێ دروست هەردەم ژ ئەپی بگرە. {'ل بریتانیا پیتا r ل دووماهیا پەیڤێ ناهێتە خواندن: ' + g('car') + ' = کا.' if UK else 'ل ئەمریکا پیتا r هەردەم دهێتە خواندن: ' + g('car') + ' = کار.'}</div>
@@ -110,6 +111,6 @@ def end(L, ans):
         if k[0].upper() != cur: cur = k[0].upper(); o += f'<h5>{cur}</h5>'
         o += f'<div><b>{E(x[0])} <small>{x[2]}</small></b><span>{E(x[1])}</span></div>'
     o += '</div></section>'
-    o += f'''<div class="full cert" id="A6"><div><img src="{im(V+'ui/hero.webp','hero_dark.png',900)}" style="width:70mm;background:#061230;border-radius:4mm;padding:3mm"><h1>باوەرنامە</h1><div class="g" style="font-size:15pt;color:#7788a8" dir="ltr">Certificate · English with Poya · A1</div><div class="ln"></div><p class="m">ناڤ</p><p style="font-size:14pt;margin-top:8mm">ب سەرکەفتیانە هەر ٤٠ وانێن پەرتووکا <bdi class="g">English with Poya A1</bdi> تەمام کرن.</p><p style="font:700 16pt Sa;color:#E08E0B;margin-top:5mm">خال: ........ / ١٠٠</p><img src="{piko('fire',420)}" style="height:46mm;margin-top:4mm"><p class="m" style="margin-top:2mm">رۆژ: ........................</p><p class="m" style="font-size:8pt;margin-top:3mm">ئەڤە باوەرنامەیا خۆفێربوونێ یە، نە باوەرنامەیەکا فەرمی یا ئەزموونێ.</p></div></div>'''
-    o += f'''<div class="full back"><img src="{piko('jump',620)}" style="height:80mm"><h2>دەستخۆش!</h2><p style="font-size:13pt;line-height:2">تە بناغەیەکێ باش دانا. نوکە هەر رۆژ پیچەکێ بخوینە، گوهداری بکە و باخڤە. ئاستا A2 ل هیڤیا تە یە.</p><div class="g" style="font-size:22pt;font-weight:900;margin:7mm 0" dir="ltr">Well done!</div><div style="width:34mm;margin:0 auto">{qr("https://asp-poya.com")}</div><div class="g" style="font-weight:700;font-size:13pt;color:#FFD97A;margin-top:3mm">asp-poya.com</div></div>'''
+    o += f'''<div class="full cert" id="A6"><div><img src="{im(V+'ui/hero.webp','hero_dark.png',900)}" style="width:70mm;background:#061230;border-radius:4mm;padding:3mm"><h1>باوەرنامە</h1><div class="g" style="font-size:15pt;color:#7788a8" dir="ltr">Certificate · English with ASP · A1</div><div class="ln"></div><p class="m">ناڤ</p><p style="font-size:14pt;margin-top:8mm">ب سەرکەفتیانە هەر ٤٠ وانێن پەرتووکا <bdi class="g">English with ASP A1</bdi> تەمام کرن.</p><p style="font:700 16pt Sa;color:#E08E0B;margin-top:5mm">خال: ........ / ١٠٠</p><img src="{piko('fire',420)}" style="height:46mm;margin-top:4mm"><p class="m" style="margin-top:2mm">رۆژ: ........................</p><p class="m" style="font-size:8pt;margin-top:3mm">ئەڤە باوەرنامەیا خۆفێربوونێ یە، نە باوەرنامەیەکا فەرمی یا ئەزموونێ.</p></div></div>'''
+    o += f'''{C.back("A1")}<img src="{piko('jump',620)}" style="height:80mm"><h2>دەستخۆش!</h2><p style="font-size:13pt;line-height:2">تە بناغەیەکێ باش دانا. نوکە هەر رۆژ پیچەکێ بخوینە، گوهداری بکە و باخڤە. ئاستا A2 ل هیڤیا تە یە.</p><div class="g" style="font-size:22pt;font-weight:900;margin:7mm 0" dir="ltr">Well done!</div><div style="width:34mm;margin:0 auto">{qr("https://asp-poya.com")}</div><div class="g" style="font-weight:700;font-size:13pt;color:#FFD97A;margin-top:3mm">asp-poya.com</div></div>'''
     return o

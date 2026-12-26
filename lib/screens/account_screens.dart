@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../config.dart';
+import '../services/app_settings.dart' show Books;
 import '../services/backend.dart';
 import '../services/rewards_service.dart';
 import '../services/progress_service.dart';
@@ -196,7 +197,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 Container(
                   padding: const EdgeInsets.all(14),
                   decoration: BoxDecoration(color: AppColors.green.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(16)),
-                  child: Text('✅ ${Backend.instance.provider == 'facebook' ? 'Facebook' : 'Google'}: ${Backend.instance.email}\nتنێ ئەڤان زانیاریان بنڤیسە و تەمام 👇',
+                  child: Text('✅ ${switch (Backend.instance.provider) { 'facebook' => 'Facebook', 'google' => 'Google', _ => 'ئیمەیل' }}: \u2066${Backend.instance.email}\u2069\nتنێ ئەڤان زانیاریان بنڤیسە و تەمام 👇',
                       textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.bold, height: 1.6)),
                 )
               else ...[
@@ -472,6 +473,12 @@ class _SetupScreenState extends State<SetupScreen> {
   @override
   void initState() {
     super.initState();
+    // 📲 iPhone: دا ئەپا سەر شاشێ هەمان ئیمەیلێ بزانیت
+    if (_ios && !isStandalone) {
+      unawaited(Backend.instance.handoffCode().then((c) {
+        if (c != null) prepareHomeScreenHandoff(c);
+      }).catchError((_) {}));
+    }
     // Android: ئاگەهداری دبن ل وێبگەڕێ ژی، ئەم ئێکەم ئاگەهداریان دپرسین (وەکی خواستا تە)
     // iPhone: ئێکەم دامەزراندن، چونکی بێی وێ ئاگەهداری کار ناکەن
     if (isStandalone) {
@@ -642,7 +649,7 @@ String? validateEmailPass(String email, String pass) {
   return null;
 }
 
-InputDecoration _authDec(String label, IconData icon) => InputDecoration(
+InputDecoration authDec(String label, IconData icon) => InputDecoration(
       labelText: label,
       prefixIcon: Icon(icon),
       filled: true,
@@ -679,6 +686,12 @@ class _LoginScreenState extends State<LoginScreen> {
       error = null;
     });
     final err = await Backend.instance.loginEmail(email.text, pass.text);
+    if (err == null || err == Backend.noProfile) await Books.refresh(); // 🛒 کتێبێن کڕی
+    if (err == Backend.noProfile) {
+      if (!mounted) return;
+      Navigator.pushAndRemoveUntil(context, MaterialPageRoute(builder: (_) => RegisterScreen(next: widget.next)), (_) => false);
+      return;
+    }
     if (err == null) {
       // پێشکەفتنا ڤێ هەژمارێ ژ سێرڤەری
       await ProgressService.instance.syncFromCloud(preferServer: true);
@@ -742,7 +755,7 @@ class _LoginScreenState extends State<LoginScreen> {
             autocorrect: false,
             textDirection: TextDirection.ltr,
             textInputAction: TextInputAction.next,
-            decoration: _authDec('ئیمەیل', Icons.alternate_email_rounded),
+            decoration: authDec('ئیمەیل', Icons.alternate_email_rounded),
           ),
           const SizedBox(height: 14),
           TextField(
@@ -751,7 +764,7 @@ class _LoginScreenState extends State<LoginScreen> {
             autocorrect: false,
             textDirection: TextDirection.ltr,
             onSubmitted: (_) => _go(),
-            decoration: _authDec('پاسۆرد', Icons.lock_rounded).copyWith(
+            decoration: authDec('پاسۆرد', Icons.lock_rounded).copyWith(
               suffixIcon: IconButton(
                 icon: Icon(show ? Icons.visibility_off_rounded : Icons.visibility_rounded),
                 onPressed: () => setState(() => show = !show),
@@ -834,7 +847,7 @@ class _LinkEmailScreenState extends State<LinkEmailScreen> {
             autocorrect: false,
             textDirection: TextDirection.ltr,
             textInputAction: TextInputAction.next,
-            decoration: _authDec('ئیمەیل', Icons.alternate_email_rounded),
+            decoration: authDec('ئیمەیل', Icons.alternate_email_rounded),
           ),
           const SizedBox(height: 14),
           TextField(
@@ -843,7 +856,7 @@ class _LinkEmailScreenState extends State<LinkEmailScreen> {
             autocorrect: false,
             textDirection: TextDirection.ltr,
             onSubmitted: (_) => _go(),
-            decoration: _authDec('پاسۆرد (ب کێمی ٦ پیت)', Icons.lock_rounded).copyWith(
+            decoration: authDec('پاسۆرد (ب کێمی ٦ پیت)', Icons.lock_rounded).copyWith(
               suffixIcon: IconButton(
                 icon: Icon(show ? Icons.visibility_off_rounded : Icons.visibility_rounded),
                 onPressed: () => setState(() => show = !show),

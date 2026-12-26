@@ -8,6 +8,7 @@ import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../config.dart';
+import 'app_settings.dart' show Books;
 import 'push_stub.dart' if (dart.library.js_interop) 'push_web.dart' show openUrl, oauthOverlay;
 
 /// پەیوەندی دگەل Supabase (REST + Auth) — بێ پاکێجێن زێدە.
@@ -226,7 +227,7 @@ class Backend extends ChangeNotifier {
     if (oh != null) {
       await _p.remove('oauth_hash');
       await _consumeOAuth(oh);
-      if (oauthError == null) await _loadProfile().catchError((_) {});
+      if (oauthError == null) await _loadProfile().catchError((_) => false);
       notifyListeners();
       return true;
     }
@@ -336,35 +337,39 @@ class Backend extends ChangeNotifier {
       await _p.setString('sb_email', email.trim().toLowerCase());
       await _p.remove('sb_gem');
       await _p.remove('sb_gpw');
-      const keep = ['name', 'age', 'city', 'native_lang', 'target_lang', 'gender', 'xp', 'streak', 'completed_units', 'current_unit', 'last_study_date'];
-      final row = <String, dynamic>{
-        for (final k in keep)
-          if (old[k] != null) k: old[k],
-        'id': userId,
-        'email': email.trim().toLowerCase(),
-        'last_seen': DateTime.now().toUtc().toIso8601String(),
-      };
-      final r2 = await http.post(Uri.parse('$_base/rest/v1/learners'),
-          headers: {..._h, 'Prefer': 'resolution=merge-duplicates,return=representation'}, body: jsonEncode(row));
-      if (r2.statusCode < 300) {
-        final list = jsonDecode(r2.body) as List;
-        if (list.isNotEmpty) _setProfile(list.first as Map<String, dynamic>);
-      }
-      // ردیفا کەڤن ژێببە (دا ئەدمین دوو جاران نەبینیت)
-      if (oldTok != null && oldId != null && oldId != userId) {
-        // ⭐ Pro دگەل خۆ ببە (بەری ژێبرنا ردیفا کەڤن)
-        try {
-          await http.post(Uri.parse('$_base/rest/v1/rpc/pro_move'),
-              headers: {'apikey': AppConfig.supabaseAnonKey, 'Authorization': 'Bearer $oldTok', 'Content-Type': 'application/json'},
-              body: jsonEncode({'to_id': userId})).timeout(const Duration(seconds: 10));
-        } catch (_) {}
-        unawaited(http.delete(Uri.parse('$_base/rest/v1/learners?id=eq.$oldId'),
-            headers: {'apikey': AppConfig.supabaseAnonKey, 'Authorization': 'Bearer $oldTok'}));
-      }
+      await _adopt(old, email, oldTok, oldId);
       notifyListeners();
       return null;
     } catch (e) {
       return '$e';
+    }
+  }
+
+  /// پرۆفایلا هەژمارا ب ناڤ تنێ ➔ هەژمارا نوکە یا ب ئیمەیل (Pro ژی دگەل دچیت)
+  Future<void> _adopt(Map<String, dynamic> old, String email, String? oldTok, String? oldId) async {
+    const keep = ['name', 'age', 'city', 'native_lang', 'target_lang', 'gender', 'xp', 'streak', 'completed_units', 'current_unit', 'last_study_date'];
+    final row = <String, dynamic>{
+      for (final k in keep)
+        if (old[k] != null) k: old[k],
+      'id': userId,
+      'email': email.trim().toLowerCase(),
+      'last_seen': DateTime.now().toUtc().toIso8601String(),
+    };
+    final r2 = await http.post(Uri.parse('$_base/rest/v1/learners'),
+        headers: {..._h, 'Prefer': 'resolution=merge-duplicates,return=representation'}, body: jsonEncode(row));
+    if (r2.statusCode >= 300) return; // نەهاتە نڤیسین ➔ یا کەڤن بمینیت
+    final list = jsonDecode(r2.body) as List;
+    if (list.isNotEmpty) _setProfile(list.first as Map<String, dynamic>);
+    // ردیفا کەڤن ژێببە (دا ئەدمین دوو جاران نەبینیت)
+    if (oldTok != null && oldId != null && oldId != userId) {
+      // ⭐ Pro دگەل خۆ ببە (بەری ژێبرنا ردیفا کەڤن)
+      try {
+        await http.post(Uri.parse('$_base/rest/v1/rpc/pro_move'),
+            headers: {'apikey': AppConfig.supabaseAnonKey, 'Authorization': 'Bearer $oldTok', 'Content-Type': 'application/json'},
+            body: jsonEncode({'to_id': userId})).timeout(const Duration(seconds: 10));
+      } catch (_) {}
+      unawaited(http.delete(Uri.parse('$_base/rest/v1/learners?id=eq.$oldId'),
+          headers: {'apikey': AppConfig.supabaseAnonKey, 'Authorization': 'Bearer $oldTok'}));
     }
   }
 
@@ -442,6 +447,9 @@ class Backend extends ChangeNotifier {
     }
   }
 
+  /// هەژمار هەیە، بەلێ ناڤ و زانیاریێن وێ هێشتا نەهاتینە نڤیسین (بۆ نموونە: کڕیارێ کتێبێ جارا ئێکێ) ➔ RegisterScreen
+  static const noProfile = 'no_profile';
+
   /// 🔑 چوونا ژوور ب ئیمەیل + پاسۆرد (بۆ نموونە ل مۆبایلەکا نوو)
   Future<String?> loginEmail(String email, String password) async {
     if (!enabled) return 'offline';
@@ -450,13 +458,25 @@ class Backend extends ChangeNotifier {
           headers: {'apikey': AppConfig.supabaseAnonKey, 'Content-Type': 'application/json'},
           body: jsonEncode({'email': email.trim().toLowerCase(), 'password': password}));
       if (r.statusCode != 200) return authError(r.body);
+      // 👤 بەری نوکە تنێ ب ناڤ بوو ➔ ئەگەر هەژمارا ئیمەیلێ نوو بیت، ناڤ و پێشکەفتنا وی دگەل دچن
+      final guest = registered && !hasEmail && !isAdmin ? {...profile!} : null;
+      if (guest != null) await _ensureToken().catchError((_) {});
+      final oldTok = _access, oldId = userId;
       isAdmin = false;
       await _p.setBool('sb_admin', false);
       _saveSession(jsonDecode(r.body) as Map<String, dynamic>);
       await _p.setString('sb_email', email.trim().toLowerCase());
+      for (final k in const ['sb_gem', 'sb_gpw', 'sb_provider', 'sb_oname', 'sb_profile']) {
+        await _p.remove(k);
+      }
       profile = null;
-      await _loadProfile();
-      if (profile == null) return 'ئەڤ هەژمارە پرۆفایل نینە.';
+      final read = await _loadProfile();
+      if (profile == null && !read) return 'پەیوەندی سەرنەکەفت. ئینتەرنێتێ پشکنە و دیسا تاقی بکە.';
+      if (profile == null && guest != null) await _adopt(guest, email, oldTok, oldId);
+      if (profile == null) {
+        notifyListeners();
+        return noProfile;
+      }
       unawaited(track(open: true));
       unawaited(loadMessages());
       notifyListeners();
@@ -477,6 +497,7 @@ class Backend extends ChangeNotifier {
     profile = null;
     messages = [];
     isAdmin = false;
+    Books.mine = {};
     notifyListeners();
   }
 
@@ -573,7 +594,8 @@ class Backend extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future<void> _loadProfile() async {
+  /// true = سێرڤەری بەرسڤ دا (پرۆفایل هەبیت یان نەبیت)
+  Future<bool> _loadProfile() async {
     final r = await http.get(Uri.parse('$_base/rest/v1/learners?id=eq.$userId&select=*'), headers: _h);
     if (r.statusCode == 200) {
       final list = jsonDecode(r.body) as List;
@@ -583,7 +605,9 @@ class Backend extends ChangeNotifier {
         final em = _p.getString('sb_email');
         if (em != null && (profile?['email'] == null || '${profile?['email']}'.isEmpty)) unawaited(_patchLearner({'email': em}));
       }
+      return true;
     }
+    return false;
   }
 
   // ───────────────────────── چالاکی ─────────────────────────
@@ -987,6 +1011,53 @@ class Backend extends ChangeNotifier {
       return r['k'] is String ? (r['k'] as String, null) : (null, '${r['error'] ?? 'net'}');
     } catch (_) {
       return (null, 'net');
+    }
+  }
+
+  // ───────── 🛒 کتێبێن کڕی ─────────
+  /// {'de-a1': '2099-12-31'} · null = نەهاتە زانین (بێ ئینتەرنێت)
+  Future<Map<String, String>?> myBooks() async {
+    if (!enabled || userId == null || isAdmin) return null;
+    final m = (await rpc('my_books', {}))?['books'];
+    return m is Map ? {for (final e in m.entries) '${e.key}': '${e.value}'} : null;
+  }
+
+  Future<List<Map<String, dynamic>>> adminBuyers() async {
+    final l = (await rpc('admin_buyers', {}))?['list'];
+    if (l is! List) throw Exception(lastRpcStatus);
+    return [for (final x in l) Map<String, dynamic>.from(x as Map)];
+  }
+
+  static String? _buyerErr(Map<String, dynamic>? r) => r?['ok'] == true
+      ? null
+      : switch ('${r?['error']}') {
+          'weak' => 'پاسوورد دڤێت ب کێمی ٦ پیت بیت',
+          'email' => 'ئیمەیل دروست نینە',
+          'isadmin' => 'ئەڤە ئیمەیلا ئەدمینی یە. ئێکا دی بنڤیسە',
+          'own' => 'ئەڤ کەسە پاسووردێ خۆ ب خۆ دانایە، تو نەشێی بگوهۆڕی',
+          'admin' => 'جارەکا دی وەک ئەدمین بچە ژوور',
+          _ => 'سێرڤەر بەرسڤ نەدا. دیسا تاقی بکە',
+        };
+
+  /// هەژمارا کڕیاری چێدکەت. (خەلەتی، ئیمەیل بەری نوکە هەبوو)
+  Future<(String?, bool)> adminBuyerAdd({required String email, required String password, required String name, required Map<String, String> books}) async {
+    final r = await _bookAccount({'action': 'add', 'email': email.trim().toLowerCase(), 'password': password, 'name': name.trim(), 'books': books});
+    return (_buyerErr(r), r?['existed'] == true);
+  }
+
+  Future<String?> adminBuyerPassword(String id, String password) async => _buyerErr(await _bookAccount({'action': 'password', 'id': id, 'password': password}));
+  Future<String?> adminBuyerSet(String id, String name, Map<String, String> books) async =>
+      _buyerErr(await rpc('admin_buyer_set', {'p_id': id, 'p_name': name.trim(), 'p_books': books}));
+  Future<String?> adminBuyerRemove(String id) async => _buyerErr(await rpc('admin_buyer_remove', {'p_id': id}));
+
+  Future<Map<String, dynamic>?> _bookAccount(Map<String, dynamic> body) async {
+    try {
+      await _ensureToken();
+      final r = await http.post(Uri.parse('$_base/functions/v1/book-account'), headers: _h, body: jsonEncode(body)).timeout(const Duration(seconds: 25));
+      final j = jsonDecode(r.body);
+      return j is Map<String, dynamic> ? j : null;
+    } catch (_) {
+      return null;
     }
   }
 

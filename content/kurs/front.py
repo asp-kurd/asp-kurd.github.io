@@ -1,20 +1,11 @@
 import json,os,re
 from PIL import Image
 from build import *
+import cover as C
 def im(src,name,h):
     o=IM+name
     if not os.path.exists(o): a=Image.open(src).convert('RGBA'); a=a.crop(a.getbbox()); a.thumbnail((h,h),Image.LANCZOS); a.save(o)
     return o
-def ring():
-    import numpy as np
-    o=IM+'ring.png'
-    if os.path.exists(o): return o
-    W,H,cx,cy,r=1200,1420,600,810,560; yy,xx=np.mgrid[0:H,0:W]; d=np.hypot(xx-cx,yy-cy); a=np.zeros((H,W,4),np.float32)
-    t=np.clip((yy-cy+r)/(2*r),0,1)[...,None]; v=.5+.5*np.cos(2*(np.arctan2(yy-cy,xx-cx)+.9))
-    a[...,:3]=np.array([42,98,189])*(1-t)+np.array([11,35,80])*t; a[...,3]=np.clip(r-d,0,1)*255
-    g=np.clip(20-np.abs(d-r),0,1); gc=np.stack([180+75*v,110+130*v,40+110*v**2],-1); a[...,:3]=a[...,:3]*(1-g[...,None])+gc*g[...,None]; a[...,3]=np.maximum(a[...,3],g*255)
-    b=Image.fromarray(a.clip(0,255).astype('uint8')); p=Image.open(R+'voice_lab/splash_src/poya.webp').convert('RGBA'); s=820/p.width; p=p.resize((820,int(p.height*s)),Image.LANCZOS); lay=Image.new('RGBA',(W,H)); lay.paste(p,(cx-410-30,60))
-    L=np.array(lay).astype(np.float32); keep=np.where(yy<cy-120,1,np.clip(r-19-d,0,1)); L[...,3]*=keep; b.alpha_composite(Image.fromarray(L.astype('uint8'))); b.save(o); return o
 # هەمان ژمارێن ئەپی: KursPlan.dayOf
 dday=lambda n,d:1+(n-1)*d//40
 d60=lambda n:dday(n,60)
@@ -22,9 +13,10 @@ d90=lambda n:dday(n,90)
 d120=lambda n:dday(n,120)
 PG=json.load(open('pages.json')) if os.path.exists('pages.json') else {}
 def start(L):
-    c=f'''<div class="full cover"><img class="logo" src="{im(V+'ui/hero.webp','hero.png',900)}"><h1>Deutsch <b>mit Poya</b></h1><div class="s">ئەلمانی ژ سفرێ هەتا ئەزموونێ، ب بادینی</div><img class="ring" src="{ring()}"><img class="pi" src="{piko('wave',620)}"><div class="bd"><span>٤٠ وانە</span><span>٤ پلان</span><span>دەنگ و راهێنان د ئەپی دا</span></div></div>'''
+    c=C.cover('de','A1','de','ئەلمانی ژ سفرێ هەتا ئەزموونێ، ب بادینی',['ئەلمانی','٤٠ وانە','دەنگ و راهێنان د ئەپی دا'])
     c+=f'''<section class="fm"><h2 class="big">چاوا ڤێ پەرتووکێ ب کار بینی؟</h2><p>ئەڤ پەرتووکە و ئەپا <bdi class="g">ASP</bdi> پێکڤە کار دکەن: پەرتووک شرۆڤە دکەت، ئەپ دەنگ و راهێنانان ددەتە تە. هەر وانەیەک ب ڤی رەنگی بخوینە:</p>
 <div class="how"><div><img src="{piko('coach',300)}"><b>١. بخوینە</b>شرۆڤەیێ ب هێمنی بخوینە و نموونەیان ب دەنگێ بلند بێژە.</div><div><img src="{piko('talk',300)}"><b>٢. گوهداری بکە</b>ASP ڤەکە و ل «سکان بکە» بدە. مامۆستا د ئەپی دا وانێ دگەل تە دخوینیت. ئەپ نینە؟ ب کامیرا مۆبایلێ سکان بکە.</div><div><img src="{piko('happy',300)}"><b>٣. تاقی بکە</b>«نۆرا تە یە» چارسەر بکە، پاشی بەرسڤێن خۆ ل دووماهیا پەرتووکێ ببینە.</div></div>
+{C.OEFFNEN}
 <h3><span>رەنگ و نیشان</span></h3><table><tr><th>نیشان</th><th>رامان</th></tr>
 <tr><td><b><i class="der g">der</i> · <i class="die g">die</i> · <i class="das g">das</i></b></td><td>شین = نێر، سۆر = مێ، کەسک = بێلایەن. رەنگ دێ هاریکاریا تە کەت کو ئارتیکلی ژ بیر نەکەی.</td></tr>
 <tr><td>{cell('der Tisch, -e')}</td><td>کۆ: <bdi class="g">die Tische</bdi></td></tr><tr><td>{cell('das Buch, ¨-er')}</td><td>کۆ ب Umlaut: <bdi class="g">die Bücher</bdi></td></tr>
@@ -86,6 +78,6 @@ def end(L,ans):
         if k[0].upper()!=cur: cur=k[0].upper(); o+=f'<h5>{cur}</h5>'
         o+=f'<div><b>{word(x[0])} <small>{x[2]}</small></b><span>{E(x[1])}</span></div>'
     o+='</div></section>'
-    o+=f'''<div class="full cert" id="A6"><div><img src="{im(V+'ui/hero.webp','hero_dark.png',900)}" style="width:70mm;background:#061230;border-radius:4mm;padding:3mm"><h1>باوەرنامە</h1><div class="g" style="font-size:15pt;color:#7788a8" dir="ltr">Zertifikat · Deutsch mit Poya</div><div class="ln"></div><p class="m">ناڤ</p><p style="font-size:14pt;margin-top:8mm">ب سەرکەفتیانە هەر ٤٠ وانێن پەرتووکا <bdi class="g">Deutsch mit Poya</bdi> تەمام کرن.</p><p style="font:700 16pt Sa;color:#E08E0B;margin-top:5mm">خال: ........ / ١٠٠</p><img src="{piko('fire',420)}" style="height:46mm;margin-top:4mm"><p class="m" style="margin-top:2mm">رۆژ: ........................</p><p class="m" style="font-size:8pt;margin-top:3mm">ئەڤە باوەرنامەیا خۆفێربوونێ یە، نە باوەرنامەیەکا فەرمی یا ئەزموونێ.</p></div></div>'''
-    o+=f'''<div class="full back"><img src="{piko('jump',620)}" style="height:80mm"><h2>دەستخۆش!</h2><p style="font-size:13pt;line-height:2">تە بناغەیەکێ باش دانا. نوکە هەر رۆژ پیچەکێ بخوینە، گوهداری بکە و باخڤە. د ئەپی دا وانێن پتر ل هیڤیا تە نە.</p><div class="g" style="font-size:22pt;font-weight:900;margin:7mm 0" dir="ltr">Viel Erfolg!</div><div style="width:34mm;margin:0 auto">{qr("https://asp-poya.com")}</div><div class="g" style="font-weight:700;font-size:13pt;color:#FFD97A;margin-top:3mm">asp-poya.com</div></div>'''
+    o+=f'''<div class="full cert" id="A6"><div><img src="{im(V+'ui/hero.webp','hero_dark.png',900)}" style="width:70mm;background:#061230;border-radius:4mm;padding:3mm"><h1>باوەرنامە</h1><div class="g" style="font-size:15pt;color:#7788a8" dir="ltr">Zertifikat · Deutsch mit ASP</div><div class="ln"></div><p class="m">ناڤ</p><p style="font-size:14pt;margin-top:8mm">ب سەرکەفتیانە هەر ٤٠ وانێن پەرتووکا <bdi class="g">Deutsch mit ASP</bdi> تەمام کرن.</p><p style="font:700 16pt Sa;color:#E08E0B;margin-top:5mm">خال: ........ / ١٠٠</p><img src="{piko('fire',420)}" style="height:46mm;margin-top:4mm"><p class="m" style="margin-top:2mm">رۆژ: ........................</p><p class="m" style="font-size:8pt;margin-top:3mm">ئەڤە باوەرنامەیا خۆفێربوونێ یە، نە باوەرنامەیەکا فەرمی یا ئەزموونێ.</p></div></div>'''
+    o+=f'''{C.back("A1")}<img src="{piko('jump',620)}" style="height:80mm"><h2>دەستخۆش!</h2><p style="font-size:13pt;line-height:2">تە بناغەیەکێ باش دانا. نوکە هەر رۆژ پیچەکێ بخوینە، گوهداری بکە و باخڤە. د ئەپی دا وانێن پتر ل هیڤیا تە نە.</p><div class="g" style="font-size:22pt;font-weight:900;margin:7mm 0" dir="ltr">Viel Erfolg!</div><div style="width:34mm;margin:0 auto">{qr("https://asp-poya.com")}</div><div class="g" style="font-weight:700;font-size:13pt;color:#FFD97A;margin-top:3mm">asp-poya.com</div></div>'''
     return o

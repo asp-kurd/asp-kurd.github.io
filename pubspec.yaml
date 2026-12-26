@@ -59,7 +59,7 @@ flutter:
     - assets/tts/de_f_w/
     - assets/tts/en_w/
     - assets/tts/en_m_w/
-    # پەرتووکا رێزمانێ «A1.1 mit Poya» (ژ book/A1_mit_Poya.md)
+    # پەرتووکا رێزمانێ «A1.1 mit ASP» (ژ book/A1_mit_Poya.md)
     - assets/book.json
     - assets/kurs.json
     - assets/kurs/

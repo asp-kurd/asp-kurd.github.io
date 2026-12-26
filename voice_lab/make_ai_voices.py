@@ -81,7 +81,7 @@ def collect():
             if q.get("audio"):
                 jobs["de"][q["audio"]] = q["audio"]
     summ = ROOT / "assets/a1_summary.json"
-    if summ.exists():  # ⚡ A1 mit Poya: رستێن نموونە
+    if summ.exists():  # ⚡ A1 mit ASP: رستێن نموونە
         for c in json.loads(summ.read_text(encoding="utf-8"))["cards"]:
             for e in c["examples"] + c.get("more", []):  # ⬇️ نموونەیێن زێدەتر ژی
                 jobs["de"][e["de"]] = e["de"]
@@ -216,7 +216,7 @@ def collect():
             for lang in ("de", "en"):
                 for t in (e.get(lang) or [])[:2]:
                     jobs[lang][t] = t
-    # 📗 پەرتووکا «Deutsch mit Poya» (assets/kurs.json): هەر تشتێ د وانێ دا ب تپێ دهێتە خواندن
+    # 📗 پەرتووکا «Deutsch mit ASP» (assets/kurs.json): هەر تشتێ د وانێ دا ب تپێ دهێتە خواندن
     kf = ROOT / "assets/kurs.json"
     if kf.exists():
         for t in kurs_texts(json.loads(kf.read_text(encoding="utf-8"))):

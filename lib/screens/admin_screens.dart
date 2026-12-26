@@ -163,6 +163,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             ('خەلک', [
               AdminTile('🎓', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () => go(_LearnersPage(this))),
               AdminTile('💬', 'گفتوگۆ', unread > 0 ? '$unread نەخواندی' : 'نامەیێن فێرخوازان', () => open('💬 گفتوگۆ', _ChatsTab(learners: learners)), badge: unread),
+              AdminTile('🛒', 'کتێب کرین', 'کڕیار، ئیمەیل و کتێبێن وان', () => go(const BuyersPage())),
               AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () => open('📢 نامە بۆ هەمییان', const _BroadcastTab())),
             ]),
             ('ڕێکخستن', [

@@ -17,7 +17,7 @@ import 'kurs_screen.dart';
 import 'pro_screen.dart';
 import 'summary_screen.dart';
 
-/// 📖 پەرتووکا رێزمانێ: «Deutsch mit Poya» — ٢٠ بەش، ژ ئەلفوبێ هەتا Perfekt
+/// 📖 پەرتووکا رێزمانێ: «Deutsch mit ASP» — ٢٠ بەش، ژ ئەلفوبێ هەتا Perfekt
 /// ناڤەرۆک هەردەم ب بادینییە (پەرتووکا ئەلمانی ب بادینی)، لەوما RTL دمینیت.
 
 // ───────── پێشکەفتنا خواندنێ ─────────
@@ -147,7 +147,7 @@ class _BookScreenState extends State<BookScreen> {
                 else
                   Center(
                     child: Column(children: [
-                      const Text('📖 پەرتووکا Deutsch mit Poya بار نەبوو', style: TextStyle(fontSize: 16)),
+                      const Text('📖 پەرتووکا Deutsch mit ASP بار نەبوو', style: TextStyle(fontSize: 16)),
                       if (bookError != null)
                         Padding(
                           padding: const EdgeInsets.all(8),
@@ -195,7 +195,7 @@ class _BookScreenState extends State<BookScreen> {
           const SizedBox(width: 14),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              const _PoyaTitle(size: 26),
+              const _AspTitle(size: 26),
               const SizedBox(height: 4),
               Text(tr(n, 'رێبەرا ئەلمانی ب بادینی — ژ سفرێ هەتا A2', 'Deutsch-Grammatik auf Badini — von 0 bis A2', 'German grammar in Badini — from zero to A2'),
                   style: const TextStyle(color: Colors.white, fontSize: 14.5, height: 1.5, fontWeight: FontWeight.w700)),
@@ -247,15 +247,15 @@ class _BookScreenState extends State<BookScreen> {
   }
 }
 
-/// «Deutsch mit Poya» — ناڤ ب زەردێ گەش
-class _PoyaTitle extends StatelessWidget {
+/// «Deutsch mit ASP» — ناڤ ب زەردێ گەش
+class _AspTitle extends StatelessWidget {
   final double size;
-  const _PoyaTitle({required this.size});
+  const _AspTitle({required this.size});
   @override
   Widget build(BuildContext context) => FittedBox(
         fit: BoxFit.scaleDown,
         child: Text.rich(
-          const TextSpan(children: [TextSpan(text: 'Deutsch mit '), TextSpan(text: 'Poya', style: TextStyle(color: Color(0xFFFFE23D)))]),
+          const TextSpan(children: [TextSpan(text: 'Deutsch mit '), TextSpan(text: 'ASP', style: TextStyle(color: Color(0xFFFFE23D)))]),
           textDirection: TextDirection.ltr,
           style: TextStyle(fontSize: size, fontWeight: FontWeight.w900, color: Colors.white),
         ),

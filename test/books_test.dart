@@ -1,0 +1,38 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:zimanpro/data/kurs.dart';
+import 'package:zimanpro/services/app_settings.dart';
+
+void main() {
+  setUp(() {
+    Cfg.instance.raw = {};
+    Books.mine = {};
+    Pro.until = null;
+    Pro.test = null;
+  });
+  test('🔓 قفل گرتی ➔ هەمی کتێب ڤەکرینە', () => expect(Books.open('de-a1') && Books.free('de-b1', 40), true));
+  test('🔒 کتێب تنێ بۆ کڕیاران', () {
+    Cfg.instance.raw = {'books_lock': true};
+    expect(Books.open('de-a1'), false);
+    expect(Books.free('de-a1', 5), true);
+    expect(Books.free('de-a1', 6), false);
+    Books.mine = {'de-a1': '2099-12-31', 'de-a2': '2020-01-01'};
+    expect(Books.open('de-a1'), true);
+    expect(Books.free('de-a1', 40), true);
+    expect(Books.open('de-a2'), false); // دەم خلاس بوو
+    expect(Books.open('en-a1-uk'), false);
+    expect(Pro.crown, false); // کڕیارێ کتێبێ نابیتە Super
+  });
+  test('⭐ Super هەمی کتێبان دبینیت', () {
+    Cfg.instance.raw = {'pro_on': true};
+    Pro.until = DateTime(2099, 12, 31);
+    expect(Books.open('en-b1-us'), true);
+    Pro.test = false;
+    Books.mine = {'de-a1': '2099-12-31'};
+    expect(Books.open('de-a1'), true);
+    expect(Books.open('de-b1'), false);
+  });
+  test('📚 ٩ کتێب بۆ ئەدمینی، هەر ئێک ب قفلێ خۆ', () {
+    expect(Kurs.shelf.map((s) => s.$1).toSet(), {'de-a1', 'de-a2', 'de-b1', 'en-a1-uk', 'en-a1-us', 'en-a2-uk', 'en-a2-us', 'en-b1-uk', 'en-b1-us'});
+    expect(Kurs.shelf.length, 9);
+  });
+}

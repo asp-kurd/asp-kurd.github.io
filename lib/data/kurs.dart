@@ -4,11 +4,12 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models.dart';
+import '../services/app_settings.dart' show Books;
 import '../services/progress_service.dart';
 import 'cast.dart';
 import 'exams.dart';
 
-/// 📗 پەرتووکا «Deutsch mit Poya» د ئەپی دا (assets/kurs.json — ژ content/kurs دهێتە چێکرن)
+/// 📗 پەرتووکا «Deutsch mit ASP» د ئەپی دا (assets/kurs.json — ژ content/kurs دهێتە چێکرن)
 class KursLesson {
   final int n;
   final String de, ku, pose;
@@ -101,12 +102,12 @@ class KursBook {
 }
 
 const kursBooks = [
-  KursBook('de-a1', '', AppLanguage.german, 'A1', 'Deutsch mit Poya', 'assets/img/ui/buch.webp', 'Deutsch-mit-Poya', 60, _deA1),
-  KursBook('en-a1', 'e', AppLanguage.english, 'A1', 'English with Poya', 'assets/img/ui/buch_en.webp', 'English-with-Poya', 90, _enA1),
-  KursBook('de-a2', 'f', AppLanguage.german, 'A2', 'Deutsch mit Poya', 'assets/img/ui/buch_de_a2.webp', 'Deutsch-mit-Poya', 100, _a2),
-  KursBook('en-a2', 'h', AppLanguage.english, 'A2', 'English with Poya', 'assets/img/ui/buch_en_a2.webp', 'English-with-Poya', 100, _a2),
-  KursBook('de-b1', 'g', AppLanguage.german, 'B1', 'Deutsch mit Poya', 'assets/img/ui/buch_de_b1.webp', 'Deutsch-mit-Poya', 160, _b1),
-  KursBook('en-b1', 'i', AppLanguage.english, 'B1', 'English with Poya', 'assets/img/ui/buch_en_b1.webp', 'English-with-Poya', 160, _b1),
+  KursBook('de-a1', '', AppLanguage.german, 'A1', 'Deutsch mit ASP', 'assets/img/ui/buch.webp', 'Deutsch-mit-ASP', 60, _deA1),
+  KursBook('en-a1', 'e', AppLanguage.english, 'A1', 'English with ASP', 'assets/img/ui/buch_en.webp', 'English-with-ASP', 90, _enA1),
+  KursBook('de-a2', 'f', AppLanguage.german, 'A2', 'Deutsch mit ASP', 'assets/img/ui/buch_de_a2.webp', 'Deutsch-mit-ASP', 100, _a2),
+  KursBook('en-a2', 'h', AppLanguage.english, 'A2', 'English with ASP', 'assets/img/ui/buch_en_a2.webp', 'English-with-ASP', 100, _a2),
+  KursBook('de-b1', 'g', AppLanguage.german, 'B1', 'Deutsch mit ASP', 'assets/img/ui/buch_de_b1.webp', 'Deutsch-mit-ASP', 160, _b1),
+  KursBook('en-b1', 'i', AppLanguage.english, 'B1', 'English with ASP', 'assets/img/ui/buch_en_b1.webp', 'English-with-ASP', 160, _b1),
 ];
 
 class Kurs {
@@ -144,6 +145,27 @@ class Kurs {
     editionChosen = true;
     await (_p ??= await SharedPreferences.getInstance()).setString('kurs_edition', edition);
   }
+
+  /// 🛒 کتێبا کڕی: بریتانی/ئەمریکی ب خۆ ل دویف کتێبا وی. [pick]: ئەگەر کتێبەکا دی ڤەکری بیت، بچە سەر یا وی.
+  static void fitOwned({bool pick = false}) {
+    if (!Books.any || Books.has(book.lock)) return;
+    final to = [
+      for (final b in kursBooks)
+        for (final e in b.en ? const ['uk', 'us'] : const [''])
+          if (Books.has(b.en ? '${b.id}-$e' : b.id)) (b, e)
+    ];
+    final same = to.where((x) => x.$1.id == book.id).firstOrNull, hit = same ?? (pick ? to.firstOrNull : null);
+    if (hit == null) return;
+    if (hit.$2.isNotEmpty) setEdition(hit.$2);
+    book = hit.$1;
+  }
+
+  /// هەمی کتێبێن هەین (بۆ ئەدمینی): (کۆدێ قفلی، ناڤ ب کوردی، ناڤێ کتێبێ، لینکێ QR)
+  static final List<(String, String, String, String)> shelf = [
+    for (final b in kursBooks)
+      for (final e in b.en ? const ['uk', 'us'] : const [''])
+        (b.en ? '${b.id}-$e' : b.id, '${b.en ? 'ئینگلیزی' : 'ئەلمانی'} ${b.level}${e == 'uk' ? ' 🇬🇧' : e == 'us' ? ' 🇺🇸' : ''}', '${b.title} ${b.level}${e.isEmpty ? '' : ' (${e.toUpperCase()})'}', 'https://asp-poya.com/?b=${b.code}1')
+  ]..sort((a, b) => (a.$1.startsWith('de') ? 0 : 1) - (b.$1.startsWith('de') ? 0 : 1));
 
   /// کتێبا زمانێ نوکە یێ فێربوونێ (ئەگەر کتێبەک ژێ نەهاتبیتە ڤەکرن)
   static void useTarget() {

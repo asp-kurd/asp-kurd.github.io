@@ -6,7 +6,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import '../models.dart';
 import 'cast.dart';
 
-/// 📖 پەرتووکا رێزمانێ «Deutsch mit Poya» ژ assets/book.json
+/// 📖 پەرتووکا رێزمانێ «Deutsch mit ASP» ژ assets/book.json
 /// ئەو فایل ب voice_lab/build_book.py ژ book/A1_mit_Poya.md دهێتە دروستکرن.
 
 class BookPart {
