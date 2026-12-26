@@ -58,14 +58,21 @@ class _BuyersPageState extends State<BuyersPage> {
     }
     try {
       final l = await Backend.instance.adminBuyers();
-      if (mounted) setState(() => (list, err) = (l, null));
+      if (!mounted) return;
+      setState(() {
+        list = l;
+        err = null;
+      });
     } catch (e) {
       if (mounted) setState(() => err = '$e');
     }
   }
 
   Future<void> _setLock(bool v) async {
-    setState(() => (lock, busy) = (v, true));
+    setState(() {
+      lock = v;
+      busy = true;
+    });
     final e = widget.demo ? null : await Cfg.save({'books_lock': v});
     if (!mounted) return;
     setState(() {
