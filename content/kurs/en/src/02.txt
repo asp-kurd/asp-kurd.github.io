@@ -6,7 +6,7 @@ t جهێناڤ; رامان; نموونە; رامان
  you; تو / هوین; You're my friend.; تو هەڤالێ منی.
  he; ئەو (نێر); He's a doctor.; ئەو نوژدارە.
  she; ئەو (مێ); She's from Zakho.; ئەو ژ زاخۆیە.
- it; ئەو (تشت، گیانەوەر); It's cold.; سارە.
+ it; ئەو (تشت، ئاژەل); It's cold.; سارە.
  we; ئەم; We're at home.; ئەم ل مالێنە.
  they; ئەو (کۆ); They're students.; ئەو قوتابینە.
 r د ئینگلیزی دا بۆ تشتان نێر و مێ نینە: هەر تشتەک it ە. he بتنێ بۆ زەلامانە و she بۆ ژنان. ئەڤە ژ ئەلمانی گەلەک ساناهیترە!
@@ -18,7 +18,7 @@ t کەس; درێژ; کورت; نە
  we; we are; we're; we aren't
  they; they are; they're; they aren't
 b I|*am|happy = ئەز یێ کەیفخۆشم.
-! د کوردی دا «م» ب پەیڤێ ڤە دنویسیت: ئەز ماندیمە. د ئینگلیزی دا am پەیڤەکا جودایە و دڤێت هەردەم بهێتە گۆتن: I am tired. نەبێژە I tired.
+! د کوردی دا «م» ب پەیڤێ ڤە دنڤیسیت: ئەز ماندیمە. د ئینگلیزی دا am پەیڤەکا جودایە و دڤێت هەردەم بهێتە گۆتن: I am tired. نەبێژە I tired.
 == تو چاوانی؟ هەست و حال | Feelings
 w happy | کەیفخۆش | e:😃
 w sad | خەمگین | e:😢
@@ -44,7 +44,7 @@ d
  Bnar: No, I'm not. I'm very tired. | نەخێر، ئەز گەلەک یا ماندیمە.
  Dilin: Are you {ill~sick}? | تو نەساخی؟
  Bnar: No, I'm not {ill~sick}. I'm just hungry! | نەخێر، ئەز نەساخ نینم. ئەز بتنێ برسیمە!
-i ل بریتانیا و ئەمریکا، خەلک گەلەک جاران ل بەرسڤا How are you? دبێژن I'm fine، هەتا ئەگەر باش نەبن ژی. ئەڤە پتر سلاڤەکە ژ پرسیارەکا ڕاستی.
+i ل بریتانیا و ئەمریکا، خەلک گەلەک جاران ل بەرسڤا How are you? دبێژن I'm fine، هەتا ئەگەر باش نەبن ژی. ئەڤە پتر سلاڤەکە ژ پرسیارەکا راستی.
 x sel ___ is my brother. | She | *He | They
 x sel ئەو (کۆ) ل مالێنە. | He's at home. | *They're at home. | We're at home.
 x sel Are you hungry? – Yes, ___. | I'm | *I am | you are
@@ -65,7 +65,7 @@ x de ئەم ل مالێنە. = We're at home. / We are at home.
 rev 1 پیت ب پیت ناڤێ خۆ بێژم; 2 سلاڤێ بکەم و خاترێ بخوازم; 3 خۆ بدەمە ناسین; 4 هەتا ٢٠ بژمێرم; 5 هەتا ١٠٠ بژمێرم و بهایان بێژم; 6 am، is و are ب کار بینم
 p ئەگەر چارگۆشەیەک ڤالا ما، بزڤڕە وێ وانێ. لەز نەکە: بناغەیەکێ بهێز ژ لەزێ گرنگترە.
 == پێکڤە بخوینە | Reading
-z Good morning! My name's Dilhin. I'm twenty-four and I'm from Akre. I'm a nurse. Now I live in {Manchester~Chicago}. My phone number is 0750 445 1290. This is my friend Hamid. He's thirty and he's from Erbil. He isn't a nurse, he's a teacher. We're very happy here! | سپێدە باش! ناڤێ من دلهینە. ژیێ من بیست و چار سالە و ئەز ژ ئاکرێمە. ئەز پەرستارم. نوکە ئەز ل {مانچێستەرێ~شیکاگۆیێ} دژیم. ژمارا تەلەفۆنا من ٠٧٥٠ ٤٤٥ ١٢٩٠ ە. ئەڤە هەڤالێ منە حەمید. ژیێ وی سیه سالە و ئەو ژ هەولێرێیە. ئەو پەرستار نینە، ئەو مامۆستایە. ئەم ل ڤێرێ گەلەک کەیفخۆشین!
+z Good morning! My name's Dilhin. I'm twenty-four and I'm from Akre. I'm a nurse. Now I live in {Manchester~Chicago}. My phone number is 0750 445 1290. This is my friend Hamid. He's thirty and he's from Erbil. He isn't a nurse, he's a teacher. We're very happy here! | سپێدە باش! ناڤێ من دلهینە. ژیێ من بیست و چار سالە و ئەز ژ ئاکرێمە. ئەز پەرستیارم. نوکە ئەز ل {مانچێستەرێ~شیکاگۆیێ} دژیم. ژمارا تەلەفۆنا من ٠٧٥٠ ٤٤٥ ١٢٩٠ ە. ئەڤە هەڤالێ منە حەمید. ژیێ وی سیه سالە و ئەو ژ هەولێرێیە. ئەو پەرستیار نینە، ئەو مامۆستایە. ئەم ل ڤێرێ گەلەک کەیفخۆشین!
 x sel Where is Dilhin from? | Erbil | *Akre | Duhok
 x sel How old is Hamid? | 24 | *30 | 13
 x sel Is Hamid a nurse? | Yes, he is. | *No, he isn't. | No, she isn't.
@@ -95,29 +95,29 @@ b I|*have|a car = من ترومبێلەک هەیە.
 == تشتێن من | My things
 w a phone | مۆبایل | v:phone
 w a key | کلیل | v:key
-w a bag | چەنتە | v:bag
+w a bag | جانتا | v:bag
 w a book | پەرتووک | v:book
-w a pen | پێنووس | v:pen
+w a pen | قەلەم | v:pen
 w a car | ترومبێل | v:car
 w a dog | سە | v:dog
 w a passport | پاسپۆرت | v:passport
-s I have a brother and two sisters. | من برایەک و دو خویشک هەنە.
+s I have a brother and two sisters. | من برایەک و دوو خویشک هەنە.
 s She has a new phone. | وێ مۆبایلەکا نوو هەیە.
 s We have a big house. | مە خانیەکێ مەزن هەیە.
 == تە هەیە؟ | Do you have …?
-p {ل بریتانیا دو شێوە هەنە: have got (ئاخفتنا رۆژانە) و have. هەردوو دروستن.~ل ئەمریکا بۆ پرسیارێ و «نینە» do ب کار دئینن. ئەڤە شێوازێ بەربەلاڤە.}
+p {ل بریتانیا دوو شێوە هەنە: have got (ئاخفتنا رۆژانە) و have. هەردوو دروستن.~ل ئەمریکا بۆ پرسیارێ و «نینە» do ب کار دئینن. ئەڤە شێوازێ بەربەلاڤە.}
 t پرسیار; بەرسڤ; رامان
  Do you have a pen?; Yes, I do.; بەلێ، من هەیە.
  Do you have a car?; No, I don't.; نەخێر، من نینە.
  Does he have a dog?; Yes, he does.; بەلێ، وی هەیە.
-s {Have you got a pen? – Yes, I have.~Do you have time? – Yes, I do.} | {پێنووسەک ل دەف تە هەیە؟ – بەلێ.~دەمێ تە هەیە؟ – بەلێ.}
+s {Have you got a pen? – Yes, I have.~Do you have time? – Yes, I do.} | {قەلەمەک ل دەف تە هەیە؟ – بەلێ.~دەمێ تە هەیە؟ – بەلێ.}
 == من نینە | Negatives
 s I don't have a car. | من ترومبێل نینە.
 s He doesn't have a passport. | وی پاسپۆرت نینە.
 s We don't have time. | دەمێ مە نینە.
 ! پشتی doesn't هەردەم have دهێت، نە has: He doesn't have a car. نەبێژە He doesn't has.
 d
- Zana: Do you have a pen, please? | پێنووسەک ل دەف تە هەیە، ژ کەرەما خۆ؟
+ Zana: Do you have a pen, please? | قەلەمەک ل دەف تە هەیە، ژ کەرەما خۆ؟
  Huda: Yes, I do. Here you are. | بەلێ، فەرموو.
  Zana: Thanks! And do you have paper? | سوپاس! و کاغەز ل دەف تە هەیە؟
  Huda: No, sorry, I don't. | نەخێر، ببوورە، ل دەف من نینە.
@@ -130,7 +130,7 @@ x gap My sister ___ a dog. = has
 x gap We ___ have time. (نە) = don't
 x gap ___ you have a pen? = Do
 x gap Here you ___. (فەرموو) = are
-x match key=کلیل; bag=چەنتە; dog=سە; pen=پێنووس
+x match key=کلیل; bag=جانتا; dog=سە; pen=قەلەم
 x ord I|don't|have|a|car|. | من ترومبێل نینە.
 x ord She|has|a|new|phone|. | وێ مۆبایلەکا نوو هەیە.
 x de من خویشکەک هەیە. = I have a sister. / I have one sister.
@@ -202,7 +202,7 @@ w May | گولان | -
 w June | حوزەیران | -
 w July | تیرمەه | -
 w August | تەباخ | -
-w September | ئیلوون | -
+w September | ئەیلوول | -
 w October | چریا ئێکێ | -
 w November | چریا دووێ | -
 w December | کانوونا ئێکێ | -
@@ -289,7 +289,7 @@ d
  Dilin: It's a present for you! | دیاریەکە بۆ تە!
  Hamid: Wow! Is it an umbrella? | واو! ئەرێ سیوانەکە؟
  Dilin: Yes! The umbrella is blue. | بەلێ! سیوان یا شینە.
-i دەنگێ the ب دو رەنگانە: «ذە» بەری دەنگێ نەدەنگدار (the car) و «ذی» بەری دەنگدارێ (the apple).
+i دەنگێ the ب دوو رەنگانە: «ذە» بەری دەنگێ نەدەنگدار (the car) و «ذی» بەری دەنگدارێ (the apple).
 x sel ___ apple | a | *an | -
 x sel ___ university | *a | an | -
 x sel ___ hour | a | *an | -
@@ -313,9 +313,9 @@ t دووماهیا پەیڤێ; کۆ; نموونە; رامان
  نەدەنگدار + y; -ies; baby ➔ babies; ساڤا
  -f / -fe; -ves; knife ➔ knives; کێر
 r دەنگێ s ب سێ رەنگانە: books «بوکس»، cars «کارز»، buses «بەسیز».
-w two books | دو پەرتووک | v:book
+w two books | دوو پەرتووک | v:book
 w three keys | سێ کلیل | v:key
-w four boxes | چار سندوق | e:📦
+w four boxes | چار سندووق | e:📦
 w five babies | پێنج ساڤا | v:baby
 w six glasses | شەش پەرداخ | v:glass
 w seven cities | حەفت باژێڕ | v:city
@@ -338,7 +338,7 @@ w rice | برنج | v:rice
 w money | پارە | v:money
 w sugar | شەکر | v:sugar
 s a glass of water | پەرداخەکا ئاڤێ
-s two bottles of milk | دو شویشەیێن شیری
+s two bottles of milk | دوو شویشەیێن شیری
 s a kilo of rice | کیلۆیەکا برنجی
 ! نەبێژە two breads یان a money. بێژە some bread (پیچەکا نانی)، some money (پیچەکا پارەی).
 == چەند؟ | How many? How much?
@@ -347,7 +347,7 @@ t پرسیار; بۆ چ؟; نموونە; رامان
  How much?; ناهێنە ژمارتن; How much water?; چەند ئاڤ؟
 d
  Huda: How many people are in your family? | مالباتا تە چەند کەسن؟
- Zana: Six. I have two brothers and one sister. | شەش. من دو برا و خویشکەک هەنە.
+ Zana: Six. I have two brothers and one sister. | شەش. من دوو برا و خویشکەک هەنە.
  Huda: Do they have children? | وان زارۆک هەنە؟
  Zana: Yes! Three boys. They're very loud! | بەلێ! سێ کوڕ. گەلەک ب دەنگن!
 x sel one bus, two ___ | buss | *buses | busies
@@ -361,7 +361,7 @@ x gap How ___ sisters do you have? = many
 x gap a glass ___ water = of
 x match people=خەلک; women=ژن; feet=پێ; money=پارە
 x ord How|many|children|do|you|have|? | تە چەند زارۆک هەنە؟
-x de دو ژن = two women / 2 women
+x de دوو ژن = two women / 2 women
 x de پەرداخەکا شیری = a glass of milk
 
 # 13 | This, That and Colours | ئەڤە و ئەو: this، that، و رەنگ | wave
@@ -379,9 +379,9 @@ s Those people are from Zakho. | ئەو خەلک ژ زاخۆنە.
 col red:سۆر:#E53935; blue:شین:#1E63D0; green:کەسک:#2E9E44; yellow:زەر:#FBC02D; orange:پرتەقالی:#FB8C00; black:رەش:#1c1c1c; white:سپی:#ffffff; brown:قەهوەیی:#7B4B2A; {grey~gray}:رەساسی:#8d99a6; pink:پەمبەیی:#F48FB1; purple:مۆر:#8E44AD; {colourful~colorful}:رەنگاورەنگ:bunt
 r رەنگ د ئینگلیزی دا قەت ناهێتە گوهۆڕین و هەردەم بەری ناڤی دهێت: a red car، two red cars. نەبێژە reds.
 b a|*red|car = ترومبێلەکا سۆر
-== رەوش: مەزن، بچویک … | Adjectives
+== رەوش: مەزن، بچووک … | Adjectives
 t پەیڤ; رامان; بەرەڤاژی; رامان
- big; مەزن; small; بچویک
+ big; مەزن; small; بچووک
  new; نوو; old; کەڤن
  good; باش; bad; خراب
  long; درێژ; short; کورت
@@ -389,12 +389,12 @@ t پەیڤ; رامان; بەرەڤاژی; رامان
  expensive; گران; cheap; هەرزان
  beautiful; جوان; ugly; کرێت
 s What {colour~color} is your car? – It's white. | رەنگێ ترومبێلا تە چییە؟ – سپییە.
-s It's a small, old house. | خانیەکێ بچویک و کەڤنە.
+s It's a small, old house. | خانیەکێ بچووک و کەڤنە.
 s My {favourite~favorite} {colour~color} is green. | رەنگێ ب دلێ من کەسکە.
 i دەمێ چەند رەوش پێکڤە بن، رەنگ ل نێزیکی ناڤی دهێت: a big black dog (سەیەکێ مەزن یێ رەش)، نە a black big dog.
 d
- Bnar: Is this your bag? | ئەرێ ئەڤە چەنتێ تە یە؟
- Dilhin: No, my bag is red. That's my bag, over there. | نەخێر، چەنتێ من سۆرە. ئەو چەنتێ منە، ل وێرێ.
+ Bnar: Is this your bag? | ئەرێ ئەڤە جانتایا تە یە؟
+ Dilhin: No, my bag is red. That's my bag, over there. | نەخێر، جانتایا من سۆرە. ئەو جانتایا منە، ل وێرێ.
  Bnar: The big one? | یێ مەزن؟
  Dilhin: Yes, the big red one. | بەلێ، یێ مەزن یێ سۆر.
 x sel ___ books are mine. (نێزیک) | This | *These | That
@@ -416,7 +416,7 @@ x de ترومبێلەکا سۆر = a red car
 == ئەز دشێم … | I can …
 rev 8 بێژم چ من هەیە و چ من نینە; 9 رۆژێن حەفتیێ ب کار بینم; 10 هەیڤ و مێژوویێ بێژم; 11 a، an و the ژ ئێک جودا بکەم; 12 تشتان ب کۆ بێژم; 13 رەنگ و رەوشان بێژم
 == پێکڤە بخوینە | Reading
-z This is my family. We're five people. My father is a driver. He has an old blue car. My mother is a teacher. She's free on Friday and Saturday. I have a brother and a sister. My brother's birthday is in May and my sister's birthday is in December. We don't have a big house, but we have a small garden with red and yellow flowers. | ئەڤە مالباتا منە. ئەم پێنج کەسین. بابێ من شوفێرە. وی ترومبێلەکا کەڤن یا شین هەیە. دایکا من مامۆستایە. ئەو ئەینی و شەمبی یا ڤالایە. من برایەک و خویشکەک هەنە. رۆژا ژدایکبوونا برایێ من د گولانێ دایە و یا خویشکا من د کانوونا ئێکێ دا. مە خانیەکێ مەزن نینە، بەلێ مە باخچەیەکێ بچویک ب گولێن سۆر و زەر هەیە.
+z This is my family. We're five people. My father is a driver. He has an old blue car. My mother is a teacher. She's free on Friday and Saturday. I have a brother and a sister. My brother's birthday is in May and my sister's birthday is in December. We don't have a big house, but we have a small garden with red and yellow flowers. | ئەڤە مالباتا منە. ئەم پێنج کەسین. بابێ من شوفێرە. وی ترومبێلەکا کەڤن یا شین هەیە. دایکا من مامۆستایە. ئەو ئەینی و شەمبی یا ڤالایە. من برایەک و خویشکەک هەنە. رۆژا ژدایکبوونا برایێ من د گولانێ دایە و یا خویشکا من د کانوونا ئێکێ دا. مە خانیەکێ مەزن نینە، بەلێ مە باخچەیەکێ بچووک ب گولێن سۆر و زەر هەیە.
 x sel What {colour~color} is the father's car? | red | *blue | yellow
 x sel Is the mother free on Friday? | *Yes, she is. | No, she isn't. | Yes, he is.
 x sel The brother's birthday is in ___. | December | *May | March

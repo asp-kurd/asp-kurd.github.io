@@ -9,7 +9,7 @@ JOBS = [
  ("supermarkt", "🛒", "سوپەرمارکێت", "Supermarkt", "Supermarket", """
 die Kasse | سندووقا پارەی | دی کاسە | the checkout | 💶
 der Kunde | کڕیار | دێر کوندە | the customer | 🧑
-das Regal | ڕەفک | داس ڕێگال | the shelf | 🗄️
+das Regal | رەفک | داس رێگال | the shelf | 🗄️
 der Einkaufswagen | عەرەبانەیا کڕینێ | دێر ئاینکاوفسڤاگن | the shopping cart | 🛒
 die Tüte | کیس | دی تووتە | the bag | 🛍️
 das Preisschild | نیشانا بهای | داس پرایسشیلت | the price tag | 🏷️
@@ -22,7 +22,7 @@ Kann ich Ihnen helfen? | ئەرێ دشێم هاریکاریا هەوە بکەم�
 Das kostet fünf Euro. | ئەڤە ب پێنج یۆرۆیانە. | That costs five euros.
 Möchten Sie eine Tüte? | ئەرێ هوین کیسەکێ دخوازن؟ | Would you like a bag?
 Bar oder mit Karte? | ب نەقدی یان ب کارتێ؟ | Cash or card?
-Die Milch ist dort im Regal. | شیر ل وێرێ ل سەر ڕەفکێ یە. | The milk is on the shelf over there.
+Die Milch ist dort im Regal. | شیر ل وێرێ ل سەر رەفکێ یە. | The milk is on the shelf over there.
 """),
  ("hausmeister", "🔧", "چاکسازی و هەستا", "Hausmeister", "Maintenance", """
 der Hammer | چەکووچ | دێر هامەر | the hammer | 🔨
@@ -33,17 +33,17 @@ das Werkzeug | ئامیر | داس ڤێرکتسۆیگ | the tools | 🧰
 die Heizung | ئامیرێ گەرمکرنێ | دی هایتسونگ | the heating | ♨️
 der Wasserhahn | شێرێ ئاڤێ | دێر ڤاسەرهان | the tap | 🚰
 der Schlüssel | کلیل | دێر شلووسل | the key | 🔑
-die Tür | دەرگەهـ | دی توور | the door | 🚪
-kaputt | خەراب | کاپوت | broken | 🛠️
+die Tür | دەرگەه | دی توور | the door | 🚪
+kaputt | خراب | کاپووت | broken | 🛠️
 """, """
-Die Heizung ist kaputt. | ئامیرێ گەرمکرنێ خەراب بوویە. | The heating is broken.
+Die Heizung ist kaputt. | ئامیرێ گەرمکرنێ خراب بوویە. | The heating is broken.
 Ich repariere das sofort. | ئەز ئێکسەر ڤێ چاک دکەم. | I'll repair it right away.
 Wo ist das Problem? | ئاریشە ل کیڤەیە؟ | Where is the problem?
 Ich brauche eine Leiter. | پێدڤیا من ب پەیژەکێ هەیە. | I need a ladder.
-Ich komme morgen um neun Uhr. | ئەز سوبەهی دەمژمێر نەهـ دێ هێم. | I'll come tomorrow at nine.
+Ich komme morgen um neun Uhr. | ئەز سوبەهی دەمژمێر نەه دێ هێم. | I'll come tomorrow at nine.
 """),
- ("krankenhaus", "🏥", "نەخۆشخانە و پەرستار", "Krankenhaus", "Hospital", """
-die Krankenschwester | پەرستار | دی کرانکنشڤێستەر | the nurse | 👩‍⚕️
+ ("krankenhaus", "🏥", "نەخۆشخانە و پەرستیار", "Krankenhaus", "Hospital", """
+die Krankenschwester | پەرستیار | دی کرانکنشڤێستەر | the nurse | 👩‍⚕️
 der Patient | نەخۆش | دێر پاتسیێنت | the patient | 🛌
 das Bett | تەخت | داس بێت | the bed | 🛏️
 die Spritze | دەرزی | دی شپریتسە | the injection | 💉
@@ -56,25 +56,25 @@ das Blut | خوین | داس بلووت | the blood | 🩸
 """, """
 Wie geht es Ihnen heute? | ئەڤرۆ هوین چاوانن؟ | How are you today?
 Haben Sie Schmerzen? | ئەرێ ئێش هەیە؟ | Are you in pain?
-Bitte nehmen Sie diese Tablette. | هیڤیە ڤێ حەبێ بخۆن. | Please take this pill.
+Bitte nehmen Sie diese Tablette. | هیڤییە ڤێ حەبێ بخۆن. | Please take this pill.
 Ich messe jetzt Fieber. | نوکە ئەز تایا هەوە دپیڤم. | I'm taking your temperature now.
 Ich komme gleich. | ئەز نوکە دهێم. | I'm coming right away.
 """),
- ("arztpraxis", "🩺", "دکتۆر و نۆڕینگەهـ", "Arztpraxis", "Doctor's office", """
+ ("arztpraxis", "🩺", "دکتۆر و نۆڕینگەه", "Arztpraxis", "Doctor's office", """
 der Arzt | دکتۆر | دێر ئارتست | the doctor | 🧑‍⚕️
 der Termin | ژڤان | دێر تێرمین | the appointment | 📅
 das Wartezimmer | ژوورا چاڤەڕێکرنێ | داس ڤارتەتسیمەر | the waiting room | 🪑
 die Versichertenkarte | کارتا بیمەیێ | دی فێرزیشەرتنکارتە | the insurance card | 💳
-das Rezept | ڕەچەتە | داس ڕێتسێپت | the prescription | 📝
+das Rezept | رەچەتە | داس رێتسێپت | the prescription | 📝
 die Apotheke | دەرمانخانە | دی ئاپۆتێکە | the pharmacy | ⚕️
 der Kopf | سەر | دێر کۆپف | the head | 🙆
 der Bauch | زک | دێر باوخ | the stomach | 🤢
 krank | نەخۆش | کرانک | sick | 🤧
-die Krankmeldung | ڕاپۆرتا نەخۆشیێ | دی کرانکمێلدونگ | the sick note | 📄
+die Krankmeldung | راپۆرتا نەخۆشیێ | دی کرانکمێلدونگ | the sick note | 📄
 """, """
 Ich möchte einen Termin. | ئەز ژڤانەکێ دخوازم. | I'd like an appointment.
 Haben Sie Ihre Versichertenkarte? | ئەرێ کارتا بیمەیا هەوە دگەل هەوە یە؟ | Do you have your insurance card?
-Bitte warten Sie im Wartezimmer. | هیڤیە ل ژوورا چاڤەڕێکرنێ چاڤەڕێ بکەن. | Please wait in the waiting room.
+Bitte warten Sie im Wartezimmer. | هیڤییە ل ژوورا چاڤەڕێکرنێ چاڤەڕێ بن. | Please wait in the waiting room.
 Mein Kopf tut weh. | سەرێ من دئێشیت. | My head hurts.
 Seit wann sind Sie krank? | ژ کەنگی ڤە هوین نەخۆشن؟ | Since when have you been sick?
 """),
@@ -90,15 +90,15 @@ schlafen | نڤستن | شلافن | to sleep | 😴
 der Spielplatz | جهێ یاریان | دێر شپیلپلاتس | the playground | 🛝
 die Eltern | دایک و باب | دی ئێلتەرن | the parents | 👨‍👩‍👧
 """, """
-Guten Morgen! Wie heißt du? | سپێدە باش! ناڤێ تە چیە؟ | Good morning! What's your name?
-Wasch dir bitte die Hände. | هیڤیە دەستێن خۆ بشۆ. | Please wash your hands.
+Guten Morgen! Wie heißt du? | سپێدە باش! ناڤێ تە چییە؟ | Good morning! What's your name?
+Wasch dir bitte die Hände. | هیڤییە دەستێن خۆ بشۆ. | Please wash your hands.
 Jetzt essen wir zusammen. | نوکە ئەم پێکڤە دخۆین. | Now we eat together.
 Deine Mama kommt um drei Uhr. | دایکا تە دەمژمێر سێ دهێت. | Your mum comes at three.
 Wir gehen auf den Spielplatz. | ئەم دچینە جهێ یاریان. | We're going to the playground.
 """),
  ("altenpflege", "👵", "خانیێ پیران", "Altenpflege", "Elderly care", """
 die Bewohnerin | ئاکنجی | دی بەڤۆنەرین | the resident | 👵
-der Rollstuhl | کورسیکا ب تەکەر | دێر ڕۆلشتوول | the wheelchair | 🦽
+der Rollstuhl | کورسیکا ب تەکەر | دێر رۆلشتوول | the wheelchair | 🦽
 das Medikament | دەرمان | داس مێدیکامێنت | the medicine | 💊
 waschen | شویشتن | ڤاشن | to wash | 🧼
 das Handtuch | خاولی | داس هانتووخ | the towel | 🧺
@@ -110,26 +110,26 @@ die Brille | بەرچاڤک | دی بریلە | the glasses | 👓
 """, """
 Guten Morgen! Haben Sie gut geschlafen? | سپێدە باش! ئەرێ هوین باش نڤستن؟ | Good morning! Did you sleep well?
 Möchten Sie etwas trinken? | ئەرێ هوین دخوازن تشتەکی ڤەخۆن؟ | Would you like something to drink?
-Ich helfe Ihnen beim Aufstehen. | ئەز هاریکاریا هەوە دکەم دا ڕابن. | I'll help you get up.
+Ich helfe Ihnen beim Aufstehen. | ئەز هاریکاریا هەوە دکەم دا رابن. | I'll help you get up.
 Hier ist Ihre Brille. | ئەڤە بەرچاڤکا هەوە یە. | Here are your glasses.
 Wir gehen jetzt spazieren. | نوکە ئەم دچینە گەڕیانێ. | We're going for a walk now.
 """),
- ("restaurant", "🍽️", "خوارنگەهـ", "Restaurant", "Restaurant", """
+ ("restaurant", "🍽️", "خوارنگەه", "Restaurant", "Restaurant", """
 die Speisekarte | لیستا خوارنێ | دی شپایزەکارتە | the menu | 📋
 der Kellner | گارسۆن | دێر کێلنەر | the waiter | 🤵
 die Küche | مەتبەخ | دی کووشە | the kitchen | 🍳
 der Teller | قاپ | دێر تێلەر | the plate | 🍽️
 das Glas | پەرداخ | داس گلاس | the glass | 🥛
-die Rechnung | حسێب | دی ڕێشنونگ | the bill | 🧾
+die Rechnung | حسێب | دی رێشنونگ | the bill | 🧾
 der Tisch | مێز | دێر تیش | the table | 🪑
 bestellen | داخوازکرن | بەشتێلن | to order | ✍️
 der Koch | ئاشپێژ | دێر کۆخ | the cook | 👨‍🍳
 das Trinkgeld | بەخشیش | داس ترینکگێلت | the tip | 💶
 """, """
 Was möchten Sie trinken? | هوین دخوازن چ ڤەخۆن؟ | What would you like to drink?
-Einen Tisch für zwei, bitte. | مێزەک بۆ دوو کەسان، هیڤیە. | A table for two, please.
+Einen Tisch für zwei, bitte. | مێزەک بۆ دوو کەسان، هیڤییە. | A table for two, please.
 Hat es Ihnen geschmeckt? | ئەرێ خوارن ب دلێ هەوە بوو؟ | Did you enjoy the food?
-Die Rechnung, bitte. | حسێب، هیڤیە. | The bill, please.
+Die Rechnung, bitte. | حسێب، هیڤییە. | The bill, please.
 Das Essen kommt gleich. | خوارن نوکە دهێت. | The food is coming soon.
 """),
  ("lager", "📦", "کۆگە و پاکێت", "Lager", "Warehouse", """
@@ -141,13 +141,13 @@ leicht | سڤک | لایشت | light | 🪶
 der Scanner | سکانەر | دێر سکێنەر | the scanner | 📟
 die Lieferung | گەهاندن | دی لیفەرونگ | the delivery | 🚚
 die Schicht | دەوام | دی شیشت | the shift | ⏰
-der Helm | کلاڤێ پاراستنێ | دێر هێلم | the helmet | ⛑️
+der Helm | کولاڤێ پاراستنێ | دێر هێلم | the helmet | ⛑️
 die Handschuhe | دەستکێش | دی هانتشووە | the gloves | 🧤
 """, """
 Das Paket ist sehr schwer. | ئەڤ پاکێتە گەلەک گرانە. | This package is very heavy.
 Wo soll ich das hinstellen? | ئەز ڤێ ل کیڤە دانم؟ | Where should I put this?
-Meine Schicht beginnt um sechs Uhr. | دەوامێ من دەمژمێر شەش دەست پێ دکەت. | My shift starts at six.
-Bitte tragen Sie Handschuhe. | هیڤیە دەستکێشان بکەنە دەستێن خۆ. | Please wear gloves.
+Meine Schicht beginnt um sechs Uhr. | دەوامێ من دەمژمێر شەش دەستپێدکەت. | My shift starts at six.
+Bitte tragen Sie Handschuhe. | هیڤییە دەستکێشان بکەنە دەستێن خۆ. | Please wear gloves.
 Die Lieferung kommt heute. | گەهاندن ئەڤرۆ دهێت. | The delivery comes today.
 """),
  ("reinigung", "🧹", "پاقژکرن", "Reinigung", "Cleaning", """
@@ -166,43 +166,43 @@ Ich putze zuerst die Küche. | پێشی ئەز مەتبەخێ پاقژ دکەم.
 Der Boden ist noch nass. | ئەرد هێشتا تەڕە. | The floor is still wet.
 Wo ist der Müll? | زبل ل کیڤەیە؟ | Where is the trash?
 Das Fenster ist jetzt sauber. | پەنجەرە نوکە پاقژە. | The window is clean now.
-Brauchen Sie noch etwas? | ئەرێ تشتەکێ دی پێدڤی یە؟ | Do you need anything else?
+Brauchen Sie noch etwas? | ئەرێ تشتەکێ دی پێدڤییە؟ | Do you need anything else?
 """),
- ("friseur", "💈", "سەرتاش", "Friseur", "Hairdresser", """
+ ("friseur", "💈", "سەرتراش", "Friseur", "Hairdresser", """
 die Haare | پرچ | دی هارە | the hair | 💇
 die Schere | مقەس | دی شێرە | the scissors | ✂️
 der Kamm | شە | دێر کام | the comb | 🪮
-der Bart | ڕیهـ | دێر بارت | the beard | 🧔
+der Bart | ریه | دێر بارت | the beard | 🧔
 kurz | کورت | کورتس | short | 📏
 lang | درێژ | لانگ | long | 〰️
 der Föhn | سێشوار | دێر فۆن | the hair dryer | 💨
 der Spiegel | نەینک | دێر شپیگل | the mirror | 🪞
-der Rasierer | ماکینا ڕیهێ | دێر ڕازیرەر | the razor | 🪒
+der Rasierer | ماکینا ریهێ | دێر رازیرەر | the razor | 🪒
 schneiden | بڕین | شنایدن | to cut | 💇‍♂️
 """, """
 Wie möchten Sie die Haare? | هوین پرچا خۆ چاوا دخوازن؟ | How would you like your hair?
-Nur ein bisschen kürzer, bitte. | تنێ هندەکێ کورتتر، هیڤیە. | Just a little shorter, please.
-Den Bart auch? | ڕیهـ ژی؟ | The beard too?
+Nur ein bisschen kürzer, bitte. | تنێ هندەکێ کورتتر، هیڤییە. | Just a little shorter, please.
+Den Bart auch? | ریه ژی؟ | The beard too?
 Das macht fünfzehn Euro. | ئەڤە دبیتە پازدە یۆرۆ. | That's fifteen euros.
 Gefällt es Ihnen? | ئەرێ ب دلێ هەوە یە؟ | Do you like it?
 """),
- ("fahrer", "🚚", "شۆفێر و گەهاندن", "Fahrer", "Driver", """
+ ("fahrer", "🚚", "شوفێر و گەهاندن", "Fahrer", "Driver", """
 das Auto | ترومبێل | داس ئاوتۆ | the car | 🚗
 der Lkw | لۆری | دێر ئێلکاڤێ | the truck | 🚛
 die Straße | جادە | دی شتراسە | the street | 🛣️
-die Adresse | ناڤنیشان | دی ئادرێسە | the address | 📍
+die Adresse | ناڤونیشان | دی ئادرێسە | the address | 📍
 links | چەپ | لینکس | left | ⬅️
-rechts | ڕاست | ڕێشتس | right | ➡️
-geradeaus | ڕاستەوخۆ | گەرادەئاوس | straight ahead | ⬆️
-der Führerschein | ئیجازا شۆفێریێ | دێر فوورەرشاین | the driving licence | 🪪
+rechts | راست | رێشتس | right | ➡️
+geradeaus | سەراست | گەرادەئاوس | straight ahead | ⬆️
+der Führerschein | ئیجازا شوفێریێ | دێر فوورەرشاین | the driving licence | 🪪
 tanken | بەنزین تێکرن | تانکن | to refuel | ⛽
 die Ampel | گلۆپێن هاتووچوونێ | دی ئامپل | the traffic light | 🚦
 """, """
 Wo ist die Hausnummer zwölf? | خانیێ ژمارە دوازدە ل کیڤەیە؟ | Where is house number twelve?
 Ich habe ein Paket für Sie. | پاکێتەک بۆ هەوە ل نک من هەیە. | I have a package for you.
-Bitte hier unterschreiben. | هیڤیە ل ڤێرێ ئیمزا بکەن. | Please sign here.
+Bitte hier unterschreiben. | هیڤییە ل ڤێرێ ئیمزا بکەن. | Please sign here.
 An der Ampel links. | ل گلۆپێن هاتووچوونێ بچە لایێ چەپێ. | Turn left at the traffic light.
-Ich komme in zehn Minuten. | ئەز پشتی دەهـ خولەکان دگەهم. | I'll be there in ten minutes.
+Ich komme in zehn Minuten. | ئەز پشتی دەه خولەکان دگەهم. | I'll be there in ten minutes.
 """),
  ("bau", "🏗️", "ئاڤاکرن", "Baustelle", "Construction", """
 die Baustelle | جهێ ئاڤاکرنێ | دی باوشتێلە | the construction site | 🏗️
@@ -213,46 +213,46 @@ der Kran | کرێن | دێر کران | the crane | 🪝
 der Bohrer | دریل | دێر بۆرەر | the drill | 🔩
 das Holz | دار | داس هۆلتس | the wood | 🪵
 die Wand | دیوار | دی ڤاند | the wall | 🏠
-der Helm | کلاڤێ پاراستنێ | دێر هێلم | the helmet | ⛑️
+der Helm | کولاڤێ پاراستنێ | دێر هێلم | the helmet | ⛑️
 tragen | هەلگرتن | تراگن | to carry | 💪
 """, """
 Vorsicht! Das ist gefährlich. | ئاگەهدار بە! ئەڤە مەترسیدارە. | Careful! That's dangerous.
 Wir brauchen mehr Zement. | پێدڤیا مە ب چیمەنتۆیێ پتر هەیە. | We need more cement.
-Bitte trag den Helm. | هیڤیە کلاڤێ پاراستنێ بکە سەرێ خۆ. | Please wear the helmet.
-Die Pause ist um zwölf Uhr. | پشوو دەمژمێر دوازدە یە. | The break is at twelve.
+Bitte trag den Helm. | هیڤییە کولاڤێ پاراستنێ بکە سەرێ خۆ. | Please wear the helmet.
+Die Pause ist um zwölf Uhr. | بێهنڤەدان دەمژمێر دوازدە یە. | The break is at twelve.
 Kannst du mir helfen? | دشێی هاریکاریا من بکەی؟ | Can you help me?
 """),
- ("baeckerei", "🥨", "نانەواخانە", "Bäckerei", "Bakery", """
+ ("baeckerei", "🥨", "فڕن", "Bäckerei", "Bakery", """
 das Brot | نان | داس برۆت | the bread | 🍞
 das Brötchen | سەموون | داس برۆتشن | the bread roll | 🥖
 der Kuchen | کێک | دێر کووخن | the cake | 🍰
 das Mehl | ئارد | داس مێل | the flour | 🌾
 der Ofen | فڕن | دێر ئۆفن | the oven | 🫓
-backen | پێژان | باکن | to bake | 🧑‍🍳
+backen | پاتن | باکن | to bake | 🧑‍🍳
 frisch | تازە | فریش | fresh | 🌿
 das Croissant | کرواسان | داس کرواسان | the croissant | 🥐
 der Zucker | شەکر | دێر تسوکەر | the sugar | 🍬
 die Brezel | بریتسل | دی برێتسل | the pretzel | 🥨
 """, """
 Was darf es sein? | هوین چ دخوازن؟ | What can I get you?
-Sechs Brötchen, bitte. | شەش سەموون، هیڤیە. | Six rolls, please.
+Sechs Brötchen, bitte. | شەش سەموون، هیڤییە. | Six rolls, please.
 Das Brot ist ganz frisch. | نان گەلەک تازەیە. | The bread is very fresh.
 Noch etwas? | تشتەکێ دی؟ | Anything else?
 Wir öffnen um sechs Uhr. | ئەم دەمژمێر شەش ڤەدکەین. | We open at six.
 """),
- ("werkstatt", "🚗", "مێکانیکێ ترومبێلان", "Autowerkstatt", "Car workshop", """
+ ("werkstatt", "🚗", "میکانیکێ ترومبێلان", "Autowerkstatt", "Car workshop", """
 die Werkstatt | گەراج | دی ڤێرکشتات | the workshop | 🏭
-der Reifen | تایە | دێر ڕایفن | the tyre | 🛞
-der Motor | مەکینە | دێر مۆتۆر | the engine | ⚙️
+der Reifen | تایە | دێر رایفن | the tyre | 🛞
+der Motor | ماکینە | دێر مۆتۆر | the engine | ⚙️
 das Öl | زەیت | داس ئۆل | the oil | 🛢️
 die Bremse | بریک | دی برێمزە | the brake | 🛑
 die Batterie | پاتری | دی باتەری | the battery | 🔋
 der Schraubenschlüssel | سپانە | دێر شراوبنشلووسل | the wrench | 🔧
 das Licht | گلۆپ | داس لیشت | the light | 💡
-reparieren | چاککرن | ڕێپاریرن | to repair | 🛠️
+reparieren | چاککرن | رێپاریرن | to repair | 🛠️
 das Lenkrad | سەکان | داس لێنکرات | the steering wheel | 🎯
 """, """
-Was ist kaputt? | چ خەراب بوویە؟ | What's broken?
+Was ist kaputt? | چ خراب بوویە؟ | What's broken?
 Die Bremsen sind alt. | بریک کەڤن بووینە. | The brakes are old.
 Wir wechseln das Öl. | ئەم زەیتێ دگوهۆڕین. | We'll change the oil.
 Das Auto ist morgen fertig. | ترومبێل سوبەهی ئامادە دبیت. | The car will be ready tomorrow.
@@ -265,14 +265,14 @@ der Lebenslauf | ژیاننامە (CV) | دێر لێبنسلاوف | the CV | �
 das Vorstellungsgespräch | هەڤپەیڤینا کاری | داس فۆرشتێلونگسگەشپرێش | the job interview | 🤝
 der Chef | رێڤەبەر | دێر شێف | the boss | 🧑‍💼
 der Vertrag | گرێبەست | دێر فێرتراگ | the contract | 📝
-das Gehalt | مووچە | داس گەهالت | the salary | 💶
+das Gehalt | موچە | داس گەهالت | the salary | 💶
 die Erfahrung | شارەزایی | دی ئێرفارونگ | the experience | ⭐
 das Zeugnis | باوەرنامە | داس تسۆیگنیس | the certificate | 🎓
 die Arbeitszeit | دەمێ کاری | دی ئاربایتستسایت | the working hours | ⏰
 """, """
 Ich suche Arbeit. | ئەز ل کارەکی دگەڕم. | I'm looking for work.
 Ist die Stelle noch frei? | ئەرێ جهێ کاری هێشتا یێ ڤالایە؟ | Is the position still open?
-Ich habe zwei Jahre Erfahrung. | شارەزاییا دو سالان ل دەف من هەیە. | I have two years of experience.
+Ich habe zwei Jahre Erfahrung. | شارەزاییا دوو سالان ل دەف من هەیە. | I have two years of experience.
 Wann kann ich anfangen? | کەنگی دشێم دەستپێبکەم؟ | When can I start?
 Hier ist mein Lebenslauf. | ئەڤە ژیاننامەیا منە. | Here is my CV.
 """),
@@ -299,7 +299,7 @@ for jid, emo, ku, de, en, words, phrases in JOBS:
         items.append({"id": f"job_{jid}_w{k}", "de": wde, "ku": wku, "kuLat": "", "deHint": hint, "en": wen, "emoji": wemo})
     for k, (pde, pku, pen) in enumerate(rows(phrases, 3)):
         items.append({"id": f"job_{jid}_p{k}", "de": pde, "ku": pku, "kuLat": "", "deHint": "", "en": pen, "emoji": "", "phrase": True})
-    # ➕ قۆناغێن زێدە: ٥ ناڤ (قۆناغا ١) + ١٠ کار/ڕەنگدان (قۆناغا ٢)، ٧ رستە، دیالۆگ
+    # ➕ قۆناغێن زێدە: ٥ ناڤ (قۆناغا ١) + ١٠ کار/رەنگدان (قۆناغا ٢)، ٧ رستە، دیالۆگ
     xw, xp, xd = EXTRA[jid]
     words = [it for it in items if not it.get("phrase")]
     phrases = [it for it in items if it.get("phrase")]

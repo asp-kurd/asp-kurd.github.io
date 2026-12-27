@@ -9,7 +9,7 @@ t پیت; چاوا دبێژی؟; نموونە; رامان
  Ö ö; لێڤان گرۆڤەر بکە و «ێ» بێژە; schön; جوان
  Ü ü; لێڤان گرۆڤەر بکە و «ی» بێژە; die Tür; دەرگەه
  ß; هەر «س» یە (ناڤێ وێ: ئێس تسێت); groß; مەزن
-== دو پیت، ئێک دەنگ | Laute
+== دوو پیت، ئێک دەنگ | Laute
 t نڤیسین; دەنگ; نموونە; رامان
  ei; ئای; mein; یێ من
  ie; ی (درێژ); sie; ئەو (مێ)
@@ -63,7 +63,7 @@ s Wie geht es dir? | تو چاوانی؟ (بۆ هەڤالی)
 s Wie geht es Ihnen? | هوین چاوانن؟ (ب رێز)
 s Mir geht es gut, danke. Und dir? | ئەز باشم، سوپاس. و تو؟
 s Es geht. / Nicht so gut. | نە خرابم. / نە گەلەک باش.
-r du یان Sie؟ ژ بۆ هەڤال، خێزان و زارۆکان du (تو) بێژە. ژ بۆ کەسێن نەناس، مەزنان، ل کاری و ل دائیرێ Sie (هوین، ب رێز) بێژە. Sie هەردەم ب S ـا مەزن دهێتە نڤیسین.
+r du یان Sie؟ ژ بۆ هەڤال، مالبات و زارۆکان du (تو) بێژە. ژ بۆ کەسێن نەناس، مەزنان، ل کاری و ل دائیرێ Sie (هوین، ب رێز) بێژە. Sie هەردەم ب S ـا مەزن دهێتە نڤیسین.
 == گۆتنێن رێزێ | Höflichkeit
 w Danke! / Vielen Dank! | سوپاس! / گەلەک سوپاس! | e:🙏
 w Bitte! | فەرموو! / ژ کەرەما خۆ | e:🤲
@@ -127,7 +127,7 @@ x de ئەز ل دهۆکێ دژیم. = Ich wohne in Duhok.
 n 0 null سفر; 1 eins ئێک; 2 zwei دوو; 3 drei سێ; 4 vier چار; 5 fünf پێنج; 6 sechs شەش; 7 sieben حەفت; 8 acht هەشت; 9 neun نەه; 10 zehn دەه; 11 elf یازدە; 12 zwölf دوازدە
 == ١٣ هەتا ٢٠: ژمارە + zehn | 13–20
 n 13 dreizehn سێزدە; 14 vierzehn چاردە; 15 fünfzehn پازدە; 16 sechzehn شازدە; 17 siebzehn حەڤدە; 18 achtzehn هەژدە; 19 neunzehn نۆزدە; 20 zwanzig بیست
-! دو ژمارە کورت دبن: sechs ➔ sechzehn (s ناچیت) و sieben ➔ siebzehn (en ناچیت).
+! دوو ژمارە کورت دبن: sechs ➔ sechzehn (s ناچیت) و sieben ➔ siebzehn (en ناچیت).
 r د تەلەفۆنێ دا گەلەک جاران ل جهێ zwei دبێژن zwo (تسڤۆ)، دا دگەل drei تێکەل نەبیت.
 == د ژیانا رۆژانە دا | Im Alltag
 s Wie ist deine Telefonnummer? | ژمارا تەلەفۆنا تە چەندە؟
@@ -139,7 +139,7 @@ d
  A: Entschuldigung, wie viel kostet der Kaffee? | ببوورە، بهایێ قەهوێ چەندە؟
  B: Drei Euro, bitte. | سێ یۆرۆ، ژ کەرەما خۆ.
  A: Und das Wasser? | و ئاڤ؟
- B: Zwei Euro. Zusammen fünf Euro. | دو یۆرۆ. پێکڤە پێنج یۆرۆ.
+ B: Zwei Euro. Zusammen fünf Euro. | دوو یۆرۆ. پێکڤە پێنج یۆرۆ.
  A: Hier, bitte. | فەرموو.
 x match sieben=٧; zwölf=١٢; siebzehn=١٧; zwanzig=٢٠
 x sel ١٦ ب ئەلمانی چییە؟ | sechszehn | *sechzehn | sechzig
@@ -153,7 +153,7 @@ x de بهایێ وێ دەه یۆرۆیە. = Das kostet zehn Euro.
 # 5 | Zahlen 21–100 | ژمارە ٢١ هەتا ١٠٠ | think
 > ژمارێن مەزن بخوینی؛ بهایان ب یۆرۆ و سەنت تێبگەهی
 == یاسا: ئێک و بیست | einundzwanzig
-p د کوردی دا دبێژین «بیست و ئێک». د ئەلمانی دا بەروڤاژییە: پێشیێ ژمارا بچویک، پاشی und، پاشی یا مەزن. هەمی ب ئێک پەیڤ دهێتە نڤیسین.
+p د کوردی دا دبێژین «بیست و ئێک». د ئەلمانی دا بەروڤاژییە: پێشیێ ژمارا بچووک، پاشی und، پاشی یا مەزن. هەمی ب ئێک پەیڤ دهێتە نڤیسین.
 b ein|und|zwanzig = ٢١: ئێک و بیست
 t ژمارە; ئەلمانی; هزر بکە
  21; einundzwanzig; ١ و ٢٠
@@ -165,7 +165,7 @@ t ژمارە; ئەلمانی; هزر بکە
 n 10 zehn دەه; 20 zwanzig بیست; 30 dreißig سیه; 40 vierzig چل; 50 fünfzig پێنجی; 60 sechzig شێست; 70 siebzig حەفتێ; 80 achtzig هەشتێ; 90 neunzig نۆت; 100 hundert سەد
 ! dreißig ب ß دهێت، نە ب z. و eins د ناڤ ژمارێ دا دبیتە ein: einundzwanzig.
 == پارە و بها | Preise
-s Das kostet 2,50 €. (zwei Euro fünfzig) | بهایێ وێ دو یۆرۆ و پێنجی سەنتە.
+s Das kostet 2,50 €. (zwei Euro fünfzig) | بهایێ وێ دوو یۆرۆ و پێنجی سەنتە.
 s Das macht 18,90 €. (achtzehn Euro neunzig) | هەمی دبیتە ١٨ یۆرۆ و نۆت سەنت.
 s Ich bin 34 Jahre alt. (vierunddreißig) | ژیێ من ٣٤ سالە.
 s Ich wohne in der Schulstraße 27. (siebenundzwanzig) | ئەز ل کۆلانا Schulstraße دژیم، ژمارە ٢٧.
@@ -179,11 +179,11 @@ x gap zwanzig + dreißig = ___ = fünfzig
 x gap hundert – zehn = ___ = neunzig
 x de ژیێ من ٣٠ سالە. = Ich bin dreißig Jahre alt. / Ich bin 30 Jahre alt.
 
-# 6 | Pronomen und „sein“ | جێناڤ و کارێ sein (بوون) | talk
+# 6 | Pronomen und „sein“ | جهێناڤ و کارێ sein (بوون) | talk
 > بێژی «ئەز ...م، تو ...ی، ئەو ...ە» ب ئەلمانی؛ کەسان و تشتان سالۆخ بدەی
-== جێناڤێن کەسی | Personalpronomen
-p جێناڤ جهێ ناڤی دگریت دا ناڤ دووبارە نەبیت: Poya ist hier. Er ist Lehrer.
-t جێناڤ; رامان; sein; رامان
+== جهێناڤێن کەسی | Personalpronomen
+p جهێناڤ جهێ ناڤی دگریت دا ناڤ دووبارە نەبیت: Poya ist hier. Er ist Lehrer.
+t جهێناڤ; رامان; sein; رامان
  ich; ئەز; bin; ...م
  du; تو; bist; ...ی
  er / sie / es; ئەو (نێر / مێ / بێلایەن); ist; ...ە
@@ -204,7 +204,7 @@ w glücklich | کەیفخۆش | e:😊
 w krank | نەخۆش | e:🤒
 w neu | نوو | e:✨
 w groß | مەزن | e:🐘
-w klein | بچویک | e:🐭
+w klein | بچووک | e:🐭
 r نەرێنی: nicht زێدە بکە. Ich bin nicht müde. = ئەز نە یێ وەستیایمە.
 7 نوکە | Ich bin zu Hause. | ئەز ل مالم.
 7 نەرێنی | Ich bin nicht zu Hause. | ئەز نە ل مالم.
@@ -222,7 +222,7 @@ x de ئەم ژ کوردستانێ نە. (ژ = aus) = Wir sind aus Kurdistan. / W
 
 # 7 | Wiederholung 1 | پێداچوونا ١: وانێن ١–٦ | gift
 > هەمی تشتێن حەفتیا ئێکێ بزڤڕینی؛ خۆ تاقی بکەی
-rev 1 پیت و دەنگ: ä، ö، ü، ß; 2 سلاڤ و خاترخواستن; 3 ناڤ، ژی، وەلات، جه; 4 ژمارە ٠–٢٠; 5 ژمارە ٢١–١٠٠; 6 جێناڤ + sein
+rev 1 پیت و دەنگ: ä، ö، ü، ß; 2 سلاڤ و خاترخواستن; 3 ناڤ، ژی، وەلات، جه; 4 ژمارە ٠–٢٠; 5 ژمارە ٢١–١٠٠; 6 جهێناڤ + sein
 == دیالۆگ: ل کۆرسا ئەلمانی | Im Deutschkurs
 d
  Safin: Hallo! Ich bin Safin. Wie heißt du? | سلاڤ! ئەز سەفینم. ناڤێ تە چییە؟
@@ -245,4 +245,4 @@ x sel Wo wohnt Dilin jetzt? (ژ دیالۆگێ) | in Duhok | in Zaxo | *in Köln
 x ord Ich|wohne|jetzt|in|Köln|. | ئەز نوکە ل کۆلنێ دژیم.
 x ord Wie|alt|bist|du|? | ژیێ تە چەندە؟
 x de ناڤێ من ... ە. ئەز ژ کوردستانێ مە. = Ich heiße … . Ich komme aus Kurdistan.
-x match müde=وەستیای; krank=نەخۆش; neu=نوو; klein=بچویک
+x match müde=وەستیای; krank=نەخۆش; neu=نوو; klein=بچووک

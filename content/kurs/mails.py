@@ -31,7 +31,7 @@ PH = dict(de=[('دەستپێک', 'Liebe Dilin, (مێ) · Lieber Zana, (نێر)',
               ('پرسیار', 'When does … start? How much is …?', 'I would like to know …'), ('ل هیڤیا بەرسڤێ', 'Write soon!', 'I look forward to hearing from you.'),
               ('دووماهی', 'Love, · See you soon,', 'Kind regards, · {Yours sincerely,~Sincerely,}')])
 ZEIT = dict(A1='١٥ خولەک · نێزیکی ٣٠ پەیڤ', A2='١٥ خولەک · ٣٠ هەتا ٤٠ پەیڤ', B1='٢٠ هەتا ٢٥ خولەک · نێزیکی ٨٠ هەتا ١٠٠ پەیڤ')
-RULE = dict(de=['پشتی سلاڤێ فاریزە (,) دهێت و رستا ئێکێ ب پیتا بچویک دەست پێ دکەت.', 'هەر سێ خالان بەرسڤ بدە! خالەکا ژ بیرکری = خالێن بەرزە.', 'هەڤال: du, dir, dein. فەرمی: Sie, Ihnen, Ihr.', 'کار ل جهێ دووێ یە: Am Samstag komme ich.'],
+RULE = dict(de=['پشتی سلاڤێ فاریزە (,) دهێت و رستا ئێکێ ب پیتا بچووک دەستپێدکەت.', 'هەر سێ خالان بەرسڤ بدە! خالەکا ژ بیرکری = خالێن بەرزە.', 'هەڤال: du, dir, dein. فەرمی: Sie, Ihnen, Ihr.', 'کار ل جهێ دووێ یە: Am Samstag komme ich.'],
             en=['پشتی سلاڤێ فاریزە (,) دهێت، پاشی رێزەکا نوو.', 'هەر سێ خالان بەرسڤ بدە! خالەکا ژ بیرکری = خالێن بەرزە.', "هەڤال: I'm, can't. فەرمی: I am, cannot.", 'I هەردەم ب پیتا مەزن دهێتە نڤیسین.'])
 
 
@@ -48,7 +48,7 @@ def html(E, mix, kn, qr):
         return '<br>'.join(out)
     o = f'''<section class="fm" id="A7"><h2 class="big">ئیمەیل بۆ ئەزموونێ <small>{"E-Mails schreiben" if L == "de" else "Writing e-mails"}</small></h2>
 <div style="display:flex;gap:6mm;align-items:flex-start"><div style="flex:1"><p>د ئەزموونێ دا ئەرکەک دهێتە دان ب <b>سێ خالان</b>. ل ڤێرێ هەر خالەک ب رەنگەکیە، و د نموونەیێ دا هەر رستە ب رەنگێ خالا خۆیە: <b class="m1">خالا ١</b> · <b class="m2">خالا ٢</b> · <b class="m3">خالا ٣</b>. ب ڤی رەنگی دبینی کیژ رستە بەرسڤا کیژ خالێیە.</p>
-<p><b>چاوا راهێنانێ بکەی؟</b> ١) ئەرکێ بخوینە و نموونەیێ ڤەشێرە. ٢) ئیمەیلا خۆ ل سەر کاغەزێ یان د ئەپی دا بنڤیسە. ٣) پاشی هەڤبەر بکە. دەم: {ZEIT[cfg.LEVEL]}.</p></div><div style="width:25mm;text-align:center;font-size:7.6pt">{qr(cfg.URL + "41")}<br>د ئەپی دا بنڤیسە</div></div>
+<p><b>چاوا راهێنانێ بکەی؟</b> ١) ئەرکێ بخوینە و نموونەیێ ڤەشێرە. ٢) ئیمەیلا خۆ ل سەر کاغەزێ یان د ئەپی دا بنڤیسە. ٣) پاشی بەراورد بکە. دەم: {ZEIT[cfg.LEVEL]}.</p></div><div style="width:25mm;text-align:center;font-size:7.6pt">{qr(cfg.URL + "41")}<br>د ئەپی دا بنڤیسە</div></div>
 <h3><span>رستێن ئامادە</span></h3><table class="n3"><tr><th>بۆ چ؟</th><th>بۆ هەڤالان</th><th>فەرمی</th></tr>''' + ''.join(f'<tr><td>{a}</td><td>{ph(b)}</td><td>{ph(cfg.pick(c))}</td></tr>' for a, b, c in PH[L]) + '</table>'
     o += '<div class="box tip"><b class="t">بیرانین</b>' + '<br>'.join('✓ ' + mix(x) for x in RULE[L]) + '</div></section><section class="fm mls">'
     for i, m in enumerate(ms, 1):

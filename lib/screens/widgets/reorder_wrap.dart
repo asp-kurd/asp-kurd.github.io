@@ -53,7 +53,7 @@ class ReorderWrap extends StatelessWidget {
   }
 }
 
-/// جهێ پەیڤێ د لیستێ دا بگوهۆڕە (to = جهێ نوو؛ length = دوماهیێ)
+/// جهێ پەیڤێ د لیستێ دا بگوهۆڕە (to = جهێ نوو؛ length = دووماهیێ)
 void moveItem(List<int> list, int from, int to) {
   final item = list.removeAt(from);
   list.insert(to > from ? (to - 1).clamp(0, list.length) : to, item);

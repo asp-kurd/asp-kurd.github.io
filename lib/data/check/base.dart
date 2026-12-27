@@ -12,7 +12,7 @@ class Tok {
   Tok shift(int d) => Tok(t.replaceAll('’', "'"), s + d, e + d, w, n);
 }
 
-/// ئێک تێبینی: [k] = یاسا، [s]–[e] = جهـ د تێکستی دا (‎-1 = بێ جهـ)، [fix] = راستکرن، [soft] = «درستە، بەلێ …»
+/// ئێک تێبینی: [k] = یاسا، [s]–[e] = جه د تێکستی دا (‎-1 = بێ جه)، [fix] = راستکرن، [soft] = «دروستە، بەلێ …»
 class Finding {
   final String k;
   final int s, e;

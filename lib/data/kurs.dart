@@ -101,7 +101,11 @@ class KursBook {
   /// فایلا قفلکری و کلیلا وێ
   String get lock => en ? '$id-${Kurs.edition}' : id;
   String get probe => '/$file${level == 'A1' ? '' : '-$level'}${en ? '-${Kurs.edition.toUpperCase()}' : ''}-Probe.pdf';
-  String get pdfName => '$file-$level${en ? '-${Kurs.edition.toUpperCase()}' : ''}.pdf';
+  /// 📚 هەر ئاست دوو کتێبن: A1 = وانێن ١–٢٠، A1.5 = وانێن ٢١–٤٠
+  String half(int n) => n <= 20 ? level : '$level.5';
+  String halfCover(int n) => n <= 20 ? cover : cover.replaceFirst('.webp', '_5.webp');
+  String bin(int n) => '/books/$lock${n <= 20 ? '' : '-5'}.bin';
+  String pdfName(int n) => '$file-${half(n)}${en ? '-${Kurs.edition.toUpperCase()}' : ''}.pdf';
 }
 
 const kursBooks = [

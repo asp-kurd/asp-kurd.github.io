@@ -28,7 +28,7 @@ import 'widgets/speak_check.dart';
 part 'friends_duel.dart';
 part 'friends_items.dart';
 
-/// 👥 هەڤال و تیم — XP یا ڤێ هەفتیێ (ژ دووشەمبیێ، دەمێ بەغدا)
+/// 👥 هەڤال و تیم — XP یا ڤێ حەفتیێ (ژ دووشەمبیێ، دەمێ بەغدا)
 class FriendsScreen extends StatefulWidget {
   final int tab;
   final bool offline;
@@ -174,7 +174,7 @@ class _FriendsScreenState extends State<FriendsScreen> {
       ..._duelPart(),
       const SizedBox(height: 20),
       Row(children: [
-        Expanded(child: Text('ڤێ هەفتیێ', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: AppColors.fg))),
+        Expanded(child: Text('ڤێ حەفتیێ', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: AppColors.fg))),
         Icon(Icons.timer_outlined, size: 17, color: AppColors.fg54),
         const SizedBox(width: 4),
         Text(_left, style: TextStyle(color: AppColors.fg54, fontSize: 13)),
@@ -342,7 +342,7 @@ class _FriendsScreenState extends State<FriendsScreen> {
             const SizedBox(height: 10),
             Text('پێکڤە ب هێزترن', style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900, color: AppColors.fg)),
             const SizedBox(height: 6),
-            Text('تیم ٢–٥ کەسە. XP یا هەمییان پێکڤە کۆم دبیت. ئەگەر هوین گەهشتنە ئارمانجا هەفتیێ، هەر ئێک سندوقەکا دیناران وەردگریت 🎁',
+            Text('تیم ٢–٥ کەسە. XP یا هەمییان پێکڤە کۆم دبیت. ئەگەر هوین گەهشتنە ئارمانجا حەفتیێ، هەر ئێک سندووقەکا دیناران وەردگریت 🎁',
                 textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg60, height: 1.7, fontSize: 15)),
           ]),
         ),
@@ -421,7 +421,7 @@ class _FriendsScreenState extends State<FriendsScreen> {
       ),
       const SizedBox(height: 16),
       BigButton(
-        label: t.claimed ? 'سندوق هاتە وەرگرتن ✓' : (reached ? 'سندوقێ ڤەکە!' : '${kuNum(max(0, t.goal - t.xp))} XP ماینە بۆ سندوقێ'),
+        label: t.claimed ? 'سندووق هاتە وەرگرتن ✓' : (reached ? 'سندووقێ ڤەکە!' : '${kuNum(max(0, t.goal - t.xp))} XP ماینە بۆ سندووقێ'),
         icon: t.claimed ? null : (reached ? Icons.redeem_rounded : Icons.lock_rounded),
         color: AppColors.gold,
         onPressed: t.claimed || !reached || busy != null
@@ -439,7 +439,7 @@ class _FriendsScreenState extends State<FriendsScreen> {
         code: t.code,
         link: s.teamLink,
         share: 'وەرە د تیما «${t.name}» دا ل ASP! ${t.emoji}\n${s.teamLink}\nکۆدێ تیمێ: ${t.code}',
-        hint: 'ئەڤی کۆدی بۆ هەڤالێن خۆ بهنێرە دا بێنە د تیمێ دا.',
+        hint: 'ڤی کۆدی بۆ هەڤالێن خۆ بهنێرە دا بێنە د تیمێ دا.',
       ),
       const SizedBox(height: 14),
       Center(

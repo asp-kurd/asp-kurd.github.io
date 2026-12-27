@@ -83,7 +83,7 @@ class _QuizScreenState extends State<QuizScreen> {
   }
 
   void _prepare() {
-    voice.stopPlayback(); // دەنگێ پرسیارا بەرێ ڕاوەستینە
+    voice.stopPlayback(); // دەنگێ پرسیارا بەرێ راوەستینە
     picked = null;
     checked = false;
     ok = false;

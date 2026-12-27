@@ -8,7 +8,7 @@ bool get speechSupported => globalContext.has('SpeechRecognition') || globalCont
 class SpeechListener {
   JSObject? _rec;
 
-  /// گوهداری دکەت هەتا بکارهێنەر ب دوماهی دئینیت؛ هەمی جۆرێن تێگەهشتنێ ددەتە دەر
+  /// گوهداری دکەت هەتا بکارهێنەر ب دووماهی دئینیت؛ هەمی جۆرێن تێگەهشتنێ ددەتە دەر
   Future<List<String>> listen(String lang, {Duration max = const Duration(seconds: 10)}) {
     final done = Completer<List<String>>();
     final out = <String>[];

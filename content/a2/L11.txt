@@ -11,13 +11,13 @@ an der Kirche vorbei | ئان دێر کیرشە فۆربای | ژ نک کەنی�
 aus dem Haus | ئاوس دێم هاوس | ژ خانی دەر | out of the house | 🏠
 
 @U b | transport | هاتن و چوون | Im Verkehr | In traffic
-der Stau | دێر شتاو | قەرەباڵغیا ترومبێلان | the traffic jam | 🚗 | Auf der Autobahn war ein langer ___. | Stau | Staub; Stuhl | ل سەر رێکا ئۆتۆبانێ قەرەباڵغیەکا درێژ هەبوو.
-der Unfall | دێر ئونفال | رووداو (تێکدان) | the accident | 💥 | Es gab einen ___ an der Kreuzung. | Unfall | Umfall; Anfall | ل چوارڕێیانێ رووداوەک هەبوو.
-die Kreuzung | دی کرۆیتسونگ | چوارڕێیان | the crossroads | ✖️
+der Stau | دێر شتاو | قەرەبالغیا ترومبێلان | the traffic jam | 🚗 | Auf der Autobahn war ein langer ___. | Stau | Staub; Stuhl | ل سەر رێکا ئۆتۆبانێ قەرەبالغیەکا درێژ هەبوو.
+der Unfall | دێر ئونفال | رویدان (تێکدان) | the accident | 💥 | Es gab einen ___ an der Kreuzung. | Unfall | Umfall; Anfall | ل چارڕێیانێ رویدانەک هەبوو.
+die Kreuzung | دی کرۆیتسونگ | چارڕێیان | the crossroads | ✖️
 tanken | تانکن | بەنزین تێکرن | to fill up (fuel) | ⛽ | Ich muss noch ___, der Tank ist fast leer. | tanken | tanzen; danken | دڤێت بەنزین تێکەم، تەنکی نێزیکی ڤالا بوو.
-der Führerschein | دێر فیورەرشاین | مۆلەتا لێخوڕینێ | the driving licence | 🪪
+der Führerschein | دێر فیورەرشاین | مۆلەتا هاژۆتنێ | the driving licence | 🪪
 bremsen | برێمزن | راگرتن (فرێن) | to brake | 🛑
-Er ist zu schnell gefahren. | ئێر ئیست تسوو شنێل گەفارن | ئەو گەلەک ب لەز لێخوڕی. | He drove too fast. | 🏎️
+Er ist zu schnell gefahren. | ئێر ئیست تسوو شنێل گەفارن | ئەو گەلەک ب لەز هاژۆت. | He drove too fast. | 🏎️
 Ich habe einen Strafzettel bekommen. | ئیش هابە ئاینن شترافتسێتل بەکۆمن | من پسوولەیا سزایێ (غەرامە) وەرگرت. | I got a ticket (fine). | 🧾
 
 @U c | weather | کەش ل سەر رێکێ | Wetter unterwegs | Weather on the road
@@ -26,29 +26,29 @@ das Gewitter | داس گەڤیتەر | باران و برووسک | the thunders
 der Sturm | دێر شتورم | بڕووبا | the storm | 🌪️
 Glatteis | گلاتئایس | قەشا ل سەر رێکێ | black ice | 🧊 | Vorsicht, die Straße ist glatt! Es gibt ___. | Glatteis | Glas; Eiscreme | ئاگەهدار بە، رێک یا شەمتۆکە! قەشا هەیە.
 Es ist sehr heiß, deshalb trinke ich viel. | ئێس ئیست زێر هایس، دێسهالب ترینکە ئیش فیل | گەلەک گەرمە، لەوما ئەز گەلەک ڤەدخۆم. | It's very hot, so I drink a lot. | 🥵 | Es ist sehr heiß, ___ trinke ich viel. | deshalb | trotzdem; weil | گەلەک گەرمە، لەوما ئەز گەلەک ڤەدخۆم.
-Der Zug hat Verspätung, deshalb komme ich später. | دێر تسووگ هات فێرشپێتونگ، دێسهالب کۆمە ئیش شپێتەر | شەمەندەفەر دەرەنگ کەفتییە، لەوما ئەز دێ پاشی هێم. | The train is late, so I'll come later. | 🚆 | Der Zug hat Verspätung, deshalb ___ ich später. | komme | kommen; ich komme | شەمەندەفەر دەرەنگ کەفتییە، لەوما ئەز دێ پاشی هێم.
+Der Zug hat Verspätung, deshalb komme ich später. | دێر تسووگ هات فێرشپێتونگ، دێسهالب کۆمە ئیش شپێتەر | شەمەندەفەر درەنگ کەفتییە، لەوما ئەز دێ پاشی هێم. | The train is late, so I'll come later. | 🚆 | Der Zug hat Verspätung, deshalb ___ ich später. | komme | kommen; ich komme | شەمەندەفەر درەنگ کەفتییە، لەوما ئەز دێ پاشی هێم.
 Die Straße ist gesperrt. | دی شتراسە ئیست گەشپێرت | رێک یا گرتییە. | The road is closed. | 🚧
 Fahr vorsichtig! | فار فۆرزیشتیش | ب هشیاری لێبخوڕە! | Drive carefully! | ⚠️
 
 @U d | city | ئامرازێن هاتن و چوونێ | Verkehrsmittel | Means of transport
-das Flugzeug | داس فلووگتسۆیگ | فرۆکە | the plane | ✈️
+das Flugzeug | داس فلووگتسۆیگ | فڕۆکە | the plane | ✈️
 der Abflug | دێر ئاپفلووگ | فڕین (دەرکەفتن) | the departure | 🛫 | Der ___ ist um 14 Uhr. | Abflug | Ausflug; Abfall | فڕین دەمژمێر ١٤ یە.
 die Landung | دی لاندونگ | نیشتن | the landing | 🛬
 das Moped | داس مۆپێت | ماتۆرسکیلا بچووک | the moped | 🛵
 die Fahrkarte | دی فارکارتە | بلیتا هاتن و چوونێ | the ticket | 🎫 | Ich kaufe eine ___ am Automaten. | Fahrkarte | Fahrplan; Landkarte | ئەز بلیتەکێ ژ ئامیرێ دکڕم.
 umsteigen | ئومشتایگن | گوهۆڕینا پاسێ / شەمەندەفەرێ | to change (trains) | 🔁 | In Frankfurt muss ich ___. | umsteigen | aussteigen; einsteigen | ل فرانکفۆرتێ دڤێت ئەز شەمەندەفەرێ بگوهۆڕم.
-Fahren Sie mit der U-Bahn bis zur Endstation. | فارن زی میت دێر ئوو-بان بیس تسور ئێنتشتاتسیۆن | ب مێترۆیێ هەتا وێستگەها دوماهیێ بچن. | Take the underground to the last stop. | 🚇
-Ich fahre lieber mit dem Rad als mit dem Auto. | ئیش فارە لیبەر میت دێم رات ئالس میت دێم ئاوتۆ | ئەز پتر حەز دکەم ب پایسکیلێ بچم نەک ب ترومبێلێ. | I prefer cycling to driving. | 🚲
+Fahren Sie mit der U-Bahn bis zur Endstation. | فارن زی میت دێر ئوو-بان بیس تسور ئێنتشتاتسیۆن | ب مێترۆیێ هەتا وێستگەها دووماهیێ بچن. | Take the underground to the last stop. | 🚇
+Ich fahre lieber mit dem Rad als mit dem Auto. | ئیش فارە لیبەر میت دێم رات ئالس میت دێم ئاوتۆ | ئەز پتر حەز دکەم ب پایسکلێ بچم نە ب ترومبێلێ. | I prefer cycling to driving. | 🚲
 
 @D رێک بەرزەکر
 Tourist: Entschuldigung, wie komme ich zum Museum? || ببوورە، ئەز چاوا دگەهمە مۆزەخانێ؟
-Frau: Das ist nicht weit. Gehen Sie hier geradeaus bis zur Ampel. || نە دویرە. ل ڤێرێ راست بچن هەتا گلۆپا ترافیکێ.
+Frau: Das ist nicht weit. Gehen Sie hier geradeaus bis zur Ampel. || دوور نینە. ل ڤێرێ راست بچن هەتا گلۆپا ترافیکێ.
 Tourist: Und dann? || و پاشی؟
 Frau: Dann links und über die Brücke. Danach immer am Fluss entlang. || پاشی بۆ چەپێ و ل سەر پرێ را. پاشی هەردەم ب درێژاهیا رووباری.
 Tourist: Muss ich durch den Park gehen? || دڤێت ب ناڤ پارکێ را بچم؟
-Frau: Ja, das ist der kürzeste Weg. Das Museum ist gegenüber vom Rathaus. || بەلێ، ئەڤە رێکا هەری کورتە. مۆزەخانە بەرانبەر شارەوانیێ یە.
-Tourist: Vielen Dank! Ich habe mich total verlaufen, deshalb frage ich. || گەلەک سوپاس! من رێک بەرزە کربوو، لەوما من پسیار کر.
-Frau: Kein Problem. Viel Spaß im Museum! || چ کێشە نینە. ل مۆزەخانێ خۆش ببیت!
+Frau: Ja, das ist der kürzeste Weg. Das Museum ist gegenüber vom Rathaus. || بەلێ، ئەڤە رێکا هەرە کورتە. مۆزەخانە بەرانبەر شارەوانیێ یە.
+Tourist: Vielen Dank! Ich habe mich total verlaufen, deshalb frage ich. || گەلەک سوپاس! من رێک بەرزە کربوو، لەوما من پرسیار کر.
+Frau: Kein Problem. Viel Spaß im Museum! || چ کێشە نینە. ل مۆزەخانێ خۆشیێ ببینە!
 
 @G 🧭 | Lokale Präpositionen | پێشگرێن جهی
 E: aus, von (woher?); an … vorbei, bis zu, durch, entlang, gegenüber, über, um … herum (wo/wohin?). || aus, von = ژ (ژ کیڤە؟). an … vorbei = ژ نک … دەرباز. bis zu = هەتا. durch = ب ناڤ … را. entlang = ب درێژاهیا. gegenüber = بەرانبەر. über = ل سەر … را. um … herum = ل دۆر.
@@ -67,7 +67,7 @@ X: Wir laufen um den See herum. || ئەم ل دۆر گۆلێ دگەڕین.
 T: zu + der = zur, zu + dem = zum, von + dem = vom. || zu + der = zur، zu + dem = zum، von + dem = vom.
 P: Geh ___ den Park. (ب ناڤ … را) || ب ناڤ پارکێ را بچە. || durch || Geh durch den Park. || ب ناڤ پارکێ را بچە.
 P: Das Café ist ___ der Post. (بەرانبەر) || کافێ بەرانبەر پۆستێ یە. || gegenüber || Das Café ist gegenüber der Post. || کافێ بەرانبەر پۆستێ یە.
-P: Fahren Sie ___ Kreuzung. (هەتا) || هەتا چوارڕێیانێ بچن. || bis zur || Fahren Sie bis zur Kreuzung. || هەتا چوارڕێیانێ بچن.
+P: Fahren Sie ___ Kreuzung. (هەتا) || هەتا چارڕێیانێ بچن. || bis zur || Fahren Sie bis zur Kreuzung. || هەتا چارڕێیانێ بچن.
 
 @G ➡️ | deshalb | لەوما (deshalb)
 E: „deshalb“ nennt eine Folge. Es steht auf Position 1 oder 3; danach kommt das Verb. || «deshalb» = لەوما (ئەنجام). ل جهێ ئێکێ یان سێیێ، پاشی کار دهێت.
@@ -76,10 +76,10 @@ R: Es regnet, | deshalb nehme | ich den Bus.
 R: Ich bin krank, | deshalb bleibe | ich zu Hause.
 R: Er hat keinen Führerschein, | deshalb fährt | er Rad.
 X: Ich habe Hunger, deshalb koche ich jetzt. || ئەز برسیمە، لەوما نوکە خوارنێ چێدکەم.
-X: Es gab einen Stau. Deshalb bin ich zu spät gekommen. || قەرەباڵغی هەبوو. لەوما ئەز دەرەنگ هاتم.
+X: Es gab einen Stau. Deshalb bin ich zu spät gekommen. || قەرەبالغی هەبوو. لەوما ئەز درەنگ هاتم.
 X: Sie lernt Deutsch, deshalb besucht sie einen Kurs. || ئەو ئەلمانی فێر دبیت، لەوما دچیتە خولەکێ.
-T: weil = Grund (Verb am Ende); deshalb = Folge (Verb direkt danach). || weil = چونکی (کار ل دوماهیێ)؛ deshalb = لەوما (کار دەستبەجه).
-P: Der Bus kommt nicht. Ich gehe zu Fuß. || پاس نائێت. ئەز ب پێیان دچم. || deshalb || Der Bus kommt nicht, deshalb gehe ich zu Fuß. || پاس نائێت، لەوما ئەز ب پێیان دچم.
+T: weil = Grund (Verb am Ende); deshalb = Folge (Verb direkt danach). || weil = چونکی (کار ل دووماهیێ)؛ deshalb = لەوما (کار دەستبەجێ).
+P: Der Bus kommt nicht. Ich gehe zu Fuß. || پاس ناهێت. ئەز ب پێیان دچم. || deshalb || Der Bus kommt nicht, deshalb gehe ich zu Fuß. || پاس ناهێت، لەوما ئەز ب پێیان دچم.
 P: Ich habe kein Geld. Ich kaufe nichts. || پارێن من نینن. ئەز چ ناکڕم. || deshalb || Ich habe kein Geld, deshalb kaufe ich nichts. || پارێن من نینن، لەوما ئەز چ ناکڕم.
 P: Es ist Glatteis. Wir fahren langsam. || قەشا ل سەر رێکێ هەیە. ئەم هێدی دچین. || deshalb || Es ist Glatteis, deshalb fahren wir langsam. || قەشا هەیە، لەوما ئەم هێدی دچین.
 
@@ -92,7 +92,7 @@ R: die Sonne | sonnig
 R: der Regen | regnerisch
 R: die Praxis | praktisch
 X: Das Wasser ist hier nicht trinkbar. || ئاڤا ڤێرێ بۆ ڤەخوارنێ نینە.
-X: Morgen wird es sonnig. || سبەی دێ رۆژ هەبیت.
+X: Morgen wird es sonnig. || سوبەهی دێ رۆژ هەبیت.
 X: Das Wetter ist heute windig. || ئەڤرۆ با یا هەی.
 P: Man kann den Pilz essen. Er ist ___. || مرۆڤ دشێت ڤێ کارکێ بخۆت. || -bar || Er ist essbar. || دهێتە خوارن.
 P: Heute scheint die Sonne. Es ist ___. || ئەڤرۆ رۆژ هەیە. || -ig || Es ist sonnig. || رۆژ هەیە.

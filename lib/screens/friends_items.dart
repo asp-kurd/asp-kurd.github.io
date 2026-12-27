@@ -1,6 +1,6 @@
 part of 'friends_screen.dart';
 
-// ❓ پرسیار · 🧊 قەشا · 🎭 دیالۆگ — د ناڤبەرا دو هەڤالان دا
+// ❓ پرسیار · 🧊 قەشا · 🎭 دیالۆگ — د ناڤبەرا دوو هەڤالان دا
 
 extension _ItemsUi on _FriendsScreenState {
   AppLanguage get _target => ProgressService.instance.targetLang;
@@ -17,9 +17,9 @@ extension _ItemsUi on _FriendsScreenState {
           else if (i.kind == 'duo' && i.myDone && i.itsDone)
             _card(i, '🎭', 'دیالۆگا هەوە تەمام بوو!', '\u2066+${Cfg.i('duo_reward')}\u2069 دینار بۆ تە', 'وەربگرە', () => _collect(i))
           else if (i.kind == 'duo' && !i.myDone)
-            _card(i, '🎭', '${i.who.name} ڕۆلا خۆ خواند', 'نوکە نۆرا تە یە', 'دەستپێکە', () => _duo(i))
+            _card(i, '🎭', '${i.who.name} رۆلا خۆ خواند', 'نوکە نۆرا تە یە', 'دەستپێکە', () => _duo(i))
           else if (i.kind == 'duo')
-            _card(i, '🎭', 'ل هیڤیا ${i.who.name}', 'تە ڕۆلا خۆ خواند. نوکە نۆرا وی/وێ یە', null, null),
+            _card(i, '🎭', 'ل هیڤیا ${i.who.name}', 'تە رۆلا خۆ خواند. نوکە نۆرا وی/وێ یە', null, null),
       ];
 
   Widget _card(FriendItem i, String e, String t, String sub, String? btn, VoidCallback? onTap) => Appear(
@@ -61,7 +61,7 @@ extension _ItemsUi on _FriendsScreenState {
 
   Future<void> _takeGift(FriendItem i) async {
     if (RewardsService.instance.freezes >= RewardsService.maxFreezes) {
-      return _toast('تە ${kuNum(RewardsService.maxFreezes)} قەشا هەنە. دەمێ جهـ هەبوو، وەربگرە.', bad: true);
+      return _toast('تە ${kuNum(RewardsService.maxFreezes)} قەشا هەنە. دەمێ جه هەبوو، وەربگرە.', bad: true);
     }
     await _run('i${i.id}', () async {
       final (e, _) = await s.doneItem(i.id, true);
@@ -112,7 +112,7 @@ extension _ItemsUi on _FriendsScreenState {
     switch (kind) {
       case 'gift':
         if (!proGate(context, RewardsService.freezeOpen)) return;
-        if (RewardsService.instance.freezes < 1) return _toast('تە چ قەشا نینن. ل دووکانێ دشێی بکڕی.', bad: true);
+        if (RewardsService.instance.freezes < 1) return _toast('تە چ قەشا نینن. ل دکانێ دشێی بکڕی.', bad: true);
         final y = await showDialog<bool>(
           context: context,
           builder: (c) => Directionality(
@@ -156,7 +156,7 @@ extension _ItemsUi on _FriendsScreenState {
               height: MediaQuery.sizeOf(c).height * .72,
               child: ListView(padding: const EdgeInsets.all(18), children: [
                 Text('کیژ دیالۆگ دگەل ${b.name}؟', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: AppColors.fg)),
-                Text('تو ڕۆلا ئێکێ دخوینی، و پاشی ${b.name} یا دووێ.', style: TextStyle(color: AppColors.fg60, height: 1.6)),
+                Text('تو رۆلا ئێکێ دخوینی، و پاشی ${b.name} یا دووێ.', style: TextStyle(color: AppColors.fg60, height: 1.6)),
                 const SizedBox(height: 10),
                 for (final j in jobs)
                   Padding(
@@ -331,7 +331,7 @@ class _AskSheetState extends State<_AskSheet> {
   }
 }
 
-/// 🎭 دیالۆگ دگەل هەڤالی: ڕێزێن وی ب دەنگێ ئەپێ، یێن من ئەز دبێژم. دزڤڕینیت true دەمێ تەمام بوو
+/// 🎭 دیالۆگ دگەل هەڤالی: رێزێن وی ب دەنگێ ئەپێ، یێن من ئەز دبێژم. دزڤڕینیت true دەمێ تەمام بوو
 class DuoScreen extends StatefulWidget {
   final JobInfo job;
   final int role; // 0 = ئاخفتنکەرێ ئێکێ

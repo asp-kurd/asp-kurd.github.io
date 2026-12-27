@@ -35,7 +35,7 @@ class SpellDiff extends StatelessWidget {
     );
   }
 
-  /// پیتێن هەڤبەش ب ڕەنگێ ئاسایی، یێن جودا ب سۆر (یا تە) یان کەسک (یا دروست)
+  /// پیتێن هەڤبەش ب رەنگێ ئاسایی، یێن جودا ب سۆر (یا تە) یان کەسک (یا دروست)
   static List<TextSpan> _spans(String a, String b, {required bool wrongSide}) {
     final base = TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: AppColors.fg);
     final bad = TextStyle(

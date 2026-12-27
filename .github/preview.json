@@ -1,114 +1,19 @@
 [
  [
-  "r9",
-  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=dark&quiet=1&n=9",
+  "b1",
+  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=dark&quiet=1",
   [
    [
     "wait",
-    5
-   ],
-   [
-    "click",
-    200,
-    310
-   ],
-   [
-    "wait",
-    3
+    6
    ],
    [
     "shot",
     "a"
    ],
    [
-    "wait",
-    12
-   ],
-   [
-    "shot",
-    "b"
-   ],
-   [
-    "wait",
-    25
-   ],
-   [
-    "shot",
-    "c"
-   ],
-   [
-    "wait",
-    25
-   ],
-   [
-    "shot",
-    "d"
-   ]
-  ]
- ],
- [
-  "r4",
-  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=light&quiet=1&n=e8",
-  [
-   [
-    "wait",
-    5
-   ],
-   [
-    "click",
-    200,
-    330
-   ],
-   [
-    "wait",
-    4
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "wait",
-    30
-   ],
-   [
-    "shot",
-    "b"
-   ],
-   [
-    "wait",
-    30
-   ],
-   [
-    "shot",
-    "c"
-   ],
-   [
-    "wait",
-    25
-   ],
-   [
-    "shot",
-    "d"
-   ]
-  ]
- ],
- [
-  "q2",
-  "b=2q&theme=dark&quiet=1",
-  [
-   [
-    "wait",
-    7
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "click",
-    200,
-    330
+    "wheel",
+    900
    ],
    [
     "wait",
@@ -119,13 +24,12 @@
     "b"
    ],
    [
-    "click",
-    200,
-    820
+    "wheel",
+    2300
    ],
    [
     "wait",
-    3
+    1
    ],
    [
     "shot",
@@ -134,83 +38,16 @@
   ]
  ],
  [
-  "q1",
-  "b=e1q&theme=light&quiet=1",
+  "b2",
+  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=light&quiet=1&n=22",
   [
    [
     "wait",
-    7
+    6
    ],
    [
     "shot",
     "a"
-   ],
-   [
-    "click",
-    200,
-    330
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "click",
-    200,
-    820
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "b"
-   ],
-   [
-    "click",
-    200,
-    820
-   ],
-   [
-    "wait",
-    2
-   ],
-   [
-    "shot",
-    "c"
-   ],
-   [
-    "click",
-    200,
-    330
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "click",
-    200,
-    820
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "d"
-   ]
-  ]
- ],
- [
-  "t9",
-  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=dark&quiet=1&n=8",
-  [
-   [
-    "wait",
-    5
    ],
    [
     "click",
@@ -219,54 +56,25 @@
    ],
    [
     "wait",
-    3
-   ],
-   [
-    "click",
-    215,
-    820
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "click",
-    170,
-    820
-   ],
-   [
-    "wait",
     4
    ],
    [
     "shot",
     "b"
-   ],
+   ]
+  ]
+ ],
+ [
+  "b3",
+  "b=3&theme=light&quiet=1",
+  [
    [
     "wait",
-    8
+    7
    ],
    [
     "shot",
-    "c"
-   ],
-   [
-    "click",
-    170,
-    820
-   ],
-   [
-    "wait",
-    5
-   ],
-   [
-    "shot",
-    "d"
+    "a"
    ]
   ]
  ]

@@ -83,24 +83,24 @@ const _de = <_Group>[
   _Group({'kühlschrank': ''}),
   // ───── نێزیک بەلێ نە ئێک تشت ➔ ئامۆژگاری ─────
   _Group({'mütze': '', 'hut': ''},
-      near: true, explain: '«Hut» کولاڤەکا ڕەقە ب لێڤ (شەپقە)؛ «Mütze» کولاڤەکا نەرمە (یا هریێ یان یا وەرزشێ).'),
+      near: true, explain: '«Hut» کولاڤەکا رەقە ب لێڤ (شەپقە)؛ «Mütze» کولاڤەکا نەرمە (یا هریێ یان یا وەرزشێ).'),
   _Group({'jacke': '', 'mantel': ''}, near: true, explain: '«Jacke» چاکێتە (کورتە)؛ «Mantel» قاپووتە (درێژە).'),
   _Group({'tasse': '', 'glas': '', 'becher': ''},
       near: true, explain: '«Tasse» کوپە (فنجان، بۆ چا و قەهوێ)؛ «Glas» پەرداخا شووشەیێ یە؛ «Becher» کوپا مەزنە بێ دەستک.'),
   _Group({'stuhl': '', 'sessel': ''}, near: true, explain: '«Stuhl» کورسیەکا سادەیە؛ «Sessel» کورسیەکا نەرمە (قەنەفا ئێک کەسی).'),
-  _Group({'schrank': '', 'regal': ''}, near: true, explain: '«Schrank» دۆلابە (دەرگەهـ هەنە)؛ «Regal» رەفە (ڤەکرییە).'),
+  _Group({'schrank': '', 'regal': ''}, near: true, explain: '«Schrank» دۆلابە (دەرگەه هەنە)؛ «Regal» رەفە (ڤەکرییە).'),
   _Group({'gewitter': '', 'sturm': ''}, near: true, explain: '«Gewitter» باران و برووسکە؛ «Sturm» بایێ دژوارە.'),
   _Group({'urlaub': '', 'ferien': ''},
-      near: true, explain: '«Urlaub» مۆلەتا کاری یە؛ «Ferien» بێهنڤەدانا قوتابخانێ یان زانکۆیێ یە.'),
+      near: true, explain: '«Urlaub» مۆلەتا کارییە؛ «Ferien» بێهنڤەدانا قوتابخانێ یان زانکۆیێ یە.'),
   _Group({'moped': '', 'roller': '', 'motorroller': ''},
       near: true, explain: '«Moped» ماتۆرەکا بچووکە ب پێدالان؛ «Roller» ڤێسپایە (ماتۆرا ب جهێ پێیان).'),
   _Group({'kuchen': '', 'torte': ''}, near: true, explain: '«Kuchen» کێکە (سادە)؛ «Torte» کێکا ب کرێم و چەند قاتە (یا جەژنان).'),
   _Group({'brot': '', 'brötchen': ''}, near: true, explain: '«Brot» نانە (مەزن)؛ «Brötchen» نانێ بچووکە (سەموون).'),
-  _Group({'lampe': '', 'licht': ''}, near: true, explain: '«Lampe» ئامیرێ چرایێ یە؛ «Licht» رۆناهی یە.'),
-  _Group({'wohnung': '', 'haus': ''}, near: true, explain: '«Wohnung» شوقەیە (د ئاڤاهیەکێ دا)؛ «Haus» خانیەکێ ب تنێ یە.'),
+  _Group({'lampe': '', 'licht': ''}, near: true, explain: '«Lampe» ئامیرێ چرایێ یە؛ «Licht» رۆناهییە.'),
+  _Group({'wohnung': '', 'haus': ''}, near: true, explain: '«Wohnung» شوقەیە (د ئاڤاهیەکێ دا)؛ «Haus» خانیەکێ بتنێ یە.'),
   _Group({'straße': '', 'weg': ''}, near: true, explain: '«Straße» جادەیە؛ «Weg» رێکە (هەر رێکەک، یان رێکا پیادان).'),
   _Group({'termin': '', 'verabredung': ''},
-      near: true, explain: '«Termin» ژڤانێ فەرمی یە (نۆژدار، کار)؛ «Verabredung» ژڤانە دگەل هەڤالان.'),
+      near: true, explain: '«Termin» ژڤانێ فەرمییە (نوژدار، کار)؛ «Verabredung» ژڤانە دگەل هەڤالان.'),
   _Group({'anrufen': '', 'telefonieren': ''},
       near: true, explain: '«anrufen» = تەلەفۆنێ بۆ کەسەکی کرن؛ «telefonieren» = ب تەلەفۆنێ ئاخفتن.'),
   _Group({'kaufen': '', 'einkaufen': ''}, near: true, explain: '«kaufen» = تشتەکی کڕین؛ «einkaufen» = بازارکرن (چەند تشت).'),
@@ -134,7 +134,7 @@ const _en = <_Group>[
   _Group({'hat': '', 'cap': ''}, near: true, explain: '«hat» کولاڤا ب لێڤ (شەپقە)؛ «cap» کولاڤا ب سیبەرێ (کاسکێت).'),
   _Group({'jacket': '', 'coat': ''}, near: true, explain: '«jacket» چاکێتە (کورتە)؛ «coat» قاپووتە (درێژە).'),
   _Group({'cup': '', 'glass': '', 'mug': ''}, near: true, explain: '«cup» کوپە (فنجان)؛ «glass» پەرداخا شووشەیێ؛ «mug» کوپا مەزن.'),
-  _Group({'chair': '', 'armchair': ''}, near: true, explain: '«chair» کورسیە؛ «armchair» کورسیا نەرمە (قەنەفا ئێک کەسی).'),
+  _Group({'chair': '', 'armchair': ''}, near: true, explain: '«chair» کورسییە؛ «armchair» کورسیا نەرمە (قەنەفا ئێک کەسی).'),
   _Group({'sorry': '', 'excuse me': ''},
       near: true, explain: '«excuse me» = ببوورە (بۆ داخوازێ)؛ «sorry» = ببوورە (بۆ خەلەتیێ / مخابن).'),
   _Group({'call': '', 'phone': ''}, near: true, explain: 'هەردوو = تەلەفۆن کرن؛ «call» بەربەلاڤترە.'),
@@ -203,13 +203,13 @@ AnswerResult judgeAnswer(String given, String expected, AppLanguage lang, {bool 
   final alts = expected.split(RegExp(r'\s+/\s+|\s+–\s+')).map(_norm).where((e) => e.isNotEmpty).toList();
   final best = expected.split(RegExp(r'\s+/\s+')).first.trim();
   if (alts.contains(g) || _norm(expected) == g) {
-    // 🔠 ئەلمانی: ناڤ ب پیتا مەزن دەست پێ دکەن (Kino نە kino)
+    // 🔠 ئەلمانی: ناڤ ب پیتا مەزن دەستپێدکەن (Kino نە kino)
     if (typed && lang == AppLanguage.german) {
       final caps = _capFixes(given, best);
       if (caps.isNotEmpty) {
         return AnswerResult(
             Verdict.close,
-            tr(ui, 'دروستە ✅ — بەلێ ل ئەلمانی ناڤ ب پیتا مەزن دەست پێ دکەن: ${caps.map((f) => '«${f.$2}»').join(' · ')}',
+            tr(ui, 'دروستە ✅ — بەلێ ل ئەلمانی ناڤ ب پیتا مەزن دەستپێدکەن: ${caps.map((f) => '«${f.$2}»').join(' · ')}',
                 'Richtig ✅ — aber Nomen schreibt man groß: ${caps.map((f) => '„${f.$2}“').join(' · ')}',
                 'Correct ✅ — but German nouns start with a capital letter: ${caps.map((f) => '“${f.$2}”').join(' · ')}'),
             caps);

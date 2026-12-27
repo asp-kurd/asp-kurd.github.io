@@ -317,6 +317,7 @@ class _KursScreenState extends State<KursScreen> {
                 style: TextStyle(fontSize: 14.5, height: 1.6, color: AppColors.fg70)),
             const SizedBox(height: 10),
             BookDownload(key: ValueKey(Kurs.book.lock)),
+            if (Books.open(Kurs.book.lock)) ...[const SizedBox(height: 8), BookDownload(key: ValueKey('${Kurs.book.lock}-5'), n: 21)],
           ]),
         ),
       ]);
@@ -341,7 +342,7 @@ class _KursScreenState extends State<KursScreen> {
               alignment: Alignment.center,
               child: Column(children: [
                 Text(l, style: TextStyle(fontSize: 19, height: 1.3, fontWeight: FontWeight.w900, color: on ? AppColors.goldText : (b == null ? AppColors.fg38 : AppColors.fg))),
-                Text(b == null ? tr(_ui, 'زوو دێ ئێت', 'Kommt bald', 'Coming soon') : (on ? tr(_ui, 'ئەڤ کتێبە', 'Dieses Buch', 'This book') : tr(_ui, 'ڤەکە', 'Öffnen', 'Open')),
+                Text(b == null ? tr(_ui, 'زوو دێ هێت', 'Kommt bald', 'Coming soon') : (on ? tr(_ui, 'ئەڤ کتێبە', 'Dieses Buch', 'This book') : tr(_ui, 'ڤەکە', 'Öffnen', 'Open')),
                     style: TextStyle(fontSize: 12.5, color: AppColors.fg60)),
               ]),
             );
@@ -478,7 +479,7 @@ class _KursScreenState extends State<KursScreen> {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(tr(_ui, 'ئیمەیل بۆ ئەزموونێ', 'E-Mails für die Prüfung', 'E-mails for the exam'), style: const TextStyle(fontFamily: 'Sarchia', fontSize: 19, fontWeight: FontWeight.w900, color: Colors.white)),
             const SizedBox(height: 2),
-            Text(d == 0 ? tr(_ui, '${_ar(n)} ئەرک: بنڤیسە و هەڤبەر بکە', '$n Aufgaben: schreiben und vergleichen', '$n tasks: write and compare') : tr(_ui, '${_ar(d)} ژ ${_ar(n)} ئەرکان تەمامن', '$d von $n fertig', '$d of $n done'),
+            Text(d == 0 ? tr(_ui, '${_ar(n)} ئەرک: بنڤیسە و بەراورد بکە', '$n Aufgaben: schreiben und vergleichen', '$n tasks: write and compare') : tr(_ui, '${_ar(d)} ژ ${_ar(n)} ئەرکان تەمامن', '$d von $n fertig', '$d of $n done'),
                 style: const TextStyle(color: Color(0xE6FFFFFF), fontSize: 14, height: 1.5, fontWeight: FontWeight.w700)),
           ]),
         ),
@@ -487,10 +488,28 @@ class _KursScreenState extends State<KursScreen> {
     );
   }
 
+  /// 📚 سەرێ هەر کتێبەکێ: A1 (وانە ١–٢٠) · A1.5 (وانە ٢١–٤٠)
+  Widget _half(int n) => Container(
+        margin: const EdgeInsets.only(top: 16, bottom: 6),
+        padding: const EdgeInsets.all(10),
+        decoration: BoxDecoration(color: AppColors.gold.withValues(alpha: .13), borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.gold, width: 1.4)),
+        child: Row(children: [
+          ClipRRect(borderRadius: BorderRadius.circular(6), child: Image.asset(Kurs.book.halfCover(n), width: 46, height: 65, fit: BoxFit.cover)),
+          const SizedBox(width: 13),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(tr(_ui, 'کتێبا \u2066${Kurs.book.half(n)}\u2069', 'Buch ${Kurs.book.half(n)}', 'Book ${Kurs.book.half(n)}'), style: TextStyle(fontFamily: 'Sarchia', fontSize: 20, fontWeight: FontWeight.w900, color: AppColors.goldText)),
+              Text(n == 1 ? tr(_ui, 'وانە ١–٢٠', 'Lektionen 1–20', 'Lessons 1–20') : tr(_ui, 'وانە ٢١–٤٠', 'Lektionen 21–40', 'Lessons 21–40'), style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.fg70)),
+            ]),
+          ),
+        ]),
+      );
+
   List<Widget> _list() {
     final p = Kurs.plan, today = Kurs.day;
     return [
       for (final l in Kurs.lessons) ...[
+        if (l.n == 1 || l.n == 21) _half(l.n),
         if (l.n == 1 || (Kurs.lessons[l.n - 2].review))
           Padding(
             padding: const EdgeInsets.only(top: 10, bottom: 8),
@@ -540,27 +559,30 @@ class _KursScreenState extends State<KursScreen> {
 
 /// ⬇️ PDF: بۆ Pro کتێبا تەمام (کلیل ژ سێرڤەری)، بۆ هەمییان نموونەیا بێ پارە
 class BookDownload extends StatefulWidget {
-  const BookDownload({super.key});
+  /// وانەیەک ژ وێ کتێبێ: ١ ➔ A1، ٢١ ➔ A1.5
+  final int n;
+  const BookDownload({super.key, this.n = 1});
+  static final fertig = ValueNotifier<String>(''); // کیژ PDF نوکە بەرهەڤە (تنێ ئێک)
   @override
   State<BookDownload> createState() => _BookDownloadState();
 }
 
 class _BookDownloadState extends State<BookDownload> {
   int? pct; // null = راوەستیای
-  bool ready = false;
+  String get id => Kurs.book.bin(widget.n);
+  bool get ready => BookDownload.fertig.value == id;
 
   Future<void> _get() async {
     if (pct != null) return;
     if (ready) return saveLockedBook();
+    BookDownload.fertig.value = '';
     setState(() => pct = 0);
     final (key, err) = await Backend.instance.bookKey(Kurs.book.lock);
     var r = err ?? 'net';
-    if (key != null) r = await loadLockedBook('/books/${Kurs.book.lock}.bin', key, Kurs.book.pdfName, (p) => mounted ? setState(() => pct = p) : null);
+    if (key != null) r = await loadLockedBook(id, key, Kurs.book.pdfName(widget.n), (p) => mounted ? setState(() => pct = p) : null);
     if (!mounted) return;
-    setState(() {
-      pct = null;
-      ready = r == 'ok';
-    });
+    if (r == 'ok') BookDownload.fertig.value = id;
+    setState(() => pct = null);
     if (r == 'ok') return;
     if (r == 'pro') {
       bookGate(context, false);
@@ -589,16 +611,16 @@ class _BookDownloadState extends State<BookDownload> {
       );
 
   @override
-  Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+  Widget build(BuildContext context) => ValueListenableBuilder(valueListenable: BookDownload.fertig, builder: (context, _, __) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         if (Books.open(Kurs.book.lock))
           _btn(ready ? Icons.save_alt_rounded : Icons.download_rounded,
-              ready ? tr(_ui, 'بەرهەڤە: پاشەکەفت بکە', 'Fertig: jetzt sichern', 'Ready: save it') : tr(_ui, 'کتێبێ داگرە (PDF، ~١٢ MB)', 'Buch laden (PDF, ~12 MB)', 'Download (PDF, ~12 MB)'), _get)
+              ready ? tr(_ui, 'بەرهەڤە: پاشەکەفت بکە', 'Fertig: jetzt sichern', 'Ready: save it') : tr(_ui, 'کتێبا \u2066${Kurs.book.half(widget.n)}\u2069 داگرە (PDF)', '${Kurs.book.half(widget.n)} laden (PDF)', 'Download ${Kurs.book.half(widget.n)} (PDF)'), _get)
         else ...[
           _btn(Icons.lock_rounded, tr(_ui, 'کتێبا تەمام', 'Ganzes Buch', 'Full book'), () => bookGate(context, false)),
           const SizedBox(height: 8),
           _btn(Icons.menu_book_rounded, tr(_ui, 'نموونەیا بێ پارە (PDF)', 'Gratis-Probe (PDF)', 'Free sample (PDF)'), () => downloadFile(Kurs.book.probe, Kurs.book.probe.substring(1)), gold: false),
         ],
-      ]);
+      ]));
 }
 
 // ═════════════════════════ 📖 ئێک وانە ═════════════════════════
@@ -1218,7 +1240,7 @@ class KursBlock extends StatelessWidget {
     );
   }
 
-  /// خشتێن ٦–٧ ستوونی ب لایەکی دهێنە ڕاکێشان (نە نڤیسینەکا هوور)
+  /// خشتێن ٦–٧ ستوونی ب لایەکی دهێنە راکێشان (نە نڤیسینەکا هوور)
   Widget _wide(bool scroll, Widget t) => scroll ? SingleChildScrollView(scrollDirection: Axis.horizontal, child: t) : t;
 
   /// پانیا ستوونێ ل دویف درێژیا نڤیسینێ — دا پەیڤ ژ ناڤەڕاستێ نەهێنە بڕین

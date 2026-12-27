@@ -37,7 +37,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
   bool useEmail = true; // 📧 ب ئیمەیل یان 👤 تنێ ب ناڤ
   bool showPass = false;
 
-  /// زڤڕی ژ Google/Facebook و هێشتا پرۆفایل نینە ➔ تنێ ناڤ/جهـ/تەمەن
+  /// زڤڕی ژ Google/Facebook و هێشتا پرۆفایل نینە ➔ تنێ ناڤ/جه/تەمەن
   bool get oauthDone => Backend.instance.userId != null && Backend.instance.hasEmail && !Backend.instance.registered;
 
   @override
@@ -58,11 +58,11 @@ class _RegisterScreenState extends State<RegisterScreen> {
 
   Future<void> _go() async {
     if (name.text.trim().isEmpty) {
-      setState(() => error = 'تکایە ناڤێ خۆ بنڤیسە');
+      setState(() => error = 'هیڤییە ناڤێ خۆ بنڤیسە');
       return;
     }
     if (gender == null) {
-      setState(() => error = 'تکایە ڕەگەزێ خۆ هەلبژێرە: نێر یان مێ');
+      setState(() => error = 'هیڤییە رەگەزێ خۆ هەلبژێرە: نێر یان مێ');
       return;
     }
     if (useEmail && !oauthDone) {
@@ -107,7 +107,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
       child: GestureDetector(
         onTap: () => setState(() {
           gender = v;
-          if (error != null && error!.contains('ڕەگەز')) error = null;
+          if (error != null && error!.contains('رەگەز')) error = null;
         }),
         child: AnimatedContainer(
           duration: const Duration(milliseconds: 160),
@@ -157,9 +157,9 @@ class _RegisterScreenState extends State<RegisterScreen> {
     }
 
     return Row(children: [
-      opt(true, '📧', 'ب ئیمەیل', 'پێشکەفتن هەردەم پاراستی یە'),
+      opt(true, '📧', 'ب ئیمەیل', 'پێشکەفتن هەردەم پاراستییە'),
       const SizedBox(width: 10),
-      opt(false, '👤', 'تنێ ب ناڤ', 'تنێ ٣ رۆژان — پاشان دڤێت حسابی بپارێزی'),
+      opt(false, '👤', 'تنێ ب ناڤ', 'تنێ ٣ رۆژان — پاشی دڤێت هەژمارێ بپارێزی'),
     ]);
   }
 
@@ -197,7 +197,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 Container(
                   padding: const EdgeInsets.all(14),
                   decoration: BoxDecoration(color: AppColors.green.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(16)),
-                  child: Text('✅ ${switch (Backend.instance.provider) { 'facebook' => 'Facebook', 'google' => 'Google', _ => 'ئیمەیل' }}: \u2066${Backend.instance.email}\u2069\nتنێ ئەڤان زانیاریان بنڤیسە و تەمام 👇',
+                  child: Text('✅ ${switch (Backend.instance.provider) { 'facebook' => 'Facebook', 'google' => 'Google', _ => 'ئیمەیل' }}: \u2066${Backend.instance.email}\u2069\nتنێ ڤان زانیاریان بنڤیسە و تەمام 👇',
                       textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.bold, height: 1.6)),
                 )
               else ...[
@@ -269,7 +269,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 Text(error!, style: const TextStyle(color: AppColors.red)),
                 TextButton(
                   onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => widget.next)),
-                  child: const Text('پاشان — بێ هەژمار بەردەوام بە'),
+                  child: const Text('پاشی — بێ هەژمار بەردەوام بە'),
                 ),
               ],
               const SizedBox(height: 22),
@@ -428,7 +428,7 @@ class _NotifyCardState extends State<NotifyCard> {
                       await Backend.instance.savePushSubscription(sub);
                       msg = '✅ ڤەبوو!';
                     } else {
-                      msg = 'ل iPhone: ئێکەم ئەپی بکە سەر Home Screen، پاشان ژ وێرێ ڤەکە.';
+                      msg = 'ل iPhone: ئێکەم ئەپی بکە سەر Home Screen، پاشی ژ وێرێ ڤەکە.';
                     }
                   } catch (e) {
                     msg = 'سەرنەکەفت: $e';
@@ -518,7 +518,7 @@ class _SetupScreenState extends State<SetupScreen> {
         _afterPush();
         return;
       }
-      note = 'دەستووری نەهاتە دان. دشێی پاشان ژ پرۆفایلێ ڤەکەی.';
+      note = 'دەستووری نەهاتە دان. دشێی پاشی ژ پرۆفایلێ ڤەکەی.';
     } catch (e) {
       note = 'سەرنەکەفت: $e';
     }
@@ -563,7 +563,7 @@ class _SetupScreenState extends State<SetupScreen> {
               Text(note!, textAlign: TextAlign.center, style: TextStyle(color: AppColors.goldText)),
             ],
             const SizedBox(height: 10),
-            TextButton(onPressed: step == 1 ? _afterPush : _done, child: Text('پاشان', style: TextStyle(color: AppColors.fg54))),
+            TextButton(onPressed: step == 1 ? _afterPush : _done, child: Text('پاشی', style: TextStyle(color: AppColors.fg54))),
           ]),
         ),
       ),
@@ -722,8 +722,8 @@ class _LoginScreenState extends State<LoginScreen> {
               widget.prefillEmail == ''
                   ? 'ب خێر بێی بۆ ئەپا ASP ل سەر شاشێ! 📲 ل هەمان دوگمێ (Google یان Facebook) بدە دا هەمی پێشکەفتنا تە بهێت.'
                   : widget.prefillEmail != null
-                  ? 'ب خێر بێی بۆ ئەپا ASP ل سەر شاشێ! 📲 پاسۆردا خۆ بنڤیسە دا هەمی پێشکەفتنا تە ل ڤێرێ ژی بهێت.'
-                  : 'ب ئیمەیل و پاسۆردا خۆ بچە ژوور. هەمی پێشکەفتنا تە (XP، ستریک، قۆناغ) دێ زڤڕیت.',
+                  ? 'ب خێر بێی بۆ ئەپا ASP ل سەر شاشێ! 📲 پاسۆردێ خۆ بنڤیسە دا هەمی پێشکەفتنا تە ل ڤێرێ ژی بهێت.'
+                  : 'ب ئیمەیل و پاسۆردێ خۆ بچە ژوور. هەمی پێشکەفتنا تە (XP، ستریک، قۆناغ) دێ زڤڕیت.',
               style: TextStyle(color: AppColors.fg70, fontSize: 15, height: 1.5)),
           const SizedBox(height: 16),
           SocialButtons(
@@ -821,7 +821,7 @@ class _LinkEmailScreenState extends State<LinkEmailScreen> {
       });
       return;
     }
-    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('✅ ئیمەیل هاتە زێدەکرن — پێشکەفتنا تە نوکە پاراستی یە')));
+    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('✅ ئیمەیل هاتە زێدەکرن — پێشکەفتنا تە نوکە پاراستییە')));
     Navigator.pop(context);
   }
 
@@ -836,7 +836,7 @@ class _LinkEmailScreenState extends State<LinkEmailScreen> {
             padding: const EdgeInsets.all(14),
             decoration: BoxDecoration(color: AppColors.tint, borderRadius: BorderRadius.circular(16)),
             child: Text(
-              'ئیمەیل و پاسۆردەکێ زێدە بکە. پاشان ئەگەر مۆبایلا خۆ گوهۆڕی یان ئەپ ژێبر، ب ڤێ ئیمەیلێ دچییە ژوور و هەمی پێشکەفتنا تە دزڤڕیت. 🔒',
+              'ئیمەیل و پاسۆردەکێ زێدە بکە. پاشی ئەگەر مۆبایلا خۆ گوهۆڕی یان ئەپ ژێبر، ب ڤێ ئیمەیلێ دچییە ژوور و هەمی پێشکەفتنا تە دزڤڕیت. 🔒',
               style: TextStyle(color: AppColors.fg, fontSize: 15, height: 1.5),
             ),
           ),
@@ -896,7 +896,7 @@ class AccountCard extends StatelessWidget {
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(b.email!, textDirection: TextDirection.ltr, style: const TextStyle(fontWeight: FontWeight.bold)),
-              Text('✅ پێشکەفتنا تە ل سەر سێرڤەری پاراستی یە', style: TextStyle(color: AppColors.fg60, fontSize: 13)),
+              Text('✅ پێشکەفتنا تە ل سەر سێرڤەری پاراستییە', style: TextStyle(color: AppColors.fg60, fontSize: 13)),
             ]),
           ),
           TextButton(
@@ -905,7 +905,7 @@ class AccountCard extends StatelessWidget {
                 context: context,
                 builder: (c) => AlertDialog(
                   title: const Text('دەرکەفتن؟'),
-                  content: const Text('پێشکەفتنا تە ل سەر سێرڤەری دمینیت. پاشان ب ئیمەیلێ دشێی دیسا بچییە ژوور.'),
+                  content: const Text('پێشکەفتنا تە ل سەر سێرڤەری دمینیت. پاشی ب ئیمەیلێ دشێی دیسا بچییە ژوور.'),
                   actions: [
                     TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('نە')),
                     TextButton(onPressed: () => Navigator.pop(c, true), child: const Text('بەلێ، دەرکەڤە')),
@@ -951,8 +951,8 @@ class GuestBanner extends StatelessWidget {
           Expanded(
             child: Text(
                 left <= 1
-                    ? 'ئەڤرۆ دویماهیک رۆژە! حسابێ خۆ بپارێزە دا پێشکەفتنا تە نەچیت'
-                    : '$left رۆژ ماینە — حسابێ خۆ بپارێزە دا پێشکەفتنا تە چ جاران نەچیت',
+                    ? 'ئەڤرۆ دووماهیک رۆژە! هەژمارا خۆ بپارێزە دا پێشکەفتنا تە نەچیت'
+                    : '$left رۆژ ماینە — هەژمارا خۆ بپارێزە دا پێشکەفتنا تە چ جاران نەچیت',
                 style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 15, height: 1.4)),
           ),
           if (onClose != null) IconButton(onPressed: onClose, icon: const Icon(Icons.close, color: Colors.white70, size: 20)),
@@ -983,10 +983,10 @@ class GuestLockScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 18),
-            const Text('⏳ ٣ رۆژێن تە ب دویماهی هاتن',
+            const Text('⏳ ٣ رۆژێن تە ب دووماهی هاتن',
                 textAlign: TextAlign.center, style: TextStyle(fontFamily: 'Sarchia', fontSize: 24, fontWeight: FontWeight.bold)),
             const SizedBox(height: 10),
-            Text('دا بەردەوام ببی، حسابێ خۆ ب Google یان Facebook یان ئیمەیلێ بپارێزە.\nهەمی پێشکەفتنا تە (XP، Streak، دینار) دێ مینیت ✅',
+            Text('دا بەردەوام ببی، هەژمارا خۆ ب Google یان Facebook یان ئیمەیلێ بپارێزە.\nهەمی پێشکەفتنا تە (XP، Streak، دینار) دێ مینیت ✅',
                 textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg70, fontSize: 15, height: 1.7)),
             const SizedBox(height: 26),
             const SocialButtons(),
@@ -1085,7 +1085,7 @@ class _SocialButtonsState extends State<SocialButtons> {
     final b = Backend.instance;
     if (!b.enabled) return const SizedBox.shrink();
     final g = _btn(widget.compact ? 'Google' : 'ب Google بچە ژوور', const _GLogo(), Colors.white, Colors.black87, () => _go('google'));
-    // 🔵 Facebook: هەتا ئەپا Meta «Live» نەبیت (Business verification) یا ڤەشارتی یە
+    // 🔵 Facebook: هەتا ئەپا Meta «Live» نەبیت (Business verification) یا ڤەشارتییە
     const facebookLive = false;
     final f = !facebookLive
         ? null
@@ -1110,7 +1110,7 @@ class _SocialButtonsState extends State<SocialButtons> {
       if (busy)
         const Padding(
           padding: EdgeInsets.only(top: 10),
-          child: Text('⏳ چاڤەڕێ بە… پشتی هەلبژارتنا حسابی دێ زڤڕییە ڤێرێ', textAlign: TextAlign.center),
+          child: Text('⏳ چاڤەڕێ بە… پشتی هەلبژارتنا هەژمارێ دێ زڤڕییە ڤێرێ', textAlign: TextAlign.center),
         ),
       if (error != null)
         Padding(

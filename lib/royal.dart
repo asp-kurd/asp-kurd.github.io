@@ -11,7 +11,7 @@ import 'ui.dart';
 const goldGrad = LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFFFFE89A), Color(0xFFFFC531), Color(0xFFE08E0B)]);
 const goldDeep = Color(0xFFE9A21B);
 
-/// پاشبنەمایا هەمی لاپەڕان. ڕووکارێن دی (رۆهن/سۆر/پەمەیی): رەنگەکێ سادە
+/// پاشبنەمایا هەمی لاپەڕان. رووکارێن دی (رۆهن/سۆر/پەمبەیی): رەنگەکێ سادە
 class Backdrop extends StatelessWidget {
   final Widget child;
   final bool gold;
@@ -244,7 +244,7 @@ class GlowOrb extends StatelessWidget {
       );
 }
 
-/// مینیویا خوارێ: یا هەلبژارتی د چارچۆڤەیەکێ زێڕی یێ گەش دا
+/// مێنیویا خوارێ: یا هەلبژارتی د چارچۆڤەیەکێ زێڕی یێ گەش دا
 class RoyalNavBar extends StatelessWidget {
   final int index;
   final ValueChanged<int> onTap;
@@ -315,7 +315,7 @@ class RoyalNavBar extends StatelessWidget {
   }
 }
 
-/// 🏛️ لۆگۆیا ASP یا زێڕی (ژ دیزاینا Poya) — ل ڕووکارێن رۆهن د چارچۆڤەیەکێ شین دا
+/// 🏛️ لۆگۆیا ASP یا زێڕی (ژ دیزاینا Poya) — ل رووکارێن رۆهن د چارچۆڤەیەکێ شین دا
 class AspHero extends StatelessWidget {
   final double? height;
   const AspHero({super.key, this.height});
@@ -440,7 +440,7 @@ class AdminAvatar extends StatelessWidget {
   }
 }
 
-/// وێنەیەکێ ڕاوەستیای یێ پیکۆی (بۆ جهێن بچویک)
+/// وێنەیەکێ راوەستیای یێ پیکۆی (بۆ جهێن بچووک)
 class _PikoStill extends StatelessWidget {
   final double size;
   const _PikoStill({required this.size});

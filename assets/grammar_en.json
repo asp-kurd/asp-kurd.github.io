@@ -20,7 +20,7 @@
      },
      "explain": {
       "de": "Subject pronouns do the action (I, he). Object pronouns come after the verb or a preposition (me, him). Possessive adjectives say who owns something (my, his). Possessive pronouns stand alone (mine, his).",
-      "ku": "جهێناڤێن کارا کارەکی دکەن (I، he). جهێناڤێن بەرکار پشتی کاری یان پێشگری دهێن (me، him). my، his = یێ کێ (دگەل ناڤی). mine، his = ب تنێ."
+      "ku": "جهێناڤێن بکەری کارەکی دکەن (I، he). جهێناڤێن بەرکار پشتی کاری یان ئامرازی دهێن (me، him). my، his = یێ کێ (دگەل ناڤی). mine، his = بتنێ."
      },
      "head": [
       "Subject",
@@ -149,7 +149,7 @@
      "emoji": "🙋",
      "title": {
       "de": "Personal pronouns + to be",
-      "ku": "جێناڤ + کارێ to be (بوون)"
+      "ku": "جهێناڤ + کارێ to be (بوون)"
      },
      "explain": {
       "de": "The verb “to be” has three forms in the present: am, is, are. I → am. He, she, it → is. You, we, they → are.",
@@ -295,7 +295,7 @@
        "qku": "پرسیارێ چێکە",
        "cue": "",
        "a": "Are you happy?",
-       "aku": "ئەرێ تو یێ دلخۆشی؟"
+       "aku": "ئەرێ تو یێ کەیفخۆشی؟"
       },
       {
        "q": "Make it negative: She is at school.",
@@ -335,7 +335,7 @@
      },
      "explain": {
       "de": "Wh- words ask for information: what, where, who, when, how, how old. The verb comes after the question word: Where are you from?",
-      "ku": "پەیڤێن Wh- پێزانینان دپرسن: what (چ)، where (ل کیڤە)، who (کی)، when (کەنگی)، how (چەوا)، how old (چەند سالی). کار پشتی پەیڤا پرسیارێ دهێت."
+      "ku": "پەیڤێن Wh- پێزانینان دپرسن: what (چ)، where (ل کیڤە)، who (کی)، when (کەنگی)، how (چاوا)، how old (چەند سالی). کار پشتی پەیڤا پرسیارێ دهێت."
      },
      "head": [
       "question word",
@@ -375,7 +375,7 @@
       },
       {
        "de": "How are you? – I'm fine, thanks.",
-       "ku": "تو چەوانی؟ – باشم، سوپاس."
+       "ku": "تو چاوانی؟ – باشم، سوپاس."
       }
      ],
      "practice": [
@@ -459,7 +459,7 @@
       },
       {
        "de": "She eats an apple.",
-       "ku": "ئەو سێڤەکێ دخوت."
+       "ku": "ئەو سێڤەکێ دخۆت."
       },
       {
        "de": "The teacher is nice.",
@@ -608,7 +608,7 @@
      },
      "explain": {
       "de": "Possessive adjectives show who has something: I → my, you → your, he → his, she → her, it → its, we → our, they → their.",
-      "ku": "ئەڤ پەیڤە نیشان ددەن کا تشت یێ کێیە: I ← my، you ← your، he ← his، she ← her، it ← its، we ← our، they ← their."
+      "ku": "ئەڤ پەیڤە نیشان ددەن کا تشت یێ کییە: I ← my، you ← your، he ← his، she ← her، it ← its، we ← our، they ← their."
      },
      "head": [
       "pronoun",
@@ -691,7 +691,7 @@
       },
       {
        "de": "His car is black.",
-       "ku": "ترومبێلا وی یا ڕەشە."
+       "ku": "ترومبێلا وی یا رەشە."
       },
       {
        "de": "Their children are at school.",
@@ -707,7 +707,7 @@
      },
      "explain": {
       "de": "this / these = near me. that / those = far from me. this and that are singular, these and those are plural.",
-      "ku": "this / these = نێزیک. that / those = دویر. this و that تاکن، these و those کۆنە."
+      "ku": "this / these = نێزیک. that / those = دوور. this و that تاکن، these و those کۆنە."
      },
      "head": [
       "",
@@ -729,7 +729,7 @@
      "examples": [
       {
        "de": "This is my bag.",
-       "ku": "ئەڤە جانتا منە."
+       "ku": "ئەڤە جانتایا منە."
       },
       {
        "de": "Those are my friends.",
@@ -760,13 +760,13 @@
        "qku": "this یان these؟",
        "cue": "",
        "a": "These apples are red.",
-       "aku": "ئەڤ سێڤە د سۆرن."
+       "aku": "ئەڤ سێڤە سۆرن."
       }
      ],
      "more": [
       {
        "de": "These apples are fresh.",
-       "ku": "ئەڤ سێڤە د تازەنە."
+       "ku": "ئەڤ سێڤە تازەنە."
       },
       {
        "de": "That house is big.",
@@ -774,7 +774,7 @@
       },
       {
        "de": "Is this your pen?",
-       "ku": "ئەرێ ئەڤە پێنووسا تەیە؟"
+       "ku": "ئەرێ ئەڤە قەلەمێ تەیە؟"
       }
      ]
     },
@@ -873,7 +873,7 @@
      },
      "explain": {
       "de": "We use the present simple for habits and facts. With he, she, it add -s: I work → she works. go → goes, watch → watches, study → studies.",
-      "ku": "بۆ کار و رەوشتێن هەر رۆژ و ڕاستیان بکاردئینین. دگەل he، she، it ‎-s زێدە دبیت: I work ← she works. go ← goes، watch ← watches، study ← studies."
+      "ku": "بۆ کار و رەوشتێن هەر رۆژ و راستیان بکاردئینین. دگەل he، she، it ‎-s زێدە دبیت: I work ← she works. go ← goes، watch ← watches، study ← studies."
      },
      "head": [
       "",
@@ -898,7 +898,7 @@
      "examples": [
       {
        "de": "I get up at seven.",
-       "ku": "ئەز دەمژمێر حەفت ڕادبم."
+       "ku": "ئەز دەمژمێر حەفت رادبم."
       },
       {
        "de": "He works in a bank.",
@@ -912,10 +912,10 @@
      "practice": [
       {
        "q": "What time do you get up?",
-       "qku": "تو دەمژمێر چەند ڕادبی؟",
+       "qku": "تو دەمژمێر چەند رادبی؟",
        "cue": "7 o'clock",
        "a": "I get up at seven o'clock.",
-       "aku": "ئەز دەمژمێر حەفت ڕادبم."
+       "aku": "ئەز دەمژمێر حەفت رادبم."
       },
       {
        "q": "Where does Avin work?",
@@ -929,7 +929,7 @@
        "qku": "ئەو چ دبینیت؟",
        "cue": "football",
        "a": "He watches football.",
-       "aku": "ئەو تەپا پێ دبینیت."
+       "aku": "ئەو تۆپا پێ دبینیت."
       }
      ],
      "tip": {
@@ -943,11 +943,11 @@
       },
       {
        "de": "My father drinks coffee every morning.",
-       "ku": "بابێ من هەر سپێدە قەهوێ ڤەدخوت."
+       "ku": "بابێ من هەر سپێدە قەهوێ ڤەدخۆت."
       },
       {
        "de": "They play football on Fridays.",
-       "ku": "ئەو رۆژێن ئەینیێ تەپا پێ یاری دکەن."
+       "ku": "ئەو رۆژێن ئەینیێ تۆپا پێ یاری دکەن."
       }
      ]
     },
@@ -1005,7 +1005,7 @@
        "qku": "نەرێنی بکە",
        "cue": "",
        "a": "He doesn't play football.",
-       "aku": "ئەو تەپا پێ یاری ناکەت."
+       "aku": "ئەو تۆپا پێ یاری ناکەت."
       },
       {
        "q": "Does she speak Arabic?",
@@ -1061,7 +1061,7 @@
      "examples": [
       {
        "de": "The class starts at nine.",
-       "ku": "وانە دەمژمێر نەهـ دەستپێدکەت."
+       "ku": "وانە دەمژمێر نەه دەستپێدکەت."
       },
       {
        "de": "I don't work on Friday.",
@@ -1075,7 +1075,7 @@
      "practice": [
       {
        "q": "When do you get up? (7 o'clock)",
-       "qku": "تو کەنگی ڕادبی؟",
+       "qku": "تو کەنگی رادبی؟",
        "cue": "",
        "a": "At seven o'clock.",
        "aku": "دەمژمێر حەفت."
@@ -1098,15 +1098,15 @@
      "more": [
       {
        "de": "I get up at six o'clock.",
-       "ku": "ئەز دەمژمێر شەش ڕادبم."
+       "ku": "ئەز دەمژمێر شەش رادبم."
       },
       {
        "de": "We go to the park on Sunday.",
-       "ku": "ئەم رۆژا یەکشەمبیێ دچینە پارکێ."
+       "ku": "ئەم رۆژا ئێکشەمبیێ دچینە پارکێ."
       },
       {
        "de": "It is cold in winter.",
-       "ku": "ل زستانێ هەوا سارە."
+       "ku": "ل زڤستانێ هەوا سارە."
       }
      ]
     },
@@ -1153,7 +1153,7 @@
       },
       {
        "de": "He sometimes plays football.",
-       "ku": "ئەو جار جار تەپا پێ یاری دکەت."
+       "ku": "ئەو جار جار تۆپا پێ یاری دکەت."
       },
       {
        "de": "She is never late.",
@@ -1194,7 +1194,7 @@
       },
       {
        "de": "He never drinks coffee.",
-       "ku": "ئەو قەت قەهوێ ڤەناخوت."
+       "ku": "ئەو قەت قەهوێ ڤەناخۆت."
       }
      ]
     }
@@ -1284,7 +1284,7 @@
       },
       {
        "de": "Are there any shops near here?",
-       "ku": "ئەرێ دوکان نێزیکی ڤێرێ هەنە؟"
+       "ku": "ئەرێ دکان نێزیکی ڤێرێ هەنە؟"
       }
      ]
     },
@@ -1292,7 +1292,7 @@
      "emoji": "📍",
      "title": {
       "de": "in, on, under, next to …",
-      "ku": "in، on، under، next to (جهـ)"
+      "ku": "in، on، under، next to (جه)"
      },
      "explain": {
       "de": "Prepositions of place: in (inside), on (on top of), under, next to, behind, in front of, between.",
@@ -1335,7 +1335,7 @@
       },
       {
        "de": "The cat is under the bed.",
-       "ku": "پشیک ل بن تەختی یە."
+       "ku": "پشیک ل بن تەختییە."
       },
       {
        "de": "The café is next to the bank.",
@@ -1368,15 +1368,15 @@
      "more": [
       {
        "de": "My phone is in my bag.",
-       "ku": "مۆبایلا من د جانتا من دا یە."
+       "ku": "مۆبایلا من د جانتایا من دا یە."
       },
       {
        "de": "The picture is on the wall.",
-       "ku": "وێنە ل سەر دیواری یە."
+       "ku": "وێنە ل سەر دیوارییە."
       },
       {
        "de": "The shoes are under the chair.",
-       "ku": "پێڵاڤ ل بن کورسیێ نە."
+       "ku": "پێلاڤ ل بن کورسیێ نە."
       }
      ]
     },
@@ -1388,7 +1388,7 @@
      },
      "explain": {
       "de": "Use the base verb to give instructions: Open the door! Turn left. Negative: Don't + verb: Don't run!",
-      "ku": "بۆ ڕێنمایی شێوێ سەرەکی یێ کاری بکاربینە: Open the door! (دەرگەهی ڤەکە!) Turn left. نەرێنی: Don't + کار: Don't run!"
+      "ku": "بۆ رێنمایی شێوێ سەرەکی یێ کاری بکاربینە: Open the door! (دەرگەهی ڤەکە!) Turn left. نەرێنی: Don't + کار: Don't run!"
      },
      "head": [
       "positive",
@@ -1411,7 +1411,7 @@
      "examples": [
       {
        "de": "Go straight on and turn left.",
-       "ku": "راستەوخۆ بچە و بەرەف چەپێ بزڤڕە."
+       "ku": "راست بچە و بەرەڤ چەپێ بزڤڕە."
       },
       {
        "de": "Please close the window.",
@@ -1442,13 +1442,13 @@
        "qku": "رێکێ نیشان بدە",
        "cue": "",
        "a": "Turn right.",
-       "aku": "بەرەف ڕاستێ بزڤڕە."
+       "aku": "بەرەڤ راستێ بزڤڕە."
       }
      ],
      "more": [
       {
        "de": "Sit down, please.",
-       "ku": "ژ کەرەما خۆ ڕوینە."
+       "ku": "ژ کەرەما خۆ روونە."
       },
       {
        "de": "Open your books.",
@@ -1499,7 +1499,7 @@
      "examples": [
       {
        "de": "I can speak three languages.",
-       "ku": "ئەز دشێم ب سێ زمانان باخڤم."
+       "ku": "ئەز دشێم ب سێ زمانان بئاخڤم."
       },
       {
        "de": "He can't play the guitar.",
@@ -1540,7 +1540,7 @@
       },
       {
        "de": "Can I sit here?",
-       "ku": "ئەرێ دشێم ل ڤێرێ ڕوینم؟"
+       "ku": "ئەرێ دشێم ل ڤێرێ روونم؟"
       },
       {
        "de": "We can't come tomorrow.",
@@ -1583,7 +1583,7 @@
      "examples": [
       {
        "de": "I like playing football.",
-       "ku": "ئەز حەز ژ یاریا تەپا پێ دکەم."
+       "ku": "ئەز حەز ژ یاریا تۆپا پێ دکەم."
       },
       {
        "de": "She loves cooking Kurdish food.",
@@ -1805,7 +1805,7 @@
   {
    "n": 6,
    "title": "Past and future",
-   "titleKu": "بۆری و پاشەڕۆژ",
+   "titleKu": "بۆری و پاشەرۆژ",
    "color": "#FF4B4B",
    "topics": [
     {
@@ -1842,7 +1842,7 @@
       },
       {
        "de": "They were very happy.",
-       "ku": "ئەو گەلەک دلخۆش بوون."
+       "ku": "ئەو گەلەک کەیفخۆش بوون."
       },
       {
        "de": "Where were you last night?",
@@ -1949,14 +1949,14 @@
        "qku": "تە دوهی چ کر؟",
        "cue": "",
        "a": "I played football.",
-       "aku": "من تەپا پێ یاری کر."
+       "aku": "من تۆپا پێ یاری کر."
       },
       {
        "q": "Where did she go? (to the market)",
        "qku": "ئەو چوو کیڤە؟",
        "cue": "",
        "a": "She went to the market.",
-       "aku": "ئەو چوو بازاڕێ."
+       "aku": "ئەو چوو بازارێ."
       },
       {
        "q": "Did you eat breakfast? (no)",
@@ -1985,11 +1985,11 @@
      "emoji": "🙋‍♀️",
      "title": {
       "de": "me, him, her, us, them",
-      "ku": "me، him، her… (جێناڤێن بەرکار)"
+      "ku": "me، him، her… (جهێناڤێن بەرکار)"
      },
      "explain": {
       "de": "After a verb or preposition we use object pronouns: I → me, he → him, she → her, we → us, they → them. Call me! I like her.",
-      "ku": "پشتی کاری یان ئامرازی جێناڤێن بەرکار دهێن: I ← me، he ← him، she ← her، we ← us، they ← them. Call me! I like her."
+      "ku": "پشتی کاری یان ئامرازی جهێناڤێن بەرکار دهێن: I ← me، he ← him، she ← her، we ← us، they ← them. Call me! I like her."
      },
      "head": [
       "subject",
@@ -2049,7 +2049,7 @@
       },
       {
        "q": "Do you like Huda? (yes)",
-       "qku": "ئەرێ تو حەز ژ هوودایێ دکەی؟",
+       "qku": "ئەرێ تو حەز ژ هودایێ دکەی؟",
        "cue": "",
        "a": "Yes, I like her.",
        "aku": "بەلێ، حەز ژ وێ دکەم."
@@ -2085,7 +2085,7 @@
      },
      "explain": {
       "de": "Short adjectives: -er than / the -est: big → bigger → the biggest. Long adjectives: more / the most: more expensive. Irregular: good → better → the best, bad → worse → the worst.",
-      "ku": "هەڤاڵناڤێن کورت: ‎-er than / the ‎-est: big ← bigger ← the biggest. یێن درێژ: more / the most. نە ل سەر یاسایێ: good ← better ← the best، bad ← worse ← the worst."
+      "ku": "سالۆخێن کورت: ‎-er than / the ‎-est: big ← bigger ← the biggest. یێن درێژ: more / the most. نە ل سەر یاسایێ: good ← better ← the best، bad ← worse ← the worst."
      },
      "head": [
       "adjective",
@@ -2158,7 +2158,7 @@
       },
       {
        "de": "This is the cheapest shop.",
-       "ku": "ئەڤە هەرزانترین دوکانە."
+       "ku": "ئەڤە هەرزانترین دکانە."
       },
       {
        "de": "Today is hotter than yesterday.",
@@ -2170,7 +2170,7 @@
      "emoji": "🔮",
      "title": {
       "de": "going to + will",
-      "ku": "پاشەڕۆژ: going to و will"
+      "ku": "پاشەرۆژ: going to و will"
      },
      "explain": {
       "de": "Plans: am/is/are going to + verb: I'm going to visit my aunt. Quick decisions and predictions: will + verb: I'll help you. It will rain.",
@@ -2214,7 +2214,7 @@
        "qku": "تو سوبەهی دێ چ کەی؟",
        "cue": "",
        "a": "I'm going to visit my parents.",
-       "aku": "ئەز دێ سەرا دایک و بابێن خۆ دەم."
+       "aku": "ئەز دێ سەرەدانا دایک و بابێن خۆ کەم."
       },
       {
        "q": "The phone is ringing! (I / answer)",
@@ -2234,7 +2234,7 @@
      "more": [
       {
        "de": "We're going to visit our grandmother.",
-       "ku": "ئەم دێ سەرا داپیرا خۆ دەین."
+       "ku": "ئەم دێ سەرەدانا داپیرا خۆ کەین."
       },
       {
        "de": "It will rain tomorrow.",

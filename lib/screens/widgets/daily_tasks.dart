@@ -96,7 +96,7 @@ class DailyTasksCard extends StatelessWidget {
                     const SizedBox(height: 10),
                     SizedBox(
                       width: double.infinity,
-                      child: BigButton(label: tr(n, 'دەست پێ بکەین', 'Los geht’s', 'Let’s go'), color: const Color(0xFF2EC48D), onPressed: () => Navigator.pop(context)),
+                      child: BigButton(label: tr(n, 'دەستپێبکەین', 'Los geht’s', 'Let’s go'), color: const Color(0xFF2EC48D), onPressed: () => Navigator.pop(context)),
                     ),
                   ]),
                 ),

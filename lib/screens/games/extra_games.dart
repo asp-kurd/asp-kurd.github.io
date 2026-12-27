@@ -16,7 +16,7 @@ import 'game_session.dart';
 
 String _ku(int n) => n.toString().split('').map((d) => '٠١٢٣٤٥٦٧٨٩'[int.parse(d)]).join();
 
-/// پەردەیا دوماهیێ یا یاریان
+/// پەردەیا دووماهیێ یا یاریان
 class _GameDone extends StatelessWidget {
   final int correct, total, xp;
   final VoidCallback onAgain;
@@ -232,7 +232,7 @@ const _verbs = [
   _Verb('müssen', 'دڤێت', ['muss', 'musst', 'muss', 'müssen', 'müsst', 'müssen']),
   _Verb('dürfen', 'دەستوور هەبوون', ['darf', 'darfst', 'darf', 'dürfen', 'dürft', 'dürfen']),
   _Verb('sollen', 'پێدڤی بوون', ['soll', 'sollst', 'soll', 'sollen', 'sollt', 'sollen']),
-  _Verb('möchten', 'خواستن (ب ڕێز)', ['möchte', 'möchtest', 'möchte', 'möchten', 'möchtet', 'möchten']),
+  _Verb('möchten', 'خواستن (ب رێز)', ['möchte', 'möchtest', 'möchte', 'möchten', 'möchtet', 'möchten']),
   _Verb('mögen', 'حەز ژێ کرن', ['mag', 'magst', 'mag', 'mögen', 'mögt', 'mögen']),
   _Verb('lernen', 'فێربوون', ['lerne', 'lernst', 'lernt', 'lernen', 'lernt', 'lernen']),
 ];
@@ -249,7 +249,7 @@ const _enQs = [
   _EnQ('I', 'be', 'am', ['is', 'are', 'be'], 'a student.', 'ئەز قوتابیمە.'),
   _EnQ('She', 'be', 'is', ['am', 'are', 'be'], 'my sister.', 'ئەو خویشکا منە.'),
   _EnQ('They', 'be', 'are', ['is', 'am', 'be'], 'from Duhok.', 'ئەو ژ دهۆکێ نە.'),
-  _EnQ('We', 'be', 'are', ['is', 'am', 'were'], 'happy today.', 'ئەم ئەڤرۆ دلخۆشین.'),
+  _EnQ('We', 'be', 'are', ['is', 'am', 'were'], 'happy today.', 'ئەم ئەڤرۆ کەیفخۆشین.'),
   _EnQ('He', 'have', 'has', ['have', 'having', 'had'], 'two brothers.', 'دوو برا وی هەنە.'),
   _EnQ('I', 'have', 'have', ['has', 'having', 'haves'], 'a car.', 'ترومبێلەک من هەیە.'),
   _EnQ('She', 'go', 'goes', ['go', 'going', 'gos'], 'to school every day.', 'ئەو هەر رۆژ دچیتە قوتابخانێ.'),
@@ -258,18 +258,18 @@ const _enQs = [
   _EnQ('My mother', 'cook', 'cooks', ['cook', 'cooking', 'cookes'], 'every evening.', 'دایکا من هەر ئێڤار خوارنێ چێدکەت.'),
   _EnQ('He', 'watch', 'watches', ['watchs', 'watch', 'watching'], 'TV at night.', 'ئەو ب شەڤ تەلەڤزیۆنێ دبینیت.'),
   _EnQ('She', 'study', 'studies', ['studys', 'study', 'studying'], 'English.', 'ئەو ئینگلیزی دخوینیت.'),
-  _EnQ('We', 'play', 'play', ['plays', 'playing', 'plaies'], 'football on Friday.', 'ئەم رۆژا ئەینیێ تەپا پێ یاری دکەین.'),
+  _EnQ('We', 'play', 'play', ['plays', 'playing', 'plaies'], 'football on Friday.', 'ئەم رۆژا ئەینیێ تۆپا پێ یاری دکەین.'),
   _EnQ('She', 'not / like', "doesn't like", ["don't like", "doesn't likes", 'not like'], 'coffee.', 'ئەو حەز ژ قەهوێ ناکەت.'),
   _EnQ('I', 'not / eat', "don't eat", ["doesn't eat", 'not eat', "don't eats"], 'meat.', 'ئەز گۆشتی ناخۆم.'),
   _EnQ('I', 'be (now)', 'am reading', ['reading', 'is reading', 'are read'], 'a book now.', 'ئەز نوکە پەرتووکەکێ دخوینم.'),
   _EnQ('They', 'play (now)', 'are playing', ['is playing', 'playing', 'are play'], 'outside now.', 'ئەو نوکە ل دەرڤە یاری دکەن.'),
   _EnQ('I', 'be (yesterday)', 'was', ['were', 'am', 'be'], 'at home yesterday.', 'دوهی ئەز ل مال بووم.'),
   _EnQ('They', 'be (yesterday)', 'were', ['was', 'are', 'been'], 'tired yesterday.', 'دوهی ئەو یێن وەستیایی بوون.'),
-  _EnQ('We', 'go (yesterday)', 'went', ['goed', 'go', 'gone'], 'to the market yesterday.', 'دوهی ئەم چووینە بازاڕێ.'),
+  _EnQ('We', 'go (yesterday)', 'went', ['goed', 'go', 'gone'], 'to the market yesterday.', 'دوهی ئەم چووینە بازارێ.'),
   _EnQ('She', 'watch (yesterday)', 'watched', ['watch', 'watches', 'watching'], 'a film last night.', 'دوهی شەڤێ وێ فیلمەک دیت.'),
   _EnQ('He', 'can / swim', 'can swim', ['cans swim', 'can swims', 'can to swim'], 'very well.', 'ئەو دشێت گەلەک باش مەلەڤانیێ بکەت.'),
   _EnQ('I', 'eat (yesterday)', 'ate', ['eated', 'eat', 'eaten'], 'rice for lunch.', 'من نیڤرۆ برنج خوار.'),
-  _EnQ('He', 'have (yesterday)', 'had', ['haved', 'has', 'have'], 'a cold last week.', 'هەفتیا بۆری ئەو هاتبوو سەرما.'),
+  _EnQ('He', 'have (yesterday)', 'had', ['haved', 'has', 'have'], 'a cold last week.', 'حەفتیا بۆری ئەو هاتبوو سەرما.'),
 ];
 
 class ConjugationGameScreen extends StatefulWidget {
@@ -565,7 +565,7 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
     return Directionality(
       textDirection: TextDirection.rtl,
       child: Scaffold(
-        appBar: AppBar(title: const Text('🏆 باشترینێن ڤێ هەفتیێ')),
+        appBar: AppBar(title: const Text('🏆 باشترینێن ڤێ حەفتیێ')),
         body: rows == null
             ? const Center(child: CircularProgressIndicator())
             : RefreshIndicator(
@@ -601,9 +601,9 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
   }
 }
 
-// ═════════════════════════ 🌈 ڕەنگ: گوهداری بکە و ڕەنگێ دروست هەلبژێرە ═════════════════════════
+// ═════════════════════════ 🌈 رەنگ: گوهداری بکە و رەنگێ دروست هەلبژێرە ═════════════════════════
 
-/// ڕەنگ ب ئەلمانی، ئینگلیزی و کوردی + چەند تشتێن ب وی ڕەنگی
+/// رەنگ ب ئەلمانی، ئینگلیزی و کوردی + چەند تشتێن ب وی رەنگی
 class GameColor {
   final String de, en, ku;
   final Color color;
@@ -615,11 +615,11 @@ class GameColor {
 const gameColors = <GameColor>[
   GameColor('weiß', 'white', 'سپی', Color(0xFFFFFFFF), [
     ('🥛', 'Die Milch ist weiß.', 'The milk is white.', 'شیر سپیە.'),
-    ('☁️', 'Die Wolke ist weiß.', 'The cloud is white.', 'عەور سپیە.'),
+    ('☁️', 'Die Wolke ist weiß.', 'The cloud is white.', 'ئەور سپیە.'),
   ]),
-  GameColor('schwarz', 'black', 'ڕەش', Color(0xFF151515), [
-    ('🐈‍⬛', 'Die Katze ist schwarz.', 'The cat is black.', 'پشیک ڕەشە.'),
-    ('🎱', 'Der Ball ist schwarz.', 'The ball is black.', 'تۆپ ڕەشە.'),
+  GameColor('schwarz', 'black', 'رەش', Color(0xFF151515), [
+    ('🐈‍⬛', 'Die Katze ist schwarz.', 'The cat is black.', 'پشیک رەشە.'),
+    ('🎱', 'Der Ball ist schwarz.', 'The ball is black.', 'تۆپ رەشە.'),
   ]),
   GameColor('rot', 'red', 'سۆر', Color(0xFFE53935), [
     ('🍅', 'Die Tomate ist rot.', 'The tomato is red.', 'باجانێ سۆر سۆرە.'),
@@ -629,32 +629,32 @@ const gameColors = <GameColor>[
     ('🌊', 'Das Meer ist blau.', 'The sea is blue.', 'دەریا شینە.'),
     ('💙', 'Das Herz ist blau.', 'The heart is blue.', 'دل شینە.'),
   ]),
-  GameColor('grün', 'green', 'سەوز', Color(0xFF43A047), [
-    ('🌳', 'Der Baum ist grün.', 'The tree is green.', 'دار سەوزە.'),
-    ('🥒', 'Die Gurke ist grün.', 'The cucumber is green.', 'خیار سەوزە.'),
+  GameColor('grün', 'green', 'کەسک', Color(0xFF43A047), [
+    ('🌳', 'Der Baum ist grün.', 'The tree is green.', 'دار کەسکە.'),
+    ('🥒', 'Die Gurke ist grün.', 'The cucumber is green.', 'خیار کەسکە.'),
   ]),
   GameColor('gelb', 'yellow', 'زەر', Color(0xFFFDD835), [
     ('🍌', 'Die Banane ist gelb.', 'The banana is yellow.', 'مۆز زەرە.'),
     ('🌞', 'Die Sonne ist gelb.', 'The sun is yellow.', 'رۆژ زەرە.'),
   ]),
   GameColor('orange', 'orange', 'پرتەقالی', Color(0xFFFB8C00), [
-    ('🍊', 'Die Orange ist orange.', 'The orange is orange.', 'پرتەقال پرتەقالیە.'),
-    ('🥕', 'Die Karotte ist orange.', 'The carrot is orange.', 'گێزەر پرتەقالیە.'),
+    ('🍊', 'Die Orange ist orange.', 'The orange is orange.', 'پرتەقال پرتەقالییە.'),
+    ('🥕', 'Die Karotte ist orange.', 'The carrot is orange.', 'گێزەر پرتەقالییە.'),
   ]),
-  GameColor('braun', 'brown', 'قاوەیی', Color(0xFF795548), [
-    ('🐻', 'Der Bär ist braun.', 'The bear is brown.', 'هرچ قاوەییە.'),
-    ('🍫', 'Die Schokolade ist braun.', 'The chocolate is brown.', 'چکلێت قاوەییە.'),
+  GameColor('braun', 'brown', 'قەهوەیی', Color(0xFF795548), [
+    ('🐻', 'Der Bär ist braun.', 'The bear is brown.', 'هرچ قەهوەییە.'),
+    ('🍫', 'Die Schokolade ist braun.', 'The chocolate is brown.', 'چکلێت قەهوەییە.'),
   ]),
   GameColor('grau', 'grey', 'خۆلەمێشی', Color(0xFF9E9E9E), [
-    ('🐘', 'Der Elefant ist grau.', 'The elephant is grey.', 'فیل خۆلەمێشیە.'),
-    ('🐭', 'Die Maus ist grau.', 'The mouse is grey.', 'مشک خۆلەمێشیە.'),
+    ('🐘', 'Der Elefant ist grau.', 'The elephant is grey.', 'فیل خۆلەمێشییە.'),
+    ('🐭', 'Die Maus ist grau.', 'The mouse is grey.', 'مشک خۆلەمێشییە.'),
   ]),
-  GameColor('rosa', 'pink', 'پەمەیی', Color(0xFFF48FB1), [
-    ('🐷', 'Das Schwein ist rosa.', 'The pig is pink.', 'بەراز پەمەییە.'),
-    ('🌸', 'Die Blume ist rosa.', 'The flower is pink.', 'گول پەمەییە.'),
+  GameColor('rosa', 'pink', 'پەمبەیی', Color(0xFFF48FB1), [
+    ('🐷', 'Das Schwein ist rosa.', 'The pig is pink.', 'بەراز پەمبەییە.'),
+    ('🌸', 'Die Blume ist rosa.', 'The flower is pink.', 'گول پەمبەییە.'),
   ]),
   GameColor('lila', 'purple', 'مۆر', Color(0xFF8E24AA), [
-    ('🍆', 'Die Aubergine ist lila.', 'The eggplant is purple.', 'باجانێ ڕەش مۆرە.'),
+    ('🍆', 'Die Aubergine ist lila.', 'The eggplant is purple.', 'باجانێ رەش مۆرە.'),
     ('🍇', 'Die Trauben sind lila.', 'The grapes are purple.', 'تری مۆرن.'),
   ]),
 ];
@@ -708,7 +708,7 @@ class _ColorGameScreenState extends State<ColorGameScreen> {
     _tok++;
     picked = null;
     final c = round[i].$1;
-    // ٣–٤ هەلبژارتن، و نە هەمان ڕەنگ د پرسیارا بەری دا (دا جۆراوجۆر بن)
+    // ٣–٤ هەلبژارتن، و نە هەمان رەنگ د پرسیارا بەری دا (دا جۆراوجۆر بن)
     final n = _rng.nextInt(3) == 0 ? 3 : 4;
     final others = gameColors.where((g) => g != c).toList()..shuffle(_rng);
     others.sort((a, b) => (_recent.contains(a.de) ? 1 : 0) - (_recent.contains(b.de) ? 1 : 0));
@@ -792,10 +792,10 @@ class _ColorGameScreenState extends State<ColorGameScreen> {
     final th = c.things[t];
     final word = c.word(lang);
     final question = switch (mode) {
-      _ColorMode.word => 'ڕەنگێ «$word» هەلبژێرە',
-      _ColorMode.listen => 'گوهداری بکە و ڕەنگی هەلبژێرە',
-      _ColorMode.thing => 'ئەڤ تشتە چ ڕەنگە؟',
-      _ColorMode.swatch => 'ئەڤ ڕەنگە ب ${lang == AppLanguage.english ? 'ئینگلیزی' : 'ئەلمانی'} چییە؟',
+      _ColorMode.word => 'رەنگێ «$word» هەلبژێرە',
+      _ColorMode.listen => 'گوهداری بکە و رەنگی هەلبژێرە',
+      _ColorMode.thing => 'ئەڤ تشتە چ رەنگە؟',
+      _ColorMode.swatch => 'ئەڤ رەنگە ب ${lang == AppLanguage.english ? 'ئینگلیزی' : 'ئەلمانی'} چییە؟',
     };
     final blank = (lang == AppLanguage.english ? th.$3 : th.$2).replaceFirst(RegExp(r'\S+\.$'), '___ .');
     Widget prompt = switch (mode) {

@@ -20,7 +20,7 @@ const _fx = 'assets/img/fx';
 /// 🪙 جهێ دیناران ل سەری (بۆ فڕینا دیناران)
 final GlobalKey dinarTargetKey = GlobalKey(debugLabel: 'dinar');
 
-/// دەمێ ب خۆ (چرکە) بۆ ئەنیمەیشنێن بێ دویماهی
+/// دەمێ ب خۆ (چرکە) بۆ ئەنیمەیشنێن بێ دووماهی
 mixin _Clock<T extends StatefulWidget> on State<T>, SingleTickerProviderStateMixin<T> {
   late final AnimationController clock = AnimationController(vsync: this, duration: const Duration(seconds: 60))..repeat();
   double get secs => clock.value * 60;
@@ -80,7 +80,7 @@ class _RealFireState extends State<RealFire> with SingleTickerProviderStateMixin
               transform: Matrix4.diagonal3Values(sx, sy, 1)..setEntry(0, 1, skew),
               child: Stack(alignment: Alignment.bottomCenter, children: [
                 Image.asset('$_fx/fire.webp', width: s, height: s, fit: BoxFit.contain, opacity: AlwaysStoppedAnimation(k)),
-                // کۆپیەکا زڤڕاندی ب ڕۆهنیا گوهۆڕ ➔ ئاگر دلڤلڤیت
+                // کۆپیەکا زڤڕاندی ب رۆهنیا گوهۆڕ ➔ ئاگر دلڤلڤیت
                 Transform.flip(
                   flipX: true,
                   child: Transform.scale(
@@ -174,7 +174,7 @@ class _FreezeAnimState extends State<FreezeAnim> with SingleTickerProviderStateM
                 child: Image.asset('$_fx/ice_block.webp', width: s, height: s),
               ),
             ),
-            // ❄️ دەنکێن بەفرێ بەرەڤ ناڤەراستێ
+            // ❄️ دەنکێن بەفرێ بەرەڤ ناڤەڕاستێ
             Positioned.fill(child: IgnorePointer(child: CustomPaint(painter: _FrostPainter(t)))),
             if (flash > 0)
               Positioned.fill(
@@ -443,7 +443,7 @@ class _FlyingCoinState extends State<_FlyingCoin> with SingleTickerProviderState
 
 bool _showing = false;
 
-/// هەمی خەلاتێن چاڤەڕێ نیشان بدە (پشتی وانێ، ل ماڵێ، پشتی کڕینێ)
+/// هەمی خەلاتێن چاڤەڕێ نیشان بدە (پشتی وانێ، ل مالێ، پشتی کڕینێ)
 Future<void> showPendingRewards(BuildContext context) async {
   if (_showing || Uri.base.queryParameters['quiet'] == '1') return; // 📸 وێنەیێن تاقیکرنێ
 
@@ -568,7 +568,7 @@ Widget _rewardArt(RewardEvent ev) {
     RewardKind.freeze => 'freeze_cube',
     _ => (r != null && r.amount >= 50) ? 'chest' : (ev.emoji == '🎁' ? 'gift' : 'coin_stack'),
   };
-  // 🦜 دیاری و سندوق: پیکۆ ب خۆ دئینیت
+  // 🦜 دیاری و سندووق: پیکۆ ب خۆ دئینیت
   if (pikoOn && (img == 'gift' || img == 'chest')) return const _Pop(child: Piko(clip: PikoClip.gift, size: 150, shadow: false));
   return _Pop(child: Image.asset('$_fx/$img.webp', width: 150, height: 150));
 }
@@ -782,7 +782,7 @@ class QuestList extends StatelessWidget {
   }
 }
 
-/// کارتا ئەرکێن ئەڤرۆ ل ماڵێ
+/// کارتا ئەرکێن ئەڤرۆ ل مالێ
 class QuestsCard extends StatelessWidget {
   const QuestsCard({super.key});
 

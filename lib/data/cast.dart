@@ -23,7 +23,7 @@ const storyNames = <StoryName>[
   StoryName('poya', 'Poya', 'Poya', 'پۆیا', 'm'),
   StoryName('dilin', 'Dilin', 'Dilîn', 'دیلین', 'f'),
   StoryName('dilhin', 'Dilhin', 'Dilhîn', 'دیلهین', 'f'),
-  StoryName('huda', 'Huda', 'Hûda', 'هوودا', 'f'),
+  StoryName('huda', 'Huda', 'Hûda', 'هودا', 'f'),
   StoryName('metin', 'Metin', 'Metîn', 'مەتین', 'm'),
   StoryName('samad', 'Samad', 'Samad', 'سەمەد', 'm'),
   StoryName('bnar', 'Bnar', 'Bnar', 'بنار', 'm'),
@@ -216,7 +216,7 @@ class CastStore {
     return o;
   }
 
-  /// ناڤێن نوو د ئێک رستەیێ دا (لاتینی هەردەم؛ کوردی تنێ ئەگەر ناڤێ لاتینی ل نێزیک بیت)
+  /// ناڤێن نوو د ئێک رستێ دا (لاتینی هەردەم؛ کوردی تنێ ئەگەر ناڤێ لاتینی ل نێزیک بیت)
   static String renameIn(String s, {List<StoryName>? list, Set<String> ctx = const {}, bool kuLat = false}) {
     list ??= [for (final n in storyNames) if (names.containsKey(n.id)) n];
     if (list.isEmpty) return s;
@@ -295,7 +295,7 @@ class CastStore {
   }
 }
 
-/// 🖼️ وێنەیێ ڤالا (١×١ ڕۆهن) دەمێ وێنە هێشتا نەگەهشتین
+/// 🖼️ وێنەیێ ڤالا (١×١ رۆهن) دەمێ وێنە هێشتا نەگەهشتین
 final Uint8List kTransparentPng = base64Decode(
     'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==');
 

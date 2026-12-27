@@ -10,7 +10,7 @@ import '../royal.dart';
 import '../ui.dart';
 import 'widgets/offline_sounds.dart';
 
-/// ⚙️ ڕێکخستن: دەنگ، دەنگێ زەلال، پیتێن کال
+/// ⚙️ رێکخستن: دەنگ، دەنگێ زەلال، پیتێن کال
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
 
@@ -154,13 +154,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
     return Directionality(
       textDirection: n.direction,
       child: Scaffold(
-        appBar: AppBar(title: Text(tr(n, 'ڕێکخستن', 'Einstellungen', 'Settings'))),
+        appBar: AppBar(title: Text(tr(n, 'رێکخستن', 'Einstellungen', 'Settings'))),
         body: ListenableBuilder(
           listenable: p,
           builder: (context, _) => ListView(
             padding: const EdgeInsets.fromLTRB(16, 8, 16, 40),
             children: [
-              _header(tr(n, 'ڕووکار', 'Design', 'Appearance')),
+              _header(tr(n, 'رووکار', 'Design', 'Appearance')),
               _themePicker(n),
               const SizedBox(height: 18),
               _header(tr(n, 'دەنگ و شێوە', 'Ton & Aussehen', 'Sound & look')),
@@ -231,7 +231,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   Padding(
                     padding: const EdgeInsets.all(8),
                     child: Text(
-                        tr(n, 'ل سەر iPhone: ڕێکخستن ➔ Accessibility ➔ Spoken Content ➔ Voices ➔ German، دەنگەکێ «Enhanced» یان «Premium» دابەزینە.',
+                        tr(n, 'ل سەر iPhone: رێکخستن ➔ Accessibility ➔ Spoken Content ➔ Voices ➔ German، دەنگەکێ «Enhanced» یان «Premium» دابەزینە.',
                             'iPhone: Einstellungen ➔ Bedienungshilfen ➔ Gesprochene Inhalte ➔ Stimmen ➔ Deutsch: eine „Premium“-Stimme laden.',
                             'iPhone: Settings ➔ Accessibility ➔ Spoken Content ➔ Voices ➔ German: download an Enhanced/Premium voice.'),
                         style: TextStyle(color: AppColors.fg54)),
@@ -242,7 +242,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(color: AppColors.accent.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(14)),
                 child: Text(
-                    tr(n, '💡 بۆ دەنگەکێ هەرە زەلال ل iPhone: Settings ➔ Accessibility ➔ Spoken Content ➔ Voices ➔ German ➔ «Anna (Premium)» یان «Helena (Enhanced)» دابەزینە، پاشان ل ڤێرە هەلبژێرە.',
+                    tr(n, '💡 بۆ دەنگەکێ هەرە زەلال ل iPhone: Settings ➔ Accessibility ➔ Spoken Content ➔ Voices ➔ German ➔ «Anna (Premium)» یان «Helena (Enhanced)» دابەزینە، پاشی ل ڤێرێ هەلبژێرە.',
                         '💡 Für die klarste Stimme auf dem iPhone eine Premium-/Enhanced-Stimme herunterladen und hier wählen.',
                         '💡 For the clearest voice on iPhone, download a Premium/Enhanced German voice in Spoken Content and pick it here.'),
                     style: TextStyle(color: AppColors.fg70, height: 1.5)),

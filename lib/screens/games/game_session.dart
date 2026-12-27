@@ -109,7 +109,7 @@ class _GameSessionScreenState extends State<GameSessionScreen> {
         if (use.length < 3) return [for (final c in cs.take(10)) GameItem(GameKind.typeWord, [c])];
         return [for (final c in use.take(10)) _pickItem(c, use)];
       case GameKind.matchPairs:
-        // 🧩 پێشی پەیڤێن ب وێنەیێن ڕوون (وێنە ⇄ پەیڤ)؛ پاشان رستە (کوردی ⇄ ئەلمانی)
+        // 🧩 پێشی پەیڤێن ب وێنەیێن روون (وێنە ⇄ پەیڤ)؛ پاشی رستە (کوردی ⇄ ئەلمانی)
         final pool = [..._distinctPics(cs.where(picturable).toList()), ...cs.where((c) => !picturable(c))];
         final out = <GameItem>[];
         for (var i = 0; i < pool.length; i += 4) {

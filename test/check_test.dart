@@ -61,7 +61,7 @@ void main() {
     }
   });
 
-  test('راستکرنا هەمیان پێکڤە', () {
+  test('راستکرنا هەمییان پێکڤە', () {
     const t = 'liebe Dilin,\nMorgen ich komme zu dir weil ich habe Zeit. Ich habe ein hund.\nViele Grüßen\nPoya';
     final r = WriteCheck.fixAll(t, (s) => g.check(s));
     expect(r, 'Liebe Dilin,\nMorgen komme ich zu dir, weil ich Zeit habe. Ich habe einen Hund.\nViele Grüße\nPoya');

@@ -21,19 +21,19 @@ w die Unterkunft, ¨-e | جهێ مانێ | v:hotel
 w die Halbpension | نیڤ خوارن (تێشت + شیڤ) | e:🍽
 w der Reiseführer, - | رێبەرێ گەشتێ | e:📖
 w die Fähre, -n | عەبارە (پاپۆر) | v:sea
-w buchen | حجزکرن | e:📅
-w stornieren | هەلوەشاندن (حجز) | e:❌
+w buchen | حەجزکرن | e:📅
+w stornieren | هەلوەشاندن (حەجز) | e:❌
 w das Gepäck | جانتە و بار | v:suitcase
-s Ich möchte eine Reise nach Wien buchen. | من دڤێت گەشتەکێ بۆ ڤیەنایێ حجز بکەم.
+s Ich möchte eine Reise nach Wien buchen. | من دڤێت گەشتەکێ بۆ ڤیەننایێ حەجز بکەم.
 s Einmal nach München, hin und zurück, bitte. | بلیتەک بۆ میونخێ، چوون و زڤڕین، ژ کەرەما خۆ.
 s Muss ich umsteigen? – Ja, in Köln. | دڤێت بگوهۆڕم؟ – بەلێ، ل کۆلنێ.
 d
  Frau Meier: Guten Tag. Wohin möchten Sie reisen? | رۆژ باش. هوین دخوازن گەشتێ بکەنە کیڤە؟
- Samad: In die Türkei, ans Meer. Für zwei Personen. | تورکیایێ، بۆ دەریایێ. بۆ دو کەسان.
+ Samad: In die Türkei, ans Meer. Für zwei Personen. | تورکیایێ، بۆ دەریایێ. بۆ دوو کەسان.
  Frau Meier: Wann und wie lange? | کەنگی و چەند؟
  Samad: Im Juli, für zehn Tage. Was kostet das ungefähr? | ل تیرمەهێ، بۆ دەه رۆژان. نێزیکی چەند دبیت؟
- Frau Meier: Mit Flug und Halbpension 780 Euro pro Person. | دگەل فرۆکێ و نیڤ خوارنێ ٧٨٠ یۆرۆ بۆ هەر کەسەکی.
- Samad: Gut, das buchen wir. | باشە، ئەم وێ حجز دکەین.
+ Frau Meier: Mit Flug und Halbpension 780 Euro pro Person. | دگەل فڕۆکێ و نیڤ خوارنێ ٧٨٠ یۆرۆ بۆ هەر کەسەکی.
+ Samad: Gut, das buchen wir. | باشە، ئەم وێ حەجز دکەین.
 i ل ئەلمانیا دەمێ تو بلیتا شەمەندەفەرێ زوو دکڕی (Sparpreis)، گەلەک هەرزانترە. بەلێ هنگێ تو دشێی بتنێ ب وێ شەمەندەفەرێ بچی.
 x sel Wir fahren ___ Italien. | in | *nach | an
 x sel Ich fliege ___ Türkei. | nach der | nach | *in die
@@ -41,12 +41,12 @@ x sel Im Urlaub waren wir ___ Meer. | ans | *am | im
 x sel چوون و زڤڕین: | umsteigen | Halbpension | *hin und zurück
 x gap Am Wochenende fahren wir in ___ Berge. = die
 x gap Er wohnt auf dem ___, nicht in der Stadt. = Land
-x gap Ich möchte ein Zimmer ___. (حجز) = buchen
+x gap Ich möchte ein Zimmer ___. (حەجز) = buchen
 x gap Ich gehe jetzt ___ Hause. = nach
 x gap Muss ich in Köln ___? (گوهۆڕین) = umsteigen
 x match stornieren=هەلوەشاندن; das Gepäck=جانتە و بار; die Unterkunft=جهێ مانێ; die Reise=گەشت
 x ord Im|Sommer|fahren|wir|ans|Meer|. | هاڤینێ ئەم دچینە دەریایێ.
-x ord Ich|möchte|eine|Reise|buchen|. | من دڤێت گەشتەکێ حجز بکەم.
+x ord Ich|möchte|eine|Reise|buchen|. | من دڤێت گەشتەکێ حەجز بکەم.
 x de ئەم دچینە چیایان. = Wir fahren in die Berge.
 x de ئەز چ جاران ل بەرلینێ نەبوویمە. (noch nie) = Ich war noch nie in Berlin.
 
@@ -147,7 +147,7 @@ x ord Die|Bank|ist|um|die|Ecke|. | بانک ل پشت گۆشەییە.
 x de د ناڤ پارکێ را هەرە! (du) = Geh durch den Park!
 x de چاوا بچمە وێستگەهێ؟ (Bahnhof) = Wie komme ich zum Bahnhof?
 
-# 32 | Als ich klein war … | دەمێ ئەز بچویک بووم: als یان wenn؟ | think
+# 32 | Als ich klein war … | دەمێ ئەز بچووک بووم: als یان wenn؟ | think
 > چیرۆکا ژیانا خۆ ڤەگێڕی؛ als، wenn، seit، bis و bevor ب کار بینی
 == als یان wenn؟ | Einmal oder jedes Mal
 t پەیڤ; کەنگی؟; نموونە; رامان
@@ -155,7 +155,7 @@ t پەیڤ; کەنگی؟; نموونە; رامان
  wenn; بۆری، گەلەک جاران; (Immer) wenn es geregnet hat, haben wir gelesen.; هەر دەمێ …
  wenn; نوکە و بهێت; Wenn ich Zeit habe, rufe ich an.; دەمێ / ئەگەر …
 r جارەکێ د بۆری دا = **als**. هەمی یێن دی = **wenn**.
-b 1 Als ich klein war,|2* haben|wir auf dem Land|gewohnt. = دەمێ ئەز بچویک بووم، ئەم ل گوندی دژیاین.
+b 1 Als ich klein war,|2* haben|wir auf dem Land|gewohnt. = دەمێ ئەز بچووک بووم، ئەم ل گوندی دژیاین.
 == پەیڤێن دەمی | Zeitangaben
 t ئەلمانی; رامان; نموونە
  seit (+ Dat.); ژ … وەرە (هێشتا); Ich lebe seit einem Jahr hier.
@@ -174,7 +174,7 @@ w die Heimat | وەلات / نیشتیمان | e:🏡
 w vermissen | بیرکرن (بیرا … کرن) | e:💔
 s Wo bist du geboren? – Ich bin in Zaxo geboren. | تو ل کیڤە ژدایکبووی؟ – ئەز ل زاخۆ ژدایک بوویمە.
 s Ich vermisse meine Heimat. | ئەز بیرا وەلاتێ خۆ دکەم.
-z Mein Großvater ist 1950 in einem kleinen Dorf in den Bergen geboren. Als er ein Kind war, gab es dort keine Schule. Wenn es im Winter geschneit hat, konnte niemand das Dorf verlassen. Mit zwanzig ist er in die Stadt gezogen und hat eine Bäckerei aufgemacht. Als er meine Großmutter getroffen hat, war er 24. Sie sind seit fünfzig Jahren verheiratet und trinken jeden Morgen zusammen Tee. | باپیرێ من سالا ١٩٥٠ ل گوندەکێ بچویک ل چیایان ژدایک بوویە. دەمێ ئەو زارۆک بوو، ل وێرێ قوتابخانە نەبوو. هەر دەمێ زڤستانێ بەفر دباری، کەسێ نەدشیا ژ گوندی دەربکەڤیت. د بیست سالیێ دا ئەو چوو باژێڕی و نانپێژخانەک ڤەکر. دەمێ وی داپیرا من دیتی، ئەو ٢٤ سالی بوو. ئەو ژ پێنجی سالان وەرە زەواجکرینە و هەر سپێدە پێکڤە چایێ ڤەدخۆن.
+z Mein Großvater ist 1950 in einem kleinen Dorf in den Bergen geboren. Als er ein Kind war, gab es dort keine Schule. Wenn es im Winter geschneit hat, konnte niemand das Dorf verlassen. Mit zwanzig ist er in die Stadt gezogen und hat eine Bäckerei aufgemacht. Als er meine Großmutter getroffen hat, war er 24. Sie sind seit fünfzig Jahren verheiratet und trinken jeden Morgen zusammen Tee. | باپیرێ من سالا ١٩٥٠ ل گوندەکێ بچووک ل چیایان ژدایک بوویە. دەمێ ئەو زارۆک بوو، ل وێرێ قوتابخانە نەبوو. هەر دەمێ زڤستانێ بەفر دباری، کەسێ نەدشیا ژ گوندی دەربکەڤیت. د بیست سالیێ دا ئەو چوو باژێڕی و نانپێژخانەک ڤەکر. دەمێ وی داپیرا من دیتی، ئەو ٢٤ سالی بوو. ئەو ژ پێنجی سالان وەرە زەواجکرینە و هەر سپێدە پێکڤە چایێ ڤەدخۆن.
 x sel Was hat der Großvater in der Stadt gemacht? | eine Schule | *eine Bäckerei aufgemacht | ein Café gekauft
 x sel Wie alt war er, als er die Großmutter getroffen hat? | 20 | *24 | 50
 x sel ___ ich sechs war, bin ich in die Schule gekommen. | Wenn | *Als | Bevor
@@ -185,8 +185,8 @@ x gap Ich bin 1998 in Duhok ___. = geboren
 x gap ___ ich schlafe, putze ich die Zähne. (بەری کو) = Bevor
 x gap Ich bleibe noch ___ Sonntag. (هەتا) = bis
 x match damals=وی دەمی; die Heimat=وەلات / نیشتیمان; heiraten=زەواج کرن; vermissen=بیرکرن
-x ord Als|ich|klein|war|,|haben|wir|auf|dem|Land|gewohnt|. | دەمێ ئەز بچویک بووم، ئەم ل گوندی دژیاین.
-x ord Ich|wohne|seit|zwei|Jahren|hier|. | ئەز ژ دو سالان وەرە ل ڤێرێ دژیم.
+x ord Als|ich|klein|war|,|haben|wir|auf|dem|Land|gewohnt|. | دەمێ ئەز بچووک بووم، ئەم ل گوندی دژیاین.
+x ord Ich|wohne|seit|zwei|Jahren|hier|. | ئەز ژ دوو سالان وەرە ل ڤێرێ دژیم.
 x de دەمێ ئەز زارۆک بووم، مە چ مۆبایل نەبوون. (Handys) = Als ich ein Kind war, hatten wir keine Handys. / Als ich Kind war, hatten wir keine Handys.
 x de ئەز ل هەولێرێ ژدایک بوویمە. = Ich bin in Erbil geboren.
 
@@ -226,7 +226,7 @@ d
  Beamtin: Haben Sie ein Foto dabei? | وێنەیەک دگەل هەوەیە؟
  Metin: Ja, hier. Wie lange dauert das? | بەلێ، فەرموو. چەند ڤەدکێشیت؟
  Beamtin: Etwa drei Wochen. Bitte füllen Sie dieses Formular aus. | نێزیکی سێ حەفتیان. ژ کەرەما خۆ ڤێ فۆرمێ تژی بکەن.
-i دەمێ ل ئەلمانیا مال ڤەدگوهێزی، دڤێت د ناڤ دو حەفتیان دا خۆ ل باژێڕی تۆمار بکەی (Anmeldung). بێ وێ حیسابێ بانکێ و گەلەک تشتێن دی زەحمەت دبن.
+i دەمێ ل ئەلمانیا مال ڤەدگوهێزی، دڤێت د ناڤ دوو حەفتیان دا خۆ ل باژێڕی تۆمار بکەی (Anmeldung). بێ وێ حیسابێ بانکێ و گەلەک تشتێن دی زەحمەت دبن.
 x sel Ich ___ mein Fahrrad reparieren. | lässt | *lasse | lassen
 x sel پارە دەرئینان ژ ATM: | einzahlen | *abheben | überweisen
 x sel Er lässt sich die Haare ___. | geschnitten | schneidet | *schneiden
@@ -250,25 +250,25 @@ t پەیڤ; رامان; نموونە
  deshalb; لەوما; Ich bin müde, deshalb gehe ich ins Bett.
  trotzdem; دگەل هندێ ژی; Ich bin müde, trotzdem lerne ich noch.
  aber; بەلێ; Ich bin müde, aber ich lerne noch.
-r trotzdem و deshalb جهێ ئێکێ دگرن، لەوما **کار ئێکسەر** پشتی وان دهێت. aber جهـ ناگریت.
+r trotzdem و deshalb جهێ ئێکێ دگرن، لەوما **کار ئێکسەر** پشتی وان دهێت. aber جه ناگریت.
 == میدیا | Medien
 w die Nachricht, -en | نامە / نوچە | e:💬
 w die Zeitung, -en | رۆژنامە | e:📰
 w die Sendung, -en | بەرنامە (TV) | e:📺
 w das Passwort, ¨-er | پەیڤا نهێنی | e:🔑
 w die Datei, -en | فایل | e:📁
-w das Netz | تۆر / ئینتەرنێت | e:📶
+w das Netz | تۆڕ / ئینتەرنێت | e:📶
 w der Akku, -s | پاتری | e:🔋
 w herunterladen | داونلۆدکرن | e:📥
 w hochladen | ئەپلۆدکرن | e:📤
 w löschen | ژێبرن | e:🗑
 w speichern | پاراستن (فایل) | e:💾
 w aufladen | شەحنکرن | v:charger
-s Ich habe kein Netz. | تۆر ل دەف من نینە.
+s Ich habe kein Netz. | تۆڕ ل دەف من نینە.
 s Kannst du mir das Foto schicken? | دشێی وێنەی بۆ من بهنێری؟
 s Ich habe die App heruntergeladen. | من ئەپ داونلۆد کر.
 s Mein Akku ist leer. Hast du ein Ladekabel? | پاتریا من ڤالایە. تە وایەرێ شەحنێ هەیە؟
-z Viele Menschen schauen über hundertmal am Tag auf ihr Handy. Sie wissen, dass das nicht gesund ist, trotzdem machen sie es. Metin hat im letzten Monat etwas Neues probiert: Ab 21 Uhr liegt sein Handy in der Küche. Zuerst war es schwer, weil er immer seine Nachrichten lesen wollte. Jetzt schläft er besser und hat in vier Wochen zwei Bücher gelesen. | گەلەک مرۆڤ رۆژێ پتر ژ سەد جاران سەحدکەنە مۆبایلا خۆ. ئەو دزانن کو ئەڤە نە یا ساخلەمە، دگەل هندێ ژی دکەن. مەتینی هەیڤا بۆری تشتەکێ نوو تاقی کر: ژ دەمژمێر ٢١ێ پێڤە مۆبایلا وی ل مەتبەخێیە. پێشی زەحمەت بوو، چونکی هەردەم دڤیا نامێن خۆ بخوینیت. نوکە باشتر دنڤیت و د چار حەفتیان دا دو پەرتووک خواندن.
+z Viele Menschen schauen über hundertmal am Tag auf ihr Handy. Sie wissen, dass das nicht gesund ist, trotzdem machen sie es. Metin hat im letzten Monat etwas Neues probiert: Ab 21 Uhr liegt sein Handy in der Küche. Zuerst war es schwer, weil er immer seine Nachrichten lesen wollte. Jetzt schläft er besser und hat in vier Wochen zwei Bücher gelesen. | گەلەک مرۆڤ رۆژێ پتر ژ سەد جاران سەحدکەنە مۆبایلا خۆ. ئەو دزانن کو ئەڤە نە یا ساخلەمە، دگەل هندێ ژی دکەن. مەتینی هەیڤا بۆری تشتەکێ نوو تاقی کر: ژ دەمژمێر ٢١ێ پێڤە مۆبایلا وی ل مەتبەخێیە. پێشی زەحمەت بوو، چونکی هەردەم دڤیا نامەیێن خۆ بخوینیت. نوکە باشتر دنڤیت و د چار حەفتیان دا دوو پەرتووک خواندن.
 i ل ئەلمانیا پاراستنا داتایان (Datenschutz) گەلەک گرنگە. بەری تو وێنەیێ کەسەکی بەلاڤ بکەی، دڤێت دەستووریێ ژێ وەرگری.
 x sel Wo liegt Metins Handy am Abend? | im Schlafzimmer | *in der Küche | im Büro
 x sel Warum war es zuerst schwer? | Er hatte keine Bücher. | *Er wollte Nachrichten lesen. | Er war krank.
@@ -290,7 +290,7 @@ x de سارە، دگەل هندێ ژی ئەم دچینە دەرڤە. (raus) = Es
 == ئەز دشێم … | Ich kann …
 rev 29 گەشتەکێ پلان بکەم; 30 خوارنان بێ ئارتیکل وەسف بکەم; 31 رێکێ ب هویری نیشا بدەم; 32 ب als و wenn چیرۆکا خۆ بێژم; 33 ل بانکێ و دائیرێ بئاخڤم; 34 trotzdem و deshalb ژ ئێک جودا بکەم
 == پێکڤە بخوینە | Lesen
-z Hallo Safin, viele Grüße aus der Schweiz! Wir sind seit fünf Tagen in den Bergen. Am ersten Tag hat es stark geregnet, trotzdem sind wir gewandert. Als wir oben waren, ist die Sonne herausgekommen. Das war wunderschön! Gestern sind wir den See entlang bis zu einem kleinen Dorf gelaufen. Dort haben wir frisches Brot mit warmem Käse gegessen. Leider ist mein Handy ins Wasser gefallen. Ich lasse es zu Hause reparieren. Bis bald, dein Hamid | سلاڤ سەفین، گەلەک سلاڤ ژ سویسرایێ! ئەم ژ پێنج رۆژان وەرە ل چیایاینە. رۆژا ئێکێ گەلەک باران باری، دگەل هندێ ژی ئەم ب پێیان گەڕیاین. دەمێ ئەم گەهشتینە سەری، رۆژ دەرکەفت. گەلەک جوان بوو! دوهی ئەم ب درێژاهیا گۆلێ چووین هەتا گوندەکێ بچویک. ل وێرێ مە نانێ تازە دگەل پەنیرێ گەرم خوار. مخابن مۆبایلا من کەفتە د ئاڤێ دا. ئەز دێ ل مال وێ دەمە چاککرن. هەتا نێزیک، حەمیدێ تە
+z Hallo Safin, viele Grüße aus der Schweiz! Wir sind seit fünf Tagen in den Bergen. Am ersten Tag hat es stark geregnet, trotzdem sind wir gewandert. Als wir oben waren, ist die Sonne herausgekommen. Das war wunderschön! Gestern sind wir den See entlang bis zu einem kleinen Dorf gelaufen. Dort haben wir frisches Brot mit warmem Käse gegessen. Leider ist mein Handy ins Wasser gefallen. Ich lasse es zu Hause reparieren. Bis bald, dein Hamid | سلاڤ سەفین، گەلەک سلاڤ ژ سویسرایێ! ئەم ژ پێنج رۆژان وەرە ل چیایاینە. رۆژا ئێکێ گەلەک باران باری، دگەل هندێ ژی ئەم ب پێیان گەڕیاین. دەمێ ئەم گەهشتینە سەری، رۆژ دەرکەفت. گەلەک جوان بوو! دوهی ئەم ب درێژاهیا گۆلێ چووین هەتا گوندەکێ بچووک. ل وێرێ مە نانێ تازە دگەل پەنیرێ گەرم خوار. مخابن مۆبایلا من کەفتە د ئاڤێ دا. ئەز دێ ل مال وێ دەمە چاککرن. هەتا نێزیک، حەمیدێ تە
 x sel Wo ist Hamid? | am Meer | *in den Bergen | in der Türkei
 x sel Wie war das Wetter am ersten Tag? | *Es hat geregnet. | Die Sonne hat geschienen. | Es hat geschneit.
 x sel Was macht Hamid mit dem Handy? | Er kauft ein neues. | *Er lässt es reparieren. | Er verkauft es.

@@ -27,7 +27,7 @@ class WriteCheck {
     try {
       return german ? _de!.check(t, mail: mail) : _en!.check(t, mail: mail, uk: uk);
     } on RangeError {
-      return const []; // چ جاران شاشێ نە ڕاوەستینیت
+      return const []; // چ جاران شاشێ نە راوەستینیت
     }
   }
 
@@ -47,7 +47,7 @@ class WriteCheck {
             t.t.toLowerCase().replaceAll(RegExp('^(ge|be|ver)'), '').slice(0, 5),
       };
 
-  /// کیژ خال د ئیمەیلێ دا هەنە؟ (ل دویڤ پەیڤێن خالێ و نموونەیێ)
+  /// کیژ خال د ئیمەیلێ دا هەنە؟ (ل دویف پەیڤێن خالێ و نموونەیێ)
   static List<bool> points(KursMail m, String text, {required bool german}) {
     final lex = german ? _de!.lex : _en!.lex;
     final mine = _stems(text, lex);

@@ -64,7 +64,7 @@ class CloneService {
     }
   }
 
-  /// فرێکرنا نموونەیێن دەنگی (بادینی پێدڤییە، ئەلمانی/ئینگلیزی ئارەزوومەندانەنە)
+  /// فرێکرنا نموونەیێن دەنگی (بادینی پێدڤییە، ئەلمانی/ئینگلیزی ب دلێ تەیەنە)
   Future<String> uploadReferences() async {
     final v = VoiceService.instance;
     if (!v.hasReference(AppLanguage.badini)) throw CloneException('No Badini reference');

@@ -4,9 +4,9 @@ import 'dart:js_interop';
 import 'package:http/http.dart' as http;
 import 'package:web/web.dart' as web;
 
-/// 🔄 نوویکرنا ئۆتۆماتیک: دەمێ وەشانەکا نوو هاتە بەلاڤکرن، ئەپ ب خۆ دبیتە یا نوو.
+/// 🔄 نویکرنا ئۆتۆماتیک: دەمێ وەشانەکا نوو هاتە بەلاڤکرن، ئەپ ب خۆ دبیتە یا نوو.
 /// build_id.txt ل گەل هەر build ـەکێ دهێتە نڤیسین. ئەگەر جودا بیت ژ یا ئەپێ ڤەکری ➔ کاش ژێببە و ڤەکەڤە.
-/// ⏸️ نوویکرن ئەپێ ژ نوو بار دکەت (شاشا دەستپێکێ دیار دبیت و وانە دهێتە بڕین)، لەوما تنێ:
+/// ⏸️ نویکرن ئەپێ ژ نوو بار دکەت (شاشا دەستپێکێ دیار دبیت و وانە دهێتە بڕین)، لەوما تنێ:
 ///  - ل دەستپێکا ئەپێ (هێشتا شاشا دەستپێکێ یا ل سەر)، یان
 ///  - پشتی زڤڕینێ ژ پشتێ ب ١٥+ خولەکان.
 /// د ناڤبەرێ دا: وەشانا نوو «ل هیڤیێ» دمینیت.
@@ -25,7 +25,7 @@ void startAutoUpdate(String buildId) {
       final r = await http.get(Uri.parse(web.document.baseURI).resolve('build_id.txt?t=${DateTime.now().millisecondsSinceEpoch}'));
       final remote = r.statusCode == 200 ? r.body.trim() : '';
       if (remote.isNotEmpty && remote != buildId && remote.length < 64) {
-        // پاراستن ژ دووبارەبوونا بێ دویماهی
+        // پاراستن ژ دووبارەبوونا بێ دووماهی
         final store = web.window.sessionStorage;
         if (store.getItem('asp_reload_for') == remote) return;
         store.setItem('asp_reload_for', remote);

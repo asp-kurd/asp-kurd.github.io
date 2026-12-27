@@ -31,7 +31,7 @@
      "de": "das Regal",
      "ku": "رەف",
      "kuLat": "",
-     "deHint": "داس ڕێگال",
+     "deHint": "داس رێگال",
      "en": "the shelf",
      "emoji": "🗄️"
     },
@@ -193,7 +193,7 @@
     {
      "id": "job_supermarkt_w20",
      "de": "billig",
-     "ku": "ئەرزان",
+     "ku": "هەرزان",
      "kuLat": "",
      "deHint": "بیلیش",
      "en": "cheap",
@@ -622,7 +622,7 @@
       "Haben Sie schon im Verkauf gearbeitet?",
       "Ja, ich habe zwei Jahre in einem Laden gearbeitet.",
       "تە بەری نوکە د فرۆشتنێ دا کار کرییە؟",
-      "بەلێ، من دو سالان د دکانەکێ دا کار کرییە."
+      "بەلێ، من دوو سالان د دکانەکێ دا کار کرییە."
      ],
      [
       "Können Sie auch am Samstag arbeiten?",
@@ -723,7 +723,7 @@
     {
      "id": "job_hausmeister_w8",
      "de": "die Tür",
-     "ku": "دەرگەهـ",
+     "ku": "دەرگەه",
      "kuLat": "",
      "deHint": "دی توور",
      "en": "the door",
@@ -732,9 +732,9 @@
     {
      "id": "job_hausmeister_w9",
      "de": "kaputt",
-     "ku": "خەراب",
+     "ku": "خراب",
      "kuLat": "",
-     "deHint": "کاپوت",
+     "deHint": "کاپووت",
      "en": "broken",
      "emoji": "🛠️"
     },
@@ -788,7 +788,7 @@
      "de": "reparieren",
      "ku": "چاککرن",
      "kuLat": "",
-     "deHint": "ڕێپاریرن",
+     "deHint": "رێپاریرن",
      "en": "to repair",
      "emoji": "🛠️"
     },
@@ -877,7 +877,7 @@
     {
      "id": "job_hausmeister_p0",
      "de": "Die Heizung ist kaputt.",
-     "ku": "گەرمکەر خەراب بوویە.",
+     "ku": "گەرمکەر خراب بوویە.",
      "kuLat": "",
      "deHint": "",
      "en": "The heating is broken.",
@@ -917,7 +917,7 @@
     {
      "id": "job_hausmeister_p4",
      "de": "Ich komme morgen um neun Uhr.",
-     "ku": "ئەز سوبەهی دەمژمێر نەهـ دێ هێم.",
+     "ku": "ئەز سوبەهی دەمژمێر نەه دێ هێم.",
      "kuLat": "",
      "deHint": "",
      "en": "I'll come tomorrow at nine.",
@@ -999,7 +999,7 @@
      "id": "job_hausmeister_d0",
      "who": "Mieterin",
      "de": "Guten Morgen! Meine Heizung ist kaputt.",
-     "ku": "سپێدە باش! گەرمکەرا من خەراب بوویە.",
+     "ku": "سپێدە باش! گەرمکەرا من خراب بوویە.",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -1119,11 +1119,11 @@
     "text": [
      [
       "Samad ist Hausmeister in einem großen Haus.",
-      "سەمەد هەستایێ خانیەکێ مەزنە."
+      "سەمەد وەستایێ ئاڤاهیەکێ مەزنە."
      ],
      [
       "Am Morgen prüft er die Heizung im Keller.",
-      "سپێدێ ئەو گەرمکەرێ ل سەردابێ دپشکنیت."
+      "سپێدێ ئەو گەرمکەرێ ل ژێرزەمینێ دپشکنیت."
      ],
      [
       "Frau Müller ruft an: Der Wasserhahn in der Küche tropft.",
@@ -1135,7 +1135,7 @@
      ],
      [
       "Danach wechselt er im Flur zwei Lampen.",
-      "پاشی ئەو ل راڕەوێ دو گلۆپان دگوهۆڕیت."
+      "پاشی ئەو ل راڕەوێ دوو گلۆپان دگوهۆڕیت."
      ]
     ],
     "q": [
@@ -1170,7 +1170,7 @@
     "say": [
      {
       "q": "ئێک تەلەفۆنێ دکەت: «Meine Heizung ist kalt.»",
-      "ku": "ئەز ئەڤرۆ دەمژمێر دو دهێم و گەرمکەرێ دپشکنم.",
+      "ku": "ئەز ئەڤرۆ دەمژمێر دوو دهێم و گەرمکەرێ دپشکنم.",
       "options": [
        "Der Müll kommt in den Container.",
        "Das Fenster ist sauber.",
@@ -1180,7 +1180,7 @@
      },
      {
       "q": "پێدڤییە تو بچیە ناڤ خانیێ کرێدارەکێ",
-      "ku": "رۆژ باش، ئەز هەستامە. دشێم بهێمە ژوور؟",
+      "ku": "رۆژ باش، ئەز وەستایێ ئاڤاهی مە. دشێم بێمە ژوور؟",
       "options": [
        "Wo ist mein Hammer?",
        "Die Arbeit ist fertig.",
@@ -1199,7 +1199,7 @@
       "answer": 1
      },
      {
-      "q": "کارەبا یا خەرابە و مەترسییە",
+      "q": "کارەبا یا خرابە و مەترسییە",
       "ku": "دەست لێ نەدەن! ئەڤە مەترسیدارە.",
       "options": [
        "Bitte nicht anfassen! Das ist gefährlich.",
@@ -1282,14 +1282,14 @@
   {
    "id": "krankenhaus",
    "emoji": "🏥",
-   "ku": "نەخۆشخانە و پەرستار",
+   "ku": "نەخۆشخانە و پەرستیار",
    "de": "Krankenhaus",
    "en": "Hospital",
    "items": [
     {
      "id": "job_krankenhaus_w0",
      "de": "die Krankenschwester",
-     "ku": "پەرستار",
+     "ku": "پەرستیار",
      "kuLat": "",
      "deHint": "دی کرانکنشڤێستەر",
      "en": "the nurse",
@@ -1388,7 +1388,7 @@
     {
      "id": "job_krankenhaus_w11",
      "de": "das Bein",
-     "ku": "پێ (لاق)",
+     "ku": "لنگ",
      "kuLat": "",
      "deHint": "داس باین",
      "en": "the leg",
@@ -1491,7 +1491,7 @@
      "de": "ruhig",
      "ku": "ئارام",
      "kuLat": "",
-     "deHint": "ڕوویش",
+     "deHint": "روویش",
      "en": "calm",
      "emoji": "😌"
     },
@@ -1586,7 +1586,7 @@
     {
      "id": "job_krankenhaus_p7",
      "de": "Der Arzt kommt gleich.",
-     "ku": "نۆژدار نوکە دهێت.",
+     "ku": "نوژدار نوکە دهێت.",
      "kuLat": "",
      "deHint": "",
      "en": "The doctor is coming soon.",
@@ -1638,7 +1638,7 @@
      "id": "job_krankenhaus_d0",
      "who": "Pfleger",
      "de": "Guten Morgen, Frau Berger! Wie geht es Ihnen?",
-     "ku": "سپێدە باش خاتوو بێرگەر! هوین چاوانن؟",
+     "ku": "سپێدە باش خاتوون بێرگەر! هوین چاوانن؟",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -1682,7 +1682,7 @@
      "id": "job_krankenhaus_d4",
      "who": "Pfleger",
      "de": "Nein, alles ist gut. Der Arzt kommt gleich.",
-     "ku": "نە، هەمی تشت باشە. نۆژدار نوکە دهێت.",
+     "ku": "نە، هەمی تشت باشە. نوژدار نوکە دهێت.",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -1758,7 +1758,7 @@
     "text": [
      [
       "Huda ist Krankenpflegerin und arbeitet auf Station drei.",
-      "هودا پەرستارە و ل پشکا سێ کار دکەت."
+      "هودا پەرستیارە و ل پشکا سێ کار دکەت."
      ],
      [
       "Heute hat sie Frühschicht von sechs bis vierzehn Uhr.",
@@ -1900,7 +1900,7 @@
      [
       "Haben Sie eine Ausbildung in der Pflege?",
       "Ja, ich habe in Duhok eine Ausbildung gemacht.",
-      "تە خواندنا پەرستاریێ هەیە؟",
+      "تە خواندنا پەرستیاریێ هەیە؟",
       "بەلێ، من ل دهۆکێ خواندییە."
      ],
      [
@@ -1921,14 +1921,14 @@
   {
    "id": "arztpraxis",
    "emoji": "🩺",
-   "ku": "نۆژدار و کلینیک",
+   "ku": "نوژدار و کلینیک",
    "de": "Arztpraxis",
    "en": "Doctor's office",
    "items": [
     {
      "id": "job_arztpraxis_w0",
      "de": "der Arzt",
-     "ku": "نۆژدار",
+     "ku": "نوژدار",
      "kuLat": "",
      "deHint": "دێر ئارتست",
      "en": "the doctor",
@@ -1966,7 +1966,7 @@
      "de": "das Rezept",
      "ku": "رەچەتە",
      "kuLat": "",
-     "deHint": "داس ڕێتسێپت",
+     "deHint": "داس رێتسێپت",
      "en": "the prescription",
      "emoji": "📝"
     },
@@ -2021,7 +2021,7 @@
      "de": "der Rücken",
      "ku": "پشت",
      "kuLat": "",
-     "deHint": "دێر ڕووکن",
+     "deHint": "دێر رووکن",
      "en": "the back",
      "emoji": "🦴"
     },
@@ -2046,7 +2046,7 @@
     {
      "id": "job_arztpraxis_w13",
      "de": "die Sprechstunde",
-     "ku": "دەمێ دیتنا نۆژداری",
+     "ku": "دەمێ دیتنا نوژداری",
      "kuLat": "",
      "deHint": "دی شپرێششتوندە",
      "en": "the office hours",
@@ -2055,7 +2055,7 @@
     {
      "id": "job_arztpraxis_w14",
      "de": "die Überweisung",
-     "ku": "هنارتن بۆ نۆژدارەکێ دی",
+     "ku": "هنارتن بۆ نوژدارەکێ دی",
      "kuLat": "",
      "deHint": "دی ئووبەرڤایزونگ",
      "en": "the referral",
@@ -2175,7 +2175,7 @@
     {
      "id": "job_arztpraxis_p2",
      "de": "Bitte warten Sie im Wartezimmer.",
-     "ku": "هیڤییە ل ژوورا چاڤەڕێکرنێ چاڤەڕێ بکەن.",
+     "ku": "هیڤییە ل ژوورا چاڤەڕێکرنێ چاڤەڕێ بن.",
      "kuLat": "",
      "deHint": "",
      "en": "Please wait in the waiting room.",
@@ -2245,7 +2245,7 @@
     {
      "id": "job_arztpraxis_p9",
      "de": "Kommen Sie nächste Woche wieder.",
-     "ku": "هەفتا بێت دیسا وەرن.",
+     "ku": "حەفتیا بهێت دیسا وەرن.",
      "kuLat": "",
      "deHint": "",
      "en": "Come back next week.",
@@ -2321,7 +2321,7 @@
      "id": "job_arztpraxis_d4",
      "who": "Arzthelferin",
      "de": "Danke. Bitte warten Sie im Wartezimmer.",
-     "ku": "سوپاس. هیڤییە ل ژوورا چاڤەڕێکرنێ چاڤەڕێ بکەن.",
+     "ku": "سوپاس. هیڤییە ل ژوورا چاڤەڕێکرنێ چاڤەڕێ بن.",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -2409,7 +2409,7 @@
     "text": [
      [
       "In der Praxis von Doktor Weber klingelt das Telefon.",
-      "ل عەیادەیا دکتۆر ڤێبەر تەلەفۆن لێددەت."
+      "ل کلینیکا دکتۆر ڤێبەر تەلەفۆن لێددەت."
      ],
      [
       "Eine Frau möchte einen Termin, weil sie seit drei Tagen Husten hat.",
@@ -2489,8 +2489,8 @@
       "answer": 0
      },
      {
-      "q": "نۆرا نەخۆشی یە",
-      "ku": "خاتوون کۆچەر، ژ کەرەما خۆ ژوورا دو.",
+      "q": "نۆرا نەخۆشییە",
+      "ku": "خاتوون کۆچەر، ژ کەرەما خۆ ژوورا دوو.",
       "options": [
        "Frau Koçer, bitte in Zimmer zwei.",
        "Bis nächstes Jahr!",
@@ -3047,7 +3047,7 @@
     "text": [
      [
       "Lana ist Erzieherin und hat heute zwölf Kinder in der Gruppe.",
-      "لانا مامۆستایا باخچەی یە و ئەڤرۆ دوازدە زارۆک د گرووپێ دا هەنە."
+      "لانا مامۆستایا باخچەییە و ئەڤرۆ دوازدە زارۆک د گرووپێ دا هەنە."
      ],
      [
       "Um neun Uhr frühstücken alle zusammen.",
@@ -3117,7 +3117,7 @@
       "answer": 1
      },
      {
-      "q": "دو زارۆک ل سەر یاریەکێ شەڕ دکەن",
+      "q": "دوو زارۆک ل سەر یاریەکێ شەڕ دکەن",
       "ku": "هوین دشێن پێکڤە یاری بکەن یان ب دۆرێ.",
       "options": [
        "Ihr könnt zusammen spielen oder euch abwechseln.",
@@ -3229,7 +3229,7 @@
      "de": "der Rollstuhl",
      "ku": "کورسیا ب تایە (ویلچێر)",
      "kuLat": "",
-     "deHint": "دێر ڕۆلشتوول",
+     "deHint": "دێر رۆلشتوول",
      "en": "the wheelchair",
      "emoji": "🦽",
      "q": 1
@@ -3390,7 +3390,7 @@
     {
      "id": "job_altenpflege_w19",
      "de": "sich setzen",
-     "ku": "روینشتن",
+     "ku": "روونشتن",
      "kuLat": "",
      "deHint": "زیش زێتسن",
      "en": "to sit down",
@@ -3417,7 +3417,7 @@
     {
      "id": "job_altenpflege_w22",
      "de": "allein",
-     "ku": "ب تنێ",
+     "ku": "بتنێ",
      "kuLat": "",
      "deHint": "ئالاین",
      "en": "alone",
@@ -3599,7 +3599,7 @@
      "id": "job_altenpflege_d3",
      "who": "Herr Mohammed",
      "de": "Ja, gern. Aber zuerst einen Tee, bitte.",
-     "ku": "بەلێ، ب دلخۆشی. بەلێ پێشی چایەکێ، هیڤییە.",
+     "ku": "بەلێ، ب کەیفخۆشی. بەلێ پێشی چایەکێ، هیڤییە.",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -3698,7 +3698,7 @@
      ],
      [
       "Nach dem Frühstück gehen sie zusammen in den Garten.",
-      "پشتی تێشتێ ئەو پێکڤە دچنە باغچەی."
+      "پشتی تێشتێ ئەو پێکڤە دچنە باخچەی."
      ],
      [
       "Metin schreibt alles in die Dokumentation.",
@@ -3841,7 +3841,7 @@
       "Können Sie am Wochenende arbeiten?",
       "Ja, jedes zweite Wochenende ist möglich.",
       "تو دشێی دووماهیا حەفتیێ کار بکەی؟",
-      "بەلێ، هەر دو حەفتیان جارەکێ دبیت."
+      "بەلێ، هەر دوو حەفتیان جارەکێ دبیت."
      ]
     ]
    }
@@ -3849,7 +3849,7 @@
   {
    "id": "restaurant",
    "emoji": "🍽️",
-   "ku": "خوارنگەهـ",
+   "ku": "خوارنگەه",
    "de": "Restaurant",
    "en": "Restaurant",
    "items": [
@@ -3903,7 +3903,7 @@
      "de": "die Rechnung",
      "ku": "حسێب",
      "kuLat": "",
-     "deHint": "دی ڕێشنونگ",
+     "deHint": "دی رێشنونگ",
      "en": "the bill",
      "emoji": "🧾"
     },
@@ -3955,7 +3955,7 @@
     {
      "id": "job_restaurant_w11",
      "de": "der Nachtisch",
-     "ku": "شرینیا پشتی خوارنێ",
+     "ku": "شیرینیا پشتی خوارنێ",
      "kuLat": "",
      "deHint": "دێر ناختیش",
      "en": "the dessert",
@@ -3984,7 +3984,7 @@
      "de": "die Reservierung",
      "ku": "گرتنا جهی",
      "kuLat": "",
-     "deHint": "دی ڕێزێرڤیرونگ",
+     "deHint": "دی رێزێرڤیرونگ",
      "en": "the reservation",
      "emoji": "📅"
     },
@@ -4326,7 +4326,7 @@
     "text": [
      [
       "Bnar ist Kellner in einem kleinen Restaurant.",
-      "بنار گارسۆنە د خوارنگەهەکا بچویک دا."
+      "بنار گارسۆنە د خوارنگەهەکا بچووک دا."
      ],
      [
       "Am Freitagabend sind alle Tische besetzt.",
@@ -4334,7 +4334,7 @@
      ],
      [
       "Eine Familie hat für acht Uhr reserviert.",
-      "خێزانەکێ بۆ دەمژمێر هەشت جه گرتییە."
+      "مالباتەکێ بۆ دەمژمێر هەشت جه گرتییە."
      ],
      [
       "Der Vater bestellt Suppe, die Kinder möchten Pizza.",
@@ -4376,7 +4376,7 @@
     ],
     "say": [
      {
-      "q": "مێهڤان دهێن ژوور",
+      "q": "مێڤان دهێن ژوور",
       "ku": "ئێڤار باش! هەوە جه گرتییە؟",
       "options": [
        "Guten Abend! Haben Sie reserviert?",
@@ -4386,7 +4386,7 @@
       "answer": 0
      },
      {
-      "q": "مێهڤان دبێژیت: «Ich esse kein Fleisch.»",
+      "q": "مێڤان دبێژیت: «Ich esse kein Fleisch.»",
       "ku": "پا ئەز شۆربەیا کەسکاتیان بۆ هەوە پێشنیار دکەم.",
       "options": [
        "Das Steak ist sehr gut.",
@@ -4396,7 +4396,7 @@
       "answer": 2
      },
      {
-      "q": "خوارن یا سارە و مێهڤان گازندە دکەت",
+      "q": "خوارن یا سارە و مێڤان گازندە دکەت",
       "ku": "ببوورن. ئەز ئێکسەر خوارنەکا نوو دئینم.",
       "options": [
        "Essen Sie schneller.",
@@ -4406,7 +4406,7 @@
       "answer": 2
      },
      {
-      "q": "مێهڤان حسابێ دخوازیت",
+      "q": "مێڤان حسابێ دخوازیت",
       "ku": "پێکڤە یان جودا؟",
       "options": [
        "Drinnen oder draußen?",
@@ -4416,7 +4416,7 @@
       "answer": 2
      },
      {
-      "q": "مێهڤان بەرهەڤن داخوازێ بکەن",
+      "q": "مێڤان بەرهەڤن داخوازێ بکەن",
       "ku": "ئەز چ بۆ هەوە بینم؟",
       "options": [
        "Wo wohnen Sie?",
@@ -4468,7 +4468,7 @@
      [
       "Können Sie drei Teller tragen?",
       "Ja, das habe ich schon oft gemacht.",
-      "تو دشێی سێ سێنیکان هەلگری؟",
+      "تو دشێی سێ تەبەقان هەلگری؟",
       "بەلێ، من ئەڤە گەلەک جاران کرییە."
      ],
      [
@@ -4480,8 +4480,8 @@
      [
       "Wann können Sie anfangen?",
       "Ich kann nächste Woche anfangen.",
-      "تو کەنگی دشێی دەست پێ بکەی؟",
-      "ئەز حەفتیا بهێت دشێم دەست پێ بکەم."
+      "تو کەنگی دشێی دەستپێبکەی؟",
+      "ئەز حەفتیا بهێت دشێم دەستپێبکەم."
      ]
     ]
    }
@@ -4569,7 +4569,7 @@
     {
      "id": "job_lager_w8",
      "de": "der Helm",
-     "ku": "کلاڤێ پاراستنێ",
+     "ku": "کولاڤێ پاراستنێ",
      "kuLat": "",
      "deHint": "دێر هێلم",
      "en": "the helmet",
@@ -4607,7 +4607,7 @@
      "de": "die Rampe",
      "ku": "رامپا بارکرنێ",
      "kuLat": "",
-     "deHint": "دی ڕامپە",
+     "deHint": "دی رامپە",
      "en": "the loading ramp",
      "emoji": "🛻"
     },
@@ -4803,7 +4803,7 @@
     {
      "id": "job_lager_p8",
      "de": "Wir haben jetzt Pause.",
-     "ku": "نوکە پشوویا مە یە.",
+     "ku": "نوکە بێهنڤەدانا مە یە.",
      "kuLat": "",
      "deHint": "",
      "en": "We have a break now.",
@@ -5035,7 +5035,7 @@
      },
      {
       "q": "شوفێر دپرسیت: «Wo soll ich das hinstellen?»",
-      "ku": "ژ کەرەما خۆ ل رەمپا دو دانە.",
+      "ku": "ژ کەرەما خۆ ل سەر رامپا ٢ دانە.",
       "options": [
        "Morgen vielleicht.",
        "Stellen Sie es bitte an die Rampe zwei.",
@@ -5234,7 +5234,7 @@
     {
      "id": "job_reinigung_w11",
      "de": "das Putzmittel",
-     "ku": "مادێ پاقژکرنێ",
+     "ku": "ماددێ پاقژکرنێ",
      "kuLat": "",
      "deHint": "داس پوتسمیتل",
      "en": "the cleaning product",
@@ -5261,7 +5261,7 @@
     {
      "id": "job_reinigung_w14",
      "de": "das Büro",
-     "ku": "نڤیسینگەهـ",
+     "ku": "نڤیسینگەه",
      "kuLat": "",
      "deHint": "داس بوورۆ",
      "en": "the office",
@@ -5401,7 +5401,7 @@
     {
      "id": "job_reinigung_p4",
      "de": "Brauchen Sie noch etwas?",
-     "ku": "ئەرێ تشتەکێ دی پێدڤی یە؟",
+     "ku": "ئەرێ تشتەکێ دی پێدڤییە؟",
      "kuLat": "",
      "deHint": "",
      "en": "Do you need anything else?",
@@ -5431,7 +5431,7 @@
     {
      "id": "job_reinigung_p7",
      "de": "Wo sind die Putzmittel?",
-     "ku": "مادێن پاقژکرنێ ل کیڤە نە؟",
+     "ku": "ماددێن پاقژکرنێ ل کیڤە نە؟",
      "kuLat": "",
      "deHint": "",
      "en": "Where are the cleaning products?",
@@ -5494,7 +5494,7 @@
      "id": "job_reinigung_d1",
      "who": "Dilhin",
      "de": "Gern. Die Büros und die Toiletten?",
-     "ku": "ب دلخۆشی. نڤیسینگەهـ و تەوالێت؟",
+     "ku": "ب کەیفخۆشی. نڤیسینگەه و تەوالێت؟",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -5516,7 +5516,7 @@
      "id": "job_reinigung_d3",
      "who": "Dilhin",
      "de": "Wo finde ich neue Putzmittel?",
-     "ku": "مادێن پاقژکرنێ یێن نوو ل کیڤە دبینم؟",
+     "ku": "ماددێن پاقژکرنێ یێن نوو ل کیڤە دبینم؟",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -5607,7 +5607,7 @@
      ],
      [
       "Zuerst leert sie die Mülleimer, dann saugt sie den Boden.",
-      "پێشی گلێشدانان ڤالا دکەت، پاشی عەردی ب مەکینێ پاقژ دکەت."
+      "پێشی گلێشدانان ڤالا دکەت، پاشی ئەردی ب ماکینێ پاقژ دکەت."
      ],
      [
       "In der Küche spült sie das Geschirr.",
@@ -5653,8 +5653,8 @@
     ],
     "say": [
      {
-      "q": "عەرد یێ تەڕە و ئێک دهێت",
-      "ku": "هشیار بە، عەرد یێ تەڕە!",
+      "q": "ئەرد یێ تەڕە و ئێک دهێت",
+      "ku": "هشیار بە، ئەرد یێ تەڕە!",
       "options": [
        "Der Boden ist alt.",
        "Kommen Sie schnell!",
@@ -5683,7 +5683,7 @@
       "answer": 2
      },
      {
-      "q": "تە کلیلەک ل سەر عەردی دیت",
+      "q": "تە کلیلەک ل سەر ئەردی دیت",
       "ku": "من کلیلەک دیتییە. یا کێ یە؟",
       "options": [
        "Ich habe meinen Schlüssel verloren.",
@@ -5766,7 +5766,7 @@
   {
    "id": "friseur",
    "emoji": "💈",
-   "ku": "سەرتاش",
+   "ku": "سەرتراش",
    "de": "Friseur",
    "en": "Hairdresser",
    "items": [
@@ -5800,7 +5800,7 @@
     {
      "id": "job_friseur_w3",
      "de": "der Bart",
-     "ku": "ریهـ",
+     "ku": "ریه",
      "kuLat": "",
      "deHint": "دێر بارت",
      "en": "the beard",
@@ -5847,7 +5847,7 @@
      "de": "der Rasierer",
      "ku": "ماکینا ریهێ",
      "kuLat": "",
-     "deHint": "دێر ڕازیرەر",
+     "deHint": "دێر رازیرەر",
      "en": "the razor",
      "emoji": "🪒",
      "q": 1
@@ -5938,9 +5938,9 @@
     {
      "id": "job_friseur_w18",
      "de": "rasieren",
-     "ku": "ریهـ تراشین",
+     "ku": "ریه تراشین",
      "kuLat": "",
-     "deHint": "ڕازیرن",
+     "deHint": "رازیرن",
      "en": "to shave",
      "emoji": "🫧"
     },
@@ -6021,7 +6021,7 @@
     {
      "id": "job_friseur_p2",
      "de": "Den Bart auch?",
-     "ku": "ریهـ ژی؟",
+     "ku": "ریه ژی؟",
      "kuLat": "",
      "deHint": "",
      "en": "The beard too?",
@@ -6111,7 +6111,7 @@
     {
      "id": "job_friseur_p11",
      "de": "Bis zum nächsten Mal!",
-     "ku": "هەتا جارا بێت!",
+     "ku": "هەتا جارا بهێت!",
      "kuLat": "",
      "deHint": "",
      "en": "See you next time!",
@@ -6166,7 +6166,7 @@
      "id": "job_friseur_d4",
      "who": "Friseur",
      "de": "Und den Bart?",
-     "ku": "و ریهـ؟",
+     "ku": "و ریه؟",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -6242,7 +6242,7 @@
     "text": [
      [
       "Zana ist Friseur und hat heute sechs Termine.",
-      "زانا سەرتاشە و ئەڤرۆ شەش ژڤان هەنە."
+      "زانا سەرتراشە و ئەڤرۆ شەش ژڤان هەنە."
      ],
      [
       "Der erste Kunde möchte die Haare kurz und den Bart rasiert haben.",
@@ -6254,7 +6254,7 @@
      ],
      [
       "Der Kunde schaut in den Spiegel und ist sehr zufrieden.",
-      "کڕیار سەحکەتە خۆدیکێ و گەلەک رازییە."
+      "کڕیار سەحدکەتە نەینکێ و گەلەک رازییە."
      ],
      [
       "Er bezahlt achtzehn Euro und macht gleich einen neuen Termin.",
@@ -6396,7 +6396,7 @@
      [
       "Können Sie einen Tag zur Probe arbeiten?",
       "Ja, sehr gern. Wann passt es Ihnen?",
-      "تو دشێی رۆژەکێ وەک تاقیکرن کار بکەی؟",
+      "تو دشێی رۆژەکێ وەکی تاقیکرن کار بکەی؟",
       "بەلێ، ب کەیفخۆشی. کەنگی بۆ هەوە دگونجیت؟"
      ]
     ]
@@ -6405,7 +6405,7 @@
   {
    "id": "fahrer",
    "emoji": "🚚",
-   "ku": "شۆفێر و گەهاندن",
+   "ku": "شوفێر و گەهاندن",
    "de": "Fahrer",
    "en": "Driver",
    "items": [
@@ -6439,7 +6439,7 @@
     {
      "id": "job_fahrer_w3",
      "de": "die Adresse",
-     "ku": "ناڤنیشان",
+     "ku": "ناڤونیشان",
      "kuLat": "",
      "deHint": "دی ئادرێسە",
      "en": "the address",
@@ -6459,14 +6459,14 @@
      "de": "rechts",
      "ku": "راست",
      "kuLat": "",
-     "deHint": "ڕێشتس",
+     "deHint": "رێشتس",
      "en": "right",
      "emoji": "➡️"
     },
     {
      "id": "job_fahrer_w6",
      "de": "geradeaus",
-     "ku": "راستەوخۆ",
+     "ku": "سەراست",
      "kuLat": "",
      "deHint": "گەرادەئاوس",
      "en": "straight ahead",
@@ -6475,7 +6475,7 @@
     {
      "id": "job_fahrer_w7",
      "de": "der Führerschein",
-     "ku": "مۆلەتا لێخوڕینێ",
+     "ku": "مۆلەتا هاژۆتنێ",
      "kuLat": "",
      "deHint": "دێر فوورەرشاین",
      "en": "the driving licence",
@@ -6539,7 +6539,7 @@
     {
      "id": "job_fahrer_w14",
      "de": "die Kreuzung",
-     "ku": "چوارڕێیان",
+     "ku": "چارڕێیان",
      "kuLat": "",
      "deHint": "دی کرۆیتسونگ",
      "en": "the crossroads",
@@ -6549,7 +6549,7 @@
     {
      "id": "job_fahrer_w15",
      "de": "fahren",
-     "ku": "لێخوڕین",
+     "ku": "هاژۆتن",
      "kuLat": "",
      "deHint": "فارن",
      "en": "to drive",
@@ -6680,7 +6680,7 @@
     {
      "id": "job_fahrer_p4",
      "de": "Ich komme in zehn Minuten.",
-     "ku": "ئەز پشتی دەهـ خولەکان دگەهم.",
+     "ku": "ئەز پشتی دەه خولەکان دگەهم.",
      "kuLat": "",
      "deHint": "",
      "en": "I'll be there in ten minutes.",
@@ -6730,7 +6730,7 @@
     {
      "id": "job_fahrer_p9",
      "de": "Biegen Sie an der Kreuzung rechts ab.",
-     "ku": "ل چوارڕێیانێ بزڤڕنە لایێ راستێ.",
+     "ku": "ل چارڕێیانێ بزڤڕنە لایێ راستێ.",
      "kuLat": "",
      "deHint": "",
      "en": "Turn right at the crossroads.",
@@ -6761,7 +6761,7 @@
      "id": "job_fahrer_d0",
      "who": "Metin",
      "de": "Guten Tag! Ein Paket für Frau Huda Koçer.",
-     "ku": "رۆژ باش! پاکێتەک بۆ خاتوو هوودا کۆچەر.",
+     "ku": "رۆژ باش! پاکێتەک بۆ خاتوون هودا کۆچەر.",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -7035,7 +7035,7 @@
      [
       "Hatten Sie schon einen Unfall?",
       "Nein, ich fahre immer vorsichtig.",
-      "تە بەری نوکە روودان هەبوویە؟",
+      "تە بەری نوکە رویدان هەبوویە؟",
       "نەخێر، ئەز هەردەم ب هشیاری دهاژۆم."
      ]
     ]
@@ -7125,7 +7125,7 @@
     {
      "id": "job_bau_w8",
      "de": "der Helm",
-     "ku": "کلاڤێ پاراستنێ",
+     "ku": "کولاڤێ پاراستنێ",
      "kuLat": "",
      "deHint": "دێر هێلم",
      "en": "the helmet",
@@ -7300,7 +7300,7 @@
     {
      "id": "job_bau_p2",
      "de": "Bitte trag den Helm.",
-     "ku": "هیڤییە کلاڤێ پاراستنێ بکە سەرێ خۆ.",
+     "ku": "هیڤییە کولاڤێ پاراستنێ بکە سەرێ خۆ.",
      "kuLat": "",
      "deHint": "",
      "en": "Please wear the helmet.",
@@ -7310,7 +7310,7 @@
     {
      "id": "job_bau_p3",
      "de": "Die Pause ist um zwölf Uhr.",
-     "ku": "پشوو دەمژمێر دوازدە یە.",
+     "ku": "بێهنڤەدان دەمژمێر دوازدە یە.",
      "kuLat": "",
      "deHint": "",
      "en": "The break is at twelve.",
@@ -7350,7 +7350,7 @@
     {
      "id": "job_bau_p7",
      "de": "Wie viel Sand brauchen wir?",
-     "ku": "چەند خیز پێدڤی یە؟",
+     "ku": "چەند خیز پێدڤییە؟",
      "kuLat": "",
      "deHint": "",
      "en": "How much sand do we need?",
@@ -7390,7 +7390,7 @@
     {
      "id": "job_bau_p11",
      "de": "Feierabend! Bis morgen.",
-     "ku": "کار ب دوماهی هات! هەتا سوبەهی.",
+     "ku": "کار ب دووماهی هات! هەتا سوبەهی.",
      "kuLat": "",
      "deHint": "",
      "en": "Done for today! See you tomorrow.",
@@ -7412,7 +7412,7 @@
      "id": "job_bau_d1",
      "who": "Hamid",
      "de": "Okay. Brauchen wir noch Zement?",
-     "ku": "باشە. ئەرێ هێشتا چیمەنتۆ پێدڤی یە؟",
+     "ku": "باشە. ئەرێ هێشتا چیمەنتۆ پێدڤییە؟",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -7423,7 +7423,7 @@
      "id": "job_bau_d2",
      "who": "Vorarbeiter",
      "de": "Ja, zehn Säcke. Sie sind im Container.",
-     "ku": "بەلێ، دەهـ کیس. ئەو ل ناڤ کۆنتەینەرێ نە.",
+     "ku": "بەلێ، دەه کیس. ئەو ل ناڤ کۆنتەینەرێ نە.",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -7445,7 +7445,7 @@
      "id": "job_bau_d4",
      "who": "Vorarbeiter",
      "de": "Ja, Zana hilft dir. Und trag bitte deinen Helm!",
-     "ku": "بەلێ، زانا هاریکاریا تە دکەت. و هیڤییە کلاڤێ خۆ بکە سەرێ خۆ!",
+     "ku": "بەلێ، زانا هاریکاریا تە دکەت. و هیڤییە کولاڤێ خۆ بکە سەرێ خۆ!",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -7534,7 +7534,7 @@
      ],
      [
       "Hamid mischt den Zement und trägt die Ziegel.",
-      "حەمید چیمەنتۆیی تێکەل دکەت و ئاجۆران هەلدگریت."
+      "حەمید چیمەنتۆیێ تێکەل دکەت و بلۆکان هەلدگریت."
      ],
      [
       "Alle tragen einen Helm und Sicherheitsschuhe.",
@@ -7593,7 +7593,7 @@
      },
      {
       "q": "چیمەنتۆ خلاس بوو",
-      "ku": "چیمەنتۆ خلاس بوویە. مە دو کیس پێدڤینە.",
+      "ku": "چیمەنتۆ خلاس بوویە. مە دوو کیس پێدڤینە.",
       "options": [
        "Der Zement ist alle. Wir brauchen zwei Säcke.",
        "Der Zement schmeckt gut.",
@@ -7665,7 +7665,7 @@
       "Was haben Sie auf dem Bau gemacht?",
       "Ich habe gemauert, gestrichen und Fliesen gelegt.",
       "تە ل ئاڤاکرنێ چ کرییە؟",
-      "من دیوار ئاڤاکرینە، بۆیاغ کرییە و کاشی داناینە."
+      "من دیوار ئاڤاکرینە، بۆیاخ کرییە و کاشی داناینە."
      ],
      [
       "Haben Sie Höhenangst?",
@@ -7676,8 +7676,8 @@
      [
       "Wie viel möchten Sie verdienen?",
       "Ich möchte den Mindestlohn oder mehr verdienen.",
-      "تو چەند مووچە دخوازی؟",
-      "ئەز کێمترین مووچەیێ یاسایی یان پتر دخوازم."
+      "تو چەند موچە دخوازی؟",
+      "ئەز کێمترین موچەیێ یاسایی یان پتر دخوازم."
      ]
     ]
    }
@@ -7685,7 +7685,7 @@
   {
    "id": "baeckerei",
    "emoji": "🥨",
-   "ku": "نانەواخانە",
+   "ku": "فڕن",
    "de": "Bäckerei",
    "en": "Bakery",
    "items": [
@@ -7737,7 +7737,7 @@
     {
      "id": "job_baeckerei_w5",
      "de": "backen",
-     "ku": "پێژان (د فڕنێ دا)",
+     "ku": "پاتن (د فڕنێ دا)",
      "kuLat": "",
      "deHint": "باکن",
      "en": "to bake",
@@ -7884,7 +7884,7 @@
     {
      "id": "job_baeckerei_w21",
      "de": "süß",
-     "ku": "شرین",
+     "ku": "شیرین",
      "kuLat": "",
      "deHint": "زووس",
      "en": "sweet",
@@ -8053,7 +8053,7 @@
      "id": "job_baeckerei_d1",
      "who": "Samad",
      "de": "Guten Morgen! Vier Brötchen und ein Vollkornbrot, bitte.",
-     "ku": "سپێدە باش! چوار سەموون و نانەکێ گەنمێ تەمام، هیڤییە.",
+     "ku": "سپێدە باش! چار سەموون و نانەکێ گەنمێ تەمام، هیڤییە.",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -8182,7 +8182,7 @@
      ],
      [
       "Er macht Brot, Brötchen und zwei Torten.",
-      "ئەو نان، سەموون و دو کێکان چێدکەت."
+      "ئەو نان، سەموون و دوو کێکان چێدکەت."
      ],
      [
       "Dilhin verkauft und fragt: Was darf es sein?",
@@ -8337,7 +8337,7 @@
   {
    "id": "werkstatt",
    "emoji": "🚗",
-   "ku": "مێکانیکێ ترومبێلان",
+   "ku": "میکانیکێ ترومبێلان",
    "de": "Autowerkstatt",
    "en": "Car workshop",
    "items": [
@@ -8355,14 +8355,14 @@
      "de": "der Reifen",
      "ku": "تایە",
      "kuLat": "",
-     "deHint": "دێر ڕایفن",
+     "deHint": "دێر رایفن",
      "en": "the tyre",
      "emoji": "🛞"
     },
     {
      "id": "job_werkstatt_w2",
      "de": "der Motor",
-     "ku": "مەکینە",
+     "ku": "ماکینە",
      "kuLat": "",
      "deHint": "دێر مۆتۆر",
      "en": "the engine",
@@ -8419,14 +8419,14 @@
      "de": "reparieren",
      "ku": "چاککرن",
      "kuLat": "",
-     "deHint": "ڕێپاریرن",
+     "deHint": "رێپاریرن",
      "en": "to repair",
      "emoji": "🛠️"
     },
     {
      "id": "job_werkstatt_w9",
      "de": "das Lenkrad",
-     "ku": "سەکان",
+     "ku": "سوکان",
      "kuLat": "",
      "deHint": "داس لێنکرات",
      "en": "the steering wheel",
@@ -8537,9 +8537,9 @@
     {
      "id": "job_werkstatt_w21",
      "de": "kaputt",
-     "ku": "خەراب",
+     "ku": "خراب",
      "kuLat": "",
-     "deHint": "کاپوت",
+     "deHint": "کاپووت",
      "en": "broken",
      "emoji": "💥"
     },
@@ -8573,7 +8573,7 @@
     {
      "id": "job_werkstatt_p0",
      "de": "Was ist kaputt?",
-     "ku": "چ خەراب بوویە؟",
+     "ku": "چ خراب بوویە؟",
      "kuLat": "",
      "deHint": "",
      "en": "What's broken?",
@@ -8818,15 +8818,15 @@
      ],
      [
       "Eine Kundin bringt ihr Auto, weil die Bremsen laut sind.",
-      "کڕیارەک ترومبێلا خۆ دئینیت، چونکی برێک دەنگی ددەن."
+      "کڕیارەک ترومبێلا خۆ دئینیت، چونکی بریک دەنگی ددەن."
      ],
      [
       "Metin prüft das Auto und findet das Problem schnell.",
-      "مەتین ترومبێلێ دپشکنیت و زوو کێشێ ددۆزیت."
+      "مەتین ترومبێلێ دپشکنیت و زوو کێشێ دبینیت."
      ],
      [
       "Die Bremsen sind alt und müssen neu sein.",
-      "برێک کەڤنن و دڤێت نوو بن."
+      "بریک کەڤن بووینە و دڤێت نوو بن."
      ],
      [
       "Die Reparatur kostet dreihundert Euro und dauert einen Tag.",
@@ -8865,7 +8865,7 @@
     "say": [
      {
       "q": "کڕیار دبێژیت: «Mein Auto macht komische Geräusche.»",
-      "ku": "ژ کەنگی ڤە؟ و کەنگی ب دروستی گوهـ لێ دبیت؟",
+      "ku": "ژ کەنگی ڤە؟ و کەنگی ب دروستی گوه لێ دبیت؟",
       "options": [
        "Das ist schön.",
        "Seit wann? Und wann genau hören Sie das?",
@@ -9038,7 +9038,7 @@
     {
      "id": "job_bewerbung_w6",
      "de": "das Gehalt",
-     "ku": "مووچە",
+     "ku": "موچە",
      "kuLat": "",
      "deHint": "داس گەهالت",
      "en": "the salary",
@@ -9146,7 +9146,7 @@
     {
      "id": "job_bewerbung_w18",
      "de": "unterschreiben",
-     "ku": "واژۆ کرن",
+     "ku": "ئیمزا کرن",
      "kuLat": "",
      "deHint": "ئونتەرشرایبن",
      "en": "to sign",
@@ -9173,7 +9173,7 @@
     {
      "id": "job_bewerbung_w21",
      "de": "freundlich",
-     "ku": "دلخۆش و ب رێز",
+     "ku": "کەیفخۆش و ب رێز",
      "kuLat": "",
      "deHint": "فرۆیندلیش",
      "en": "friendly",
@@ -9229,7 +9229,7 @@
     {
      "id": "job_bewerbung_p2",
      "de": "Ich habe zwei Jahre Erfahrung.",
-     "ku": "شارەزاییا دو سالان ل دەف من هەیە.",
+     "ku": "شارەزاییا دوو سالان ل دەف من هەیە.",
      "kuLat": "",
      "deHint": "",
      "en": "I have two years of experience.",
@@ -9309,7 +9309,7 @@
     {
      "id": "job_bewerbung_p10",
      "de": "Ich lerne schnell.",
-     "ku": "ئەز زوی فێر دبم.",
+     "ku": "ئەز زوو فێر دبم.",
      "kuLat": "",
      "deHint": "",
      "en": "I learn quickly.",
@@ -9330,7 +9330,7 @@
      "id": "job_bewerbung_d0",
      "who": "Chefin",
      "de": "Guten Tag! Bitte nehmen Sie Platz.",
-     "ku": "رۆژ باش! ژ کەرەما خۆ روینن.",
+     "ku": "رۆژ باش! ژ کەرەما خۆ روونن.",
      "kuLat": "",
      "deHint": "",
      "en": "",
@@ -9462,11 +9462,11 @@
     "text": [
      [
       "Huda sucht Arbeit und liest jeden Tag die Anzeigen im Internet.",
-      "هودا ل کارەکی دگەڕیت و هەر رۆژ ڕیکلامێن کاری ل ئینتەرنێتێ دخوینیت."
+      "هودا ل کارەکی دگەڕیت و هەر رۆژ رێکلامێن کاری ل ئینتەرنێتێ دخوینیت."
      ],
      [
       "Ein Hotel sucht eine Mitarbeiterin für die Rezeption.",
-      "هوتێلەک ل کارمەندەکێ بۆ پێشوازیێ دگەڕیت."
+      "هۆتێلەک ل کارمەندەکێ بۆ پێشوازیێ دگەڕیت."
      ],
      [
       "Sie schreibt eine Bewerbung und schickt ihren Lebenslauf per E-Mail.",
@@ -9478,7 +9478,7 @@
      ],
      [
       "Huda kommt zehn Minuten früher, und am Ende bekommt sie die Stelle.",
-      "هودا دەه خولەکان زویتر دهێت، و ل دووماهیێ جهێ کاری وەردگریت."
+      "هودا دەه خولەکان زووتر دهێت، و ل دووماهیێ جهێ کاری وەردگریت."
      ]
     ],
     "q": [
@@ -9513,7 +9513,7 @@
     "say": [
      {
       "q": "تو تەلەفۆنێ بۆ جهەکێ کاری دکەی",
-      "ku": "رۆژ باش، ئەرێ جهێ کاری یێ شۆفێری هێشتا یێ ڤالایە؟",
+      "ku": "رۆژ باش، ئەرێ جهێ کاری یێ شوفێری هێشتا یێ ڤالایە؟",
       "options": [
        "Ich habe heute keine Zeit.",
        "Wo ist der Bahnhof?",
@@ -9533,7 +9533,7 @@
      },
      {
       "q": "تو دێ ژ هەڤپەیڤینێ گیرۆ بی",
-      "ku": "ببورن، باسا من گیرۆیە. ئەز دێ دەه خولەکان درەنگتر هێم.",
+      "ku": "ببوورن، پاسا من گیرۆیە. ئەز دێ دەه خولەکان درەنگتر هێم.",
       "options": [
        "Ich möchte Urlaub.",
        "Entschuldigung, mein Bus hat Verspätung. Ich komme zehn Minuten später.",
@@ -9542,8 +9542,8 @@
       "answer": 1
      },
      {
-      "q": "تو دخوازی ل سەر مووچەیی پرسیار بکەی",
-      "ku": "دشێم پرسیار بکەم کا مووچە چەندە؟",
+      "q": "تو دخوازی ل سەر موچەیی پرسیار بکەی",
+      "ku": "دشێم پرسیار بکەم کا موچە چەندە؟",
       "options": [
        "Darf ich fragen, wie hoch das Gehalt ist?",
        "Geben Sie mir Geld!",

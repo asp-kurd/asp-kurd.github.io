@@ -1,4 +1,4 @@
-# 29 | Termine | ژڤان و رێکەفتن | coach
+# 29 | Termine | ژڤان و رێککەفتن | coach
 > ژڤانەکێ دانی، پاش بێخی یان بەتال بکەی؛ am، um و im ب دروستی ب کار بینی
 == پەیڤێن ژڤانان | Wörter
 w der Termin, -e | ژڤان (فەرمی: دکتۆر، دائیرە) | v:checklist
@@ -31,7 +31,7 @@ d
  Praxis: Ja, um neun Uhr. | بەلێ، دەمژمێر نەه.
  Huda: Sehr gut. Vielen Dank, auf Wiederhören! | گەلەک باشە. گەلەک سوپاس، ب خاترا هەوە!
 ! ل ئەلمانیا دەم گەلەک گرنگە. ئەگەر دێ گیرۆ بی، تەلەفۆنێ بکە: Ich komme zehn Minuten später.
-x gap Der Termin ist ___ Montag ___ 14 Uhr. (دو پەیڤ) = am um
+x gap Der Termin ist ___ Montag ___ 14 Uhr. (دوو پەیڤ) = am um
 x gap ___ Juli habe ich Urlaub. = Im
 x gap Ich arbeite ___ 9 bis 17 Uhr. = von
 x sel «پاشئێخستن» ب ئەلمانی: | absagen | *verschieben | vereinbaren
@@ -50,7 +50,7 @@ w die U-Bahn, -en | مێترۆ | v:subway
 w die Straßenbahn, -en | ترام | v:tram
 w das Fahrrad, ¨-er | پایسکل | v:bicycle
 w das Taxi, -s | تەکسی | v:taxi
-w das Flugzeug, -e | فرۆکە | v:plane
+w das Flugzeug, -e | فڕۆکە | v:plane
 r ب چ دچی؟ mit + Dativ: mit **dem** Bus، mit **dem** Auto، mit **der** U-Bahn. بەلێ ب پێیان: zu Fuß.
 s Ich fahre mit dem Bus zur Arbeit. | ئەز ب پاسێ دچمە سەر کاری.
 s Wir gehen zu Fuß. | ئەم ب پێیان دچین.
@@ -65,8 +65,8 @@ w links | چەپ | e:⬅️
 w rechts | راست | e:➡️
 w die erste Straße | کۆلانا ئێکێ | e:1️⃣
 w an der Ampel | ل ترافیکێ | v:trafficlight
-w an der Ecke | ل گوشەی | e:📍
-w über die Brücke | ل سەر پرێ ڕا | v:bridge
+w an der Ecke | ل گۆشەی | e:📍
+w über die Brücke | ل سەر پرێ را | v:bridge
 w bis zur Kreuzung | هەتا چارڕێیانێ | e:✳️
 == فەرمان | Imperativ
 t بۆ کێ؟; چاوا؟; نموونە
@@ -79,9 +79,9 @@ t هەردەم Dativ; هەردەم Akkusativ
 r zu + dem = zum (zum Bahnhof) · zu + der = zur (zur Post) · nach بۆ باژێڕ و وەلاتان (nach Berlin) · nach Hause (بۆ مال).
 d
  Tourist: Entschuldigung, wie komme ich zum Bahnhof? | ببوورە، چاوا بگەهمە وێستگەهێ؟
- Metin: Gehen Sie geradeaus, dann die zweite Straße links. | راست و راست هەڕن، پاشی کۆلانا دووێ ل چەپێ.
+ Metin: Gehen Sie geradeaus, dann die zweite Straße links. | راست و راست هەرن، پاشی کۆلانا دووێ ل چەپێ.
  Tourist: Ist es weit? | یا دوورە؟
- Metin: Nein, zehn Minuten zu Fuß. Oder nehmen Sie den Bus. | نەخێر، دەه خولەک ب پێیان. یان ب پاسێ هەڕن.
+ Metin: Nein, zehn Minuten zu Fuß. Oder nehmen Sie den Bus. | نەخێر، دەه خولەک ب پێیان. یان ب پاسێ هەرن.
  Tourist: Vielen Dank! | گەلەک سوپاس!
  Metin: Gern geschehen! | ب سەر چاڤان!
 x gap Ich fahre mit ___ Bus. = dem
@@ -97,10 +97,10 @@ x ord Gibt|es|hier|eine|Bushaltestelle|? | ل ڤێرێ وێستگەها پاسێ
 > بەحسێ کەشی بکەی؛ رستان ب und، aber، denn و weil پێکڤە گرێدەی
 == کەش | Das Wetter
 w Die Sonne scheint. | رۆژ یا دەرکەفتی. | v:sun
-w Es regnet. | باران دبارێت. | v:rain
-w Es schneit. | بەفر دبارێت. | v:snow
+w Es regnet. | باران دباریت. | v:rain
+w Es schneit. | بەفر دباریت. | v:snow
 w Es ist windig. | با هەیە. | e:💨
-w Es ist bewölkt. | عەورە. | e:☁️
+w Es ist bewölkt. | ئەورە. | e:☁️
 w Es ist neblig. | مژە. | v:fog
 w das Gewitter, - | باران و برووسک | v:thunderstorm
 w der Regenschirm, -e | سیوان | v:umbrella
@@ -110,7 +110,7 @@ s Wie ist das Wetter heute? | ئەڤرۆ کەش چاوایە؟
 s Es ist sonnig und warm. | رۆژ و گەرمە.
 s Es sind 25 Grad. | ٢٥ پلەنە.
 s Morgen wird es kalt. | سوبەهی دێ سار بیت.
-s Im Herbst regnet es oft. | د پاییزێ دا گەلەک جاران باران دبارێت.
+s Im Herbst regnet es oft. | د پاییزێ دا گەلەک جاران باران دباریت.
 t چەند جاران؟; رامان; نموونە
  immer; هەردەم; Im August ist es immer heiß.
  oft; گەلەک جاران; Es regnet oft.
@@ -124,11 +124,11 @@ t پەیڤ; رامان; جهێ کاری; نموونە
  oder; یان; وەکی خۆ; Fahren wir oder gehen wir zu Fuß?
  denn; چونکی; وەکی خۆ; Ich bleibe zu Hause, denn es regnet.
  weil; چونکی; ل دووماهیێ!; Ich bleibe zu Hause, weil es regnet.
-b 1 Ich|2* bleibe|zu Hause,|weil|es|regnet* = ئەز ل مال دمینم، چونکی باران دبارێت.
+b 1 Ich|2* bleibe|zu Hause,|weil|es|regnet* = ئەز ل مال دمینم، چونکی باران دباریت.
 d
  Dilin: Wie ist das Wetter in Duhok? | ل دهۆکێ کەش چاوایە؟
  Bnar: Super! Die Sonne scheint, es sind 30 Grad. Und bei dir? | گەلەک خۆشە! رۆژ یا دەرکەفتی، ٣٠ پلەنە. و ل دەف تە؟
- Dilin: Hier regnet es, und es ist kalt. | ل ڤێرێ باران دبارێت و سارە.
+ Dilin: Hier regnet es, und es ist kalt. | ل ڤێرێ باران دباریت و سارە.
  Bnar: Nimm einen Regenschirm mit! | سیوانەکێ دگەل خۆ ببە!
 x sel ❄️ | Es regnet. | *Es schneit. | Die Sonne scheint.
 x sel ☔ من چ دڤێت؟ | die Sonnenbrille | *den Regenschirm | das T-Shirt
@@ -140,7 +140,7 @@ x ord Wie|ist|das|Wetter|heute|? | ئەڤرۆ کەش چاوایە؟
 x match immer=هەردەم; oft=گەلەک جاران; selten=کێم جاران; nie=قەت
 
 # 32 | Körper und Arzt | لەش و دکتۆر | dizzy
-> بێژی کیژ جهێ تە دئێشیت؛ ل دەف دکتۆری باخڤی
+> بێژی کیژ جهێ تە دئێشیت؛ ل دەف دکتۆری بئاخڤی
 == لەش | Der Körper
 w der Kopf, ¨-e | سەر | e:🗣️
 w das Auge, -n | چاڤ | v:eye
@@ -161,8 +161,8 @@ s Mir geht es nicht gut. Ich bin krank. | ئەز نە باشم. ئەز یێ نە
 s Ich habe Kopfschmerzen. / Bauchschmerzen. / Halsschmerzen. | سەرێ من / زکێ من / گەوریا من دئێشیت.
 s Mein Rücken tut weh. | پشتا من دئێشیت.
 s Meine Augen tun weh. | چاڤێن من دئێشن.
-s Ich habe Fieber und Husten. | من تا و کوخک هەیە.
-r دو رێک: Ich habe + (لەش)schmerzen، یان: Mein Kopf **tut** weh (ئێک) / Meine Augen **tun** weh (کۆ).
+s Ich habe Fieber und Husten. | من تا و کۆخک هەیە.
+r دوو رێک: Ich habe + (لەش)schmerzen، یان: Mein Kopf **tut** weh (ئێک) / Meine Augen **tun** weh (کۆ).
 == ل دەف دکتۆری | Beim Arzt
 w der Arzt, ¨-e / die Ärztin, -nen | دکتۆر | v:doctor
 w das Krankenhaus, ¨-er | نەخۆشخانە | v:hospital
@@ -171,7 +171,7 @@ w das Medikament, -e | دەرمان | e:💊
 w das Rezept, -e | رەچەتە | e:📋
 w die Krankenversicherung | بیمەیا ساخلەمیێ | v:idcard
 d
- Ärztin: Guten Tag! Was fehlt Ihnen? | رۆژ باش! هەوە چیە؟
+ Ärztin: Guten Tag! Was fehlt Ihnen? | رۆژ باش! هەوە چییە؟
  Hamid: Ich habe Halsschmerzen und Fieber. | گەوریا من دئێشیت و من تا هەیە.
  Ärztin: Seit wann? | ژ کەنگی ڤە؟
  Hamid: Seit gestern. | ژ دوهی ڤە.
@@ -216,7 +216,7 @@ s Wollen wir am Samstag ins Kino gehen? | شەمبی بچینە سینەمایێ
 s Gute Idee! Wann treffen wir uns? | هزرەکا باشە! کەنگی ئێکدو ببینین؟
 t بۆ کیڤە؟; رامان
  ins Kino, ins Schwimmbad, ins Restaurant; سینەما، مەلەڤانگەه، خوارنگەه (das ➔ ins)
- in den Park, in den Zoo; پارک، باخچێ گیانداران (der ➔ in den)
+ in den Park, in den Zoo; پارک، باخچێ ئاژەلان (der ➔ in den)
  in die Stadt, in die Disko; باژێڕ، دیسکۆ (die ➔ in die)
 ! Wohin? ➔ Akkusativ: Ich gehe **in den** Park. · Wo? ➔ Dativ: Ich bin **im** Park.
 d
@@ -269,10 +269,10 @@ t کەس; sein ل بۆری; haben ل بۆری
 s In Kurdistan hatte ich ein Geschäft. | ل کوردستانێ من دکانەک هەبوو.
 d
  Chefin: Was sind Sie von Beruf? | پیشەیێ هەوە چییە؟
- Samad: Ich bin Handwerker. In Kurdistan war ich zehn Jahre Maler. | ئەز وەستامە. ل کوردستانێ دەه سالان ئەز بۆیاغچی بووم.
+ Samad: Ich bin Handwerker. In Kurdistan war ich zehn Jahre Maler. | ئەز وەستامە. ل کوردستانێ دەه سالان ئەز بۆیاخچی بووم.
  Chefin: Sehr gut. Haben Sie einen Führerschein? | گەلەک باشە. هەوە مۆلەتا شوفێریێ هەیە؟
  Samad: Ja, seit fünf Jahren. | بەلێ، ژ پێنج سالان ڤە.
- Chefin: Wann können Sie anfangen? | هوین کەنگی دشێن دەست پێ بکەن؟
+ Chefin: Wann können Sie anfangen? | هوین کەنگی دشێن دەستپێبکەن؟
  Samad: Sofort! | ئێکسەر!
 x gap Was sind Sie ___ Beruf? = von
 x gap Ich arbeite ___ Koch. (وەکی) = als
@@ -287,7 +287,7 @@ x ord Ich|arbeite|in|einem|Restaurant|. | ئەز ل خوارنگەهەکێ کا�
 > ژڤان، رێک، کەش، لەش، هوایەت و کاری بزڤڕینی؛ خۆ تاقی بکەی
 rev 29 ژڤان: am / um / im; 30 رێک: mit dem, zum, zur; 31 کەش + weil; 32 لەش و دکتۆر; 33 هوایەت + gern; 34 پیشە + war / hatte
 == بخوینە | Lesetext
-z Liebe Dilin, wie geht es dir? Ich bin seit zwei Wochen in Berlin. Das Wetter ist nicht gut: Es regnet oft und es ist kalt. Aber die Stadt ist toll! Ich habe eine Arbeit. Ich arbeite als Köchin in einem Restaurant. Ich fahre jeden Tag mit der U-Bahn. Am Wochenende gehe ich gern ins Kino. Gestern hatte ich Kopfschmerzen, aber heute geht es mir gut. Hast du im Mai Zeit? Dann komm nach Berlin! Viele Grüße, Huda | دلینا هێژا، تو چاوانی؟ ئەز دو حەفتییە ل بەرلینێ مە. کەش نە یێ باشە: گەلەک جاران باران دبارێت و سارە. بەلێ باژێڕ گەلەک یێ خۆشە! من کارەک هەیە. ئەز وەکی ئاشپێژ ل خوارنگەهەکێ کار دکەم. هەر رۆژ ب مێترۆیێ دچم. ل دووماهیا حەفتیێ حەز دکەم بچمە سینەمایێ. دوهی سەرێ من دئێشا، بەلێ ئەڤرۆ ئەز باشم. تە د گولانێ دا دەم هەیە؟ ئینا وەرە بەرلینێ! گەلەک سلاڤ، هودا
+z Liebe Dilin, wie geht es dir? Ich bin seit zwei Wochen in Berlin. Das Wetter ist nicht gut: Es regnet oft und es ist kalt. Aber die Stadt ist toll! Ich habe eine Arbeit. Ich arbeite als Köchin in einem Restaurant. Ich fahre jeden Tag mit der U-Bahn. Am Wochenende gehe ich gern ins Kino. Gestern hatte ich Kopfschmerzen, aber heute geht es mir gut. Hast du im Mai Zeit? Dann komm nach Berlin! Viele Grüße, Huda | دلینا هێژا، تو چاوانی؟ ئەز دوو حەفتییە ل بەرلینێ مە. کەش نە یێ باشە: گەلەک جاران باران دباریت و سارە. بەلێ باژێڕ گەلەک یێ خۆشە! من کارەک هەیە. ئەز وەکی ئاشپێژ ل خوارنگەهەکێ کار دکەم. هەر رۆژ ب مێترۆیێ دچم. ل دووماهیا حەفتیێ حەز دکەم بچمە سینەمایێ. دوهی سەرێ من دئێشا، بەلێ ئەڤرۆ ئەز باشم. تە د گولانێ دا دەم هەیە؟ پا وەرە بەرلینێ! گەلەک سلاڤ، هودا
 x sel Wo arbeitet Huda? | im Kino | *in einem Restaurant | in der U-Bahn
 x sel Wie ist das Wetter? | sonnig und warm | *kalt, es regnet oft | es schneit
 x sel Wann soll Dilin kommen? | am Wochenende | gestern | *im Mai
@@ -306,9 +306,9 @@ x de من تا هەیە. = Ich habe Fieber.
 == دەستپێک و دووماهی | Anfang und Ende
 t پارچە; فەرمی (Sie); هەڤال (du)
  سلاڤ; Sehr geehrte Frau Müller, / Sehr geehrter Herr Weber,; Liebe Anna, / Lieber Safin,
- ناڤ نەیێ زانینە; Sehr geehrte Damen und Herren,; Hallo zusammen,
+ ناڤ نەهاتییە زانین; Sehr geehrte Damen und Herren,; Hallo zusammen,
  دووماهی; Mit freundlichen Grüßen; Viele Grüße / Liebe Grüße
-r پشتی سلاڤێ فاریزە (,) دهێت و رستا ئێکێ ب پیتا **بچویک** دەستپێدکەت. ل دووماهیێ پشتی Grüßen فاریزە ناهێت.
+r پشتی سلاڤێ فاریزە (,) دهێت و رستا ئێکێ ب پیتا **بچووک** دەستپێدکەت. ل دووماهیێ پشتی Grüßen فاریزە ناهێت.
 == نامەیا فەرمی | Formelle E-Mail
 mail An: schule@beispiel.de|Betreff: Krankmeldung|Sehr geehrte Frau Müller,#ich kann heute leider nicht zum Deutschkurs kommen. Ich bin krank und habe Fieber. Morgen gehe ich zum Arzt. Können Sie mir bitte die Hausaufgaben schicken?#Vielen Dank!#Mit freundlichen Grüßen#Hamid Duskî | خاتوون مولەرا هێژا، مخابن ئەز ئەڤرۆ نەشێم بێمە کۆرسا ئەلمانی. ئەز یێ نەخۆشم و من تا هەیە. سوبەهی دێ چمە دەف دکتۆری. هوین دشێن ئەرکێن مالێ بۆ من بهنێرن؟ گەلەک سوپاس! دگەل رێز و سلاڤان، حەمید دۆسکی
 == نامەیا هەڤالەکی | Informelle E-Mail
@@ -316,10 +316,10 @@ mail An: anna@beispiel.de|Betreff: Party am Samstag|Liebe Anna,#wie geht es dir?
 == نامەیێن کورت | Kurznachrichten
 s Ich komme 15 Minuten später. Der Bus hat Verspätung. | ئەز دێ ١٥ خولەکان درەنگتر هێم. پاس یا گیرۆ بووی.
 s Kein Problem! Bis gleich! | چو کێشە نینە! هەتا پیچەکێ دی!
-s Sag mir bitte Bescheid. | ژ کەرەما خۆ ئاگەهدارییێ بدە من.
+s Sag mir bitte Bescheid. | ژ کەرەما خۆ ئاگەهداریێ بدە من.
 s Vielen Dank für die Einladung! Ich komme gern. | گەلەک سوپاس بۆ داخوازێ! ب کەیفخۆشی دێ هێم.
 s Leider kann ich nicht kommen. | مخابن ئەز نەشێم بێم.
-r د ئەزموونا A1 دا سێ خال دهێنە دان. بۆ هەر خالەکێ ئێک یان دو رستان بنڤیسە، و سلاڤ و دووماهیێ ژ بیر نەکە! نێزیکی ٣٠ پەیڤان بەسن.
+r د ئەزموونا A1 دا سێ خال دهێنە دان. بۆ هەر خالەکێ ئێک یان دوو رستان بنڤیسە، و سلاڤ و دووماهیێ ژ بیر نەکە! نێزیکی ٣٠ پەیڤان بەسن.
 x sel بۆ خاتوونەکا نەناس: | Liebe Frau Müller | *Sehr geehrte Frau Müller | Hallo Müller
 x sel دووماهیا نامەیا فەرمی: | Liebe Grüße | Tschüss | *Mit freundlichen Grüßen
 x gap ___ Safin, (بۆ هەڤالەکێ زەلام) = Lieber
@@ -332,7 +332,7 @@ wr نامەیەکێ بۆ هەڤالێ خۆ Metin بنڤیسە: تو نەخۆشی
 # 37 | Modalverben | کارێن هاریکار: شیان، ڤیان، دڤێت | jump
 > بێژی دشێم، دڤێت، دخوازم، دەستوورە؛ کارێ دووێ ل دووماهیێ دانی
 == رێزبەندی | Satzbau
-b 1 Ich|2* kann|gut Deutsch|sprechen* = ئەز دشێم باش ب ئەلمانی باخڤم.
+b 1 Ich|2* kann|gut Deutsch|sprechen* = ئەز دشێم باش ب ئەلمانی بئاخڤم.
 p کارێ هاریکار ل جهێ دووێ یە و دهێتە گوهۆڕین. کارێ سەرەکی دچیتە **دووماهیێ** و وەکی خۆ (Infinitiv) دمینیت.
 == شەش کار | Sechs Verben
 t کەس; können (شیان); müssen (دڤێت); wollen (ڤیان); dürfen (دەستوور); sollen (دبێژن بکە); möchten (خواستن)
@@ -371,15 +371,15 @@ x sel کیژ دروستە؟ | Ich kann sprechen Deutsch. | *Ich kann Deutsch spr
 x ord Ich|muss|heute|zum|Arzt|gehen|. | دڤێت ئەز ئەڤرۆ بچمە دەف دکتۆری.
 x de تو دشێی هاریکاریا من بکەی؟ = Kannst du mir helfen?
 
-# 38 | Reisen und Hotel | گەشت، فرۆکەخانە و هۆتێل | fly
-> بلیتەکێ بکڕی؛ ل فرۆکەخانێ و هۆتێلێ باخڤی
+# 38 | Reisen und Hotel | گەشت، فڕۆکەخانە و هۆتێل | fly
+> بلیتەکێ بکڕی؛ ل فڕۆکەخانێ و هۆتێلێ بئاخڤی
 == گەشت | Die Reise
-w der Flughafen, ¨- | فرۆکەخانە | v:airport
-w das Flugzeug, -e | فرۆکە | v:plane
+w der Flughafen, ¨- | فڕۆکەخانە | v:airport
+w das Flugzeug, -e | فڕۆکە | v:plane
 w der Bahnhof, ¨-e | وێستگەها شەمەندەفەرێ | v:station
 w die Fahrkarte, -n | بلیت | v:ticket
 w der Reisepass, ¨-e | پاسپۆرت | v:passport
-w der Koffer, - | چانتێ گەشتێ | v:suitcase
+w der Koffer, - | جانتایا گەشتێ | v:suitcase
 w das Gepäck | کەلوپەلێن گەشتێ | v:backpack
 w das Hotel, -s | هۆتێل | v:hotel
 w der Schlüssel, - | کلیل | v:key
@@ -390,17 +390,17 @@ s Einfach oder hin und zurück? | بتنێ چوون، یان چوون و هات�
 s Von welchem Gleis fährt der Zug? | شەمەندەفەر ژ کیژ خەتێ دچیت؟
 s Der Zug hat zehn Minuten Verspätung. | شەمەندەفەر دەه خولەکان یا گیرۆیە.
 s Muss ich umsteigen? | دڤێت ئەز شەمەندەفەرێ بگوهۆڕم؟
-== ل فرۆکەخانێ | Am Flughafen
+== ل فڕۆکەخانێ | Am Flughafen
 s Ihren Reisepass, bitte. | پاسپۆرتا هەوە، ژ کەرەما خۆ.
-s Haben Sie Gepäck? – Ja, einen Koffer. | هەوە چانتە هەنە؟ – بەلێ، چانتەیەک.
+s Haben Sie Gepäck? – Ja, einen Koffer. | هەوە جانتا هەنە؟ – بەلێ، جانتایەک.
 s Wo ist Gate B12? | دەرگەهێ B12 ل کیڤەیە؟
 s Guten Flug! / Gute Reise! | فرینەکا خۆش! / گەشتەکا خۆش!
 == ل هۆتێلێ | Im Hotel
 d
  Rezeption: Guten Abend! Kann ich Ihnen helfen? | ئێڤار باش! دشێم هاریکاریا هەوە بکەم؟
  Poya: Guten Abend! Haben Sie noch ein Zimmer frei? | ئێڤار باش! هەوە ژوورەکا ڤالا هەیە؟
- Rezeption: Ein Einzelzimmer oder ein Doppelzimmer? | ژوورا ئێک کەسی یان دو کەسی؟
- Poya: Ein Doppelzimmer für zwei Nächte, bitte. | ژوورەکا دو کەسی بۆ دو شەڤان، ژ کەرەما خۆ.
+ Rezeption: Ein Einzelzimmer oder ein Doppelzimmer? | ژوورا ئێک کەسی یان دوو کەسی؟
+ Poya: Ein Doppelzimmer für zwei Nächte, bitte. | ژوورەکا دوو کەسی بۆ دوو شەڤان، ژ کەرەما خۆ.
  Rezeption: Mit Frühstück kostet es 90 Euro pro Nacht. | دگەل تێشتێ بۆ هەر شەڤەکێ ٩٠ یۆرۆیە.
  Avin: Gut, wir nehmen es. Um wie viel Uhr ist das Frühstück? | باشە، دێ گرین. تێشت دەمژمێر چەندە؟
  Rezeption: Von sieben bis zehn. Hier ist Ihr Schlüssel, Zimmer 204. | ژ حەفتێ هەتا دەهێ. ئەڤە کلیلا هەوەیە، ژوورا ٢٠٤.
@@ -410,8 +410,8 @@ x gap Ein Zimmer ___ zwei Nächte, bitte. = für
 x gap Der Zug hat zehn Minuten ___. (گیرۆبوون) = Verspätung
 x gap Ich fahre in ___ Türkei. = die
 x sel hin und zurück = | بتنێ چوون | *چوون و هاتن | گیرۆبوون
-x sel دو کەس ل هۆتێلێ: | ein Einzelzimmer | *ein Doppelzimmer | ein Badezimmer
-x match der Koffer=چانتێ گەشتێ; der Reisepass=پاسپۆرت; der Flughafen=فرۆکەخانە; der Schlüssel=کلیل
+x sel دوو کەس ل هۆتێلێ: | ein Einzelzimmer | *ein Doppelzimmer | ein Badezimmer
+x match der Koffer=جانتایا گەشتێ; der Reisepass=پاسپۆرت; der Flughafen=فڕۆکەخانە; der Schlüssel=کلیل
 x ord Haben|Sie|noch|ein|Zimmer|frei|? | هەوە ژوورەکا ڤالا هەیە؟
 
 # 39 | Perfekt: Was hast du gemacht? | بۆری: تە دوهی چ کر؟ | think
@@ -424,7 +424,7 @@ p haben یان sein ل جهێ دووێ، و Partizip ل دووماهیێ. بۆ �
 t رەنگ; چاوا؟; نموونە
  رێکوپێک; ge + رەگ + t; machen ➔ gemacht, lernen ➔ gelernt, kaufen ➔ gekauft
  نەرێکوپێک; ge + رەگ + en; essen ➔ gegessen, sehen ➔ gesehen, schlafen ➔ geschlafen
- دو پارچە; ge د ناڤبەرێ دا; einkaufen ➔ eingekauft, aufstehen ➔ aufgestanden
+ دوو پارچە; ge د ناڤبەرێ دا; einkaufen ➔ eingekauft, aufstehen ➔ aufgestanden
  be-, ver-, er-, -ieren; بێ ge; besuchen ➔ besucht, studieren ➔ studiert
 == haben یان sein؟ | Hilfsverb
 t هاریکار; کەنگی؟; نموونە
@@ -462,7 +462,7 @@ x de دوهی من کار کر. = Ich habe gestern gearbeitet. / Gestern habe ic
 > ئەزموونەکا نموونەیی ب هەر چار بەشان تەمام بکەی: گوهداری، خواندن، نڤیسین، ئاخفتن
 p ئەڤ ئەزموونە وەکی یا راستییە: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
 == بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Hören
-p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
+p QR سکان بکە و دوو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
 h Durchsage am Bahnhof: Der Zug nach Hamburg fährt heute um 10:20 Uhr von Gleis 7.
 h Hallo Safin, hier ist Metin. Wir treffen uns am Samstag um 15 Uhr am Bahnhof. Tschüss!
 h Guten Tag, hier ist die Praxis Doktor Weber. Ihr Termin ist nicht am Montag. Er ist am Mittwoch um neun Uhr.
@@ -483,7 +483,7 @@ x sel 8. Die Wohnung hat drei Zimmer. | richtig | *falsch
 x sel 9. Sarah hat am Samstag Geburtstag. | *richtig | falsch
 x sel 10. Thomas soll Kuchen mitbringen. | richtig | *falsch
 == بەشێ ٣: نڤیسین (٢٥ خال) | Schreiben
-p ئیمەیلەکێ بۆ هۆتێلا „Berliner Hof“ بنڤیسە (نێزیکی ٣٠ پەیڤان). هەر سێ خالان بنڤیسە: ١) تو ئەینیێ دەمژمێر ١٩ دهێی. ٢) تە ژوورەکا دو کەسی دگەل تێشتێ دڤێت. ٣) بهای بپرسە.
+p ئیمەیلەکێ بۆ هۆتێلا „Berliner Hof“ بنڤیسە (نێزیکی ٣٠ پەیڤان). هەر سێ خالان بنڤیسە: ١) تو ئەینیێ دەمژمێر ١٩ دهێی. ٢) تە ژوورەکا دوو کەسی دگەل تێشتێ دڤێت. ٣) بهای بپرسە.
 wr نامەیا خۆ ل ڤێرێ بنڤیسە: = Sehr geehrte Damen und Herren,#ich komme am Freitag um 19 Uhr nach Berlin. Ich brauche ein Doppelzimmer mit Frühstück. Wie viel kostet das Zimmer pro Nacht?#Vielen Dank!#Mit freundlichen Grüßen#…
 t خالدان; خال
  هەر سێ خال هاتینە نڤیسین; ٣ × ٥ = ١٥

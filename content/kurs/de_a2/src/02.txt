@@ -119,8 +119,8 @@ s Wir haben eine moderne Küche. | مە مەتبەخەکا مۆدێرن هەیە
 s Das ist mein neuer Computer. | ئەڤە کۆمپیوتەرێ منێ نوویە. (kein، mein، dein وەکی ein)
 ! پشتی kein و mein د کۆ دا -en: keine groß**en** Zimmer، meine neu**en** Schuhe.
 d
- Zana: Schau mal, eine schöne Lampe! | بنێڕە، چرایەکا جوان!
- Dilin: Ja, aber ich brauche einen kleinen Tisch. | بەلێ، بەس من مێزەکا بچویک دڤێت.
+ Zana: Schau mal, eine schöne Lampe! | سەحکێ، چرایەکا جوان!
+ Dilin: Ja, aber ich brauche einen kleinen Tisch. | بەلێ، بەس من مێزەکا بچووک دڤێت.
  Zana: Hier ist ein runder Tisch. Nur zwanzig Euro. | ل ڤێرێ مێزەکا گرۆڤەر هەیە. بتنێ بیست یۆرۆ.
  Dilin: Das ist ein guter Preis! Den nehme ich. | ئەڤە بهایەکێ باشە! ئەز وێ دبەم.
 i ل ئەلمانیا Flohmarkt (بازارێ تشتێن کەڤن) گەلەک بەربەلاڤە. ل وێرێ مرۆڤ دشێت ل سەر بهای بئاخڤیت: Geht es auch für 15 Euro?
@@ -136,7 +136,7 @@ x gap Mein neu___ Lehrer heißt Weber. = er
 x match bequem=راحەت; günstig=هەرزان; gebraucht=بکارهاتی; schwer=گران / زەحمەت
 x ord Ich|suche|einen|gebrauchten|Schrank|. | ئەز ل دۆلابەکا بکارهاتی دگەڕم.
 x ord Das|ist|ein|guter|Preis|. | ئەڤە بهایەکێ باشە.
-x de مە خانیەکێ بچویک هەیە. = Wir haben ein kleines Haus.
+x de مە خانیەکێ بچووک هەیە. = Wir haben ein kleines Haus.
 x de ئەز ل ترومبێلەکا نوو دگەڕم. = Ich suche ein neues Auto.
 
 # 11 | Der rote Pullover: Adjektive 2 | رەوش پشتی der، die، das | coach
@@ -154,13 +154,13 @@ t پرسیار; بەرسڤ; رامان
  Welches Hemd?; Das weiße.; کیژ کراس؟ – یێ سپی.
 s Welches Kleid gefällt dir besser? | کیژ فیستان پتر ب دلێ تەیە؟
 s Mir gefällt das grüne Kleid. | فیستانێ کەسک ب دلێ منە.
-w die Bluse, -n | بلوزا ژنان | e:👚
+w die Bluse, -n | بلووزا ژنان | e:👚
 w der Anzug, ¨-e | قات (بەدلە) | e:👔
 w der Gürtel, - | قایش | e:👖
 w der Stiefel, - | جەزمە | e:🥾
 w die Größe, -n | قیاس | e:📏
 w eng | تەنگ | e:↔
-w weit | بەرفرەهـ / دوور | e:↔
+w weit | بەرفرەه / دوور | e:↔
 w gestreift | خێزکری | e:👕
 s Der blaue Anzug steht dir gut! | قاتێ شین ل تە دهێت!
 s Die Hose ist mir zu eng. | پانتۆل بۆ من گەلەک تەنگە.
@@ -170,7 +170,7 @@ d
  Avin: Wie findest du den roten Mantel? | تو قاپووتێ سۆر چاوا دبینی؟
  Bnar: Der schwarze steht dir besser. | یێ رەش پتر ل تە دهێت.
  Avin: Aber er ist mir zu groß. | بەلێ بۆ من گەلەک مەزنە.
- Bnar: Frag die Verkäuferin nach einer kleineren Größe. | ژ فرۆشیارێ قیاسەکێ بچویکتر بپرسە.
+ Bnar: Frag die Verkäuferin nach einer kleineren Größe. | ژ فرۆشیارێ قیاسەکێ بچووکتر بپرسە.
 x sel ___ Hose nimmst du? | Welcher | *Welche | Welches
 x sel Der ___ Rock ist schön. | roter | *rote | roten
 x sel Ich nehme den ___ Mantel. | blaue | blauer | *blauen
@@ -187,11 +187,11 @@ x de کیژ پانتۆل ب دلێ تەیە؟ = Welche Hose gefällt dir?
 x de ئەز یێ رەش دبەم. (Mantel) = Ich nehme den schwarzen.
 
 # 12 | Größer, schneller, am besten | مەزنتر، ب لەزتر، باشترین | think
-> تشتان هەڤبەر بکەی؛ als و so … wie ب کار بینی؛ یێ هەرە … بێژی
+> تشتان بەراورد بکەی؛ als و so … wie ب کار بینی؛ یێ هەرە … بێژی
 == Komparativ: -er | Vergleichen
 t رەوش; -er; am -sten; رامان
  schnell; schneller; am schnellsten; ب لەز
- klein; kleiner; am kleinsten; بچویک
+ klein; kleiner; am kleinsten; بچووک
  groß; größer; am größten; مەزن
  alt; älter; am ältesten; کەڤن / مەزن
  warm; wärmer; am wärmsten; گەرم
@@ -212,7 +212,7 @@ s Der Bus ist nicht so schnell wie der Zug. | پاس وەکی شەمەندەفە
 ! -er + als (ژ … تر)، so … wie (وەکی). نەبێژە größer wie، و نەبێژە mehr schnell.
 s Was isst du am liebsten? – Am liebsten esse ich Dolma. | تو ژ هەمییان پتر حەز ژ چ خوارنێ دکەی؟ – دۆلمە.
 s Berlin ist die größte Stadt in Deutschland. | بەرلین مەزنترین باژێڕێ ئەلمانیایە.
-z Drei Freunde vergleichen ihre Wohnungen. Metins Wohnung ist am größten, sie hat vier Zimmer. Aber sie ist auch am teuersten. Hudas Wohnung ist kleiner und liegt näher am Zentrum. Samad wohnt am weitesten weg, dafür hat er den schönsten Garten. Huda ist am zufriedensten: Sie geht zu Fuß zur Arbeit! | سێ هەڤال خانیێن خۆ هەڤبەر دکەن. خانیێ مەتینی ژ هەمییان مەزنترە، چار ژوور هەنە. بەلێ ژ هەمییان گرانترە ژی. خانیێ هودایێ بچویکترە و نێزیکتری سەنتەرییە. سەمەد ژ هەمییان دوورتر دژیت، بەلێ جوانترین باخچە یێ وییە. هودا ژ هەمییان رازیترە: ئەو ب پێیان دچیتە سەر کاری!
+z Drei Freunde vergleichen ihre Wohnungen. Metins Wohnung ist am größten, sie hat vier Zimmer. Aber sie ist auch am teuersten. Hudas Wohnung ist kleiner und liegt näher am Zentrum. Samad wohnt am weitesten weg, dafür hat er den schönsten Garten. Huda ist am zufriedensten: Sie geht zu Fuß zur Arbeit! | سێ هەڤال خانیێن خۆ بەراورد دکەن. خانیێ مەتینی ژ هەمییان مەزنترە، چار ژوور هەنە. بەلێ ژ هەمییان گرانترە ژی. خانیێ هودایێ بچووکترە و نێزیکتری سەنتەرییە. سەمەد ژ هەمییان دوورتر دژیت، بەلێ جوانترین باخچە یێ وییە. هودا ژ هەمییان رازیترە: ئەو ب پێیان دچیتە سەر کاری!
 x sel Wer hat die teuerste Wohnung? | Huda | *Metin | Samad
 x sel Wer wohnt näher am Zentrum? | *Huda | Samad | niemand
 x sel Mein Bruder ist älter ___ ich. | wie | *als | so
@@ -225,7 +225,7 @@ x gap Zana arbeitet am ___. (viel) = meisten
 x match mehr=پتر; höher=بلندتر; jünger=گەنجتر; kürzer=کورتتر
 x ord Der|Zug|ist|schneller|als|der|Bus|. | شەمەندەفەر ژ پاسێ ب لەزترە.
 x ord Was|isst|du|am|liebsten|? | تو ژ هەمییان پتر حەز ژ چ خوارنێ دکەی؟
-x de دهۆک ژ هەولێرێ بچویکترە. = Duhok ist kleiner als Erbil.
+x de دهۆک ژ هەولێرێ بچووکترە. = Duhok ist kleiner als Erbil.
 x de ئەڤە باشترە. = Das ist besser.
 
 # 13 | Einkaufen und Reklamieren | کڕین و زڤڕاندن | fire
@@ -247,10 +247,10 @@ w kaputt | خراب، شکەستی | e:💔
 w der Fehler, - | خەلەتی | e:❌
 w das Angebot, -e | پێشنیار / داشکاندن | e:🏷
 w die Tüte, -n | کیس | e:🛍
-s Ich habe diese Kaffeemaschine letzte Woche gekauft. Sie funktioniert nicht. | من ئەڤ مەکینا قەهوێ حەفتیا بۆری کڕی. کار ناکەت.
+s Ich habe diese Kaffeemaschine letzte Woche gekauft. Sie funktioniert nicht. | من ئەڤ ماکینا قەهوێ حەفتیا بۆری کڕی. کار ناکەت.
 s Haben Sie den Kassenzettel noch? | پسوولە هێشتا ل دەف هەوەیە؟
 s Ich möchte sie umtauschen. / Ich möchte mein Geld zurück. | من دڤێت وێ بگوهۆڕم. / من پارێ خۆ دڤێت.
-s Sie haben zwei Jahre Garantie. | هەوە دو سال زەمانەت هەیە.
+s Sie haben zwei Jahre Garantie. | هەوە دوو سال زەمانەت هەیە.
 == ب رێز ب können | Höflich mit könnte
 s Könnten Sie mir bitte helfen? | هوین دشێن هاریکاریا من بکەن؟ (ب رێز)
 s Könnten Sie das bitte reparieren? | هوین دشێن وێ چاک بکەن؟
@@ -261,7 +261,7 @@ d
  Samad: Der Akku ist nach einer Stunde leer. | پاتری پشتی دەمژمێرەکێ ڤالا دبیت.
  Verkäuferin: Haben Sie den Kassenzettel? | پسوولە ل دەف هەوەیە؟
  Samad: Ja, hier bitte. Ich habe es vor drei Wochen gekauft. | بەلێ، فەرموو. من بەری سێ حەفتیان کڕی.
- Verkäuferin: Dann bekommen Sie ein neues. | کەواتە دێ ئێکا نوو وەرگرن.
+ Verkäuferin: Dann bekommen Sie ein neues. | ڤێجا دێ ئێکا نوو وەرگرن.
 i ئەگەر تە تشتەک ل ئینتەرنێتێ کڕی، ل ئەلمانیا تو دشێی د ناڤ ١٤ رۆژان دا بێ هۆکار بزڤڕینی (Widerrufsrecht). ل دکانێ ئەڤە بتنێ ب رازیبوونا وان دبیت.
 x sel ein Tisch ___ Holz | von | *aus | mit
 x sel Das Radio ist kaputt. Ich möchte es ___. | bestellen | *umtauschen | anziehen
@@ -275,15 +275,15 @@ x gap Ich möchte mein Geld ___. = zurück
 x match kaputt=خراب، شکەستی; das Angebot=پێشنیار; der Fehler=خەلەتی; die Garantie=زەمانەت
 x ord Könnten|Sie|mir|bitte|helfen|? | هوین دشێن هاریکاریا من بکەن؟
 x ord Ich|möchte|die|Hose|umtauschen|. | من دڤێت پانتۆلی بگوهۆڕم.
-x de مەکینە کار ناکەت. = Die Maschine funktioniert nicht.
+x de ماکینە کار ناکەت. = Die Maschine funktioniert nicht.
 x de من پارێ خۆ دڤێت. = Ich möchte mein Geld zurück.
 
 # 14 | Wiederholung 2 | پێداچوونا ٢: وانێن ٨–١٣ | happy
 > وانێن ٨ هەتا ١٣ تاقی بکەی؛ رەوشان ب دووماهیێن دروست بێژی
 == ئەز دشێم … | Ich kann …
-rev 8 einer، eins و welche ب کار بینم; 9 ل مێڤانیێ و رێستۆرانێ بئاخڤم; 10 رەوشێ پشتی ein دروست بێژم; 11 رەوشێ پشتی der دروست بێژم; 12 تشتان هەڤبەر بکەم; 13 تشتەکێ خراب بزڤڕینم
+rev 8 einer، eins و welche ب کار بینم; 9 ل مێڤانیێ و رێستۆرانێ بئاخڤم; 10 رەوشێ پشتی ein دروست بێژم; 11 رەوشێ پشتی der دروست بێژم; 12 تشتان بەراورد بکەم; 13 تشتەکێ خراب بزڤڕینم
 == پێکڤە بخوینە | Lesen
-z Zu verkaufen! Wir ziehen um und brauchen nicht mehr alles. Ein großer Esstisch aus Holz mit sechs bequemen Stühlen: 120 Euro. Ein kleiner Kühlschrank, zwei Jahre alt, funktioniert sehr gut: 80 Euro. Eine schöne Lampe aus Glas: 15 Euro. Der Tisch ist schwerer, als er aussieht. Bitte bringen Sie einen Freund mit! Abholung am Samstag ab 10 Uhr. Rufen Sie uns an: Familie Koçer, 0170 – 22 33 44. | بۆ فرۆتنێ! ئەم مالێ ڤەدگوهێزین و ئێدی پێدڤی هەمی تشتان نینین. مێزەکا مەزن یا خوارنێ ژ داری دگەل شەش کورسیێن راحەت: ١٢٠ یۆرۆ. سەلاجەیەکا بچویک، دو سالی، گەلەک باش کار دکەت: ٨٠ یۆرۆ. چرایەکا جوان ژ شویشەی: ١٥ یۆرۆ. مێز ژ دیتنێ گرانترە، ژ کەرەما خۆ هەڤالەکی دگەل خۆ بینن! وەرگرتن رۆژا شەمبی ژ دەمژمێر ١٠ێ. تەلەفۆنێ بۆ مە بکەن: مالا کۆچەر.
+z Zu verkaufen! Wir ziehen um und brauchen nicht mehr alles. Ein großer Esstisch aus Holz mit sechs bequemen Stühlen: 120 Euro. Ein kleiner Kühlschrank, zwei Jahre alt, funktioniert sehr gut: 80 Euro. Eine schöne Lampe aus Glas: 15 Euro. Der Tisch ist schwerer, als er aussieht. Bitte bringen Sie einen Freund mit! Abholung am Samstag ab 10 Uhr. Rufen Sie uns an: Familie Koçer, 0170 – 22 33 44. | بۆ فرۆتنێ! ئەم مالێ ڤەدگوهێزین و ئێدی پێدڤی هەمی تشتان نینین. مێزەکا مەزن یا خوارنێ ژ داری دگەل شەش کورسیێن راحەت: ١٢٠ یۆرۆ. سەلاجەیەکا بچووک، دوو سالی، گەلەک باش کار دکەت: ٨٠ یۆرۆ. چرایەکا جوان ژ شویشەی: ١٥ یۆرۆ. مێز ژ دیتنێ گرانترە، ژ کەرەما خۆ هەڤالەکی دگەل خۆ بینن! وەرگرتن رۆژا شەمبی ژ دەمژمێر ١٠ێ. تەلەفۆنێ بۆ مە بکەن: مالا کۆچەر.
 x sel Warum verkauft die Familie die Sachen? | Sie sind kaputt. | *Sie zieht um. | Sie braucht Geld.
 x sel Was ist am billigsten? | der Tisch | der Kühlschrank | *die Lampe
 x sel Wie ist der Tisch? | *schwer | leicht | kaputt
@@ -294,8 +294,8 @@ x gap Ich nehme die schwarz___ Schuhe. = en
 x gap Mein Bruder ist ___ als ich. (jung) = jünger
 x gap Das ist nicht mein Buch, ___ dein Buch. = sondern
 x gap eine Bluse ___ Baumwolle = aus
-x ord Der|kleine|Kühlschrank|funktioniert|sehr|gut|. | سەلاجەیا بچویک گەلەک باش کار دکەت.
+x ord Der|kleine|Kühlschrank|funktioniert|sehr|gut|. | سەلاجەیا بچووک گەلەک باش کار دکەت.
 x ord Zusammen|oder|getrennt|? | پێکڤە یان جودا؟
 x match das Messer=کێر; hässlich=کرێت; umtauschen=گوهۆڕین; am besten=باشترین
-x de ئەز ل مێزەکا بچویک دگەڕم. = Ich suche einen kleinen Tisch.
+x de ئەز ل مێزەکا بچووک دگەڕم. = Ich suche einen kleinen Tisch.
 x de ئەڤ چاکێتە ژ یێ دی گرانترە. = Diese Jacke ist teurer als die andere.

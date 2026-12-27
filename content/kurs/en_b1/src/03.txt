@@ -4,12 +4,12 @@
 t رستە; رامان
  In my opinion, this is wrong.; ب دیتنا من ئەڤە خەلەتە
  As far as I'm concerned, …; هندی یێ من بیت، … (ب دیتنا من)
- I'm convinced that …; ئەز یێ پشتراستم کو …
+ I'm convinced that …; ئەز یێ پشتڕاستم کو …
  It depends (on …).; ل دویف رەوشێیە
  I see your point, but …; ئەز ژ تە تێدگەهم، بەلێ …
  I couldn't agree more.; ئەز ب تەمامی دگەل تەمە
  I'm afraid I disagree.; مخابن ئەز نەرازیمە
-== دو لایەن | Pros and cons
+== دوو لایەن | Pros and cons
 t پەیڤ; رامان
  On the one hand … On the other hand …; ژ لایەکی … ژ لایێ دی …
  One advantage is that …; لایەنەکێ باش ئەوە کو …
@@ -57,7 +57,7 @@ r هەردەم **be** د وی دەمی دا + شێوازێ سێیێ. Passive د 
 b I|*had|my hair|cut. = من پرچا خۆ دا برین.
 t نموونە; رامان
  I cut my hair.; من ب خۆ بری
- I had my hair cut.; سەرتاشی بری
+ I had my hair cut.; سەرتراشی بری
  We're having the kitchen painted.; ئەم مەتبەخێ ددەینە بۆیاخکرن
  You should have your eyes tested.; باشترە چاڤێن خۆ بدەیە پشکنین
 s The road has been closed because of an accident. | رێک ژ بەر رویدانەکێ هاتییە گرتن.
@@ -68,11 +68,11 @@ w found | دامەزراندن | e:🏗
 w paint | بۆیاخکرن | e:🎨
 w surround | دۆرپێچکرن | e:🔄
 w protect | پاراستن | e:🛡
-z The Citadel of Erbil is one of the oldest towns in the world where people have lived without a break. It was built on a hill which is about thirty {metres~meters} high. For thousands of years houses were built, destroyed and rebuilt on the same place, so the hill became higher and higher. In 2014 the Citadel was made a World Heritage Site by UNESCO. Many of the old houses are being restored at the moment, and some of them can already be visited. If you go there in the evening, you can see the whole city from the top. | کەلەها هەولێرێ ئێک ژ کەڤنترین باژێڕێن جیهانێیە کو مرۆڤ بێ راوەستیان لێ ژیاینە. ل سەر گرەکی هاتییە ئاڤاکرن کو نێزیکی سیه مەتران بلندە. ب هزاران سالان خانی ل هەمان جهی هاتنە ئاڤاکرن، وێرانکرن و دیسا ئاڤاکرن، لەوما گر هەر بلندتر بوو. سالا ٢٠١٤ کەلەهـ ژ لایێ یونسکۆ ڤە بوو میراتێ جیهانی. نوکە گەلەک ژ خانیێن کەڤن دهێنە نووکرن، و هندەک ژ وان دشێن بهێنە دیتن. ئەگەر ئێڤاری بچیە وێرێ، دشێی هەمی باژێڕی ژ سەری ببینی.
+z The Citadel of Erbil is one of the oldest towns in the world where people have lived without a break. It was built on a hill which is about thirty {metres~meters} high. For thousands of years houses were built, destroyed and rebuilt on the same place, so the hill became higher and higher. In 2014 the Citadel was made a World Heritage Site by UNESCO. Many of the old houses are being restored at the moment, and some of them can already be visited. If you go there in the evening, you can see the whole city from the top. | کەلەها هەولێرێ ئێک ژ کەڤنترین باژێڕێن جیهانێیە کو مرۆڤ بێ راوەستیان لێ ژیاینە. ل سەر گرەکی هاتییە ئاڤاکرن کو نێزیکی سیه مەتران بلندە. ب هزاران سالان خانی ل هەمان جهی هاتنە ئاڤاکرن، وێرانکرن و دیسا ئاڤاکرن، لەوما گر هەر بلندتر بوو. سالا ٢٠١٤ کەلەه ژ لایێ یونسکۆ ڤە بوو میراتێ جیهانی. نوکە گەلەک ژ خانیێن کەڤن دهێنە نووکرن، و هندەک ژ وان دشێن بهێنە دیتن. ئەگەر ئێڤاری بچیە وێرێ، دشێی هەمی باژێڕی ژ سەری ببینی.
 x sel Why is the hill so high? | It's a mountain. | *People built on the same place again and again. | UNESCO made it higher.
 x sel What's happening to the old houses now? | They're being destroyed. | They're being sold. | *They're being restored.
 x sel My car ___ at the moment. | is repaired | *is being repaired | has repaired
-x sel سەرتاشی پرچا من بری: | I cut my hair. | *I had my hair cut. | I have cut my hair.
+x sel سەرتراشی پرچا من بری: | I cut my hair. | *I had my hair cut. | I have cut my hair.
 x gap The new bridge will ___ opened next year. = be
 x gap The letters have already ___ sent. = been
 x gap This book was written ___ my teacher. = by
@@ -81,7 +81,7 @@ x gap The windows must be ___ today. (clean) = cleaned
 x match destroy=وێرانکرن; discover=دیتن (تشتێ نوو); paint=بۆیاخکرن; found=دامەزراندن
 x ord The|road|has|been|closed|. | رێک هاتییە گرتن.
 x ord I|must|have|my|eyes|tested|. | دڤێت ئەز چاڤێن خۆ بدەمە پشکنین.
-x de ئەڤ خانیە سالا ١٩٨٠ هاتە ئاڤاکرن. = This house was built in 1980.
+x de ئەڤ خانییە سالا ١٩٨٠ هاتە ئاڤاکرن. = This house was built in 1980.
 x de من پرچا خۆ دا برین. = I had my hair cut.
 
 # 17 | At the Doctor's: Describing Problems | ل دەف دکتۆری | wave
@@ -111,8 +111,8 @@ w health insurance | بیما ساخلەمیێ | v:idcard
 w a check-up | پشکنینا گشتی | e:🩺
 d
  Doctor: What can I do for you? | چ دشێم بۆ هەوە بکەم؟
- Samad: I've had terrible back pain for two weeks and I can't sleep properly. | ئەڤە دو حەفتینە پشتا من گەلەک دئێشیت و ب دروستی نەشێم بنڤم.
- Doctor: Do you sit a lot at work? | تو ل کاری گەلەک دروودنی؟
+ Samad: I've had terrible back pain for two weeks and I can't sleep properly. | ئەڤە دوو حەفتینە پشتا من گەلەک دئێشیت و ب دروستی نەشێم بنڤم.
+ Doctor: Do you sit a lot at work? | تو ل کاری گەلەک دروونی؟
  Samad: Yes, eight hours a day at a computer. | بەلێ، رۆژێ هەشت دەمژمێران ل بەر کۆمپیوتەری.
  Doctor: That could be the reason. I'd recommend physiotherapy, and you should stand up every hour. | دبیت ئەو هۆکار بیت. ئەز فیزیۆتێراپیێ پێشنیار دکەم، و باشترە هەر دەمژمێر رابی.
  Samad: Should I see a specialist? | باشترە بچمە دەف پسپۆری؟
@@ -135,7 +135,7 @@ x de پشتا من دئێشیت. (hurt) = My back hurts.
 
 # 18 | Stop Smoking, Stop to Smoke | راوەستاندن یان راوەستیان؟ -ing و to | think
 > کارێن رامانا وان ب -ing و to دگوهۆڕیت ژ ئێک جودا بکەی؛ ل سەر سترێسێ بئاخڤی
-== دو رامان | Same verb, different meaning
+== دوو رامان | Same verb, different meaning
 t کار; ب -ing; ب to
  stop; I stopped **smoking**. (دەست ژێ بەردا); I stopped **to smoke**. (راوەستیام دا بکێشم)
  remember; I remember **locking** the door. (د بیرا من دایە کو من کر); Remember **to lock** the door! (ژ بیر نەکە بکەی)
@@ -169,7 +169,7 @@ x gap Let me ___ you with your bag. (help) = help
 x gap I'm thinking of ___ a new car. (buy) = buying
 x match relax=ئارامبوون; pressure=فشار; a break=بێهنڤەدان; manage to=شیان (پشتی هەولدانێ)
 x ord I|want|you|to|help|me|. | من دڤێت تو هاریکاریا من بکەی.
-x ord I|remember|locking|the|door|. | د بیرا من دایە کو من دەرگەهـ کلیل کر.
+x ord I|remember|locking|the|door|. | د بیرا من دایە کو من دەرگەه کلیل کر.
 x de من ژ بیر کر تەلەفۆنێ بۆ وێ بکەم. = I forgot to call her.
 x de ئەو فیلمە ئەز ئینامە پێکەنینێ. (That {film~movie}, make) = That {film~movie} made me laugh.
 
@@ -181,11 +181,11 @@ t پەیڤ; پشتی چ؟; نموونە
  despite / in spite of; ناڤ یان -ing; Despite the rain, we went out.
  however; رستەیەکا نوو، فاریزە; It was raining. However, we went out.
  even though; رستە (بهێزتر); Even though it was raining, we went out.
- while / whereas; هەڤبەرکرن; I like tea, while she prefers coffee.
+ while / whereas; بەراوردکرن; I like tea, while she prefers coffee.
 ! despite **بێ of**: despite the rain. in spite **of** the rain. (نە: despite of ✗)
 r despite the fact **that** + رستە: Despite the fact that {he was ill~he was sick}, he worked.
 t رێزکرن د نڤیسینێ دا; رامان
- Firstly, … Secondly, … Finally, …; ئێک … دو … ل دووماهیێ …
+ Firstly, … Secondly, … Finally, …; ئێک … دوو … ل دووماهیێ …
  In addition, / Moreover,; سەرەرای وێ
  Therefore, / As a result,; لەوما، د ئەنجام دا
  Instead,; ل جهێ وێ
@@ -198,7 +198,7 @@ w achieve | ب دەستڤە ئینان | e:🏆
 w effort | هەولدان، ماندیبوون | e:💪
 w proud of | سەربلند ب | e:😊
 w an injury | برینداربوون | e:🩹
-z When Bnar told her friends that she was going to run a marathon, they laughed. She had never enjoyed sport at school. However, she started training last January. At first she couldn't even run for five minutes. Despite the cold weather, she went out three times a week, and in spite of a small injury in May, she didn't give up. Last Sunday she finished the race in just under five hours. "Even though I was one of the last, I felt like a winner," she says. "In fact, I've already signed up for next year. And this time two of my friends are running with me!" | دەمێ بنارێ گۆتە هەڤالێن خۆ کو دێ ماراسۆنەکێ بەزیت، ئەو کەنین. وێ چ جاران ل قوتابخانێ حەز ژ وەرزشێ نەکربوو. بەلێ ل کانوونا دووێ وێ دەست ب راهێنانێ کر. ل دەستپێکێ نەدشیا پێنج خولەکان ژی ببەزیت. سەرەرای کەشێ سار، حەفتیێ سێ جاران چوو دەرڤە، و سەرەرای بریندارییەکا بچویک ل گولانێ، دەست ژێ بەرنەدا. ئێکشەمبیا بۆری وێ پێشبڕکێ د کێمتر ژ پێنج دەمژمێران دا تەمام کر. ئەو دبێژیت: «هەرچەندە ئەز ئێک ژ یێن دووماهیێ بووم، من هەست دکر سەرکەفتیمە. د راستیێ دا من هەر نوکە بۆ سالا بهێت ناڤێ خۆ نڤیسییە. و ڤێ جارێ دو هەڤالێن من دگەل من دبەزن!»
+z When Bnar told her friends that she was going to run a marathon, they laughed. She had never enjoyed sport at school. However, she started training last January. At first she couldn't even run for five minutes. Despite the cold weather, she went out three times a week, and in spite of a small injury in May, she didn't give up. Last Sunday she finished the race in just under five hours. "Even though I was one of the last, I felt like a winner," she says. "In fact, I've already signed up for next year. And this time two of my friends are running with me!" | دەمێ بنارێ گۆتە هەڤالێن خۆ کو دێ ماراسۆنەکێ بەزیت، ئەو کەنین. وێ چ جاران ل قوتابخانێ حەز ژ وەرزشێ نەکربوو. بەلێ ل کانوونا دووێ وێ دەست ب راهێنانێ کر. ل دەستپێکێ نەدشیا پێنج خولەکان ژی ببەزیت. سەرەرای کەشێ سار، حەفتیێ سێ جاران چوو دەرڤە، و سەرەرای بریندارییەکا بچووک ل گولانێ، دەست ژێ بەرنەدا. ئێکشەمبیا بۆری وێ پێشبڕکێ د کێمتر ژ پێنج دەمژمێران دا تەمام کر. ئەو دبێژیت: «هەرچەندە ئەز ئێک ژ یێن دووماهیێ بووم، من هەست دکر سەرکەفتیمە. د راستیێ دا من هەر نوکە بۆ سالا بهێت ناڤێ خۆ نڤیسییە. و ڤێ جارێ دوو هەڤالێن من دگەل من دبەزن!»
 x sel What was the weather like when she trained? | hot | *cold | always sunny
 x sel How long did she need for the race? | exactly five hours | *a little less than five hours | more than five hours
 x sel ___ the rain, we went out. | Although | However | *Despite
@@ -215,8 +215,8 @@ x de هەرچەندە ئەز ماندی بووم، من خواند. (study) = Al
 x de سەرەرای کەشی، ئەم چووینە گەڕیانێ. (Despite, go for a walk) = Despite the weather, we went for a walk.
 
 # 20 | Both … And, Neither … Nor | هەم … هەم، نە … نە | think
-> ب پەیڤێن دو پارچەیی هزران گرێ بدەی؛ ل سەر زمانان بئاخڤی
-== دو پارچە | Two-part linkers
+> ب پەیڤێن دوو پارچەیی هزران گرێ بدەی؛ ل سەر زمانان بئاخڤی
+== دوو پارچە | Two-part linkers
 t پەیڤ; رامان; نموونە
  both … and; هەم … هەم; She speaks both Kurdish and Arabic.
  not only … but also; نە بتنێ … بەلکی … ژی; He's not only clever but also kind.
@@ -228,14 +228,14 @@ t ئەز ژی; بۆ رستا بەلێ; بۆ رستا نە
  هەمان تشت; So do I. / So am I. / Me too.; Neither do I. / Neither am I. / Me neither.
  بەروڤاژی; I don't. / I'm not.; I do. / I am.
 r کارێ هاریکار ژ رستا وی دهێت: I **can** swim. – So **can** I. · I **haven't** eaten. – Neither **have** I.
-w bilingual | دو زمانی | e:💬
+w bilingual | دوو زمانی | e:💬
 w a mother tongue | زمانێ دایکێ | e:👩
 w a dialect | زاراڤ | e:🗣
 w an accent | لەهجە (دەنگ) | e:🎙
 w translate | وەرگێڕان | e:🔤
 w fluent | رەوان (د ئاخفتنێ دا) | e:🌊
 w communicate | تێگەهشتن دگەل ئێکدو | e:🤝
-z Bnar grew up with three languages. At home she spoke both Badini and Arabic, and at school she learned English as well. "When I came to {Britain~the United States}, I could neither understand the people on the bus nor make jokes," she remembers. "I knew the grammar, but nobody spoke like my book!" She decided either to give up or to talk to somebody every day, and she chose the second. Today she works as a translator in a hospital. "It's not only about words but also about trust." With her children she speaks only Kurdish. "They'll learn English from everybody. They can learn our language only from us." | بنار ب سێ زمانان مەزن بوو. ل مال هەم بادینی و هەم عەرەبی دئاخڤت، و ل قوتابخانێ فێری ئینگلیزی ژی بوو. ئەو ژ بیرا خۆ دبێژیت: «دەمێ ئەز هاتیمە {بریتانیا~ئەمریکا}، من نە دشیا خەلکێ د پاسێ دا تێبگەهم و نە یاریان بکەم. من رێزمان دزانی، بەلێ کەس وەکی پەرتووکا من نەدئاخڤت!» وێ بڕیار دا یان دەست ژێ بەردەت یان هەر رۆژ دگەل کەسەکی بئاخڤیت، و یا دووێ هەلبژارت. ئەڤرۆ ئەو وەک وەرگێڕ ل نەخۆشخانەیەکێ کار دکەت. «نە بتنێ ل سەر پەیڤانە، بەلکی ل سەر باوەریێ ژییە.» دگەل زارۆکێن خۆ بتنێ کوردی دئاخڤیت. «ئینگلیزی دێ ژ هەمی کەسان فێر بن. زمانێ مە بتنێ ژ مە دشێن فێر ببن.»
+z Bnar grew up with three languages. At home she spoke both Badini and Arabic, and at school she learned English as well. "When I came to {Britain~the United States}, I could neither understand the people on the bus nor make jokes," she remembers. "I knew the grammar, but nobody spoke like my book!" She decided either to give up or to talk to somebody every day, and she chose the second. Today she works as a translator in a hospital. "It's not only about words but also about trust." With her children she speaks only Kurdish. "They'll learn English from everybody. They can learn our language only from us." | بنار ب سێ زمانان مەزن بوو. ل مال هەم بادینی و هەم عەرەبی دئاخڤت، و ل قوتابخانێ فێری ئینگلیزی ژی بوو. ئەو ژ بیرا خۆ دبێژیت: «دەمێ ئەز هاتیمە {بریتانیا~ئەمریکا}، من نە دشیا خەلکێ د پاسێ دا تێبگەهم و نە یاریان بکەم. من رێزمان دزانی، بەلێ کەس وەکی پەرتووکا من نەدئاخڤت!» وێ بڕیار دا یان دەست ژێ بەردەت یان هەر رۆژ دگەل کەسەکی بئاخڤیت، و یا دووێ هەلبژارت. ئەڤرۆ ئەو وەکی وەرگێڕ ل نەخۆشخانەیەکێ کار دکەت. «نە بتنێ ل سەر پەیڤانە، بەلکی ل سەر باوەریێ ژییە.» دگەل زارۆکێن خۆ بتنێ کوردی دئاخڤیت. «ئینگلیزی دێ ژ هەمی کەسان فێر بن. زمانێ مە بتنێ ژ مە دشێن فێر ببن.»
 x sel What's Bnar's job? | teacher | *translator | nurse
 x sel What did Bnar decide to do? | to give up | to read more books | *to talk to somebody every day
 x sel "I can't swim." – "___" | So can I. | *Neither can I. | Neither I can.
@@ -245,7 +245,7 @@ x gap We can eat ___ at home or in a restaurant. = either
 x gap It's not ___ cheap but also good. = only
 x gap "I'm hungry." – "So ___ I." = am
 x gap "I don't like fish." – "Neither ___ I." = do
-x match fluent=رەوان (د ئاخفتنێ دا); translate=وەرگێڕان; an accent=لەهجە (دەنگ); bilingual=دو زمانی
+x match fluent=رەوان (د ئاخفتنێ دا); translate=وەرگێڕان; an accent=لەهجە (دەنگ); bilingual=دوو زمانی
 x ord I|have|neither|time|nor|money|. | نە دەمێ من هەیە نە پارە.
 x ord She|speaks|both|Kurdish|and|Arabic|. | ئەو هەم کوردی و هەم عەرەبی دئاخڤیت.
 x de یان ئەڤرۆ یان سوبەهی. = Either today or tomorrow.
@@ -256,7 +256,7 @@ x de کوردی زمانێ دایکا منە. (mother tongue) = Kurdish is my mo
 == ئەز دشێم … | I can …
 rev 15 هزرا خۆ ب هۆکاران بپارێزم; 16 Passive ـێ د هەمی دەمان دا ب کار بینم; 17 ل دەف دکتۆری ب هویری بئاخڤم; 18 stop doing و stop to do ژ ئێک جودا بکەم; 19 however و despite ب کار بینم; 20 both … and و neither … nor ب کار بینم
 == پێکڤە بخوینە | Reading
-z Four days of work, three days off? In some companies this idea is already being tested. The manager of a small printing company says: "At first I had my doubts. However, our employees are not only happier but {also ill less often~also sick less often}. The same amount of work is done, although we work one day less, because less time is lost in long meetings." Metin, who works there, also sees disadvantages. "On those four days there's more pressure, and you have to get used to planning everything carefully. Despite that, I'd never want to go back to five days. Last Friday I took my son fishing. You can't buy that." | چار رۆژ کار، سێ رۆژ بێهنڤەدان؟ ل هندەک کۆمپانیان ئەڤ هزرە هەر نوکە دهێتە تاقیکرن. رێڤەبەرا کۆمپانیەکا بچویک یا چاپکرنێ دبێژیت: «ل دەستپێکێ گومانێن من هەبوون. بەلێ کارمەندێن مە نە بتنێ کەیفخۆشترن، بەلکی کێمتر نەساخ دبن ژی. هەمان کار دهێتە کرن، هەرچەندە ئەم رۆژەکێ کێمتر کار دکەین، چونکی کێمتر دەم د کۆمبوونێن درێژ دا بەرزە دبیت.» مەتین، یێ ل وێرێ کار دکەت، لایەنێن خراب ژی دبینیت. «د وان چار رۆژان دا فشار پترە، و دڤێت فێر ببی هەمی تشتان ب هشیاری پلان بکەی. سەرەرای وێ، چ جاران من نەڤێت ڤەگەڕمە پێنج رۆژان. ئەینیا بۆری من کوڕێ خۆ برە ماسیگرتنێ. ئەو ب پارەی ناهێتە کڕین.»
+z Four days of work, three days off? In some companies this idea is already being tested. The manager of a small printing company says: "At first I had my doubts. However, our employees are not only happier but {also ill less often~also sick less often}. The same amount of work is done, although we work one day less, because less time is lost in long meetings." Metin, who works there, also sees disadvantages. "On those four days there's more pressure, and you have to get used to planning everything carefully. Despite that, I'd never want to go back to five days. Last Friday I took my son fishing. You can't buy that." | چار رۆژ کار، سێ رۆژ بێهنڤەدان؟ ل هندەک کۆمپانیان ئەڤ هزرە هەر نوکە دهێتە تاقیکرن. رێڤەبەرا کۆمپانیەکا بچووک یا چاپکرنێ دبێژیت: «ل دەستپێکێ گومانێن من هەبوون. بەلێ کارمەندێن مە نە بتنێ کەیفخۆشترن، بەلکی کێمتر نەساخ دبن ژی. هەمان کار دهێتە کرن، هەرچەندە ئەم رۆژەکێ کێمتر کار دکەین، چونکی کێمتر دەم د کۆمبوونێن درێژ دا بەرزە دبیت.» مەتین، یێ ل وێرێ کار دکەت، لایەنێن خراب ژی دبینیت. «د وان چار رۆژان دا فشار پترە، و دڤێت فێر ببی هەمی تشتان ب هشیاری پلان بکەی. سەرەرای وێ، چ جاران من نەڤێت ڤەگەڕمە پێنج رۆژان. ئەینیا بۆری من کوڕێ خۆ برە ماسیگرتنێ. ئەو ب پارەی ناهێتە کڕین.»
 x sel What does the manager say about the employees? | They're {ill~sick} more often. | *They're happier. | They work more slowly.
 x sel What disadvantage does Metin mention? | less money | long meetings | *more pressure
 x sel What did Metin do last Friday? | He worked. | *He went fishing. | He had a meeting.

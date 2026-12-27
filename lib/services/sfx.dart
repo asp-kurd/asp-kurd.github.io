@@ -3,7 +3,7 @@ import 'dart:math';
 import 'progress_service.dart';
 import 'voice_service.dart';
 
-/// 🎵 دەنگێن کورت یێن یاریێ — ل دویڤ ڕێکخستنێن بکارهێنەری
+/// 🎵 دەنگێن کورت یێن یاریێ — ل دویف رێکخستنێن بکارهێنەری
 class Sfx {
   static final _rng = Random();
   static ProgressService get _p => ProgressService.instance;

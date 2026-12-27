@@ -8,7 +8,7 @@ import '../../ui.dart';
 import 'living.dart';
 import 'mascot.dart';
 
-/// ⚡ کۆمبۆ: بەرسڤێن دروست ل دویڤ ئێک
+/// ⚡ کۆمبۆ: بەرسڤێن دروست ل دویف ئێک
 /// < ١٠ ئاسایی · ١٠–١٤ کەسکێ گەش ب بازنەیەکا زیندی · ١٥+ برووسکا شین 🌩️
 int comboTier(int combo) => combo >= 15 ? 2 : (combo >= 10 ? 1 : 0);
 
@@ -311,31 +311,31 @@ String comboMessage(int n, AppLanguage lang) {
   if (n == 50) return '$k بێ خەلەتی! 👑 تو شاهێ ئەلمانیێ یی\nهەر بەرسڤەک = ٧ XP';
   if (n == 5) {
     return pick([
-      '$k بەرسڤ ل دویڤ ئێک — بێ ئێک خەلەتی! 🔥',
+      '$k بەرسڤ ل دویف ئێک — بێ ئێک خەلەتی! 🔥',
       'تو مرۆڤەکێ زیرەکی! 🧠 $k بێ خەلەتی',
       'ئافەرین! $k ل سەر ئێک دروست ✨',
     ]);
   }
   if (n == 15) {
     return pick([
-      'وەڵڵاهـ تو ئەڤرۆ نە ئاساییی! 🤯\n$k بەرسڤ بێ خەلەتی',
+      'وەللاه تو ئەڤرۆ نە ئاسایی! 🤯\n$k بەرسڤ بێ خەلەتی',
       'تو بوویە قارەمان! 🦸 $k ل سەر ئێک',
     ]);
   }
   return pick([
-    'وەڵڵاهـ تو ئەڤرۆ نە ئاساییی! 🤯 $k بێ خەلەتی',
-    'قارەمان! 🦸 $k بەرسڤ ل دویڤ ئێک',
+    'وەللاه تو ئەڤرۆ نە ئاسایی! 🤯 $k بێ خەلەتی',
+    'قارەمان! 🦸 $k بەرسڤ ل دویف ئێک',
     'کەس نەشێت تە راوەستینیت! ⚡ $k',
     'مێشکێ تە کۆمپیوتەرە! 🧠 $k بێ خەلەتی',
-    'ئەڤە ئاستێ پرۆفیشناڵانە یە 🏆 $k ل سەر ئێک',
+    'ئەڤە ئاستێ پرۆفیشنالانە یە 🏆 $k ل سەر ئێک',
   ]);
 }
 
-/// هەر ٥ بەرسڤێن دروست ل دویڤ ئێک: پەیامەک + کاریکاتێر (١٠، ١٥، … ب شێوێ قارەمانی دفڕیت / ژ ئەسمانی دکەڤیت)
+/// هەر ٥ بەرسڤێن دروست ل دویف ئێک: پەیامەک + کاریکاتێر (١٠، ١٥، … ب شێوێ قارەمانی دفڕیت / ژ ئەسمانی دکەڤیت)
 void showComboToast(BuildContext context, int combo, AppLanguage lang) {
   final overlay = Overlay.maybeOf(context);
   if (overlay == null) return;
-  // ١٠ و پاشان: هەر جار شێوەیەکێ دی
+  // ١٠ و پاشی: هەر جار شێوەیەکێ دی
   final style = combo < 10 ? _HeroStyle.cheer : _HeroStyle.values[1 + (combo ~/ 5) % 3];
   late OverlayEntry e;
   e = OverlayEntry(
@@ -469,7 +469,7 @@ class _ComboToastState extends State<_ComboToast> with SingleTickerProviderState
             child: Transform.rotate(
               angle: 0,
               child: Stack(clipBehavior: Clip.none, children: [
-                // خەتێن لەزێ + سێبەرێن ل دویڤ (motion trail)
+                // خەتێن لەزێ + سیبەرێن ل دویف (motion trail)
                 Positioned(left: -h * 1.1, top: h * 0.1, child: CustomPaint(size: Size(h * 1.1, h * 0.8), painter: _SpeedLines(t, accent))),
                 for (var k = 3; k >= 1; k--)
                   Positioned(

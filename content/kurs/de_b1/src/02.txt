@@ -1,6 +1,6 @@
 # 8 | Wegen des Wetters: Genitiv | ژ بەر کەشی: Genitiv، wegen، trotz | think
 > Genitiv تێبگەهی و ب کار بینی؛ wegen، trotz و während دروست بێژی
-== یێ کێیە؟ Genitiv | Wessen?
+== یێ کییە؟ Genitiv | Wessen?
 t رەگەز; Genitiv; نموونە; رامان
  نێر; des … -(e)s; das Auto des Chefs; ترومبێلا رێڤەبەری
  مێ; der …; die Farbe der Wand; رەنگێ دیواری
@@ -53,7 +53,7 @@ t پشتی چ؟; نموونە; رامان
  کار; Ich versuche, pünktlich zu sein.; هەول ددەم د دەمێ خۆ دا بم
  کار; Er hat vergessen, mich anzurufen.; ژ بیر کر تەلەفۆنێ بۆ من بکەت
  کار; Sie hat aufgehört zu rauchen.; وێ دەست ژ جگارێ بەردا
-r ل کارێن دو پارچە zu دکەڤیتە **ناڤدا**: an**zu**rufen، auf**zu**stehen، ein**zu**kaufen.
+r ل کارێن دوو پارچە zu دکەڤیتە **ناڤدا**: an**zu**rufen، auf**zu**stehen، ein**zu**kaufen.
 ! پشتی کارێن هاریکار (können, müssen, wollen …)، gehen، lassen، sehen، hören zu **ناهێت**: Ich muss arbeiten. (نە: Ich muss zu arbeiten)
 t کارێن دگەل zu; رامان
  versuchen; هەولدان
@@ -64,7 +64,7 @@ t کارێن دگەل zu; رامان
  vorhaben; نیەت هەبوون
  empfehlen; پێشنیارکرن
  sich freuen; کەیفخۆش بوون
-s Ich habe vor, im Sommer nach Kurdistan zu fliegen. | نیەتا من هەیە هاڤینێ بفرمە کوردستانێ.
+s Ich habe vor, im Sommer nach Kurdistan zu fliegen. | نیەتا من هەیە هاڤینێ بفڕمە کوردستانێ.
 s Es macht Spaß, mit dir zu lernen. | خۆشە دگەل تە فێر ببم.
 s Es ist verboten, hier zu parken. | قەدەغەیە ل ڤێرێ راوەستی.
 w die Lust | حەز (بۆ کارەکی) | e:😋
@@ -77,7 +77,7 @@ d
  Zana: Hast du Lust, heute Abend essen zu gehen? | حەزا تە دچیتێ ئێڤاری بچینە خوارنێ ل دەرڤە؟
  Dilin: Lust schon, aber ich habe keine Zeit, mich umzuziehen. | حەز بەلێ، بەس دەمێ من نینە جلێن خۆ بگوهۆڕم.
  Zana: Du musst dich nicht umziehen, es ist nur eine Pizzeria. | پێدڤی ناکەت بگوهۆڕی، بتنێ پیتزەخانەیەکە.
- Dilin: Na gut. Vergiss nicht, einen Tisch zu reservieren! | باشە. ژ بیر نەکە مێزەکێ حجز بکەی!
+ Dilin: Na gut. Vergiss nicht, einen Tisch zu reservieren! | باشە. ژ بیر نەکە مێزەکێ حەجز بکەی!
 x sel Ich habe keine Zeit, das ___. | machen | *zu machen | gemacht
 x sel Kannst du mir ___? | *helfen | zu helfen | geholfen
 x sel Er hat vergessen, mich ___. | zu anrufen | *anzurufen | anrufen
@@ -160,9 +160,9 @@ d
  Metin: Meine Frau, unser Sohn und ich. | هەڤژینا من، کوڕێ مە و ئەز.
  Vermieterin: Haben Sie Ihre letzten drei Gehaltsabrechnungen dabei? | هەوە سێ لیستێن موچەی یێن دووماهیێ دگەل خۆ ئینانە؟
  Metin: Ja, und auch eine Kopie vom Arbeitsvertrag. Wer kümmert sich um Reparaturen? | بەلێ، و کۆپیەکا گرێبەستا کاری ژی. کی خۆ ژ چاککرنێ بەرپرسیار دکەت؟
- Vermieterin: Der Hausmeister. Kleine Dinge machen die Mieter selbst. | چاڤدێرێ ئاڤاهی. تشتێن بچویک کرێدار ب خۆ دکەن.
+ Vermieterin: Der Hausmeister. Kleine Dinge machen die Mieter selbst. | چاڤدێرێ ئاڤاهی. تشتێن بچووک کرێدار ب خۆ دکەن.
  Metin: Gut. Bis wann entscheiden Sie sich? | باشە. هەتا کەنگی دێ بڕیارێ دەن؟
-i هشیار بە: چ جاران بەری دیتنا خانی و گرێبەستێ پارەی نەهنێرە! ئەگەر کەسەک بێژیت «ئەز ل دەرڤەی وەلاتیمە، زەمانەتێ بهنێرە»، فێلبازیە. زەمانەت ب یاسایی پتریا پتر سێ کرێیێن سارن (Kaltmiete).
+i هشیار بە: چ جاران بەری دیتنا خانی و گرێبەستێ پارەی نەهنێرە! ئەگەر کەسەک بێژیت «ئەز ل دەرڤەی وەلاتیمە، زەمانەتێ بهنێرە»، فێلبازییە. زەمانەت ب یاسایی پتریا پتر سێ کرێیێن سارن (Kaltmiete).
 x sel Wie hoch ist die Warmmiete? (780 + 190) | 780 € | 870 € | *970 €
 x sel Darf man in der Wohnung einen Hund haben? (رێکلام) | ja | *nein | nur im Keller
 x sel Wer macht große Reparaturen? | der Mieter | *der Hausmeister | die Nachbarn
@@ -179,10 +179,10 @@ x de شوقە هێشتا ڤالایە؟ = Ist die Wohnung noch frei?
 x de مە گرێبەست ئیمزا کر. = Wir haben den Vertrag unterschrieben. / Wir haben den Mietvertrag unterschrieben.
 
 # 12 | Konsum und Werbung | کڕین و رێکلام: der günstigste Preis | fire
-> Komparativ و Superlativ وەک رەوش بەری ناڤی ب کار بینی؛ رێکلامان ب رەخنە بخوینی
-== هەڤبەرکرن بەری ناڤی | Vergleiche vor dem Nomen
+> Komparativ و Superlativ وەکی رەوش بەری ناڤی ب کار بینی؛ رێکلامان ب رەخنە بخوینی
+== بەراوردکرن بەری ناڤی | Vergleiche vor dem Nomen
 t پلە; نموونە; رامان
- بنەرەت; ein günstiger Preis; بهایەکێ گونجای
+ بنەڕەت; ein günstiger Preis; بهایەکێ گونجای
  Komparativ; ein günstig**erer** Preis; بهایەکێ گونجایتر
  Superlativ; der günstig**ste** Preis; گونجایترین بها
 r Komparativ (-er) + دووماهیا رەوشێ: ein schnell**er** + **es** Auto ➔ ein schnelleres Auto. Superlativ (-st) + دووماهی، بێ am: **das** schnellst**e** Auto.
@@ -198,35 +198,35 @@ w die Werbung | رێکلام | e:📢
 w die Marke, -n | مارکە | e:🏷
 w die Qualität | کوالیتی | e:⭐
 w der Rabatt, -e | داشکاندن | v:voucher
-w vergleichen | هەڤبەرکرن | e:⚖
+w vergleichen | بەراوردکرن | e:⚖
 w überzeugen | رازیکرن (ب هۆکاران) | e:💡
 w verschwenden | ئیسرافکرن | e:💸
-w der Verbraucher, - | بەکارئینەر | e:🛒
-z Achtung, Werbung! „Nur noch heute!“, „Kaufen Sie zwei, zahlen Sie eins!“, „Der beste Preis Ihres Lebens!“ Solche Sätze kennen wir alle. Werbung will, dass wir schneller entscheiden und mehr kaufen, als wir brauchen. Drei Tipps helfen: Erstens, schreiben Sie vor dem Einkauf eine Liste. Zweitens, vergleichen Sie den Preis pro Kilo, denn die größere Packung ist nicht immer die günstigere. Drittens, schlafen Sie bei teuren Dingen eine Nacht darüber. Wer am nächsten Tag noch überzeugt ist, kann ruhig kaufen. | هشیار، رێکلام! «بتنێ ئەڤرۆ!»، «دووان بکڕە، بهایێ ئێکێ بدە!»، «باشترین بهایێ ژیانا تە!». ڤان رستان هەمی دنیاسین. رێکلامێ دڤێت ئەم زووتر بڕیارێ بدەین و پتر ژ پێدڤیا خۆ بکڕین. سێ شیرەت هاریکارن: ئێک، بەری بازاری لیستەکێ بنڤیسە. دو، بهایێ کیلۆیێ هەڤبەر بکە، چونکی پاکێتا مەزنتر هەردەم یا هەرزانتر نینە. سێ، ل سەر تشتێن گران شەڤەکێ بنڤە. یێ رۆژا پاشتر هێشتا رازی بیت، دشێت ب رحەتی بکڕیت.
+w der Verbraucher, - | بکارئینەر | e:🛒
+z Achtung, Werbung! „Nur noch heute!“, „Kaufen Sie zwei, zahlen Sie eins!“, „Der beste Preis Ihres Lebens!“ Solche Sätze kennen wir alle. Werbung will, dass wir schneller entscheiden und mehr kaufen, als wir brauchen. Drei Tipps helfen: Erstens, schreiben Sie vor dem Einkauf eine Liste. Zweitens, vergleichen Sie den Preis pro Kilo, denn die größere Packung ist nicht immer die günstigere. Drittens, schlafen Sie bei teuren Dingen eine Nacht darüber. Wer am nächsten Tag noch überzeugt ist, kann ruhig kaufen. | هشیار، رێکلام! «بتنێ ئەڤرۆ!»، «دووان بکڕە، بهایێ ئێکێ بدە!»، «باشترین بهایێ ژیانا تە!». ڤان رستان هەمی دنیاسین. رێکلامێ دڤێت ئەم زووتر بڕیارێ بدەین و پتر ژ پێدڤیا خۆ بکڕین. سێ شیرەت هاریکارن: ئێک، بەری بازاری لیستەکێ بنڤیسە. دوو، بهایێ کیلۆیێ بەراورد بکە، چونکی پاکێتا مەزنتر هەردەم یا هەرزانتر نینە. سێ، ل سەر تشتێن گران شەڤەکێ بنڤە. یێ رۆژا پاشتر هێشتا رازی بیت، دشێت ب راحەتی بکڕیت.
 x sel Was soll man vor dem Einkauf machen? | schlafen | *eine Liste schreiben | Werbung lesen
 x sel Was stimmt über große Packungen? | Sie sind immer günstiger. | *Sie sind nicht immer günstiger. | Sie sind immer teurer.
 x sel Das ist das ___ Handy im Laden. | am teuersten | teuerer | *teuerste
 x sel Wir brauchen ein ___ Auto. | größer | *größeres | größere
 x gap Das ist die ___ Idee! (gut, Superlativ) = beste
 x gap Ich möchte einen ___ Computer. (schnell, Komparativ) = schnelleren
-x gap Man sollte Preise ___. (هەڤبەرکرن) = vergleichen
+x gap Man sollte Preise ___. (بەراوردکرن) = vergleichen
 x gap Alles wird immer ___. (teuer) = teurer
 x gap Mit diesem Gutschein bekommen Sie 20 Prozent ___. (داشکاندن) = Rabatt
-x match die Marke=مارکە; überzeugen=رازیکرن; der Verbraucher=بەکارئینەر; die Werbung=رێکلام
+x match die Marke=مارکە; überzeugen=رازیکرن; der Verbraucher=بکارئینەر; die Werbung=رێکلام
 x ord Ich|suche|eine|größere|Wohnung|. | ئەز ل خانیەکێ مەزنتر دگەڕم.
 x ord Das|ist|der|beste|Preis|. | ئەڤە باشترین بهایە.
 x de ئەڤە باشترین هەڤالێ منە. = Das ist mein bester Freund.
 x de تە بهایەکێ هەرزانتر هەیە؟ (haben Sie, günstig) = Haben Sie einen günstigeren Preis?
 
 # 13 | Gesund essen: je … desto | خوارنا ساخلەم: je … desto | gift
-> پەیوەندیا دو تشتان بێژی: چەند … هند …؛ ل سەر خوارن و عادەتان بئاخڤی
+> پەیوەندیا دوو تشتان بێژی: چەند … هند …؛ ل سەر خوارن و عادەتان بئاخڤی
 == je … desto | Je mehr, desto besser
 b 1 Je mehr du lernst,|1 desto besser|2* sprichst|du. = تو چەند پتر فێر ببی، هند باشتر دێ ئاخڤی.
 r je + Komparativ … **کار ل دووماهیێ**، desto + Komparativ + **کار ئێکسەر**.
 s Je älter ich werde, desto ruhiger bin ich. | چەند ژیێ من مەزنتر ببیت، هند هێمنترم.
 s Je früher, desto besser! | چەند زووتر، هند باشتر!
 == خوارن و ساخلەمی | Ernährung
-w die Ernährung | خوارن (وەک عادەت) | e:🥗
+w die Ernährung | خوارن (وەکی عادەت) | e:🥗
 w das Gemüse | زەرزەوات | e:🥦
 w das Fett, -e | چەوری | e:🧈
 w der Zucker | شەکر | v:sugar
@@ -246,7 +246,7 @@ d
  Huda: Seit wann isst du keinen Zucker mehr? | ژ کەنگی وەرە تو ئێدی شەکرێ ناخۆی؟
  Hamid: Seit drei Monaten. Je länger ich darauf verzichte, desto weniger fehlt er mir. | ژ سێ هەیڤان وەرە. چەند درێژتر دەست ژێ بەردەم، هند کێمتر بیرا من لێ دهێت.
  Huda: Und wenn dich jemand zum Kaffee einlädt? | و ئەگەر کەسەک تە داخوازی قەهوێ بکەت؟
- Hamid: Dann mache ich eine Ausnahme. Man soll das Leben auch genießen! | هنگێ جیاوازیەکێ دکەم. دڤێت مرۆڤ خۆشیێ ژ ژیانێ ژی ببینیت!
+ Hamid: Dann mache ich eine Ausnahme. Man soll das Leben auch genießen! | هنگێ ئیستیسنایەکێ دکەم. دڤێت مرۆڤ خۆشیێ ژ ژیانێ ژی ببینیت!
 i ل ئەلمانیا نێزیکی ١٠٪ ژ خەلکی گۆشتی ناخۆن. دەمێ مێڤانان داخواز دکەی، باشە بپرسی: Gibt es etwas, was du nicht isst?
 x sel Je mehr man übt, desto ___ wird man. | gut | am besten | *besser
 x sel Seit wann isst Hamid keinen Zucker? | *seit drei Monaten | seit drei Wochen | seit drei Jahren
@@ -257,18 +257,18 @@ x gap Je länger ich warte, ___ nervöser werde ich. = desto / umso
 x gap Obst und ___ sind gesund. (🥦) = Gemüse
 x gap Dieses Produkt ___ viel Zucker. (تێدا هەیە) = enthält
 x gap Je weniger ich schlafe, desto ___ bin ich. (müde) = müder
-x match ausgewogen=هەڤسەنگ; das Fett=چەوری; die Portion=پشک (خوارنێ); die Ernährung=خوارن (وەک عادەت)
+x match ausgewogen=هەڤسەنگ; das Fett=چەوری; die Portion=پشک (خوارنێ); die Ernährung=خوارن (وەکی عادەت)
 x ord Je|mehr|du|lernst|,|desto|besser|sprichst|du|. | تو چەند پتر فێر ببی، هند باشتر دێ ئاخڤی.
 x ord Dieses|Brot|enthält|keinen|Zucker|. | ئەڤ نانە شەکر تێدا نینە.
 x de چەند زووتر، هند باشتر! = Je früher, desto besser!
 x de من دڤێت ساخلەمتر بخۆم. = Ich möchte gesünder essen. / Ich will gesünder essen.
 
 # 14 | Wiederholung 2 | پێداچوونا ٢: وانێن ٨–١٣ | happy
-> وانێن ٨ هەتا ١٣ تاقی بکەی؛ Genitiv، zu، um … zu و هەڤبەرکرن
+> وانێن ٨ هەتا ١٣ تاقی بکەی؛ Genitiv، zu، um … zu و بەراوردکرن
 == ئەز دشێم … | Ich kann …
 rev 8 ب wegen و trotz دگەل Genitiv بئاخڤم; 9 zu + Infinitiv دروست دانم; 10 ب um … zu و damit مەبەستێ بێژم; 11 رێکلام و گرێبەستا خانی تێبگەهم; 12 bessere و beste بەری ناڤی بێژم; 13 ب je … desto بئاخڤم
 == پێکڤە بخوینە | Lesen
-z Weniger ist mehr. Vor zwei Jahren beschloss Familie Koçer, ihr Leben zu ändern. Sie verkaufte das größere ihrer zwei Autos und zog in eine kleinere Wohnung am Rand der Stadt. „Am Anfang hatten wir Angst, etwas zu verpassen“, erzählt Dilhin. Trotz der Zweifel ihrer Freunde blieb die Familie bei ihrem Plan. Heute arbeitet Metin nur noch vier Tage pro Woche, um mehr Zeit mit den Kindern zu verbringen. „Je weniger Dinge wir haben, desto weniger müssen wir putzen und reparieren“, sagt er und lacht. Der einzige Nachteil sei der längere Weg zur Arbeit. Aber wegen der guten Luft möchte niemand mehr zurück. | کێمتر پترە. بەری دو سالان مالا کۆچەر بڕیار دا ژیانا خۆ بگوهۆڕیت. ژ دو ترومبێلێن خۆ یا مەزنتر فرۆت و چوونە خانیەکێ بچویکتر ل رەخێ باژێڕی. دلهین دبێژیت: «ل دەستپێکێ ئەم دترسیاین تشتەکی ژدەست بدەین.» سەرەرای گومانێن هەڤالان، خێزان ل سەر پلانا خۆ ما. ئەڤرۆ مەتین حەفتیێ بتنێ چار رۆژان کار دکەت، دا پتر دەمی دگەل زارۆکان ببۆرینیت. ئەو دکەنیت و دبێژیت: «چەند تشتێن مە کێمتر بن، هند کێمتر دڤێت پاقژ بکەین و چاک بکەین.» لایەنێ خراب یێ بتنێ رێکا درێژتر بۆ کارییە. بەلێ ژ بەر هەوایێ باش کەس ناخوازیت بزڤڕیت.
+z Weniger ist mehr. Vor zwei Jahren beschloss Familie Koçer, ihr Leben zu ändern. Sie verkaufte das größere ihrer zwei Autos und zog in eine kleinere Wohnung am Rand der Stadt. „Am Anfang hatten wir Angst, etwas zu verpassen“, erzählt Dilhin. Trotz der Zweifel ihrer Freunde blieb die Familie bei ihrem Plan. Heute arbeitet Metin nur noch vier Tage pro Woche, um mehr Zeit mit den Kindern zu verbringen. „Je weniger Dinge wir haben, desto weniger müssen wir putzen und reparieren“, sagt er und lacht. Der einzige Nachteil sei der längere Weg zur Arbeit. Aber wegen der guten Luft möchte niemand mehr zurück. | کێمتر پترە. بەری دوو سالان مالا کۆچەر بڕیار دا ژیانا خۆ بگوهۆڕیت. ژ دوو ترومبێلێن خۆ یا مەزنتر فرۆت و چوونە خانیەکێ بچووکتر ل رەخێ باژێڕی. دلهین دبێژیت: «ل دەستپێکێ ئەم دترسیاین تشتەکی ژدەست بدەین.» سەرەرای گومانێن هەڤالان، مالبات ل سەر پلانا خۆ ما. ئەڤرۆ مەتین حەفتیێ بتنێ چار رۆژان کار دکەت، دا پتر دەمی دگەل زارۆکان ببۆرینیت. ئەو دکەنیت و دبێژیت: «چەند تشتێن مە کێمتر بن، هند کێمتر دڤێت پاقژ بکەین و چاک بکەین.» لایەنێ خراب یێ بتنێ رێکا درێژتر بۆ کارییە. بەلێ ژ بەر هەوایێ باش کەس ناخوازیت بزڤڕیت.
 x sel Warum arbeitet Metin nur vier Tage? | weil er krank ist | *um mehr Zeit für die Kinder zu haben | um mehr zu verdienen
 x sel Was ist der Nachteil? | die kleinere Wohnung | *der längere Weg zur Arbeit | die schlechte Luft
 x sel Was hat die Familie verkauft? | *ein Auto | die Wohnung | beide Autos
@@ -281,6 +281,6 @@ x gap Je ___ die Wohnung, desto billiger. (klein) = kleiner
 x gap Das war der ___ Tag meines Lebens. (schön, Superlativ) = schönste
 x ord Ich|habe|keine|Lust|,|heute|zu|kochen|. | ئەڤرۆ حەزا من ناچیتە چێکرنا خوارنێ.
 x ord Wegen|des|Regens|bleiben|wir|zu|Hause|. | ژ بەر بارانێ ئەم ل مال دمینین.
-x match der Mietvertrag=گرێبەستا کرێ; erreichen=گەهشتن (ئارمانجێ); vergleichen=هەڤبەرکرن; die Verspätung=درەنگکەفتن
+x match der Mietvertrag=گرێبەستا کرێ; erreichen=گەهشتن (ئارمانجێ); vergleichen=بەراوردکرن; die Verspätung=درەنگکەفتن
 x de ل ڤێرێ راوەستان قەدەغەیە. (parken, zu) = Es ist verboten, hier zu parken.
 x de ئەز ل کارەکێ باشتر دگەڕم. (Arbeit) = Ich suche eine bessere Arbeit.

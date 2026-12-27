@@ -24,20 +24,20 @@ t نوکە; بۆری; سێیێ; رامان
  break; broke; broken; شکاندن
 ! been to = چوو و زڤڕی: She's **been** to Rome. gone to = چوویە و هێشتا ل وێرێیە: She's **gone** to Rome.
 d
- Zana: Have you ever flown in a plane? | تە چ جاران ب فرۆکێ فڕییە؟
- Dilin: Yes, I have. I flew to Istanbul last year. | بەلێ. سالا بۆری فڕیمە ستەنبۆلێ.
+ Zana: Have you ever flown in a plane? | تە چ جاران ب فڕۆکێ فڕییە؟
+ Dilin: Yes, I have. I flew to Istanbul last year. | بەلێ. سالا بۆری فڕیمە ئەستەنبولێ.
  Zana: Were you afraid? | تو ترسیای؟
  Dilin: A little! And you? | پیچەکێ! و تو؟
- Zana: No, I've never been on a plane. | نەخێر، ئەز چ جاران سیاری فرۆکێ نەبوویمە.
+ Zana: No, I've never been on a plane. | نەخێر، ئەز چ جاران سیاری فڕۆکێ نەبوویمە.
 w an experience | ئەزموون، شارەزایی | e:⭐
 w a camel | حێشتر | v:desert
 w famous | ب ناڤ و دەنگ | e:🌟
 w a competition | پێشبڕکێ | v:trophy
 w win | بردن، سەرکەفتن | e:🏆
 w once | جارەکێ | e:🥇
-w twice | دو جاران | e:🥈
+w twice | دوو جاران | e:🥈
 s I've met a famous singer. | من سترانبێژەکێ ب ناڤ و دەنگ دیتییە.
-s She's been there twice. | ئەو دو جاران چوویە وێرێ.
+s She's been there twice. | ئەو دوو جاران چوویە وێرێ.
 x sel Have you ever ___ to {Scotland~Florida}? | go | went | *been
 x sel I ___ him yesterday. | have seen | *saw | seen
 x sel She ___ never eaten sushi. | have | is | *has
@@ -47,9 +47,9 @@ x gap I've ___ seen snow. (چ جاران) = never
 x gap He has ___ a book. (write) = written
 x gap We ___ to Rome in 2023. (go) = went
 x gap ___ she ever met your parents? = Has
-x match famous=ب ناڤ و دەنگ; win=بردن، سەرکەفتن; twice=دو جاران; a competition=پێشبڕکێ
+x match famous=ب ناڤ و دەنگ; win=بردن، سەرکەفتن; twice=دوو جاران; a competition=پێشبڕکێ
 x ord Have|you|ever|eaten|sushi|? | تە چ جاران سوشی خوارییە؟
-x ord I've|never|been|on|a|plane|. | ئەز چ جاران سیاری فرۆکێ نەبوویمە.
+x ord I've|never|been|on|a|plane|. | ئەز چ جاران سیاری فڕۆکێ نەبوویمە.
 x de من ئەڤ فیلمە دیتییە. = I've seen this {film~movie}. / I have seen this {film~movie}. / I've seen this {movie~film}.
 x de ئەز سالا بۆری چوومە تورکیایێ. = I went to Turkey last year.
 
@@ -77,10 +77,10 @@ w invite | داخوازکرن | v:invitation
 w the news | نوچە | e:📰
 d
  Dilhin: The guests are coming at seven. Have you cleaned the kitchen yet? | مێڤان دەمژمێر حەفتێ دهێن. تە مەتبەخ پاقژ کر؟
- Hamid: Yes, I've already done that, and I've just put the food in the oven. | بەلێ، من هەر نوکە ئەو کرییە، و خوارن ژی هەر نوکە من کرە د فرنێ دا.
+ Hamid: Yes, I've already done that, and I've just put the food in the oven. | بەلێ، من هەر نوکە ئەو کرییە، و خوارن ژی هەر نوکە من کرە د فڕنێ دا.
  Dilhin: Great! And have you bought the drinks? | گەلەک باش! و تە ڤەخوارن کڕین؟
  Hamid: No, not yet. I'll go now! | نەخێر، هێشتا نە. ئەز نوکە دێ چم!
-i نوچەیان ب Present Perfect دەست پێ بکە، پاشی ب Past Simple هویریان بێژە: I**'ve found** a new job! I **started** last Monday.
+i نوچەیان ب Present Perfect دەستپێبکە، پاشی ب Past Simple هویریان بێژە: I**'ve found** a new job! I **started** last Monday.
 x sel I've ___ finished. (هەر نوکە) | yet | *just | ever
 x sel Have you eaten ___? | just | already not | *yet
 x sel What hasn't Hamid done yet? | He hasn't cleaned the kitchen. | *He hasn't bought the drinks. | He hasn't cooked.
@@ -105,7 +105,7 @@ t for + ماوە; since + دەستپێک
  for two years; since 2022
  for a long time; since I was a child
 r تشتێ د بۆری دا دەست پێ کری و **هێشتا بەردەوامە** ➔ Present Perfect: I**'ve lived** here **for** two years. (هێشتا ل ڤێرێمە)
-! د کوردی دا دەمێ نوکە دبێژین (ئەز ژ دو سالان وەرە ل ڤێرێ دژیم)، بەلێ د ئینگلیزی دا **نابیت**: I live here for two years ✗
+! د کوردی دا دەمێ نوکە دبێژین (ئەز ژ دوو سالان وەرە ل ڤێرێ دژیم)، بەلێ د ئینگلیزی دا **نابیت**: I live here for two years ✗
 t نموونە; رامان
  I've lived here for two years.; هێشتا ل ڤێرێ دژیم
  I lived there for two years.; خلاس بوو، ئێدی ل وێرێ ناژیم
@@ -119,7 +119,7 @@ w single | سەلت | e:🧍
 w divorced | ژێکڤەبووی | e:💔
 w a relative | خزم | e:👪
 w miss | بیرکرن (بیرا … کرن) | e:😢
-z My grandparents have been married for fifty years. They met at a wedding in 1974, when my grandmother was only nineteen. They have lived in the same house since 1980. My grandfather has had the same car for thirty years, and he has never had an accident. "What's your secret?" I asked them. My grandmother laughed: "We have talked to each other every day, even when we were angry." | داپیر و باپیرێن من ئەڤە پێنجی سالە زەواجکرینە. ئەو سالا ١٩٧٤ ل داوەتەکێ ئێکدو دیتن، دەمێ داپیرا من بتنێ نۆزدە سالی بوو. ئەو ژ سالا ١٩٨٠ وەرە ل هەمان خانی دژین. باپیرێ من ئەڤە سیه سالە هەمان ترومبێل هەیە، و چ جاران رویدان نەکرینە. من ژ وان پرسی: «نهێنیا هەوە چیە؟» داپیرا من کەنی: «ئەم هەر رۆژ دگەل ئێکدو ئاخڤتینە، تا کو دەمێ ئەم توڕە ژی.»
+z My grandparents have been married for fifty years. They met at a wedding in 1974, when my grandmother was only nineteen. They have lived in the same house since 1980. My grandfather has had the same car for thirty years, and he has never had an accident. "What's your secret?" I asked them. My grandmother laughed: "We have talked to each other every day, even when we were angry." | داپیر و باپیرێن من ئەڤە پێنجی سالە زەواجکرینە. ئەو سالا ١٩٧٤ ل داوەتەکێ ئێکدو دیتن، دەمێ داپیرا من بتنێ نۆزدە سالی بوو. ئەو ژ سالا ١٩٨٠ وەرە ل هەمان خانی دژین. باپیرێ من ئەڤە سیه سالە هەمان ترومبێل هەیە، و چ جاران رویدان نەکرینە. من ژ وان پرسی: «نهێنیا هەوە چییە؟» داپیرا من کەنی: «ئەم هەر رۆژ دگەل ئێکدو ئاخڤتینە، تا کو دەمێ ئەم توڕە ژی.»
 x sel How long have they been married? | since 1980 | *for fifty years | for thirty years
 x sel Where did they meet? | *at a wedding | at school | in a car
 x sel I've lived here ___ 2021. | for | *since | from
@@ -131,7 +131,7 @@ x gap He ___ worked here since March. = has
 x gap They love each ___. = other
 x match divorced=ژێکڤەبووی; single=سەلت; a relative=خزم; each other=ئێکدو
 x ord How|long|have|you|known|each|other|? | ژ کەنگی وەرە هوین ئێکدو دنیاسن؟
-x ord I've|lived|here|for|two|years|. | ئەز ژ دو سالان وەرە ل ڤێرێ دژیم.
+x ord I've|lived|here|for|two|years|. | ئەز ژ دوو سالان وەرە ل ڤێرێ دژیم.
 x de ئەز ژ سالا ٢٠٢٠ وەرە ل ڤێرێ کار دکەم. (2020) = I've worked here since 2020. / I have worked here since 2020.
 x de ئەم ژ پێنج سالان وەرە هەڤالین. = We've been friends for five years. / We have been friends for five years.
 
@@ -152,7 +152,7 @@ w earn | پارە ب دەستڤە ئینان | e:💵
 s I'd like to apply for the job of kitchen assistant. | من دڤێت داخوازیا کارێ هاریکارێ مەتبەخێ بدەم.
 s I've worked in a restaurant for three years. | من سێ سالان ل رێستۆرانەکێ کار کرییە.
 s What are the working hours? | دەمژمێرێن کاری چەندن؟
-s When can you start? | تو کەنگی دشێی دەست پێ بکەی؟
+s When can you start? | تو کەنگی دشێی دەستپێبکەی؟
 == پرسیارێن چاڤپێکەفتنێ | Interview questions
 t پرسیار; بەرسڤ
  Tell me about yourself.; I'm 28, I'm from Duhok, and I love cooking.
@@ -178,8 +178,8 @@ x gap Tell me about ___. (خۆ) = yourself
 x gap I have a job ___ tomorrow at ten. (چاڤپێکەفتن) = interview
 x match a colleague=هەڤکار; a salary=موچە; a skill=شیان (پیشەیی); apply for=داخوازیا کاری دان
 x ord What|are|the|working|hours|? | دەمژمێرێن کاری چەندن؟
-x ord When|can|you|start|? | تو کەنگی دشێی دەست پێ بکەی؟
-x de من دو سالان ل هۆتێلەکێ کار کرییە. = I've worked in a hotel for two years. / I have worked in a hotel for two years. / I worked in a hotel for two years.
+x ord When|can|you|start|? | تو کەنگی دشێی دەستپێبکەی؟
+x de من دوو سالان ل هۆتێلەکێ کار کرییە. = I've worked in a hotel for two years. / I have worked in a hotel for two years. / I worked in a hotel for two years.
 x de بۆچی تە ئەڤ کارە دڤێت؟ = Why do you want this job?
 
 # 26 | School and Studying | قوتابخانە و خواندن | think
@@ -187,7 +187,7 @@ x de بۆچی تە ئەڤ کارە دڤێت؟ = Why do you want this job?
 == رێکا خواندنێ | Going through school
 t قۆناغ; ژی; رامان
  {nursery school~preschool}; ٣–٤; باخچێ زارۆکان
- {primary school~elementary school}; {٤–١١~٦–١١}; قوتابخانا بنەرەت
+ {primary school~elementary school}; {٤–١١~٦–١١}; قوتابخانا بنەڕەت
  {secondary school~middle school}; {١١–١٦~١١–١٤}; ناڤنجی
  {sixth form / college~high school}; {١٦–١٨~١٤–١٨}; ئامادەیی
  university; ١٨+; زانکۆ
@@ -198,15 +198,15 @@ w history | دیرۆک | e:📜
 w {a mark~a grade} | نمرە | v:report
 w an exam | ئەزموون | e:📝
 w pass an exam | ژ ئەزموونێ دەرچوون | e:✅
-w a degree | بڕوانامەیا زانکۆیێ | v:gradcap
+w a degree | باوەرنامەیا زانکۆیێ | v:gradcap
 w {revise~review} | دووبارە خواندن (بۆ ئەزموونێ) | e:🔁
 w a term | وەرزێ خواندنێ | e:📆
 s What was your {favourite~favorite} subject at school? | وانەیا تە یا خۆشتڤی ل قوتابخانێ چ بوو؟
 s I was good at {maths~math}, but bad at history. | ئەز د بیرکاریێ دا یێ باش بووم، بەلێ د دیرۆکێ دا یێ خراب.
 s I passed all my exams! | ئەز ژ هەمی ئەزموونێن خۆ دەرچووم!
-s She's studying medicine at university. | ئەو ل زانکۆیێ نۆژداریێ دخوینیت.
-! learn = فێربوون. study = خواندن (وەک قوتابی). teach = فێرکرن: She **teaches** me. I **learn** from her.
-z Bnar finished school in Duhok when she was eighteen. She has always wanted to be a nurse. When she moved to {Manchester~Boston}, she had to learn English first. She studied every evening for a year and passed her exam. Now she's doing a nursing course. She has classes from Monday to Wednesday, and she works in a hospital on Thursdays and Fridays. "It's hard," she says, "but I've never been happier." | بنارێ قوتابخانە ل دهۆکێ تەمام کر دەمێ ئەو هەژدە سالی بوو. وێ هەردەم ڤیایە ببیتە پەرستار. دەمێ چوویە {مانچێستەرێ~بۆستنێ}، دڤیا پێشی فێری ئینگلیزی ببیت. وێ سالەکێ هەر ئێڤار خواند و ژ ئەزموونا خۆ دەرچوو. نوکە کۆرسەکا پەرستاریێ دخوینیت. ژ دووشەمبی هەتا چارشەمبی دەرس هەنە، و پێنجشەمبی و ئەینی ل نەخۆشخانەیەکێ کار دکەت. ئەو دبێژیت: «زەحمەتە، بەلێ ئەز چ جاران ژ نوکە کەیفخۆشتر نەبوویمە.»
+s She's studying medicine at university. | ئەو ل زانکۆیێ نوژداریێ دخوینیت.
+! learn = فێربوون. study = خواندن (وەکی قوتابی). teach = فێرکرن: She **teaches** me. I **learn** from her.
+z Bnar finished school in Duhok when she was eighteen. She has always wanted to be a nurse. When she moved to {Manchester~Boston}, she had to learn English first. She studied every evening for a year and passed her exam. Now she's doing a nursing course. She has classes from Monday to Wednesday, and she works in a hospital on Thursdays and Fridays. "It's hard," she says, "but I've never been happier." | بنارێ قوتابخانە ل دهۆکێ تەمام کر دەمێ ئەو هەژدە سالی بوو. وێ هەردەم ڤیایە ببیتە پەرستیار. دەمێ چوویە {مانچێستەرێ~بۆستنێ}، دڤیا پێشی فێری ئینگلیزی ببیت. وێ سالەکێ هەر ئێڤار خواند و ژ ئەزموونا خۆ دەرچوو. نوکە کۆرسەکا پەرستیاریێ دخوینیت. ژ دووشەمبی هەتا چارشەمبی دەرس هەنە، و پێنجشەمبی و ئەینی ل نەخۆشخانەیەکێ کار دکەت. ئەو دبێژیت: «زەحمەتە، بەلێ ئەز چ جاران ژ نوکە کەیفخۆشتر نەبوویمە.»
 x sel What does Bnar want to be? | a teacher | *a nurse | a student
 x sel When does she work in the hospital? | from Monday to Wednesday | every evening | *on Thursdays and Fridays
 x sel She ___ me English. (فێر دکەت) | learns | *teaches | studies
@@ -216,13 +216,13 @@ x gap What's your {favourite~favorite} ___? (وانە) = subject
 x gap She's studying medicine at ___. = university
 x gap I had to ___ English first. (فێربوون) = learn
 x gap He ___ the exam, so he has to take it again. (کەفت) = failed
-x match an exam=ئەزموون; history=دیرۆک; science=زانست; a degree=بڕوانامەیا زانکۆیێ
+x match an exam=ئەزموون; history=دیرۆک; science=زانست; a degree=باوەرنامەیا زانکۆیێ
 x ord I|passed|all|my|exams|. | ئەز ژ هەمی ئەزموونێن خۆ دەرچووم.
-x ord She's|studying|medicine|at|university|. | ئەو ل زانکۆیێ نۆژداریێ دخوینیت.
+x ord She's|studying|medicine|at|university|. | ئەو ل زانکۆیێ نوژداریێ دخوینیت.
 x de ئەز د بیرکاریێ دا یێ باش بووم. = I was good at {maths~math}.
 x de ئەو من فێری ئینگلیزی دکەت. (مێ) = She teaches me English.
 
-# 27 | Could You Tell Me Where …? | دشێی بێژیە من کا …؟ | talk
+# 27 | Could You Tell Me Where …? | دشێی بێژییە من کا …؟ | talk
 > ب رێز بپرسی؛ پرسیارێن نەراستەوخۆ دروست رێز بکەی
 == پلەیێن رێزێ | From direct to polite
 t ئاست; نموونە
@@ -239,7 +239,7 @@ t راستەوخۆ; نەراستەوخۆ
  How much is this?; Can you tell me how much this is?
 r پشتی where، what، if رێزا رستا **ئاسایی** دهێت: where the bank **is** (نە: where is the bank)، و do / does نامینن.
 b Do you know|*if|the shop|is open? = تو دزانی کا دکان ڤەکرییە؟
-s Excuse me, could you tell me where the station is? | ببوورە، دشێی بێژیە من کا وێستگەهـ ل کیڤەیە؟
+s Excuse me, could you tell me where the station is? | ببوورە، دشێی بێژییە من کا وێستگەه ل کیڤەیە؟
 s I'd like to know how much it costs. | من دڤێت بزانم کا بهایێ وێ چەندە.
 s Would you mind waiting a moment? – No, not at all. | بۆ تە ئاریشە نینە پیچەکێ راوەستی؟ – نەخێر، چ ئاریشە نینە.
 w information | زانیاری | e:💬
@@ -249,11 +249,11 @@ w an appointment | ژڤان | e:📅
 w fill in | تژیکرن (فۆرم) | e:✍
 w opening hours | دەمێن ڤەکرنێ | v:clock
 d
- Dilhin: Excuse me, could you tell me where I can register? | ببوورە، دشێی بێژیە من کا ل کیڤە دشێم خۆ تۆمار بکەم؟
+ Dilhin: Excuse me, could you tell me where I can register? | ببوورە، دشێی بێژییە من کا ل کیڤە دشێم خۆ تۆمار بکەم؟
  Clerk: On the second floor, room 214. | ل قاتێ دووێ، ژوورا ٢١٤.
  Dilhin: Do you know if I need an appointment? | تو دزانی کا ژڤان بۆ من پێدڤییە؟
  Clerk: Not today, but you'll have to wait. | ئەڤرۆ نە، بەلێ دێ دڤێت ل هیڤیێ بمینی.
- Dilhin: And could you tell me what time you close? | و دشێی بێژیە من هوین دەمژمێر چەند دگرن؟
+ Dilhin: And could you tell me what time you close? | و دشێی بێژییە من هوین دەمژمێر چەند دگرن؟
  Clerk: At four o'clock. Please fill in this form. | دەمژمێر چارێ. ژ کەرەما خۆ ڤێ فۆرمێ تژی بکە.
 x sel Could you tell me where the bank ___? | does | *is | be
 x sel Do you know ___ he's at home? (بەلێ/نەخێر) | that | what | *if
@@ -265,7 +265,7 @@ x gap I'd like to know how much it ___. (cost) = costs
 x gap Do you know ___ there is a bank near here? = if / whether
 x gap Please ___ in this form. = fill
 x match an appointment=ژڤان; information=زانیاری; a form=فۆرم; opening hours=دەمێن ڤەکرنێ
-x ord Could|you|tell|me|where|the|station|is|? | دشێی بێژیە من کا وێستگەهـ ل کیڤەیە؟
+x ord Could|you|tell|me|where|the|station|is|? | دشێی بێژییە من کا وێستگەه ل کیڤەیە؟
 x ord Do|you|know|if|the|shop|is|open|? | تو دزانی کا دکان ڤەکرییە؟
 x de دشێی هاریکاریا من بکەی؟ (Could) = Could you help me? / Could you help me, please?
 x de ئەز نزانم کا ئەو ل کیڤەیە. (نێر) = I don't know where he is.
@@ -275,7 +275,7 @@ x de ئەز نزانم کا ئەو ل کیڤەیە. (نێر) = I don't know wher
 == ئەز دشێم … | I can …
 rev 22 ب ever و never ل سەر ژیانا خۆ بئاخڤم; 23 just و already و yet ب کار بینم; 24 for و since ژ ئێک جودا بکەم; 25 داخوازیا کاری پێشکێش بکەم; 26 ل سەر خواندنا خۆ بئاخڤم; 27 ب رێز بپرسم: Could you tell me …?
 == پێکڤە بخوینە | Reading
-z Dear Mr{~.} Aslan, thank you for your interest in the job of {shop assistant~store clerk}. We have read your {CV~résumé} and we would like to meet you. Could you come to an interview on Tuesday {12 March~March 12} at 10 am? The interview will take about 45 minutes. Please bring your ID and the names of two people you have worked with. If you can't come on that day, please let us know as soon as possible. Do you know how to get to our office? There is a map on our website. {Yours sincerely~Sincerely}, Petra Klein | بەڕێز ئەسلان، سوپاس بۆ گرنگیدانا هەوە ب کارێ فرۆشیاریێ. مە ژیاننامەیا هەوە خواندییە و مە دڤێت هەوە ببینین. هوین دشێن رۆژا سێشەمبی ١٢ێ ئادارێ دەمژمێر ١٠ێ سپێدێ بهێنە چاڤپێکەفتنێ؟ چاڤپێکەفتن دێ نێزیکی ٤٥ خولەکان ڤەکێشیت. ژ کەرەما خۆ ناسنامەیا خۆ و ناڤێن دو کەسێن هەوە دگەل کار کری بینن. ئەگەر وێ رۆژێ نەشێن بهێن، ژ کەرەما خۆ زووترین دەم مە ئاگەهدار بکەن. هوین دزانن چاوا بهێنە نڤیسینگەها مە؟ نەخشەیەک ل سەر مالپەڕێ مەیە. ب رێزڤە، پێترا کلاین
+z Dear Mr{~.} Aslan, thank you for your interest in the job of {shop assistant~store clerk}. We have read your {CV~résumé} and we would like to meet you. Could you come to an interview on Tuesday {12 March~March 12} at 10 am? The interview will take about 45 minutes. Please bring your ID and the names of two people you have worked with. If you can't come on that day, please let us know as soon as possible. Do you know how to get to our office? There is a map on our website. {Yours sincerely~Sincerely}, Petra Klein | بەڕێز ئەسلان، سوپاس بۆ گرنگیدانا هەوە ب کارێ فرۆشیاریێ. مە ژیاننامەیا هەوە خواندییە و مە دڤێت هەوە ببینین. هوین دشێن رۆژا سێشەمبی ١٢ێ ئادارێ دەمژمێر ١٠ێ سپێدێ بهێنە چاڤپێکەفتنێ؟ چاڤپێکەفتن دێ نێزیکی ٤٥ خولەکان ڤەکێشیت. ژ کەرەما خۆ ناسنامەیا خۆ و ناڤێن دوو کەسێن هەوە دگەل کار کری بینن. ئەگەر وێ رۆژێ نەشێن بهێن، ژ کەرەما خۆ زووترین دەم مە ئاگەهدار بکەن. هوین دزانن چاوا بهێنە نڤیسینگەها مە؟ نەخشەیەک ل سەر مالپەڕێ مەیە. ب رێزڤە، پێترا کلاین
 x sel What job is it? | nurse | kitchen assistant | *{shop assistant~store clerk}
 x sel What should Mr{~.} Aslan bring? | *his ID and two names | his {CV~résumé} and a map | 45 {pounds~dollars}
 x sel Where is the map? | in the letter | *on the website | in the office
@@ -287,7 +287,7 @@ x gap She has never ___ snow. (see) = seen
 x gap I'd like to apply ___ this job. = for
 x gap We've known each other ___ 2015. = since
 x ord Have|you|ever|worked|in|a|shop|? | تە چ جاران ل دکانەکێ کار کرییە؟
-x ord Could|you|tell|me|how|much|this|is|? | دشێی بێژیە من کا ئەڤە ب چەندە؟
+x ord Could|you|tell|me|how|much|this|is|? | دشێی بێژییە من کا ئەڤە ب چەندە؟
 x match earn=پارە ب دەستڤە ئینان; married=زەواجکری; once=جارەکێ; an interview=چاڤپێکەفتن
 x de من هەر نوکە خلاس کرییە. (just) = I've just finished. / I have just finished.
 x de تو چ جاران چوویە لەندەنێ؟ = Have you ever been to London?

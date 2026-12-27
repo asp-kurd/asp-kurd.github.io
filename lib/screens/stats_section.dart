@@ -121,7 +121,7 @@ class _TreeCardState extends State<TreeCard> {
           style: TextButton.styleFrom(padding: EdgeInsets.zero),
           onPressed: () => setState(() => showStages = !showStages),
           icon: Icon(showStages ? Icons.expand_less_rounded : Icons.expand_more_rounded),
-          label: Text(tr(n, 'دارا تە چەوا مەزن دبیت؟', 'Wie dein Baum wächst', 'How your tree grows')),
+          label: Text(tr(n, 'دارا تە چاوا مەزن دبیت؟', 'Wie dein Baum wächst', 'How your tree grows')),
         ),
         if (showStages) ...[
           Text(
@@ -147,7 +147,7 @@ class _TreeCardState extends State<TreeCard> {
   }
 }
 
-/// وێنەکێشانا دارێ — ل دویڤ قۆناغێ مەزن دبیت
+/// وێنەکێشانا دارێ — ل دویف قۆناغێ مەزن دبیت
 class TreePainter extends CustomPainter {
   final int stage;
   final double growth; // 0..1 د ناڤ قۆناغێ دا
@@ -298,7 +298,7 @@ class TreePainter extends CustomPainter {
 
 // ───────── ⏱️ دەمێ خواندنێ (٧ رۆژ) ─────────
 const _dayShort = ['دوو', 'سێ', 'چار', 'پێنج', 'ئەینی', 'شەمبی', 'ئێک'];
-const _monthKu = ['کانوونا٢', 'شوبات', 'ئادار', 'نیسان', 'گولان', 'حوزەیران', 'تەممووز', 'تەباخ', 'ئەیلوول', 'چریا١', 'چریا٢', 'کانوونا١'];
+const _monthKu = ['کانوونا٢', 'شوبات', 'ئادار', 'نیسان', 'گولان', 'حوزەیران', 'تیرمەه', 'تەباخ', 'ئەیلوول', 'چریا١', 'چریا٢', 'کانوونا١'];
 
 String _dayName(DateTime d, AppLanguage n) {
   const de = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];

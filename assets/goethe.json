@@ -108,7 +108,7 @@
         "Am Sonntag"
        ],
        "answer": 2,
-       "ku": "هوودا کەنگی دەمێ وێ هەیە؟"
+       "ku": "هودا کەنگی دەمێ وێ هەیە؟"
       },
       {
        "t": "mc",
@@ -174,7 +174,7 @@
        ],
        "q": "Der Zug nach Hamburg fährt heute von Gleis 5.",
        "answer": false,
-       "ku": "شەمەندەفەرا هامبورگێ ژ ڕێکا ٥ دچیت."
+       "ku": "شەمەندەفەرا هامبورگێ ژ رێکا ٥ دچیت."
       },
       {
        "t": "rf",
@@ -213,7 +213,7 @@
        ],
        "q": "Das Flugzeug nach Erbil fliegt pünktlich.",
        "answer": false,
-       "ku": "فرۆکا هەولێرێ ل دەمێ خۆ دفڕیت."
+       "ku": "فڕۆکا هەولێرێ ل دەمێ خۆ دفڕیت."
       }
      ]
     },
@@ -344,7 +344,7 @@
        "audio": null,
        "q": "Dilin arbeitet am Wochenende.",
        "answer": false,
-       "ku": "دیلین ل دویماهیا هەفتیێ کار دکەت."
+       "ku": "دیلین ل دووماهیا حەفتیێ کار دکەت."
       },
       {
        "t": "rf",
@@ -366,7 +366,7 @@
     },
     {
      "title": "Teil 2",
-     "ku": "ل کیژ ڕیکلامێ (a یان b) دێ بەرسڤێ بینی؟",
+     "ku": "ل کیژ رێکلامێ (a یان b) دێ بەرسڤێ بینی؟",
      "items": [
       {
        "t": "ab",
@@ -374,7 +374,7 @@
        "a": "Hallenbad Mitte – Mo bis Fr 7–20 Uhr, Sa 8–14 Uhr",
        "b": "Stadtbad Nord – täglich 9–21 Uhr, auch am Wochenende",
        "answer": "b",
-       "ku": "دخوازی رۆژا یەکشەمبیێ مەلەڤانیێ بکەی."
+       "ku": "دخوازی رۆژا ئێکشەمبیێ مەلەڤانیێ بکەی."
       },
       {
        "t": "ab",
@@ -390,7 +390,7 @@
        "a": "Fahrradverleih am Bahnhof – 10 € pro Tag",
        "b": "Rad-Shop Müller – neue und gebrauchte Fahrräder ab 99 €",
        "answer": "b",
-       "ku": "دخوازی پاسکیلەکێ بکڕی."
+       "ku": "دخوازی پایسکلەکێ بکڕی."
       },
       {
        "t": "ab",
@@ -428,7 +428,7 @@
        "audio": null,
        "q": "Man darf hier nicht parken.",
        "answer": true,
-       "ku": "ل ڤێرێ ترومبێل ڕاگرتن قەدەغەیە."
+       "ku": "ل ڤێرێ ترومبێل راگرتن قەدەغەیە."
       },
       {
        "t": "rf",
@@ -452,7 +452,7 @@
        "audio": null,
        "q": "Kinder bezahlen im Zoo nichts.",
        "answer": false,
-       "ku": "زارۆک ل باخچێ گیانەوەران چ نادەن."
+       "ku": "زارۆک ل باخچێ ئاژەلان چ نادەن."
       }
      ]
     }
@@ -580,7 +580,7 @@
      "items": [
       {
        "t": "speak1",
-       "ku": "خۆ بناسینە. ئەڤان خالان بێژە:",
+       "ku": "خۆ بناسینە. ڤان خالان بێژە:",
        "cards": [
         "Name?",
         "Alter?",
@@ -667,7 +667,7 @@
      "items": [
       {
        "t": "speak3",
-       "ku": "ب ڕێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
+       "ku": "ب رێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
        "cards": [
         {
          "pic": "🪟",
@@ -771,7 +771,7 @@
           "Fahrrad fahren"
          ],
          "answer": 1,
-         "ku": "زەلام دوماهیا هەفتێ چ دکەت؟",
+         "ku": "زەلام دووماهیا حەفتیێ چ دکەت؟",
          "pics": [
           "🏊",
           "⚽",
@@ -848,7 +848,7 @@
           "Schnee"
          ],
          "answer": 1,
-         "ku": "پشتی نیڤرۆ کەشوهەوا چاوا یە؟",
+         "ku": "پشتی نیڤرۆ کەش و هەوا چاوا یە؟",
          "pics": [
           "☀️",
           "🌧️",
@@ -920,7 +920,7 @@
          ],
          "q": "Der Flug nach Istanbul ist pünktlich.",
          "answer": false,
-         "ku": "فڕینا ئەستەنبوڵێ ل دەمێ خۆ یە."
+         "ku": "فڕینا ئەستەنبولێ ل دەمێ خۆ یە."
         },
         {
          "t": "rf",
@@ -933,7 +933,7 @@
          ],
          "q": "Die Erdbeeren sind heute billiger.",
          "answer": true,
-         "ku": "ئەڤرۆ توو ئەرزانترن."
+         "ku": "ئەڤرۆ توو هەرزانترن."
         }
        ],
        "repeat": 1
@@ -1049,7 +1049,7 @@
          "audio": null,
          "q": "Dilhin hat am Sonntag Besuch.",
          "answer": true,
-         "ku": "دیلهین رۆژا یەکشەمبیێ میڤان هەنە."
+         "ku": "دیلهین رۆژا ئێکشەمبیێ مێڤان هەنە."
         },
         {
          "t": "rf",
@@ -1073,7 +1073,7 @@
          "audio": null,
          "q": "Das Büro ist am 28. Dezember geöffnet.",
          "answer": true,
-         "ku": "نڤیسینگەهـ رۆژا ٢٨ێ کانوونا ئێکێ ڤەکرییە."
+         "ku": "نڤیسینگەه رۆژا ٢٨ێ کانوونا ئێکێ ڤەکرییە."
         },
         {
          "t": "rf",
@@ -1087,7 +1087,7 @@
       },
       {
        "title": "Teil 2",
-       "ku": "ل کیژ ڕیکلامێ (a یان b) دێ بەرسڤێ بینی؟",
+       "ku": "ل کیژ رێکلامێ (a یان b) دێ بەرسڤێ بینی؟",
        "items": [
         {
          "t": "ab",
@@ -1103,7 +1103,7 @@
          "a": "Fahrrad-Shop: neue E-Bikes ab 1.900 €",
          "b": "Flohmarkt am Sonntag: gebrauchte Fahrräder ab 40 €",
          "answer": "b",
-         "ku": "ل پایسکلەکا ئەرزان دگەڕێی."
+         "ku": "ل پایسکلەکا هەرزان دگەڕێی."
         },
         {
          "t": "ab",
@@ -1111,7 +1111,7 @@
          "a": "Kinderarzt Dr. Lang – Mo–Fr 8–18 Uhr",
          "b": "Ärztlicher Notdienst – Sa, So und feiertags: 116 117",
          "answer": "b",
-         "ku": "زارۆکێ تە نەخۆشە، یەکشەمبی پێدڤی ب دکتۆرەکی هەیە."
+         "ku": "زارۆکێ تە نەخۆشە، ئێکشەمبی پێدڤی ب دکتۆرەکی هەیە."
         },
         {
          "t": "ab",
@@ -1241,7 +1241,7 @@
         {
          "t": "write",
          "task": "Sie können morgen nicht zum Deutschkurs kommen. Schreiben Sie eine E-Mail an Ihre Lehrerin Frau Berger (ca. 30 Wörter).",
-         "ku": "سوبەهی نەشێی بچیە خولا ئەلمانی. ئیمەیلەکێ بۆ مامۆستا خاتوو بێرگەر بنڤیسە (نێزیکی ٣٠ پەیڤان):",
+         "ku": "سوبەهی نەشێی بچیە خولا ئەلمانی. ئیمەیلەکێ بۆ مامۆستا خاتوون بێرگەر بنڤیسە (نێزیکی ٣٠ پەیڤان):",
          "points": [
           {
            "de": "Warum schreiben Sie?",
@@ -1295,7 +1295,7 @@
        "items": [
         {
          "t": "speak1",
-         "ku": "خۆ بناسینە. ئەڤان خالان بێژە:",
+         "ku": "خۆ بناسینە. ڤان خالان بێژە:",
          "cards": [
           "Name?",
           "Alter?",
@@ -1382,7 +1382,7 @@
        "items": [
         {
          "t": "speak3",
-         "ku": "ب ڕێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
+         "ku": "ب رێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
          "cards": [
           {
            "pic": "🚪",
@@ -1482,7 +1482,7 @@
           "20:30 Uhr"
          ],
          "answer": 1,
-         "ku": "فلم کەنگی دەست پێ دکەت؟"
+         "ku": "فیلم کەنگی دەستپێدکەت؟"
         },
         {
          "t": "mc",
@@ -1529,7 +1529,7 @@
           "Neben der Bank"
          ],
          "answer": 1,
-         "ku": "نانەواخانە ل کیڤەیە؟"
+         "ku": "فڕن ل کیڤەیە؟"
         },
         {
          "t": "mc",
@@ -1591,7 +1591,7 @@
          ],
          "q": "Das Schwimmbad ist heute bis 20 Uhr offen.",
          "answer": false,
-         "ku": "ئەڤرۆ مەلەڤانگەهـ هەتا دەمژمێر ٢٠ ڤەکرییە."
+         "ku": "ئەڤرۆ مەلەڤانگەه هەتا دەمژمێر ٢٠ ڤەکرییە."
         },
         {
          "t": "rf",
@@ -1604,7 +1604,7 @@
          ],
          "q": "Der Zug nach München fährt von Gleis 4.",
          "answer": true,
-         "ku": "شەمەندەفەرا میونشنێ ژ ڕێکا ٤ دچیت."
+         "ku": "شەمەندەفەرا میونشنێ ژ رێکا ٤ دچیت."
         },
         {
          "t": "rf",
@@ -1617,7 +1617,7 @@
          ],
          "q": "Die Getränke sind heute billiger.",
          "answer": true,
-         "ku": "ئەڤرۆ ڤەخوارن ئەرزانترن."
+         "ku": "ئەڤرۆ ڤەخوارن هەرزانترن."
         },
         {
          "t": "rf",
@@ -1630,7 +1630,7 @@
          ],
          "q": "Die U-Bahn fährt am Wochenende normal.",
          "answer": false,
-         "ku": "مترۆ دوماهیا هەفتێ ب ئاسایی دچیت."
+         "ku": "مێترۆ دووماهیا حەفتیێ ب ئاسایی دچیت."
         }
        ],
        "repeat": 1
@@ -1705,7 +1705,7 @@
           "Mittwoch, 12 Uhr"
          ],
          "answer": 1,
-         "ku": "دیدار کەنگی یە؟"
+         "ku": "دیدار کەنگییە؟"
         },
         {
          "t": "mc",
@@ -1754,7 +1754,7 @@
          "audio": null,
          "q": "In Hamburg scheint jeden Tag die Sonne.",
          "answer": false,
-         "ku": "ل هامبورگێ هەر ڕۆژ هەتاڤە."
+         "ku": "ل هامبورگێ هەر رۆژ رۆژ یا دەرکەفتییە."
         },
         {
          "t": "rf",
@@ -1778,13 +1778,13 @@
          "audio": null,
          "q": "Er möchte eine Antwort vom Hotel.",
          "answer": true,
-         "ku": "ئەو بەرسڤەکێ ژ ئوتێلێ دخوازیت."
+         "ku": "ئەو بەرسڤەکێ ژ هۆتێلێ دخوازیت."
         }
        ]
       },
       {
        "title": "Teil 2",
-       "ku": "ل کیژ ڕیکلامێ (a یان b) دێ بەرسڤێ بینی؟",
+       "ku": "ل کیژ رێکلامێ (a یان b) دێ بەرسڤێ بینی؟",
        "items": [
         {
          "t": "ab",
@@ -1792,7 +1792,7 @@
          "a": "Café Morgenrot – Frühstück täglich 8–12 Uhr",
          "b": "Bistro Mitte – Mo–Fr ab 11 Uhr geöffnet",
          "answer": "a",
-         "ku": "دخوازی یەکشەمبی بچی تێشتێ بخۆی."
+         "ku": "دخوازی ئێکشەمبی بچی تێشتێ بخۆی."
         },
         {
          "t": "ab",
@@ -1800,7 +1800,7 @@
          "a": "Salon Haarmonie – Di–Sa 9–20 Uhr, auch ohne Termin",
          "b": "Friseur Klein – nur mit Termin, Mo–Fr 8–16 Uhr",
          "answer": "a",
-         "ku": "ئەڤرۆ ئێڤاری دخوازی بچیە سەرتاشی، بەلێ ژڤانێ تە نینە."
+         "ku": "ئەڤرۆ ئێڤاری دخوازی بچیە سەرتراشی، بەلێ ژڤانێ تە نینە."
         },
         {
          "t": "ab",
@@ -1816,7 +1816,7 @@
          "a": "Bäckerei sucht Verkäufer/in, Sa + So 6–12 Uhr",
          "b": "Büro sucht Sekretär/in, Mo–Fr 8–16 Uhr",
          "answer": "a",
-         "ku": "ل کارەکێ دوماهیا هەفتێ دگەڕێی."
+         "ku": "ل کارەکێ دووماهیا حەفتیێ دگەڕێی."
         },
         {
          "t": "ab",
@@ -1824,7 +1824,7 @@
          "a": "Fernbus nach Berlin: ab 19 €",
          "b": "Taxi Berlin: Flughafen-Service ab 45 €",
          "answer": "a",
-         "ku": "دخوازی ب ئەرزانی بچیە بەرلینێ."
+         "ku": "دخوازی ب هەرزانی بچیە بەرلینێ."
         }
        ]
       },
@@ -1838,7 +1838,7 @@
          "audio": null,
          "q": "Am Mittwoch ist die Praxis geöffnet.",
          "answer": false,
-         "ku": "رۆژا چوارشەمبیێ نۆڕینگەهـ ڤەکرییە."
+         "ku": "رۆژا چارشەمبیێ کلینیک ڤەکرییە."
         },
         {
          "t": "rf",
@@ -1846,7 +1846,7 @@
          "audio": null,
          "q": "Man darf mit dem Hund in das Geschäft gehen.",
          "answer": false,
-         "ku": "دشێی دگەل سەی بچیە ناڤ دوکانێ."
+         "ku": "دشێی دگەل سەی بچیە ناڤ دکانێ."
         },
         {
          "t": "rf",
@@ -1854,7 +1854,7 @@
          "audio": null,
          "q": "Am Abend kostet Parken nichts.",
          "answer": true,
-         "ku": "ئێڤاری ڕاگرتنا ترومبێلێ بێ پارەیە."
+         "ku": "ئێڤاری راگرتنا ترومبێلێ بێ پارەیە."
         },
         {
          "t": "rf",
@@ -1890,7 +1890,7 @@
         {
          "t": "form",
          "text": "Ihre Schwester Huda Duski möchte ein Konto bei der Bank eröffnen. Sie füllen das Formular für sie aus.\n\nHuda ist 27 Jahre alt. Sie ist verheiratet und hat ein Kind. Sie arbeitet als Krankenschwester. Ihre Telefonnummer ist 0157 123456.",
-         "ku": "خوشکا تە دخوازیت هەژمارەکێ ل بانکێ ڤەکەت. فۆرمێ بۆ وێ پڕ بکە.",
+         "ku": "خویشکا تە دخوازیت هەژمارەکێ ل بانکێ ڤەکەت. فۆرمێ بۆ وێ پڕ بکە.",
          "fields": [
           {
            "label": "Familienname",
@@ -1937,7 +1937,7 @@
         {
          "t": "write",
          "task": "Sie sind neu in der Stadt und suchen eine Wohnung. Schreiben Sie eine E-Mail an Herrn Koch von der Wohnungsagentur (ca. 30 Wörter).",
-         "ku": "تو نوو هاتییە باژێری و ل خانیەکی دگەڕێی. ئیمەیلەکێ بۆ کاک کۆخ بنڤیسە (نێزیکی ٣٠ پەیڤان):",
+         "ku": "تو نوو هاتییە باژێڕی و ل خانیەکی دگەڕێی. ئیمەیلەکێ بۆ کاک کۆخ بنڤیسە (نێزیکی ٣٠ پەیڤان):",
          "points": [
           {
            "de": "Was suchen Sie?",
@@ -1993,7 +1993,7 @@
        "items": [
         {
          "t": "speak1",
-         "ku": "خۆ بناسینە. ئەڤان خالان بێژە:",
+         "ku": "خۆ بناسینە. ڤان خالان بێژە:",
          "cards": [
           "Name?",
           "Alter?",
@@ -2080,7 +2080,7 @@
        "items": [
         {
          "t": "speak3",
-         "ku": "ب ڕێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
+         "ku": "ب رێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
          "cards": [
           {
            "pic": "🧥",
@@ -2278,7 +2278,7 @@
           "24:00 Uhr"
          ],
          "answer": 1,
-         "ku": "پاسا دوماهیێ ل ڕۆژێن کاری کەنگی دچیت؟"
+         "ku": "پاسا دووماهیێ ل رۆژێن کاری کەنگی دچیت؟"
         }
        ],
        "repeat": 2
@@ -2337,7 +2337,7 @@
          ],
          "q": "Der Kurs beginnt heute um zehn Uhr.",
          "answer": true,
-         "ku": "ئەڤرۆ خول دەمژمێر ١٠ دەست پێ دکەت."
+         "ku": "ئەڤرۆ خول دەمژمێر ١٠ دەستپێدکەت."
         }
        ],
        "repeat": 1
@@ -2429,7 +2429,7 @@
           "Sonntag, 15 Uhr"
          ],
          "answer": 2,
-         "ku": "یاریا تۆپێ کەنگی یە؟"
+         "ku": "یاریا تۆپێ کەنگییە؟"
         }
        ],
        "repeat": 2
@@ -2469,7 +2469,7 @@
          "audio": null,
          "q": "Am Sonntag muss Safin arbeiten.",
          "answer": false,
-         "ku": "یەکشەمبی دڤێت سەفین کار بکەت."
+         "ku": "ئێکشەمبی دڤێت سەفین کار بکەت."
         },
         {
          "t": "rf",
@@ -2491,7 +2491,7 @@
       },
       {
        "title": "Teil 2",
-       "ku": "ل کیژ ڕیکلامێ (a یان b) دێ بەرسڤێ بینی؟",
+       "ku": "ل کیژ رێکلامێ (a یان b) دێ بەرسڤێ بینی؟",
        "items": [
         {
          "t": "ab",
@@ -2507,7 +2507,7 @@
          "a": "Handy-Doktor: Reparatur in einer Stunde",
          "b": "Handy-Shop: neue Verträge und Tarife",
          "answer": "a",
-         "ku": "مۆبایلا تە خەراب بوویە."
+         "ku": "مۆبایلا تە خراب بوویە."
         },
         {
          "t": "ab",
@@ -2515,7 +2515,7 @@
          "a": "Stadtpark: Spielplatz und Café, täglich geöffnet",
          "b": "Botanischer Garten: Mo–Fr 9–16 Uhr",
          "answer": "a",
-         "ku": "دخوازی یەکشەمبی دگەل خێزانێ بچیە پارکێ."
+         "ku": "دخوازی ئێکشەمبی دگەل مالباتا خۆ بچیە پارکێ."
         },
         {
          "t": "ab",
@@ -2523,7 +2523,7 @@
          "a": "Möbelhaus Luxus – neue Designermöbel",
          "b": "Sozialkaufhaus – gebrauchte Möbel, sehr günstig",
          "answer": "b",
-         "ku": "پێدڤی ب کەلوپەلێن مالێ یێن ئەرزان هەیە."
+         "ku": "پێدڤی ب کەلوپەلێن مالێ یێن هەرزان هەیە."
         },
         {
          "t": "ab",
@@ -2545,7 +2545,7 @@
          "audio": null,
          "q": "Der Supermarkt ist am Sonntag geöffnet.",
          "answer": false,
-         "ku": "سوپەرمارکێت یەکشەمبی ڤەکرییە."
+         "ku": "سوپەرمارکێت ئێکشەمبی ڤەکرییە."
         },
         {
          "t": "rf",
@@ -2553,7 +2553,7 @@
          "audio": null,
          "q": "Ein Kind mit 4 Jahren muss nicht bezahlen.",
          "answer": true,
-         "ku": "زارۆکەکێ ٤ ساڵی پێدڤی نینە پارەی بدەت."
+         "ku": "زارۆکەکێ ٤ سالی پێدڤی نینە پارەی بدەت."
         },
         {
          "t": "rf",
@@ -2656,7 +2656,7 @@
           },
           {
            "de": "Fragen Sie: Wie heißt das Baby?",
-           "ku": "بپرسە: ناڤێ زارۆکی چیە؟",
+           "ku": "بپرسە: ناڤێ زارۆکی چییە؟",
            "kw": [
             "heißt",
             "name"
@@ -2694,7 +2694,7 @@
        "items": [
         {
          "t": "speak1",
-         "ku": "خۆ بناسینە. ئەڤان خالان بێژە:",
+         "ku": "خۆ بناسینە. ڤان خالان بێژە:",
          "cards": [
           "Name?",
           "Alter?",
@@ -2781,7 +2781,7 @@
        "items": [
         {
          "t": "speak3",
-         "ku": "ب ڕێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
+         "ku": "ب رێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
          "cards": [
           {
            "pic": "🍰",
@@ -2881,7 +2881,7 @@
           "12 Jahre"
          ],
          "answer": 0,
-         "ku": "کوڕ چەند ساڵە؟"
+         "ku": "کوڕ چەند سالە؟"
         },
         {
          "t": "mc",
@@ -2953,7 +2953,7 @@
           "Schnee"
          ],
          "answer": 1,
-         "ku": "کەشوهەوا چاوا یە؟",
+         "ku": "کەش و هەوا چاوا یە؟",
          "pics": [
           "🌧️",
           "☀️",
@@ -2999,7 +2999,7 @@
          ],
          "q": "Die Straßenbahn fährt heute nicht bis zum Ende.",
          "answer": true,
-         "ku": "ئەڤرۆ ترامڤای هەتا دوماهیێ ناچیت."
+         "ku": "ئەڤرۆ ترامڤای هەتا دووماهیێ ناچیت."
         },
         {
          "t": "rf",
@@ -3012,7 +3012,7 @@
          ],
          "q": "Man kann heute vor dem Krankenhaus parken.",
          "answer": false,
-         "ku": "ئەڤرۆ دشێی ل بەر نەخۆشخانێ ترومبێلێ ڕاگری."
+         "ku": "ئەڤرۆ دشێی ل بەر نەخۆشخانێ ترومبێلێ راگری."
         },
         {
          "t": "rf",
@@ -3025,7 +3025,7 @@
          ],
          "q": "Ab nächster Woche ist die Bibliothek am Samstag offen.",
          "answer": true,
-         "ku": "ژ هەفتا بێت ڤە پەرتووکخانە شەمبیان ڤەکرییە."
+         "ku": "ژ حەفتیا بهێت ڤە پەرتووکخانە شەمبیان ڤەکرییە."
         },
         {
          "t": "rf",
@@ -3130,7 +3130,7 @@
           "Übermorgen, 11 Uhr"
          ],
          "answer": 1,
-         "ku": "وانەیا شۆفێریێ کەنگی یە؟"
+         "ku": "وانەیا شوفێریێ کەنگییە؟"
         }
        ],
        "repeat": 2
@@ -3154,7 +3154,7 @@
          "audio": null,
          "q": "Hamid ist seit zwei Wochen in Wien.",
          "answer": true,
-         "ku": "حەمید دوو هەفتێن ل ڤیەنا."
+         "ku": "حەمید دوو حەفتییە ل ڤیەننایە."
         },
         {
          "t": "rf",
@@ -3170,7 +3170,7 @@
          "audio": null,
          "q": "Wien ist billig.",
          "answer": false,
-         "ku": "ڤیەنا ئەرزانە."
+         "ku": "ڤیەننا هەرزانە."
         },
         {
          "t": "rf",
@@ -3178,7 +3178,7 @@
          "audio": null,
          "q": "Das Fest beginnt am Samstagnachmittag.",
          "answer": true,
-         "ku": "ئاهەنگ شەمبی پشتی نیڤرۆ دەست پێ دکەت."
+         "ku": "ئاهەنگ شەمبی پشتی نیڤرۆ دەستپێدکەت."
         },
         {
          "t": "rf",
@@ -3192,7 +3192,7 @@
       },
       {
        "title": "Teil 2",
-       "ku": "ل کیژ ڕیکلامێ (a یان b) دێ بەرسڤێ بینی؟",
+       "ku": "ل کیژ رێکلامێ (a یان b) دێ بەرسڤێ بینی؟",
        "items": [
         {
          "t": "ab",
@@ -3224,7 +3224,7 @@
          "a": "Malerbetrieb Farbe – wir streichen schnell und günstig",
          "b": "Kunstschule – Malkurse für Kinder",
          "answer": "a",
-         "ku": "دخوازی خانیێ خۆ ڕەنگ بکەی و پێدڤی ب هاریکاریێ هەیە."
+         "ku": "دخوازی خانیێ خۆ رەنگ بکەی و پێدڤی ب هاریکاریێ هەیە."
         },
         {
          "t": "ab",
@@ -3347,7 +3347,7 @@
         {
          "t": "write",
          "task": "Sie möchten am Wochenende mit Ihrer Freundin Lina ins Kino gehen. Schreiben Sie ihr eine Nachricht (ca. 30 Wörter).",
-         "ku": "دخوازی دوماهیا هەفتێ دگەل هەڤالا خۆ لینا بچیە سینەمایێ. نامەیەکێ بۆ وێ بنڤیسە (نێزیکی ٣٠ پەیڤان):",
+         "ku": "دخوازی دووماهیا حەفتیێ دگەل هەڤالا خۆ لینا بچیە سینەمایێ. نامەیەکێ بۆ وێ بنڤیسە (نێزیکی ٣٠ پەیڤان):",
          "points": [
           {
            "de": "Laden Sie Lina ein.",
@@ -3373,7 +3373,7 @@
           },
           {
            "de": "Was machen Sie nach dem Film?",
-           "ku": "پشتی فلمی دێ چ کەن؟",
+           "ku": "پشتی فیلمی دێ چ کەن؟",
            "kw": [
             "essen",
             "café",
@@ -3403,7 +3403,7 @@
        "items": [
         {
          "t": "speak1",
-         "ku": "خۆ بناسینە. ئەڤان خالان بێژە:",
+         "ku": "خۆ بناسینە. ڤان خالان بێژە:",
          "cards": [
           "Name?",
           "Alter?",
@@ -3490,7 +3490,7 @@
        "items": [
         {
          "t": "speak3",
-         "ku": "ب ڕێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
+         "ku": "ب رێز داخوازیەکێ ل سەر ڤی وێنەی بکە:",
          "cards": [
           {
            "pic": "🚕",
@@ -3546,7 +3546,7 @@
      "sections": [
       {
        "title": "Aufgabe 1",
-       "ku": "٥ کەس ل تشتەکی دگەڕن. کیژ ڕیکلام (A–F) بۆ هەر ئێکی دگونجیت؟ ئێک ڕیکلام زێدەیە.",
+       "ku": "٥ کەس ل تشتەکی دگەڕن. کیژ رێکلام (A–F) بۆ هەر ئێکی دگونجیت؟ ئێک رێکلام زێدەیە.",
        "pts": 10,
        "ads": [
         "Volkshochschule Wien\nDeutsch A1, Mo + Mi 18:30–20:30 Uhr",
@@ -3572,7 +3572,7 @@
         {
          "t": "pick",
          "answer": 4,
-         "ku": "خێزانا کۆچەر خانیەکێ مەزنتر پێدڤییە.",
+         "ku": "مالباتا کۆچەر خانیەکێ مەزنتر پێدڤییە.",
          "q": "Familie Koçer braucht eine größere Wohnung."
         },
         {
@@ -3661,7 +3661,7 @@
         {
          "t": "pick",
          "answer": 3,
-         "ku": "خوارنێ نەدەنێ! گیانەوەر نەخۆش دبن.",
+         "ku": "خوارنێ نەدەنێ! ئاژەل نەخۆش دبن.",
          "text": "Bitte nicht füttern! Die Tiere werden krank.",
          "q": "Welches Bild passt?"
         },
@@ -3682,7 +3682,7 @@
         {
          "t": "pick",
          "answer": 1,
-         "ku": "هشیار: ل ڤێرێ ئاڤا دکەین! رێک هەتا ئایارێ گرتییە.",
+         "ku": "هشیار: ل ڤێرێ ئاڤا دکەین! رێک هەتا گولانێ گرتییە.",
          "text": "Achtung: Wir bauen hier! Der Weg ist bis Mai gesperrt.",
          "q": "Welches Bild passt?"
         },
@@ -3773,7 +3773,7 @@
         {
          "t": "pick",
          "answer": 2,
-         "ku": "فرۆکە دێ نشیت.",
+         "ku": "فڕۆکە دێ نشیت.",
          "audio": [
           {
            "g": "f",
@@ -4172,7 +4172,7 @@
        "items": [
         {
          "t": "speak4",
-         "ku": "ل ڤی وێنەی سەحکە (خێزانەک خوارنێ دخۆت) و بەرسڤێ بدە:",
+         "ku": "ل ڤی وێنەی سەحکە (مالباتەک خوارنێ دخۆت) و بەرسڤێ بدە:",
          "scene": "👨👩👧👦🍲🥗",
          "cards": [
           {
@@ -4229,7 +4229,7 @@
        "items": [
         {
          "t": "speak4",
-         "ku": "تو مێهڤانی ل مالا هەڤالەکێ. مامۆستا دپرسیت، تو بەرسڤێ بدە:",
+         "ku": "تو مێڤانی ل مالا هەڤالەکێ. مامۆستا دپرسیت، تو بەرسڤێ بدە:",
          "scene": "👨👩👧👦🍲🥗",
          "role": true,
          "cards": [
@@ -4301,7 +4301,7 @@
      "sections": [
       {
        "title": "Aufgabe 1",
-       "ku": "٥ کەس ل تشتەکی دگەڕن. کیژ ڕیکلام (A–F) بۆ هەر ئێکی دگونجیت؟ ئێک ڕیکلام زێدەیە.",
+       "ku": "٥ کەس ل تشتەکی دگەڕن. کیژ رێکلام (A–F) بۆ هەر ئێکی دگونجیت؟ ئێک رێکلام زێدەیە.",
        "pts": 10,
        "ads": [
         "Tiergarten Schönwald\n300 Tiere, täglich 9–18 Uhr, Familienkarte 25 €",
@@ -4327,13 +4327,13 @@
         {
          "t": "pick",
          "answer": 1,
-         "ku": "ترومبێلا مەتینی خەرابە.",
+         "ku": "ترومبێلا مەتینی خرابە.",
          "q": "Metins Auto ist kaputt."
         },
         {
          "t": "pick",
          "answer": 0,
-         "ku": "خاتوون هوبەر دخوازیت دگەل زارۆکان گیانەوەران ببینیت.",
+         "ku": "خاتوون هوبەر دخوازیت دگەل زارۆکان ئاژەلان ببینیت.",
          "q": "Frau Huber möchte mit ihren Kindern Tiere sehen."
         },
         {
@@ -4444,7 +4444,7 @@
         {
          "t": "pick",
          "answer": 1,
-         "ku": "هشیار بە! سەگ یێ نە خۆشە.",
+         "ku": "هشیار بە! سە یێ دڕندەیە.",
          "text": "Vorsicht! Der Hund ist nicht freundlich.",
          "q": "Welches Bild passt?"
         }
@@ -4476,7 +4476,7 @@
         {
          "t": "pick",
          "answer": 3,
-         "ku": "نووچەیێن کەشی.",
+         "ku": "نوچەیێن کەشی.",
          "audio": [
           {
            "g": "m",
@@ -4500,7 +4500,7 @@
         {
          "t": "pick",
          "answer": 5,
-         "ku": "ل دەف سەرتاشی.",
+         "ku": "ل دەف سەرتراشی.",
          "audio": [
           {
            "g": "m",
@@ -4696,7 +4696,7 @@
           "keine"
          ],
          "answer": 1,
-         "ku": "کیژ گیانەوەر وی هەنە؟"
+         "ku": "کیژ ئاژەل وی هەنە؟"
         }
        ]
       }

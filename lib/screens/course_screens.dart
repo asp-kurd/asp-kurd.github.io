@@ -437,7 +437,7 @@ class _LetterCardsScreenState extends State<LetterCardsScreen> {
               child: MascotSays(
                 mood: MascotMood.speak,
                 height: 120,
-                text: tr(_ui, 'گوهـ بدە 🔊 و ب دەنگێ بلند دووبارە بکە!', 'Hör zu und sprich nach!', 'Listen and repeat!'),
+                text: tr(_ui, 'گوه بدە 🔊 و ب دەنگێ بلند دووبارە بکە!', 'Hör zu und sprich nach!', 'Listen and repeat!'),
               ),
             ),
             Padding(

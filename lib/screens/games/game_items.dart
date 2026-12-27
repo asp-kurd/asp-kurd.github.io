@@ -14,7 +14,7 @@ import '../../data/pics.dart';
 typedef AnswerFn = Future<void> Function(WordConcept c, bool ok);
 typedef CompleteFn = void Function({required bool ok, String? answer});
 
-/// هەر پرسیارەک ل دویڤ جۆرێ یاریێ
+/// هەر پرسیارەک ل دویف جۆرێ یاریێ
 class GameItemView extends StatelessWidget {
   final GameItem item;
   final AppLanguage native, target;
@@ -154,7 +154,7 @@ class _MatchPairs extends StatefulWidget {
 class _MatchPairsState extends State<_MatchPairs> {
   late final List<WordConcept> left = [...widget.g.item.words]..shuffle();
 
-  /// 🖼️ وێنە تنێ ئەگەر هەمی پەیڤ ب وێنەیەکێ ڕوون بهێنە ناسین؛ یان نە ➔ رامانا کوردی ⇄ ئەلمانی
+  /// 🖼️ وێنە تنێ ئەگەر هەمی پەیڤ ب وێنەیەکێ روون بهێنە ناسین؛ یان نە ➔ رامانا کوردی ⇄ ئەلمانی
   late final bool pics = widget.g.item.words.every(picturable) && widget.g.item.words.map((c) => c.pic).toSet().length == widget.g.item.words.length;
   late final List<WordConcept> right = [...widget.g.item.words]..shuffle();
   WordConcept? selL, selR;

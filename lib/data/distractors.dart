@@ -102,7 +102,7 @@ List<String> bankDistractors(WordConcept c, Set<String> correct, int n, AppLangu
   return {...a, ...all}.take(n).toList();
 }
 
-/// «Kino.» ➔ «Kino» (خالا دوماهیێ جهێ پەیڤێ ئاشکرا نەکەت)
+/// «Kino.» ➔ «Kino» (خالا دووماهیێ جهێ پەیڤێ ئاشکرا نەکەت)
 String cleanTile(String w) => w.replaceAll(RegExp(r'^[„“"«(]+|[.,!?;:“”"»)]+$'), '');
 
 /// «der Tisch» ➔ der (تنێ بۆ ئێک ناڤی؛ کۆ و «der Arzt / die Ärztin» نە)
@@ -113,7 +113,7 @@ String? articleOf(String t) {
   return m == null || plural.contains(x) ? null : m.group(1);
 }
 
-/// 🔤 پەیڤا ب تنێ بۆ چێکرنێ ژ پیتان (٣–١٠ پیت، بێ ئارتیکل)
+/// 🔤 پەیڤا بتنێ بۆ چێکرنێ ژ پیتان (٣–١٠ پیت، بێ ئارتیکل)
 String? spellWord(String t) {
   final w = t.trim().replaceFirst(RegExp(r'^(der|die|das|the|a|an|to) '), '').replaceAll(RegExp(r'[!.?]$'), '');
   return RegExp(r'^[A-Za-zÄÖÜäöüß]{3,10}$').hasMatch(w) ? w : null;

@@ -13,7 +13,7 @@ import 'push_stub.dart' if (dart.library.js_interop) 'push_web.dart' show openUr
 
 /// پەیوەندی دگەل Supabase (REST + Auth) — بێ پاکێجێن زێدە.
 /// - فێرخواز: هەژمارا بێناڤ (anonymous) + پرۆفایل (ناڤ، تەمەن، جه)
-/// - ئەدمین: ئیمەیل + پاسوۆرد
+/// - ئەدمین: ئیمەیل + پاسۆرد
 class Backend extends ChangeNotifier {
   Backend._();
   static final Backend instance = Backend._();
@@ -142,7 +142,7 @@ class Backend extends ChangeNotifier {
     if (q['access_token'] == null) {
       final d = q['error_description'] ?? q['error'] ?? 'error';
       oauthError = d.contains('already') || d.contains('identity_already_exists')
-          ? 'ئەڤ هەژمارا Google/Facebook ب حسابەکێ دی یێ ASP ڤە گرێدایە. «چوونا ژوور» ب کار بینە یان یەکا دی هەلبژێرە.'
+          ? 'ئەڤ هەژمارا Google/Facebook ب هەژمارەکا دی یا ASP ڤە گرێدایە. «چوونا ژوور» ب کار بینە یان ئێکا دی هەلبژێرە.'
           : 'چوونا ژوور سەرنەکەفت: $d';
       return;
     }
@@ -254,7 +254,7 @@ class Backend extends ChangeNotifier {
 
   Future<void>? _refreshing;
 
-  /// نویکرنا تۆکنێ — ئێک داخواز د ئێک دەمی دا (چەند جهـ پێکڤە داخواز بکەن ژی)
+  /// نویکرنا تۆکنێ — ئێک داخواز د ئێک دەمی دا (چەند جه پێکڤە داخواز بکەن ژی)
   Future<void> _ensureToken() {
     if (_refresh == null || _refresh!.isEmpty) return Future.value();
     if (DateTime.now().isBefore(_expires)) return Future.value();
@@ -278,7 +278,7 @@ class Backend extends ChangeNotifier {
     if (body.contains('weak_password') || body.contains('at least 6')) return 'پاسۆرد دڤێت ب کێمی ٦ پیت بیت.';
     if (body.contains('email_address_invalid') || body.contains('invalid format')) return 'ئیمەیل نە دروستە.';
     if (body.contains('invalid_credentials')) return 'ئیمەیل یان پاسۆرد خەلەتە.';
-    if (body.contains('email_not_confirmed') || body.contains('confirm')) return 'پشتراستکرنا ئیمەیلێ ل سێرڤەری هێشتا ڤەکرییە (ئەدمین دڤێت بگریت).';
+    if (body.contains('email_not_confirmed') || body.contains('confirm')) return 'پشتڕاستکرنا ئیمەیلێ ل سێرڤەری هێشتا ڤەکرییە (ئەدمین دڤێت بگریت).';
     if (body.contains('over_email_send_rate_limit') || body.contains('rate limit')) return 'گەلەک هەولدان — کەمەکێ دی دیسا تاقی بکە.';
     return body.length > 160 ? body.substring(0, 160) : body;
   }
@@ -503,7 +503,7 @@ class Backend extends ChangeNotifier {
 
   // ───────────────────────── ☁️ پاراستنا پێشکەفتنێ ─────────────────────────
 
-  /// true = گەهشتە سێرڤەری (یان پێدڤی نینە). false = ئینتەرنێت نەبوو ➔ پاشان دیسا
+  /// true = گەهشتە سێرڤەری (یان پێدڤی نینە). false = ئینتەرنێت نەبوو ➔ پاشی دیسا
   Future<bool> pushProgress(Map<String, Object> data, int xp) async {
     if (!enabled || userId == null || isAdmin || profile == null) return true;
     try {
@@ -715,7 +715,7 @@ class Backend extends ChangeNotifier {
     if (seen != null || unread) onIncoming?.call();
   }
 
-  /// 💬 نامێن گفتوگۆیێ (یێن من و ئەدمینی)
+  /// 💬 نامەیێن گفتوگۆیێ (یێن من و ئەدمینی)
   Future<void> loadChat() async {
     if (!enabled || userId == null || isAdmin) return;
     try {
@@ -748,7 +748,7 @@ class Backend extends ChangeNotifier {
     }
   }
 
-  /// ئەدمینی نامێن من خواندن ➔ «هاتە خواندن»
+  /// ئەدمینی نامەیێن من خواندن ➔ «هاتە خواندن»
   Future<void> markChatRead() async {
     final un = chat.where((m) => !m.fromLearner && !m.read).toList();
     if (un.isEmpty) return;
@@ -787,7 +787,7 @@ class Backend extends ChangeNotifier {
     final r = await http.post(Uri.parse('$_base/auth/v1/token?grant_type=password'),
         headers: {'apikey': AppConfig.supabaseAnonKey, 'Content-Type': 'application/json'},
         body: jsonEncode({'email': email.trim(), 'password': password}));
-    if (r.statusCode != 200) return 'ئیمەیل یان پاسوۆرد خەلەتە (${r.statusCode})';
+    if (r.statusCode != 200) return 'ئیمەیل یان پاسۆرد خەلەتە (${r.statusCode})';
     // پاشەکەفتکرنا هەژمارا فێرخوازی بەری گوهۆڕینێ
     if (!isAdmin && _refresh != null) {
       await _p.setString('sb_learner_refresh', _refresh!);
@@ -1031,11 +1031,11 @@ class Backend extends ChangeNotifier {
   static String? _buyerErr(Map<String, dynamic>? r) => r?['ok'] == true
       ? null
       : switch ('${r?['error']}') {
-          'weak' => 'پاسوورد دڤێت ب کێمی ٦ پیت بیت',
+          'weak' => 'پاسۆرد دڤێت ب کێمی ٦ پیت بیت',
           'email' => 'ئیمەیل دروست نینە',
-          'isadmin' => 'ئەڤە ئیمەیلا ئەدمینی یە. ئێکا دی بنڤیسە',
-          'own' => 'ئەڤ کەسە پاسووردێ خۆ ب خۆ دانایە، تو نەشێی بگوهۆڕی',
-          'admin' => 'جارەکا دی وەک ئەدمین بچە ژوور',
+          'isadmin' => 'ئەڤە ئیمەیلا ئەدمینییە. ئێکا دی بنڤیسە',
+          'own' => 'ئەڤ کەسە پاسۆردێ خۆ ب خۆ دانایە، تو نەشێی بگوهۆڕی',
+          'admin' => 'جارەکا دی وەکی ئەدمین بچە ژوور',
           _ => 'سێرڤەر بەرسڤ نەدا. دیسا تاقی بکە',
         };
 

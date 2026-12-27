@@ -2,11 +2,15 @@
 import math, os, random
 H = os.path.dirname(os.path.abspath(__file__)) + '/art/'
 W, HH = 1760, 2500
-STUFEN = ['A1', 'A2', 'B1', 'B2']
-# ئاسمان (سەر، ناڤ، ئاسۆ) · چیا دوور/ناڤ/نێزیک · عەرد دوور/نێزیک · تیشک · نڤیسینا دووێ · رەنگێ پەنەیێ
+STUFEN = ['A1', 'A1.5', 'A2', 'A2.5', 'B1', 'B1.5']
+SZ = {'A1.5': 'A2', 'A2.5': 'A1', 'B1.5': 'B1'}  # دیمەنێ هەر نیڤا دووێ (جهەکێ کوردستانێ)
+# ئەسمان (سەر، ناڤ، ئاسۆ) · چیا دوور/ناڤ/نێزیک · ئەرد دوور/نێزیک · تیشک · نڤیسینا دووێ · رەنگێ پەنەیێ
 P = {
  'A1': dict(sky=('#7a1236', '#e2491c', '#ffc65a'), m=('#e8743a', '#b8432f', '#7d2438'), g=('#5f8f2f', '#2f6a2a', '#17461f'), ray='#fff1b8', acc='#ffe27a', ink='#5a1026'),
  'A2': dict(sky=('#06357f', '#0f86d6', '#a9ecf5'), m=('#7fc4e6', '#3f8fc4', '#1d5f97'), g=('#1fa58f', '#0f7a78', '#064f5b'), ray='#ffffff', acc='#ffe27a', ink='#06306b'),
+ 'A1.5': dict(sky=('#064b3f', '#1f9d78', '#e9f7a6'), m=('#8fd0a4', '#4aa37f', '#1f6f5c'), g=('#7db53a', '#3b8a3a', '#17532f'), ray='#fffbd0', acc='#ffe27a', ink='#04352b'),
+ 'A2.5': dict(sky=('#5b1550', '#e0467a', '#ffc79a'), m=('#f08a86', '#b84f7a', '#6f2a5e'), g=('#8a9a3a', '#4f6d2e', '#22391f'), ray='#ffe6d0', acc='#ffe27a', ink='#4d0f3a'),
+ 'B1.5': dict(sky=('#04122e', '#0f3f7d', '#37b0b5'), m=('#2d6f9e', '#1c4a7c', '#0f2b52'), g=('#0d2c50', '#081c38', '#040d1e'), ray='#bff6ff', acc='#ffd45e', ink='#04122e'),
  'B1': dict(sky=('#140636', '#4a1590', '#e0559f'), m=('#8a3aa6', '#5a2390', '#341468'), g=('#2a1160', '#1b0a45', '#0e0529'), ray='#f7b8ff', acc='#ffd45e', ink='#2a0c5c'),
 }
 SLOGAN = {'A1': {'de': 'ئەلمانی ژ سفرێ هەتا ئەزموونێ', 'en': 'ئینگلیزی ژ سفرێ هەتا ئەزموونێ'}}
@@ -40,7 +44,7 @@ def rc(x, y, w, h, f, o=''): return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1
 def poly(f, *p, o=''): return f'<path fill="{f}" {o} d="M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in p) + 'Z"/>'
 
 
-# ─── جهێن ناڤدار (سەرەتا: x ناڤەراست، y عەرد) — c = رەنگێ رۆن، d = تاری، w = پەنجەر ───
+# ─── جهێن ناڤدار (سەرەتا: x ناڤەڕاست، y ئەرد) — c = رەنگێ رۆن، d = تاری، w = پەنجەر ───
 def tor(x, y, c, d, w):  # Brandenburger Tor
     s = rc(x-330, y-22, 660, 22, d) + rc(x-310, y-40, 620, 18, c)
     for k in range(6):
@@ -147,9 +151,68 @@ def york(x, y, c, d, w):  # New York
     return s
 
 
+def mirror(s, y, op): return f'<g transform="translate(0 {2*y}) scale(1 -1)" opacity="{op}">{s}</g>'
+
+
+def delal(x, y, c, d, w):  # Pira Delal (Zaxo)
+    top = lambda a: y - 205 - 265 * math.exp(-(a / 330) ** 2) 
+    xs = range(-1100, 1101, 20); s = ''
+    arc = lambda a, r_, h: f'M{x+a-r_} {y+30}V{y-h+r_}A{r_} {r_} 0 0 1 {x+a+r_} {y-h+r_}V{y+30}Z'
+    holes = arc(0, 235, 372) + arc(-400, 98, 182) + arc(400, 98, 182) + arc(-640, 70, 142) + arc(640, 70, 142) + arc(-830, 52, 118) + arc(830, 52, 118)
+    body = 'M' + 'L'.join(f'{x+a} {top(a):.0f}' for a in xs) + f'L{x+1100} {y+30}L{x-1100} {y+30}Z'
+    r = random.Random(3); st = ''
+    for k in range(230):
+        a = r.uniform(-920, 900); b = r.uniform(top(a) + 26, y + 10); st += f'<rect x="{x+a:.0f}" y="{b:.0f}" width="{r.uniform(22,52):.0f}" height="{r.uniform(11,17):.0f}" rx="3" fill="{d}" opacity="{r.uniform(.12,.34):.2f}"/>'
+    s = f'<clipPath id="dlc"><path clip-rule="evenodd" d="{body}{holes}"/></clipPath><g clip-path="url(#dlc)"><path d="{body}" fill="{c}"/>{st}' + ''.join(f'<circle cx="{x+a}" cy="{y-h+q}" r="{q+15}" fill="none" stroke="{d}" stroke-width="22" stroke-dasharray="15 5" opacity=".55"/>' for a, q, h in ((0, 235, 372), (-400, 98, 182), (400, 98, 182), (-640, 70, 142), (640, 70, 142))) + f'<rect x="{x-1100}" y="{y-60}" width="2200" height="90" fill="{d}" opacity=".28"/></g>'
+    s += '<path d="M' + 'L'.join(f'{x+a} {top(a)-3:.0f}' for a in xs) + f'" fill="none" stroke="{w}" stroke-width="15" stroke-linejoin="round"/>' + '<path d="M' + 'L'.join(f'{x+a} {top(a)+12:.0f}' for a in xs) + f'" fill="none" stroke="{d}" stroke-width="8" opacity=".6"/>'
+    return s
+
+
+def kflag(x, y, w):
+    h = w * .62
+    return ''.join(rc(x, y + k * h / 3, w, h / 3 + .6, q) for k, q in enumerate(('#ee2324', '#fff', '#278e43'))) + ''.join(f'<path d="M{x+w/2:.1f} {y+h/2:.1f}l{w*.17*math.cos(a):.1f} {w*.17*math.sin(a):.1f}" stroke="#ffb81c" stroke-width="{w*.028:.1f}"/>' for a in (k * 2 * math.pi / 21 for k in range(21))) + f'<circle cx="{x+w/2}" cy="{y+h/2}" r="{w*.1:.1f}" fill="#ffb81c"/>'
+
+
+def kela(x, y, c, d, w):  # Kela Hewlêrê
+    r = random.Random(21); s = f'<path d="M{x-800} {y+20}C{x-700} {y-60} {x-640} {y-200} {x-560} {y-262}H{x+560}C{x+640} {y-200} {x+700} {y-60} {x+800} {y+20}Z" fill="url(#hil)"/>'
+    s += ''.join(f'<path d="M{x+a} {y-250}q{b} 120 {b*2.1:.0f} 250" stroke="{d}" stroke-width="5" fill="none" opacity=".16"/>' for a, b in ((-430, -60), (-250, -32), (-90, -10), (90, 12), (270, 34), (440, 62)))
+    a = -590
+    while a < 570:
+        b = r.choice((92, 108, 124, 140)); h = r.choice((150, 172, 190, 212)); b = min(b, 592 - a); f_ = r.choice((c, c, '#e9b98a', '#d99b6c'))
+        s += rc(x+a, y-250-h, b, h+6, f_) + rc(x+a+b-14, y-250-h, 14, h+6, d, 'opacity=".28"') + rc(x+a-3, y-250-h-9, b+6, 10, d, 'opacity=".75"')
+        n = max(1, int(b // 38)); g_ = b / n
+        for i in range(n):
+            for j in range(int((h - 40) // 62)):
+                X = x+a+i*g_+g_/2; Y = y-250-h+30+j*62; s += f'<path d="M{X-9:.0f} {Y+34:.0f}v-24a9 9 0 0 1 18 0v24z" fill="{w if r.random()<.55 else d}" opacity=".9"/>'
+        a += b
+    s += rc(x-105, y-500, 210, 262, c) + rc(x-118, y-514, 236, 18, d) + ''.join(rc(x-112+k*33, y-532, 20, 20, c) for k in range(7)) + f'<path d="M{x-58} {y-238}v-150a58 58 0 0 1 116 0v150z" fill="{d}"/><path d="M{x-42} {y-238}v-144a42 42 0 0 1 84 0v144z" fill="#3a1220"/><path d="M{x-42} {y-300}h84v62h-84z" fill="{w}" opacity=".35"/>' + rc(x-80, y-474, 160, 12, d, 'opacity=".5"')
+    s += f'<path d="M{x-424} {y-430}v-170h7v170z" fill="{d}"/>' + kflag(x-417, y-600, 128)
+    s += f'<path d="M{x-46} {y-240}C{x-60} {y-150} {x-150} {y-60} {x-210} {y+20}H{x-60}C{x-10} {y-60} {x+36} {y-150} {x+46} {y-240}Z" fill="{w}" opacity=".55"/>'
+    return s
+
+
+def amedi(x, y, c, d, w):  # Amêdî: باژێڕێ ل سەر چیای
+    r = random.Random(12); s = f'<path d="M{x-860} {y+30}C{x-760} {y-60} {x-700} {y-120} {x-640} {y-300}L{x-600} {y-392}L{x+590} {y-392}L{x+640} {y-290}C{x+700} {y-120} {x+780} {y-50} {x+880} {y+30}Z" fill="{d}"/>'
+    s += ''.join(rc(x+a, y-392, 23, r.uniform(120, 235), 'url(#clf)', f'opacity="{r.uniform(.35, 1):.2f}"') for a in range(-598, 588, 22)) + rc(x-600, y-394, 1190, 9, w, 'opacity=".35"')
+    for row, (yy, n, hh) in enumerate(((y-385, 12, 150), (y-372, 14, 105))):
+        a = -575 + row * 22
+        while a < 520:
+            b = r.choice((64, 78, 92)); h = hh * r.uniform(.62, 1); f_ = ('#2b6a99', '#3a7fae')[row] if r.random() < .5 else ('#245a86', '#326f9c')[row]
+            s += rc(x+a, yy-h, b, h, f_) + rc(x+a-3, yy-h-6, b+6, 8, d)
+            for i in range(int(b // 26)):
+                for j in range(int(h // 40)):
+                    if r.random() < .7: s += rc(x+a+8+i*26, yy-h+14+j*36, 12, 17, w, f'opacity="{r.choice((1,.85,.6))}"')
+            a += b + r.choice((2, 2, 14))
+    s += rc(x-430, y-690, 46, 310, '#4f93bd') + rc(x-400, y-690, 16, 310, d, 'opacity=".45"') + ''.join(f'<path d="M{x-430} {y-660+k*48}h46" stroke="{d}" stroke-width="5" opacity=".55"/>' for k in range(6)) + rc(x-440, y-706, 66, 18, w) + rc(x-424, y-748, 34, 44, '#4f93bd') + f'<path d="M{x-428} {y-748}q21-54 42 0z" fill="{w}"/>'
+    s += f'<path d="M{x-520} {y+30}C{x-420} {y-60} {x-560} {y-120} {x-440} {y-200}S{x-300} {y-280} {x-330} {y-380}" fill="none" stroke="{w}" stroke-width="8" stroke-dasharray="3 20" stroke-linecap="round" opacity=".9"/>'
+    return s
+
+
 BAU = {('de', 'A1'): (tor, 470, '#ffe9b8', '#b5702f', '#7a2d1c', .95), ('de', 'A2'): (dom, 330, '#2f5c8f', '#173a66', '#ffe9a0', .92), ('de', 'B1'): (berlin, 330, '#5b2f9e', '#2b1160', '#ffd86b', 1),
        ('uk', 'A1'): (ben, 270, '#f3c27a', '#9c5424', '#fff6d8', .95), ('uk', 'A2'): (bridge, 700, '#dcd3bd', '#5a6f8d', '#24476f', .92), ('uk', 'B1'): (london, 560, '#5b2f9e', '#2b1160', '#ffd86b', .92),
        ('us', 'A1'): (capitol, 500, '#fff3dc', '#c39063', '#7a2d1c', .84), ('us', 'A2'): (golden, 790, '', '', '', .82), ('us', 'B1'): (york, 330, '#5b2f9e', '#2b1160', '#ffd86b', 1.02)}
+for _k in ('de', 'uk', 'us'):
+    BAU[(_k, 'A1.5')] = (delal, 760, '#e8cf9a', '#8a6a3c', '#fff3cf', .92); BAU[(_k, 'A2.5')] = (kela, 590, '#f4cfa0', '#8d4a3f', '#fff0c4', .8); BAU[(_k, 'B1.5')] = (amedi, 640, '#2f6c98', '#0c2a4d', '#ffd86b', .84)
 
 
 def flag(k, x, y, r):
@@ -178,19 +241,20 @@ def logo(x, y, s, rim='#ffd25c'):
 
 def stufen(lv, y, p):
     """پێنگاڤێن ئاستان: یێ نوکە دبریسکیت"""
-    s = ''; xs = [270, 680, 1080, 1480]; n = STUFEN.index(lv)
+    s = ''; xs = [270, 680, 1080, 1480]; n = STUFEN.index(lv); a0 = min(max(n - 1, 0), 2); ST = STUFEN[a0:a0 + 4]; n -= a0
     s += '<path d="' + ''.join(f'M{xs[i]+(200 if i==n else 138)} {y-18*i-8}L{xs[i+1]-(196 if i+1==n else 134)} {y-18*i-14}' for i in range(3)) + '" stroke="#fff" stroke-opacity=".55" stroke-width="7" stroke-dasharray="4 22" stroke-linecap="round" fill="none"/>'
-    for i, (t, x) in enumerate(zip(STUFEN, xs)):
+    for i, (t, x) in enumerate(zip(ST, xs)):
         yy = y - 18 * i
         if i == n:
-            s += f'<ellipse cx="{x}" cy="{yy}" rx="330" ry="250" fill="url(#glow)"/><rect x="{x-182}" y="{yy-114}" width="364" height="228" rx="66" fill="{p["ink"]}" opacity=".35" transform="translate(0 14)"/><rect x="{x-182}" y="{yy-114}" width="364" height="228" rx="66" fill="url(#lit)" stroke="#fff" stroke-width="9"/><path d="M{x-150} {yy-60}q0-36 40-36h220q40 0 40 36q-150 34-300 0z" fill="#fff" opacity=".4"/><text x="{x}" y="{yy+57}" text-anchor="middle" font-family="Rb" font-weight="900" font-size="164" fill="{p["ink"]}">{t}</text>'
-        else: s += f'<rect x="{x-120}" y="{yy-72}" width="240" height="144" rx="44" fill="{p["ink"]}" fill-opacity=".62" stroke="#fff" stroke-opacity=".6" stroke-width="5"/><text x="{x}" y="{yy+34}" text-anchor="middle" font-family="Rb" font-weight="900" font-size="96" fill="#fff" fill-opacity=".72">{t}</text>'
+            s += f'<ellipse cx="{x}" cy="{yy}" rx="330" ry="250" fill="url(#glow)"/><rect x="{x-182}" y="{yy-114}" width="364" height="228" rx="66" fill="{p["ink"]}" opacity=".35" transform="translate(0 14)"/><rect x="{x-182}" y="{yy-114}" width="364" height="228" rx="66" fill="url(#lit)" stroke="#fff" stroke-width="9"/><path d="M{x-150} {yy-60}q0-36 40-36h220q40 0 40 36q-150 34-300 0z" fill="#fff" opacity=".4"/><text x="{x}" y="{yy+57}" text-anchor="middle" font-family="Rb" font-weight="900" font-size="{164 if len(t)<3 else 150}" letter-spacing="{0 if len(t)<3 else -5}" fill="{p["ink"]}">{t}</text>'
+        else: s += f'<rect x="{x-120}" y="{yy-72}" width="240" height="144" rx="44" fill="{p["ink"]}" fill-opacity=".62" stroke="#fff" stroke-opacity=".6" stroke-width="5"/><text x="{x}" y="{yy+34}" text-anchor="middle" font-family="Rb" font-weight="900" font-size="{96 if len(t)<3 else 88}" fill="#fff" fill-opacity=".72">{t}</text>'
     return s
 
 
 def svg(lang, lv, ed, slogan, pills):
-    p = P[lv]; key = 'de' if lang == 'de' else ed; r = random.Random(lv); cx, cy = 880, 1215; hz = 2010
-    o = f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {HH}" style="position:absolute;inset:0;width:100%;height:100%;direction:ltr"><defs>' + lin('sky', p['sky'][0], p['sky'][1], p['sky'][2]) + rad('halo', p['ray'], .95, .35) + rad('glow', '#ffe9a0', .85, .4) + lin('lit', '#fff6c9', '#ffd24a', '#f5a30c') + lin('gold', '#ffe58c', '#ffc72e', '#d8930c') + lin('gold2', '#ffe37a', '#ffc02a') + lin('rim', '#fff0b0', '#f2b12c', '#b8730d', '#ffe08a', x2=1) + lin('ic', '#1a3748', '#0e1c26') + '<radialGradient id="sung" gradientUnits="userSpaceOnUse" cx="256" cy="282" r="110"><stop offset=".55" stop-color="#ea9200"/><stop offset=".72" stop-color="#fdb515"/><stop offset="1" stop-color="#ffe27c"/></radialGradient>' + lin('g1', p['g'][0], p['g'][1]) + lin('g2', p['g'][1], p['g'][2]) + '<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>' + lin('wat', '#8fe3ee', '#1f9fc4', '#08537f') + '</defs>'
+    st = lv; lv = SZ.get(lv, lv); half = st != lv
+    p = P[st]; key = 'de' if lang == 'de' else ed; r = random.Random(st); cx, cy = 880, 1215; hz = 2010
+    o = f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {HH}" style="position:absolute;inset:0;width:100%;height:100%;direction:ltr"><defs>' + lin('sky', p['sky'][0], p['sky'][1], p['sky'][2]) + rad('halo', p['ray'], .95, .35) + rad('glow', '#ffe9a0', .85, .4) + lin('lit', '#fff6c9', '#ffd24a', '#f5a30c') + lin('gold', '#ffe58c', '#ffc72e', '#d8930c') + lin('gold2', '#ffe37a', '#ffc02a') + lin('rim', '#fff0b0', '#f2b12c', '#b8730d', '#ffe08a', x2=1) + lin('ic', '#1a3748', '#0e1c26') + '<radialGradient id="sung" gradientUnits="userSpaceOnUse" cx="256" cy="282" r="110"><stop offset=".55" stop-color="#ea9200"/><stop offset=".72" stop-color="#fdb515"/><stop offset="1" stop-color="#ffe27c"/></radialGradient>' + lin('g1', p['g'][0], p['g'][1]) + lin('g2', p['g'][1], p['g'][2]) + '<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>' + (lin('wat', '#a8ecd2', '#2fae9a', '#075c57') if half else lin('wat', '#8fe3ee', '#1f9fc4', '#08537f')) + '<linearGradient id="clf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d93bf"/><stop offset="1" stop-color="#2f6c98" stop-opacity="0"/></linearGradient>' + lin('hil', '#c98f5a', '#7d5132', '#4a3a22') + '</defs>'
     o += f'<rect width="{W}" height="{hz+60}" fill="url(#sky)"/>'
     if lv == 'B1':
         o += ''.join(f'<circle cx="{r.uniform(0,W):.0f}" cy="{r.uniform(0,1500)**1.0:.0f}" r="{r.choice((2,2.5,3,4,6))}" fill="#fff" opacity="{r.uniform(.35,1):.2f}"/>' for _ in range(170))
@@ -204,16 +268,17 @@ def svg(lang, lv, ed, slogan, pills):
         o += ''.join(cloud(*q) for q in (((40, 1010, 1.0, .4), (1340, 1000, 1.15, .4), (1490, 1330, .8, .4)) if lv == 'A1' else ((-110, 980, 1.05, .92), (1300, 930, 1.0, .92), (1500, 1400, .95, .85))))
         birds = ((1330, 1230, 1), (1420, 1290, .7), (1290, 1330, .8)) if lv == 'A1' else ()
         o += ''.join(f'<path d="M{x} {y}q{26*q}-{26*q} {44*q} 0q{18*q}-{26*q} {44*q} 0" fill="none" stroke="{p["ink"]}" stroke-width="{8*q}" stroke-linecap="round"/>' for x, y, q in birds)
-    if lv == 'A2':  # بالۆنێن هەوایی ب رەنگێن کوردستانێ
+    if lv == 'A2' and not half:  # بالۆنێن هەوایی ب رەنگێن کوردستانێ
         for x, y, s_, c1, c2 in ((255, 1090, 1.05, '#ee2324', '#fff'), (1500, 1160, .85, '#ffb81c', '#fff')):
             o += f'<g transform="translate({x} {y}) scale({s_})"><path d="M0-130C95-130 120-55 105 0C92 46 45 88 22 118H-22C-45 88-92 46-105 0C-120-55-95-130 0-130Z" fill="{c1}"/><path d="M0-130C45-130 56-55 50 0C44 46 20 88 10 118H-10C-20 88-44 46-50 0C-56-55-45-130 0-130Z" fill="{c2}"/><path d="M0-130C16-130 20-55 18 0C16 46 7 88 4 118H-4C-7 88-16 46-18 0C-20-55-16-130 0-130Z" fill="{"#278e43" if c1=="#ee2324" else c1}"/><path d="M-20 118L-13 150M20 118L13 150" stroke="#5b3a1a" stroke-width="4"/><rect x="-18" y="150" width="36" height="28" rx="5" fill="#8a5a2a"/></g>'
-    sn = {'A1': '#ffe6c2', 'A2': '#ffffff', 'B1': '#f2d3ff'}[lv]
-    o += ridge(hz-40, 560, 4, lv+'x', p['m'][0], sn) + ridge(hz+10, 400, 5, lv+'y', p['m'][1], sn if lv != 'A1' else None)
-    f, bx, c, d, w, bs = BAU[(key, lv)]; ff = f; f = lambda x, y, *a: f'<g transform="translate({x} {y}) scale({bs})">{ff(0, 0, *a)}</g>'
+    sn = {'A1': '#ffe6c2', 'A2': '#ffffff', 'B1': '#f2d3ff', 'A2.5': '#ffe3dc', 'B1.5': '#dff4ff'}.get(st, '#ffffff')
+    o += ridge(hz-40, 560, 4, st+'x', p['m'][0], sn) + ridge(hz+10, 400, 5, st+'y', p['m'][1], sn if lv != 'A1' else None)
+    f, bx, c, d, w, bs = BAU[(key, st)]; ff = f; f = lambda x, y, *a: f'<g transform="translate({x} {y}) scale({bs})">{ff(0, 0, *a)}</g>'
     if lv == 'A2':
         o += f'<path d="M0 {hz-10}Q220 {hz-90} 460 {hz-14}T{W} {hz-40}V{hz+60}H0Z" fill="url(#g1)"/>'
         o += f'<rect y="{hz+18}" width="{W}" height="{HH-hz}" fill="url(#wat)"/>'
-        if key == 'de': o += f(bx, hz+22, c, d, w) + ''.join(tower(a, hz+22, b, h, q, '#173a66', '#ffe9a0', r) + poly('#c9553a', (a-8, hz+22-h), (a+b/2, hz-40-h), (a+b+8, hz+22-h)) for a, b, h, q in ((40, 92, 190, '#e9b35f'), (140, 84, 230, '#e57f55'), (232, 78, 180, '#f2d38b'), (980, 90, 200, '#e57f55'), (1078, 96, 240, '#f2d38b'), (1182, 84, 190, '#7fb3a0'), (1274, 100, 230, '#e9b35f')))
+        if half: o += mirror(f(bx, hz+100, c, d, w).replace('dlc', 'dlm'), hz+118, .22) + f(bx, hz+100, c, d, w)
+        elif key == 'de': o += f(bx, hz+22, c, d, w) + ''.join(tower(a, hz+22, b, h, q, '#173a66', '#ffe9a0', r) + poly('#c9553a', (a-8, hz+22-h), (a+b/2, hz-40-h), (a+b+8, hz+22-h)) for a, b, h, q in ((40, 92, 190, '#e9b35f'), (140, 84, 230, '#e57f55'), (232, 78, 180, '#f2d38b'), (980, 90, 200, '#e57f55'), (1078, 96, 240, '#f2d38b'), (1182, 84, 190, '#7fb3a0'), (1274, 100, 230, '#e9b35f')))
         else: o += f(bx, hz+90, c, d, w)
         o += ''.join(f'<path d="M{(a:=r.uniform(-60,W-60)):.0f} {(b:=r.uniform(hz+50,HH-60)):.0f}h{r.uniform(60,260)*(b-hz+120)/420:.0f}" stroke="#fff" stroke-width="{3+(b-hz)/70:.1f}" stroke-linecap="round" opacity="{r.uniform(.25,.7):.2f}"/>' for _ in range(46))
         o += f'<g transform="translate(230 2240) scale(.95)"><path d="M-150 0H150L110 62H-112Z" fill="#7a3f1d"/><path d="M-150 0H150L144 12H-144Z" fill="#ffd25c"/><path d="M0-4V-250" stroke="#5b3a1a" stroke-width="9"/><path d="M12-244Q130-150 128-22H12Z" fill="#fff"/><path d="M-10-214Q-106-130-100-22H-10Z" fill="#ffd25c"/><path d="M12-160H100Q117-120 123-90H12Z" fill="#ee2324"/><path d="M12-90H123Q128-56 128-22H12Z" fill="#278e43"/></g>'
@@ -238,11 +303,11 @@ def svg(lang, lv, ed, slogan, pills):
     o += f'<rect y="{HH-520}" width="{W}" height="520" fill="url(#dk)" opacity="{dict(A1=.6,A2=.8,B1=1)[lv]}"/>'
     # Piko
     from PIL import Image
-    pf = H + f'piko_{lv.lower()}.webp'; pw, ph = Image.open(pf).size; hh = dict(A1=590, A2=640, B1=600)[lv]; ww = pw*hh/ph; px = dict(A1=1330, A2=1330, B1=1380)[lv]; py = dict(A1=2300, A2=2270, B1=2300)[lv]
+    pf = H + f'piko_{st.lower()}.webp'; pw, ph = Image.open(pf).size; hh = dict(A1=590, A2=640, B1=600)[lv] if not half else 610; ww = pw*hh/ph; px = dict(A1=1330, A2=1330, B1=1380)[lv]; py = dict(A1=2300, A2=2270, B1=2300)[lv]
     o += (f'<ellipse cx="{px}" cy="{py-8}" rx="{ww*.32:.0f}" ry="26" fill="#000" opacity=".35"/>' if lv != 'A2' else '') + f'<image href="{pf}" xlink:href="{pf}" x="{px-ww/2:.0f}" y="{py-hh}" width="{ww:.0f}" height="{hh}"/>'
     # لۆگۆ
     s_ = 640; o += f'<rect x="{cx-s_/2-6}" y="{cy-s_/2+26}" width="{s_+12}" height="{s_+12}" rx="170" fill="{p["ink"]}" opacity=".38"/>' + logo(cx-s_/2, cy-s_/2, s_)
-    o += stufen(lv, 706, p)
+    o += stufen(st, 706, p)
     # ناڤ
     a, b = ('Deutsch', 'mit ASP') if lang == 'de' else ('English', 'with ASP')
     fs = 214 if lang == 'de' else 206
@@ -254,7 +319,7 @@ def svg(lang, lv, ed, slogan, pills):
     return o + '<div class="bd">' + ''.join(f'<span>{fl if i == 0 else ""}{t_}</span>' for i, t_ in enumerate(pills)) + '</div>'
 
 
-def cover(lang, lv, ed, slogan, pills): return f'<div class="full cover c{lv}">{svg(lang, lv, ed, slogan, pills)}</div>'
+def cover(lang, lv, ed, slogan, pills): return f'<div class="full cover c{lv[:2]}{"h" if len(lv)>2 else ""}">{svg(lang, lv, ed, slogan, pills)}</div>'
 
 
 def back(lv):
@@ -262,7 +327,7 @@ def back(lv):
     return f'<div class="full back" style="background:linear-gradient({p["sky"][0]},{p["sky"][1]} 62%,{p["sky"][2]} 130%)">'
 
 
-OEFFNEN = '''<div class="box info oeff"><b class="t">کتێبا خۆ د ئەپی دا ڤەکە</b><b>١.</b> ب کامیرا مۆبایلێ <bdi class="g">QR</bdi> ـا هەر وانەیەکێ سکان بکە. <b>٢.</b> ل «کتێبا من ڤەکە» بدە و ئەو ئیمەیل و پاسوورد بنڤیسە یێن دەمێ کڕینێ بۆ تە هاتینە دان. <b>٣.</b> ناڤ و دەنگێ خۆ هەلبژێرە، و دەستپێبکە! ئەگەر تە بڤێت، ئەپی دانە سەر شاشا مۆبایلا خۆ، دێ ساناهیتر بیت.</div>'''
+OEFFNEN = '''<div class="box info oeff"><b class="t">کتێبا خۆ د ئەپی دا ڤەکە</b><b>١.</b> ب کامیرا مۆبایلێ <bdi class="g">QR</bdi> ـا هەر وانەیەکێ سکان بکە. <b>٢.</b> ل «کتێبا من ڤەکە» بدە و ئەو ئیمەیل و پاسۆرد بنڤیسە یێن دەمێ کڕینێ بۆ تە هاتینە دان. <b>٣.</b> ناڤ و دەنگێ خۆ هەلبژێرە، و دەستپێبکە! ئەگەر تە بڤێت، ئەپی دانە سەر شاشا مۆبایلا خۆ، دێ ساناهیتر بیت.</div>'''
 CSS = '''.back .g,.back b{color:#fff!important}.how.eng{margin:1.4mm 0}.how.eng div{padding:2mm 3mm;line-height:1.5}.how.eng img{height:12.5mm}.oeff b:not(.t){color:#1E63D0;font-family:Sa;margin-right:1mm}.cover{background:#111;color:#fff}.cover .bd{position:absolute;bottom:8mm;left:0;right:0;display:flex;justify-content:center;gap:3.4mm;direction:rtl}.cover .bd span{display:flex;align-items:center;background:#00000085;border:.5mm solid #FFD25C;border-radius:9mm;padding:1.6mm 5mm;font:700 12.5pt/1.5 Sa;color:#fff}'''
 if __name__ == '__main__':
     import sys
@@ -272,9 +337,9 @@ if __name__ == '__main__':
     out = sys.argv[1]
     with sync_playwright() as q:
         b = q.chromium.launch(channel='chrome', args=['--no-sandbox', '--allow-file-access-from-files']); pg = b.new_page(viewport=dict(width=665, height=945), device_scale_factor=float(sys.argv[2]) if len(sys.argv) > 2 else 1.4)
-        for lang, lv, ed in [(l, v, e) for v in ('A1', 'A2', 'B1') for l, e in (('de', 'de'), ('en', 'uk'), ('en', 'us'))]:
+        for lang, lv, ed in [(l, v, e) for v in (sys.argv[3].split(',') if len(sys.argv) > 3 else STUFEN) for l, e in (('de', 'de'), ('en', 'uk'), ('en', 'us'))]:
             z = 'ئەلمانی' if lang == 'de' else 'ئینگلیزی'
             ed_ = {'de': 'ئەلمانی', 'uk': 'بریتانی', 'us': 'ئەمریکی'}[ed]
-            open('/tmp/cov.html', 'w').write(f'<meta charset="utf-8"><style>{css([])}{CSS}body{{margin:0}}</style>' + cover(lang, lv, ed, f'{z} ب کوردییا بادینی', [ed_, '٤٠ وانە', 'دەنگ و راهێنان د ئەپی دا']))
+            open('/tmp/cov.html', 'w').write(f'<meta charset="utf-8"><style>{css()}{CSS}body{{margin:0}}</style>' + cover(lang, lv, ed, f'{z} ب کوردییا بادینی', [ed_, 'وانە ١–٢٠' if len(lv) < 3 else 'وانە ٢١–٤٠', 'دەنگ و راهێنان د ئەپی دا']))
             pg.goto('file:///tmp/cov.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(200); pg.locator('.cover').screenshot(path=f'{out}/c_{ed}_{lv.lower()}.png')
         b.close()

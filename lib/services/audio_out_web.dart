@@ -8,7 +8,7 @@ import 'time_stretch.dart';
 
 /// لێدانا دەنگی ل سەر وێبێ (Safari / iPhone) ب Web Audio API.
 /// iPhone رێکێ نادەت دەنگ بێ دەستلێدان لێبدەت؛ لەوما ل دەستلێدانێ
-/// AudioContext و speechSynthesis «ڤەدکەین» (unlock)، پاشان هەمی دەنگ کار دکەن.
+/// AudioContext و speechSynthesis «ڤەدکەین» (unlock)، پاشی هەمی دەنگ کار دکەن.
 ///
 /// 🔁 دەمێ ئەپ ل پشتێ دمینیت، iPhone ئامیرێ دەنگی رادوەستینیت (state = interrupted/suspended)
 /// و جار جار ب تەمامی دشکێت. ل ڤێرێ: پشتی زڤڕینێ ب خۆ ڤەدکەینەڤە، و ئەگەر

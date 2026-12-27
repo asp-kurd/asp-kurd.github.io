@@ -24,7 +24,7 @@ def fix(c,n):
         shoe=n.endswith("full") and y+hh/2>al.shape[0]*.86 and n!="land_full"
         if big or (s>=14 and touch and pure and not shoe): kill|=m
     H,W=al.shape; yy,xx=np.mgrid[0:H,0:W]
-    # عەرد ل بن پێیان + پارچێن بچووکتر
+    # ئەرد ل بن پێیان + پارچێن بچووکتر
     if n in("land_full","full"):
         f=((mn>196)&(rgb.max(2)-mn<16)&(al>60)&(yy>H*(.87 if n=="land_full" else .955)))
         if n=="full" and c not in("hene","dile","abusafin"): f[:]=False

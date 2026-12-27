@@ -12,7 +12,7 @@ import '../../services/progress_service.dart';
 /// جهێ سەری د هەر وێنەیەکی دا: assets/piko/wear/track.bin (x، y، گۆشە، قەبارە)
 class PikoWear {
   final String id, ku, de, en;
-  final Rect box; // جهـ ل سەر وێنەیێ 608×576 یێ ڕاوەستیای
+  final Rect box; // جه ل سەر وێنەیێ 608×576 یێ راوەستیای
   const PikoWear(this.id, this.ku, this.de, this.en, this.box);
 
   static const all = [
@@ -20,8 +20,8 @@ class PikoWear {
     PikoWear('turban', 'جەمەدانی', 'Turban', 'Turban', Rect.fromLTRB(232.5, 123.8, 438.8, 277.5)),
     PikoWear('glasses', 'چاڤک', 'Brille', 'Shades', Rect.fromLTRB(223.1, 233.1, 416.2, 309.4)),
     PikoWear('phones', 'هێدفۆن', 'Kopfhörer', 'Headphones', Rect.fromLTRB(209.4, 141.2, 440, 306.2)),
-    PikoWear('cap', 'کلاڤێ دەرچوونێ', 'Doktorhut', 'Graduation cap', Rect.fromLTRB(219.4, 113.1, 430, 242.5)),
-    PikoWear('winter', 'کلاڤێ زڤستانێ', 'Wintermütze', 'Winter hat', Rect.fromLTRB(235, 96.2, 414.4, 240.6)),
+    PikoWear('cap', 'کولاڤێ دەرچوونێ', 'Doktorhut', 'Graduation cap', Rect.fromLTRB(219.4, 113.1, 430, 242.5)),
+    PikoWear('winter', 'کولاڤێ زڤستانێ', 'Wintermütze', 'Winter hat', Rect.fromLTRB(235, 96.2, 414.4, 240.6)),
   ];
 
   /// بێ جلک (بۆ شاشا هەلبژارتنێ)
@@ -76,7 +76,7 @@ class PikoWear {
     }
   }
 
-  /// جهێ سەری: (x، y، گۆشە ب ڕادیان، قەبارە) د پیکسلێن 608×576 دا. [frame] null = وێنەیێ ڕاوەستیای
+  /// جهێ سەری: (x، y، گۆشە ب رادیان، قەبارە) د پیکسلێن 608×576 دا. [frame] null = وێنەیێ راوەستیای
   static (double, double, double, double)? at(int clip, int? frame) {
     final t = _track;
     if (t == null || clip >= _clips.length) return null;

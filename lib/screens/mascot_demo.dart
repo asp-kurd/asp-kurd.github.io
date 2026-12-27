@@ -43,7 +43,7 @@ class _MascotDemoState extends State<MascotDemo> {
           MascotMood.listen => 'گوهداری بکە و رامانێ هەلبژێرە 🎧',
           MascotMood.think => 'هممم… 🤔',
           MascotMood.speak => 'ب دەنگێ خۆ بێژە 🎤',
-          MascotMood.ask => 'ئەڤێ وەرگێڕە بۆ ئەلمانی:',
+          MascotMood.ask => 'ڤێ وەرگێڕە بۆ ئەلمانی:',
         };
     return Directionality(
       textDirection: TextDirection.rtl,

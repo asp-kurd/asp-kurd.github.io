@@ -10,6 +10,10 @@ WORK = HERE + ((f"en/work_{ED}/" if EN else "") if LEVEL == "A1" else f"{LANG}_{
 os.makedirs(WORK, exist_ok=True)
 CODE = {"deA1": "", "enA1": "e", "deA2": "f", "deB1": "g", "enA2": "h", "enB1": "i"}[LANG + LEVEL]   # هەمان کۆد د kurs.dart دا
 URL = "https://asp-poya.com/?b=" + CODE
+# 📚 هەر ئاست دوو کتێبن: TEIL=1 (وانێن ١–٢٠) و TEIL=2 (٢١–٤٠، ناڤ: A1.5 …)
+TEIL = int(os.environ.get("TEIL", "1"))
+VON, BIS = (1, 20) if TEIL == 1 else (21, 40)
+STUFE = LEVEL + ("" if TEIL == 1 else ".5")
 TITLE = "English with ASP" if EN else "Deutsch mit ASP"
 
 

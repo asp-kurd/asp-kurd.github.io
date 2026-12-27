@@ -166,7 +166,7 @@ class ProfileScreen extends StatelessWidget {
               ]),
             ),
             const SizedBox(height: 12),
-            // 📬 نامە (ژ سەرێ ماڵێ هاتنە ڤێرێ)
+            // 📬 نامە (ژ سەرێ مالێ هاتنە ڤێرێ)
             ListenableBuilder(
               listenable: Backend.instance,
               builder: (_, __) => RowCard(
@@ -176,7 +176,7 @@ class ProfileScreen extends StatelessWidget {
                   child: const EmojiPic('📬', size: 46),
                 ),
                 title: 'نامەیێن من',
-                subtitle: Backend.instance.unread > 0 ? '${Backend.instance.unread} نامێن نوو' : 'هەمی نامە ژ ASP',
+                subtitle: Backend.instance.unread > 0 ? '${Backend.instance.unread} نامەیێن نوو' : 'هەمی نامە ژ ASP',
                 onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const InboxScreen())),
               ),
             ),
@@ -291,7 +291,7 @@ class ProfileScreen extends StatelessWidget {
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18), side: BorderSide(color: AppColors.fg12, width: 1.5)),
             leading: const Icon(Icons.restart_alt_rounded, color: AppColors.red),
             title: Text(tr(n, 'پێشکەفتنێ ژ نوو دەستپێبکە', 'Fortschritt zurücksetzen', 'Reset progress')),
-            subtitle: Text(tr(n, 'تۆمارێن دەنگی نائێنە ژێبرن', 'Aufnahmen bleiben erhalten', 'Recordings are kept')),
+            subtitle: Text(tr(n, 'تۆمارێن دەنگی ناهێنە ژێبرن', 'Aufnahmen bleiben erhalten', 'Recordings are kept')),
             onTap: () async {
               final ok = await showDialog<bool>(
                 context: context,
@@ -317,7 +317,7 @@ class ProfileScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 18),
-          // 🛡️ ئەدمین ل ڤێرە نینە: تنێ ب لینکێ تایبەت (?admin=...) ڤەدبیت
+          // 🛡️ ئەدمین ل ڤێرێ نینە: تنێ ب لینکێ تایبەت (?admin=...) ڤەدبیت
         ],
       ),
     );

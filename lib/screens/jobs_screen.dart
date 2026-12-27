@@ -23,7 +23,7 @@ import 'widgets/speak_check.dart';
 import 'lesson_screen.dart';
 
 /// 💼 پەیڤێن کاری (A1): هەر کارەک ٧ قۆناغ + تاقیکرن ➔ نیشانا 🏅
-///   ١ 📚 پەیڤێن سەرەکی (١٥) · ٢ ⚡ کار و ڕەنگدان (١٠) · ٣ 💬 رستە (١٢) · ٤ 🗣️ دیالۆگ
+///   ١ 📚 پەیڤێن سەرەکی (١٥) · ٢ ⚡ کار و رەنگدان (١٠) · ٣ 💬 رستە (١٢) · ٤ 🗣️ دیالۆگ
 ///   ٥ 📖 رۆژەکا کاری (خواندن + پرسیار) · ٦ 💡 چ دبێژی؟ (بارودۆخ) · ٧ 🎤 هەڤپەیڤینا کاری · 🏆 تاقیکرن (٢٠ پرسیار، ٨٠٪)
 class DialogLine {
   final String who;
@@ -401,10 +401,10 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
     final colors = widget.colors;
     final stages = <(String, String, List<WordConcept>, String)>[
       ('📚', tr(n, 'پەیڤێن سەرەکی', 'Grundwörter', 'Key words'), job.basics, tr(n, '١٥ پەیڤ', '15 Wörter', '15 words')),
-      ('⚡', tr(n, 'کار و ڕەنگدان', 'Verben & Adjektive', 'Verbs & adjectives'), job.actions, tr(n, '١٠ پەیڤ', '10 Wörter', '10 words')),
+      ('⚡', tr(n, 'کار و رەنگدان', 'Verben & Adjektive', 'Verbs & adjectives'), job.actions, tr(n, '١٠ پەیڤ', '10 Wörter', '10 words')),
       ('💬', tr(n, 'رستێن کاری', 'Sätze', 'Phrases'), job.phrases, tr(n, '١٢ رستە', '12 Sätze', '12 phrases')),
       ('🗣️', tr(n, 'دیالۆگ', 'Dialog', 'Dialogue'), job.dialog.map((d) => d.c).toList(),
-          tr(n, '${job.dialog.length == 7 ? '٧' : job.dialog.length == 8 ? '٨' : '٦'} ڕێز', '${job.dialog.length} Zeilen', '${job.dialog.length} lines')),
+          tr(n, '${job.dialog.length == 7 ? '٧' : job.dialog.length == 8 ? '٨' : '٦'} رێز', '${job.dialog.length} Zeilen', '${job.dialog.length} lines')),
     ];
     return Directionality(
       textDirection: n.direction,
@@ -547,7 +547,7 @@ class _JobDetailScreenState extends State<JobDetailScreen> {
       );
 }
 
-/// 🗣️ دیالۆگا کاری: ڕێز ب ڕێز (گوهداری + وەرگێڕان) پاشان راهێنان
+/// 🗣️ دیالۆگا کاری: رێز ب رێز (گوهداری + وەرگێڕان) پاشی راهێنان
 class JobDialogScreen extends StatefulWidget {
   final JobInfo job;
   final Color color;
@@ -558,7 +558,7 @@ class JobDialogScreen extends StatefulWidget {
 }
 
 class _JobDialogScreenState extends State<JobDialogScreen> {
-  int shown = 1; // ڕێز ب ڕێز دیار دبن
+  int shown = 1; // رێز ب رێز دیار دبن
   bool showKu = true;
   int? playing;
 
@@ -627,7 +627,7 @@ class _JobDialogScreenState extends State<JobDialogScreen> {
                     ),
                   )
                 : BigButton(
-                    label: tr(n, 'ڕێزا دی ➜', 'Weiter ➜', 'Next line ➜'),
+                    label: tr(n, 'رێزا دی ➜', 'Weiter ➜', 'Next line ➜'),
                     onPressed: () {
                       setState(() => shown++);
                       _play(shown - 1);

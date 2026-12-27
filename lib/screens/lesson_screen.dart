@@ -36,7 +36,7 @@ import 'widgets/spell_diff.dart';
 import 'widgets/tap_words.dart';
 import '../data/glossary.dart';
 
-/// شاشەیا وانەیێ: ٤ جۆرێن ڕاهێنانان
+/// شاشەیا وانەیێ: ٤ جۆرێن راهێنانان
 /// - وەرگێڕان (دایک ➔ فێربوون)
 /// - وەرگێڕانا بەروڤاژی (فێربوون ➔ دایک)
 /// - گوهداری (دەنگێ تە یان TTS)
@@ -51,7 +51,7 @@ class InteractiveLessonScreen extends StatefulWidget {
   /// بۆ تاقیکرنێ: هەمی پرسیار ژ ئێک جۆری
   final ExerciseType? onlyType;
 
-  /// 📌 بۆ کارێن مامۆستای (ئەزموونا دیاری / دووبارەکرن): ڕێژا ٪ پشتی تەمامبوونێ
+  /// 📌 بۆ کارێن مامۆستای (ئەزموونا دیاری / دووبارەکرن): رێژا ٪ پشتی تەمامبوونێ
   final void Function(int percent)? onDone;
 
   /// 🛤️ رێکا نوو: false ➔ قۆناغا کەڤن ب خۆ تەمام نابیت (وانە ب کۆرسان دهێتە هەژمارتن)
@@ -66,7 +66,7 @@ class InteractiveLessonScreen extends StatefulWidget {
   /// 👤 پرسیارێن جهێناڤان (ئاست ٠–٥) و چەند پرسیار
   final int pronounTier, pronounCount;
 
-  /// 🏅 زێڕ: هەژمارا پرسیاران (٠ = بێ سنوور) — سێگۆشە ١٥ … شەشگۆشە ٢٢–٢٥
+  /// 🏅 زێڕ: هەژمارا پرسیاران (٠ = بێ سنۆر) — سێگۆشە ١٥ … شەشگۆشە ٢٢–٢٥
   final int maxQuestions;
 
   /// ⏯️ کلیلا پاراستنا جهـی (null = ناهێتە پاراستن) و [resume] = ژ جهێ پاراستی بەردەوام بە
@@ -114,7 +114,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   int correctCount = 0;
   int firstCorrect = 0;
   int giftXp = 0; // ⚡ Super: ل جهێ دلان
-  int answerXp = 0; // XP ژ بەرسڤان (ل دویف کۆمبۆیێ) // بەرسڤێن دروست ژ جارا ئێکێ (بۆ ڕێژا ٪)
+  int answerXp = 0; // XP ژ بەرسڤان (ل دویف کۆمبۆیێ) // بەرسڤێن دروست ژ جارا ئێکێ (بۆ رێژا ٪)
   int totalInitial = 0; // پرسیارێن ب پلە (بێ کارتێن «پەیڤا نوو»)
   int _firstRound = 0; // درێژیا لیستێ بەری دووبارەکرنا خەلەتیان
   ClozeInfo? cz; // 📝 بۆ پرسیارا جهێ ڤالا
@@ -154,7 +154,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   final Set<String> matchWrong = {}; // 'L<id>' / 'R<id>' ➔ سۆر
   final Set<String> matchGreen = {}; // جووتێن دروست ➔ جارەکێ کەسک
   int matchMistakes = 0; // ٣ خەلەتی ➔ پرسیار دبۆریت
-  final Set<String> matchMissed = {}; // پەیڤێن خەلەت ➔ ل دویماهیێ دزڤڕن
+  final Set<String> matchMissed = {}; // پەیڤێن خەلەت ➔ ل دووماهیێ دزڤڕن
   bool get matchHadMistake => matchMistakes > 0;
 
   // trueFalse
@@ -174,7 +174,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       if (mounted) nav.pop();
     });
     queue = _buildQueue();
-    // 👤 جهێناڤ: د ناڤ کۆرسێ دا بەلاڤ دبن (نە هەمی ل دوماهیێ)
+    // 👤 جهێناڤ: د ناڤ کۆرسێ دا بەلاڤ دبن (نە هەمی ل دووماهیێ)
     if (widget.pronounTier >= 0 && widget.pronounCount > 0 && widget.onlyType == null) {
       for (final q in pronounQuestions(target, widget.pronounTier, widget.pronounCount)) {
         queue.insert(1 + _rng.nextInt(queue.length), Exercise(q.concept, ExerciseType.cloze, cloze: q.cloze));
@@ -371,7 +371,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
         if (re != null) list.add(Exercise(replyConcept(re), ExerciseType.reply));
       }
     }
-    // 📝 رستەیێن جهێ ڤالا ژ بانکێ — ژ قۆناغا ٢٠ ڤە ب ٢+ جهێن ڤالا ژی
+    // 📝 رستێن جهێ ڤالا ژ بانکێ — ژ قۆناغا ٢٠ ڤە ب ٢+ جهێن ڤالا ژی
     if (widget.unit != null && concepts.isNotEmpty) {
       final multiOk = hard || _unitNo >= 20;
       final bank = clozeBankFor(widget.unit!.id, target).where((e) => multiOk || !e.multi).toList()..shuffle(_rng);
@@ -443,7 +443,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     }
   }
 
-  /// 📝 رستەکا ب جهێ ڤالا: ژ داتایێ (ئەلمانی)، یان ب خۆ ژ رستەیێن ٣+ پەیڤی
+  /// 📝 رستەکا ب جهێ ڤالا: ژ داتایێ (ئەلمانی)، یان ب خۆ ژ رستێن ٣+ پەیڤی
   ClozeInfo? _clozeFor(WordConcept c) {
     if (target == AppLanguage.german && c.cloze != null) return c.cloze;
     final fromBank = clozeForConcept(c.id, target);
@@ -624,7 +624,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     // زمانێ بەرسڤان
     final answerLang = ex.type == ExerciseType.translate ? target : native;
     final correct = ex.concept.text(answerLang);
-    // 🎯 هەلبژارتنێن زیرەک: ژ هەمان جۆر و بابەتی (٣ ل دەستپێکا پەیڤا نوو، پاشان ٤)
+    // 🎯 هەلبژارتنێن زیرەک: ژ هەمان جۆر و بابەتی (٣ ل دەستپێکا پەیڤا نوو، پاشی ٤)
     final n = _newIds.contains(ex.concept.id) && ex.type == ExerciseType.reverse ? 2 : 3;
     options = <String>{
       correct,
@@ -701,7 +701,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(
       content: Text(tr(
           native,
-          kind == ExerciseType.speak ? 'باشە 👍 بۆ ٥ خولەکان پرسیارێن ئاخفتنێ نائێن.' : 'باشە 👍 بۆ ٥ خولەکان پرسیارێن گوهداریێ نائێن.',
+          kind == ExerciseType.speak ? 'باشە 👍 بۆ ٥ خولەکان پرسیارێن ئاخفتنێ ناهێن.' : 'باشە 👍 بۆ ٥ خولەکان پرسیارێن گوهداریێ ناهێن.',
           'Okay 👍 5 Minuten lang keine ${kind == ExerciseType.speak ? 'Sprech' : 'Hör'}übungen.',
           'Okay 👍 no ${kind == ExerciseType.speak ? 'speaking' : 'listening'} exercises for 5 minutes.')),
     ));
@@ -716,7 +716,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
             onPressed: checked ? null : () => _skipVoice(kind),
             icon: Text(kind == ExerciseType.speak ? '🙊' : '🔇', style: const TextStyle(fontSize: 18)),
             label: Text(kind == ExerciseType.speak
-                ? tr(native, 'نوکە نەشێم باخڤم', 'Kann gerade nicht sprechen', "Can't speak now")
+                ? tr(native, 'نوکە نەشێم بئاخڤم', 'Kann gerade nicht sprechen', "Can't speak now")
                 : tr(native, 'نوکە نەشێم گوهداریێ بکەم', 'Kann gerade nicht hören', "Can't listen now")),
           ),
         ),
@@ -789,7 +789,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     if (widget.redo && gained > 0) gained = 1; // 🔁 دووبارەکرن: XP ١ بۆ هەر بەرسڤەکێ
     answerXp += gained;
     if (gained > 0) showXpPop(context, gained, combo: progress.combo);
-    // ❤️ هەر پرسیارەک ١ دل؛ ٣/٥/١٠/٢٠/٢٥ دروست ل دویڤ ئێک ➔ پیکۆ دیاریێ ددەت (Super: XP)
+    // ❤️ هەر پرسیارەک ١ دل؛ ٣/٥/١٠/٢٠/٢٥ دروست ل دویف ئێک ➔ پیکۆ دیاریێ ددەت (Super: XP)
     progress.spendHeart();
     final gift = progress.heartAnswer(ok, heard: switch (ex.type) {
       ExerciseType.listen || ExerciseType.listenPic || ExerciseType.audioPick || ExerciseType.speak || ExerciseType.reply => true,
@@ -824,7 +824,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     }
 
     if (ex.type == ExerciseType.match) {
-      // جووتکرن: دل ناچن؛ پەیڤێن خەلەت ل دویماهیا قۆناغێ دزڤڕن (هەلبژارتن + د رستێ دا)
+      // جووتکرن: دل ناچن؛ پەیڤێن خەلەت ل دووماهیا قۆناغێ دزڤڕن (هەلبژارتن + د رستێ دا)
       if (ok) correctCount++;
       for (final id in matchMissed) {
         final c = ex.group.firstWhere((g) => g.id == id);
@@ -847,7 +847,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       final room = widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2;
       if (room && !_requeued.contains(ex.concept.id)) {
         _requeued.add(ex.concept.id);
-        // هەمان پەیڤ دزڤڕیت — ئەرتیکل و دیالۆگ ب هەمان شێوە، یێن دی ب جۆرەکێ جودا
+        // هەمان پەیڤ دزڤڕیت — ئارتیکل و دیالۆگ ب هەمان شێوە، یێن دی ب جۆرەکێ جودا
         const same = {ExerciseType.article, ExerciseType.reply, ExerciseType.spell};
         final back = same.contains(ex.type)
             ? ex.type
@@ -1150,7 +1150,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
 
   String _instruction(ExerciseType t) => switch (t) {
         ExerciseType.intro => '',
-        ExerciseType.translate => tr(native, 'ب ${target == AppLanguage.german ? 'ئەلمانی' : 'ئینگلیزی'} چەوا دهێتە گۆتن؟', 'Übersetze:', 'Translate this:'),
+        ExerciseType.translate => tr(native, 'ب ${target == AppLanguage.german ? 'ئەلمانی' : 'ئینگلیزی'} چاوا دهێتە گۆتن؟', 'Übersetze:', 'Translate this:'),
         ExerciseType.reverse => tr(native, 'رامانا ڤێ چییە؟', 'Was bedeutet das?', 'What does this mean?'),
         ExerciseType.listen => tr(native, 'گوهداری بکە و رامانێ هەلبژێرە', 'Hör zu und wähle die Bedeutung', 'Listen and pick the meaning'),
         ExerciseType.speak => tr(native, 'ب دەنگێ خۆ بێژە', 'Sprich es laut aus', 'Say it out loud'),
@@ -1751,7 +1751,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
               await voice.playFile(p);
             }
           },
-          hintText: tr(native, 'دەست ب سەر دا بگرە و باخڤە', 'Gedrückt halten und sprechen', 'Hold and speak'),
+          hintText: tr(native, 'دەست ب سەر دا بگرە و بئاخڤە', 'Gedrückt halten und sprechen', 'Hold and speak'),
         ),
         const SizedBox(height: 16),
         if (hasPracticeRecording && practice != null)
@@ -1825,7 +1825,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   }
 
   /// ✅ جووتێ دروست: جارەکێ کەسک دبیت · ❌ خەلەت: هەردوو سۆر دبن (١ و ٢ چ نابیت)،
-  /// جارا ٣ێ پرسیار دبۆریت و پەیڤێن خەلەت ل دویماهیا قۆناغێ دزڤڕن
+  /// جارا ٣ێ پرسیار دبۆریت و پەیڤێن خەلەت ل دووماهیا قۆناغێ دزڤڕن
   Future<void> _tryMatch() async {
     final l = matchSelLeft, r = matchSelRight;
     if (l == null || r == null) return;
@@ -1980,7 +1980,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
               borderRadius: BorderRadius.circular(18),
               border: Border.all(color: checked ? _stateColor : (bankPicked.isEmpty ? AppColors.fg12 : AppColors.accent.withValues(alpha: 0.5)), width: 2),
             ),
-            // ↔️ پەیڤان بکێشە دا جهێ وان د ریزێ دا بگوهۆڕی (پێدڤی نینە هەمیان راکەی)
+            // ↔️ پەیڤان بکێشە دا جهێ وان د ریزێ دا بگوهۆڕی (پێدڤی نینە هەمییان راکەی)
             child: bankPicked.isEmpty
                 ? Center(
                     child: Text(tr(native, 'ل پەیڤان بدە دا رستێ چێکەی', 'Tippe die Wörter an', 'Tap the words'),
@@ -2061,7 +2061,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     if (ex.type == ExerciseType.match) {
       if (isCorrect && !matchHadMistake) return null;
       return Text(
-          tr(native, 'ئەو پەیڤێن تە خەلەت کرین ل دویماهیێ دێ زڤڕن 💪', 'Deine Fehler kommen am Ende wieder 💪', 'The ones you missed come back at the end 💪'),
+          tr(native, 'ئەو پەیڤێن تە خەلەت کرین ل دووماهیێ دێ زڤڕن 💪', 'Deine Fehler kommen am Ende wieder 💪', 'The ones you missed come back at the end 💪'),
           style: TextStyle(fontSize: 16, height: 1.5, color: AppColors.fg));
     }
     final c = ex.concept;
@@ -2224,7 +2224,7 @@ class _WavePainter extends CustomPainter {
 }
 
 /// ❤️ ژمارا دلان — دەمێ دلەک دچیت، لێددەت
-/// 🪶 وێنەیێ پەیڤا نوو ب نەرمی دلڤیت + سێبەر
+/// 🪶 وێنەیێ پەیڤا نوو ب نەرمی دلڤیت + سیبەر
 class _Floating extends StatefulWidget {
   final Widget child;
   const _Floating({required this.child});
@@ -2376,7 +2376,7 @@ class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderS
     'نایاب! ئێک خەلەتی ژی نەبوو',
     'تو قارەمانی! ١٠٠٪ دروست',
     'دەستخۆش! مامۆستا شانازیێ ب تە دبەت',
-    'سەد ژ سەدی! تو دبیە پرۆفیشناڵ',
+    'سەد ژ سەدی! تو دبیە پرۆفیشنال',
   ];
   static const _doneKu = [
     'وانە تەمام بوو! هەر وەسا بەردەوام بە',
@@ -2506,7 +2506,7 @@ class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderS
                     child: Wrap(alignment: WrapAlignment.center, spacing: 7, runSpacing: 7, children: [
                       if (widget.parts.$1 > 0) _part(tr(lang, 'وانە', 'Lektion', 'Lesson'), '+${_n(widget.parts.$1)}'),
                       _part(tr(lang, 'بەرسڤ', 'Antworten', 'Answers'), '+${_n(widget.parts.$2)}'),
-                      if (widget.parts.$3 > 0) _part(tr(lang, 'ل دویڤ ئێک', 'Serie', 'Streaks'), '+${_n(widget.parts.$3)}'),
+                      if (widget.parts.$3 > 0) _part(tr(lang, 'ل دویف ئێک', 'Serie', 'Streaks'), '+${_n(widget.parts.$3)}'),
                       if (widget.parts.$4 > 1) _part(tr(lang, 'بووست', 'Boost', 'Boost'), '×${_n(widget.parts.$4)}'),
                       _part(tr(lang, 'دەم', 'Zeit', 'Time'), '${_n(secs ~/ 60)}:${secs % 60 < 10 ? _n(0) : ''}${_n(secs % 60)}'),
                     ]),
@@ -2601,7 +2601,7 @@ class _PerfectHeroState extends State<_PerfectHero> with SingleTickerProviderSta
 /// پرسیارێن تایبەت بۆ فێربوونا پیتان:
 /// - پیت + خواندنا وێ (C = «تسێ») سەرەکییە؛ نموونە (Computer) پشتی بەرسڤێ ل بن هەمییان دیار دبیت.
 /// - هەلبژارتنا خەلەت ➔ سۆر دبیت و «دیسا هەول بدە» — دل و XP ناچن.
-/// - ئەگەر ٣ ژ ٤ هەلبژارتنان خەلەت بن ➔ چ XP نینە و ئەو پیت ل دوماهیا قۆناغێ دووبارە دبیت.
+/// - ئەگەر ٣ ژ ٤ هەلبژارتنان خەلەت بن ➔ چ XP نینە و ئەو پیت ل دووماهیا قۆناغێ دووبارە دبیت.
 enum _LetterQ { nameToLetter, listenToLetter, letterToName, wordToLetter }
 
 class LetterLessonScreen extends StatefulWidget {
@@ -2707,7 +2707,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
       Sfx.wrong();
       setState(() => wrong.add(o.id));
       if (wrong.length >= 3) {
-        // ٣ ژ ٤ خەلەت: چ XP نینە، و ل دوماهیێ دووبارە دبیت
+        // ٣ ژ ٤ خەلەت: چ XP نینە، و ل دووماهیێ دووبارە دبیت
         setState(() => solved = true);
         progress.registerAnswer(false);
         _heart(false);
@@ -2730,7 +2730,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
       gained = progress.registerAnswer(true);
       if (index < total) firstTry++;
     } else {
-      progress.registerAnswer(false); // کۆمبۆ ب دوماهی دهێت، بەلێ XP ناچیت
+      progress.registerAnswer(false); // کۆمبۆ ب دووماهی دهێت، بەلێ XP ناچیت
       gained = 1;
     }
     answerXp += gained;
@@ -2788,7 +2788,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
   String get _instruction => switch (cur.$2) {
         _LetterQ.nameToLetter => tr(native, 'کیژ پیت ب ڤی رەنگی دهێتە خواندن؟', 'Welcher Buchstabe ist das?', 'Which letter is this?'),
         _LetterQ.listenToLetter => tr(native, 'گوهداری بکە 🎧 — کیژ پیتە؟', 'Hör zu 🎧 – welcher Buchstabe?', 'Listen 🎧 – which letter?'),
-        _LetterQ.letterToName => tr(native, 'ئەڤ پیتە چەوا دهێتە خواندن؟', 'Wie spricht man den Buchstaben?', 'How do you say this letter?'),
+        _LetterQ.letterToName => tr(native, 'ئەڤ پیتە چاوا دهێتە خواندن؟', 'Wie spricht man den Buchstaben?', 'How do you say this letter?'),
         _LetterQ.wordToLetter => tr(native, 'ئەڤ پەیڤە ب کیژ پیتێ دەستپێدکەت؟', 'Mit welchem Buchstaben beginnt das Wort?', 'Which letter does it start with?'),
       };
 
@@ -2823,7 +2823,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
                 text: !solved
                     ? (wrong.isEmpty ? _instruction : tr(native, 'نێزیکە! دیسا هەول بدە 💪', 'Fast! Nochmal 💪', 'Close! Try again 💪'))
                     : (wrong.length >= 3
-                        ? tr(native, 'ئەڤ پیتە دێ ل دوماهیێ دووبارە بیت 🔁', 'Kommt am Ende nochmal 🔁', 'This one comes back at the end 🔁')
+                        ? tr(native, 'ئەڤ پیتە دێ ل دووماهیێ دووبارە بیت 🔁', 'Kommt am Ende nochmal 🔁', 'This one comes back at the end 🔁')
                         : (native == AppLanguage.badini ? randomPraise() : 'Super! 🎉')),
                 height: 120,
                 textDirection: native.direction,

@@ -4,7 +4,7 @@
 die Hochzeit | دی هۆختسایت | داوەت / زەماوەند | the wedding | 💍 | Meine Cousine heiratet. Die ___ ist im Juni. | Hochzeit | Hochhaus; Heizung | دۆتماما من دێ شوو کەت. داوەت ل حوزەیرانێ یە.
 die Einladung | دی ئاینلادونگ | داخوازی (دەعوەت) | the invitation | ✉️ | Vielen Dank für die ___! | Einladung | Einkaufen; Ausbildung | گەلەک سوپاس بۆ داخوازیێ!
 feiern | فایەرن | ئاهەنگ گێڕان / جەژن کرن | to celebrate | 🎉 | Wir ___ Newroz mit Freunden in der Natur. | feiern | fahren; fehlen | ئەم نەورۆزێ دگەل هەڤالان ل سروشتی جەژن دکەین.
-die Gäste | دی گێستە | میڤان | the guests | 🧑‍🤝‍🧑
+die Gäste | دی گێستە | مێڤان | the guests | 🧑‍🤝‍🧑
 die Torte | دی تۆرتە | کێکا جەژنێ | the cake | 🎂 | Zum Geburtstag backe ich eine ___. | Torte | Tasse; Tante | بۆ رۆژبوونێ ئەز کێکەکێ چێدکەم.
 das Brautpaar | داس براوتپار | بووک و زاڤا | the bride and groom | 👰
 Am 21. März feiern wir Newroz. | ئام ئاینوندتسڤانتسیگستن مێرتس فایەرن ڤیر نەورۆز | ل ٢١ی ئادارێ ئەم نەورۆزێ جەژن دکەین. | On 21 March we celebrate Newroz. | 🔥
@@ -27,9 +27,9 @@ Ich schenke sie ihr. | ئیش شێنکە زی ئیر | ئەز وێ ددەمە و
 Kannst du mir das Salz geben? | کانست دوو میر داس زالتس گێبن | تو دشێی خوێیێ بدەیە من؟ | Can you pass me the salt? | 🧂 | Kannst du ___ das Salz geben? | mir | mich; ich | تو دشێی خوێیێ بدەیە من؟
 Ich gratuliere dir zum Geburtstag! | ئیش گراتولیرە دیر تسووم گەبورتستاگ | پیرۆزبایا رۆژبوونا تە دکەم! | Happy birthday to you! | 🎈 | Ich gratuliere ___ zum Geburtstag! | dir | dich; du | پیرۆزبایا رۆژبوونا تە دکەم!
 Das Kleid gefällt mir sehr. | داس کلایت گەفێلت میر زێر | جلک گەلەک ب دلێ من بوو. | I like the dress a lot. | 👗
-Wir bringen den Gästen Tee. | ڤیر برینگن دێن گێستن تێ | ئەم چایێ دبەینە بۆ میڤانان. | We bring the guests tea. | 🍵
+Wir bringen den Gästen Tee. | ڤیر برینگن دێن گێستن تێ | ئەم چایێ دبەینە بۆ مێڤانان. | We bring the guests tea. | 🍵
 Hilf mir bitte! | هیلف میر بیتە | هیڤییە هاریکاریا من بکە! | Please help me! | 🆘
-@CZ Ich schreibe ___ Oma eine Karte und schicke ___ morgen ab. | meiner … sie | meine … ihr; meinem … sie | ئەز کارتەکێ بۆ داپیرا خۆ دنڤیسم و سبەی دهنێرم.
+@CZ Ich schreibe ___ Oma eine Karte und schicke ___ morgen ab. | meiner … sie | meine … ihr; meinem … sie | ئەز کارتەکێ بۆ داپیرا خۆ دنڤیسم و سوبەهی دهنێرم.
 
 @U d | waving_hand | پیرۆزبایی | Glückwünsche | Best wishes
 Herzlichen Glückwunsch! | هێرتسلیشن گلیوکڤونش | پیرۆز بیت! | Congratulations! | 🎊
@@ -44,12 +44,12 @@ Ich wünsche euch alles Gute! | ئیش ڤیونشە ئۆیش ئالەس گووت
 @D ئامادەکرنا رۆژبوونێ
 Huda: Nächste Woche hat Mama Geburtstag. Was schenken wir ihr? || حەفتیا بهێت رۆژبوونا دایکێ یە. ئەم دێ چ دیاری دەینێ؟
 Sherwan: Vielleicht eine Kette? Sie trägt gern Schmuck. || بەلکی گەردەنیەکێ؟ ئەو حەز ژ خشلی دکەت.
-Huda: Gute Idee! Und ich backe ihr eine Torte. || بیرەکا باشە! و ئەز دێ کێکەکێ بۆ چێکەم.
+Huda: Gute Idee! Und ich backe ihr eine Torte. || هزرەکا باشە! و ئەز دێ کێکەکێ بۆ چێکەم.
 Sherwan: Laden wir auch Onkel Poya ein? || ئەرێ ئەم مامێ پۆیا ژی داخواز بکەین؟
 Huda: Ja, natürlich. Ich schicke ihm heute eine Nachricht. || بەلێ، هەلبەت. ئەز ئەڤرۆ پەیامەکێ بۆ دهنێرم.
 Sherwan: Wer packt das Geschenk ein? || کێ دێ دیاریێ پێچیت؟
 Huda: Das mache ich. Ich kann das gut. || ئەز دێ کەم. ئەز ڤێ باش دزانم.
-Sherwan: Super. Mama freut sich bestimmt! || زۆر باشە. دایک هەلبەت دێ دلخۆش بیت!
+Sherwan: Super. Mama freut sich bestimmt! || زۆر باشە. دایک هەلبەت دێ کەیفخۆش بیت!
 
 @G 🎁 | Verben mit Dativ und Akkusativ | کار ب دوو بەرکاران (Dativ + Akkusativ)
 E: geben, schenken, bringen, zeigen, schicken: Person im Dativ (wem?), Sache im Akkusativ (was?). || geben, schenken, bringen, zeigen, schicken: مرۆڤ ب Dativ (بۆ کێ؟)، تشت ب Akkusativ (چ؟).
@@ -63,7 +63,7 @@ X: Sie schickt ihrer Freundin eine Postkarte. || ئەو کارتەکێ بۆ هە
 T: Dativ-Artikel: dem (m/n), der (f), den + -n (Plural). || ئارتیکلێن Dativ: dem (نێر/بێلایەن)، der (مێ)، den + -n (کۆ).
 P: Ich schenke ___ Mutter Blumen. (meine) || ئەز گولان دیاری ددەمە دایکا خۆ. || Dativ || Ich schenke meiner Mutter Blumen. || ئەز گولان دیاری ددەمە دایکا خۆ.
 P: Er gibt ___ Kind einen Apfel. (das) || ئەو سێڤەکێ ددەتە زارۆکی. || Dativ || Er gibt dem Kind einen Apfel. || ئەو سێڤەکێ ددەتە زارۆکی.
-P: Wir zeigen ___ Gästen die Stadt. (die) || ئەم باژێڕی نیشا میڤانان ددەین. || Dativ || Wir zeigen den Gästen die Stadt. || ئەم باژێڕی نیشا میڤانان ددەین.
+P: Wir zeigen ___ Gästen die Stadt. (die) || ئەم باژێڕی نیشا مێڤانان ددەین. || Dativ || Wir zeigen den Gästen die Stadt. || ئەم باژێڕی نیشا مێڤانان ددەین.
 
 @G 🔄 | Stellung der Objekte | جهێ بەرکاران د رستێ دا
 E: Zwei Nomen: Dativ vor Akkusativ. Akkusativ als Pronomen: Pronomen zuerst (Ich schenke es ihm). || دوو ناڤ: Dativ بەری Akkusativ. ئەگەر Akkusativ جهێناڤ بیت: جهێناڤ ل پێشیێ (Ich schenke es ihm).
@@ -85,9 +85,9 @@ R: der Onkel | vom (von dem) Onkel
 R: das Kind | vom Kind
 R: die Tante | von der Tante
 R: die Eltern | von den Eltern
-X: Die Blumen sind von meinem Mann. || گول ژ زەلامێ منن.
+X: Die Blumen sind von meinem Mann. || گول ژ مێرێ منن.
 X: Ich habe eine Karte von meinen Eltern bekommen. || من کارتەک ژ دایک و بابێن خۆ وەرگرت.
-X: Das ist das Fahrrad von meiner Nichte. || ئەڤە پایسکیلا برازایا منە.
-P: Von wem ist das Geschenk? (mein Onkel) || ئەڤ دیاریە ژ کێیە؟ (مامێ من) || von + Dativ || Es ist von meinem Onkel. || ژ مامێ منە.
-P: Von wem ist der Brief? (die Firma) || ئەڤ نامە ژ کێیە؟ (کۆمپانیا) || von + Dativ || Er ist von der Firma. || ژ کۆمپانیایێ یە.
-P: Wessen Auto ist das? (mein Nachbar) || ئەڤ ترومبێلە یا کێیە؟ (جیرانێ من) || von + Dativ || Das ist das Auto von meinem Nachbarn. || ئەڤە ترومبێلا جیرانێ منە.
+X: Das ist das Fahrrad von meiner Nichte. || ئەڤە پایسکلا برازایا منە.
+P: Von wem ist das Geschenk? (mein Onkel) || ئەڤ دیارییە ژ کییە؟ (مامێ من) || von + Dativ || Es ist von meinem Onkel. || ژ مامێ منە.
+P: Von wem ist der Brief? (die Firma) || ئەڤ نامە ژ کییە؟ (کۆمپانیا) || von + Dativ || Er ist von der Firma. || ژ کۆمپانیێ یە.
+P: Wessen Auto ist das? (mein Nachbar) || ئەڤ ترومبێلە یا کییە؟ (جیرانێ من) || von + Dativ || Das ist das Auto von meinem Nachbarn. || ئەڤە ترومبێلا جیرانێ منە.

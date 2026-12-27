@@ -60,7 +60,7 @@ class _StreakScreenState extends State<StreakScreen> with TickerProviderStateMix
     final to = widget.to;
     final title = to == 1
         ? tr(n, 'ستریکا تە دەستپێکر! 🔥', 'Deine Serie hat begonnen! 🔥', 'Your streak has started! 🔥')
-        : tr(n, '${num(to)} رۆژ ل دویڤ ئێک! 🔥', '${num(to)} Tage in Folge! 🔥', '${num(to)}-day streak! 🔥');
+        : tr(n, '${num(to)} رۆژ ل دویف ئێک! 🔥', '${num(to)} Tage in Folge! 🔥', '${num(to)}-day streak! 🔥');
     final sub = tr(n, 'سوبەهی ژی وەرە دا ئاگرێ تە نەڤەمریت 💪', 'Komm morgen wieder, damit dein Feuer brennt 💪',
         'Come back tomorrow to keep the fire burning 💪');
 
@@ -190,11 +190,11 @@ class _StreakScreenState extends State<StreakScreen> with TickerProviderStateMix
         ),
       );
 
-  /// حەفت رۆژێن دویماهیێ — ئەڤرۆ ب ئاگری پڕ دبیت
+  /// حەفت رۆژێن دووماهیێ — ئەڤرۆ ب ئاگری پڕ دبیت
   Widget _week(double t) {
     final p = ProgressService.instance;
     final now = DateTime.now();
-    const ku = ['دووشەمب', 'سێشەمب', 'چارشەمب', 'پێنجشەمب', 'ئەینی', 'شەمبی', 'ئێکشەمب'];
+    const ku = ['دووشەمبی', 'سێشەمبی', 'چارشەمبی', 'پێنجشەمبی', 'ئەینی', 'شەمبی', 'ئێکشەمبی'];
     const de = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
     const en = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
     final fill = Curves.elasticOut.transform(((t - 0.6) / 0.35).clamp(0.0, 1.0));

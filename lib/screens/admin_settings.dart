@@ -11,7 +11,7 @@ import '../ui.dart';
 
 part 'admin_buyers.dart';
 
-// ⚙️ ڕێکخستنێن ئەدمینی: مال، ژمارە (خەلات / دل / هەڤال)، و Pro
+// ⚙️ رێکخستنێن ئەدمینی: مال، ژمارە (خەلات / دل / هەڤال)، و Pro
 
 class AdminTile {
   final String emoji, title, sub;
@@ -97,7 +97,7 @@ void _snack(BuildContext c, String? err) => ScaffoldMessenger.of(c).showSnackBar
     content: Text(err == null ? 'هاتە پاراستن ✓ دەمێ فێرخواز ئەپێ ڤەدکەت دگەهیتێ.' : 'نەهاتە پاراستن: $err',
         textDirection: TextDirection.rtl, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800))));
 
-/// 🔢 ڕێزەکا ژمارەیێ: − ژمارە + (ل ژمارەیێ بدە دا بنڤیسی)
+/// 🔢 رێزەکا ژمارەیێ: − ژمارە + (ل ژمارەیێ بدە دا بنڤیسی)
 class CfgRow extends StatelessWidget {
   final CfgItem c;
   final int value;

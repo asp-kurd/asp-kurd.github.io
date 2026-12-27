@@ -166,10 +166,10 @@ class _AdminDashboardState extends State<AdminDashboard> {
               AdminTile('🛒', 'کتێب کرین', 'کڕیار، ئیمەیل و کتێبێن وان', () => go(const BuyersPage())),
               AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () => open('📢 نامە بۆ هەمییان', const _BroadcastTab())),
             ]),
-            ('ڕێکخستن', [
+            ('رێکخستن', [
               AdminTile('❤️', 'دل', Cfg.flag('hearts_free') ? 'بێ سنۆر بۆ هەمییان' : 'هەر رۆژ ${Cfg.i('hearts_day')} دل',
-                  () => go(const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts), ('دیاریا پیکۆی: دروست ل دویڤ ئێک', Cfg.heartGifts)]))),
-              AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () => go(const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]))),
+                  () => go(const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts), ('دیاریا پیکۆی: دروست ل دویف ئێک', Cfg.heartGifts)]))),
+              AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دکان', () => go(const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دکانێ', Cfg.shop)]))),
               AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () => go(const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]))),
               AdminTile('👑', 'Super ASP', Pro.shown ? 'ڤەکرییە' : 'گرتییە', () => go(ProAdminPage(learners: learners))),
             ]),
@@ -389,10 +389,10 @@ class _LearnerDetailState extends State<LearnerDetail> {
               _info('👤', 'ناڤ', '${l['name']}'),
               _info('🎂', 'تەمەن', '${l['age'] ?? '–'}'),
               _info('📧', 'ئیمەیل', (l['email'] as String?) ?? '— (تنێ ب ناڤ)'),
-              _info('⚧', 'ڕەگەز', switch (l['gender']) { 'm' => '👨 نێر', 'f' => '👩 مێ', _ => '–' }),
+              _info('⚧', 'رەگەز', switch (l['gender']) { 'm' => '👨 نێر', 'f' => '👩 مێ', _ => '–' }),
               _info('📍', 'جه', '${l['city'] ?? '–'}'),
               _info('🗓️', 'دەستپێک', created == null ? '–' : '${created.year}/${created.month}/${created.day}'),
-              _info('👀', 'دویماهیک جار', DateTime.tryParse(l['last_seen'] ?? '') == null ? '–' : agoKu(DateTime.parse(l['last_seen']).toLocal())),
+              _info('👀', 'دووماهیک جار', DateTime.tryParse(l['last_seen'] ?? '') == null ? '–' : agoKu(DateTime.parse(l['last_seen']).toLocal())),
               _info('⚡', 'XP', '${l['xp'] ?? 0}'),
               _info('🔥', 'Streak', '${l['streak'] ?? 0} رۆژ'),
               _info('✅', 'قۆناغێن تەمامکری', '${l['completed_units'] ?? 0}'),
@@ -451,7 +451,7 @@ class _LearnerDetailState extends State<LearnerDetail> {
     ));
   }
 
-  /// 🗑️ ژێبرنا هەژمارێ ژ بنی (پاشان دشێت ب هەمان ئیمەیلێ ژ نوو دروست بکەت)
+  /// 🗑️ ژێبرنا هەژمارێ ژ بنی (پاشی دشێت ب هەمان ئیمەیلێ ژ نوو دروست بکەت)
   Future<void> _deleteAccount() async {
     final l = widget.learner;
     final c = TextEditingController();
@@ -462,7 +462,7 @@ class _LearnerDetailState extends State<LearnerDetail> {
           title: const Text('🗑️ ژێبرنا هەژمارێ ژ بنی'),
           content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text('هەمی داتایێن «${l['name']}» دێ هێنە ژێبرن: پێشکەفتن، XP، دینار، نامە، ئەزموون، دەنگ و هەژمار.\n'
-                'ئەڤ کارە ناهێتە ڤەگەڕاندن. پاشان ئەو دشێت ب هەمان ئیمەیلێ هەژمارەکا نوو دروست بکەت.'),
+                'ئەڤ کارە ناهێتە ڤەگەڕاندن. پاشی ئەو دشێت ب هەمان ئیمەیلێ هەژمارەکا نوو دروست بکەت.'),
             const SizedBox(height: 12),
             const Text('بۆ پشتڕاستکرنێ بنڤیسە: ژێببە', style: TextStyle(fontWeight: FontWeight.bold)),
             TextField(controller: c, onChanged: (_) => setS(() {})),
@@ -838,7 +838,7 @@ class _ContentEditorState extends State<ContentEditor> {
   }
 }
 
-/// نیشاندانا نامێ بێ JSON ـا کاری
+/// نیشاندانا نامەیێ بێ JSON ـا کاری
 String _bodyLabel(String body) {
   final t = AdminTask.parse(body);
   final txt = AdminTask.strip(body);

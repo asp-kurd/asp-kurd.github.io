@@ -49,19 +49,19 @@ const _verbs = [
   _Verb('sein', ['bin', 'bist', 'ist', 'sind', 'seid', 'sind'], 'müde',
       ['وەستیایمە', 'وەستیایی', 'وەستیایە', 'وەستیاینە', 'وەستیاینە', 'وەستیاینە']),
   _Verb('trinken', ['trinke', 'trinkst', 'trinkt', 'trinken', 'trinkt', 'trinken'], 'Tee',
-      ['چایێ ڤەدخۆم', 'چایێ ڤەدخۆی', 'چایێ ڤەدخوت', 'چایێ ڤەدخۆین', 'چایێ ڤەدخۆن', 'چایێ ڤەدخۆن'], 1),
+      ['چایێ ڤەدخۆم', 'چایێ ڤەدخۆی', 'چایێ ڤەدخۆت', 'چایێ ڤەدخۆین', 'چایێ ڤەدخۆن', 'چایێ ڤەدخۆن'], 1),
   _Verb('spielen', ['spiele', 'spielst', 'spielt', 'spielen', 'spielt', 'spielen'], 'Fußball',
       ['تۆپا پێ دکەم', 'تۆپا پێ دکەی', 'تۆپا پێ دکەت', 'تۆپا پێ دکەین', 'تۆپا پێ دکەن', 'تۆپا پێ دکەن'], 1),
   _Verb('kochen', ['koche', 'kochst', 'kocht', 'kochen', 'kocht', 'kochen'], 'Reis',
       ['برنجی چێدکەم', 'برنجی چێدکەی', 'برنجی چێدکەت', 'برنجی چێدکەین', 'برنجی چێدکەن', 'برنجی چێدکەن'], 1),
   _Verb('haben', ['habe', 'hast', 'hat', 'haben', 'habt', 'haben'], 'Hunger',
-      ['برسیمە', 'برسیی', 'برسیە', 'برسینە', 'برسینە', 'برسینە'], 1),
+      ['برسیمە', 'برسیی', 'برسییە', 'برسینە', 'برسینە', 'برسینە'], 1),
   _Verb('gehen', ['gehe', 'gehst', 'geht', 'gehen', 'geht', 'gehen'], 'nach Hause',
       ['دچمە مال', 'دچییە مال', 'دچیتە مال', 'دچینە مال', 'دچنە مال', 'دچنە مال'], 2),
   _Verb('arbeiten', ['arbeite', 'arbeitest', 'arbeitet', 'arbeiten', 'arbeitet', 'arbeiten'], 'heute',
       ['ئەڤرۆ کار دکەم', 'ئەڤرۆ کار دکەی', 'ئەڤرۆ کار دکەت', 'ئەڤرۆ کار دکەین', 'ئەڤرۆ کار دکەن', 'ئەڤرۆ کار دکەن'], 2),
   _Verb('essen', ['esse', 'isst', 'isst', 'essen', 'esst', 'essen'], 'Brot',
-      ['نانی دخۆم', 'نانی دخۆی', 'نانی دخوت', 'نانی دخۆین', 'نانی دخۆن', 'نانی دخۆن'], 2),
+      ['نانی دخۆم', 'نانی دخۆی', 'نانی دخۆت', 'نانی دخۆین', 'نانی دخۆن', 'نانی دخۆن'], 2),
   _Verb('sprechen', ['spreche', 'sprichst', 'spricht', 'sprechen', 'sprecht', 'sprechen'], 'Kurdisch',
       ['کوردی دئاخڤم', 'کوردی دئاخڤی', 'کوردی دئاخڤیت', 'کوردی دئاخڤین', 'کوردی دئاخڤن', 'کوردی دئاخڤن'], 2),
   _Verb('fahren', ['fahre', 'fährst', 'fährt', 'fahren', 'fahrt', 'fahren'], 'nach Erbil',
@@ -161,10 +161,10 @@ const _dat = [
   ('ihnen', 'وان', ['sie', 'ihr']),
 ];
 const _accT = [
-  ('Dilin besucht ___ morgen.', 'دیلین سبەی دێ سەرەدانا {o} کەت.'),
-  ('Der Lehrer fragt ___.', 'مامۆستا پسیارێ ژ {o} دکەت.'),
+  ('Dilin besucht ___ morgen.', 'دیلین سوبەهی دێ سەرەدانا {o} کەت.'),
+  ('Der Lehrer fragt ___.', 'مامۆستا پرسیارێ ژ {o} دکەت.'),
   ('Safin sieht ___ im Park.', 'سەفین {o} ل پارکێ دبینیت.'),
-  ('Die Kinder suchen ___.', 'زارۆک ل {o} دگەڕێن.'),
+  ('Die Kinder suchen ___.', 'زارۆک ل {o} دگەڕن.'),
   ('Mama ruft ___ heute an.', 'دایک ئەڤرۆ تەلەفۆنێ بۆ {o} دکەت.'),
 ];
 const _datT = [
@@ -192,7 +192,7 @@ List<PronounQ> germanPronounQuestions(int tier, int count, [Random? rnd]) {
   var guard = 0;
   while (out.length < count && guard++ < count * 10) {
     // ١) هەر کۆرسەک: ئێک پرسیار ب ich/du/Sie … (د هەمی قۆناغان دا)
-    // ٢) پاشان: ٦٠٪ ئاستێ نوکە، ٤٠٪ ئاستەکێ بەری
+    // ٢) پاشی: ٦٠٪ ئاستێ نوکە، ٤٠٪ ئاستەکێ بەری
     final t = out.isEmpty ? min(tier, 2) : ((tier > 0 && r.nextDouble() < 0.4) ? r.nextInt(tier) : tier);
     final q = switch (t) {
       >= 5 => _objQ(r, true),
@@ -224,7 +224,7 @@ const _enVerbs = [
   _EnVerb('live', ['live', 'live', 'lives', 'live', 'live'], 'in Duhok',
       ['ل دهۆکێ دژیم', 'ل دهۆکێ دژی', 'ل دهۆکێ دژیت', 'ل دهۆکێ دژین', 'ل دهۆکێ دژین', 'ل دهۆکێ دژین']),
   _EnVerb('drink', ['drink', 'drink', 'drinks', 'drink', 'drink'], 'tea',
-      ['چایێ ڤەدخۆم', 'چایێ ڤەدخۆی', 'چایێ ڤەدخوت', 'چایێ ڤەدخۆین', 'چایێ ڤەدخۆن', 'چایێ ڤەدخۆن']),
+      ['چایێ ڤەدخۆم', 'چایێ ڤەدخۆی', 'چایێ ڤەدخۆت', 'چایێ ڤەدخۆین', 'چایێ ڤەدخۆن', 'چایێ ڤەدخۆن']),
 ];
 const _enFormIdx = [0, 1, 2, 2, 3, 4];
 

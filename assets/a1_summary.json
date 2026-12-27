@@ -44,7 +44,7 @@
    "#FF9600"
   ],
   "N": [
-   "نەرێ",
+   "نەرێنی",
    "Negation",
    "#FF4B91"
   ],
@@ -73,8 +73,8 @@
    ],
    "table": {
     "head": [
-     "جهـ ١",
-     "جهـ ٢ (کار)",
+     "جه ١",
+     "جه ٢ (کار)",
      "پاشماوە"
     ],
     "rows": [
@@ -142,7 +142,7 @@
     },
     {
      "de": "Am Montag fahre ich mit dem Bus zur Arbeit.",
-     "ku": "دووشەمبێ ئەز ب پاسێ دچمە سەر کاری.",
+     "ku": "دووشەمبیێ ئەز ب پاسێ دچمە سەر کاری.",
      "parts": [
       [
        "Am Montag",
@@ -215,7 +215,7 @@
     },
     {
      "de": "Im Sommer besuchen wir unsere Oma.",
-     "ku": "ل هاڤینێ ئەم سەرا داپیرا خۆ ددەین.",
+     "ku": "ل هاڤینێ ئەم سەرەدانا داپیرا خۆ دکەین.",
      "parts": [
       [
        "Im Sommer",
@@ -244,9 +244,9 @@
    "title": "پرسیار: W-Fragen و پرسیارێن بەلێ/نە",
    "de": "W-Fragen und Ja/Nein-Fragen",
    "rules": [
-    "**پرسیارا W:** پەیڤا پرسیارێ ل جهێ ١، **کار ل جهێ ٢**، پاشان بکەر.",
-    "**پرسیارا بەلێ/نە:** **کار ل جهێ ئێکێ** دهێت، پاشان بکەر.",
-    "بەرسڤا پرسیارێن نەرێ ب **Doch** دهێتە دان (نە ب Ja): Kommst du nicht? – Doch!"
+    "**پرسیارا W:** پەیڤا پرسیارێ ل جهێ ١، **کار ل جهێ ٢**، پاشی بکەر.",
+    "**پرسیارا بەلێ/نە:** **کار ل جهێ ئێکێ** دهێت، پاشی بکەر.",
+    "بەرسڤا پرسیارێن نەرێنی ب **Doch** دهێتە دان (نە ب Ja): Kommst du nicht? – Doch!"
    ],
    "table": {
     "head": [
@@ -267,17 +267,17 @@
      ],
      [
       "Wo?",
-      "ل کیرێ؟",
+      "ل کیڤە؟",
       "Wo wohnst du?"
      ],
      [
       "Woher?",
-      "ژ کیرێ؟",
+      "ژ کیڤە؟",
       "Woher kommst du?"
      ],
      [
       "Wohin?",
-      "بۆ کیرێ؟",
+      "بۆ کیڤە؟",
       "Wohin gehst du?"
      ],
      [
@@ -305,7 +305,7 @@
    "examples": [
     {
      "de": "Woher kommst du?",
-     "ku": "تو ژ کیرێ یی؟",
+     "ku": "تو ژ کیڤە یی؟",
      "parts": [
       [
        "Woher",
@@ -362,7 +362,7 @@
    "more": [
     {
      "de": "Was machst du am Wochenende?",
-     "ku": "تو دویماهیا هەفتیێ چ دکەی؟",
+     "ku": "تو دووماهیا حەفتیێ چ دکەی؟",
      "parts": [
       [
        "Was",
@@ -384,7 +384,7 @@
     },
     {
      "de": "Wo wohnt deine Familie?",
-     "ku": "خێزانا تە ل کیڤە دژیت؟",
+     "ku": "مالباتا تە ل کیڤە دژیت؟",
      "parts": [
       [
        "Wo",
@@ -428,7 +428,7 @@
    "id": "sein-haben",
    "emoji": "👤",
    "color": "#58CC02",
-   "title": "جێناڤ + sein و haben",
+   "title": "جهێناڤ + sein و haben",
    "de": "Personalpronomen, sein und haben",
    "rules": [
     "**sein** = بوون (ئەز ... مە) · **haben** = هەبوون (... یا من هەیە).",
@@ -437,7 +437,7 @@
    ],
    "table": {
     "head": [
-     "جێناڤ",
+     "جهێناڤ",
      "رامان",
      "sein",
      "haben"
@@ -520,7 +520,7 @@
     },
     {
      "de": "Sind Sie Frau Samad?",
-     "ku": "هوین خاتوو سەمەدن؟",
+     "ku": "هوین خاتوون سەمەدن؟",
      "parts": [
       [
        "Sind",
@@ -611,9 +611,9 @@
    "de": "Konjugation im Präsens",
    "rules": [
     "رەگێ کاری = کار بێ **-en**: wohn-en ➔ wohn.",
-    "دویماهیک: **-e · -st · -t · -en · -t · -en**.",
+    "دووماهیک: **-e · -st · -t · -en · -t · -en**.",
     "هندەک کار دەنگا خۆ دگوهۆڕن تنێ دگەل **du** و **er/sie/es**: e➔i (essen: du isst)، e➔ie (sehen: du siehst)، a➔ä (fahren: du fährst).",
-    "رەگ ب -t/-d دوماهی بهێت ➔ e زێدە دبیت: arbeiten ➔ du arbeit**e**st، er arbeit**e**t."
+    "رەگ ب -t/-d دووماهی بهێت ➔ e زێدە دبیت: arbeiten ➔ du arbeit**e**st، er arbeit**e**t."
    ],
    "table": {
     "head": [
@@ -750,7 +750,7 @@
     },
     {
      "de": "Liest du jeden Tag?",
-     "ku": "ئەرێ تو هەر ڕۆژ دخوینی؟",
+     "ku": "ئەرێ تو هەر رۆژ دخوینی؟",
      "parts": [
       [
        "Liest",
@@ -776,7 +776,7 @@
    "de": "Artikel",
    "rules": [
     "هەر ناڤەک ئارتیکلا خۆ هەیە: **der** (نێر) · **die** (مێ) · **das** (بێلایەن). د کۆ دا هەردەم **die**.",
-    "**ein / eine** = ئێک (نەدیار). **kein / keine** = چ ... نینە (نەرێیا ein).",
+    "**ein / eine** = ئێک (نەدیار). **kein / keine** = چ ... نینە (نەرێنییا ein).",
     "ناڤ هەردەم ب **پیتا مەزن** دهێنە نڤیسین.",
     "یاسایێن هاریکار: -ung, -heit, -keit, -ion ➔ **die** · -chen, -lein ➔ **das** · رۆژ و هەیڤ ➔ **der**."
    ],
@@ -804,7 +804,7 @@
       "– Bücher"
      ],
      [
-      "نەرێ",
+      "نەرێنی",
       "kein Tisch",
       "keine Lampe",
       "kein Buch",
@@ -988,7 +988,7 @@
     },
     {
      "de": "Das Geschenk ist für den Vater.",
-     "ku": "دیاری بۆ بابی یە.",
+     "ku": "دیاری بۆ بابییە.",
      "parts": [
       [
        "Das Geschenk",
@@ -1009,7 +1009,7 @@
    "more": [
     {
      "de": "Er trinkt einen Kaffee.",
-     "ku": "ئەو قەهوەکێ ڤەدخوت.",
+     "ku": "ئەو قەهوەکێ ڤەدخۆت.",
      "parts": [
       [
        "Er",
@@ -1045,7 +1045,7 @@
     },
     {
      "de": "Morgen kaufe ich eine Jacke.",
-     "ku": "سوبەهی ئەز جاکێتەکێ دکڕم.",
+     "ku": "سوبەهی ئەز چاکێتەکێ دکڕم.",
      "parts": [
       [
        "Morgen",
@@ -1125,7 +1125,7 @@
     },
     {
      "de": "Er geht zum Arzt.",
-     "ku": "ئەو دچیتە نک دختۆری.",
+     "ku": "ئەو دچیتە نک دکتۆری.",
      "parts": [
       [
        "Er",
@@ -1164,11 +1164,11 @@
      ]
     }
    ],
-   "tip": "دوو بەرکار: پێشی داتیڤ (کەس)، پاشان ئاکوزاتیڤ (تشت): Ich gebe **dem Kind** **einen Apfel**.",
+   "tip": "دوو بەرکار: پێشی داتیڤ (کەس)، پاشی ئاکوزاتیڤ (تشت): Ich gebe **dem Kind** **einen Apfel**.",
    "more": [
     {
      "de": "Sie wohnt bei ihrer Tante.",
-     "ku": "ئەو ل دەڤ خالەتا خۆ دژیت.",
+     "ku": "ئەو ل دەڤ مەتا خۆ دژیت.",
      "parts": [
       [
        "Sie",
@@ -1234,7 +1234,7 @@
    "de": "Possessivartikel",
    "rules": [
     "mein (یێ من) · dein (یێ تە) · sein (یێ وی) · ihr (یێ وێ) · unser (یێ مە) · euer (یێ هەوە) · ihr/Ihr (یێ وان / یێ هەوە).",
-    "دویماهی وەکی **ein/kein** دهێت: mein Vater · mein**e** Mutter · mein Kind · mein**e** Eltern.",
+    "دووماهی وەکی **ein/kein** دهێت: mein Vater · mein**e** Mutter · mein Kind · mein**e** Eltern.",
     "د ئاکوزاتیڤ دا نێر: mein**en** Vater · د داتیڤ دا: mit mein**em** Vater / mein**er** Mutter."
    ],
    "table": {
@@ -1373,12 +1373,12 @@
    "id": "negation",
    "emoji": "🚫",
    "color": "#FF4B4B",
-   "title": "نەرێ: nicht یان kein؟",
+   "title": "نەرێنی: nicht یان kein؟",
    "de": "Negation: nicht oder kein",
    "rules": [
     "**kein** بۆ ناڤێن ب ein یان بێ ئارتیکل: Ich habe ein Auto ➔ Ich habe **kein** Auto.",
-    "**nicht** بۆ کار، ئاوەلناڤ، ناڤێن ب der/die/das، و ناڤێن تایبەت: Ich komme **nicht**.",
-    "nicht ب گشتی دچیتە **دووماهیا رستێ** یان بەری وێ پارچا کو نەرێ دبیت: Das ist **nicht** teuer."
+    "**nicht** بۆ کار، سالۆخ، ناڤێن ب der/die/das، و ناڤێن تایبەت: Ich komme **nicht**.",
+    "nicht ب گشتی دچیتە **دووماهیا رستێ** یان بەری وێ پارچا کو نەرێنی دبیت: Das ist **nicht** teuer."
    ],
    "table": null,
    "examples": [
@@ -1406,7 +1406,7 @@
     },
     {
      "de": "Er kommt heute nicht.",
-     "ku": "ئەو ئەڤرۆ نائێت.",
+     "ku": "ئەو ئەڤرۆ ناهێت.",
      "parts": [
       [
        "Er",
@@ -1700,7 +1700,7 @@
     },
     {
      "de": "Darf ich hier sitzen?",
-     "ku": "ئەرێ دەستوور هەیە ئەز ل ڤێرە ڕوینم؟",
+     "ku": "ئەرێ دەستوور هەیە ئەز ل ڤێرێ روونم؟",
      "parts": [
       [
        "Darf",
@@ -1759,7 +1759,7 @@
     },
     {
      "de": "Am Samstag kaufe ich im Supermarkt ein.",
-     "ku": "شەمبیێ ئەز ل سووپەرمارکێتێ بازاڕی دکەم.",
+     "ku": "شەمبیێ ئەز ل سوپەرمارکێتێ بازاری دکەم.",
      "parts": [
       [
        "Am Samstag",
@@ -2000,7 +2000,7 @@
    "more": [
     {
      "de": "Wir haben gestern Fußball gespielt.",
-     "ku": "مە دوهی تەپا پێ یاری کر.",
+     "ku": "مە دوهی تۆپا پێ یاری کر.",
      "parts": [
       [
        "Wir",
@@ -2108,7 +2108,7 @@
     },
     {
      "de": "Nehmen Sie bitte Platz!",
-     "ku": "هیڤییە روینە!",
+     "ku": "هیڤییە روونە!",
      "parts": [
       [
        "Nehmen",
@@ -2221,7 +2221,7 @@
     },
     {
      "de": "Am Montag beginnt der Kurs um neun Uhr.",
-     "ku": "دووشەمبێ خول دەمژمێر نەهـ دەستپێدکەت.",
+     "ku": "دووشەمبیێ خول دەمژمێر نەه دەستپێدکەت.",
      "parts": [
       [
        "Am Montag",
@@ -2246,7 +2246,7 @@
    "more": [
     {
      "de": "Im Winter ist es kalt.",
-     "ku": "ل زستانێ هەوا سارە.",
+     "ku": "ل زڤستانێ هەوا سارە.",
      "parts": [
       [
        "Im Winter",
@@ -2286,7 +2286,7 @@
     },
     {
      "de": "Um zehn Uhr schläft das Kind.",
-     "ku": "دەمژمێر دەهـ زارۆک دنڤیت.",
+     "ku": "دەمژمێر دەه زارۆک دنڤیت.",
      "parts": [
       [
        "Um zehn Uhr",
@@ -2311,8 +2311,8 @@
    "title": "جه: Wo? (داتیڤ) · Wohin? (ئاکوزاتیڤ)",
    "de": "Lokale Präpositionen",
    "rules": [
-    "**Wo?** (ل کیرێ؟ — جه، بێ لڤین) ➔ **داتیڤ**: Ich bin **im** Park.",
-    "**Wohin?** (بۆ کیرێ؟ — لڤین) ➔ **ئاکوزاتیڤ**: Ich gehe **in den** Park.",
+    "**Wo?** (ل کیڤە؟ — جه، بێ لڤین) ➔ **داتیڤ**: Ich bin **im** Park.",
+    "**Wohin?** (بۆ کیڤە؟ — لڤین) ➔ **ئاکوزاتیڤ**: Ich gehe **in den** Park.",
     "ئامرازێن دوو-لایەنە: in, an, auf, unter, über, vor, hinter, neben, zwischen.",
     "**nach** + باژێڕ/وەلات (بێ ئارتیکل): nach Berlin · **zu** + کەس/جه: zum Arzt · **in** + وەلات ب ئارتیکل: in die Türkei."
    ],
@@ -2444,7 +2444,7 @@
    "id": "pronomen",
    "emoji": "🙋",
    "color": "#1CB0F6",
-   "title": "جێناڤ د ئاکوزاتیڤ و داتیڤ دا",
+   "title": "جهێناڤ د ئاکوزاتیڤ و داتیڤ دا",
    "de": "Personalpronomen im Akkusativ und Dativ",
    "rules": [
     "Akkusativ: mich · dich · ihn · sie · es · uns · euch · sie/Sie.",
@@ -2538,7 +2538,7 @@
     },
     {
      "de": "Die Jacke gefällt mir.",
-     "ku": "جاکێت ب دلێ منە.",
+     "ku": "چاکێت ب دلێ منە.",
      "parts": [
       [
        "Die Jacke",
@@ -2633,7 +2633,7 @@
    "de": "Konnektoren (Position 0)",
    "rules": [
     "ئەڤ پێنج گرێدەک **ل جهێ ٠** نە: رێزبەندیا رستا دووێ **ناگوهۆڕن** (کار هەر ل جهێ ٢).",
-    "**und** و · **aber** بەلێ · **oder** یان · **denn** چونکی · **sondern** بەلکو (پشتی نەرێ)."
+    "**und** و · **aber** بەلێ · **oder** یان · **denn** چونکی · **sondern** بەلکو (پشتی نەرێنی)."
    ],
    "table": null,
    "examples": [
@@ -2714,7 +2714,7 @@
    "more": [
     {
      "de": "Ich trinke Tee und er trinkt Kaffee.",
-     "ku": "ئەز چایێ ڤەدخۆم و ئەو قەهوێ ڤەدخوت.",
+     "ku": "ئەز چایێ ڤەدخۆم و ئەو قەهوێ ڤەدخۆت.",
      "parts": [
       [
        "Ich",
@@ -2816,7 +2816,7 @@
    "de": "Vorlieben ausdrücken",
    "rules": [
     "کار + **gern** = حەز دکەم: Ich schwimme **gern**.",
-    "**lieber** = پتر حەز دکەم · **am liebsten** = ژ هەمیان پتر.",
+    "**lieber** = پتر حەز دکەم · **am liebsten** = ژ هەمییان پتر.",
     "**nicht gern** = حەز ناکەم: Ich koche **nicht gern**.",
     "بەراوردکرن: gut ➔ **besser** ➔ am besten · viel ➔ **mehr** ➔ am meisten · groß ➔ **größer** als …"
    ],
@@ -2883,7 +2883,7 @@
    "more": [
     {
      "de": "Ich spiele gern Fußball.",
-     "ku": "ئەز حەز ژ یاریا تەپا پێ دکەم.",
+     "ku": "ئەز حەز ژ یاریا تۆپا پێ دکەم.",
      "parts": [
       [
        "Ich",

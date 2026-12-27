@@ -11,19 +11,19 @@ import 'services/theme_service.dart';
 import 'ui.dart';
 
 /// 🖥️ شاشەیێن مەزن (لاپتۆپ، کۆمپیوتەر، iPad ب پانی):
-/// ئەپ د ستوونەکا رێک دا ل ناڤەراستێ دمینیت (نە درێژکری)، مینیو ل لایەکی و پێشکەفتن ل لایێ دی.
+/// ئەپ د ستوونەکا رێک دا ل ناڤەڕاستێ دمینیت (نە درێژکری)، مێنیو ل لایەکی و پێشکەفتن ل لایێ دی.
 /// ل سەر مۆبایلێ چ تشت ناگوهۆڕیت.
 const _wideFrom = 700.0; // ژ ڤێ پانیێ پێدا
 const _colW = 540.0; // پانیا ئەپێ (یەکەیێن لۆجیکی)
 const _sideW = 270.0;
 
-/// تابا نوکە یا سەرەکی (مینیویا خوارێ و مینیویا لایەکی هەمان ژمارێ ب کار دئینن)
+/// تابا نوکە یا سەرەکی (مێنیویا خوارێ و مێنیویا لایەکی هەمان ژمارێ ب کار دئینن)
 final ValueNotifier<int> homeTab = ValueNotifier(0);
 
 /// ئایا شاشا سەرەکی یا ڤەکرییە؟
 final ValueNotifier<int> homeAlive = ValueNotifier(0);
 
-/// هەژمارا پەڕێن ڤەکری — پتر ژ ١: وانەیەک یان دیالۆگەک ڤەکرییە ➔ مینیویا لایەکی دهێتە گرتن
+/// هەژمارا پەڕێن ڤەکری — پتر ژ ١: وانەیەک یان دیالۆگەک ڤەکرییە ➔ مێنیویا لایەکی دهێتە گرتن
 final ValueNotifier<int> _routes = ValueNotifier(0);
 
 void _later(VoidCallback f) => SchedulerBinding.instance.addPostFrameCallback((_) => f());
@@ -44,14 +44,14 @@ class RouteCounter extends NavigatorObserver {
   void didRemove(Route<dynamic> route, Route<dynamic>? previousRoute) => _add(-1);
 }
 
-/// ل کۆمپیوتەری لیستێن لایەکی ب ماوسی ژی دهێنە ڕاکێشان
+/// ل کۆمپیوتەری لیستێن لایەکی ب ماوسی ژی دهێنە راکێشان
 class AspScroll extends MaterialScrollBehavior {
   const AspScroll();
   @override
   Set<PointerDeviceKind> get dragDevices => PointerDeviceKind.values.toSet();
 }
 
-/// ئایا مینیویا لایەکی دیارە؟ (هنگێ یا خوارێ ناهێتە نیشاندان)
+/// ئایا مێنیویا لایەکی دیارە؟ (هنگێ یا خوارێ ناهێتە نیشاندان)
 class WideInfo extends InheritedWidget {
   final bool side;
   const WideInfo({super.key, required this.side, required super.child});
@@ -124,7 +124,7 @@ class WideShell extends StatelessWidget {
   }
 }
 
-/// لایێ دەستپێکێ / دوماهیێ ل دویف ئاراستەیا زمانی، نێزیکی ستوونێ
+/// لایێ دەستپێکێ / دووماهیێ ل دویف ئاراستەیا زمانی، نێزیکی ستوونێ
 class _Side extends StatelessWidget {
   final bool rtl, start;
   final double top, bottom, gap;
@@ -165,7 +165,7 @@ class _Scaled extends StatelessWidget {
       );
 }
 
-/// تابێن سەرەکی — ئێک جه بۆ مینیویا خوارێ و یا لایەکی
+/// تابێن سەرەکی — ئێک جه بۆ مێنیویا خوارێ و یا لایەکی
 List<(IconData, String)> homeTabs() {
   final n = ProgressService.instance.nativeLang;
   return [

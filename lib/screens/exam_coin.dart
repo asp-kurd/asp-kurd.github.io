@@ -12,7 +12,7 @@ import '../ui.dart';
 import 'widgets/reward_fx.dart';
 
 /// 🪙 ل بن هەر ئەزموونەکێ: پشتی تەمامکرنا ئەزموونێ، دیناردەک دیار دبیت.
-/// ئێک پرسیارا کەمەکێ زەحمەتتر · ٣ هەولدان · دروست ➔ ١٠ دینار · پاشان نامینیت.
+/// ئێک پرسیارا کەمەکێ زەحمەتتر · ٣ هەولدان · دروست ➔ ١٠ دینار · پاشی نامینیت.
 class ExamCoinNode extends StatefulWidget {
   final String examId; // بۆ نموونە lek_3
   final int section;
@@ -153,7 +153,7 @@ class _ExamCoinNodeState extends State<ExamCoinNode> with SingleTickerProviderSt
                     Text(
                       won
                           ? tr(n, '🎉 دروستە! +${RewardsService.examCoinReward} دینار', '🎉 Richtig! +${RewardsService.examCoinReward} Dinar', '🎉 Correct! +${RewardsService.examCoinReward} dinars')
-                          : tr(n, 'ئەڤ جارە نەبوو — بەرسڤا دروست ب کەسکی یە', 'Leider nicht – die richtige Antwort ist grün',
+                          : tr(n, 'ئەڤ جارە نەبوو — بەرسڤا دروست ب کەسکییە', 'Leider nicht – die richtige Antwort ist grün',
                               'Not this time – the right answer is green'),
                       textAlign: TextAlign.center,
                       style: TextStyle(fontWeight: FontWeight.bold, color: won ? AppColors.green : AppColors.red),

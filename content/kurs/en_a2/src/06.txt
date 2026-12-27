@@ -7,14 +7,14 @@ t پەیڤ; بۆ; نموونە; رامان
  that; هەردووکان; the {film~movie} that we saw; فیلمێ مە دیتی
  where; جهان; the town where I was born; باژێڕێ ئەز لێ ژدایکبووی
 b That's|the woman|*who|helped me. = ئەڤە ئەو ژنە یا هاریکاریا من کری.
-r د کوردی دا «یێ / یا»: the man **who** called = زەلامێ تەلەفۆن کری. جێناڤ دووبارە نابیت: نە the man who he called
+r د کوردی دا «یێ / یا»: the man **who** called = زەلامێ تەلەفۆن کری. جهێناڤ دووبارە نابیت: نە the man who he called
 ! ئەگەر پشتی who / which / that کەسەکێ دی بهێت، دشێی نەبێژی: the {film~movie} (that) **we** saw. بەلێ ئەگەر کار ئێکسەر بهێت، پێدڤییە: the man **who called**.
 s A vegetarian is a person who doesn't eat meat. | ڤیجیتێرین کەسەکە یێ گۆشتی نەخۆت.
 s This is the restaurant where we met. | ئەڤە ئەو رێستۆرانە یا ئەم لێ ئێکدو دیتین.
 s Have you seen the keys that were on the table? | تە ئەو کلیل دیتینە یێن ل سەر مێزێ؟
 == پەیڤەکێ شرۆڤە بکە | Explaining words
 p دەمێ پەیڤەک د بیرا تە دا نینە، ب رستەکێ بێژە:
-t نموونە; چیە؟
+t نموونە; چییە؟
  It's a thing that you use for cutting paper.; scissors (مەقەس)
  It's a person who repairs cars.; a mechanic (میکانیک)
  It's a place where you borrow books.; a library (پەرتووکخانە)
@@ -28,7 +28,7 @@ w a kind of | جۆرەک ژ | e:🧩
 d
  Dilin: Who's the girl who's talking to Metin? | ئەو کچا دگەل مەتینی دئاخڤیت کییە؟
  Samad: That's Huda. She's the one who works at the library. | ئەوە هودا. ئەوە یا ل پەرتووکخانێ کار دکەت.
- Dilin: And what's that thing that she's holding? | و ئەو چیە یا ب دەستێ وێ ڤە؟
+ Dilin: And what's that thing that she's holding? | و ئەو چییە یا ب دەستێ وێ ڤە؟
  Samad: It's a cake which she made for Metin's birthday. | کێکەکە یا وێ بۆ رۆژبوونا مەتینی چێکری.
 x sel The woman ___ lives upstairs is a doctor. | which | *who | where
 x sel This is the house ___ I was born. | that | which | *where
@@ -66,11 +66,11 @@ t پارچە; نموونە; رامان
  -able; wash ➔ washable; دشێت بهێتە شویشتن
  -y; rain ➔ rainy; ب باران
 r -ful = تژی (careful = ب هشیاری)، -less = بێ (careless = بێ هشیاری). -ful بتنێ ب ئێک l.
-== پەیڤێن دو پارچەیی | Compound nouns
+== پەیڤێن دوو پارچەیی | Compound nouns
 p پەیڤا **دووماهیێ** سەرەکییە: a **bookshop** = دکانەک (shop) بۆ پەرتووکان. a **shop window** = پەنجەرەک یا دکانێ.
 t پارچە; پەیڤ; رامان
  tooth + brush; toothbrush; فرچا ددانان
- hair + dresser; hairdresser; سەرتاش
+ hair + dresser; hairdresser; سەرتراش
  sun + glasses; sunglasses; چاڤکێن رۆژێ
  bus + stop; bus stop; راوەستگەها پاسێ
 w impossible | نەگونجای، مەحال | e:🚫
@@ -83,7 +83,7 @@ w a visitor | سەرەدانکەر | e:👋
 s Smoking is unhealthy. | جگارەکێشان نەساخلەمە.
 s Thank you, you've been very helpful. | سوپاس، تە گەلەک هاریکاریا من کر.
 s Nothing is impossible! | چ تشت مەحال نینە!
-z One of the longest words in English is only used in medicine and has forty-five letters. But don't worry, nobody uses it! Most long words are easy if you know the parts. Look at "unforgettable": un (not) + forget + able (can). So an unforgettable day is a day that you can't forget. Now you can understand hundreds of new words without a dictionary! | ئێک ژ درێژترین پەیڤێن ئینگلیزی بتنێ د نۆژداریێ دا دهێتە ب کار ئینان و چل و پێنج پیت هەنە. بەلێ خەما نەخۆ، کەس ب کار نائینیت! پتریا پەیڤێن درێژ ب ساناهینە ئەگەر پارچان بزانی. سەحکە unforgettable: ئان (نە) + ژبیرکرن + شیان. کەواتە رۆژەکا unforgettable رۆژەکە یا نەشێی ژ بیر بکەی. نوکە دشێی سەدان پەیڤێن نوو بێ فەرهەنگ تێبگەهی!
+z One of the longest words in English is only used in medicine and has forty-five letters. But don't worry, nobody uses it! Most long words are easy if you know the parts. Look at "unforgettable": un (not) + forget + able (can). So an unforgettable day is a day that you can't forget. Now you can understand hundreds of new words without a dictionary! | ئێک ژ درێژترین پەیڤێن ئینگلیزی بتنێ د نوژداریێ دا دهێتە ب کار ئینان و چل و پێنج پیت هەنە. بەلێ خەما نەخۆ، کەس ب کار نائینیت! پتریا پەیڤێن درێژ ب ساناهینە ئەگەر پارچان بزانی. سەحکە unforgettable: ئان (نە) + ژبیرکرن + شیان. ڤێجا رۆژەکا unforgettable رۆژەکە یا نەشێی ژ بیر بکەی. نوکە دشێی سەدان پەیڤێن نوو بێ فەرهەنگ تێبگەهی!
 x sel What does "unforgettable" mean? | You can forget it. | *You can't forget it. | You must forget it.
 x sel happy ➔ | dishappy | inhappy | *unhappy
 x sel A person who paints is an ___. | arter | *artist | artor
@@ -129,11 +129,11 @@ t ئینگلیزی; رامان
  I'd like to send this parcel to Iraq.; من دڤێت ڤێ پاکێتێ بهنێرمە ئیراقێ.
  How long does it take?; چەند ڤەدکێشیت؟
  Could you weigh it, please?; دشێی کێش بکەی، ژ کەرەما خۆ؟
- Two stamps, please.; دو پوول، ژ کەرەما خۆ.
+ Two stamps, please.; دوو پوول، ژ کەرەما خۆ.
 d
  Clerk: Next, please! | یێ بهێت، ژ کەرەما خۆ!
  Dilhin: Hello. I'd like to send this parcel to Duhok. | سلاڤ. من دڤێت ڤێ پاکێتێ بهنێرمە دهۆکێ.
- Clerk: Could you put it here? It's two kilos. What's in it? | دشێی دانیە ڤێرێ؟ دو کیلۆیە. چ تێدایە؟
+ Clerk: Could you put it here? It's two kilos. What's in it? | دشێی دانییە ڤێرێ؟ دوو کیلۆیە. چ تێدایە؟
  Dilhin: Clothes for my sister's baby. | جل بۆ زارۆکێ خویشکا من.
  Clerk: That'll be {£28.40~$46}. It takes about ten days. | دبیتە {٢٨.٤٠ پاوند~٤٦ دۆلار}. نێزیکی دەه رۆژان ڤەدکێشیت.
  Dilhin: Can I pay by card? | دشێم ب کارتێ بدەم؟
@@ -172,15 +172,15 @@ t بۆ چ؟; رستە
  پێشنیار; Why don't we meet on Saturday?
  دووماهی; I look forward to hearing from you.
 ! I look forward to hear**ing** from you: پشتی look forward to هەردەم -ing!
-z Hi Dilin, thanks for inviting me to your birthday party! I'm really sorry, but I can't come on Saturday because I have to work. Why don't we meet on Sunday? We could have breakfast together. I've already bought you a little present! Love, Bnar | سلاڤ دلین، سوپاس کو تە ئەز بۆ ئاهەنگا رۆژبوونا خۆ داخواز کرم! گەلەک ببوورە، بەلێ رۆژا شەمبی نەشێم بهێم چونکی دڤێت کار بکەم. بۆچی ئێکشەمبی ئێکدو نەبینین؟ دشێین پێکڤە تێشتێ بخۆین. من هەر نوکە دیاریەکا بچویک بۆ تە کڕییە! ب خۆشەویستی، بنار
-z Dear Sir or Madam, I am writing to ask about your English course. I would like to know when the next course starts and how much it costs. Could you also tell me if there are classes in the evening? I work until five o'clock. I look forward to hearing from you. Kind regards, Samad Koçer | بەڕێزان، ئەز دنڤیسم دا ل سەر کۆرسا هەوە یا ئینگلیزی بپرسم. من دڤێت بزانم کا کۆرسا بهێت کەنگی دەست پێ دکەت و بهایێ وێ چەندە. هەروەسا دشێن بێژنە من کا ئێڤاران دەرس هەنە؟ ئەز هەتا دەمژمێر پێنجێ کار دکەم. ئەز ل هیڤیا بەرسڤا هەوەمە. ب رێزڤە، سەمەد کۆچەر
+z Hi Dilin, thanks for inviting me to your birthday party! I'm really sorry, but I can't come on Saturday because I have to work. Why don't we meet on Sunday? We could have breakfast together. I've already bought you a little present! Love, Bnar | سلاڤ دلین، سوپاس کو تە ئەز بۆ ئاهەنگا رۆژبوونا خۆ داخواز کرم! گەلەک ببوورە، بەلێ رۆژا شەمبی نەشێم بهێم چونکی دڤێت کار بکەم. بۆچی ئێکشەمبی ئێکدو نەبینین؟ دشێین پێکڤە تێشتێ بخۆین. من هەر نوکە دیاریەکا بچووک بۆ تە کڕییە! ب خۆشەویستی، بنار
+z Dear Sir or Madam, I am writing to ask about your English course. I would like to know when the next course starts and how much it costs. Could you also tell me if there are classes in the evening? I work until five o'clock. I look forward to hearing from you. Kind regards, Samad Koçer | بەڕێزان، ئەز دنڤیسم دا ل سەر کۆرسا هەوە یا ئینگلیزی بپرسم. من دڤێت بزانم کا کۆرسا بهێت کەنگی دەستپێدکەت و بهایێ وێ چەندە. هەروەسا دشێن بێژنە من کا ئێڤاران دەرس هەنە؟ ئەز هەتا دەمژمێر پێنجێ کار دکەم. ئەز ل هیڤیا بەرسڤا هەوەمە. ب رێزڤە، سەمەد کۆچەر
 w a subject line | بابەتێ ئیمەیلێ | v:envelope
 w an attachment | پێڤەکری | e:🗂
 w reply | بەرسڤدان | e:💬
 w unfortunately | مخابن | e:😔
 w a birthday party | ئاهەنگا رۆژبوونێ | v:birthdaycake
 w look forward to | ب کەیف ل هیڤیێ بوون | e:😄
-i د ئەزموونا A2 Key دا دو کارێن نڤیسینێ هەنە: ئیمەیلەک (٢٥ پەیڤ یان پتر) کو بەرسڤا سێ خالان بدەت، و چیرۆکەکا کورت (٣٥ پەیڤ یان پتر) ل سەر سێ وێنەیان. هەر سێ خالان بنڤیسە!
+i د ئەزموونا A2 Key دا دوو کارێن نڤیسینێ هەنە: ئیمەیلەک (٢٥ پەیڤ یان پتر) کو بەرسڤا سێ خالان بدەت، و چیرۆکەکا کورت (٣٥ پەیڤ یان پتر) ل سەر سێ وێنەیان. هەر سێ خالان بنڤیسە!
 x sel نامە بۆ کەسەکێ تو نانیاسی: | Hi there, | *Dear Sir or Madam, | Love,
 x sel Why can't Bnar come? | {She's ill.~She's sick.} | *She has to work. | She has no present.
 x sel What does Samad want to know? | *if there are evening classes | where the school is | who the teacher is
@@ -200,7 +200,7 @@ x de سوپاس بۆ ئیمەیلا تە. = Thank you for your email. / Thanks f
 > ئەزموونەکا نموونەیی یا A2 ب هەر چار بەشان تەمام بکەی
 p ئەڤ ئەزموونە ب شێوازێ ئەزموونێن A2 هاتییە چێکرن: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە (نێزیکی ٧٥ خولەکان) و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
 == بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Listening
-p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
+p QR سکان بکە و دوو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
 h Attention, please. The nine fifteen train to {Bristol~Boston} is delayed by thirty minutes because of an accident. Passengers can take the bus from outside the station.
 h Hi Huda, it's Dilin. I'm sorry, but I can't go swimming tomorrow because my daughter has a {temperature~fever}. Are you free on Thursday? Call me back!
 h Hello, this is Doctor Hill's office. We are closed from the first to the fifteenth of August. If you need a doctor, please call Doctor Brown in Park Street.
@@ -223,16 +223,16 @@ x sel 10. The {neighbours~neighbors} must bring food to the party. | true | *fal
 == بەشێ ٣: نڤیسین (٢٥ خال) | Writing
 p **ئا) ئیمەیلەکا کورت (٢٥–٣٥ پەیڤ).** تو نەشێی ئەڤرۆ بچیە کۆرسێ. بۆ مامۆستایا خۆ Ms{~.} Klein بنڤیسە: ١) لێبۆرین. ٢) بۆچی؟ ٣) ئەرکێ مالێ (homework) بپرسە.
 wr ئیمەیلا تە: = Dear Ms{~.} Klein,#I'm sorry, but I can't come to class today because I'm {ill~sick}. Could you please send me the homework? I hope I'll feel better tomorrow.#Best wishes,#…
-p **ب) چیرۆکەکا کورت (٣٥–٥٠ پەیڤ).** ب ڤان سێ هزران بنڤیسە: ١) زەلامەک ل پارکێ. ٢) سەیەکێ بچویکێ بەرزەبووی. ٣) خودانێ سەی کەیفخۆشە.
+p **ب) چیرۆکەکا کورت (٣٥–٥٠ پەیڤ).** ب ڤان سێ هزران بنڤیسە: ١) زەلامەک ل پارکێ. ٢) سەیەکێ بچووکێ بەرزەبووی. ٣) خودانێ سەی کەیفخۆشە.
 wr چیرۆکا تە: = Last Sunday a man was walking in the park when he saw a small dog. It was alone and it looked sad.#He asked everybody, but nobody knew the dog. Then he found a phone number on its collar and called.#Ten minutes later a girl came. She was so happy that she started to cry!#…
 t خالدان; خال
- هەر دو دەق، سێ خال هاتینە نڤیسین; ٦ × ٢ = ١٢
+ هەر دوو دەق، سێ خال هاتینە نڤیسین; ٦ × ٢ = ١٢
  دەستپێک و دووماهیا دروست; ٥
  رستە و دەمێن دروست; ٨
 == بەشێ ٤: ئاخفتن (٢٥ خال) | Speaking
 p **ئا) پرسیار و بەرسڤ.** ب دەنگێ بلند بەرسڤێ بدە (٨ خال): work · family · free time · {last holiday~last vacation}.
 p **ب) ل سەر بابەتەکی بئاخڤە (١–٢ خولەک).** Which free-time activities do you like and why? پشتەڤانیا خۆ: sport · reading · music · cooking (٩ خال).
-p **پ) پێکڤە پلان بکەن.** هوین دو هەڤالن و دخوازن دیاریەکێ بکڕن. پێشنیار بکە، رازی ببە یان نە، و دەمەکی دانن (٨ خال).
+p **پ) پێکڤە پلان بکەن.** هوین دوو هەڤالن و دخوازن دیاریەکێ بکڕن. پێشنیار بکە، رازی ببە یان نە، و دەمەکی دانن (٨ خال).
 t بەش; نموونە
  ئا; What did you do on your {last holiday~last vacation}? – I went to the mountains with my family.
  ب; I enjoy cooking because it helps me to relax.

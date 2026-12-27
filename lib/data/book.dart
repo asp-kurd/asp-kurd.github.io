@@ -73,7 +73,7 @@ class BookChapter {
   final List<BookBlock> blocks;
   const BookChapter(this.id, this.part, this.title, this.icon, this.color, this.blocks);
 
-  /// «بەشێ ٥: جێناڤ ...» ➔ («بەشێ ٥»، «جێناڤ ...»)
+  /// «بەشێ ٥: جهێناڤ ...» ➔ («بەشێ ٥»، «جهێناڤ ...»)
   (String, String) get split {
     final i = title.indexOf(':');
     if (i < 0) return ('', bidiFix(title));

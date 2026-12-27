@@ -475,7 +475,7 @@ class _SummaryCardScreenState extends State<SummaryCardScreen> {
 
 
 
-/// 🎯 راهێنان: پەیڤەکا رستێ دیار دبیت ➔ «ل ڤێرە چ کارێ دکەت؟» (بکەر، کار، بەرکار، دەم، جه …)
+/// 🎯 راهێنان: پەیڤەکا رستێ دیار دبیت ➔ «ل ڤێرێ چ کارێ دکەت؟» (بکەر، کار، بەرکار، دەم، جه …)
 class RoleDrill extends StatefulWidget {
   final SumCard card;
   const RoleDrill({super.key, required this.card});
@@ -612,7 +612,7 @@ class _RoleDrillState extends State<RoleDrill> {
           ]),
         ),
         const SizedBox(height: 10),
-        Text('پەیڤا «${e.parts[target].text}» ل ڤێرە چ کارێ دکەت؟',
+        Text('پەیڤا «${e.parts[target].text}» ل ڤێرێ چ کارێ دکەت؟',
             style: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.bold)),
         const SizedBox(height: 10),
         Wrap(spacing: 8, runSpacing: 8, children: [

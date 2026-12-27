@@ -35,7 +35,7 @@ x sel Wer hat wohl Avins Schokolade gegessen? | Avin | niemand | *Poya
 x gap Wenn ich du wäre, ___ ich das nicht tun. = würde
 x gap Wenn ich das gewusst ___, wäre ich geblieben. = hätte
 x gap Wie ___ es mit einem Tee? = wäre
-x gap An deiner ___ würde ich das kaufen. (جهـ) = Stelle
+x gap An deiner ___ würde ich das kaufen. (جه) = Stelle
 x gap Wenn wir ein Auto hätten, ___ wir ans Meer fahren. (können) = könnten
 x match bereuen=پەشیمانبوون; die Entscheidung=بڕیار; die Chance=دەرفەت; unmöglich=نەگونجای
 x ord Wenn|ich|reich|wäre|,|würde|ich|viel|reisen|. | ئەگەر ئەز زەنگین بام، من دا گەلەک گەشتان کەم.
@@ -49,12 +49,12 @@ x de ئەگەر من ئەڤە زانیبا! = Wenn ich das gewusst hätte!
 t رستە; رامان
  Meiner Meinung nach ist das falsch.; ب دیتنا من ئەڤە خەلەتە
  Ich bin der Meinung, dass …; ئەز د وێ باوەرێ دامە کو …
- Ich bin davon überzeugt, dass …; ئەز یێ پشتراستم کو …
+ Ich bin davon überzeugt, dass …; ئەز یێ پشتڕاستم کو …
  Es kommt darauf an.; ل دویف رەوشێیە
  Das sehe ich anders.; ئەز ب رەنگەکێ دی دبینم
  Da stimme ich dir zu.; د ڤێ دا ئەز دگەل تەمە
 r Meiner Meinung nach + **کار** ل جهێ دووێ: Meiner Meinung nach **sollten** Kinder draußen spielen. (نە: …nach, dass)
-== دو لایەن | Vor- und Nachteile
+== دوو لایەن | Vor- und Nachteile
 t پەیڤ; رامان
  einerseits … andererseits; ژ لایەکی … ژ لایێ دی
  Ein Vorteil ist, dass …; لایەنەکێ باش ئەوە کو …
@@ -109,7 +109,7 @@ w erfinden | داهێنان | e:💡
 w entdecken | دیتن (تشتێ نوو) | e:🔎
 w herstellen | چێکرن (بەرهەم) | e:🏭
 w operieren | نەشتەرگەریکرن | e:🏥
-z Die Zitadelle von Erbil gehört zu den ältesten bewohnten Orten der Welt. Die Stadt wurde auf einem Hügel gebaut, der etwa dreißig Meter hoch ist. Über Jahrtausende wurden hier Häuser gebaut, zerstört und wieder aufgebaut, sodass der Hügel immer höher wurde. 2014 ist die Zitadelle von der UNESCO zum Welterbe erklärt worden. Seit einigen Jahren werden viele der alten Häuser renoviert. Sie können heute von Touristen besucht werden. | کەلەها هەولێرێ ئێک ژ کەڤنترین جهێن ئاکنجیکری یێن جیهانێیە. باژێڕ ل سەر گرەکی هاتە ئاڤاکرن کو نێزیکی سیه مەتران بلندە. ب هزاران سالان ل ڤێرێ خانی هاتنە ئاڤاکرن، وێرانکرن و دیسا ئاڤاکرن، لەوما گر هەر بلندتر بوو. سالا ٢٠١٤ کەلەهـ ژ لایێ یونسکۆ ڤە وەک میراتێ جیهانی هاتییە ناسکرن. ژ چەند سالان وەرە گەلەک ژ خانیێن کەڤن دهێنە نووکرن. ئەو ئەڤرۆ دشێن ژ لایێ گەشتیاران ڤە بهێنە دیتن.
+z Die Zitadelle von Erbil gehört zu den ältesten bewohnten Orten der Welt. Die Stadt wurde auf einem Hügel gebaut, der etwa dreißig Meter hoch ist. Über Jahrtausende wurden hier Häuser gebaut, zerstört und wieder aufgebaut, sodass der Hügel immer höher wurde. 2014 ist die Zitadelle von der UNESCO zum Welterbe erklärt worden. Seit einigen Jahren werden viele der alten Häuser renoviert. Sie können heute von Touristen besucht werden. | کەلەها هەولێرێ ئێک ژ کەڤنترین جهێن ئاکنجیکری یێن جیهانێیە. باژێڕ ل سەر گرەکی هاتە ئاڤاکرن کو نێزیکی سیه مەتران بلندە. ب هزاران سالان ل ڤێرێ خانی هاتنە ئاڤاکرن، وێرانکرن و دیسا ئاڤاکرن، لەوما گر هەر بلندتر بوو. سالا ٢٠١٤ کەلەه ژ لایێ یونسکۆ ڤە وەکی میراتێ جیهانی هاتییە ناسکرن. ژ چەند سالان وەرە گەلەک ژ خانیێن کەڤن دهێنە نووکرن. ئەو ئەڤرۆ دشێن ژ لایێ گەشتیاران ڤە بهێنە دیتن.
 x sel Was wurde 2014 gemacht? | Die Zitadelle wurde gebaut. | *Sie wurde zum Welterbe erklärt. | Sie wurde zerstört.
 x sel Warum ist der Hügel so hoch? | *Man baute immer wieder neu. | Es ist ein Berg. | Wegen der Touristen.
 x sel Mein Auto ist gestern repariert ___. | geworden | *worden | werden
@@ -122,7 +122,7 @@ x gap Hier ___ nicht geraucht werden. (نابیت) = darf
 x match erfinden=داهێنان; gründen=دامەزراندن; zerstören=وێرانکرن; entdecken=دیتن (تشتێ نوو)
 x ord Das|Fahrrad|ist|gestohlen|worden|. | پایسکل هاتییە دزین.
 x ord Die|Rechnung|muss|heute|bezahlt|werden|. | دڤێت حیساب ئەڤرۆ بهێتە دان.
-x de ئەڤ خانیە سالا ١٩٨٠ هاتە ئاڤاکرن. = Dieses Haus wurde 1980 gebaut.
+x de ئەڤ خانییە سالا ١٩٨٠ هاتە ئاڤاکرن. = Dieses Haus wurde 1980 gebaut.
 x de دڤێت ترومبێل بهێتە چاککرن. = Das Auto muss repariert werden.
 
 # 18 | Beim Arzt und bei der Krankenkasse | دکتۆر و بیما ساخلەمیێ | wave
@@ -149,13 +149,13 @@ w die Behandlung, -en | چارەسەری | e:🏥
 w vertragen | هەلگرتن (خوارن، دەرمان) | e:👌
 d
  Ärztin: Was führt Sie zu mir? | چ هوین ئینانە دەف من؟
- Samad: Ich habe seit zwei Wochen Rückenschmerzen und kann schlecht schlafen. | ئەڤە دو حەفتینە پشتا من دئێشیت و باش نەشێم بنڤم.
- Ärztin: Sitzen Sie bei der Arbeit viel? | هوین ل کاری گەلەک دروودنن؟
+ Samad: Ich habe seit zwei Wochen Rückenschmerzen und kann schlecht schlafen. | ئەڤە دوو حەفتینە پشتا من دئێشیت و باش نەشێم بنڤم.
+ Ärztin: Sitzen Sie bei der Arbeit viel? | هوین ل کاری گەلەک دروونن؟
  Samad: Ja, acht Stunden am Computer. | بەلێ، هەشت دەمژمێران ل بەر کۆمپیوتەری.
- Ärztin: Dann verschreibe ich Ihnen Physiotherapie. Und Sie sollten jede Stunde kurz aufstehen. | کەواتە ئەز فیزیۆتێراپیێ بۆ هەوە دنڤیسم. و باشترە هەر دەمژمێر پیچەکێ رابن.
+ Ärztin: Dann verschreibe ich Ihnen Physiotherapie. Und Sie sollten jede Stunde kurz aufstehen. | ڤێجا ئەز فیزیۆتێراپیێ بۆ هەوە دنڤیسم. و باشترە هەر دەمژمێر پیچەکێ رابن.
  Samad: Brauche ich eine Überweisung zum Orthopäden? | ڤەگوهاستن بۆ دکتۆرێ هەستیان بۆ من پێدڤییە؟
  Ärztin: Noch nicht. Wenn es in vier Wochen nicht besser wird, kommen Sie wieder. | هێشتا نە. ئەگەر د چار حەفتیان دا باشتر نەبیت، دیسا وەرن.
-i ل ئەلمانیا هەمی کەس دڤێت بیما ساخلەمیێ هەبیت. دەستپێکێ بچە دەف Hausarzt (دکتۆرێ خێزانێ)، ئەو تە بۆ پسپۆری ڤەدگوهێزیت. دەمێ ل دەرڤەی کارێ دکتۆری نەساخ ببی: ژمارە **١١٦١١٧**. بۆ مەترسیا ژیانێ: **١١٢**.
+i ل ئەلمانیا هەمی کەس دڤێت بیما ساخلەمیێ هەبیت. دەستپێکێ بچە دەف Hausarzt (دکتۆرێ مالباتێ)، ئەو تە بۆ پسپۆری ڤەدگوهێزیت. دەمێ ل دەرڤەی کارێ دکتۆری نەساخ ببی: ژمارە **١١٦١١٧**. بۆ مەترسیا ژیانێ: **١١٢**.
 x sel Wie lange hat Samad schon Schmerzen? | seit acht Stunden | *seit zwei Wochen | seit vier Wochen
 x sel Was bekommt Samad? | eine Operation | eine Überweisung | *Physiotherapie
 x sel ___ ist kalt. | Ich | Mich | *Mir
@@ -190,7 +190,7 @@ t کار; رامان
  sich erholen von (Dat.); بێهنا خۆ ڤەکرن ژ
  teilnehmen an (Dat.); پشکداریکرن د … دا
  sich entscheiden für (Akk.); بڕیاردان بۆ
-s Es hängt davon ab, wie viel Zeit wir haben. | گرێدایییە ب وێ ڤە کا چەند دەمێ مە هەیە.
+s Es hängt davon ab, wie viel Zeit wir haben. | گرێداییە ب وێ ڤە کا چەند دەمێ مە هەیە.
 s Ich habe mich daran gewöhnt, früh aufzustehen. | ئەز فێر بوویمە زوو رابم.
 w der Stress | سترێس | e:🤯
 w die Pause, -n | بێهنڤەدان | v:coffee
@@ -215,8 +215,8 @@ x de ئەز عێجزم کو ئەو نەهاتییە. (sich ärgern) = Ich ärger
 x de ئەز ل سەر کەشی فێر بوویمە. = Ich habe mich an das Wetter gewöhnt.
 
 # 20 | Sowohl … als auch, weder … noch | هەم … هەم، نە … نە | think
-> ب پەیڤێن دو پارچەیی هزران پێکڤە گرێ بدەی
-== گرێدەرێن دو پارچەیی | Zweiteilige Konnektoren
+> ب پەیڤێن دوو پارچەیی هزران پێکڤە گرێ بدەی
+== گرێدەرێن دوو پارچەیی | Zweiteilige Konnektoren
 t پەیڤ; رامان; نموونە
  sowohl … als auch; هەم … هەم; Sie spricht sowohl Kurdisch als auch Arabisch.
  nicht nur …, sondern auch; نە بتنێ … بەلکی … ژی; Er ist nicht nur klug, sondern auch nett.
@@ -227,9 +227,9 @@ t پەیڤ; رامان; نموونە
  je …, desto; چەند … هند; Je mehr, desto besser.
 ! weder … noch هەر ب خۆ «نە»یە، پەیڤا nicht یان kein زێدە نەکە: Ich habe **weder** Hunger **noch** Durst.
 r ئەگەر noch رستەکا تەمام ل دویف بهێت، کار ئێکسەر پشتی وێ دهێت: Er hat weder angerufen, noch **hat** er geschrieben.
-s Entweder du hilfst mir, oder ich mache es allein. | یان تو هاریکاریا من دکەی، یان ئەز ب تنێ دکەم.
+s Entweder du hilfst mir, oder ich mache es allein. | یان تو هاریکاریا من دکەی، یان ئەز بتنێ دکەم.
 s Der Kurs ist nicht nur interessant, sondern auch kostenlos. | کۆرس نە بتنێ خۆشە، بەلکی بێ بەرامبەرە ژی.
-w zweisprachig | دو زمانی | e:💬
+w zweisprachig | دوو زمانی | e:💬
 w die Muttersprache, -n | زمانێ دایکێ | e:👩
 w der Dialekt, -e | زاراڤ | e:🗣
 w übersetzen | وەرگێڕان | e:🔤
@@ -245,7 +245,7 @@ x gap Wir essen ___ Pizza oder Nudeln. = entweder
 x gap Das Hotel ist ___ klein, aber sehr sauber. = zwar
 x gap Ich habe weder Zeit ___ Lust. = noch
 x gap Kurdisch ist meine ___. (زمانێ دایکێ) = Muttersprache
-x match der Dialekt=زاراڤ; übersetzen=وەرگێڕان; aufwachsen=مەزنبوون (ل جهەکی); zweisprachig=دو زمانی
+x match der Dialekt=زاراڤ; übersetzen=وەرگێڕان; aufwachsen=مەزنبوون (ل جهەکی); zweisprachig=دوو زمانی
 x ord Ich|habe|weder|Zeit|noch|Geld|. | نە دەمێ من هەیە نە پارە.
 x ord Sie|spricht|sowohl|Kurdisch|als|auch|Arabisch|. | ئەو هەم کوردی و هەم عەرەبی دئاخڤیت.
 x de یان ئەڤرۆ یان سوبەهی. = Entweder heute oder morgen.
@@ -256,7 +256,7 @@ x de ئەو نە بتنێ جوانە، بەلکی هەرزانە ژی. (Es, sch�
 == ئەز دشێم … | Ich kann …
 rev 15 ب hätte و wäre خەیالان بێژم; 16 هزرا خۆ ب هۆکار بپارێزم; 17 Passiv ـێ ل بۆری ب کار بینم; 18 ل دەف دکتۆری ب هویری بئاخڤم; 19 darauf و darüber دگەل dass ب کار بینم; 20 sowohl … als auch و weder … noch ب کار بینم
 == پێکڤە بخوینە | Lesen
-z Vier Tage Arbeit, drei Tage frei? In einigen Firmen wird dieses Modell schon getestet. Die Chefin einer kleinen Druckerei in Bonn erzählt: „Am Anfang hatte ich Zweifel. Aber die Mitarbeiter sind nicht nur zufriedener, sondern auch seltener krank. Die Arbeit wird trotzdem fertig, weil weniger Zeit in langen Sitzungen verloren wird.“ Ihr Mitarbeiter Metin sieht auch Nachteile: „An den vier Tagen ist der Druck größer. Und man muss sich daran gewöhnen, alles genauer zu planen. Aber wenn ich wählen könnte, würde ich nie wieder fünf Tage arbeiten.“ | چار رۆژ کار، سێ رۆژ بێهنڤەدان؟ ل هندەک کۆمپانیان ئەڤ شێوازە هەر نوکە دهێتە تاقیکرن. رێڤەبەرا چاپخانەیەکا بچویک ل بۆنێ دبێژیت: «ل دەستپێکێ گومانا من هەبوو. بەلێ کارمەند نە بتنێ رازیترن، بەلکی کێمتر نەساخ دبن ژی. کار ژی تەمام دبیت، چونکی کێمتر دەم د کۆمبوونێن درێژ دا دهێتە بەرزەکرن.» کارمەندێ وێ مەتین لایەنێن خراب ژی دبینیت: «د وان چار رۆژان دا فشار پترە. و دڤێت مرۆڤ فێر ببیت هەمی تشتان هویرتر پلان بکەت. بەلێ ئەگەر من شیابا هەلبژێرم، ئەز دا چ جاران ئێدی پێنج رۆژان کار نەکەم.»
+z Vier Tage Arbeit, drei Tage frei? In einigen Firmen wird dieses Modell schon getestet. Die Chefin einer kleinen Druckerei in Bonn erzählt: „Am Anfang hatte ich Zweifel. Aber die Mitarbeiter sind nicht nur zufriedener, sondern auch seltener krank. Die Arbeit wird trotzdem fertig, weil weniger Zeit in langen Sitzungen verloren wird.“ Ihr Mitarbeiter Metin sieht auch Nachteile: „An den vier Tagen ist der Druck größer. Und man muss sich daran gewöhnen, alles genauer zu planen. Aber wenn ich wählen könnte, würde ich nie wieder fünf Tage arbeiten.“ | چار رۆژ کار، سێ رۆژ بێهنڤەدان؟ ل هندەک کۆمپانیان ئەڤ شێوازە هەر نوکە دهێتە تاقیکرن. رێڤەبەرا چاپخانەیەکا بچووک ل بۆنێ دبێژیت: «ل دەستپێکێ گومانا من هەبوو. بەلێ کارمەند نە بتنێ رازیترن، بەلکی کێمتر نەساخ دبن ژی. کار ژی تەمام دبیت، چونکی کێمتر دەم د کۆمبوونێن درێژ دا دهێتە بەرزەکرن.» کارمەندێ وێ مەتین لایەنێن خراب ژی دبینیت: «د وان چار رۆژان دا فشار پترە. و دڤێت مرۆڤ فێر ببیت هەمی تشتان هویرتر پلان بکەت. بەلێ ئەگەر من شیابا هەلبژێرم، ئەز دا چ جاران ئێدی پێنج رۆژان کار نەکەم.»
 x sel Was sagt die Chefin über die Mitarbeiter? | Sie sind öfter krank. | *Sie sind zufriedener. | Sie arbeiten langsamer.
 x sel Welchen Nachteil nennt Metin? | weniger Geld | lange Sitzungen | *mehr Druck an den vier Tagen
 x sel Was würde Metin wählen? | *vier Tage | fünf Tage | drei Tage
