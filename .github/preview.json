@@ -1,7 +1,7 @@
 [
  [
-  "b1",
-  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=dark&quiet=1",
+  "k1",
+  "demo=kurs&own=de-a1&theme=dark&quiet=1",
   [
    [
     "wait",
@@ -25,7 +25,7 @@
    ],
    [
     "wheel",
-    2300
+    1650
    ],
    [
     "wait",
@@ -34,47 +34,6 @@
    [
     "shot",
     "c"
-   ]
-  ]
- ],
- [
-  "b2",
-  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=light&quiet=1&n=22",
-  [
-   [
-    "wait",
-    6
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "click",
-    277,
-    830
-   ],
-   [
-    "wait",
-    4
-   ],
-   [
-    "shot",
-    "b"
-   ]
-  ]
- ],
- [
-  "b3",
-  "b=3&theme=light&quiet=1",
-  [
-   [
-    "wait",
-    7
-   ],
-   [
-    "shot",
-    "a"
    ]
   ]
  ]
