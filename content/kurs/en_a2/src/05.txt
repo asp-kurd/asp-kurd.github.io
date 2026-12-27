@@ -160,7 +160,7 @@ w a river | رووبار | e:🌊
 w a lake | گۆل | v:lake
 w a forest | دارستان | e:🌲
 w a beach | کنارێ دەریایێ | e:🏖
-w an island | گزیرە | v:island
+w an island | گزیرتە | v:island
 w a waterfall | سیڤاند (سۆلاڤ) | e:💦
 == ژینگەهـ | The environment
 w the environment | ژینگەهـ | e:🌍
@@ -170,7 +170,7 @@ w protect | پاراستن | e:🛡
 w waste | ئیسرافکرن | e:🚰
 w plastic | پلاستیک | v:trashbin
 w save energy | وزە پاشەکەوتکرن | e:💡
-z Everybody can help the environment. If you have a shower and not a bath, you'll save a lot of water. Turn off the lights when you leave the room. Take your own bag to the shops, because plastic bags stay in nature for hundreds of years. Don't throw away old clothes: give them to somebody. And if the shop is near, why don't you walk? It's good for you and for the planet. | هەر کەس دشێت هاریکاریا ژینگەهێ بکەت. ئەگەر دووشێ بگری نە کو حەوزێ تژی بکەی، دێ گەلەک ئاڤێ پاشەکەوت کەی. دەمێ ژ ژوورێ دەردکەڤی چرایان ڤەمرینە. چەنتێ خۆ دگەل خۆ ببە بۆ دکانان، چونکی کیسێن پلاستیکی سەدان سالان د سروشتی دا دمینن. جلێن کەڤن نەهاڤێژە: بدە کەسەکی. و ئەگەر دکان یا نێزیک بیت، بۆچی ب پێیان ناچی؟ بۆ تە و بۆ هەسارێ باشە.
+z Everybody can help the environment. If you {have~take} a shower and not a bath, you'll save a lot of water. Turn off the lights when you leave the room. Take your own bag to the shops, because plastic bags stay in nature for hundreds of years. Don't throw away old clothes: give them to somebody. And if the shop is near, why don't you walk? It's good for you and for the planet. | هەر کەس دشێت هاریکاریا ژینگەهێ بکەت. ئەگەر دووشێ بگری نە کو حەوزێ تژی بکەی، دێ گەلەک ئاڤێ پاشەکەوت کەی. دەمێ ژ ژوورێ دەردکەڤی چرایان ڤەمرینە. چەنتێ خۆ دگەل خۆ ببە بۆ دکانان، چونکی کیسێن پلاستیکی سەدان سالان د سروشتی دا دمینن. جلێن کەڤن نەهاڤێژە: بدە کەسەکی. و ئەگەر دکان یا نێزیک بیت، بۆچی ب پێیان ناچی؟ بۆ تە و بۆ هەسارێ باشە.
 i د زمانێ ئینگلیزی دا کەش باشترین دەستپێکا ئاخفتنێ یە: Lovely day, isn't it? (رۆژەکا خۆشە، نە؟) بەرسڤ: Yes, it is!
 x sel What saves water? | a bath | *a shower | a plastic bag
 x sel What should you do with old clothes? | throw them away | wash them | *give them to somebody
@@ -181,7 +181,7 @@ x gap The road is ___. Be careful! (ice) = icy
 x gap We should protect the ___. (🌍) = environment
 x gap Don't ___ water! (ئیسراف) = waste
 x gap What's the weather going to be ___? = like
-x match a river=رووبار; an island=گزیرە; pollution=پیسبوون; protect=پاراستن
+x match a river=رووبار; an island=گزیرتە; pollution=پیسبوون; protect=پاراستن
 x ord It'll|be|warm|tomorrow|. | سوبەهی دێ گەرم بیت.
 x ord We|should|save|water|and|energy|. | باشترە ئەم ئاڤێ و وزەیێ پاشەکەوت بکەین.
 x de دڤێت ئەم ژینگەهێ بپارێزین. (must) = We must protect the environment.
@@ -280,7 +280,7 @@ x gap I don't know this word. I'll look it ___. = up
 x gap Don't give ___! You can do it! = up
 x gap I can't log in. I've forgotten my ___. = password
 x gap Can you ___ me some money? (دان) = lend
-x gap Please turn ___ your phone in the cinema. (ڤەمراندن) = off
+x gap Please turn ___ your phone in the {cinema~theater}. (ڤەمراندن) = off
 x match delete=ژێبرن; a screen=شاشە; print=چاپکرن; find out=زانین
 x ord Can|you|send|me|the|link|? | دشێی لینکێ بۆ من بهنێری؟
 x ord Turn|the|music|down|,|please|. | موزیکێ نزم بکە، ژ کەرەما خۆ.
@@ -292,7 +292,7 @@ x de چ جاران دەست ژێ بەرنەدە! = Never give up!
 == ئەز دشێم … | I can …
 rev 29 گەشتەکێ حجز بکەم; 30 رێکێ ب past و through نیشا بدەم; 31 سێ شێوازێن پاشەرۆژێ ب کار بینم; 32 ل سەر کەش و ژینگەهێ بئاخڤم; 33 ب Passive بێژم تشتەک چاوا دهێتە چێکرن; 34 turn on و look up ب کار بینم
 == پێکڤە بخوینە | Reading
-z Hi Safin, greetings from {Scotland~Colorado}! We arrived on Monday, although our flight was delayed for four hours. We're staying in a small hotel near a lake. It was built in 1890 and it's really beautiful. Yesterday we walked along the river and through a forest as far as a waterfall. While we were having lunch, it started to rain, but we didn't mind. My phone fell into the water and I couldn't turn it on, so I'm writing this postcard! Tomorrow we're visiting an old castle. We're coming home on Sunday. See you soon, Hamid | سلاڤ سەفین، سلاڤ ژ {سکۆتلاندێ~کۆلۆرادۆیێ}! ئەم دوشەمبی گەهشتین، هەرچەندە فرۆکا مە چار دەمژمێران درەنگ کەفت. ئەم ل هۆتێلەکا بچویک ل نێزیکی گۆلەکێ دمینین. سالا ١٨٩٠ هاتییە ئاڤاکرن و ب راستی جوانە. دوهی ئەم ب درێژاهیا رووباری و د ناڤ دارستانەکێ را چووین هەتا سۆلاڤەکێ. دەمێ مە فراڤین دخوار، باران دەستپێکر، بەلێ بۆ مە ئاریشە نەبوو. مۆبایلا من کەفتە د ئاڤێ دا و من نەشیا هەلکەم، لەوما ئەز ڤێ کارتێ دنڤیسم! سوبەهی ئەم دێ چینە کەلەهەکا کەڤن. ئێکشەمبی دێ زڤڕین. هەتا نێزیک، حەمید
+z Hi Safin, greetings from {Scotland~Colorado}! We arrived on Monday, although our flight was delayed for four hours. We're staying in a small hotel near a lake. It was built in 1890 and it's really beautiful. Yesterday we walked along the river and through a forest as far as a waterfall. While we were having lunch, it started to rain, but we didn't mind. My phone fell into the water and I couldn't turn it on, so I'm writing this postcard! Tomorrow we're visiting an old castle. We're coming home on Sunday. See you soon, Hamid | سلاڤ سەفین، سلاڤ ژ {سکۆتلاندێ~کۆلۆرادۆیێ}! ئەم دووشەمبی گەهشتین، هەرچەندە فرۆکا مە چار دەمژمێران درەنگ کەفت. ئەم ل هۆتێلەکا بچویک ل نێزیکی گۆلەکێ دمینین. سالا ١٨٩٠ هاتییە ئاڤاکرن و ب راستی جوانە. دوهی ئەم ب درێژاهیا رووباری و د ناڤ دارستانەکێ را چووین هەتا سۆلاڤەکێ. دەمێ مە فراڤین دخوار، باران دەستپێکر، بەلێ بۆ مە ئاریشە نەبوو. مۆبایلا من کەفتە د ئاڤێ دا و من نەشیا هەلکەم، لەوما ئەز ڤێ کارتێ دنڤیسم! سوبەهی ئەم دێ چینە کەلەهەکا کەڤن. ئێکشەمبی دێ زڤڕین. هەتا نێزیک، حەمید
 x sel Why did they arrive late? | It was raining. | *Their flight was delayed. | They got lost.
 x sel How old is the hotel? | new | about 50 years old | *more than 100 years old
 x sel Why is Hamid writing a postcard? | He likes writing. | *His phone doesn't work. | There's no Wi-Fi.

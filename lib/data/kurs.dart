@@ -19,7 +19,10 @@ class KursLesson {
 
   /// لاپەڕێن پەرتووکێ: دەستپێکا وانێ و راهێنان
   final int page, exPage;
-  const KursLesson(this.n, this.de, this.ku, this.pose, this.goal, this.blocks, this.quiz, this.page, this.exPage);
+
+  /// ناڤونیشانێ بیانی دهێتە خواندن
+  final bool say;
+  const KursLesson(this.n, this.de, this.ku, this.pose, this.goal, this.blocks, this.quiz, this.page, this.exPage, {this.say = false});
 
   /// پێداچوون = ئەزموونا حەفتیێ
   bool get review => blocks.any((b) => b['k'] == 'rev');
@@ -179,7 +182,7 @@ class Kurs {
 
   /// QR: «7» ➔ ئەلمانی A1 وانە ٧ · «e7» ➔ ئینگلیزی A1 وانە ٧
   static (KursBook, int)? parse(String? s) {
-    final m = RegExp(r'^([a-z]?(?:\d-)?)(\d{1,2})$').firstMatch((s ?? '').trim().toLowerCase());
+    final m = RegExp(r'^([a-z]?(?:\d-)?)(\d{1,2})q?$').firstMatch((s ?? '').trim().toLowerCase());
     if (m == null) return null;
     final n = int.parse(m[2]!);
     if (n < 1 || n > mailN) return null;
@@ -188,6 +191,9 @@ class Kurs {
     }
     return null;
   }
+
+  /// QR ـا راهێنانان ل سەر «نۆرا تە یە»: «e7q» ➔ ئێکسەر راهێنان
+  static bool wantsQuiz(String? s) => (s ?? '').trim().toLowerCase().endsWith('q');
 
   static Future<void> load() {
     final b = book;
@@ -214,6 +220,7 @@ class Kurs {
             [for (final q in l['quiz'] as List) ExamQuestion.fromJson(Map<String, dynamic>.from(q as Map))],
             (l['page'] as num).toInt(),
             (l['exPage'] as num).toInt(),
+            say: l['say'] != null,
           ),
       ];
     } catch (_) {

@@ -29,7 +29,7 @@ def start(L):
     c = C.cover(cfg.LANG, LV, cfg.ED if EN else 'de', D.SLOGAN, [f'ئینگلیزییا {"بریتانی" if UK else "ئەمریکی"}' if EN else 'ئەلمانی', '٤٠ وانە', 'دەنگ و راهێنان د ئەپی دا'])
     c += f'''<section class="fm"><h2 class="big">ب خێر بێی بۆ ئاستێ {g(LV)}</h2><p>{mix(D.WILLKOMMEN)}</p>
 <h3><span>پشتی ڤێ پەرتووکێ تو دێ شێی …</span></h3><div class="pl3" style="grid-template-columns:1fr 1fr;gap:1.4mm;margin:1.4mm 0">''' + ''.join(f'<div style="background:#F6F9FF;color:#13203a;text-align:right;padding:1mm 4mm;border-right:1.4mm solid #E9A21B"><h4 style="font-size:12.5pt;color:#0b2a5b">{t}</h4><p style="font-size:10.2pt;margin:.2mm 0;line-height:1.5">{mix(x)}</p></div>' for t, x in D.KANN) + f'''</div>
-<h3><span>هەر وانەیەک چاوا بخوینی؟</span></h3><div class="how eng"><div><img src="{piko('coach',300)}"><b>١. بخوینە</b>شرۆڤەیێ ب هێمنی بخوینە و نموونەیان ب دەنگێ بلند بێژە.</div><div><img src="{piko('talk',300)}"><b>٢. گوهداری بکە</b>{g('ASP')} ڤەکە و ل «سکان بکە» بدە. مامۆستا د ئەپی دا وانێ دگەل تە دخوینیت. ئەپ نینە؟ ب کامیرا مۆبایلێ سکان بکە.</div><div><img src="{piko('happy',300)}"><b>٣. تاقی بکە</b>«نۆرا تە یە» و «پتر راهێنان» چارسەر بکە، پاشی بەرسڤێن خۆ ل دووماهیا پەرتووکێ ببینە.</div></div>
+<h3><span>هەر وانەیەک چاوا بخوینی؟</span></h3><div class="how eng"><div><img src="{piko('coach',300)}"><b>١. بخوینە</b>شرۆڤەیێ ب هێمنی بخوینە و نموونەیان ب دەنگێ بلند بێژە.</div><div><img src="{piko('talk',300)}"><b>٢. گوهداری بکە</b>{g('QR')} ـا وانێ سکان بکە و ل «هەمی وانێ بۆ من بخوینە» بدە. مامۆستا هەر پەیڤ و هەر رستەکێ بۆ تە دخوینیت.</div><div><img src="{piko('happy',300)}"><b>٣. تاقی بکە</b>«نۆرا تە یە» و «پتر راهێنان» چارسەر بکە. پاشی {g('QR')} ـا وێرێ سکان بکە: ئەپ بەرسڤێن تە راست دکەت.</div></div>
 {C.OEFFNEN}
 <div class="box tip"><b class="t">بیرانین</b>{mix(D.TIPP)}</div></section>'''
     cl = ['p120', 'p90', 'p60', 'p40']
@@ -53,8 +53,8 @@ def end(L, ans):
     o += '</section>'
     v = [pick(x).split('|') for x in D.VERBEN.replace('\n', '').split(';')]
     for x in v: assert len(x) == 4, x
-    o += f'<section class="fm" id="A2"><h2 class="big">{kn(len(v))} کارێن هەرە گرنگ</h2>' + tb(D.VKOPF, v).replace('<table', '<table style="break-inside:auto"') + '</section>'
-    o += '<section class="fm" id="A3"><h2 class="big">دوازدە شاشیێن بەربەلاڤ</h2><p>ئەم ب کوردی هزر دکەین، لەوما ئەڤ شاشییە گەلەک جاران دهێنە کرن. یێن دروست ب دەنگێ بلند بخوینە.</p><div class="mis">' + ''.join(f'<div><s class="g">{E(pick(a))}</s><b class="g">{E(pick(b))}</b><span>{mix(c)}</span></div>' for a, b, c in D.FEHLER) + f'</div><div style="text-align:center;margin-top:6mm"><img src="{piko("think",420)}" style="height:46mm"></div></section>'
+    o += f'<section class="fm" id="A2"><h2 class="big">{kn(len(v))} کارێن هەرە گرنگ</h2>' + tb(D.VKOPF, v).replace('<table', '<table data-vt style="break-inside:auto"') + '</section>'
+    o += '<section class="fm" id="A3"><h2 class="big">دوازدە شاشیێن بەربەلاڤ</h2><p>ئەم ب کوردی هزر دکەین، لەوما ئەڤ شاشییە گەلەک جاران دهێنە کرن. یێن دروست ب دەنگێ بلند بخوینە.</p><div class="mis">' + ''.join(f'<div><s class="g">{E(pick(a))}</s><b class="g">{E(pick(b))}</b><span>{mix(c)}</span></div>' for a, b, c in D.FEHLER) + f'</div><div style="text-align:center;margin-top:3mm"><img src="{piko("think",420)}" style="height:25mm"></div></section>'
     assert len(D.FEHLER) == 12
     o += '<section class="fm" id="A4"><h2 class="big">بەرسڤێن راهێنانان</h2><div class="ans">'
     for l in L:

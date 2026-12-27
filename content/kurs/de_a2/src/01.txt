@@ -184,7 +184,7 @@ x de ئەز سەرەدانا دایک و بابێن خۆ دکەم. = Ich besuche
 # 5 | Zu Hause: Wo? oder Wohin? | ل مال: ل کیڤە؟ یان بۆ کیڤە؟ | think
 > ب پێشناڤێن جهی بێژی تشتەک ل کیڤەیە (Dativ) و بۆ کیڤە دچیت (Akkusativ)
 == نەه پێشناڤێن دو حالەتی | Wechselpräpositionen
-p in, an, auf, über, unter, vor, hinter, neben, zwischen. ئەڤ نەهە هەم Dativ وەردگرن هەم Akkusativ. پرسیار بڕیارێ ددەت:
+p in, an, auf, über, unter, vor, hinter, neben, zwischen. ئەڤ نەه پێشناڤە (ئامراز) هەم Dativ وەردگرن هەم Akkusativ. پرسیار بڕیارێ ددەت:
 t پرسیار; حالەت; نموونە; رامان
  Wo? (ل کیڤە؟); Dativ; Das Buch ist auf dem Tisch.; پەرتووک ل سەر مێزێیە.
  Wohin? (بۆ کیڤە؟); Akkusativ; Ich lege das Buch auf den Tisch.; ئەز پەرتووکێ ددانمە سەر مێزێ.

@@ -48,15 +48,15 @@ m Hi Hamid,
 3 Are you free on Monday at six?
 0 Let me know!
 e See you, | Zana
-k سلاڤ حەمید، ببوورە، بەلێ ئێکشەمبی نەشێم تەپێ بکەم. دایک و بابێن من دهێن و ئەم پێکڤە فراڤینێ دخۆین. دوشەمبی دەمژمێر شەشێ تو یێ ڤالایی؟ من ئاگەهدار بکە! هەتا نێزیک، زانا
+k سلاڤ حەمید، ببوورە، بەلێ ئێکشەمبی نەشێم تەپێ بکەم. دایک و بابێن من دهێن و ئەم پێکڤە فراڤینێ دخۆین. دووشەمبی دەمژمێر شەشێ تو یێ ڤالایی؟ من ئاگەهدار بکە! هەتا نێزیک، زانا
 
 # I'm Ill: No Class Today | نەساخم: ئەڤرۆ دەرس نینە | 🤒
-a You are ill and can't come to your English class. Write to your teacher, Ms Klein. | تو نەساخی و نەشێی بچیە دەرسا ئینگلیزی. بۆ مامۆستایا خۆ بنڤیسە.
+a You are {ill~sick} and can't come to your English class. Write to your teacher, Ms{~.} Klein. | تو نەساخی و نەشێی بچیە دەرسا ئینگلیزی. بۆ مامۆستایا خۆ بنڤیسە.
 1 Why can't you come? | بۆچی نەشێی بهێی؟
 2 When will you be back? | کەنگی دێ زڤڕی؟
 3 Ask about the homework. | ل سەر ئەرکێ مالێ بپرسە.
-m Dear Ms Klein,
-1 I'm {ill~sick} and I have a temperature, so I can't come to class today.
+m Dear Ms{~.} Klein,
+1 I'm {ill~sick} and I have a {temperature~fever}, so I can't come to class today.
 2 I hope I can come on Thursday.
 3 What is the homework, please? Can you send it to me?
 0 Thank you very much.

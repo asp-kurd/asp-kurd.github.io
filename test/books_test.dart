@@ -35,4 +35,13 @@ void main() {
     expect(Kurs.shelf.map((s) => s.$1).toSet(), {'de-a1', 'de-a2', 'de-b1', 'en-a1-uk', 'en-a1-us', 'en-a2-uk', 'en-a2-us', 'en-b1-uk', 'en-b1-us'});
     expect(Kurs.shelf.length, 9);
   });
+  test('📷 QR ـا وانێ و QR ـا راهێنانان', () {
+    expect(Kurs.parse('7')?.$2, 7);
+    expect(Kurs.parse('e40')?.$2, 40);
+    expect(Kurs.parse('h12q')?.$1.code, 'h');
+    expect(Kurs.parse('h12q')?.$2, 12);
+    expect(Kurs.parse('x3'), null);
+    expect(Kurs.wantsQuiz('h12q'), true);
+    expect(Kurs.wantsQuiz('h12'), false);
+  });
 }

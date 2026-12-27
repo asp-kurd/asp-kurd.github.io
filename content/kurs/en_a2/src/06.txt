@@ -4,11 +4,11 @@
 t پەیڤ; بۆ; نموونە; رامان
  who; کەسان; the man who lives next door; زەلامێ ل تەنشت مە دژیت
  which; تشتان; the book which I bought; پەرتووکا من کڕی
- that; هەردووکان; the film that we saw; فیلمێ مە دیتی
+ that; هەردووکان; the {film~movie} that we saw; فیلمێ مە دیتی
  where; جهان; the town where I was born; باژێڕێ ئەز لێ ژدایکبووی
 b That's|the woman|*who|helped me. = ئەڤە ئەو ژنە یا هاریکاریا من کری.
 r د کوردی دا «یێ / یا»: the man **who** called = زەلامێ تەلەفۆن کری. جێناڤ دووبارە نابیت: نە the man who he called
-! ئەگەر پشتی who / which / that کەسەکێ دی بهێت، دشێی نەبێژی: the film (that) **we** saw. بەلێ ئەگەر کار ئێکسەر بهێت، پێدڤییە: the man **who called**.
+! ئەگەر پشتی who / which / that کەسەکێ دی بهێت، دشێی نەبێژی: the {film~movie} (that) **we** saw. بەلێ ئەگەر کار ئێکسەر بهێت، پێدڤییە: the man **who called**.
 s A vegetarian is a person who doesn't eat meat. | ڤیجیتێرین کەسەکە یێ گۆشتی نەخۆت.
 s This is the restaurant where we met. | ئەڤە ئەو رێستۆرانە یا ئەم لێ ئێکدو دیتین.
 s Have you seen the keys that were on the table? | تە ئەو کلیل دیتینە یێن ل سەر مێزێ؟
@@ -107,7 +107,7 @@ w {a cash machine~an ATM} | ATM | v:atm
 w a PIN | ژمارا نهێنی | e:🔐
 w cash | کاش | v:cash
 w a coin | پارەیێ مەعدەنی | e:🪙
-w a {bank note~bill} | پارەیێ کاغەز | e:💵
+w a {banknote~bill} | پارەیێ کاغەز | e:💵
 w a fee | کرێ (رەسم) | e:💶
 w sign | ئیمزاکرن | v:pen
 w transfer | حەوالەکرن | e:💸
@@ -158,7 +158,7 @@ x de سوبەهی دێ پارێ تە زڤڕینم. = I'll pay you back tomorrow.
 > نامەیا هەڤالی و فەرمی بنڤیسی؛ چیرۆکەکا کورت بنڤیسی؛ بۆ ئەزموونێ بەرهەڤ ببی
 == دەستپێک و دووماهی | Opening and closing
 t ; بۆ هەڤالان; فەرمی
- دەستپێک; Hi Zana, / Dear Avin,; Dear Mr Hill, / Dear Sir or Madam,
+ دەستپێک; Hi Zana, / Dear Avin,; Dear Mr{~.} Hill, / Dear Sir or Madam,
  سەرەتا; How are you? Thanks for your message.; I am writing to ask about …
  کورتکرن; I'm, can't, don't; I am, cannot, do not
  دووماهی; See you soon! / Love, / Take care,; {Yours sincerely, / Kind regards,~Sincerely, / Best regards,}
@@ -192,7 +192,7 @@ x gap I look ___ to hearing from you. = forward
 x gap Why ___ we meet on Sunday? = don't
 wr چیرۆکەکا کورت بنڤیسە (٣٥ پەیڤ یان پتر): دوهی تو ل پاسێ بووی؛ تە مۆبایل ژ بیر کر؛ کەسەکێ زڤڕاند. = Yesterday I was on the bus. I was listening to music when I saw an old friend.#We talked a lot and I forgot my phone on the seat. Later, a nice man called my wife and brought it back.#I was so happy!#…
 x ord I|look|forward|to|hearing|from|you|. | ئەز ل هیڤیا بەرسڤا تەمە.
-x ord Could|you|please|send|me|the|address|? | دشێی ناڤ و نیشانێن بۆ من بهنێری، ژ کەرەما خۆ؟
+x ord Could|you|please|send|me|the|address|? | دشێی ناڤ و نیشانان بۆ من بهنێری، ژ کەرەما خۆ؟
 x match reply=بەرسڤدان; unfortunately=مخابن; an attachment=پێڤەکری; look forward to=ب کەیف ل هیڤیێ بوون
 x de سوپاس بۆ ئیمەیلا تە. = Thank you for your email. / Thanks for your email.
 
@@ -202,7 +202,7 @@ p ئەڤ ئەزموونە ب شێوازێ ئەزموونێن A2 هاتییە چ�
 == بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Listening
 p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
 h Attention, please. The nine fifteen train to {Bristol~Boston} is delayed by thirty minutes because of an accident. Passengers can take the bus from outside the station.
-h Hi Huda, it's Dilin. I'm sorry, but I can't go swimming tomorrow because my daughter has a temperature. Are you free on Thursday? Call me back!
+h Hi Huda, it's Dilin. I'm sorry, but I can't go swimming tomorrow because my daughter has a {temperature~fever}. Are you free on Thursday? Call me back!
 h Hello, this is Doctor Hill's office. We are closed from the first to the fifteenth of August. If you need a doctor, please call Doctor Brown in Park Street.
 h And now the weather for the weekend. Saturday will be sunny and warm. On Sunday it's going to be cloudy, and in the evening it will rain in the south.
 h Dear customers, today all winter jackets are half price! You can find them on the second floor, next to the shoes.
@@ -213,7 +213,7 @@ x sel 4. What will the weather be like on Saturday? | rainy | *sunny | cloudy
 x sel 5. Where are the winter jackets? | on the first floor | *on the second floor | next to the bags
 == بەشێ ٢: خواندن (٢٥ خال، ٥ بۆ هەر ئێکێ) | Reading
 sign Linden Language School|Office: Mon – Thu 9 am – 5 pm, Fri 9 am – 1 pm|Please bring your ID when you register|A2 test: first Saturday of every month
-sign {Flat~Apartment} to rent from 1 May|3 rooms, 4th floor, no {lift~elevator}|{£850~$1,400} a month + bills|Pets are allowed
+sign {Flat~Apartment} to rent from {1 May~May 1}|3 rooms, 4th floor, no {lift~elevator}|{£850~$1,400} a month + bills|Pets are allowed
 z Dear {neighbours~neighbors}, on Saturday I'm having a party for my thirtieth birthday. It might be a little noisy because we're going to play music, but we'll stop at eleven o'clock. If it bothers you, please call me. Or even better: come and celebrate with us! You don't have to bring anything. Metin Aslan, second floor | -
 x sel 6. The school office is open on Friday at 3 pm. | true | *false
 x sel 7. You can have a dog in the {flat~apartment}. | *true | false
@@ -221,10 +221,10 @@ x sel 8. Metin is going to be thirty. | *true | false
 x sel 9. The music will stop at one o'clock. | true | *false
 x sel 10. The {neighbours~neighbors} must bring food to the party. | true | *false
 == بەشێ ٣: نڤیسین (٢٥ خال) | Writing
-p **ئا) ئیمەیلەکا کورت (٢٥–٣٥ پەیڤ).** تو نەشێی ئەڤرۆ بچیە کۆرسێ. بۆ مامۆستایا خۆ Ms Klein بنڤیسە: ١) لێبۆرین. ٢) بۆچی؟ ٣) ئەرکێ مالێ (homework) بپرسە.
-wr ئیمەیلا تە: = Dear Ms Klein,#I'm sorry, but I can't come to class today because I'm ill. Could you please send me the homework? I hope I'll feel better tomorrow.#Best wishes,#…
+p **ئا) ئیمەیلەکا کورت (٢٥–٣٥ پەیڤ).** تو نەشێی ئەڤرۆ بچیە کۆرسێ. بۆ مامۆستایا خۆ Ms{~.} Klein بنڤیسە: ١) لێبۆرین. ٢) بۆچی؟ ٣) ئەرکێ مالێ (homework) بپرسە.
+wr ئیمەیلا تە: = Dear Ms{~.} Klein,#I'm sorry, but I can't come to class today because I'm {ill~sick}. Could you please send me the homework? I hope I'll feel better tomorrow.#Best wishes,#…
 p **ب) چیرۆکەکا کورت (٣٥–٥٠ پەیڤ).** ب ڤان سێ هزران بنڤیسە: ١) زەلامەک ل پارکێ. ٢) سەیەکێ بچویکێ بەرزەبووی. ٣) خودانێ سەی کەیفخۆشە.
-wr چیرۆکا تە: = Last Sunday a man was walking in the park when he saw a small dog. It was alone and it looked sad.#He asked everybody, but nobody knew the dog. Then he found a phone number on its belt and called.#Ten minutes later a girl came. She was so happy that she started to cry!#…
+wr چیرۆکا تە: = Last Sunday a man was walking in the park when he saw a small dog. It was alone and it looked sad.#He asked everybody, but nobody knew the dog. Then he found a phone number on its collar and called.#Ten minutes later a girl came. She was so happy that she started to cry!#…
 t خالدان; خال
  هەر دو دەق، سێ خال هاتینە نڤیسین; ٦ × ٢ = ١٢
  دەستپێک و دووماهیا دروست; ٥

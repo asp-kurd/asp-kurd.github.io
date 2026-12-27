@@ -11,8 +11,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 TTS = ROOT / "assets/tts"
 VERSION = "5-st3"
-VOICE = {"de": ("M4", "de"), "de_f": ("F1", "de"), "en": ("F1", "en"), "en_m": ("M4", "en")}
-F0 = {"M4": (78, 158), "F1": (145, 290)}
+VOICE = {"de": ("M4", "de"), "de_f": ("F1", "de"), "en": ("F1", "en"), "en_m": ("M4", "en"),
+         "de_m2": ("M1", "de"), "de_f2": ("F2", "de"), "en_m2": ("M1", "en"), "en_f2": ("F2", "en")}  # 🎭 کەسێ دووێ د دیالۆگێ دا
+F0 = {"M4": (78, 158), "F1": (145, 290), "M1": (80, 230), "F2": (150, 340)}
 TOKEN = re.compile(r"[A-Za-zÀ-ÿ]+(?:['’-][A-Za-zÀ-ÿ]+)*|\d+(?:[.,:]\d+)*")  # هەمان tokenRe د VoiceService دا
 SR = 24000
 
@@ -28,7 +29,7 @@ fnv = g["fnv"]
 _L = dict(a="Ah", b="Beh", c="Zeh", d="Deh", e="Eh", f="Eff", g="Geh", h="Hah", i="Ih", j="Jott", k="Kah", l="Ell", m="Emm", n="Enn", o="Oh",
           p="Peh", q="Kuh", r="Err", s="Ess", t="Teh", u="Uh", v="Fau", w="Weh", x="Ix", y="Ypsilon", z="Zett", **{"ä": "Äh", "ö": "Öh", "ü": "Üh", "ß": "Eszett"})
 FIX = {"de": {"km": "Kilometer", "Lkw": "Ell Kah Weh", "LKW": "Ell Kah Weh", "Pkw": "Peh Kah Weh", "sch": "sch, wie in Schule", "Ö / ö": "Öh", "Ä / ä": "Äh", "Ü / ü": "Üh",
-              "Ä ä": "Äh", "Ö ö": "Öh", "Ü ü": "Üh", "Ä Ö Ü ß.": "Äh, Öh, Üh, Eszett"}, "en": {}}
+              "Ä ä": "Äh", "Ö ö": "Öh", "Ü ü": "Üh", "Ä Ö Ü ß.": "Äh, Öh, Üh, Eszett", "Ä, Ö, Ü, ß": "Äh, Öh, Üh, Eszett", "0": "Null", "1961": "neunzehnhunderteinundsechzig", "sie, Sie": "sie. Sie", "er, sie, es": "er. sie. es", "sechs, sechzehn": "sechs. sechzehn"}, "en": {"0": "zero", "five, fifteen": "five. fifteen", "three, thirteen": "three. thirteen", "like + -ing": "like, plus ing"}}
 
 
 def fixed(k, lang):
@@ -40,7 +41,7 @@ def fixed(k, lang):
 
 def tasks():
     """[(فۆلدەر، کلیل، دەقێ خواندنێ، پەیڤە؟)]"""
-    jobs = g["collect"]()
+    jobs = {**g["collect"](), **{f: {} for f in VOICE if f[-1] == "2"}, **g["second_voices"]()}
     out = []
     for f in VOICE:
         lang = VOICE[f][1]
@@ -51,7 +52,7 @@ def tasks():
             if not c:
                 continue
             out.append((f, k, c, False))
-            for w in TOKEN.findall(k):
+            for w in TOKEN.findall(k) if f[-1] != "2" else ():
                 words[w] = g["LETTER_NAMES"][lang].get(w, w) if len(w) == 1 and w.isupper() and not (lang == "en" and w in "AI") else g["say_as"](w, lang)
         out += [(f + "_w", w, fixed(w, lang) or s, True) for w, s in words.items()]
     return out
@@ -104,19 +105,20 @@ def gen(shard, shards, out):
     import numpy as np, soundfile as sf
     from faster_whisper import WhisperModel
     from supertonic import TTS as ST
-    st = ST(auto_download=True); sty = {v: st.get_voice_style(voice_name=v) for v in ("M4", "F1")}
+    st = ST(auto_download=True); sty = {v: st.get_voice_style(voice_name=v) for v in F0}
     wm = WhisperModel("small", device="cpu", compute_type="int8")
     todo = [t for t in tasks() if int(fnv(t[0] + "|" + t[1]), 16) % shards == shard
             and not (version(t[0]) == VERSION and (TTS / t[0] / f"{fnv(t[1])}.mp3").exists())]
     print(len(todo), "clips", flush=True)
+    redo = {(b[0], b[1]) for b in json.loads((ROOT / "voice_lab/voice_report.json").read_text(encoding="utf-8"))}  # یێن جارا بەرێ گومان ل سەر: پتر هەول
     bad, t0, tmp = [], time.time(), tempfile.mktemp(suffix=".wav")
     for i, (f, key, text, word) in enumerate(todo, 1):
         v, lang = VOICE[f.removesuffix("_w")]; lo, hi = F0[v]; best = None
-        want = norm(text, lang); tries = 4 if len(want) > 1 else 2
+        want = norm(text, lang); tries = (12 if (f, key) in redo else 4) if len(want) > 1 else 2
         for k in range(tries):
             say = text if re.search(r"[.!?]$", text) or k % 2 == 0 else text + "."
             try:
-                x, _ = st.synthesize(say, voice_style=sty[v], lang=lang, total_steps=16 if k < 2 else 24, speed=(.86 if word else .92) - .03 * k)
+                x, _ = st.synthesize(say, voice_style=sty[v], lang=lang, total_steps=16 if k < 2 else 24, speed=(.86 if word else .92) - .03 * (k % 4))
             except Exception as e:
                 print("!", f, repr(text), e, flush=True); continue
             x = finish(x, st.sample_rate, word); sf.write(tmp, x, st.sample_rate)

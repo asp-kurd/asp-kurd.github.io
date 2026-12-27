@@ -21,7 +21,7 @@ t کورتی; رامان
 == نموونە ١: بۆ هەڤالی | To a friend
 mail To: avin@example.com|Subject: Party on Saturday|Hi Avin,#How are you? It's my birthday on Saturday and I'm having a party at home. It starts at seven o'clock. Can you come? Please bring a salad!#See you soon,#Zana | سلاڤ ئاڤین، تو چاوانی؟ شەمبی رۆژا ژدایکبوونا منە و ئەز ل مالێ ئاهەنگەکێ چێدکەم. دەمژمێر حەفت دەستپێدکەت. دشێی بهێی؟ ژ کەرەما خۆ زەلاتەیەکێ دگەل خۆ بینە! هەتا دیدارەکا نێزیک، زانا
 == نموونە ٢: فەرمی | A formal e-mail
-mail To: school@example.com|Subject: English lesson on Monday|Dear Ms{~.} Hill,#I am sorry, but I cannot come to the English lesson on Monday. I am ill and I have to see a doctor. Could you please send me the homework?#Thank you very much.#{Kind regards~Best regards},#Hamid Duskî | خاتوون هیلا هێژا، ببوورە، بەلێ ئەز نەشێم دووشەمبی بێمە دەرسا ئینگلیزی. ئەز نەساخم و دڤێت سەرەدانا دکتۆری بکەم. ژ کەرەما خۆ هوین دشێن ئەرکێ مالێ بۆ من بهنێرن؟ گەلەک سوپاس. دگەل رێزان، حەمید دۆسکی
+mail To: school@example.com|Subject: English lesson on Monday|Dear Ms{~.} Hill,#I am sorry, but I cannot come to the English lesson on Monday. I am {ill~sick} and I have to see a doctor. Could you please send me the homework?#Thank you very much.#{Kind regards~Best regards},#Hamid Duskî | خاتوون هیلا هێژا، ببوورە، بەلێ ئەز نەشێم دووشەمبی بێمە دەرسا ئینگلیزی. ئەز نەساخم و دڤێت سەرەدانا دکتۆری بکەم. ژ کەرەما خۆ هوین دشێن ئەرکێ مالێ بۆ من بهنێرن؟ گەلەک سوپاس. دگەل رێزان، حەمید دۆسکی
 r چار پشک: ١) سلاڤ · ٢) بۆچی دنڤیسی؟ · ٣) تە چ دڤێت؟ · ٤) سوپاس و دووماهی.
 == تەلەفۆن | On the phone
 s Hello, this is Zana. | هالۆ، ئەز زانامە.
@@ -42,7 +42,7 @@ x gap I am ___, but I cannot come. (ببوورە) = sorry
 x match Dear=هێژا; Thanks=سوپاس; See you soon=هەتا دیدارەکا نێزیک; late=درەنگ
 x ord Could|you|repeat|that|, please|? | هوین دشێن دووبارە بکەن، ژ کەرەما خۆ؟
 x ord I|have|to|see|a|doctor|. | دڤێت ئەز سەرەدانا دکتۆری بکەم.
-wr نامەیەکێ بۆ هەڤالێ خۆ بنڤیسە: شەمبی دێ بچیە سینەمایێ، دەمژمێر ٧. بپرسە کا دهێت. (٢٥ پەیڤ) = Hi Metin,#I'm going to the cinema on Saturday at seven o'clock. Do you want to come? We can meet at the station.#See you soon,#…
+wr نامەیەکێ بۆ هەڤالێ خۆ بنڤیسە: شەمبی دێ بچیە سینەمایێ، دەمژمێر ٧. بپرسە کا دهێت. (٢٥ پەیڤ) = Hi Metin,#I'm going to the {cinema~movies} on Saturday at seven o'clock. Do you want to come? We can meet at the station.#See you soon,#…
 
 # 37 | Comparing Things | مەزنتر، باشترین | think
 > تشتان پێکڤە هەڤبەر بکەی: bigger than؛ یێ هەرە مەزن بێژی: the biggest
@@ -105,8 +105,8 @@ t کەس; بەلێ; نە; رامان
  I / he / she / it; was; wasn't; بووم، بوو
  you / we / they; were; weren't; بووی، بووین، بوون
 s I was at home yesterday. | دوهی ئەز ل مالێ بووم.
-s The film was very good. | فیلم گەلەک باش بوو.
-s Where were you last night? – We were at the cinema. | دوهی شەڤ هوین ل کیڤە بوون؟ – ئەم ل سینەمایێ بووین.
+s The {film~movie} was very good. | فیلم گەلەک باش بوو.
+s Where were you last night? – We were at the {cinema~movies}. | دوهی شەڤ هوین ل کیڤە بوون؟ – ئەم ل سینەمایێ بووین.
 s Were you tired? – No, I wasn't. | تو یێ ماندی بووی؟ – نەخێر.
 == کارێن رێکوپێک: -ed | Regular verbs
 b I|*worked|yesterday. = من دوهی کار کر.
@@ -122,7 +122,7 @@ t نوکە; بۆری; رامان; نموونە
  go; went; چوو; I went home.
  have; had; هەبوو; We had lunch.
  do; did; کر; I did my homework.
- see; saw; دیت; She saw a film.
+ see; saw; دیت; She saw a {film~movie}.
  eat; ate; خوار; He ate a pizza.
  drink; drank; ڤەخوار; We drank tea.
  buy; bought; کڕی; I bought a book.
@@ -143,12 +143,12 @@ t دەم; رامان
  two days ago; بەری دو رۆژان
  in 2020; ل سالا ٢٠٢٠ێ
 == پێکڤە بخوینە | Reading
-z Last Friday was a great day! In the morning I met my friend Zana and we went to the mountains. The weather was warm and sunny. We had lunch near a small lake and I took a lot of photos. In the evening we were very tired, so we watched a film at home. I didn't do my homework, but I was very happy! | ئەینیا بۆری رۆژەکا گەلەک خۆش بوو! سپێدێ من هەڤالێ خۆ زانا دیت و ئەم چووینە چیای. کەش گەرم و رۆژ بوو. مە ل نێزیکی گۆلەکا بچویک فراڤین خوار و من گەلەک وێنە گرتن. ئێڤاری ئەم گەلەک ماندی بووین، لەوما مە ل مالێ فیلمەک سەحکر. من ئەرکێ مالێ نەکر، بەلێ ئەز گەلەک یێ کەیفخۆش بووم!
+z Last Friday was a great day! In the morning I met my friend Zana and we went to the mountains. The weather was warm and sunny. We had lunch near a small lake and I took a lot of photos. In the evening we were very tired, so we watched a {film~movie} at home. I didn't do my homework, but I was very happy! | ئەینیا بۆری رۆژەکا گەلەک خۆش بوو! سپێدێ من هەڤالێ خۆ زانا دیت و ئەم چووینە چیای. کەش گەرم و رۆژ بوو. مە ل نێزیکی گۆلەکا بچویک فراڤین خوار و من گەلەک وێنە گرتن. ئێڤاری ئەم گەلەک ماندی بووین، لەوما مە ل مالێ فیلمەک سەحکر. من ئەرکێ مالێ نەکر، بەلێ ئەز گەلەک یێ کەیفخۆش بووم!
 x sel I ___ at home yesterday. | am | were | *was
 x sel They ___ to the park last week. | go | *went | gone
 x sel Did you ___ a good weekend? | had | *have | has
 x sel She didn't ___ coffee. | drank | *drink | drinks
-x gap We ___ at the cinema last night. (بووین) = were
+x gap We ___ at the {cinema~movies} last night. (بووین) = were
 x gap I ___ TV yesterday. (watch) = watched
 x gap He ___ a new car last year. (buy) = bought
 x gap ___ you see Avin yesterday? = Did
@@ -173,7 +173,7 @@ t کەس; نموونە; رامان
 s What are you going to do tomorrow? | تو سوبەهی دێ چ کەی؟
 s I'm going to learn English every day. | ئەز دێ هەر رۆژ فێری ئینگلیزی بم.
 s They're going to buy a house next year. | ئەو سالا بهێت دێ خانیەکی کڕن.
-! دگەل go پتریا جاران دو جاران ناهێتە گۆتن: I'm going to the cinema tomorrow. (نە going to go، هەرچەندە دروستە.)
+! دگەل go پتریا جاران دو جاران ناهێتە گۆتن: I'm going to the {cinema~movies} tomorrow. (نە going to go، هەرچەندە دروستە.)
 == will: نوکە بڕیار دا | Quick decisions and promises
 s I'm cold. – I'll close the window. | من سارە. – ئەز دێ پەنجەرێ گرم.
 s Don't worry, I'll help you. | خەما نەخۆ، ئەز دێ هاریکاریا تە کەم.
@@ -181,7 +181,7 @@ s I'll call you later. | ئەز پاشی دێ تەلەفۆنێ بۆ تە کەم.
 s I think it'll rain tomorrow. | هزر دکەم سوبەهی دێ باران بارێت.
 t going to; will
  پلانا بەری نوکە; بڕیارا نوکە، سۆز، هزر
- I'm going to visit Avin on Friday.; Oh, Avin is ill? I'll visit her!
+ I'm going to visit Avin on Friday.; Oh, Avin is {ill~sick}? I'll visit her!
 r will بۆ هەمی کەسان ئێکە: I will, she will, they will. کورت: I'll، she'll. نە: won't.
 == پەیڤێن دەمی | Time words
 t پەیڤ; رامان
@@ -195,7 +195,7 @@ d
  Poya: We're going to travel to {Scotland~California}! I have the tickets. | ئەم دێ گەشتێ کەینە {سکۆتلاندێ~کالیفۆرنیایێ}! بلیت ل دەف من هەنە.
  Avin: Really? That's wonderful! I'll buy a new suitcase. | ب راستی؟ گەلەک خۆشە! ئەز دێ چانتەیەکێ گەشتێ یێ نوو کڕم.
  Poya: And I'll take a lot of photos. | و ئەز دێ گەلەک وێنەیان گرم.
- Avin: I think it'll be a great holiday! | هزر دکەم دێ بێهنڤەدانەکا گەلەک خۆش بیت!
+ Avin: I think it'll be a great {holiday~vacation}! | هزر دکەم دێ بێهنڤەدانەکا گەلەک خۆش بیت!
 i د ئاخفتنا بلەز دا going to وەکی «gonna» دهێتە خواندن: I'm gonna go. بهیستن گرنگە، بەلێ د نڤیسینا فەرمی دا ب کار نەئینە.
 x sel I'm ___ to visit my aunt. | go | *going | will
 x sel She ___ going to cook dinner. | are | am | *is
@@ -223,7 +223,7 @@ h Hello, this is Doctor Hill's office. Your appointment isn't on Monday. It's on
 h And now the weather. Tomorrow it's going to be cold and it's going to rain in the north.
 h Today only: tomatoes for just two {pounds~dollars} a kilo!
 x sel 1. Which platform is it? | platform ten | *platform seven | platform twenty
-x sel 2. Where are they going to meet? | at the café | *at the station | at the cinema
+x sel 2. Where are they going to meet? | at the café | *at the station | at the {cinema~movies}
 x sel 3. When is the appointment? | on Monday | on Saturday | *on Wednesday
 x sel 4. What's the weather going to be like? | *It's going to rain. | It's going to snow. | It's going to be sunny.
 x sel 5. How much is a kilo of tomatoes? | one {pound~dollar} | *two {pounds~dollars} | twelve {pounds~dollars}

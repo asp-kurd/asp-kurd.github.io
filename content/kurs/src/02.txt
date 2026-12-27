@@ -93,17 +93,17 @@ w der Sommer | هاڤین | e:🏖️
 w der Herbst | پاییز | e:🍂
 w der Winter | زڤستان | e:⛄
 == دوازدە هەیڤ | Die zwölf Monate
-n 1 Januar کانوونا دووێ; 2 Februar شوبات; 3 März ئادار; 4 April نیسان; 5 Mai ئایار; 6 Juni حوزەیران; 7 Juli تیرمەه; 8 August تەباخ; 9 September ئیلوون; 10 Oktober چریا ئێکێ; 11 November چریا دووێ; 12 Dezember کانوونا ئێکێ
+n 1 Januar کانوونا دووێ; 2 Februar شوبات; 3 März ئادار; 4 April نیسان; 5 Mai گولان; 6 Juni حوزەیران; 7 Juli تیرمەه; 8 August تەباخ; 9 September ئیلوون; 10 Oktober چریا ئێکێ; 11 November چریا دووێ; 12 Dezember کانوونا ئێکێ
 r هەمی هەیڤ و وەرز نێرن (der). بۆ «د ... دا» im دبێژین: im Mai، im Sommer.
 == رۆژا ژدایکبوونێ | Geburtstag
 s Wann hast du Geburtstag? | رۆژا ژدایکبوونا تە کەنگییە؟
-s Ich habe im Mai Geburtstag. | رۆژا ژدایکبوونا من د ئایارێ دایە.
-s Ich habe am 3. Mai Geburtstag. (am dritten Mai) | رۆژا ژدایکبوونا من ٣ێ ئایارێ یە.
+s Ich habe im Mai Geburtstag. | رۆژا ژدایکبوونا من د گولانێ دایە.
+s Ich habe am 3. Mai Geburtstag. (am dritten Mai) | رۆژا ژدایکبوونا من ٣ێ گولانێ یە.
 s Alles Gute zum Geburtstag! | رۆژا ژدایکبوونا تە پیرۆز بیت!
 t رێزبەند; چاوا؟; نموونە
  1. – 19.; ژمارە + te; am zweiten, am fünften, am zehnten
  20. – 31.; ژمارە + ste; am zwanzigsten, am einunddreißigsten
- تایبەت; ژبەر بکە; am ersten (1.), am dritten (3.), am siebten (7.)
+ تایبەت; ژبەر بکە; am ersten (1.), am dritten (3.), am siebten (7.), am achten (8.)
 == وەرز و کەش | Sätze
 s Im Winter ist es kalt. | د زڤستانێ دا سارە.
 s Im Sommer ist es heiß. | د هاڤینێ دا گەرمە.
@@ -125,7 +125,7 @@ x de د هاڤینێ دا گەرمە. = Im Sommer ist es heiß. / Im Sommer ist 
 # 11 | der, die, das | ئارتیکلێن دیار | think
 > رەگەزێ ناڤان بنیاسی؛ ژ دووماهیا پەیڤێ بزانی کا der، die یان das ە
 p هەر ناڤەکێ ئەلمانی رەگەزەک هەیە: نێر، مێ یان بێلایەن. رەگەز پتریا جاران ژ رامانێ ناهێتە زانین: کچ (das Mädchen) بێلایەنە! لەوما ناڤی و ئارتیکلێ پێکڤە ژبەر بکە.
-art der:نێر:der Mann=زەلام,der Tisch=مێز,der Hund=سەگ,der Apfel=سێڤ|die:مێ:die Frau=ژن,die Tasche=چانتە,die Katze=پشیک,die Sonne=رۆژ|das:بێلایەن:das Kind=زارۆک,das Buch=پەرتووک,das Auto=ترومبێل,das Haus=خانی|die:کۆ:die Männer=زەلام,die Frauen=ژن,die Kinder=زارۆک,die Bücher=پەرتووک
+art der:نێر:der Mann=زەلام,der Tisch=مێز,der Hund=سە,der Apfel=سێڤ|die:مێ:die Frau=ژن,die Tasche=چانتە,die Katze=پشیک,die Sonne=رۆژ|das:بێلایەن:das Kind=زارۆک,das Buch=پەرتووک,das Auto=ترومبێل,das Haus=خانی|die:کۆ:die Männer=زەلام,die Frauen=ژن,die Kinder=زارۆک,die Bücher=پەرتووک
 r د کۆ دا هەمی die نە: der Mann ➔ die Männer، das Kind ➔ die Kinder.
 == ژ دووماهیا پەیڤێ بزانە | Endungen
 t رەگەز; دووماهی; نموونە; رامان
@@ -154,7 +154,7 @@ x gap ___ Zeitung (-ung) = die
 x gap ___ Mädchen (-chen) = das
 x sel کۆیا «das Kind»: | die Kinds | *die Kinder | das Kinder
 x sel کۆیا «das Auto»: | *die Autos | die Autoen | die Auter
-x match der Tisch=مێز; die Katze=پشیک; das Haus=خانی; der Hund=سەگ
+x match der Tisch=مێز; die Katze=پشیک; das Haus=خانی; der Hund=سە
 
 # 12 | ein, kein, nicht | ئارتیکلێن نەدیار و نەرێنی | coach
 > بێژی «...ەک»؛ بزانی کەنگی kein و کەنگی nicht دهێت
@@ -165,7 +165,7 @@ t رەگەز; دیار; نەدیار; نەرێنی; نموونە
  مێ; die Frau; eine Frau; keine Frau; ژنەک
  بێلایەن; das Kind; ein Kind; kein Kind; زارۆکەک
  کۆ; die Kinder; Kinder (بێ ئارتیکل); keine Kinder; زارۆک
-s Das ist ein Hund. Das ist keine Katze. | ئەڤە سەگەکە. ئەڤە پشیک نینە.
+s Das ist ein Hund. Das ist keine Katze. | ئەڤە سەیەکە. ئەڤە پشیک نینە.
 s Das ist eine Tasche. | ئەڤە چانتەیەکە.
 s Das sind Bücher. | ئەڤە پەرتووکن.
 == kein یان nicht؟ | Negation
@@ -188,7 +188,7 @@ x gap Ich habe ___ Zeit. (نینە) = keine
 x gap Das ist ___ teuer. (نە) = nicht
 x sel Das sind ___ Kinder. (نە) | kein | *keine | nicht
 x sel Ich komme heute ___. | kein | keine | *nicht
-x ord Das|ist|kein|Hund|. | ئەڤە سەگ نینە.
+x ord Das|ist|kein|Hund|. | ئەڤە سە نینە.
 
 # 13 | Farben | رەنگ | fire
 > رەنگان بێژی؛ تشتان ب رەنگ سالۆخ بدەی
@@ -228,7 +228,7 @@ x de ترومبێلا من یا رەشە. = Mein Auto ist schwarz.
 > haben، رۆژ، هەیڤ، ئارتیکل و رەنگان بزڤڕینی؛ خۆ تاقی بکەی
 rev 8 haben; 9 رۆژێن حەفتیێ; 10 هەیڤ و وەرز; 11 der / die / das; 12 ein / kein / nicht; 13 رەنگ
 == بخوینە | Lesetext
-z Das ist Huda. Sie ist 28 Jahre alt und kommt aus Akrê. Sie hat ein Auto. Das Auto ist klein und rot. Huda hat eine Katze, aber keinen Hund. Von Montag bis Freitag arbeitet sie. Am Wochenende hat sie frei. Im Sommer hat sie Geburtstag. | ئەڤە هودایە. ژیێ وێ ٢٨ سالە و ژ ئاکرێ یە. وێ ترومبێلەک هەیە. ترومبێل یا بچویک و سۆرە. هودا پشیکەک هەیە، بەلێ سەگ نینە. ژ دووشەمبی هەتا ئەینیێ ئەو کار دکەت. ل دووماهیا حەفتیێ یا بێهنڤەدایە. رۆژا ژدایکبوونا وێ د هاڤینێ دایە.
+z Das ist Huda. Sie ist 28 Jahre alt und kommt aus Akrê. Sie hat ein Auto. Das Auto ist klein und rot. Huda hat eine Katze, aber keinen Hund. Von Montag bis Freitag arbeitet sie. Am Wochenende hat sie frei. Im Sommer hat sie Geburtstag. | ئەڤە هودایە. ژیێ وێ ٢٨ سالە و ژ ئاکرێ یە. وێ ترومبێلەک هەیە. ترومبێل یا بچویک و سۆرە. هودا پشیکەک هەیە، بەلێ سە نینە. ژ دووشەمبی هەتا ئەینیێ ئەو کار دکەت. ل دووماهیا حەفتیێ یا بێهنڤەدایە. رۆژا ژدایکبوونا وێ د هاڤینێ دایە.
 x sel Hat Huda einen Hund? | Ja. | *Nein.
 x sel Welche Farbe hat das Auto? | blau | *rot | weiß
 x sel Wann arbeitet Huda? | am Wochenende | *von Montag bis Freitag | im Sommer

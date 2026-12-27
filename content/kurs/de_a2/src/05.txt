@@ -123,7 +123,7 @@ w die Ecke, -n | گۆشە | e:📐
 w der Fußgänger, - | پەیا | e:🚶
 s Gehen Sie über die Brücke und dann den Fluss entlang. | د سەر پرێ را هەرن و پاشی ب درێژاهیا رووباری.
 s Die Bank ist gleich um die Ecke. | بانک هەر ل پشت گۆشەییە.
-s Fahren Sie im Kreisverkehr die zweite Ausfahrt raus. | ل فلکێ، دەرکەفتنا دووێ دەربکەڤن.
+s Nehmen Sie im Kreisverkehr die zweite Ausfahrt. | ل فلکێ، ژ دەرکەفتنا دووێ دەربکەڤن.
 d
  Bnar: Entschuldigung, wie komme ich zum Rathaus? | ببوورە، چاوا بچمە شارەوانیێ؟
  Mann: Gehen Sie durch den Park bis zur Kreuzung. | د ناڤ پارکێ را هەرن هەتا چارڕێ.
@@ -147,15 +147,15 @@ x ord Die|Bank|ist|um|die|Ecke|. | بانک ل پشت گۆشەییە.
 x de د ناڤ پارکێ را هەرە! (du) = Geh durch den Park!
 x de چاوا بچمە وێستگەهێ؟ (Bahnhof) = Wie komme ich zum Bahnhof?
 
-# 32 | Als ich klein war … | دەمێ ئەز بچویک: als یان wenn؟ | think
+# 32 | Als ich klein war … | دەمێ ئەز بچویک بووم: als یان wenn؟ | think
 > چیرۆکا ژیانا خۆ ڤەگێڕی؛ als، wenn، seit، bis و bevor ب کار بینی
-== als یان wenn؟ | Eine Mal oder jedes Mal
+== als یان wenn؟ | Einmal oder jedes Mal
 t پەیڤ; کەنگی؟; نموونە; رامان
  als; بۆری، جارەکێ; Als ich 18 war, bin ich nach Köln gezogen.; دەمێ ئەز ١٨ سالی بووم …
  wenn; بۆری، گەلەک جاران; (Immer) wenn es geregnet hat, haben wir gelesen.; هەر دەمێ …
  wenn; نوکە و بهێت; Wenn ich Zeit habe, rufe ich an.; دەمێ / ئەگەر …
 r جارەکێ د بۆری دا = **als**. هەمی یێن دی = **wenn**.
-b 1 Als ich klein war,|2* haben|wir auf dem Land|gewohnt. = دەمێ ئەز بچویک، ئەم ل گوندی دژیاین.
+b 1 Als ich klein war,|2* haben|wir auf dem Land|gewohnt. = دەمێ ئەز بچویک بووم، ئەم ل گوندی دژیاین.
 == پەیڤێن دەمی | Zeitangaben
 t ئەلمانی; رامان; نموونە
  seit (+ Dat.); ژ … وەرە (هێشتا); Ich lebe seit einem Jahr hier.
@@ -174,7 +174,7 @@ w die Heimat | وەلات / نیشتیمان | e:🏡
 w vermissen | بیرکرن (بیرا … کرن) | e:💔
 s Wo bist du geboren? – Ich bin in Zaxo geboren. | تو ل کیڤە ژدایکبووی؟ – ئەز ل زاخۆ ژدایک بوویمە.
 s Ich vermisse meine Heimat. | ئەز بیرا وەلاتێ خۆ دکەم.
-z Mein Großvater ist 1950 in einem kleinen Dorf in den Bergen geboren. Als er ein Kind war, gab es dort keine Schule. Wenn es im Winter geschneit hat, konnte niemand das Dorf verlassen. Mit zwanzig ist er in die Stadt gezogen und hat eine Bäckerei aufgemacht. Als er meine Großmutter getroffen hat, war er 24. Sie sind seit fünfzig Jahren verheiratet und trinken jeden Morgen zusammen Tee. | باپیرێ من سالا ١٩٥٠ ل گوندەکێ بچویک ل چیایان ژدایک بوویە. دەمێ ئەو زارۆک، ل وێرێ قوتابخانە نەبوو. هەر دەمێ زڤستانێ بەفر دباری، کەسێ نەدشیا ژ گوندی دەربکەڤیت. د بیست سالیێ دا ئەو چوو باژێڕی و نانپێژخانەک ڤەکر. دەمێ وی داپیرا من دیتی، ئەو ٢٤ سالی بوو. ئەو ژ پێنجی سالان وەرە زەواجکرینە و هەر سپێدە پێکڤە چایێ ڤەدخۆن.
+z Mein Großvater ist 1950 in einem kleinen Dorf in den Bergen geboren. Als er ein Kind war, gab es dort keine Schule. Wenn es im Winter geschneit hat, konnte niemand das Dorf verlassen. Mit zwanzig ist er in die Stadt gezogen und hat eine Bäckerei aufgemacht. Als er meine Großmutter getroffen hat, war er 24. Sie sind seit fünfzig Jahren verheiratet und trinken jeden Morgen zusammen Tee. | باپیرێ من سالا ١٩٥٠ ل گوندەکێ بچویک ل چیایان ژدایک بوویە. دەمێ ئەو زارۆک بوو، ل وێرێ قوتابخانە نەبوو. هەر دەمێ زڤستانێ بەفر دباری، کەسێ نەدشیا ژ گوندی دەربکەڤیت. د بیست سالیێ دا ئەو چوو باژێڕی و نانپێژخانەک ڤەکر. دەمێ وی داپیرا من دیتی، ئەو ٢٤ سالی بوو. ئەو ژ پێنجی سالان وەرە زەواجکرینە و هەر سپێدە پێکڤە چایێ ڤەدخۆن.
 x sel Was hat der Großvater in der Stadt gemacht? | eine Schule | *eine Bäckerei aufgemacht | ein Café gekauft
 x sel Wie alt war er, als er die Großmutter getroffen hat? | 20 | *24 | 50
 x sel ___ ich sechs war, bin ich in die Schule gekommen. | Wenn | *Als | Bevor
@@ -185,9 +185,9 @@ x gap Ich bin 1998 in Duhok ___. = geboren
 x gap ___ ich schlafe, putze ich die Zähne. (بەری کو) = Bevor
 x gap Ich bleibe noch ___ Sonntag. (هەتا) = bis
 x match damals=وی دەمی; die Heimat=وەلات / نیشتیمان; heiraten=زەواج کرن; vermissen=بیرکرن
-x ord Als|ich|klein|war|,|haben|wir|auf|dem|Land|gewohnt|. | دەمێ ئەز بچویک، ئەم ل گوندی دژیاین.
+x ord Als|ich|klein|war|,|haben|wir|auf|dem|Land|gewohnt|. | دەمێ ئەز بچویک بووم، ئەم ل گوندی دژیاین.
 x ord Ich|wohne|seit|zwei|Jahren|hier|. | ئەز ژ دو سالان وەرە ل ڤێرێ دژیم.
-x de دەمێ ئەز زارۆک، مە چ مۆبایل نەبوون. (Handys) = Als ich ein Kind war, hatten wir keine Handys. / Als ich Kind war, hatten wir keine Handys.
+x de دەمێ ئەز زارۆک بووم، مە چ مۆبایل نەبوون. (Handys) = Als ich ein Kind war, hatten wir keine Handys. / Als ich Kind war, hatten wir keine Handys.
 x de ئەز ل هەولێرێ ژدایک بوویمە. = Ich bin in Erbil geboren.
 
 # 33 | Bank, Post und Amt: lassen | بانک، پۆست و دائیرە: lassen | coach

@@ -87,11 +87,33 @@ class KursTeacherScreen extends StatefulWidget {
 class _KursTeacherScreenState extends State<KursTeacherScreen> {
   late final steps = _stepsOf(widget.lesson);
   late int i = Kurs.step(widget.lesson.n).clamp(0, steps.length - 1);
+  KursReader? rd; // 🔊 د شرۆڤەیێ دا مامۆستا هەمی نموونەیان دخوینیت
+
+  void _reader() {
+    rd?.dispose();
+    rd = null;
+    if (steps[i].kind != _StepKind.explain) return;
+    final xs = readList(steps[i].blocks);
+    if (xs.isEmpty) return;
+    final r = rd = KursReader(xs)..addListener(() => mounted ? setState(() {}) : null);
+    Future.delayed(const Duration(milliseconds: 1200), () {
+      if (mounted && identical(r, rd) && !r.started) r.play();
+    });
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    _reader();
+  }
 
   void _go(int k) {
     VoiceService.instance.stopPlayback();
     if (k >= steps.length) return;
-    setState(() => i = k.clamp(0, steps.length - 1));
+    setState(() {
+      i = k.clamp(0, steps.length - 1);
+      _reader();
+    });
     Kurs.setStep(widget.lesson.n, i);
   }
 
@@ -103,13 +125,14 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
 
   @override
   void dispose() {
+    rd?.dispose();
     VoiceService.instance.stopPlayback();
     super.dispose();
   }
 
   String _say0(_Step s) => switch (s.kind) {
         _StepKind.hello => i == 0 ? 'سلاڤ! ئەز مامۆستایێ تە مە. پەرتووکێ ڤەکە ل لاپەڕێ ${_ar(s.page)}، پێنووسەکێ بگرە و دا دەست پێ بکەین.' : '',
-        _StepKind.explain => const ['ڤێ ب هێمنی د پەرتووکێ دا بخوینە. پاشی ل نموونەیان بدە و گوهداری بکە.', 'ئەڤە گرنگە! بخوینە و د پەرتووکێ دا هێلەکێ ل بن پەیڤا سەرەکی بینە.', 'هەوڵ بدە تێبگەهی، نە ژبەر بکەی. ل پەیڤان بدە دا بخوینم.'][i % 3],
+        _StepKind.explain => const ['ڤێ ب هێمنی د پەرتووکێ دا بخوینە. ئەز هەمی نموونەیان بۆ تە دخوینم.', 'ئەڤە گرنگە! بخوینە و د پەرتووکێ دا هێلەکێ ل بن پەیڤا سەرەکی بینە.', 'هەوڵ بدە تێبگەهی، نە ژبەر بکەی. ل پەیڤان بدە دا بخوینم.'][i % 3],
         _StepKind.repeat => 'ئەز دبێژم، تو ل دویف من ب دەنگێ بلند بێژە. چاڤێ تە بلا ل پەرتووکێ بیت.',
         _StepKind.check => 'پەرتووکێ بگرە! 📕 دا ببینم تە چەند ل بیرە.',
         _StepKind.dialog => 'پێشی گوهداری بکە. پاشی تو دبیە ئێک ژ وان و ئەز یێ دی.',
@@ -149,14 +172,14 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
           bottom: false,
           child: Column(children: [
             Expanded(
-              child: ListView(key: ValueKey('st$i'), padding: const EdgeInsets.fromLTRB(18, 4, 18, 20), children: [
+              child: ListView(key: ValueKey('st$i'), cacheExtent: rd == null ? null : 20000, padding: const EdgeInsets.fromLTRB(18, 4, 18, 20), children: [
                 _teacher(s),
                 const SizedBox(height: 14),
                 switch (s.kind) {
                   _StepKind.hello => _hello(l),
                   _StepKind.explain => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                       if (s.title.isNotEmpty) _head(s.title),
-                      for (final b in s.blocks) KursBlock(b),
+                      for (final (k, b) in s.blocks.indexed) KursBlock(b, id: k),
                     ]),
                   _StepKind.repeat => _Repeat(items: s.items, title: s.title, onDone: next),
                   _StepKind.check => _Check(items: s.items, onDone: next),
@@ -166,6 +189,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
                 },
               ]),
             ),
+            if (rd != null) ReadBar(rd!, closable: false),
             Container(
               padding: EdgeInsets.fromLTRB(18, 10, 18, 12 + MediaQuery.paddingOf(context).bottom * .6),
               decoration: BoxDecoration(color: AppColors.bg, border: Border(top: BorderSide(color: AppColors.fg10, width: 1.5))),
@@ -600,6 +624,15 @@ class _DialogState extends State<_Dialog> {
   String? me; // کیژ کەسە فێرخواز
 
   @override
+  void initState() {
+    super.initState();
+    // 🔊 پێشی مامۆستا هەمی دیالۆگێ دخوینیت
+    Future.delayed(const Duration(milliseconds: 1200), () {
+      if (mounted && run == 0) _play(null);
+    });
+  }
+
+  @override
   void dispose() {
     run++;
     super.dispose();
@@ -616,7 +649,7 @@ class _DialogState extends State<_Dialog> {
       if (w == role) {
         await Future.delayed(Duration(milliseconds: (1500 + de.length * 100).clamp(2200, 7500)));
       } else {
-        await _say(de, gender: KursBlock.female(who, w) ? 'f' : 'm');
+        await _say(de, gender: KursBlock.voice(who, lines[k]));
         await Future.delayed(const Duration(milliseconds: 250));
         while (ok() && VoiceService.instance.speaking.value) {
           await Future.delayed(const Duration(milliseconds: 80));
@@ -713,7 +746,7 @@ class KursReportScreen extends StatelessWidget {
                           ]),
                         ),
                         if (q.audio != null || !_isKu(right(q)))
-                          IconButton(icon: Icon(Icons.volume_up_rounded, color: AppColors.accent, size: 28), onPressed: () => _say(q.audio ?? (q.explain.isNotEmpty ? q.explain : right(q)))),
+                          IconButton(icon: Icon(Icons.volume_up_rounded, color: AppColors.accent, size: 28), onPressed: () => _say(q.say ?? q.audio ?? (q.explain.isNotEmpty ? q.explain : right(q)))),
                       ]),
                     ),
                 ]),

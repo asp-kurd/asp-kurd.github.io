@@ -3,7 +3,7 @@
 == have / has + کارێ سێیێ | Present Perfect
 b I|*have never|been|to London. = ئەز چ جاران نەچوویمە لەندەنێ.
 t کەس; نموونە; رامان
- I / you / we / they; I've seen this film.; من ئەڤ فیلمە دیتییە
+ I / you / we / they; I've seen this {film~movie}.; من ئەڤ فیلمە دیتییە
  he / she / it; She's lost her phone.; وێ مۆبایلا خۆ بەرزە کرییە
  نە; We haven't eaten.; مە نەخوارییە
  پرسیار; Have you finished?; تە خلاس کر؟
@@ -36,7 +36,7 @@ w a competition | پێشبڕکێ | v:trophy
 w win | بردن، سەرکەفتن | e:🏆
 w once | جارەکێ | e:🥇
 w twice | دو جاران | e:🥈
-s I've met a famous singer. | من ستراننڤێژەکێ ب ناڤ و دەنگ دیتییە.
+s I've met a famous singer. | من سترانبێژەکێ ب ناڤ و دەنگ دیتییە.
 s She's been there twice. | ئەو دو جاران چوویە وێرێ.
 x sel Have you ever ___ to {Scotland~Florida}? | go | went | *been
 x sel I ___ him yesterday. | have seen | *saw | seen
@@ -48,9 +48,9 @@ x gap He has ___ a book. (write) = written
 x gap We ___ to Rome in 2023. (go) = went
 x gap ___ she ever met your parents? = Has
 x match famous=ب ناڤ و دەنگ; win=بردن، سەرکەفتن; twice=دو جاران; a competition=پێشبڕکێ
-x ord Have|you|ever|eaten|sushi|? | تە چ جاران سوشی خواریە؟
+x ord Have|you|ever|eaten|sushi|? | تە چ جاران سوشی خوارییە؟
 x ord I've|never|been|on|a|plane|. | ئەز چ جاران سیاری فرۆکێ نەبوویمە.
-x de من ئەڤ فیلمە دیتییە. = I've seen this film. / I have seen this film. / I've seen this movie.
+x de من ئەڤ فیلمە دیتییە. = I've seen this {film~movie}. / I have seen this {film~movie}. / I've seen this {movie~film}.
 x de ئەز سالا بۆری چوومە تورکیایێ. = I went to Turkey last year.
 
 # 23 | Just, Already, Yet | نوکە، هەر نوکە، هێشتا نە | coach
@@ -86,7 +86,7 @@ x sel Have you eaten ___? | just | already not | *yet
 x sel What hasn't Hamid done yet? | He hasn't cleaned the kitchen. | *He hasn't bought the drinks. | He hasn't cooked.
 x sel کیژ دروستە؟ | I have finished already not. | I already haven't finished. | *I haven't finished yet.
 x gap She hasn't called ___. = yet
-x gap We've ___ seen this film. Let's watch another one. = already
+x gap We've ___ seen this {film~movie}. Let's watch another one. = already
 x gap The train has just ___. (leave) = left
 x gap ___ you tidied your room yet? = Have
 x gap Guess what! I've ___ a new job! (find) = found
@@ -186,7 +186,7 @@ x de بۆچی تە ئەڤ کارە دڤێت؟ = Why do you want this job?
 > ل سەر خواندنا خۆ بئاخڤی؛ سیستەمێ خواندنێ یێ {بریتانی~ئەمریکی} بزانی
 == رێکا خواندنێ | Going through school
 t قۆناغ; ژی; رامان
- nursery school; ٣–٤; باخچێ زارۆکان
+ {nursery school~preschool}; ٣–٤; باخچێ زارۆکان
  {primary school~elementary school}; {٤–١١~٦–١١}; قوتابخانا بنەرەت
  {secondary school~middle school}; {١١–١٦~١١–١٤}; ناڤنجی
  {sixth form / college~high school}; {١٦–١٨~١٤–١٨}; ئامادەیی
@@ -206,7 +206,7 @@ s I was good at {maths~math}, but bad at history. | ئەز د بیرکاریێ �
 s I passed all my exams! | ئەز ژ هەمی ئەزموونێن خۆ دەرچووم!
 s She's studying medicine at university. | ئەو ل زانکۆیێ نۆژداریێ دخوینیت.
 ! learn = فێربوون. study = خواندن (وەک قوتابی). teach = فێرکرن: She **teaches** me. I **learn** from her.
-z Bnar finished school in Duhok when she was eighteen. She has always wanted to be a nurse. When she moved to {Manchester~Boston}, she had to learn English first. She studied every evening for a year and passed her exam. Now she's doing a nursing course. She has classes from Monday to Wednesday, and she works in a hospital on Thursdays and Fridays. "It's hard," she says, "but I've never been happier." | بنارێ قوتابخانە ل دهۆکێ تەمام کر دەمێ ئەو هەژدە سالی. وێ هەردەم ڤیایە ببیتە پەرستار. دەمێ چوویە {مانچێستەرێ~بۆستنێ}، دڤیا پێشی فێری ئینگلیزی ببیت. وێ سالەکێ هەر ئێڤار خواند و ژ ئەزموونا خۆ دەرچوو. نوکە کۆرسەکا پەرستاریێ دخوینیت. ژ دوشەمبی هەتا چارشەمبی دەرس هەنە، و پێنجشەمبی و ئەینی ل نەخۆشخانەیەکێ کار دکەت. ئەو دبێژیت: «زەحمەتە، بەلێ ئەز چ جاران ژ نوکە کەیفخۆشتر نەبوویمە.»
+z Bnar finished school in Duhok when she was eighteen. She has always wanted to be a nurse. When she moved to {Manchester~Boston}, she had to learn English first. She studied every evening for a year and passed her exam. Now she's doing a nursing course. She has classes from Monday to Wednesday, and she works in a hospital on Thursdays and Fridays. "It's hard," she says, "but I've never been happier." | بنارێ قوتابخانە ل دهۆکێ تەمام کر دەمێ ئەو هەژدە سالی بوو. وێ هەردەم ڤیایە ببیتە پەرستار. دەمێ چوویە {مانچێستەرێ~بۆستنێ}، دڤیا پێشی فێری ئینگلیزی ببیت. وێ سالەکێ هەر ئێڤار خواند و ژ ئەزموونا خۆ دەرچوو. نوکە کۆرسەکا پەرستاریێ دخوینیت. ژ دووشەمبی هەتا چارشەمبی دەرس هەنە، و پێنجشەمبی و ئەینی ل نەخۆشخانەیەکێ کار دکەت. ئەو دبێژیت: «زەحمەتە، بەلێ ئەز چ جاران ژ نوکە کەیفخۆشتر نەبوویمە.»
 x sel What does Bnar want to be? | a teacher | *a nurse | a student
 x sel When does she work in the hospital? | from Monday to Wednesday | every evening | *on Thursdays and Fridays
 x sel She ___ me English. (فێر دکەت) | learns | *teaches | studies
@@ -275,9 +275,9 @@ x de ئەز نزانم کا ئەو ل کیڤەیە. (نێر) = I don't know wher
 == ئەز دشێم … | I can …
 rev 22 ب ever و never ل سەر ژیانا خۆ بئاخڤم; 23 just و already و yet ب کار بینم; 24 for و since ژ ئێک جودا بکەم; 25 داخوازیا کاری پێشکێش بکەم; 26 ل سەر خواندنا خۆ بئاخڤم; 27 ب رێز بپرسم: Could you tell me …?
 == پێکڤە بخوینە | Reading
-z Dear Mr Aslan, thank you for your interest in the job of {shop assistant~store clerk}. We have read your {CV~résumé} and we would like to meet you. Could you come to an interview on Tuesday 12 March at 10 am? The interview will take about 45 minutes. Please bring your ID and the names of two people you have worked with. If you can't come on that day, please let us know as soon as possible. Do you know how to get to our office? There is a map on our website. {Yours sincerely~Sincerely}, Petra Klein | بەڕێز ئەسلان، سوپاس بۆ گرنگیدانا هەوە ب کارێ فرۆشیاریێ. مە ژیاننامەیا هەوە خواندییە و مە دڤێت هەوە ببینین. هوین دشێن رۆژا سێشەمبی ١٢ێ ئادارێ دەمژمێر ١٠ێ سپێدێ بهێنە چاڤپێکەفتنێ؟ چاڤپێکەفتن دێ نێزیکی ٤٥ خولەکان ڤەکێشیت. ژ کەرەما خۆ ناسنامەیا خۆ و ناڤێن دو کەسێن هەوە دگەل کار کری بینن. ئەگەر وێ رۆژێ نەشێن بهێن، ژ کەرەما خۆ زووترین دەم مە ئاگەهدار بکەن. هوین دزانن چاوا بهێنە نڤیسینگەها مە؟ نەخشەیەک ل سەر مالپەڕێ مەیە. ب رێزڤە، پێترا کلاین
+z Dear Mr{~.} Aslan, thank you for your interest in the job of {shop assistant~store clerk}. We have read your {CV~résumé} and we would like to meet you. Could you come to an interview on Tuesday {12 March~March 12} at 10 am? The interview will take about 45 minutes. Please bring your ID and the names of two people you have worked with. If you can't come on that day, please let us know as soon as possible. Do you know how to get to our office? There is a map on our website. {Yours sincerely~Sincerely}, Petra Klein | بەڕێز ئەسلان، سوپاس بۆ گرنگیدانا هەوە ب کارێ فرۆشیاریێ. مە ژیاننامەیا هەوە خواندییە و مە دڤێت هەوە ببینین. هوین دشێن رۆژا سێشەمبی ١٢ێ ئادارێ دەمژمێر ١٠ێ سپێدێ بهێنە چاڤپێکەفتنێ؟ چاڤپێکەفتن دێ نێزیکی ٤٥ خولەکان ڤەکێشیت. ژ کەرەما خۆ ناسنامەیا خۆ و ناڤێن دو کەسێن هەوە دگەل کار کری بینن. ئەگەر وێ رۆژێ نەشێن بهێن، ژ کەرەما خۆ زووترین دەم مە ئاگەهدار بکەن. هوین دزانن چاوا بهێنە نڤیسینگەها مە؟ نەخشەیەک ل سەر مالپەڕێ مەیە. ب رێزڤە، پێترا کلاین
 x sel What job is it? | nurse | kitchen assistant | *{shop assistant~store clerk}
-x sel What should Mr Aslan bring? | *his ID and two names | his CV and a map | 45 {pounds~dollars}
+x sel What should Mr{~.} Aslan bring? | *his ID and two names | his {CV~résumé} and a map | 45 {pounds~dollars}
 x sel Where is the map? | in the letter | *on the website | in the office
 x sel I ___ to Rome in 2021. | have been | *went | have gone
 x gap I've lived here ___ ten years. = for

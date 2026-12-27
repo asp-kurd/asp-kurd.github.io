@@ -4,7 +4,7 @@
 b If I|*had|more time,|I'd read more. = ئەگەر دەمێ من پتر با، من دا پتر خوینم.
 t راستی; خەیال
  I don't have a car.; If I **had** a car, I **would drive** to the sea.
- I'm not rich.; If I **were** rich, I **'d travel** a lot.
+ I'm not rich.; If I **were** rich, I**'d travel** a lot.
  I can't help you.; If I **could** help you, I **would**.
 r پشتی if کار ب بۆرییە، بەلێ رامانا وێ **نوکە**یە! would د پارچا if دا ناهێت: If I **had**… (نە: If I would have)
 r بۆ هەمی کەسان **were** دروستە: If I were you, If she were here. (was ژی د ئاخفتنێ دا دبیت)
@@ -65,7 +65,7 @@ w miss a chance | دەرفەتەک ژدەستدان | e:😩
 w blame | خەتا کرنە ستویێ | e:👉
 w luckily | خۆشبەختانە | e:🍀
 z Ten years ago Metin was offered a job in Canada. He said no because he didn't want to leave his friends. "For a long time I wished I had gone," he says. "I should have been braver." But last week he was telling the story to his son, and the boy asked, "Dad, if you had gone to Canada, would you have {met Mum~met Mom}?" Metin thought for a moment and smiled. "No," he said. "And if I hadn't {met your mum~met your mom}, you wouldn't be asking me this question. I think I made the right decision after all." | بەری دەه سالان کارەک ل کەنەدا بۆ مەتینی هاتە پێشکێشکرن. وی گۆت نە، چونکی نەدڤیا هەڤالێن خۆ بهێلیت. ئەو دبێژیت: «بۆ دەمەکێ درێژ من دگۆت خۆزی ئەز چووبام. دڤیا ئەز ب جەرگتر بام.» بەلێ حەفتیا بۆری وی چیرۆک بۆ کوڕێ خۆ دگۆت، و کوڕی پرسی: «بابۆ، ئەگەر تو چووبایە کەنەدا، تە دا دایکێ نیاسی؟» مەتینی پیچەکێ هزر کر و گرنژی. گۆت: «نەخێر. و ئەگەر من دایکا تە نەنیاسیبا، تە نوکە ئەڤ پرسیارە ژ من نەدکر. هزر دکەم د دووماهیێ دا من بڕیارا دروست دا.»
-x sel Why didn't Metin go to Canada? | He was ill. | *He didn't want to leave his friends. | He had a son.
+x sel Why didn't Metin go to Canada? | He was {ill~sick}. | *He didn't want to leave his friends. | He had a son.
 x sel What does Metin think now? | *He made the right decision. | He should go to Canada now. | His son is wrong.
 x sel I ___ have listened to my mother. | would | must | *should
 x sel If I had seen you, I ___ hello. | would say | *would have said | had said
@@ -88,7 +88,7 @@ t پلە; نموونە; رامان
  ٩٥٪; He must be at home. The light is on.; ب راستی ل مالە
  ٥٠٪; He might / may / could be at home.; دبیت ل مال بیت
  ٥٪; He can't be at home. I just saw him in town.; نابیت ل مال بیت
-r د گومانێ دا دژواتیا **must** پەیڤا **can't**ـە، نە mustn't: She **must** be ill. ↔ She **{can't** be ill~can't** be sick}.
+r د گومانێ دا دژواتیا **must** پەیڤا **can't**ـە، نە mustn't: She **must** be {ill~sick}. ↔ She **{can't** be ill~can't** be sick}.
 t دەم; نموونە; رامان
  نوکە; She must be tired.; ب راستی یا ماندیە
  نوکە + ing; He might be sleeping.; دبیت نڤستی بیت
@@ -109,7 +109,7 @@ d
  Samad: Look, there are crumbs on the sofa … and small footprints. | بنێڕە، هویرک ل سەر قەنەفێ هەنە … و شوونپێیێن بچویک.
  Huda: Then it's obvious. It must have been the dog! | کەواتە ئاشکرایە. ب راستی سە بوو!
 x sel Who ate the cake? | Metin | Samad | *the dog
-x sel Why can't it have been Metin? | *He wasn't there. | He doesn't like cake. | He was ill.
+x sel Why can't it have been Metin? | *He wasn't there. | He doesn't like cake. | He was {ill~sick}.
 x sel The light is on. They ___ be at home. | can't | *must | mustn't
 x sel That ___ be Dilin. She's in Turkey! | must | might | *can't
 x gap I'm not sure, but it ___ rain later. (٥٠٪) = might / may / could
@@ -126,7 +126,7 @@ x de نابیت ئەڤە راست بیت. = That can't be true. / It can't be tr
 # 11 | Renting a Place | ب کرێ گرتنا خانیەکی | wave
 > رێکلام و گرێبەستا کرێ تێبگەهی؛ ل دیتنا خانی پرسیارێن دروست بکەی
 == رێکلام | The advert
-sign {Bright 2-bed flat~Bright 2-bedroom apartment}, 3rd floor, balcony|{£950 pcm~$1,650/month}, bills not included|{Deposit: 5 weeks' rent~Deposit: one month's rent}, available 1 June|Unfurnished, no smokers, pets considered
+sign {Bright 2-bed flat~Bright 2-bedroom apartment}, 3rd floor, balcony|{£950 pcm~$1,650/month}, bills not included|{Deposit: 5 weeks' rent~Deposit: one month's rent}, available {1 June~June 1}|Unfurnished, no smokers, pets considered
 t پەیڤ; رامان
  {pcm (per calendar month)~per month}; هەر هەیڤ
  bills included / not included; خەرجی دگەل / بێ
@@ -157,7 +157,7 @@ i هشیار بە: چ جاران بەری دیتنا خانی و گرێبەست�
 x sel What's the problem in the bathroom? | the heating | *damp | the light
 x sel "Bills not included" means: | You don't pay bills. | *You pay the bills extra. | There are no bills.
 x sel Who lives in the {flat~apartment} and pays rent? | the landlord | the agent | *the tenant
-x sel پارێ تو ل دووماهیێ ڤەدگەڕینی: | *the deposit | the rent | the bills
+x sel پارێ ل دووماهیێ بۆ تە دزڤڕیت: | *the deposit | the rent | the bills
 x gap Who is responsible ___ repairs? = for
 x gap Is the {flat~apartment} still ___? (ڤالا) = available
 x gap We have to sign the ___. (گرێبەست) = contract
@@ -171,10 +171,10 @@ x de مە گرێبەست ئیمزا کر. = We signed the contract. / We've sign
 
 # 12 | Advertising and Shopping: so, such | رێکلام و کڕین: so، such | fire
 > رێکلامان ب رەخنە بخوینی؛ so، such و هەڤبەرکرنا هویر ب کار بینی
-== so و such | So good! Such a good film!
+== so و such | So good! Such a good {film~movie}!
 t پەیڤ و یا پشتی وێ; نموونە
- so + رەوش; The film was so good!
- such a + رەوش + ناڤ (ئێک); It was such a good film!
+ so + رەوش; The {film~movie} was so good!
+ such a + رەوش + ناڤ (ئێک); It was such a good {film~movie}!
  such + رەوش + ناڤ (کۆ); They are such nice people!
  so … that (ئەنجام); It was so cold that we went home.
  such … that (ئەنجام); It was such a cold day that we went home.
@@ -206,7 +206,7 @@ x gap It was so late ___ we took a taxi. = that
 x gap Food is getting more and ___ expensive. = more
 x gap My new {flat~apartment} is twice ___ big as the old one. = as
 x match a brand=مارکە; persuade=رازیکرن; a bargain=تشتێ هەرزان و باش; compare=هەڤبەرکرن
-x ord It|was|such|a|good|film|! | فیلمەکێ هند باش بوو!
+x ord It|was|such|a|good|{film~movie}|! | فیلمەکێ هند باش بوو!
 x ord It|was|so|cold|that|we|went|home|. | هند سار بوو کو ئەم چووینە مال.
 x de ئەڤە گەلەک هەرزانترە. (much) = This is much cheaper. / It's much cheaper.
 x de ئەو هند خەلکێ خۆشن! (They, nice) = They're such nice people! / They are such nice people!
@@ -235,8 +235,8 @@ w contain | تێدا هەبوون | e:📦
 w an exception | جیاوازی (بەدەر) | e:⭐
 t ل سەر پاکێتێ; رامان
  no added sugar; شەکر لێ نەهاتییە زێدەکرن
- best before 3 May; باشترە بەری ٣ێ گولانێ (پاشی ژی دبیت)
- use by 3 May; دڤێت هەتا ٣ێ گولانێ بهێتە خوارن
+ best before {3 May~May 3}; باشترە بەری ٣ێ گولانێ (پاشی ژی دبیت)
+ use by {3 May~May 3}; دڤێت هەتا ٣ێ گولانێ بهێتە خوارن
  may contain nuts; دبیت گویز تێدا بن
  store in a cool, dry place; ل جهەکێ سار و هشک بپارێزە
 d
@@ -247,7 +247,7 @@ d
  Huda: Not even on my birthday? | نە ل رۆژبوونا من ژی؟
  Hamid: Well … I could make an exception! | باشە … دشێم جیاوازیەکێ بکەم!
 x sel What has Hamid cut down on? | coffee | *sugar | cake and coffee
-x sel Meat says "use by 3 May". Today is 5 May. | I eat it. | *I don't eat it. | I cook it longer.
+x sel Meat says "use by {3 May~May 3}". Today is {5 May~May 5}. | I eat it. | *I don't eat it. | I cook it longer.
 x sel The more you read, ___ you learn. | more | most | *the more
 x sel I'm used to ___ up early. | get | *getting | got
 x gap The ___, the better! (soon) = sooner
@@ -256,7 +256,7 @@ x gap The older he gets, the ___ he is. (happy) = happier
 x gap I'm trying to cut ___ on coffee. = down
 x gap This drink ___ a lot of sugar. (تێدا هەیە) = contains
 x match give up=دەست ژێ بەردان; take up=دەستپێکرن (وەرزش، هۆبی); contain=تێدا هەبوون; an exception=جیاوازی (بەدەر)
-x ord The|more|you|practise|,|the|better|you|get|. | تو چەند پتر راهێنانێ بکەی، هند باشتر دبی.
+x ord The|more|you|{practise~practice}|,|the|better|you|get|. | تو چەند پتر راهێنانێ بکەی، هند باشتر دبی.
 x ord I'm|not|used|to|getting|up|early|. | ئەز فێر نەبوویمە زوو رابم.
 x de چەند زووتر، هند باشتر! = The sooner, the better!
 x de وی دەست ژ جگارێ بەردا. = He gave up smoking. / He stopped smoking.
@@ -267,7 +267,7 @@ x de وی دەست ژ جگارێ بەردا. = He gave up smoking. / He stopped 
 rev 8 ب If I were you خەیالان بێژم; 9 ب I wish و should have پەشیمانیێ بێژم; 10 ب must be و can't be گومانان بێژم; 11 خانیەکی ب کرێ بگرم; 12 so و such دروست ب کار بینم; 13 ب the more … the better بئاخڤم
 == پێکڤە بخوینە | Reading
 z Less is more. Two years ago the Koçer family decided to change their life. They sold the bigger of their two cars and moved into a smaller {flat~apartment} outside the city. "At first we were scared of missing something," says Dilhin. Their friends thought they must be crazy. But they've never regretted it. Metin now works only four days a week, so he can spend more time with the children. "The fewer things we have, the less we have to clean and repair," he laughs. If the way to work were shorter, everything would be perfect. "{But I've got used~But I've gotten used} to it," he says, "and I've read thirty books on the train!" | کێمتر پترە. بەری دو سالان مالا کۆچەر بڕیار دا ژیانا خۆ بگوهۆڕیت. ژ دو ترومبێلێن خۆ یا مەزنتر فرۆت و چوونە شوقەیەکا بچویکتر ل دەرڤەی باژێڕی. دلهین دبێژیت: «ل دەستپێکێ ئەم دترسیاین تشتەکی ژدەست بدەین.» هەڤالێن وان هزر دکر کو ب راستی دین بووینە. بەلێ ئەو چ جاران پەشیمان نەبووینە. مەتین نوکە حەفتیێ بتنێ چار رۆژان کار دکەت، لەوما دشێت پتر دەمی دگەل زارۆکان ببۆرینیت. ئەو دکەنیت: «چەند تشتێن مە کێمتر بن، هند کێمتر دڤێت پاقژ بکەین و چاک بکەین.» ئەگەر رێکا کاری کورتتر با، هەمی تشت دا تەمام بیت. ئەو دبێژیت: «بەلێ ئەز ل سەر فێر بوویمە، و من سیه پەرتووک د شەمەندەفەرێ دا خواندینە!»
-x sel Why does Metin work only four days? | because he's ill | *to spend more time with his children | to earn more
+x sel Why does Metin work only four days? | because he's {ill~sick} | *to spend more time with his children | to earn more
 x sel What did their friends think? | They were clever. | *They were crazy. | They were rich.
 x sel What is the one problem? | the small {flat~apartment} | the bigger car | *the long way to work
 x sel If the way to work ___ shorter, everything would be perfect. | is | *were | would be

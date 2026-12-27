@@ -23,11 +23,11 @@ e Lots of love, | Huda
 k مامێ سەمەدێ هێژا، گەلەک سوپاس بۆ پەرتووکا جوان! سۆپرایزەکا خۆش بوو. من هەر نوکە نیڤا وێ خواندییە. گەلەک حەز ژێ دکەم چونکی چیرۆک ل سەر باژێڕێ مەنە. تە دڤێت ئێکشەمبیا بهێت سەرەدانا مە بکەی؟ ئەز دێ دۆلمێ چێکەم. ب خۆشەویستی، هودا
 
 # A Colleague's Invitation | داخوازا هەڤکارەکی | 🍽
-a Your colleague Ms Berger invites you to a barbecue. Answer her. | هەڤکارا تە خاتوون بێرگەر تە داخوازی گۆشت‌پاتنێ دکەت. بەرسڤێ بدە.
+a Your colleague Ms{~.} Berger invites you to a barbecue. Answer her. | هەڤکارا تە خاتوون بێرگەر تە داخوازی گۆشت‌پاتنێ دکەت. بەرسڤێ بدە.
 1 Thank her and accept. | سوپاس بکە و رازی ببە.
 2 Ask if you can bring somebody. | بپرسە کا دشێی کەسەکی بینی.
 3 Say what you don't eat. | بێژە تو چ ناخۆی.
-m Dear Ms Berger,
+m Dear Ms{~.} Berger,
 1 Thank you very much for your kind invitation. I would love to come.
 2 Is it OK if I bring my husband? He would like to meet you.
 3 I should also tell you that we don't eat pork, but we can bring a big salad for everybody.
@@ -59,24 +59,24 @@ e Love, | Bnar
 k سلاڤ ئاڤین، ل دووماهیێ مە مال ڤەگوهاست! شوقەیا نوو گەلەک ژ یا کەڤن مەزنترە، و دشێی ژ مەتبەخێ پارکێ ببینی. جادە پیچەکێ ب دەنگەدەنگە، و ئاسانسێر نینە، لەوما ئەز گەلەک چالاک دبم! تو شەمبیێ ئێڤاری یا ڤالایی؟ مە گەلەک دڤێت تە داخوازی شیڤێ بکەین. ب خۆشەویستی، بنار
 
 # The Heating Is Broken | گەرمکرن خرابە | 🌡
-a Your {flat~apartment} is cold. Write to your landlord, Mr Hill. | شوقا تە سارە. بۆ خودان خانی مستەر هیل بنڤیسە.
+a Your {flat~apartment} is cold. Write to your landlord, Mr{~.} Hill. | شوقا تە سارە. بۆ خودان خانی مستەر هیل بنڤیسە.
 1 Explain the problem and say how long you've had it. | ئاریشێ شرۆڤە بکە و بێژە چەندە هەیە.
 2 Say why it's important. | بێژە بۆچی گرنگە.
 3 Ask for quick help and say when you're at home. | داخوازا هاریکاریا زوو بکە و بێژە کەنگی ل مالی.
-m Dear Mr Hill,
+m Dear Mr{~.} Hill,
 1 I'm writing because our heating hasn't worked for three days.
-2 It's very cold and we have a small child. Our son is already ill.
+2 It's very cold and we have a small child. Our son is already {ill~sick}.
 3 Could you send somebody as soon as possible, please? We're at home every day after four o'clock.
 0 Thank you for your help.
 e Kind regards, | Hamid Koçer
 k مستەر هیلێ هێژا، ئەز دنڤیسم چونکی ئەڤە سێ رۆژن گەرمکرنا مە کار ناکەت. گەلەک سارە و زارۆکەکێ مە یێ بچویک هەیە. کوڕێ مە هەر نوکە نەساخە. دشێن زووترین دەم کەسەکی بهنێرن، ژ کەرەما خۆ؟ ئەم هەر رۆژ پشتی دەمژمێر چارێ ل مالین. سوپاس بۆ هاریکاریا هەوە. ب رێزڤە، حەمید کۆچەر
 
 # Asking for Time Off | داخوازا بێهنڤەدانێ | 🏖
-a You would like a holiday in August. Write to your boss, Ms Klein. | تە دڤێت ل تەباخێ بێهنڤەدانێ وەرگری. بۆ رێڤەبەرا خۆ بنڤیسە.
+a You would like a {holiday~vacation} in August. Write to your boss, Ms{~.} Klein. | تە دڤێت ل تەباخێ بێهنڤەدانێ وەرگری. بۆ رێڤەبەرا خۆ بنڤیسە.
 1 Say when you'd like time off. | بێژە کەنگی تە بێهنڤەدان دڤێت.
 2 Explain why. | شرۆڤە بکە بۆچی.
 3 Say who can do your work. | بێژە کی دشێت کارێ تە بکەت.
-m Dear Ms Klein,
+m Dear Ms{~.} Klein,
 1 I would like to {take a holiday from~take a vacation from} the 3rd to the 14th of August, if that's possible.
 2 My sister is getting married in Duhok, and I'd like to help my family with the wedding.
 3 I've already spoken to Zana. He can do my work while I'm away.
@@ -91,7 +91,7 @@ a Your friend Safin has been learning English for two months and he's sad becaus
 3 Suggest studying together. | پێشنیار بکە پێکڤە بخوینن.
 m Hi Safin,
 1 Don't be sad! It was hard for me at the beginning, too. Two months isn't very long.
-2 I used to read aloud every day, and that helped me a lot. You should watch films in English and talk to your {neighbours~neighbors}.
+2 I used to read aloud every day, and that helped me a lot. You should watch {films~movies} in English and talk to your {neighbours~neighbors}.
 3 If you like, we can study together every Wednesday. Are you free after six?
 e See you soon, | Zana
 k سلاڤ سەفین، خەمگین نەبە! ل دەستپێکێ بۆ من ژی زەحمەت بوو. دو هەیڤ گەلەک درێژ نینن. من هەر رۆژ ب دەنگێ بلند دخواند، و ئەڤێ گەلەک هاریکاریا من کر. باشترە فیلمان ب ئینگلیزی ببینی و دگەل جیرانێن خۆ بئاخڤی. ئەگەر حەز بکەی، دشێین هەر چارشەمبی پێکڤە بخوینین. تو پشتی شەشێ یێ ڤالایی؟ هەتا نێزیک، زانا

@@ -3,7 +3,7 @@
 == هزرا خۆ بێژە | Giving your opinion
 t رستە; رامان
  In my opinion, this is wrong.; ب دیتنا من ئەڤە خەلەتە
- As far as I'm concerned, …; ب قەد من تێکەلی هەیە، …
+ As far as I'm concerned, …; هندی یێ من بیت، … (ب دیتنا من)
  I'm convinced that …; ئەز یێ پشتراستم کو …
  It depends (on …).; ل دویف رەوشێیە
  I see your point, but …; ئەز ژ تە تێدگەهم، بەلێ …
@@ -164,14 +164,14 @@ x sel I want ___ me. | that you help | you helping | *you to help
 x sel ژ بیر نەکە دەرگەهی بگری: | Remember closing the door! | *Remember to close the door! | Remember close the door!
 x gap He stopped ___ two years ago. Now he feels great. (smoke) = smoking
 x gap I forgot ___ buy milk. = to
-x gap The film made me ___. (cry) = cry
+x gap The {film~movie} made me ___. (cry) = cry
 x gap Let me ___ you with your bag. (help) = help
 x gap I'm thinking of ___ a new car. (buy) = buying
 x match relax=ئارامبوون; pressure=فشار; a break=بێهنڤەدان; manage to=شیان (پشتی هەولدانێ)
 x ord I|want|you|to|help|me|. | من دڤێت تو هاریکاریا من بکەی.
 x ord I|remember|locking|the|door|. | د بیرا من دایە کو من دەرگەهـ کلیل کر.
 x de من ژ بیر کر تەلەفۆنێ بۆ وێ بکەم. = I forgot to call her.
-x de ئەو فیلمە ئەز ئینامە پێکەنینێ. (That film, make) = That film made me laugh.
+x de ئەو فیلمە ئەز ئینامە پێکەنینێ. (That {film~movie}, make) = That {film~movie} made me laugh.
 
 # 19 | However, Despite, In Spite Of | بەلێ، سەرەرای: however، despite | think
 > دژواتان ب چار رێکان بێژی و د نڤیسینێ دا ب کار بینی
@@ -205,7 +205,7 @@ x sel ___ the rain, we went out. | Although | However | *Despite
 x sel ___ she was tired, she kept running. | *Although | Despite | In spite
 x gap In spite ___ the noise, he slept well. = of
 x gap It was expensive. ___, we bought it. (بەلێ) = However
-x gap Despite ___ ill, he went to work. (be) = being
+x gap Despite ___ {ill~sick}, he went to work. (be) = being
 x gap Even ___ it was late, the shop was open. = though
 x gap She's very proud ___ her son. = of
 x match a challenge=تەحەدا، کارەکێ زەحمەت; effort=هەولدان، ماندیبوون; achieve=ب دەستڤە ئینان; an injury=برینداربوون
@@ -227,7 +227,7 @@ t پەیڤ; رامان; نموونە
 t ئەز ژی; بۆ رستا بەلێ; بۆ رستا نە
  هەمان تشت; So do I. / So am I. / Me too.; Neither do I. / Neither am I. / Me neither.
  بەروڤاژی; I don't. / I'm not.; I do. / I am.
-r کارێ هاریکار ژ رستا وی دهێت: I **can** swim. – So **can** I. | I **haven't** eaten. – Neither **have** I.
+r کارێ هاریکار ژ رستا وی دهێت: I **can** swim. – So **can** I. · I **haven't** eaten. – Neither **have** I.
 w bilingual | دو زمانی | e:💬
 w a mother tongue | زمانێ دایکێ | e:👩
 w a dialect | زاراڤ | e:🗣
@@ -257,7 +257,7 @@ x de کوردی زمانێ دایکا منە. (mother tongue) = Kurdish is my mo
 rev 15 هزرا خۆ ب هۆکاران بپارێزم; 16 Passive ـێ د هەمی دەمان دا ب کار بینم; 17 ل دەف دکتۆری ب هویری بئاخڤم; 18 stop doing و stop to do ژ ئێک جودا بکەم; 19 however و despite ب کار بینم; 20 both … and و neither … nor ب کار بینم
 == پێکڤە بخوینە | Reading
 z Four days of work, three days off? In some companies this idea is already being tested. The manager of a small printing company says: "At first I had my doubts. However, our employees are not only happier but {also ill less often~also sick less often}. The same amount of work is done, although we work one day less, because less time is lost in long meetings." Metin, who works there, also sees disadvantages. "On those four days there's more pressure, and you have to get used to planning everything carefully. Despite that, I'd never want to go back to five days. Last Friday I took my son fishing. You can't buy that." | چار رۆژ کار، سێ رۆژ بێهنڤەدان؟ ل هندەک کۆمپانیان ئەڤ هزرە هەر نوکە دهێتە تاقیکرن. رێڤەبەرا کۆمپانیەکا بچویک یا چاپکرنێ دبێژیت: «ل دەستپێکێ گومانێن من هەبوون. بەلێ کارمەندێن مە نە بتنێ کەیفخۆشترن، بەلکی کێمتر نەساخ دبن ژی. هەمان کار دهێتە کرن، هەرچەندە ئەم رۆژەکێ کێمتر کار دکەین، چونکی کێمتر دەم د کۆمبوونێن درێژ دا بەرزە دبیت.» مەتین، یێ ل وێرێ کار دکەت، لایەنێن خراب ژی دبینیت. «د وان چار رۆژان دا فشار پترە، و دڤێت فێر ببی هەمی تشتان ب هشیاری پلان بکەی. سەرەرای وێ، چ جاران من نەڤێت ڤەگەڕمە پێنج رۆژان. ئەینیا بۆری من کوڕێ خۆ برە ماسیگرتنێ. ئەو ب پارەی ناهێتە کڕین.»
-x sel What does the manager say about the employees? | They're ill more often. | *They're happier. | They work more slowly.
+x sel What does the manager say about the employees? | They're {ill~sick} more often. | *They're happier. | They work more slowly.
 x sel What disadvantage does Metin mention? | less money | long meetings | *more pressure
 x sel What did Metin do last Friday? | He worked. | *He went fishing. | He had a meeting.
 x sel The kitchen ___ painted at the moment. | is | *is being | has

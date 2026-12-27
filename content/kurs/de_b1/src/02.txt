@@ -17,7 +17,7 @@ t پێشناڤ; رامان; نموونە
  während; د دەمێ … دا; Während der Arbeit telefoniere ich nicht.
  außerhalb; ل دەرڤەی; außerhalb der Stadt
  innerhalb; د ناڤ … دا; innerhalb einer Woche
-! while: während دشێت پێشناڤ بیت (während **der Pause**) یان گرێدەر (während ich **arbeite**).
+! während دشێت پێشناڤ بیت (während **der Pause**) یان گرێدەر (während ich **arbeite**).
 s Trotz seiner Krankheit ist er immer fröhlich. | دگەل نەساخیا خۆ ژی ئەو هەردەم کەیفخۆشە.
 s Sie bekommen innerhalb von drei Tagen eine Antwort. | د ناڤ سێ رۆژان دا هوین دێ بەرسڤێ وەرگرن.
 w die Ursache, -n | ئەگەر، هۆکار | e:❓
@@ -166,7 +166,7 @@ i هشیار بە: چ جاران بەری دیتنا خانی و گرێبەست�
 x sel Wie hoch ist die Warmmiete? (780 + 190) | 780 € | 870 € | *970 €
 x sel Darf man in der Wohnung einen Hund haben? (رێکلام) | ja | *nein | nur im Keller
 x sel Wer macht große Reparaturen? | der Mieter | *der Hausmeister | die Nachbarn
-x sel پارێ تو ل دووماهیێ ڤەدگەڕینی: | die Miete | die Nebenkosten | *die Kaution
+x sel پارێ ل دووماهیێ بۆ تە دزڤڕیت: | die Miete | die Nebenkosten | *die Kaution
 x gap Wir haben gestern den ___ unterschrieben. (گرێبەست) = Mietvertrag
 x gap Die ___ beträgt drei Monate. (ماوێ ئاگەهدارکرنێ) = Kündigungsfrist
 x gap Ist die Wohnung ___ frei? = noch
@@ -247,7 +247,7 @@ d
  Hamid: Seit drei Monaten. Je länger ich darauf verzichte, desto weniger fehlt er mir. | ژ سێ هەیڤان وەرە. چەند درێژتر دەست ژێ بەردەم، هند کێمتر بیرا من لێ دهێت.
  Huda: Und wenn dich jemand zum Kaffee einlädt? | و ئەگەر کەسەک تە داخوازی قەهوێ بکەت؟
  Hamid: Dann mache ich eine Ausnahme. Man soll das Leben auch genießen! | هنگێ جیاوازیەکێ دکەم. دڤێت مرۆڤ خۆشیێ ژ ژیانێ ژی ببینیت!
-i ل ئەلمانیا نزیکی ١٠٪ ژ خەلکی گۆشتی ناخۆن. دەمێ مێڤانان داخواز دکەی، باشە بپرسی: Gibt es etwas, was du nicht isst?
+i ل ئەلمانیا نێزیکی ١٠٪ ژ خەلکی گۆشتی ناخۆن. دەمێ مێڤانان داخواز دکەی، باشە بپرسی: Gibt es etwas, was du nicht isst?
 x sel Je mehr man übt, desto ___ wird man. | gut | am besten | *besser
 x sel Seit wann isst Hamid keinen Zucker? | *seit drei Monaten | seit drei Wochen | seit drei Jahren
 x sel Auf dem Fleisch steht „zu verbrauchen bis 3. Mai“. Heute ist der 5. Mai. | Ich esse es noch. | *Ich esse es nicht mehr. | Ich friere es ein.

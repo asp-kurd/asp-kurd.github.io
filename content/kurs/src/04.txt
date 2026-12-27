@@ -25,7 +25,7 @@ w fragen | پرسیارکرن | e:❓
 t رەگ ب …; چ دبیت؟; نموونە
  -t / -d; e زێدە دبیت; arbeiten ➔ du arbeitest, er arbeitet
  -s / -ß / -z; du بتنێ t وەردگریت; heißen ➔ du heißt
- -eln / -ern; ich بێ e; wandern ➔ ich wandere
+ -eln; ich بێ e یا بەری l; sammeln ➔ ich sammle
 s Was machst du? – Ich lerne Deutsch. | تو چ دکەی؟ – ئەز ئەلمانی فێردبم.
 s Sie arbeitet in Berlin. | ئەو ل بەرلینێ کار دکەت.
 s Hört ihr Musik? | هوین گوهداریا موزیکێ دکەن؟

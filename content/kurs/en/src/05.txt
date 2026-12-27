@@ -23,7 +23,7 @@ t پەیڤ; کەنگی؟; نموونە
 r کلیلا ژبەرکرنێ: **at** خالەکا بچویکە (دەمژمێر)، **on** رۆژەکە، **in** پارچەیەکا مەزنە (هەیڤ، سال).
 ! دگەل today، tomorrow، this week و next Monday چ پەیڤ ناهێن: See you next Monday. نەبێژە on next Monday.
 == ڤەخواندن | Inviting friends
-s Let's go to the cinema! | دا بچینە سینەمایێ!
+s Let's go to the {cinema~movies}! | دا بچینە سینەمایێ!
 s Do you want to come to my party? | تە دڤێت بهێیە ئاهەنگا من؟
 s Would you like to have dinner with us? | تە دڤێت (ب رێز) دگەل مە شیڤێ بخۆی؟
 s Yes, I'd love to! | بەلێ، ب کەیفخۆشی!
@@ -43,7 +43,7 @@ x sel کەسەک تە داخواز دکەت و تە دڤێت بچی: | Sorry, I 
 x gap My birthday is ___ March. = in
 x gap I work ___ nine to five. = from
 x gap See you ___ Sunday! = on
-x gap ___ go to the cinema! (دا …) = Let's
+x gap ___ go to the {cinema~movies}! (دا …) = Let's
 x gap I'd like to make an ___. (ژڤان) = appointment
 x match busy=مژوول; free=ڤالا; on time=د دەمێ خۆ دا; before=بەری
 x ord Are|you|free|on|Saturday|evening|? | تو ئێڤارا شەمبی یێ ڤالایی؟
@@ -181,12 +181,12 @@ w stomach | زک | v:belly
 w leg | لنگ | v:leg
 w foot | پێ | v:foot
 r د ئینگلیزی دا پشکێن لەشی خودانێ خۆ هەیە: Wash **your** hands. My head hurts. نەبێژە the head.
-== ئەز نەساخم | I'm ill
+== ئەز نەساخم | I'm {ill~sick}
 s What's the matter? | چ ل تە قەومییە؟ / تە چییە؟
 s I don't feel well. | ئەز نە باشم.
 t ئینگلیزی; رامان
  I have a headache.; سەرێ من دئێشیت.
- I have a stomach ache.; زکێ من دئێشیت.
+ I have a {stomach ache~stomachache}.; زکێ من دئێشیت.
  I have a toothache.; ددانێ من دئێشیت.
  I have a sore throat.; گەوریا من دئێشیت.
  I have a cold.; ئەز یێ گرتیمە (سەرما گرتییە).
@@ -250,7 +250,7 @@ r یاری بێ the: play football. ئامێرێن مۆسیقایێ {ب the: pla
 s What do you do in your free time? | تو د دەمێ ڤالا دا چ دکەی؟
 s I like swimming and reading. | ئەز حەز ژ مەلەڤانیێ و خواندنێ دکەم.
 s She loves taking photos. | ئەو گەلەک حەز ژ وێنەگرتنێ دکەت.
-s He hates getting up early! | ئەو نەڤیانا زوو رابوونێ هەیە!
+s He hates getting up early! | ئەو قەت حەز ژ زوو رابوونێ ناکەت!
 r پشتی like، love، hate کار ب ing دهێت: I like cook**ing**.
 == can: شیان | Ability
 b I|*can|swim. = ئەز دشێم مەلەڤانیێ بکەم.

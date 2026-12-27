@@ -73,7 +73,7 @@ x sel Why did the family drive back? | The car broke down. | *They forgot the ti
 x sel Where were the tickets? | in the car | in a bag | *on the kitchen table
 x sel I started this job two months ___. | before | *ago | last
 x sel ل دووماهیێ: | *in the end | at first | suddenly
-x gap After ___, we watched a film. (eat) = eating
+x gap After ___, we watched a {film~movie}. (eat) = eating
 x gap ___, the lights went out! (ژ نشکەکێ ڤە) = Suddenly
 x gap ___ I got up, then I had breakfast. (پێشی) = First
 x gap We moved here five years ___. = ago
@@ -99,7 +99,7 @@ t پەیڤ; نموونە; رامان
  when + کورت; I was reading when the phone rang.; دەمێ تەلەفۆن لێدا
  while + درێژ; The phone rang while I was reading.; دەمێ من دخواند
 s What were you doing at eight o'clock last night? | دوهی شەڤ دەمژمێر هەشت تە چ دکر؟
-s I was having a shower when you called. | ئەز د خۆشویشتنێ دا بووم دەمێ تە تەلەفۆن کری.
+s I was {having~taking} a shower when you called. | ئەز د خۆشویشتنێ دا بووم دەمێ تە تەلەفۆن کری.
 s He fell while he was {playing football~playing soccer}. | ئەو کەفت دەمێ یاریا تەپێ دکر.
 w ring | زەنگ لێدان | v:phone
 w a shower | دووش | e:🚿
@@ -241,7 +241,7 @@ b She|*speaks|English|very well. = ئەو گەلەک باش ب ئینگلیزی 
 s Can you speak more slowly, please? | دشێی هێدیتر بئاخڤی، ژ کەرەما خۆ؟
 s He drives too fast. | ئەو گەلەک ب لەز دهاژۆت.
 s She did the job perfectly. | وێ کار ب تەمامی کر.
-t کەمتر یان پتر; نموونە
+t کێمتر یان پتر; نموونە
  very / really; She sings really well.
  quite; It's quite easy.
  too (زێدە ژ پێدڤی); You're driving too fast!
@@ -279,7 +279,7 @@ x de ب هشیاری بهاژۆ! = Drive carefully!
 == ئەز دشێم … | I can …
 rev 1 ب Past Simple بێژم چ قەومی; 2 چیرۆکەکێ ب first و then ڤەگێڕم; 3 was doing و did ژ ئێک جودا بکەم; 4 ب used to ل سەر زارۆکینیا خۆ بئاخڤم; 5 شێوە و خوویێ کەسان وەسف بکەم; 6 ب slowly و well بێژم کارەک چاوا دهێتە کرن
 == پێکڤە بخوینە | Reading
-z I met my best friend Hamid ten years ago. I was waiting for the bus when a tall boy with curly hair sat down next to me. He was reading the same book as me! We started to talk and we both missed the bus. Hamid used to be very quiet, but he was always kind and honest. We used to play chess every Friday. Then he moved to {London~Chicago}, and now we talk on the phone. Last month he visited me. He looks different now: he's bald and he has a beard. But he still plays chess very well! | من هەڤالێ خۆ یێ هەرە باش، حەمید، بەری دەه سالان ناسکر. ئەز ل هیڤیا پاسێ بووم دەمێ کورەکێ بەژن بلند ب پرچەکا لوولکی ل تەنشت من روونشتی. وی هەمان پەرتووکا من دخواند! مە دەست ب ئاخفتنێ کر و پاس ژ دەستێ مە هەردووکان چوو. حەمید بەرێ گەلەک بێدەنگ بوو، بەلێ هەردەم دلۆڤان و راستگۆ بوو. بەرێ هەر ئەینی مە شەترەنج دکر. پاشی ئەو چوو {لەندەنێ~شیکاگۆیێ}، و نوکە ئەم ب تەلەفۆنێ دئاخڤین. هەیڤا بۆری وی سەرەدانا من کر. نوکە یێ جودایە: بێ پرچە و رە هەیە. بەلێ هێشتا گەلەک باش شەترەنجێ دکەت!
+z I met my best friend Hamid ten years ago. I was waiting for the bus when a tall boy with curly hair sat down next to me. He was reading the same book as me! We started to talk and we both missed the bus. Hamid used to be very quiet, but he was always kind and honest. We used to play chess every Friday. Then he moved to {London~Chicago}, and now we talk on the phone. Last month he visited me. He looks different now: he's bald and he has a beard. But he still plays chess very well! | من هەڤالێ خۆ یێ هەرە باش، حەمید، بەری دەه سالان ناسکر. ئەز ل هیڤیا پاسێ بووم دەمێ کوڕەکێ بەژن بلند ب پرچەکا لوولکی ل تەنشت من روونشتی. وی هەمان پەرتووکا من دخواند! مە دەست ب ئاخفتنێ کر و پاس ژ دەستێ مە هەردووکان چوو. حەمید بەرێ گەلەک بێدەنگ بوو، بەلێ هەردەم دلۆڤان و راستگۆ بوو. بەرێ هەر ئەینی مە شەترەنج دکر. پاشی ئەو چوو {لەندەنێ~شیکاگۆیێ}، و نوکە ئەم ب تەلەفۆنێ دئاخڤین. هەیڤا بۆری وی سەرەدانا من کر. نوکە یێ جودایە: بێ پرچە و رە هەیە. بەلێ هێشتا گەلەک باش شەترەنجێ دکەت!
 x sel Where did they meet? | at school | *at a bus stop | in a library
 x sel What was Hamid doing? | He was playing chess. | He was sleeping. | *He was reading.
 x sel What does Hamid look like now? | He has curly hair. | *He's bald with a beard. | He's quiet.

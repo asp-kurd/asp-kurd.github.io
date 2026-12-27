@@ -88,7 +88,7 @@ x gap Ich bin deiner ___. = Meinung
 x gap Ich bin ___, dass sie die Prüfung schafft. (پشتراست) = sicher
 x match hoffen=هیڤیکرن; wichtig=گرنگ; glauben=باوەرکرن; die Meinung=بیر و را
 x ord Ich|weiß|,|dass|er|morgen|kommt|. | ئەز دزانم کو ئەو سوبەهی دهێت.
-x ord Schön|, dass|du|da|bist|! | گەلەک خۆشە کو تو ل ڤێرێیی!
+x ord Schön|,|dass|du|da|bist|! | گەلەک خۆشە کو تو ل ڤێرێیی!
 x de هیڤیدارم کو تو سوبەهی بهێی. = Ich hoffe, dass du morgen kommst.
 x de ب دیتنا من ئەڤە گرنگە. (dass) = Ich finde, dass das wichtig ist.
 
@@ -114,7 +114,7 @@ s An deiner Stelle würde ich zu Hause bleiben. | ئەگەر ئەز ل جهێ ت
 w der Husten | کوخک | e:🤧
 w der Schnupfen | پەرسیڤ | e:🤧
 w das Fieber | تا | e:🤒
-w die Grippe | ئەنفلوەنزا | e:🤒
+w die Grippe | ئەنفلۆنزا | e:🤒
 w sich ausruhen | بێهنا خۆ دان | v:sofa
 w das Rezept, -e | نوسخە / رەچەتە | v:receipt
 d
@@ -153,9 +153,9 @@ w bluten | خوین هاتن | e:🩸
 w stürzen | کەفتن | v:stairs
 w sich verletzen | بریندار بوون | e:🤕
 w gebrochen | شکەستی | e:🦴
-s Ich bin vom Fahrrad gefallen. Mein Arm tut sehr weh. | ئەز ژ پایسکلێ کەفتم. دەستێ من گەلەک دئێشیت.
+s Ich bin vom Fahrrad gefallen. Mein Arm tut sehr weh. | ئەز ژ پایسکلێ کەفتم. باسکێ من گەلەک دئێشیت.
 s Er hat sich in den Finger geschnitten. | وی تبلا خۆ بری.
-s Ist das Bein gebrochen? – Wir müssen es röntgen. | پێ شکەستییە؟ – دڤێت ئەم ب ئەشعە سەحکەینێ.
+s Ist das Bein gebrochen? – Wir müssen es röntgen. | لنگ شکەستییە؟ – دڤێت ئەم ب ئەشعە سەحکەینێ.
 == تەلەفۆنا ١١٢ | Notruf
 p ئەڤ پێنج پرسیارە (W-Fragen) د تەلەفۆنێ دا پێدڤینە:
 t پرسیار; رامان; نموونە
@@ -170,7 +170,7 @@ d
  Notruf: Wo sind Sie? | هوین ل کیڤەنە؟
  Huda: In der Bergstraße 12, im zweiten Stock. | ل بێرگ شتراسە ١٢، قاتێ دووێ.
  Notruf: Ist sie verletzt? | ئەو بریندارە؟
- Huda: Ja, sie kann das Bein nicht bewegen. | بەلێ، نەشێت پێ خۆ بلڤینیت.
+ Huda: Ja, sie kann das Bein nicht bewegen. | بەلێ، نەشێت لنگێ خۆ بلڤینیت.
  Notruf: Bleiben Sie bei ihr. Der Krankenwagen kommt sofort. | ل دەف بمینن. ئەمبولانس ئێکسەر دهێت.
 i ژمارا ١١٢ ل هەمی ئۆرۆپا بێ بەرامبەرە، بۆ ئەمبولانس و ئاگرڤەمراندنێ. پۆلیس ل ئەلمانیا: ١١٠.
 x sel Sie hat sich am Knie ___. | gestürzt | *verletzt | geblutet
@@ -186,7 +186,7 @@ x match die Wunde=برین; die Salbe=مەرهەم; bluten=خوین هاتن; de
 x ord Der|Krankenwagen|kommt|sofort|. | ئەمبولانس ئێکسەر دهێت.
 x ord Ich|bin|vom|Fahrrad|gefallen|. | ئەز ژ پایسکلێ کەفتم.
 x de رویدانەک قەومی. (passieren) = Ein Unfall ist passiert. / Es ist ein Unfall passiert.
-x de دەستێ من دئێشیت. (Arm) = Mein Arm tut weh.
+x de باسکێ من دئێشیت. (Arm) = Mein Arm tut weh.
 
 # 19 | Sich fühlen, sich freuen: Reflexive Verben | کارێن «خۆ»: sich | happy
 > کارێن ب «خۆ» ب کار بینی؛ ل سەر هەست، وەرزش و رۆژانە بئاخڤی
@@ -282,7 +282,7 @@ x de ئەم ل سەر کاری دئاخڤین. = Wir sprechen über die Arbeit.
 rev 15 هۆکاری ب weil و deshalb بێژم; 16 هزرا خۆ ب dass بێژم; 17 ب wenn و sollte شیرەتان بدەم; 18 رویدانەکێ بێژم و ١١٢ گازی بکەم; 19 کارێن sich ب کار بینم; 20 کاران ب پێشناڤێن دروست بێژم
 == پێکڤە بخوینە | Lesen
 z Hallo zusammen! Ich brauche euren Rat. Ich arbeite viel und abends bin ich so müde, dass ich nur noch auf dem Sofa liege. Ich weiß, dass ich mich mehr bewegen sollte, aber ich habe keine Lust, allein Sport zu machen. Was macht ihr, wenn ihr keine Energie habt? Eure Bnar | سلاڤ بۆ هەمییان! ئەز پێدڤی شیرەتا هەوەمە. ئەز گەلەک کار دکەم و ئێڤاران هند ماندیمە کو بتنێ ل سەر قەنەفێ درێژ دبم. ئەز دزانم کو باشترە پتر بلڤم، بەلێ حەز ناکەم ب تنێ وەرزشێ بکەم. هوین چ دکەن دەمێ وزەیا هەوە نەبیت؟ بنارا هەوە
-z Liebe Bnar, das kenne ich! Du solltest dich mit einer Freundin treffen, weil es zu zweit mehr Spaß macht. Ich gehe jeden Montag mit meiner Nachbarin joggen. Wenn es regnet, gehen wir ins Schwimmbad. Seitdem fühle ich mich viel besser und freue mich immer auf den Montag. Viel Erfolg! Dilhin | بنارا هێژا، ئەڤێ باش دزانم! باشترە تو دگەل هەڤالەکێ بی، چونکی ب دو کەسان خۆشترە. ئەز هەر دوشەمبی دگەل جیرانا خۆ دچمە بەزێ. ئەگەر باران ببارێت، دچینە مەلەڤانگەهێ. ژ هنگێ وەرە ئەز گەلەک باشترم و هەردەم ل هیڤیا دوشەمبییێمە. سەرکەفتن! دلهین
+z Liebe Bnar, das kenne ich! Du solltest dich mit einer Freundin treffen, weil es zu zweit mehr Spaß macht. Ich gehe jeden Montag mit meiner Nachbarin joggen. Wenn es regnet, gehen wir ins Schwimmbad. Seitdem fühle ich mich viel besser und freue mich immer auf den Montag. Viel Erfolg! Dilhin | بنارا هێژا، ئەڤێ باش دزانم! باشترە تو دگەل هەڤالەکێ بی، چونکی ب دو کەسان خۆشترە. ئەز هەر دووشەمبی دگەل جیرانا خۆ دچمە بەزێ. ئەگەر باران ببارێت، دچینە مەلەڤانگەهێ. ژ هنگێ وەرە ئەز گەلەک باشترم و هەردەم ل هیڤیا دووشەمبییێمە. سەرکەفتن! دلهین
 x sel Was ist Bnars Problem? | Sie ist verletzt. | *Sie hat keine Lust auf Sport allein. | Sie hat keine Arbeit.
 x sel Was macht Dilhin, wenn es regnet? | Sie bleibt zu Hause. | Sie geht joggen. | *Sie geht ins Schwimmbad.
 x sel Dilhin freut sich ___ den Montag. | über | *auf | für

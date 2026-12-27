@@ -76,11 +76,11 @@ e  | Samad
 k دەمێ من چانتە ڤەکری، من زانی کو نە یێ منە. ئەز هەر نوکە گەهشتبوومە هۆتێلا خۆ ل ستەنبۆلێ، و ل کراسەکێ پاقژ دگەڕیام. ل جهێ وێ، من جلێن زارۆکان و ورچەکێ کەڤنێ قەهوەیی دیت. ب راستی کەسەکی ل فرۆکەخانێ چانتەیێ من بربوو. خۆشبەختانە ژمارەیا تەلەفۆنێ د دەرخوینێ دا هەبوو، لەوما من تەلەفۆن کر. زەلامەکی بەرسڤ دا، و من دەنگێ گریا کچکەکێ ل پشتێ دبهیست. وی کرە هەوار: «ورچەک ل دەف تەیە؟» پشتی دەمژمێرەکێ ئەو ل بەر دەرگەهێ من ب چانتەیێ من راوەستیابوون. کچکێ ورچێ خۆ هەمبێز کر، و پاشی ئەز ژی هەمبێز کرم. ژ هنگێ وەرە ئەم هەڤالێن وێ خێزانێنە. سەمەد
 
 # Formal: {Cancelling~Canceling} an Appointment | فەرمی: هەلوەشاندنا ژڤانەکی | 📅
-a You have a meeting with Ms Berger at the job {centre~center} on Thursday, but you can't go (about 50 words). | پێنجشەمبی ژڤانەکێ تە دگەل خاتوون بێرگەر ل نڤیسینگەها کاری هەیە، بەلێ نەشێی بچی (نێزیکی ٥٠ پەیڤ).
+a You have a meeting with Ms{~.} Berger at the job {centre~center} on Thursday, but you can't go (about 50 words). | پێنجشەمبی ژڤانەکێ تە دگەل خاتوون بێرگەر ل نڤیسینگەها کاری هەیە، بەلێ نەشێی بچی (نێزیکی ٥٠ پەیڤ).
 1 {Apologise~Apologize} politely. | ب رێز داخوازا لێبۆرینێ بکە.
 2 Explain the reason. | هۆکاری شرۆڤە بکە.
 3 Ask for a new appointment. | داخوازا ژڤانەکێ نوو بکە.
-m Dear Ms Berger,
+m Dear Ms{~.} Berger,
 1 I am very sorry, but I am unable to come to our meeting on Thursday at nine o'clock.
 2 My daughter is having an operation on that day, and I need to be with her in {hospital~the hospital}.
 3 Would it be possible to move our appointment to next week? I am available every morning.
@@ -89,11 +89,11 @@ e {Yours sincerely,~Sincerely,} | Samad Aslan
 k خاتوون بێرگەرا بەڕێز، گەلەک ببوورە، بەلێ ئەز نەشێم بهێمە ژڤانێ مە یێ پێنجشەمبیێ دەمژمێر نەهێ. کچا من وێ رۆژێ دهێتە نەشتەرگەریکرن، و دڤێت ئەز ل نەخۆشخانێ ل دەف وێ بم. دبیت ژڤانێ مە بۆ حەفتیا بهێت بهێتە ڤەگوهاستن؟ ئەز هەر سپێدە یێ ئامادەمە. گەلەک سوپاس بۆ تێگەهشتنا هەوە. ب رێزڤە، سەمەد ئەسلان
 
 # Formal: Asking Your Landlady | فەرمی: پرسیارەک ژ خودانا خانی | 🏠
-a You want to change something in your {flat~apartment}. Write to your landlady, Mrs Hill (about 50 words). | تە دڤێت تشتەکی د شوقا خۆ دا بگوهۆڕی. بۆ خودانا خانی خاتوون هیل بنڤیسە.
+a You want to change something in your {flat~apartment}. Write to your landlady, Mrs{~.} Hill (about 50 words). | تە دڤێت تشتەکی د شوقا خۆ دا بگوهۆڕی. بۆ خودانا خانی خاتوون هیل بنڤیسە.
 1 Say what you'd like to do. | بێژە تە دڤێت چ بکەی.
 2 Explain why. | شرۆڤە بکە بۆچی.
 3 Ask for permission in writing. | داخوازا دەستووریێ ب نڤیسین بکە.
-m Dear Mrs Hill,
+m Dear Mrs{~.} Hill,
 1 I would like to paint the walls in our living room and put up a large shelf.
 2 The paint is quite old, and we do not have enough space for our books. Of course, I would pay for everything myself.
 3 Would this be all right with you? I would be grateful if you could give me a short answer in writing.
