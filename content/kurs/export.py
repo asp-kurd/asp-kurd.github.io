@@ -137,6 +137,12 @@ def voices(lines):
         if w not in NEUTRAL: g[w] = "f" if w not in FEM_NOT and FEM.match(w) else "m"
     for w in who:
         if w not in g: g[w] = "m" if "f" in g.values() else "f"
+    # A/B: ناڤێ ئەو دبێژیت دەنگی دیار دکەت («Ich heiße Safin» ➔ زەلام)
+    for x in lines:
+        n = re.search(r"(?:heiße|name's|name is) (\w+)", x[1])
+        if n and len(x[0]) == 1 and len(who) == 2:
+            s = "f" if n[1] not in FEM_NOT and FEM.match(n[1]) else "m"
+            g = {w: s if w == x[0] else ("m" if s == "f" else "f") for w in who}
     seen = set()
     for w in who:
         if g[w] in seen: g[w] += "2"
