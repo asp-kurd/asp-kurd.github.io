@@ -17,6 +17,6 @@ jobs:
       - run: python voice_lab/ku_test/run.py
       - run: |
           sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
-          mkdir pub && for f in ku_out/*.wav; do ffmpeg -y -loglevel error -i $f -b:a 96k pub/$(basename $f .wav).mp3; done
+          mkdir pub && for f in ku_out/*.wav; do ffmpeg -y -loglevel error -i $f -af highpass=f=65,equalizer=f=6500:t=q:w=1:g=-4,lowpass=f=9500,loudnorm=I=-17:TP=-2 -ar 44100 -b:a 96k pub/$(basename $f .wav).mp3; done
           cd pub && git init -q -b ku-test && git config user.name "ASP Voice Bot" && git config user.email "actions@users.noreply.github.com" && git add -A && git commit -qm test
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ku-test
