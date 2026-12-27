@@ -52,6 +52,7 @@ w der Freitag | ئەینی | e:5️⃣
 w der Samstag | شەمبی | e:6️⃣
 w der Sonntag | ئێکشەمبی | e:7️⃣
 w das Wochenende | دووماهیا حەفتیێ | e:🎉
+i ل ئەلمانیا حەفتی ب دووشەمبی دەستپێدکەت، نە ب شەمبی. لەوما Montag رۆژا ١ ە و Sonntag رۆژا ٧ ە.
 == دەمێن رۆژێ | Die Tageszeiten
 t دەم; رامان; دگەل am / in
  der Morgen; سپێدە; am Morgen
