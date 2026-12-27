@@ -1,0 +1,19 @@
+name: Badini test
+on:
+  push:
+    branches: [dev]
+    paths: [voice_lab/ku_test/**]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: read }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: voice_lab/ku_test }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q supertonic soundfile numpy huggingface_hub
+      - run: python voice_lab/ku_test/run.py
+      - uses: actions/upload-artifact@v4
+        with: { name: ku_out, path: ku_out, retention-days: 1 }
