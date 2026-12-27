@@ -184,8 +184,9 @@ void main() {
       var page = 0;
       for (final (i, l) in ls.indexed) {
         expect(l['n'], i + 1);
+        if (i == 20) page = 0; // کتێبا دووێ (A1.5 …): ژمارا لاپەڕان ژ نوو دەستپێدکەت
         expect(l['page'] > page, isTrue, reason: '$f ${l['n']}');
-        final end = i < 39 ? ls[i + 1]['page'] as int : j['mailPage'] as int;
+        final end = i == 39 ? j['mailPage'] as int : i == 19 ? 999 : ls[i + 1]['page'] as int;
         expect(l['exPage'] >= l['page'] && l['exPage'] < end, isTrue, reason: '$f ${l['n']} exPage');
         var pg = l['page'] as int;
         for (final b in l['blocks'] as List) {
