@@ -161,23 +161,23 @@ class VoiceService {
   }
 
   // ───────── 👨/👩 دەنگێ AI ─────────
-  /// ڕەگەزێ دەنگێ سەرەکی د هەر فۆلدەرەکی دا: de = 👨 thorsten، en = 👩 lessac
+  /// رەگەزێ دەنگێ سەرەکی د هەر فۆلدەرەکی دا: de = 👨 thorsten، en = 👩 lessac
   static const _baseGender = {'de': 'm', 'en': 'f', 'ku': 'm'};
 
-  /// 'm' یان 'f' — بکارهێنەر د ڕێکخستنان دا هەلدبژێریت
+  /// 'm' یان 'f' — بکارهێنەر د رێکخستنان دا هەلدبژێریت
   String aiGender = 'm';
   Future<void> setAiGender(String g) async {
     aiGender = g;
     await _prefs?.setString('ai_gender', g);
   }
 
-  /// ئایا دەنگێ AI ب ڤی ڕەگەزی بۆ ڤی زمانی هەیە؟
+  /// ئایا دەنگێ AI ب ڤی رەگەزی بۆ ڤی زمانی هەیە؟
   bool hasGender(AppLanguage lang, String g) =>
       _baseGender[lang.code] == g || (_ai['${lang.code}_$g']?.isNotEmpty ?? false);
 
   String aiAsset(String text, AppLanguage lang, [String? gender]) {
     var g = gender ?? aiGender;
-    // 🎭 m2 / f2: دەنگێ دووێ یێ هەمان رەگەزی (دیالۆگا دو ژنان یان دو زەلامان)
+    // 🎭 m2 / f2: دەنگێ دووێ یێ هەمان رەگەزی (دیالۆگا دوو ژنان یان دوو زەلامان)
     if (g.length > 1) {
       if (_aiHas('${lang.code}_$g', text)) return 'assets/tts/${lang.code}_$g/${textKey(text)}.mp3';
       g = g[0];
@@ -265,7 +265,7 @@ class VoiceService {
     final key = _recordingKey;
     _recordingKey = null;
     await _recorder.stop();
-    await Future.delayed(const Duration(milliseconds: 150)); // دویماهیک پارچە
+    await Future.delayed(const Duration(milliseconds: 150)); // دووماهیک پارچە
     await _pcmSub?.cancel();
     _pcmSub = null;
     final pcm = _pcm?.takeBytes();
@@ -320,7 +320,7 @@ class VoiceService {
     await _box.deleteAll(keys);
   }
 
-  /// هاوردەکرنا voice_pack.zip (ژ Colab). ژمارا دەنگێن هاوردەکری دزڤڕینیت.
+  /// ئینانا voice_pack.zip (ژ Colab). ژمارا دەنگێن هاوردەکری دزڤڕینیت.
   Future<int> importPack(Uint8List zipBytes) async {
     await init();
     final archive = ZipDecoder().decodeBytes(zipBytes);
@@ -384,7 +384,7 @@ class VoiceService {
       await _playAsset(aiAsset(text, lang, gender), rate);
       return;
     }
-    // 🧩 دەنگێ تەمام نینە ➔ ژ پەیڤێن مە (هەمان دەنگ)؛ دەنگێ ئامیرێ تنێ چارەیا دوماهیێ یە
+    // 🧩 دەنگێ تەمام نینە ➔ ژ پەیڤێن مە (هەمان دەنگ)؛ دەنگێ ئامیرێ تنێ چارەیا دووماهیێ یە
     if (await _playWords(text, lang, gender, gapK: rate < 0.9 ? 1 : 0.3)) return;
     if (lang.ttsCode == null) return;
     try {
@@ -489,7 +489,7 @@ class VoiceService {
     } catch (_) {}
   }
 
-  /// ⚡ دەنگێن بارکری (٤٠ یێن دوماهیێ) + یێن پرسیارا بهێت ➔ دەنگ ئێکسەر دەستپێدکەت
+  /// ⚡ دەنگێن بارکری (٤٠ یێن دووماهیێ) + یێن پرسیارا بهێت ➔ دەنگ ئێکسەر دەستپێدکەت
   final Map<String, Future<Uint8List>> _bytes = {};
   Future<Uint8List> _assetBytes(String asset) {
     final hit = _bytes.remove(asset);
@@ -536,7 +536,7 @@ class VoiceService {
   // ───────── 🐢 هێدی: پەیڤ ب پەیڤ ─────────
   static final tokenRe = RegExp(r"[A-Za-zÀ-ÿ]+(?:['’-][A-Za-zÀ-ÿ]+)*|\d+(?:[.,:]\d+)*");
 
-  /// هەر پەیڤەک ب تنێ و ب زەلالی دهێتە خواندن، ب بێهنڤەدانەکا کورت د ناڤبەرێ دا.
+  /// هەر پەیڤەک بتنێ و ب زەلالی دهێتە خواندن، ب بێهنڤەدانەکا کورت د ناڤبەرێ دا.
   /// false ➔ دەنگێ هەمی پەیڤان نینە (هنگێ رستە ب هێدی دهێتە لێدان)
   Future<bool> _playWords(String text, AppLanguage lang, String? gender, {double gapK = 1}) async {
     final g = (gender ?? aiGender)[0];
@@ -599,7 +599,7 @@ class VoiceService {
     await _playKey(key, 1.0, mime: key.startsWith('cloned/') ? 'audio/mpeg' : 'audio/wav');
   }
 
-  /// هەر جارا دەنگ دهێتە ڕاوەستاندن زێدە دبیت؛ دەنگەکێ کەڤن (ب درەنگی بار بوو) ئێدی لێنادەت
+  /// هەر جارا دەنگ دهێتە راوەستاندن زێدە دبیت؛ دەنگەکێ کەڤن (ب درەنگی بار بوو) ئێدی لێنادەت
   int _gen = 0;
   int get playGen => _gen;
 

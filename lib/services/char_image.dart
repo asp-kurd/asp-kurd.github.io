@@ -8,12 +8,12 @@ import 'package:archive/archive.dart';
 
 /// 🖼️ ئامادەکرنا وێنەیێن کاراکتەران (ل ناڤ ئەپێ، بێ سێرڤەر):
 /// ١) پشتا کەسک (#00FF00) ژێدبەت  ٢) جهێ کاراکتەری دبڕیت  ٣) قەبارێ وەکی یێن دی
-/// ٤) بۆ سەر و سنگ: خوارێ وێنەی هێدی دبیتە ڕۆهن  ٥) PNG ب پشتا ڤالا
+/// ٤) بۆ سەر و سنگ: خوارێ وێنەی هێدی دبیتە رۆهن  ٥) PNG ب پشتا ڤالا
 class CharImageResult {
   final Uint8List png;
   final int width, height;
 
-  /// جهێ بڕینێ ل وێنەیێ ئەسلی [x, y, w, h, srcW, srcH] — بۆ ڕاستکرنا «ئاسایی / چاڤ گرتی / ئاخفتن» ل سەر ئێک
+  /// جهێ بڕینێ ل وێنەیێ ئەسلی [x, y, w, h, srcW, srcH] — بۆ راستکرنا «ئاسایی / چاڤ گرتی / ئاخفتن» ل سەر ئێک
   final List<double> frame;
   const CharImageResult(this.png, this.width, this.height, this.frame);
 }
@@ -39,7 +39,7 @@ Future<CharImageResult> processCharImage(Uint8List src, {required bool bust, Lis
     box = bust ? _bustFrame(r, sw, sh) : _fullFrame(r, sw, sh);
   }
 
-  // ٢) بڕین + قەبارێ دوماهیێ
+  // ٢) بڕین + قەبارێ دووماهیێ
   int tw, th;
   if (bust) {
     tw = _bustW;
@@ -55,7 +55,7 @@ Future<CharImageResult> processCharImage(Uint8List src, {required bool bust, Lis
   return CharImageResult(encodePng8(out, tw, th), tw, th, [box.left, box.top, box.width, box.height, sw, sh]);
 }
 
-/// سەر و سنگ: ب ڕێژا 0.9 (پانی/درێژی)، سەر ل سەری و خوارێ وێنەی وەکی خۆ
+/// سەر و سنگ: ب رێژا 0.9 (پانی/درێژی)، سەر ل سەری و خوارێ وێنەی وەکی خۆ
 Rect _bustFrame(Rect r, double sw, double sh) {
   const ratio = _bustW / _bustH;
   var h = r.height * 1.05, w = h * ratio;
@@ -73,7 +73,7 @@ Rect _fullFrame(Rect r, double sw, double sh) {
   return r.inflate(m);
 }
 
-/// پارچەیەکێ وێنەی [srcRect] دکێشیتە سەر کانڤاسەکا [w×h] و پیکسلان ددەت (RGBA، alpha ڕاست)
+/// پارچەیەکێ وێنەی [srcRect] دکێشیتە سەر کانڤاسەکا [w×h] و پیکسلان ددەت (RGBA، alpha راست)
 Future<Uint8List> _draw(ui.Image img, Rect srcRect, int w, int h) async {
   final rec = ui.PictureRecorder();
   final c = ui.Canvas(rec);
@@ -86,7 +86,7 @@ Future<Uint8List> _draw(ui.Image img, Rect srcRect, int w, int h) async {
   return data!.buffer.asUint8List();
 }
 
-/// پشتا کەسک ➔ ڤالا (و ڕەنگێ کەسک ل سەر لێڤاران ناهێلیت)
+/// پشتا کەسک ➔ ڤالا (و رەنگێ کەسک ل سەر لێڤاران ناهێلیت)
 void _key(Uint8List p) {
   for (var i = 0; i < p.length; i += 4) {
     final r = p[i], g = p[i + 1], b = p[i + 2];
@@ -128,7 +128,7 @@ void _fadeBottom(Uint8List p, int w, int h) {
   }
 }
 
-/// PNG (RGBA 8bit) ب Dart ب تنێ — ل وێب و مۆبایلێ کار دکەت
+/// PNG (RGBA 8bit) ب Dart بتنێ — ل وێب و مۆبایلێ کار دکەت
 Uint8List encodePng(Uint8List rgba, int w, int h) {
   final raw = Uint8List(h * (w * 4 + 1));
   var o = 0;
@@ -168,7 +168,7 @@ void _chunk(BytesBuilder b, String type, Uint8List data) {
 }
 
 
-/// 🪶 PNG ب ٢٥٦ ڕەنگان (palette): ~٤ جاران سڤکتر (نێزیکی ٢٠–٣٥ KB بۆ هەر وێنەیەکی) و ب چاڤی وەکی خۆ
+/// 🪶 PNG ب ٢٥٦ رەنگان (palette): ~٤ جاران سڤکتر (نێزیکی ٢٠–٣٥ KB بۆ هەر وێنەیەکی) و ب چاڤی وەکی خۆ
 Uint8List encodePng8(Uint8List rgba, int w, int h) {
   final n = w * h;
   // ١) نموونەیەک ژ پیکسلێن دیار (هەتا ٢٠٬٠٠٠)
@@ -189,7 +189,7 @@ Uint8List encodePng8(Uint8List rgba, int w, int h) {
       sample.add([rgba[i * 4], rgba[i * 4 + 1], rgba[i * 4 + 2], rgba[i * 4 + 3]]);
     }
   }
-  // ٢) Median cut ➔ ٢٥٥ ڕەنگ (+ ئێکێ ڤالا)
+  // ٢) Median cut ➔ ٢٥٥ رەنگ (+ ئێکێ ڤالا)
   (List<List<int>>, int, int) stat(List<List<int>> box) {
     var best = -1, bestCh = 0;
     for (var ch = 0; ch < 4; ch++) {
@@ -232,7 +232,7 @@ Uint8List encodePng8(Uint8List rgba, int w, int h) {
         for (var ch = 0; ch < 4; ch++) (box.fold<int>(0, (s, p) => s + p[ch]) / box.length).round(),
       ],
   ];
-  // ٣) هەر پیکسلەک ➔ نێزیکترین ڕەنگ
+  // ٣) هەر پیکسلەک ➔ نێزیکترین رەنگ
   final idx = Uint8List(n);
   final memo = HashMap<int, int>();
   for (var i = 0; i < n; i++) {
@@ -254,7 +254,7 @@ Uint8List encodePng8(Uint8List rgba, int w, int h) {
       return bestI;
     });
   }
-  // ٤) PNG (رەنگێن palette + tRNS بۆ ڕۆهنیێ)
+  // ٤) PNG (رەنگێن palette + tRNS بۆ رۆهنیێ)
   final raw = Uint8List(h * (w + 1));
   var o = 0;
   for (var y = 0; y < h; y++) {

@@ -7,7 +7,7 @@ t پەڕ; چ بێژی؟; رستێن ئامادە
  ٣; ل وەلاتێ من; In meinem Heimatland ist das anders / ähnlich: …
  ٤; باش و خراب + هزرا من; Ein Vorteil ist, dass … Ein Nachteil ist, dass … Meiner Meinung nach …
  ٥; دووماهی; Zum Schluss möchte ich sagen, dass … Vielen Dank fürs Zuhören! Haben Sie Fragen?
-r ژبەر نەکە! بتنێ پەیڤێن سەرەکی (Stichwörter) بنڤیسە. هەر پەڕەک نێزیکی ٤٠ چرکان. ئەگەر پەیڤەکێ ژ بیر بکەی: Mir fällt das Wort gerade nicht ein. (پەیڤ نوکە نائێتە بیرا من)
+r ژبەر نەکە! بتنێ پەیڤێن سەرەکی (Stichwörter) بنڤیسە. هەر پەڕەک نێزیکی ٤٠ چرکان. ئەگەر پەیڤەکێ ژ بیر بکەی: Mir fällt das Wort gerade nicht ein. (پەیڤ نوکە ناهێتە بیرا من)
 == پرسیار پشتی پێشکێشکرنێ | Rückmeldung und Fragen
 t بۆ چ؟; رستە
  مەدحکرن; Deine Präsentation hat mir sehr gut gefallen.
@@ -21,11 +21,11 @@ w der Überblick | نێرینەکا گشتی | e:👀
 w erleben | ژیان (ئەزموونەک) | e:⭐
 w ähnlich | وەکی ئێک (نێزیک) | e:↔
 w die Rückmeldung, -en | بەرسڤدان (ل سەر کارەکی) | e:💬
-z Mein Thema heute ist: Sollen Kinder Haustiere haben? Zuerst erzähle ich von mir, dann von meinem Heimatland, und am Ende sage ich meine Meinung. Ich selbst hatte als Kind eine Katze. Durch sie habe ich gelernt, mich um jemanden zu kümmern. In Kurdistan leben Tiere oft im Garten oder auf dem Dorf, selten in der Wohnung. In Deutschland dagegen gehört der Hund fast zur Familie. Ein Vorteil ist, dass Kinder Verantwortung lernen. Ein Nachteil ist, dass Tiere Geld und Zeit kosten. Meiner Meinung nach ist ein Haustier gut, wenn die ganze Familie mitmacht. Vielen Dank fürs Zuhören! Haben Sie Fragen? | بابەتێ من ئەڤرۆ ئەڤەیە: دڤێت زارۆکان گیانەوەرێن مالێ هەبن؟ پێشی ئەز دێ ل سەر خۆ بێژم، پاشی ل سەر وەلاتێ خۆ، و ل دووماهیێ دێ بیر و رایا خۆ بێژم. من ب خۆ د زارۆکینیێ دا پشیکەک هەبوو. ب رێکا وێ ئەز فێر بووم چاڤدێریا کەسەکی بکەم. ل کوردستانێ گیانەوەر گەلەک جاران ل باخچەی یان ل گوندی دژین، کێم جاران د خانی دا. ل ئەلمانیا ب بەروڤاژی، سە هەما پشکەکا خێزانێیە. لایەنەکێ باش ئەوە کو زارۆک فێری بەرپرسیاریێ دبن. لایەنەکێ خراب ئەوە کو گیانەوەر پارە و دەمی دخوازن. ب دیتنا من گیانەوەرێ مالێ باشە، ئەگەر هەمی خێزان پشکداریێ بکەت. گەلەک سوپاس بۆ گوهداریێ! پرسیارێن هەوە هەنە؟
+z Mein Thema heute ist: Sollen Kinder Haustiere haben? Zuerst erzähle ich von mir, dann von meinem Heimatland, und am Ende sage ich meine Meinung. Ich selbst hatte als Kind eine Katze. Durch sie habe ich gelernt, mich um jemanden zu kümmern. In Kurdistan leben Tiere oft im Garten oder auf dem Dorf, selten in der Wohnung. In Deutschland dagegen gehört der Hund fast zur Familie. Ein Vorteil ist, dass Kinder Verantwortung lernen. Ein Nachteil ist, dass Tiere Geld und Zeit kosten. Meiner Meinung nach ist ein Haustier gut, wenn die ganze Familie mitmacht. Vielen Dank fürs Zuhören! Haben Sie Fragen? | بابەتێ من ئەڤرۆ ئەڤەیە: دڤێت زارۆکان ئاژەلێن مالێ هەبن؟ پێشی ئەز دێ ل سەر خۆ بێژم، پاشی ل سەر وەلاتێ خۆ، و ل دووماهیێ دێ بیر و رایا خۆ بێژم. من ب خۆ د زارۆکینیێ دا پشیکەک هەبوو. ب رێکا وێ ئەز فێر بووم چاڤدێریا کەسەکی بکەم. ل کوردستانێ ئاژەل گەلەک جاران ل باخچەی یان ل گوندی دژین، کێم جاران د خانی دا. ل ئەلمانیا ب بەروڤاژی، سە وەکی پشکەکا مالباتێیە. لایەنەکێ باش ئەوە کو زارۆک فێری بەرپرسیاریێ دبن. لایەنەکێ خراب ئەوە کو ئاژەل پارە و دەمی دخوازن. ب دیتنا من ئاژەلێ مالێ باشە، ئەگەر هەمی مالبات پشکداریێ بکەت. گەلەک سوپاس بۆ گوهداریێ! پرسیارێن هەوە هەنە؟
 x sel Welches Tier hatte der Sprecher als Kind? | einen Hund | *eine Katze | kein Tier
 x sel Welcher Nachteil wird genannt? | Tiere sind laut. | *Tiere kosten Geld und Zeit. | Tiere sind gefährlich.
 x sel رستا دەستپێکێ: | Vielen Dank fürs Zuhören! | Haben Sie Fragen? | *Mein Thema heute ist …
-x sel پەیڤەک نائێتە بیرا تە: | *Mir fällt das Wort nicht ein. | Ich habe keine Frage. | Das ist mein Wort.
+x sel پەیڤەک ناهێتە بیرا تە: | *Mir fällt das Wort nicht ein. | Ich habe keine Frage. | Das ist mein Wort.
 x gap Vielen Dank fürs ___! (گوهداری) = Zuhören
 x gap Ein Vorteil ist, ___ man Zeit spart. = dass
 x gap In meinem Heimatland ist das ___. (جودا) = anders
@@ -60,11 +60,11 @@ w der Vorschlag, ¨-e | پێشنیار | e:💬
 d
  Dilin: Unsere Lehrerin geht im Juni in Rente. Wir sollten ihr eine Abschiedsparty machen. | مامۆستایا مە ل حوزەیرانێ خانەنشین دبیت. باشترە ئاهەنگەکا خاترخواستنێ بۆ بکەین.
  Zana: Gute Idee! Wie wäre es, wenn wir im Kursraum feiern? | هزرەکا باش! چاوایە ئەگەر ل ژوورا کۆرسێ ئاهەنگێ بگێڕین؟
- Dilin: Ich bin nicht sicher, ob der groß genug ist. Was hältst du davon, im Park zu feiern? | ئەز یا پشتراست نینم کا تێرا مەزنە. تو چ دبێژی ل پارکێ ئاهەنگێ بگێڕین؟
- Zana: Und wenn es regnet? Lass uns lieber das Café nebenan fragen. | و ئەگەر باران ببارێت؟ باشترە ژ کافێیا تەنشتێ بپرسین.
- Dilin: Einverstanden. Ich rufe dort an. Übernimmst du das Geschenk? | ئەز رازیمە. ئەز دێ تەلەفۆنێ کەمە وێرێ. تو دیاریێ دگریە سەر خۆ؟
+ Dilin: Ich bin nicht sicher, ob der groß genug ist. Was hältst du davon, im Park zu feiern? | ئەز یا پشتڕاست نینم کا تێرا مەزنە. تو چ دبێژی ل پارکێ ئاهەنگێ بگێڕین؟
+ Zana: Und wenn es regnet? Lass uns lieber das Café nebenan fragen. | و ئەگەر باران بباریت؟ باشترە ژ کافێیا تەنشتێ بپرسین.
+ Dilin: Einverstanden. Ich rufe dort an. Übernimmst du das Geschenk? | ئەز رازیمە. ئەز دێ تەلەفۆنێ کەمە وێرێ. تو دیاریێ دگرییە سەر خۆ؟
  Zana: Gern. Jeder könnte fünf Euro geben. Und jeder bringt etwas zu essen mit. | ب کەیف. هەر ئێک دشێت پێنج یۆرۆیان بدەت. و هەر ئێک خوارنەکێ دگەل خۆ دئینیت.
- Dilin: Dann fasse ich zusammen: am 20. Juni um 16 Uhr im Café, du kaufst das Geschenk, ich schreibe die Einladung. | کەواتە ب کورتی: ٢٠ێ حوزەیرانێ دەمژمێر ١٦ ل کافێیێ، تو دیاریێ دکڕی، ئەز داخوازنامێ دنڤیسم.
+ Dilin: Dann fasse ich zusammen: am 20. Juni um 16 Uhr im Café, du kaufst das Geschenk, ich schreibe die Einladung. | ڤێجا ب کورتی: ٢٠ێ حوزەیرانێ دەمژمێر ١٦ ل کافێیێ، تو دیاریێ دکڕی، ئەز داخوازنامێ دنڤیسم.
 x sel Wo wird gefeiert? | im Park | im Kursraum | *im Café
 x sel Wer kauft das Geschenk? | Dilin | *Zana | die Lehrerin
 x sel ___ wäre es, wenn wir grillen? | Was | *Wie | Wo
@@ -90,14 +90,14 @@ t ئەرک; چ؟; پەیڤ; دەم
 == ئەرکێ ١: بۆ هەڤالەکی | Aufgabe 1
 z Lieber Zana, stell dir vor, was mir letzte Woche passiert ist! Ich war auf der Hochzeit meiner Cousine in Duhok. Es waren über vierhundert Gäste da, und wir haben bis vier Uhr morgens getanzt. Am schönsten fand ich den Moment, als mein Großvater mit der Braut getanzt hat. Er ist fünfundachtzig, aber er wollte gar nicht mehr aufhören! Ich habe viele Fotos gemacht. Hast du Lust, sie dir anzusehen? Wir könnten uns am Freitag bei mir treffen. Ich koche etwas Gutes. Sag mir bitte bis Mittwoch Bescheid. Viele Grüße, Dilin | زانایێ هێژا، هزر بکە کا حەفتیا بۆری چ ب سەرێ من هات! ئەز ل داوەتا دۆتماما خۆ بووم ل دهۆکێ. پتر ژ چارسەد مێڤانان ل وێرێ بوون، و مە هەتا دەمژمێر چارێ سپێدێ گۆڤەند گرت. ژ هەمییان خۆشتر ئەو دەم بوو یێ باپیرێ من دگەل بویکێ رەقسی. ئەو هەشتێ و پێنج سالییە، بەلێ نەدڤیا راوەستیت! من گەلەک وێنە گرتن. حەزا تە دچیتێ ببینی؟ ئەم دشێین ئەینیێ ل دەف من ئێکدو ببینین. ئەز دێ تشتەکێ خۆش لێ نێم. ژ کەرەما خۆ هەتا چارشەمبی من ئاگەهدار بکە. گەلەک سلاڤ، دلین
 == ئەرکێ ٢: بیر و را | Aufgabe 2: Forumsbeitrag
-z Ich finde das Thema „Online oder im Laden einkaufen?“ sehr interessant. Einerseits ist es bequem, zu Hause am Computer einzukaufen, weil man Zeit spart und Preise vergleichen kann. Andererseits kann man die Sachen nicht anfassen oder anprobieren, sodass viele Pakete zurückgeschickt werden. Das ist schlecht für die Umwelt. Außerdem schließen in unserer Stadt immer mehr kleine Geschäfte. Meiner Meinung nach sollte man Kleidung lieber im Laden kaufen und nur Dinge bestellen, die es in der Nähe nicht gibt. | ئەز بابەتێ «ئۆنلاین یان ل دکانێ بکڕین؟» گەلەک خۆش دبینم. ژ لایەکی راحەتە ل مال ل بەر کۆمپیوتەری بکڕی، چونکی دەمی پاشەکەوت دکەی و دشێی بهایان هەڤبەر بکەی. ژ لایێ دی مرۆڤ نەشێت دەستێ خۆ بدەتە تشتان یان تاقی بکەت، لەوما گەلەک پاکێت دهێنە زڤڕاندن. ئەڤە بۆ ژینگەهێ خرابە. هەروەسا ل باژێڕێ مە پتر و پتر دکانێن بچویک دهێنە گرتن. ب دیتنا من باشترە مرۆڤ جلان ل دکانێ بکڕیت و بتنێ وان تشتان داخواز بکەت یێن ل نێزیک نینن.
+z Ich finde das Thema „Online oder im Laden einkaufen?“ sehr interessant. Einerseits ist es bequem, zu Hause am Computer einzukaufen, weil man Zeit spart und Preise vergleichen kann. Andererseits kann man die Sachen nicht anfassen oder anprobieren, sodass viele Pakete zurückgeschickt werden. Das ist schlecht für die Umwelt. Außerdem schließen in unserer Stadt immer mehr kleine Geschäfte. Meiner Meinung nach sollte man Kleidung lieber im Laden kaufen und nur Dinge bestellen, die es in der Nähe nicht gibt. | ئەز بابەتێ «ئۆنلاین یان ل دکانێ بکڕین؟» گەلەک خۆش دبینم. ژ لایەکی راحەتە ل مال ل بەر کۆمپیوتەری بکڕی، چونکی دەمی پاشەکەوت دکەی و دشێی بهایان بەراورد بکەی. ژ لایێ دی مرۆڤ نەشێت دەستێ خۆ بدەتە تشتان یان تاقی بکەت، لەوما گەلەک پاکێت دهێنە زڤڕاندن. ئەڤە بۆ ژینگەهێ خرابە. هەروەسا ل باژێڕێ مە پتر و پتر دکانێن بچووک دهێنە گرتن. ب دیتنا من باشترە مرۆڤ جلان ل دکانێ بکڕیت و بتنێ وان تشتان داخواز بکەت یێن ل نێزیک نینن.
 r رێکا ئەرکێ ٢: **بابەت** ➔ einerseits (+ weil) ➔ andererseits (+ sodass) ➔ außerdem ➔ **Meiner Meinung nach**.
 == ئەرکێ ٣: فەرمی | Aufgabe 3
 z Sehr geehrte Frau Weber, leider kann ich am Montag nicht zum Unterricht kommen, weil ich einen wichtigen Termin bei der Ausländerbehörde habe. Diesen Termin konnte ich nicht verschieben. Könnten Sie mir bitte sagen, welche Seiten ich zu Hause lernen soll? Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen, Samad Koçer | بەڕێز خاتوون ڤێبەر، مخابن رۆژا دووشەمبی نەشێم بهێمە وانێ، چونکی ژڤانەکێ گرنگ ل دائیرا بیانیان هەیە. من نەشیا ڤی ژڤانی پاش بێخم. دشێن بێژنە من کا کیژ لاپەڕان ل مال بخوینم؟ گەلەک سوپاس بۆ تێگەهشتنا هەوە. ب رێزڤە، سەمەد کۆچەر
 w Bescheid sagen | ئاگەهدارکرن | e:📢
 w verschieben | پاشئێخستن (ژڤان) | e:📅
 w der Beitrag, ¨-e | پۆست / نڤیسین (ل فۆرۆمێ) | e:💬
-w die Anrede, -n | دەستپێکا نامێ (گازیکرن) | v:letter
+w die Anrede, -n | دەستپێکا نامەیێ (گازیکرن) | v:letter
 w sich vorstellen (Dativ) | هزرکرن (ئینانە بەر چاڤان) | e:💭
 w das Komma, -s | فاریزە (,) | e:✏
 i بەری تەمامکرنێ ٣ خولەکان سەح بکە: ١) هەر سێ خال هاتینە نڤیسین؟ ٢) کار د جهێ دروست دایە؟ ٣) ناڤ ب پیتا مەزنە؟ ٤) دەستپێک و دووماهی هەنە؟
@@ -112,7 +112,7 @@ x gap ___ dir vor, was passiert ist! = Stell
 x gap Einerseits ist es praktisch, ___ ist es teuer. = andererseits
 wr بیر و رایا خۆ بنڤیسە (٤–٥ رستە): «باشترە زارۆک ب پاسێ بچنە قوتابخانێ یان ب پێیان؟» = Einerseits ist der Bus bequem, weil er schnell ist.#Andererseits bewegen sich die Kinder zu wenig. Außerdem ist es gesund, an der frischen Luft zu sein.#Meiner Meinung nach sollten Kinder zu Fuß gehen, wenn der Weg nicht zu lang ist.
 x ord Ich|konnte|den|Termin|nicht|verschieben|. | من نەشیا ژڤانی پاش بێخم.
-x match der Beitrag=پۆست / نڤیسین; die Anrede=دەستپێکا نامێ; das Komma=فاریزە (,); verschieben=پاشئێخستن (ژڤان)
+x match der Beitrag=پۆست / نڤیسین; die Anrede=دەستپێکا نامەیێ; das Komma=فاریزە (,); verschieben=پاشئێخستن (ژڤان)
 x de ژ کەرەما خۆ من ئاگەهدار بکە! (du) = Sag mir bitte Bescheid! / Bitte sag mir Bescheid!
 
 # 39 | So reden die Deutschen: doch, mal, ja | ئەلمان هۆسا دئاخڤن: doch، mal، ja | happy
@@ -134,7 +134,7 @@ t گۆتن; پەیڤ ب پەیڤ; رامان
  Das ist mir Wurst.; ئەڤە بۆ من سۆسیسە; بۆ من وەکی ئێکە
  Ich verstehe nur Bahnhof.; بتنێ وێستگەهێ تێدگەهم; ئەز چ تێناگەهم
  Da haben wir den Salat!; نوکە زەلاتە مە هەیە; ها ئاریشە چێبوو!
- Es regnet in Strömen.; ب جۆیان دبارێت; بارانەکا زۆر
+ Es regnet in Strömen.; ب جۆیان دباریت; بارانەکا زۆر
  Aller Anfang ist schwer.; هەر دەستپێک زەحمەتە; هەر دەستپێک زەحمەتە
  Übung macht den Meister.; راهێنان وەستای چێدکەت; ب راهێنانێ مرۆڤ دبیتە وەستا
 == ناڤ + کار | Nomen-Verb-Verbindungen
@@ -171,7 +171,7 @@ x de دێ وەرە ژوور! (du, doch) = Komm doch rein!
 > ئەزموونەکا نموونەیی یا B1 ب هەر چار بەشان تەمام بکەی
 p ئەڤ ئەزموونە ب شێوازێ ئەزموونێن B1 هاتییە چێکرن: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە (نێزیکی ١٢٠ خولەکان) و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
 == بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Hören
-p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
+p QR سکان بکە و دوو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
 h Guten Morgen, hier ist Radio West mit den Verkehrsnachrichten. Wegen eines umgestürzten Baumes ist die Bundesstraße zwischen Altendorf und Linden gesperrt. Die Feuerwehr rechnet damit, dass die Straße gegen Mittag wieder frei sein wird. Autofahrer sollten die Autobahn benutzen.
 h Hallo Bnar, hier ist Petra vom Sportverein. Du hattest gefragt, ob im Schwimmkurs noch Plätze frei sind. Leider ist der Kurs am Montag schon voll. Wir haben aber beschlossen, wegen der vielen Anmeldungen einen zweiten Kurs am Donnerstagabend anzubieten. Sag mir bitte bis Freitag Bescheid, ob du dabei sein möchtest.
 h Herzlich willkommen im Stadtmuseum. Unsere Führung dauert etwa eine Stunde. Fotografieren ist erlaubt, aber bitte ohne Blitz. Wenn Sie nach der Führung noch Zeit haben, empfehle ich Ihnen unser Café im Garten. Dort bekommen Sie mit Ihrer Eintrittskarte zehn Prozent Rabatt.
@@ -192,7 +192,7 @@ x sel 8. Metin hat seinen Beruf gewechselt, weil er in der Bank zu wenig verdien
 x sel 9. Metin arbeitet seit sechs Jahren mit Möbeln. | *richtig | falsch
 x sel 10. Metin möchte wieder in der Bank arbeiten. | richtig | *falsch
 == بەشێ ٣: نڤیسین (٢٥ خال) | Schreiben
-p **ئا) ئیمەیلەک بۆ هەڤالەکی (نێزیکی ٨٠ پەیڤ).** تو ژ دو هەیڤان وەرە ل باژێڕەکێ نوو دژی. ١) بێژە باژێڕ چاوانە. ٢) بێژە چ ب دلێ تەیە و چ نە، و بۆچی. ٣) هەڤالێ خۆ داخواز بکە و دەمەکی پێشنیار بکە.
+p **ئا) ئیمەیلەک بۆ هەڤالەکی (نێزیکی ٨٠ پەیڤ).** تو ژ دوو هەیڤان وەرە ل باژێڕەکێ نوو دژی. ١) بێژە باژێڕ چاوانە. ٢) بێژە چ ب دلێ تەیە و چ نە، و بۆچی. ٣) هەڤالێ خۆ داخواز بکە و دەمەکی پێشنیار بکە.
 wr ئیمەیلا تە: = Liebe Dilin,#seit zwei Monaten wohne ich jetzt in Bonn. Die Stadt ist nicht so groß wie Köln, aber sehr grün. Besonders gefällt mir, dass ich zu Fuß zur Arbeit gehen kann. Leider kenne ich noch nicht viele Leute, deshalb fühle ich mich manchmal ein bisschen allein.#Hättest du Lust, mich zu besuchen? Am zweiten Wochenende im Juni habe ich frei. Wir könnten am Rhein grillen. Sag mir bitte bald Bescheid!#Liebe Grüße#…
 p **ب) بیر و رایا تە (نێزیکی ٨٠ پەیڤ).** ل فۆرۆمەکێ تو دخوینی: «Kinder sollten erst mit 14 Jahren ein eigenes Handy bekommen.» بیر و رایا خۆ ب هۆکاران بنڤیسە.
 wr نڤیسینا تە: = Ich finde dieses Thema sehr wichtig. Einerseits verstehe ich die Eltern, weil Kinder mit dem Handy viel Zeit verlieren und Dinge sehen, die nicht gut für sie sind. Andererseits ist ein Handy praktisch, damit die Eltern ihr Kind erreichen können.#Meiner Meinung nach ist 14 Jahre zu spät. Man könnte den Kindern mit elf ein einfaches Telefon geben, das kein Internet hat. Wichtig ist, dass die Eltern klare Regeln machen und selbst ein gutes Beispiel sind.

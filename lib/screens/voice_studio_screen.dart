@@ -54,7 +54,7 @@ class _VoiceStudioScreenState extends State<VoiceStudioScreen> {
                   style: TextStyle(color: AppColors.fg60),
                 ),
                 const SizedBox(height: 12),
-                // 💾 پاشەکەفتکرنا دەنگان (بۆ هەمیان)
+                // 💾 پاشەکەفتکرنا دەنگان (بۆ هەمییان)
                 ListTile(
                   tileColor: AppColors.card,
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
@@ -64,7 +64,7 @@ class _VoiceStudioScreenState extends State<VoiceStudioScreen> {
                   trailing: const Icon(Icons.chevron_left_rounded),
                   onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const VoiceBackupScreen())),
                 ),
-                // 🧬 کلۆنکرنا دەنگی: تنێ بۆ ئادمینی
+                // 🧬 کلۆنکرنا دەنگی: تنێ بۆ ئەدمینی
                 if (Backend.instance.isAdmin) ...[
                   const SizedBox(height: 10),
                 InkWell(

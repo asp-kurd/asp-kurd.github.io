@@ -2,7 +2,7 @@
 > ٢٦ پیتێن ئینگلیزی بخوینی و ناڤێ خۆ پیت ب پیت بێژی؛ ڤان دەنگان بنیاسی کو نڤیسینا وان ب ساناهی نینە: th، w، r؛ پیتێن بێدەنگ د پەیڤان دا ببینی
 p ئینگلیزی ٢٦ پیت هەنە. د ئینگلیزی دا پەیڤ هەردەم وەکی دهێتە نڤیسین، ناهێتە خواندن. ژ بەر هندێ ل بن هەر پەیڤەکێ مە خواندنا وێ ب پیتێن کوردی نڤیسییە، و دەنگێ وێ ژی د ئەپی دا هەیە.
 == ئەلفوبێ | The alphabet
-abc A:ئێی:apple:سێڤ:v:apple; B:بی:book:پەرتووک:v:book; C:سی:car:ترومبێل:v:car; D:دی:door:دەرگەه:v:door; E:ئی:egg:هێک:v:egg; F:ئێف:fish:ماسی:v:fish; G:جی:garden:باخچە:v:garden; H:ئێیچ:house:خانی:v:house; I:ئای:island:گزیرتە:v:island; J:جێی:juice:شەربەت:v:juice; K:کێی:key:کلیل:v:key; L:ئێل:lamp:چرا:v:lamp; M:ئێم:milk:شیر:v:milk; N:ئێن:nose:دفن:v:nose; O:ئۆ:oil:رۆن:v:oil; P:پی:pen:پێنووس:v:pen; Q:کیو:question:پرسیار:e:❓; R:{ئا~ئار}:rain:باران:v:rain; S:ئێس:sun:رۆژ:v:sun; T:تی:table:مێز:v:table; U:یوو:umbrella:سیوان:v:umbrella; V:ڤی:village:گوند:v:village; W:دەبڵیوو:water:ئاڤ:v:water; X:ئێکس:taxi:تەکسی:v:taxi; Y:وای:yellow:زەر:e:🟡; Z:{زێد~زی}:zebra:زێبرا:e:🦓
+abc A:ئێی:apple:سێڤ:v:apple; B:بی:book:پەرتووک:v:book; C:سی:car:ترومبێل:v:car; D:دی:door:دەرگەه:v:door; E:ئی:egg:هێک:v:egg; F:ئێف:fish:ماسی:v:fish; G:جی:garden:باخچە:v:garden; H:ئێیچ:house:خانی:v:house; I:ئای:island:گزیرتە:v:island; J:جێی:juice:شەربەت:v:juice; K:کێی:key:کلیل:v:key; L:ئێل:lamp:چرا:v:lamp; M:ئێم:milk:شیر:v:milk; N:ئێن:nose:دفن:v:nose; O:ئۆ:oil:رۆن:v:oil; P:پی:pen:قەلەم:v:pen; Q:کیو:question:پرسیار:e:❓; R:{ئا~ئار}:rain:باران:v:rain; S:ئێس:sun:رۆژ:v:sun; T:تی:table:مێز:v:table; U:یوو:umbrella:سیوان:v:umbrella; V:ڤی:village:گوند:v:village; W:دەبلیوو:water:ئاڤ:v:water; X:ئێکس:taxi:تەکسی:v:taxi; Y:وای:yellow:زەر:e:🟡; Z:{زێد~زی}:zebra:زێبرا:e:🦓
 r پیتا Z ل بریتانیا «زێد» و ل ئەمریکا «زی» دهێتە خواندن. ئەڤە نموونەیەکا بچووکە: هەردوو ئینگلیزی ئێک زمانن، بتنێ هندەک پەیڤ و دەنگ جودانە.
 == ناڤێ پیتێ و دەنگێ پیتێ | Letter names and sounds
 p ناڤێ پیتێ تشتەکە، دەنگێ وێ د پەیڤێ دا تشتەکێ دی یە. نموونە: ناڤێ پیتا E «ئی» یە، بەلێ د egg دا دەنگێ وێ «ێ» یە.
@@ -18,7 +18,7 @@ t نڤیسین; دەنگ; نموونە; رامان
  th; وەکی «ذ» یا عەرەبی; this; ئەڤە
  w; وەکی «و» یا کوردی، نە «ڤ»; water; ئاڤ
  v; ڤ; village; گوند
- sh; ش; shop; دووکان
+ sh; ش; shop; دکان
  ch; چ; cheese; پەنیر
  ph; ف; phone; تەلەفۆن
  ng ل دووماهیێ; نگ (گ گەلەک سڤکە); ring; گوستیل
@@ -88,7 +88,7 @@ d
  Mr{~.} Koçer: I'm fine, thank you. And you? | ئەز باشم، سوپاس. و هوین؟
  Mrs{~.} Brown: Very well, thanks. | گەلەک باشم، سوپاس.
  Mr{~.} Koçer: Goodbye, Mrs{~.} Brown! See you tomorrow! | ب خاترا هەوە، خاتوون براون! هەتا سوبەهی!
-r بەری ناڤێ خێزانێ: {Mr~Mr.} (زەلام)، {Mrs~Mrs.} (ژنا شویکری)، {Ms~Ms.} (ژن، ب گشتی). {ل بریتانیا ئەڤە بێ خال دهێنە نڤیسین.~ل ئەمریکا ئەڤە ب خال دهێنە نڤیسین.}
+r بەری ناڤێ مالباتێ: {Mr~Mr.} (زەلام)، {Mrs~Mrs.} (ژنا شویکری)، {Ms~Ms.} (ژن، ب گشتی). {ل بریتانیا ئەڤە بێ خال دهێنە نڤیسین.~ل ئەمریکا ئەڤە ب خال دهێنە نڤیسین.}
 x sel دەمژمێر ٩ێ سپێدێ یە. دێ چ بێژی؟ | *Good morning! | Good night! | Good evening!
 x sel تە پێ ل پێیێ کەسەکی دانا. دێ چ بێژی؟ | Excuse me! | *Sorry! | Welcome!
 x sel کەسەک دبێژیتە تە Thank you! بەرسڤ چییە؟ | *You're welcome! | Goodbye! | I'm fine.
@@ -112,7 +112,7 @@ r د ئاخفتنێ دا پەیڤ کورت دبن: I am ➔ I'm، what is ➔ wh
 s Nice to meet you! | ب ناسینا تە کەیفخۆش بووم!
 s Nice to meet you, too! | ئەز ژی ب ناسینا تە کەیفخۆش بووم!
 s This is my friend, Zana. | ئەڤە هەڤالێ منە، زانا.
-s What's your {surname~last name}? | ناڤێ تە یێ خێزانێ چییە؟
+s What's your {surname~last name}? | ناڤێ تە یێ مالباتێ چییە؟
 == وەلات و زمان | Countries and languages
 t وەلات; رامان; زمان; رامان
  Kurdistan; کوردستان; Kurdish; کوردی
@@ -150,14 +150,14 @@ s My number is 0750 123 4567. | ژمارا من ٠٧٥٠ ١٢٣ ٤٥٦٧ ە.
 s How much is it? | بهایێ وێ چەندە؟
 s It's twelve {pounds~dollars}. | بهایێ وێ دوازدە {پاوندن~دۆلارن}.
 s How many children do you have? | تە چەند زارۆک هەنە؟
-r د ژمارا تەلەفۆنێ دا ٠ دو ناڤ هەنە: zero یان oh (ئۆ). هەر ژمارەیەک ب تنێ دهێتە گۆتن: oh – seven – five – oh. دەمێ دو ژمارە وەکی ئێک بن، {ل بریتانیا~هندەک جاران} دبێژن double: ٥٥ دبیتە double five.
+r د ژمارا تەلەفۆنێ دا ٠ دوو ناڤ هەنە: zero یان oh (ئۆ). هەر ژمارەیەک بتنێ دهێتە گۆتن: oh – seven – five – oh. دەمێ دوو ژمارە وەکی ئێک بن، {ل بریتانیا~هندەک جاران} دبێژن double: ٥٥ دبیتە double five.
 == کۆ: پتری ژ ئێکێ | More than one
 p پشتی one ناڤ یێ تاکە. ژ two و پێڤە، پتریا ناڤان s وەردگرن.
 t تاک; رامان; کۆ; رامان
- one book; پەرتووکەک; two books; دو پەرتووک
+ one book; پەرتووکەک; two books; دوو پەرتووک
  one car; ترومبێلەک; three cars; سێ ترومبێل
  one key; کلیلەک; four keys; چار کلیل
-! هندەک پەیڤ یێن تایبەتن: one child (زارۆکەک) ➔ two children (دو زارۆک)، نە childs.
+! هندەک پەیڤ یێن تایبەتن: one child (زارۆکەک) ➔ two children (دوو زارۆک)، نە childs.
 d
  Avin: Excuse me, how much is the coffee? | ببوورە، بهایێ قەهوەیێ چەندە؟
  Poya: It's three {pounds~dollars}. | سێ {پاوندن~دۆلارن}.
@@ -180,7 +180,7 @@ x de سێ پەرتووک = three books / 3 books
 n 20 twenty بیست; 30 thirty سیه; 40 forty چل; 50 fifty پێنجی; 60 sixty شێست; 70 seventy حەفتێ; 80 eighty هەشتێ; 90 ninety نۆت; 100 hundred سەد
 ! forty بێ u دهێتە نڤیسین، هەرچەندە four ب u یە: four، fourteen، بەلێ forty.
 == ٢١ هەتا ٩٩: وەکی کوردی | 21–99
-p مزگینی: ل ڤێرێ ئینگلیزی وەکی کوردی یە. پێشی دەه، پاشی یەکە. هێلەکا بچووک (-) د ناڤبەرا وان دا دهێتە دانان، و پەیڤا «و» ناهێتە گۆتن.
+p مزگینی: ل ڤێرێ ئینگلیزی وەکی کوردییە. پێشی دەه، پاشی یەکە. هێلەکا بچووک (-) د ناڤبەرا وان دا دهێتە دانان، و پەیڤا «و» ناهێتە گۆتن.
 b twenty|*-|one = بیست و ئێک: ٢١
 t ژمارە; ئینگلیزی; ب پیتان
  21; twenty-one; بیست + ئێک
@@ -199,15 +199,15 @@ r گوه بدە هێزا دەنگی: د thirTEEN دا دووماهی بهێز و
 t ژمارە; ئینگلیزی; رامان
  100; {a hundred~one hundred}; سەد
  105; {a hundred and five~one hundred five}; سەد و پێنج
- 250; {two hundred and fifty~two hundred fifty}; دو سەد و پێنجی
+ 250; {two hundred and fifty~two hundred fifty}; دوو سەد و پێنجی
  1,000; {a thousand~one thousand}; هزار
 r {ل بریتانیا پشتی hundred پەیڤا and دهێتە گۆتن: a hundred and five. ل ئەمریکا پتریا جاران بێ and دبێژن.~ل ئەمریکا پتریا جاران پشتی hundred پەیڤا and ناهێتە گۆتن: one hundred five. ل بریتانیا دبێژن: a hundred and five.}
 == بها، ژی و سال | Prices, ages and years
 s It's four {pounds~dollars} fifty. | بهایێ وێ چار {پاوند~دۆلار} و پێنجی {پێنسن~سێنتن} (٤٫٥٠).
-s My mother is fifty-two years old. | ژیێ دایکا من پێنجی و دو سالە.
+s My mother is fifty-two years old. | ژیێ دایکا من پێنجی و دوو سالە.
 s The bus number is forty-seven. | ژمارا پاسێ چل و حەفتە.
-s I was born in nineteen ninety-eight. | ئەز ل ١٩٩٨ێ ژ دایک بوویمە.
-p سال دبنە دو پارچە: پێشی nineteen (١٩)، پاشی ninety-eight (٩٨). ژ سالا ٢٠١٠ێ و پێڤە ژی وەسا یە: ٢٠٢٦ دبیتە twenty twenty-six.
+s I was born in nineteen ninety-eight. | ئەز ل ١٩٩٨ێ ژدایک بوویمە.
+p سال دبنە دوو پارچە: پێشی nineteen (١٩)، پاشی ninety-eight (٩٨). ژ سالا ٢٠١٠ێ و پێڤە ژی وەسا یە: ٢٠٢٦ دبیتە twenty twenty-six.
 d
  Huda: How old are you, Metin? | ژیێ تە چەندە، مەتین؟
  Metin: I'm thirty. | ژیێ من سیه سالە.
@@ -221,5 +221,5 @@ x gap 85 = ___-five = eighty
 x sel 15 = ? | fifty | *fifteen | five-ten
 x sel 40 چاوا دهێتە نڤیسین؟ | fourty | *forty | fourteen
 x match thirteen=١٣; thirty=٣٠; sixteen=١٦; sixty=٦٠
-x ord My|mother|is|fifty-two|years|old|. | ژیێ دایکا من پێنجی و دو سالە.
+x ord My|mother|is|fifty-two|years|old|. | ژیێ دایکا من پێنجی و دوو سالە.
 x de بیست و حەفت = twenty-seven

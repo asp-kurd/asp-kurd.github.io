@@ -64,7 +64,7 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title}) {
   return out;
 }
 
-/// ل سەر تشتەکی هاتە کلیککرن: خواندنا بەردەوام رادوەستیت و ئەو ب تنێ دهێتە خواندن
+/// ل سەر تشتەکی هاتە کلیککرن: خواندنا بەردەوام رادوەستیت و ئەو بتنێ دهێتە خواندن
 Future<void> _tap(String t, {String? gender}) {
   KursReader.active?.pause();
   return _say(t, gender: gender);

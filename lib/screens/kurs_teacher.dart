@@ -55,7 +55,7 @@ List<_Step> _stepsOf(KursLesson l) {
       flush();
       final it = _itemsOf(b);
       for (var i = 0; i < it.length; i += 9) {
-        // گرووپێن بچویک (هەتا ٩) ➔ پاشی پرسیار
+        // گرووپێن بچووک (هەتا ٩) ➔ پاشی پرسیار
         final part = it.sublist(i, (i + 9).clamp(0, it.length));
         out.add(_Step(_StepKind.repeat, head, pageOf(b), items: part, blocks: [b]));
         if (part.length >= 4) out.add(_Step(_StepKind.check, head, pageOf(b), items: part));
@@ -131,13 +131,13 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
   }
 
   String _say0(_Step s) => switch (s.kind) {
-        _StepKind.hello => i == 0 ? 'سلاڤ! ئەز مامۆستایێ تە مە. پەرتووکێ ڤەکە ل لاپەڕێ ${_ar(s.page)}، پێنووسەکێ بگرە و دا دەست پێ بکەین.' : '',
-        _StepKind.explain => const ['ڤێ ب هێمنی د پەرتووکێ دا بخوینە. ئەز هەمی نموونەیان بۆ تە دخوینم.', 'ئەڤە گرنگە! بخوینە و د پەرتووکێ دا هێلەکێ ل بن پەیڤا سەرەکی بینە.', 'هەوڵ بدە تێبگەهی، نە ژبەر بکەی. ل پەیڤان بدە دا بخوینم.'][i % 3],
+        _StepKind.hello => i == 0 ? 'سلاڤ! ئەز مامۆستایێ تە مە. کتێبا \u2066${Kurs.book.half(widget.lesson.n)}\u2069 ڤەکە ل لاپەڕێ ${_ar(s.page)}، قەلەمەکی بگرە و دا دەستپێبکەین.' : '',
+        _StepKind.explain => const ['ڤێ ب هێدی د پەرتووکێ دا بخوینە. ئەز هەمی نموونەیان بۆ تە دخوینم.', 'ئەڤە گرنگە! بخوینە و د پەرتووکێ دا هێلەکێ ل بن پەیڤا سەرەکی بینە.', 'هەول بدە تێبگەهی، نە ژبەر بکەی. ل پەیڤان بدە دا بخوینم.'][i % 3],
         _StepKind.repeat => 'ئەز دبێژم، تو ل دویف من ب دەنگێ بلند بێژە. چاڤێ تە بلا ل پەرتووکێ بیت.',
         _StepKind.check => 'پەرتووکێ بگرە! 📕 دا ببینم تە چەند ل بیرە.',
         _StepKind.dialog => 'پێشی گوهداری بکە. پاشی تو دبیە ئێک ژ وان و ئەز یێ دی.',
         _StepKind.read => 'دەقی د پەرتووکێ دا ببینە. ئەز رستە ب رستە دخوینم، تو ل دویف من بخوینە.',
-        _StepKind.write => 'دەستخۆش! نوکە پێنووسی بگرە: راهێنانێن «نۆرا تە یە» ل لاپەڕێ ${_ar(s.page)} چارسەر بکە. پاشی ئەز دێ پشکنم.',
+        _StepKind.write => 'دەستخۆش! نوکە قەلەمی بگرە: راهێنانێن «نۆرا تە یە» ل لاپەڕێ ${_ar(s.page)} چارسەر بکە. پاشی ئەز دێ پشکنم.',
       };
 
   @override
@@ -164,7 +164,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
               margin: const EdgeInsets.symmetric(horizontal: 12),
               padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 5),
               decoration: BoxDecoration(color: AppColors.gold.withValues(alpha: .16), borderRadius: BorderRadius.circular(14), border: Border.all(color: AppColors.gold, width: 1.4)),
-              child: Text('📖 لاپەڕێ ${_ar(s.page)}', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 14, color: AppColors.goldText)),
+              child: Text('📖 \u2066${Kurs.book.half(l.n)}\u2069 · لاپەڕێ ${_ar(s.page)}', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 14, color: AppColors.goldText)),
             ),
           ],
         ),
@@ -212,7 +212,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
                 Expanded(
                   child: BigButton(
                     label: switch (s.kind) {
-                      _StepKind.hello => 'ئەز بەرهەڤم، دەست پێ بکە',
+                      _StepKind.hello => 'ئەز بەرهەڤم، دەستپێبکە',
                       _StepKind.explain => 'تێگەهشتم',
                       _StepKind.write => l.isFinal ? 'دەست ب ئەزموونێ بکە' : 'من چارسەر کر، بپشکنە',
                       _ => 'بەردەوام بە',
@@ -308,7 +308,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
             const SizedBox(height: 4),
             const Text('نۆرا تە یە', style: TextStyle(fontFamily: 'Sarchia', fontSize: 20, fontWeight: FontWeight.w900)),
             const SizedBox(height: 10),
-            Text(l.isFinal ? 'ئەڤە ئەزموونا دووماهیێ یە: ٢٥ پرسیار. ب ٦٠٪ باوەرنامەیێ وەردگری.' : 'پێشی ب پێنووسی د پەرتووکێ دا، بێ سەحکرنا بەرسڤان. پاشی ل ڤێرێ ${_ar(l.quiz.length)} پرسیاران بەرسڤ بدە دا بزانی کا تە چەند دروست کرینە.',
+            Text(l.isFinal ? 'ئەڤە ئەزموونا دووماهیێ یە: ٢٥ پرسیار. ب ٦٠٪ باوەرنامەیێ وەردگری.' : 'پێشی ب قەلەمی د پەرتووکێ دا، بێ سەحکرنا بەرسڤان. پاشی ل ڤێرێ ${_ar(l.quiz.length)} پرسیاران بەرسڤ بدە دا بزانی کا تە چەند دروست کرینە.',
                 textAlign: TextAlign.center, style: TextStyle(fontSize: 15, height: 1.75, color: AppColors.fg70)),
           ]),
         ),
@@ -500,7 +500,7 @@ class _RepeatState extends State<_Repeat> with SingleTickerProviderStateMixin {
             if (speechSupported)
               SpeakCheck(target: it.de, lang: Kurs.book.lang)
             else
-              const Text('ل سەر ڤێ مۆبایلێ مایک نەشێت پەیڤان بناسیت. ب دەنگێ بلند بێژە و دگەل دەنگێ من هەڤبەر بکە.', textAlign: TextAlign.center, style: TextStyle(height: 1.7)),
+              const Text('ل سەر ڤێ مۆبایلێ مایک نەشێت پەیڤان بناسیت. ب دەنگێ بلند بێژە و دگەل دەنگێ من بەراورد بکە.', textAlign: TextAlign.center, style: TextStyle(height: 1.7)),
           ]),
         ),
       ),
@@ -728,7 +728,7 @@ class KursReportScreen extends StatelessWidget {
                       pct == 100
                           ? 'بێ خەلەتی! ئەز پێ سەربلندم 🏆'
                           : pass
-                              ? 'دەستخۆش! وانە تەمامە. ڤان خەلەتیان د پەرتووکێ دا ب پێنووسەکێ سۆر راست بکە:'
+                              ? 'دەستخۆش! وانە تەمامە. ڤان خەلەتیان د پەرتووکێ دا ب قەلەمەکێ سۆر راست بکە:'
                               : 'خەم نینە. ڤان تشتان جارەکا دی بخوینە و پاشی دیسا تاقی بکە:',
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 17, height: 1.7, fontWeight: FontWeight.w800)),
@@ -800,7 +800,7 @@ Future<void> showKeepSheet(BuildContext context, {bool demo = false}) async {
             const Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text('دەستخۆش! وانە خلاس بوو 👏', style: TextStyle(fontFamily: 'Sarchia', fontSize: 21, height: 1.4, fontWeight: FontWeight.w900, color: Color(0xFFFFD97A))),
-                Text('نوکە ASP ل سەر شاشا مۆبایلێ دابنێ', style: TextStyle(fontSize: 16, height: 1.6, fontWeight: FontWeight.w800, color: Colors.white)),
+                Text('نوکە ASP ل سەر شاشا مۆبایلێ دانە', style: TextStyle(fontSize: 16, height: 1.6, fontWeight: FontWeight.w800, color: Colors.white)),
               ]),
             ),
           ]),
@@ -820,7 +820,7 @@ Future<void> showKeepSheet(BuildContext context, {bool demo = false}) async {
             ),
           const SizedBox(height: 8),
           BigButton(
-              label: canPromptInstall ? 'دابنێ' : 'چاوا؟ نیشا من بدە',
+              label: canPromptInstall ? 'دانە' : 'چاوا؟ نیشا من بدە',
               icon: canPromptInstall ? Icons.install_mobile_rounded : Icons.add_to_home_screen_rounded,
               color: AppColors.gold,
               onPressed: () async {

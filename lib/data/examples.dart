@@ -26,7 +26,7 @@ Future<void> loadExamples() async {
   } catch (_) {}
 }
 
-/// هەمی نموونەیێن پەیڤێ: یێن نڤیسی + رستەیێن جهێ ڤالا (ب بەرسڤ)
+/// هەمی نموونەیێن پەیڤێ: یێن نڤیسی + رستێن جهێ ڤالا (ب بەرسڤ)
 List<Example> examplesFor(WordConcept c, AppLanguage target) {
   final out = <Example>[];
   void add(String t, String ku) {

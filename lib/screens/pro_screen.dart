@@ -51,7 +51,7 @@ class SuperChip extends StatelessWidget {
       );
 }
 
-/// ⭐ نیشانا بچویک: ئەڤە تنێ بۆ Super ASP یە
+/// ⭐ نیشانا بچووک: ئەڤە تنێ بۆ Super ASP یە
 class ProBadge extends StatelessWidget {
   final double size;
   const ProBadge({super.key, this.size = 13});
@@ -92,7 +92,7 @@ class ProMore extends StatelessWidget {
       );
 }
 
-/// ⭐ کارتا Pro ل دووکانێ — تنێ ئەگەر ئەدمینی ڤەکربیت، یان کەس Pro بیت
+/// ⭐ کارتا Pro ل دکانێ — تنێ ئەگەر ئەدمینی ڤەکربیت، یان کەس Pro بیت
 class ProTile extends StatelessWidget {
   const ProTile({super.key});
   @override
@@ -213,7 +213,7 @@ class _ProScreenState extends State<ProScreen> {
           row('🎮', _t('هەمی یاری و رێزمان', 'Alle Spiele, die ganze Grammatik', 'All games and grammar'), _t('هەمی قۆناغ، نموونە و راهێنان.', 'Alle Stufen, Beispiele und Übungen.', 'All levels, examples and exercises.')),
           row('🎓', _t('ئەزموونێن Goethe و ÖSD', 'Goethe- und ÖSD-Training', 'Goethe and ÖSD practice'), _t('و پەیڤ و هەڤپەیڤینێن ١٥ کاران.', 'Dazu Wörter und Gespräche für 15 Berufe.', 'Plus words and dialogues for 15 jobs.')),
           row('📥', _t('دەنگ ل سەر مۆبایلێ', 'Töne auf dem Handy', 'Sounds on your phone'), _t('دەنگێن هەمی وانەیان داگرە و بێ ئینتەرنێت بخوینە.', 'Lade alle Töne und lerne ohne Internet.', 'Download all sounds and learn offline.')),
-          if (m > 100) row('🪙', m == 200 ? _t('دوجار دینار', 'Doppelte Dinar', 'Double dinars') : '${_ku(m)}٪ ${_t('دینار', 'Dinar', 'dinars')}', _t('ژ ئەرکێن رۆژانە.', 'aus den Tagesaufgaben.', 'from daily tasks.')),
+          if (m > 100) row('🪙', m == 200 ? _t('دووجار دینار', 'Doppelte Dinar', 'Double dinars') : '${_ku(m)}٪ ${_t('دینار', 'Dinar', 'dinars')}', _t('ژ ئەرکێن رۆژانە.', 'aus den Tagesaufgaben.', 'from daily tasks.')),
           if (!me) ...[
             const SizedBox(height: 14),
             if (price.isNotEmpty || pay.isNotEmpty)

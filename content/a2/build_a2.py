@@ -10,7 +10,7 @@
   @D ناڤێ دیالۆگێ
   Who: Deutsch || کوردی
   @G emoji | Titel | ناڤ
-  E: ڕوونکرن de || ku     H: سەر | سەر     R: خانە | خانە
+  E: روونکرن de || ku     H: سەر | سەر     R: خانە | خانە
   X: نموونە de || ku      T: تێبینی de || ku   P: q || qku || cue || a || aku   M: de || ku
 
 python3 content/a2/build_a2.py

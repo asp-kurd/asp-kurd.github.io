@@ -29,7 +29,7 @@ enum GameKind {
   String subtitle(AppLanguage l) => tr(l, subKu, subDe, subEn);
 }
 
-/// ستێر ل دویڤ خەلەتیان
+/// ستێر ل دویف خەلەتیان
 int starsForMistakes(int mistakes) => mistakes == 0 ? 3 : (mistakes <= 2 ? 2 : 1);
 
 /// ریزەکا ٣ ستێران

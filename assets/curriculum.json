@@ -112,7 +112,7 @@
    "en": "A2 · Lesson 7 · Celebrations and presents"
   },
   {
-   "ku": "A2 · وانە ٨ · دوماهیا حەفتیێ",
+   "ku": "A2 · وانە ٨ · دووماهیا حەفتیێ",
    "de": "A2 · Lektion 8 · Am Wochenende",
    "en": "A2 · Lesson 8 · At the weekend"
   },
@@ -199,7 +199,7 @@
      "ku": "پیتا C · کۆمپیوتەر",
      "kuLat": "pîta C",
      "de": "C wie Computer",
-     "deHint": "ناڤێ پیتێ: «تسێ» · دەنگ: «ک» (هندەک جاران «تس») · Computer ➔ کۆمپیووتەر",
+     "deHint": "ناڤێ پیتێ: «تسێ» · دەنگ: «ک» (هندەک جاران «تس») · Computer ➔ کۆمپیوتەر",
      "en": "C · computer",
      "enHint": "",
      "emoji": "💻",
@@ -209,7 +209,7 @@
       "name": "تسێ",
       "sound": "«ک» (هندەک جاران «تس»)",
       "word": "Computer",
-      "read": "کۆمپیووتەر"
+      "read": "کۆمپیوتەر"
      }
     },
     {
@@ -328,7 +328,7 @@
      "ئەلمانی ٢٦ پیتان ب کار دئینیت + Ä Ö Ü ß.",
      "هەر پیتەکێ ناڤەک هەیە (C = «تسێ») و دەنگەک د پەیڤێ دا (C د Computer دا = «ک»).",
      "ل سەر هەر کارتەکێ: ١) ناڤێ پیتێ ٢) دەنگێ وێ ٣) پەیڤەک کو پیت تێدا یە.",
-     "گوهـ بدە 🔊 و ب دەنگێ بلند دووبارە بکە: «A wie Apfel, B wie Ball …»"
+     "گوه بدە 🔊 و ب دەنگێ بلند دووبارە بکە: «A wie Apfel, B wie Ball …»"
     ],
     "table": null
    }
@@ -345,7 +345,7 @@
    "concepts": [
     {
      "id": "abc_j",
-     "ku": "پیتا J · جاکێت",
+     "ku": "پیتا J · چاکێت",
      "kuLat": "pîta J",
      "de": "J wie Jacke",
      "deHint": "ناڤێ پیتێ: «یۆت» · دەنگ: «ی» · Jacke ➔ یاکە",
@@ -513,7 +513,7 @@
      "ئەلمانی ٢٦ پیتان ب کار دئینیت + Ä Ö Ü ß.",
      "هەر پیتەکێ ناڤەک هەیە (C = «تسێ») و دەنگەک د پەیڤێ دا (C د Computer دا = «ک»).",
      "ل سەر هەر کارتەکێ: ١) ناڤێ پیتێ ٢) دەنگێ وێ ٣) پەیڤەک کو پیت تێدا یە.",
-     "گوهـ بدە 🔊 و ب دەنگێ بلند دووبارە بکە: «A wie Apfel, B wie Ball …»"
+     "گوه بدە 🔊 و ب دەنگێ بلند دووبارە بکە: «A wie Apfel, B wie Ball …»"
     ],
     "table": null
    }
@@ -533,7 +533,7 @@
      "ku": "پیتا S · رۆژ",
      "kuLat": "pîta S",
      "de": "S wie Sonne",
-     "deHint": "ناڤێ پیتێ: «ئێس» · دەنگ: «ز» بەری دەنگداران · «س» ل دویماهیێ · Sonne ➔ زۆنە",
+     "deHint": "ناڤێ پیتێ: «ئێس» · دەنگ: «ز» بەری دەنگداران · «س» ل دووماهیێ · Sonne ➔ زۆنە",
      "en": "S · sun",
      "enHint": "",
      "emoji": "☀️",
@@ -541,7 +541,7 @@
       "L": "S",
       "lower": "s",
       "name": "ئێس",
-      "sound": "«ز» بەری دەنگداران · «س» ل دویماهیێ",
+      "sound": "«ز» بەری دەنگداران · «س» ل دووماهیێ",
       "word": "Sonne",
       "read": "زۆنە"
      }
@@ -566,7 +566,7 @@
     },
     {
      "id": "abc_u",
-     "ku": "پیتا U · فرۆکا نەناس",
+     "ku": "پیتا U · فڕۆکا نەناس",
      "kuLat": "pîta U",
      "de": "U wie Ufo",
      "deHint": "ناڤێ پیتێ: «ئوو» · دەنگ: «ئوو» · Ufo ➔ ئووفۆ",
@@ -620,7 +620,7 @@
     },
     {
      "id": "abc_x",
-     "ku": "پیتا X · ئامێرێ مۆسیقایێ",
+     "ku": "پیتا X · ئامیرێ موزیکێ",
      "kuLat": "pîta X",
      "de": "X wie Xylofon",
      "deHint": "ناڤێ پیتێ: «ئیکس» · دەنگ: «کس» · Xylofon ➔ کسیلۆفۆن",
@@ -680,7 +680,7 @@
      "ئەلمانی ٢٦ پیتان ب کار دئینیت + Ä Ö Ü ß.",
      "هەر پیتەکێ ناڤەک هەیە (C = «تسێ») و دەنگەک د پەیڤێ دا (C د Computer دا = «ک»).",
      "ل سەر هەر کارتەکێ: ١) ناڤێ پیتێ ٢) دەنگێ وێ ٣) پەیڤەک کو پیت تێدا یە.",
-     "گوهـ بدە 🔊 و ب دەنگێ بلند دووبارە بکە: «A wie Apfel, B wie Ball …»"
+     "گوه بدە 🔊 و ب دەنگێ بلند دووبارە بکە: «A wie Apfel, B wie Ball …»"
     ],
     "table": null
    }
@@ -702,7 +702,7 @@
      "de": "A · Apfel",
      "deHint": "",
      "en": "A is for apple",
-     "enHint": "ناڤێ پیتێ: «ئەی» · دەنگ: «ئە» · apple ➔ ئەپڵ",
+     "enHint": "ناڤێ پیتێ: «ئەی» · دەنگ: «ئە» · apple ➔ ئەپل",
      "emoji": "🍎",
      "letter": {
       "L": "A",
@@ -710,7 +710,7 @@
       "name": "ئەی",
       "sound": "«ئە»",
       "word": "apple",
-      "read": "ئەپڵ"
+      "read": "ئەپل"
      }
     },
     {
@@ -720,7 +720,7 @@
      "de": "B · Ball",
      "deHint": "",
      "en": "B is for ball",
-     "enHint": "ناڤێ پیتێ: «بی» · دەنگ: «ب» · ball ➔ بۆڵ",
+     "enHint": "ناڤێ پیتێ: «بی» · دەنگ: «ب» · ball ➔ بۆل",
      "emoji": "⚽",
      "letter": {
       "L": "B",
@@ -728,7 +728,7 @@
       "name": "بی",
       "sound": "«ب»",
       "word": "ball",
-      "read": "بۆڵ"
+      "read": "بۆل"
      }
     },
     {
@@ -865,7 +865,7 @@
      "ئینگلیزی ٢٦ پیتان ب کار دئینیت.",
      "ناڤێ پیتێ و دەنگێ وێ گەلەک جاران جودانە: A = «ئەی» بەلێ د apple دا «ئە».",
      "ل سەر هەر کارتەکێ: ١) ناڤێ پیتێ ٢) دەنگێ وێ ٣) پەیڤەک کو پیت تێدا یە.",
-     "گوهـ بدە 🔊 و دووبارە بکە: «A is for apple, B is for ball …»"
+     "گوه بدە 🔊 و دووبارە بکە: «A is for apple, B is for ball …»"
     ],
     "table": null
    }
@@ -1050,7 +1050,7 @@
      "ئینگلیزی ٢٦ پیتان ب کار دئینیت.",
      "ناڤێ پیتێ و دەنگێ وێ گەلەک جاران جودانە: A = «ئەی» بەلێ د apple دا «ئە».",
      "ل سەر هەر کارتەکێ: ١) ناڤێ پیتێ ٢) دەنگێ وێ ٣) پەیڤەک کو پیت تێدا یە.",
-     "گوهـ بدە 🔊 و دووبارە بکە: «A is for apple, B is for ball …»"
+     "گوه بدە 🔊 و دووبارە بکە: «A is for apple, B is for ball …»"
     ],
     "table": null
    }
@@ -1144,12 +1144,12 @@
      "de": "W · Wasser",
      "deHint": "",
      "en": "W is for water",
-     "enHint": "ناڤێ پیتێ: «دەبڵیو» · دەنگ: «و» · water ➔ ووتەر",
+     "enHint": "ناڤێ پیتێ: «دەبلیو» · دەنگ: «و» · water ➔ ووتەر",
      "emoji": "💧",
      "letter": {
       "L": "W",
       "lower": "w",
-      "name": "دەبڵیو",
+      "name": "دەبلیو",
       "sound": "«و»",
       "word": "water",
       "read": "ووتەر"
@@ -1217,7 +1217,7 @@
      "ئینگلیزی ٢٦ پیتان ب کار دئینیت.",
      "ناڤێ پیتێ و دەنگێ وێ گەلەک جاران جودانە: A = «ئەی» بەلێ د apple دا «ئە».",
      "ل سەر هەر کارتەکێ: ١) ناڤێ پیتێ ٢) دەنگێ وێ ٣) پەیڤەک کو پیت تێدا یە.",
-     "گوهـ بدە 🔊 و دووبارە بکە: «A is for apple, B is for ball …»"
+     "گوه بدە 🔊 و دووبارە بکە: «A is for apple, B is for ball …»"
     ],
     "table": null
    }
@@ -1406,7 +1406,7 @@
     },
     {
      "id": "abc_ke3",
-     "ku": "ع · عەرد",
+     "ku": "ع · ئەرد",
      "kuLat": "'  · 'erd",
      "de": "'  · Erde",
      "deHint": "ع = ' · Laut: ʿ (Kehllaut)",
@@ -1426,7 +1426,7 @@
     },
     {
      "id": "abc_kf",
-     "ku": "ف · فرۆکە",
+     "ku": "ف · فڕۆکە",
      "kuLat": "F f · firoke",
      "de": "F f · Flugzeug",
      "deHint": "ف = F · Laut: f",
@@ -1578,7 +1578,7 @@
     },
     {
      "id": "abc_ky",
-     "ku": "ی · یەک",
+     "ku": "ی · ئێک",
      "kuLat": "Y y / Î î · yek",
      "de": "Y y / Î î · eins",
      "deHint": "ی = Y · Laut: j / i (lang)",
@@ -1623,7 +1623,7 @@
      "de": "das Mädchen",
      "deHint": "ä = «ێ» یا ڤەکری · داس مێدشن",
      "en": "girl",
-     "enHint": "گێرڵ",
+     "enHint": "گێرل",
      "emoji": "👧",
      "cloze": {
       "de": "Das ___ heißt Dilin.",
@@ -1670,7 +1670,7 @@
        "esse",
        "schlafe"
       ],
-      "ku": "ئەز حەز دکەم گوهداریا مۆسیقایێ بکەم."
+      "ku": "ئەز حەز دکەم گوهداریا موزیکێ بکەم."
      }
     },
     {
@@ -1924,7 +1924,7 @@
      "de": "die Welt",
      "deHint": "w = «ڤ» · دی ڤێلت",
      "en": "world",
-     "enHint": "وۆرڵد",
+     "enHint": "وۆرلد",
      "emoji": "🌍",
      "cloze": {
       "de": "Die ___ ist groß.",
@@ -2088,7 +2088,7 @@
      "ku": "سپێدە باش!",
      "kuLat": "Spêde baş!",
      "de": "Guten Morgen!",
-     "deHint": "گوتن مۆرگن (هەتا ١١ێ)",
+     "deHint": "گۆتن مۆرگن (هەتا ١١ێ)",
      "en": "Good morning!",
      "enHint": "گود مۆرنینگ",
      "emoji": "🌅"
@@ -2098,7 +2098,7 @@
      "ku": "رۆژ باش!",
      "kuLat": "Roj baş!",
      "de": "Guten Tag!",
-     "deHint": "گوتن تاگ (فەرمی)",
+     "deHint": "گۆتن تاگ (فەرمی)",
      "en": "Good day!",
      "enHint": "گود دەی",
      "emoji": "☀️"
@@ -2108,7 +2108,7 @@
      "ku": "ئێڤار باش!",
      "kuLat": "Êvar baş!",
      "de": "Guten Abend!",
-     "deHint": "گوتن ئابەنت",
+     "deHint": "گۆتن ئابەنت",
      "en": "Good evening!",
      "enHint": "گود ئیڤنینگ",
      "emoji": "🌆"
@@ -2189,7 +2189,7 @@
      "ku": "ناڤێ تە چییە؟",
      "kuLat": "Navê te çiye?",
      "de": "Wie heißt du?",
-     "deHint": "ڤی هایست دو؟",
+     "deHint": "ڤی هایست دوو؟",
      "en": "What's your name?",
      "enHint": "وۆتس یۆر نەیم؟",
      "emoji": "❔"
@@ -2216,17 +2216,17 @@
     },
     {
      "id": "a1_13",
-     "ku": "ناڤێ من هوودا کورتە.",
+     "ku": "ناڤێ من هودا کورتە.",
      "kuLat": "Navê min Hûda Kurt e.",
      "de": "Mein Name ist Huda Kurt.",
      "deHint": "ماین نامە ئیست زارا کورت",
      "en": "My name is Huda Kurt.",
-     "enHint": "مای نەیم ئیز هوودا کورت",
+     "enHint": "مای نەیم ئیز هودا کورت",
      "emoji": "🪪"
     },
     {
      "id": "a1_14",
-     "ku": "ئەڤە کێیە؟",
+     "ku": "ئەڤە کییە؟",
      "kuLat": "Ev kê ye?",
      "de": "Wer ist das?",
      "deHint": "ڤێر ئیست داس؟",
@@ -2391,7 +2391,7 @@
      "de": "Nur ein bisschen Deutsch.",
      "deHint": "نوور ئاین بیسشن دۆیچ",
      "en": "Only a little German.",
-     "enHint": "ئۆنلی ئە لیتڵ جێرمەن",
+     "enHint": "ئۆنلی ئە لیتل جێرمەن",
      "emoji": "🤏"
     }
    ],
@@ -2411,7 +2411,7 @@
    "section": 2,
    "icon": "waving_hand",
    "color": "#58CC02",
-   "titleKu": "ئەلفوبێ و ناڤنیشان",
+   "titleKu": "ئەلفوبێ و ناڤونیشان",
    "titleDe": "Alphabet & Adresse",
    "titleEn": "Alphabet & address",
    "concepts": [
@@ -2456,7 +2456,7 @@
     },
     {
      "id": "a1_28",
-     "ku": "ناڤنیشان",
+     "ku": "ناڤونیشان",
      "kuLat": "Navnîşan",
      "de": "die Adresse",
      "deHint": "دی ئادرێسە",
@@ -2470,7 +2470,7 @@
        "Banane",
        "Jacke"
       ],
-      "ku": "ناڤنیشانا تە چییە؟"
+      "ku": "ناڤونیشانا تە چییە؟"
      }
     },
     {
@@ -2508,7 +2508,7 @@
        "Supermarkt",
        "Pullover"
       ],
-      "ku": "ناڤێ بنەمالا من نێروەیی یە."
+      "ku": "ناڤێ بنەمالا من نێروەییە."
      }
     },
     {
@@ -2638,12 +2638,12 @@
      "de": "Auch gut, danke.",
      "deHint": "ئاوخ گوت، دانکە",
      "en": "Also good, thanks.",
-     "enHint": "ئۆڵسۆ گود، سانکس",
+     "enHint": "ئۆلسۆ گود، سانکس",
      "emoji": "👌"
     }
    ],
    "grammar": {
-    "titleKu": "جهناڤ: ich du er sie wir ihr sie Sie",
+    "titleKu": "جهێناڤ: ich du er sie wir ihr sie Sie",
     "titleDe": "Personalpronomen",
     "lines": [
      "ich = ئەز · du = تو · er = ئەو (نێر) · sie = ئەو (مێ) · es = ئەو (تشت)",
@@ -2901,12 +2901,12 @@
     },
     {
      "id": "a2_21",
-     "ku": "ئەز یێ سەڵتمە.",
+     "ku": "ئەز یێ سەلتمە.",
      "kuLat": "Ez yê selt im.",
      "de": "Ich bin ledig.",
      "deHint": "ئیش بین لێدیش",
      "en": "I am single.",
-     "enHint": "ئای ئێم سینگڵ",
+     "enHint": "ئای ئێم سینگل",
      "emoji": "🧍"
     },
     {
@@ -2924,9 +2924,9 @@
      "ku": "تو چەند سالی؟",
      "kuLat": "Tu çend salî?",
      "de": "Wie alt bist du?",
-     "deHint": "ڤی ئالت بیست دو؟",
+     "deHint": "ڤی ئالت بیست دوو؟",
      "en": "How old are you?",
-     "enHint": "هاو ئۆڵد ئار یوو؟",
+     "enHint": "هاو ئۆلد ئار یوو؟",
      "emoji": "🎂"
     },
     {
@@ -2976,7 +2976,7 @@
        "Bett",
        "Auge"
       ],
-      "ku": "ئەز ل نانەواخانێ نانەکی دکڕم."
+      "ku": "ئەز ل فڕنێ نانەکی دکڕم."
      }
     },
     {
@@ -3024,7 +3024,7 @@
      "de": "der Apfel",
      "deHint": "دێر ئاپفل (کۆ: die Äpfel)",
      "en": "the apple",
-     "enHint": "ذی ئاپڵ",
+     "enHint": "ذی ئاپل",
      "emoji": "🍎",
      "cloze": {
       "de": "Ich esse einen ___.",
@@ -3275,7 +3275,7 @@
    "section": 4,
    "icon": "food",
    "color": "#FF9600",
-   "titleKu": "ل بازاڕی و خوارنا من",
+   "titleKu": "ل بازاری و خوارنا من",
    "titleDe": "Einkaufen",
    "titleEn": "Shopping",
    "concepts": [
@@ -3343,7 +3343,7 @@
      "ku": "تو حەز ژ چ خوارنێ دکەی؟",
      "kuLat": "Tu hez ji çi xwarinê dikey?",
      "de": "Was isst du gern?",
-     "deHint": "ڤاس ئیست دو گێرن؟",
+     "deHint": "ڤاس ئیست دوو گێرن؟",
      "en": "What do you like to eat?",
      "enHint": "وۆت دوو یوو لایک تو ئیت؟",
      "emoji": "🍽️"
@@ -3360,7 +3360,7 @@
     },
     {
      "id": "a3_24",
-     "ku": "ئەڤە چییە؟ ئەڤە زەڵاتەیە.",
+     "ku": "ئەڤە چییە؟ ئەڤە زەلاتەیە.",
      "kuLat": "Ev çiye? Ev zelate ye.",
      "de": "Was ist das? – Das ist Salat.",
      "deHint": "ڤاس ئیست داس؟ داس ئیست زالات",
@@ -3481,7 +3481,7 @@
        "Hotel",
        "Dorf"
       ],
-      "ku": "ئەم ل دیوەخانێ تەماشەی تەلەفزیۆنێ دکەین."
+      "ku": "ئەم ل دیوەخانێ سەحدکەینە تەلەڤزیۆنێ."
      }
     },
     {
@@ -3539,7 +3539,7 @@
     "lines": [
      "نێر: der Balkon · مێ: die Küche · بێلایەن: das Bad · کۆ: die Zimmer",
      "ناڤی هەردەم دگەل ئارتیکلێ فێر ببە!",
-     "جهناڤ: der Tisch → er · die Lampe → sie · das Bett → es"
+     "جهێناڤ: der Tisch → er · die Lampe → sie · das Bett → es"
     ],
     "table": null
    }
@@ -3579,7 +3579,7 @@
      "de": "klein",
      "deHint": "کلاین",
      "en": "small",
-     "enHint": "سمۆڵ",
+     "enHint": "سمۆل",
      "emoji": "🔹",
      "cloze": {
       "de": "Mein Zimmer ist ___.",
@@ -3607,7 +3607,7 @@
        "jung",
        "links"
       ],
-      "ku": "جاکێت ٢٠٠ یۆرۆیە. گرانە."
+      "ku": "چاکێت ٢٠٠ یۆرۆیە. گرانە."
      }
     },
     {
@@ -3655,7 +3655,7 @@
      "de": "alt",
      "deHint": "ئالت",
      "en": "old",
-     "enHint": "ئۆڵد",
+     "enHint": "ئۆلد",
      "emoji": "🏚️",
      "cloze": {
       "de": "Mein Opa ist 80 Jahre ___.",
@@ -3702,7 +3702,7 @@
        "billig",
        "neu"
       ],
-      "ku": "ب شەڤ تاری یە."
+      "ku": "ب شەڤ تارییە."
      }
     }
    ],
@@ -3711,7 +3711,7 @@
     "titleDe": "Negation mit nicht",
     "lines": [
      "Das Zimmer ist nicht groß. — ژوور نە مەزنە.",
-     "nicht بۆ ئاوەلناڤ و کاران · kein بۆ ناڤێن بێ ئارتیکل یان دگەل ein.",
+     "nicht بۆ سالۆخ و کاران · kein بۆ ناڤێن بێ ئارتیکل یان دگەل ein.",
      "Die Küche ist sehr schön. — مەتبەخ گەلەک جوانە."
     ],
     "table": null
@@ -3866,7 +3866,7 @@
      "de": "Der Tisch gefällt mir.",
      "deHint": "دێر تیش گەفێلت میر",
      "en": "I like the table.",
-     "enHint": "ئای لایک ذە تەیبڵ",
+     "enHint": "ئای لایک ذە تەیبل",
      "emoji": "😍"
     }
    ],
@@ -3876,7 +3876,7 @@
     "lines": [
      "kühl + der Schrank = der Kühlschrank",
      "schlafen + das Zimmer = das Schlafzimmer",
-     "ئارتیکل هەردەم ژ پارچا دویماهیێ دهێت."
+     "ئارتیکل هەردەم ژ پارچا دووماهیێ دهێت."
     ],
     "table": null
    }
@@ -3949,7 +3949,7 @@
     },
     {
      "id": "a5_04",
-     "ku": "کڕین / بازاڕکرن",
+     "ku": "کڕین / بازارکرن",
      "kuLat": "Kirîn",
      "de": "einkaufen",
      "deHint": "ئاین کاوفن",
@@ -3963,7 +3963,7 @@
        "stehe … auf",
        "sehe … fern"
       ],
-      "ku": "شەمبیێ ئەز ل سووپەرمارکێتێ بازاڕی دکەم."
+      "ku": "شەمبیێ ئەز ل سوپەرمارکێتێ بازاری دکەم."
      }
     },
     {
@@ -3987,7 +3987,7 @@
     },
     {
      "id": "a5_06",
-     "ku": "تەماشەی تەلەفزیۆنێ کرن",
+     "ku": "سەحکرنا تەلەڤزیۆنێ",
      "kuLat": "Temaşa televizyonê",
      "de": "fernsehen",
      "deHint": "فێرن زێئەن (Ich sehe fern)",
@@ -4001,7 +4001,7 @@
        "räume … auf",
        "stehe … auf"
       ],
-      "ku": "ئێڤاری ئەز تەماشەی تەلەفزیۆنێ دکەم."
+      "ku": "ئێڤاری ئەز سەحدکەمە تەلەڤزیۆنێ."
      }
     },
     {
@@ -4011,7 +4011,7 @@
      "de": "anrufen",
      "deHint": "ئان روفن (Ich rufe dich an)",
      "en": "to call",
-     "enHint": "تو کۆڵ",
+     "enHint": "تو کۆل",
      "emoji": "📞",
      "cloze": {
       "de": "Ich ___ meine Mutter ___.",
@@ -4049,7 +4049,7 @@
     "lines": [
      "aufstehen → Ich stehe um 7 Uhr auf.",
      "einkaufen → Dilin kauft am Samstag ein.",
-     "پێشگر (auf, ein, an, fern) دچیتە دویماهیا رستێ."
+     "پێشگر (auf, ein, an, fern) دچیتە دووماهیا رستێ."
     ],
     "table": null
    }
@@ -4158,7 +4158,7 @@
        "Im Juli",
        "Am Dienstag"
       ],
-      "ku": "ئێڤاری ئەز تەماشەی تەلەفزیۆنێ دکەم."
+      "ku": "ئێڤاری ئەز سەحدکەمە تەلەڤزیۆنێ."
      }
     }
    ],
@@ -4184,7 +4184,7 @@
    "concepts": [
     {
      "id": "a5_17",
-     "ku": "دووشەمب",
+     "ku": "دووشەمبی",
      "kuLat": "Duşemb",
      "de": "der Montag",
      "deHint": "دێر مۆنتاگ",
@@ -4198,12 +4198,12 @@
        "Januar",
        "Morgen"
       ],
-      "ku": "دووشەمبێ ئەز دچمە خولێ."
+      "ku": "دووشەمبیێ ئەز دچمە خولێ."
      }
     },
     {
      "id": "a5_18",
-     "ku": "سێشەمب",
+     "ku": "سێشەمبی",
      "kuLat": "Sêşemb",
      "de": "der Dienstag",
      "deHint": "دێر دینستاگ",
@@ -4217,12 +4217,12 @@
        "Sonntag",
        "Freitag"
       ],
-      "ku": "ئەڤرۆ دووشەمبە، سوبەهی سێشەمبە."
+      "ku": "ئەڤرۆ دووشەمبییە، سوبەهی سێشەمبییە."
      }
     },
     {
      "id": "a5_19",
-     "ku": "چارشەمب",
+     "ku": "چارشەمبی",
      "kuLat": "Çarşemb",
      "de": "der Mittwoch",
      "deHint": "دێر میتڤۆخ",
@@ -4236,12 +4236,12 @@
        "Montag",
        "Samstag"
       ],
-      "ku": "ئەڤرۆ سێشەمبە، سوبەهی چارشەمبە."
+      "ku": "ئەڤرۆ سێشەمبییە، سوبەهی چارشەمبییە."
      }
     },
     {
      "id": "a5_20",
-     "ku": "پێنجشەمب",
+     "ku": "پێنجشەمبی",
      "kuLat": "Pêncşemb",
      "de": "der Donnerstag",
      "deHint": "دێر دۆنەرستاگ",
@@ -4255,7 +4255,7 @@
        "Dienstag",
        "Sonntag"
       ],
-      "ku": "ئەڤرۆ چارشەمبە، سوبەهی پێنجشەمبە."
+      "ku": "ئەڤرۆ چارشەمبییە، سوبەهی پێنجشەمبییە."
      }
     },
     {
@@ -4274,7 +4274,7 @@
        "Montag",
        "Mittwoch"
       ],
-      "ku": "ئەڤرۆ پێنجشەمبە، سوبەهی ئەینییە."
+      "ku": "ئەڤرۆ پێنجشەمبییە، سوبەهی ئەینییە."
      }
     },
     {
@@ -4298,7 +4298,7 @@
     },
     {
      "id": "a5_23",
-     "ku": "ئێکشەمب",
+     "ku": "ئێکشەمبی",
      "kuLat": "Yekşemb",
      "de": "der Sonntag",
      "deHint": "دێر زۆنتاگ",
@@ -4312,7 +4312,7 @@
        "Januar",
        "Abend"
       ],
-      "ku": "ئێکشەمبێ ئەز کار ناکەم."
+      "ku": "ئێکشەمبیێ ئەز کار ناکەم."
      }
     },
     {
@@ -4320,7 +4320,7 @@
      "ku": "خول کەنگی دەستپێدکەت؟",
      "kuLat": "Xul kengî destpê dike?",
      "de": "Wann fängt der Kurs an?",
-     "deHint": "ڤان فێنگت دێر کورس ئان؟",
+     "deHint": "ڤان فێنگت دێر کۆرس ئان؟",
      "en": "When does the course start?",
      "enHint": "وێن دەز ذە کۆرس ستارت؟",
      "emoji": "📅"
@@ -4391,12 +4391,12 @@
        "kocht",
        "singt"
       ],
-      "ku": "زستانێ گەلەک جاران بەفر دباریت."
+      "ku": "زڤستانێ گەلەک جاران بەفر دباریت."
      }
     },
     {
      "id": "a6_04",
-     "ku": "هەوا عەورە.",
+     "ku": "هەوا ئەورە.",
      "kuLat": "Hewa ewr e.",
      "de": "Es ist bewölkt.",
      "deHint": "ئێس ئیست بەڤۆلکت",
@@ -4421,7 +4421,7 @@
      "de": "Es ist kalt.",
      "deHint": "ئێس ئیست کالت",
      "en": "It's cold.",
-     "enHint": "ئیتس کۆڵد",
+     "enHint": "ئیتس کۆلد",
      "emoji": "🥶"
     },
     {
@@ -4472,7 +4472,7 @@
      "de": "Ich nehme einen Burger.",
      "deHint": "ئیش نێمە ئاینەن بورگەر",
      "en": "I'll take a burger.",
-     "enHint": "ئایڵ تەیک ئە بێرگەر",
+     "enHint": "ئایل تەیک ئە بێرگەر",
      "emoji": "🍔"
     },
     {
@@ -4509,7 +4509,7 @@
      "ku": "تە کۆلایەک دڤێت؟",
      "kuLat": "Te kolayek divêt?",
      "de": "Möchtest du eine Cola?",
-     "deHint": "مۆشتەست دو ئاینە کۆلا؟",
+     "deHint": "مۆشتەست دوو ئاینە کۆلا؟",
      "en": "Would you like a cola?",
      "enHint": "وود یوو لایک ئە کۆلا؟",
      "emoji": "🥤"
@@ -4519,7 +4519,7 @@
      "ku": "پەنیر ل نک تەیە؟",
      "kuLat": "Penîr li nik te ye?",
      "de": "Hast du den Käse?",
-     "deHint": "هاست دو دێن کێزە؟",
+     "deHint": "هاست دوو دێن کێزە؟",
      "en": "Do you have the cheese?",
      "enHint": "دوو یوو هاڤ ذە چیز؟",
      "emoji": "🍽️"
@@ -4529,7 +4529,7 @@
      "ku": "تو نە برسی؟ – بەلێ، ئەز برسیمە!",
      "kuLat": "Tu ne birsî? – Belê!",
      "de": "Hast du keinen Hunger? – Doch!",
-     "deHint": "هاست دو کاینەن هونگەر؟ دۆخ",
+     "deHint": "هاست دوو کاینەن هونگەر؟ دۆخ",
      "en": "Aren't you hungry? – Yes, I am!",
      "enHint": "ئارنت یوو هەنگری؟ یێس",
      "emoji": "🙅"
@@ -4549,7 +4549,7 @@
      "ku": "نۆشی گیان!",
      "kuLat": "Noşî gyan!",
      "de": "Guten Appetit!",
-     "deHint": "گوتن ئاپەتیت",
+     "deHint": "گۆتن ئاپەتیت",
      "en": "Enjoy your meal!",
      "enHint": "ئینجۆی یۆر میل",
      "emoji": "😋"
@@ -4625,7 +4625,7 @@
     },
     {
      "id": "a6_19",
-     "ku": "پاسکیل لێخوڕین",
+     "ku": "هاژۆتنا پایسکلی",
      "kuLat": "Paskîl lêxurîn",
      "de": "Fahrrad fahren",
      "deHint": "فار رات فارن",
@@ -4639,7 +4639,7 @@
        "esse",
        "trinke"
       ],
-      "ku": "ئەز حەز دکەم پاسکیلێ لێبخوڕم."
+      "ku": "ئەز حەز دکەم پایسکلێ لێبخوڕم."
      }
     },
     {
@@ -4663,7 +4663,7 @@
     },
     {
      "id": "a6_21",
-     "ku": "مۆسیقا ژەنین",
+     "ku": "لێدانا موزیکێ",
      "kuLat": "Mosîqa jenîn",
      "de": "Musik machen",
      "deHint": "موزیک ماخن",
@@ -4677,7 +4677,7 @@
        "essen",
        "schlafen"
       ],
-      "ku": "ئەم پێکڤە مۆسیقایێ دژەنین."
+      "ku": "ئەم پێکڤە موزیکێ لێددەین."
      }
     },
     {
@@ -4696,12 +4696,12 @@
        "kochen",
        "schreiben"
       ],
-      "ku": "دویماهیا حەفتیێ ئەم ل چیایان گەشتا پیادە دکەین."
+      "ku": "دووماهیا حەفتیێ ئەم ل چیایان گەشتا پیادە دکەین."
      }
     },
     {
      "id": "a6_23",
-     "ku": "ئەز تەپێ ب دلێ خۆ دبینم.",
+     "ku": "تۆپا پێ گەلەک ب دلێ منە.",
      "kuLat": "Ez tepê bi dilê xwe dibînim.",
      "de": "Ich finde Fußball toll.",
      "deHint": "ئیش فیندە فووسبال تۆل",
@@ -4742,7 +4742,7 @@
    "concepts": [
     {
      "id": "a7_01",
-     "ku": "ئەز دشێم باش ب ئەلمانی باخڤم.",
+     "ku": "ئەز دشێم باش ب ئەلمانی بئاخڤم.",
      "kuLat": "Ez dişêm baş bi Almanî baxivim.",
      "de": "Ich kann gut Deutsch sprechen.",
      "deHint": "ئیش کان گوت دۆیچ شپرێشن",
@@ -4755,7 +4755,7 @@
      "ku": "تو دشێی مەلەڤانیێ بکەی؟",
      "kuLat": "Tu dişêy melevaniyê bikey?",
      "de": "Kannst du schwimmen?",
-     "deHint": "کانست دو شڤیمن؟",
+     "deHint": "کانست دوو شڤیمن؟",
      "en": "Can you swim?",
      "enHint": "کان یوو سویم؟",
      "emoji": "🏊‍♂️"
@@ -4861,7 +4861,7 @@
     "titleKu": "کارێن مۆدال: können / wollen",
     "titleDe": "Modalverben",
     "lines": [
-     "کارێ مۆدال ل جهێ ٢ · کارێ سەرەکی ل دویماهیێ:",
+     "کارێ مۆدال ل جهێ ٢ · کارێ سەرەکی ل دووماهیێ:",
      "Ich | kann | gut | schwimmen.",
      "ich و er وەکی ئێکن: ich kann — er kann · ich will — er will"
     ],
@@ -4938,7 +4938,7 @@
      "ku": "خول",
      "kuLat": "Xul",
      "de": "der Kurs",
-     "deHint": "دێر کورس",
+     "deHint": "دێر کۆرس",
      "en": "the course",
      "enHint": "ذە کۆرس",
      "emoji": "📚",
@@ -5071,10 +5071,10 @@
     },
     {
      "id": "a7_19",
-     "ku": "تە گوهـ دا مۆسیقایێ؟",
+     "ku": "تە گوه دا موزیکێ؟",
      "kuLat": "Te guh da mosîqayê?",
      "de": "Hast du Musik gehört?",
-     "deHint": "هاست دو موزیک گەهۆرت؟",
+     "deHint": "هاست دوو موزیک گەهۆرت؟",
      "en": "Did you listen to music?",
      "enHint": "دید یوو لیسن تو میوزیک؟",
      "emoji": "🎶"
@@ -5124,7 +5124,7 @@
      "ku": "تە دوهی چ کر؟",
      "kuLat": "Te duhî çi kir?",
      "de": "Was hast du gestern gemacht?",
-     "deHint": "ڤاس هاست دو گێستەرن گەماخت؟",
+     "deHint": "ڤاس هاست دوو گێستەرن گەماخت؟",
      "en": "What did you do yesterday?",
      "enHint": "وۆت دید یوو دوو یێستەردەی؟",
      "emoji": "❓"
@@ -5134,7 +5134,7 @@
     "titleKu": "Perfekt: haben / sein + ge…t",
     "titleDe": "Perfekt",
     "lines": [
-     "haben / sein ل جهێ ٢ · Partizip ل دویماهیێ: Ich habe Musik gehört.",
+     "haben / sein ل جهێ ٢ · Partizip ل دووماهیێ: Ich habe Musik gehört.",
      "sein دگەل لڤینێ: gehen → ich bin gegangen · fahren → ich bin gefahren",
      "machen → gemacht · lernen → gelernt · lesen → gelesen · essen → gegessen"
     ],
@@ -5221,7 +5221,7 @@
     },
     {
      "id": "a8_07",
-     "ku": "پەرستار",
+     "ku": "پەرستیار",
      "kuLat": "Perestar",
      "de": "die Krankenschwester",
      "deHint": "دی کرانکن شڤێستەر",
@@ -5235,7 +5235,7 @@
        "Postleitzahl",
        "Bratwurst"
       ],
-      "ku": "پەرستار ل نەخۆشخانێ کار دکەت."
+      "ku": "پەرستیار ل نەخۆشخانێ کار دکەت."
      }
     },
     {
@@ -5245,7 +5245,7 @@
      "de": "der Schüler / die Schülerin",
      "deHint": "دێر شوولەر",
      "en": "the pupil",
-     "enHint": "ذە پیوپڵ",
+     "enHint": "ذە پیوپل",
      "emoji": "🎒"
     }
    ],
@@ -5423,7 +5423,7 @@
      "ku": "تو دوهی ل کیڤە بووی؟",
      "kuLat": "Tu duhî li kîve bûyî?",
      "de": "Wo warst du gestern?",
-     "deHint": "ڤۆ ڤارست دو گێستەرن؟",
+     "deHint": "ڤۆ ڤارست دوو گێستەرن؟",
      "en": "Where were you yesterday?",
      "enHint": "وێر وێر یوو یێستەردەی؟",
      "emoji": "🏙️"
@@ -5433,7 +5433,7 @@
      "ku": "بەختێ تە هەبوو؟",
      "kuLat": "Bextê te hebû?",
      "de": "Hattest du Glück?",
-     "deHint": "هاتەست دو گلوک؟",
+     "deHint": "هاتەست دوو گلوک؟",
      "en": "Were you lucky?",
      "enHint": "وێر یوو لەکی؟",
      "emoji": "🙋"
@@ -5460,7 +5460,7 @@
     },
     {
      "id": "a8_24",
-     "ku": "مووچە چەندە؟",
+     "ku": "موچە چەندە؟",
      "kuLat": "Mûçe çende?",
      "de": "Wie viel verdient man?",
      "deHint": "ڤی فیل فێردینت مان؟",
@@ -5664,7 +5664,7 @@
    "concepts": [
     {
      "id": "a9_09",
-     "ku": "گوهـ بدە!",
+     "ku": "گوه بدە!",
      "kuLat": "Guh bide!",
      "de": "Hör zu!",
      "deHint": "هۆر تسو",
@@ -5808,7 +5808,7 @@
      "de": "Ich möchte ein Einzelzimmer.",
      "deHint": "ئیش مۆشتە ئاین ئاینتسل تسیمەر",
      "en": "I'd like a single room.",
-     "enHint": "ئاید لایک ئە سینگڵ روم",
+     "enHint": "ئاید لایک ئە سینگل روم",
      "emoji": "🛌"
     },
     {
@@ -5827,7 +5827,7 @@
        "Kaffee",
        "Tee"
       ],
-      "ku": "کلیلا من ل کیرێ یە؟"
+      "ku": "کلیلا من ل کیڤە یە؟"
      }
     },
     {
@@ -5852,7 +5852,7 @@
     },
     {
      "id": "a9_23",
-     "ku": "ئاسانسۆر ل کیرێیە؟",
+     "ku": "ئاسانسۆر ل کیڤەیە؟",
      "kuLat": "Asansor li kîrê ye?",
      "de": "Wo ist der Aufzug?",
      "deHint": "ڤۆ ئیست دێر ئاوف تسووگ؟",
@@ -5875,7 +5875,7 @@
     "titleKu": "Satzklammer (کەڤانکا رستێ)",
     "titleDe": "Satzklammer",
     "lines": [
-     "مۆدال / کارێ ژێکڤەبوو ل جهێ ٢ · پارچا دی ل دویماهیێ:",
+     "مۆدال / کارێ ژێکڤەبوو ل جهێ ٢ · پارچا دی ل دووماهیێ:",
      "Sie | müssen | den Antrag | ausfüllen.",
      "Ich | rufe | dich morgen | an."
     ],
@@ -5931,7 +5931,7 @@
     },
     {
      "id": "a10_03",
-     "ku": "گوهـ",
+     "ku": "گوه",
      "kuLat": "Guh",
      "de": "das Ohr",
      "deHint": "داس ئۆر",
@@ -5983,7 +5983,7 @@
        "Stuhl",
        "Saft"
       ],
-      "ku": "ئەز دچمە نک دختۆرێ ددانان. ددانێ من دئێشیت."
+      "ku": "ئەز دچمە نک دکتۆرێ ددانان. ددانێ من دئێشیت."
      }
     },
     {
@@ -6007,7 +6007,7 @@
     },
     {
      "id": "a10_07",
-     "ku": "پێ (لاق)",
+     "ku": "لنگ",
      "kuLat": "Pê",
      "de": "das Bein",
      "deHint": "داس باین",
@@ -6081,7 +6081,7 @@
      "de": "Ich habe Schnupfen.",
      "deHint": "ئیش هابە شنوپفن",
      "en": "I have a cold.",
-     "enHint": "ئای هاڤ ئە کۆڵد",
+     "enHint": "ئای هاڤ ئە کۆلد",
      "emoji": "🤧"
     },
     {
@@ -6210,7 +6210,7 @@
      "de": "Ich muss den Termin absagen.",
      "deHint": "ئیش موس دێن تێرمین ئاپ زاگن",
      "en": "I have to cancel.",
-     "enHint": "ئای هاڤ تو کانسڵ",
+     "enHint": "ئای هاڤ تو کانسل",
      "emoji": "❌"
     },
     {
@@ -6220,7 +6220,7 @@
      "de": "Kann ich den Termin verschieben?",
      "deHint": "کان ئیش دێن تێرمین فێرشیبن؟",
      "en": "Can I reschedule?",
-     "enHint": "کان ئای ریسکێجوڵ؟",
+     "enHint": "کان ئای ریسکێجول؟",
      "emoji": "🔄"
     },
     {
@@ -6258,7 +6258,7 @@
        "Banane",
        "Socke"
       ],
-      "ku": "کلینیک چارشەمبێ گرتییە."
+      "ku": "کلینیک چارشەمبیێ گرتییە."
      }
     },
     {
@@ -6268,7 +6268,7 @@
      "de": "Rufen Sie einen Krankenwagen!",
      "deHint": "روفن زی ئاینەن کرانکن ڤاگن",
      "en": "Call an ambulance!",
-     "enHint": "کۆڵ ئەن ئامبیولەنس",
+     "enHint": "کۆل ئەن ئامبیولەنس",
      "emoji": "🚑"
     }
    ],
@@ -6331,7 +6331,7 @@
     },
     {
      "id": "a11_03",
-     "ku": "راستەوخۆ",
+     "ku": "سەراست",
      "kuLat": "Rastewxo",
      "de": "geradeaus",
      "deHint": "گەراد ئاوس",
@@ -6345,7 +6345,7 @@
        "teuer",
        "klein"
       ],
-      "ku": "هەردەم راستەوخۆ بچە."
+      "ku": "هەردەم راست بچە."
      }
     },
     {
@@ -6380,7 +6380,7 @@
     },
     {
      "id": "a11_07",
-     "ku": "پاشان جادا ئێکێ ل چەپێ.",
+     "ku": "پاشی جادا ئێکێ ل چەپێ.",
      "kuLat": "Paşan cada yekê li çepê.",
      "de": "Dann die erste Straße links.",
      "deHint": "دان دی ئێرستە شتراسە لینکس",
@@ -6390,7 +6390,7 @@
     },
     {
      "id": "a11_08",
-     "ku": "ئەڤە نە دوورە.",
+     "ku": "ئەڤە دوور نینە.",
      "kuLat": "Ev ne dûr e.",
      "de": "Das ist nicht weit.",
      "deHint": "داس ئیست نیشت ڤایت",
@@ -6497,12 +6497,12 @@
     },
     {
      "id": "a11_13",
-     "ku": "تاکسی",
+     "ku": "تەکسی",
      "kuLat": "Taksî",
      "de": "das Taxi",
-     "deHint": "داس تاکسی",
+     "deHint": "داس تەکسی",
      "en": "the taxi",
-     "enHint": "ذە تاکسی",
+     "enHint": "ذە تەکسی",
      "emoji": "🚕",
      "cloze": {
       "de": "Wir nehmen ein ___ zum Flughafen.",
@@ -6511,12 +6511,12 @@
        "Ei",
        "Bett"
       ],
-      "ku": "ئەم تاکسیەکێ بۆ فرۆکەخانێ دگرین."
+      "ku": "ئەم تەکسیەکێ بۆ فڕۆکەخانێ دگرین."
      }
     },
     {
      "id": "a11_14",
-     "ku": "فرۆکە",
+     "ku": "فڕۆکە",
      "kuLat": "Firoke",
      "de": "das Flugzeug",
      "deHint": "داس فلووگ تسۆیگ",
@@ -6530,12 +6530,12 @@
        "Brot",
        "Bad"
       ],
-      "ku": "فرۆکە بۆ هەولێرێ دفڕیت."
+      "ku": "فڕۆکە بۆ هەولێرێ دفڕیت."
      }
     },
     {
      "id": "a11_15",
-     "ku": "ئەز ب پاسکیلێ دچم.",
+     "ku": "ئەز ب پایسکلێ دچم.",
      "kuLat": "Ez bi paskîlê diçim.",
      "de": "Ich fahre mit dem Fahrrad.",
      "deHint": "ئیش فارە میت دێم فاررات",
@@ -6545,7 +6545,7 @@
     },
     {
      "id": "a11_16",
-     "ku": "ئەز ب پیان دچم.",
+     "ku": "ئەز ب پێیان دچم.",
      "kuLat": "Ez bi peyan diçim.",
      "de": "Ich gehe zu Fuß.",
      "deHint": "ئیش گێئە تسو فووس",
@@ -6649,12 +6649,12 @@
        "Milch",
        "Hand"
       ],
-      "ku": "ئەز نامێ دبەمە پۆستێ."
+      "ku": "ئەز نامەیێ دبەمە پۆستێ."
      }
     },
     {
      "id": "a11_20",
-     "ku": "نانەواخانە",
+     "ku": "فڕن",
      "kuLat": "Nanewaxane",
      "de": "die Bäckerei",
      "deHint": "دی بێکەرای",
@@ -6668,12 +6668,12 @@
        "Apotheke",
        "Rezeption"
       ],
-      "ku": "ئەز نانی ل نانەواخانێ دکڕم."
+      "ku": "ئەز نانی ل فڕنێ دکڕم."
      }
     },
     {
      "id": "a11_21",
-     "ku": "سووپەرمارکێت",
+     "ku": "سوپەرمارکێت",
      "kuLat": "Supermarket",
      "de": "der Supermarkt",
      "deHint": "دێر زوپەر مارکت",
@@ -6687,7 +6687,7 @@
        "Kühlschrank",
        "Pullover"
       ],
-      "ku": "ئەز شیری ل سووپەرمارکێتێ دکڕم."
+      "ku": "ئەز شیری ل سوپەرمارکێتێ دکڕم."
      }
     },
     {
@@ -6706,12 +6706,12 @@
        "Bäckerei",
        "Hochzeit"
       ],
-      "ku": "ترۆمبێل بەنزینێ دڤێت. ئەم دچینە بەنزینخانێ."
+      "ku": "ترومبێل بەنزینێ دڤێت. ئەم دچینە بەنزینخانێ."
      }
     },
     {
      "id": "a11_23",
-     "ku": "ترومبێل ل بەر خانی یە.",
+     "ku": "ترومبێل ل بەر خانییە.",
      "kuLat": "Trombêl li ber xanî ye.",
      "de": "Das Auto steht vor dem Haus.",
      "deHint": "داس ئاوتۆ شتێت فۆر دێم هاوس",
@@ -6726,7 +6726,7 @@
      "de": "Die Katze ist unter dem Tisch.",
      "deHint": "دی کاتسە ئیست ئونتەر دێم تیش",
      "en": "The cat is under the table.",
-     "enHint": "ذە کات ئیز ئەندەر ذە تەیبڵ",
+     "enHint": "ذە کات ئیز ئەندەر ذە تەیبل",
      "emoji": "🐈"
     }
    ],
@@ -6825,9 +6825,9 @@
      "ku": "دەستبەجێ پشتی خولێ ئەز دچمە وێرێ.",
      "kuLat": "Destbecê piştî xulê ez diçime wêrê.",
      "de": "Gleich nach dem Kurs gehe ich hin.",
-     "deHint": "گلایش ناخ دێم کورس گێئە ئیش هین",
+     "deHint": "گلایش ناخ دێم کۆرس گێئە ئیش هین",
      "en": "I'll go right after the course.",
-     "enHint": "ئایڵ گۆ رایت ئافتەر ذە کۆرس",
+     "enHint": "ئایل گۆ رایت ئافتەر ذە کۆرس",
      "emoji": "🧺"
     }
    ],
@@ -6876,7 +6876,7 @@
      "ku": "مۆبایلا من یا خرابە.",
      "kuLat": "Mobayla min ya xirab e.",
      "de": "Mein Handy ist kaputt.",
-     "deHint": "ماین هێندی ئیست کاپوت",
+     "deHint": "ماین هێندی ئیست کاپووت",
      "en": "My phone is broken.",
      "enHint": "مای فۆن ئیز برۆکن",
      "emoji": "🔧"
@@ -6902,7 +6902,7 @@
     },
     {
      "id": "a12_13",
-     "ku": "ما ئامێر هێشتا گەرەنتی هەیە؟",
+     "ku": "ما ئامیر هێشتا گەرەنتی هەیە؟",
      "kuLat": "Ma amêr hêşta garantî heye?",
      "de": "Hat das Gerät noch Garantie?",
      "deHint": "هات داس گەرێت نۆخ گارانتی؟",
@@ -7065,7 +7065,7 @@
      "de": "Ich rufe Sie zurück.",
      "deHint": "ئیش روفە زی تسوروک",
      "en": "I'll call you back.",
-     "enHint": "ئایڵ کۆڵ یوو باک",
+     "enHint": "ئایل کۆل یوو باک",
      "emoji": "☎️"
     }
    ],
@@ -7128,7 +7128,7 @@
     },
     {
      "id": "a13_03",
-     "ku": "فستان",
+     "ku": "فیستان",
      "kuLat": "Fistan",
      "de": "das Kleid",
      "deHint": "داس کلایت",
@@ -7142,17 +7142,17 @@
        "Ohr",
        "Taxi"
       ],
-      "ku": "وێ فستانەکا سۆر ل بەرە."
+      "ku": "وێ فیستانەکا سۆر ل بەرە."
      }
     },
     {
      "id": "a13_04",
-     "ku": "جاکێت",
+     "ku": "چاکێت",
      "kuLat": "Caket",
      "de": "die Jacke",
      "deHint": "دی یاکە",
      "en": "the jacket",
-     "enHint": "ذە جاکێت",
+     "enHint": "ذە چاکێت",
      "emoji": "🧥",
      "cloze": {
       "de": "Es ist kalt. Nimm eine ___ mit!",
@@ -7161,7 +7161,7 @@
        "Banane",
        "Rechnung"
       ],
-      "ku": "سارە. جاکێتەکێ دگەل خۆ ببە!"
+      "ku": "سارە. چاکێتەکێ دگەل خۆ ببە!"
      }
     },
     {
@@ -7199,7 +7199,7 @@
        "Kühlschrank",
        "Husten"
       ],
-      "ku": "زستانێ ئەز بلووزەکێ ل بەر دکەم."
+      "ku": "زڤستانێ ئەز بلووزەکێ ل بەر دکەم."
      }
     },
     {
@@ -7263,12 +7263,12 @@
    "concepts": [
     {
      "id": "a13_09",
-     "ku": "جاکێت ب دلێ منە.",
+     "ku": "چاکێت ب دلێ منە.",
      "kuLat": "Caket bi dilê min e.",
      "de": "Die Jacke gefällt mir.",
      "deHint": "دی یاکە گەفێلت میر",
      "en": "I like the jacket.",
-     "enHint": "ئای لایک ذە جاکێت",
+     "enHint": "ئای لایک ذە چاکێت",
      "emoji": "😍"
     },
     {
@@ -7283,7 +7283,7 @@
     },
     {
      "id": "a13_11",
-     "ku": "فستان ل وێ جوانە.",
+     "ku": "فیستان ل وێ جوانە.",
      "kuLat": "Fistan li wê ciwan e.",
      "de": "Das Kleid steht ihr gut.",
      "deHint": "داس کلایت شتێت ئیر گوت",
@@ -7338,7 +7338,7 @@
      "de": "Ich nehme sie.",
      "deHint": "ئیش نێمە زی",
      "en": "I'll take it.",
-     "enHint": "ئایڵ تەیک ئیت",
+     "enHint": "ئایل تەیک ئیت",
      "emoji": "🛍️"
     }
    ],
@@ -7374,7 +7374,7 @@
     },
     {
      "id": "a13_18",
-     "ku": "حەز – پتر حەز – ژ هەمیان پتر",
+     "ku": "حەز – پتر حەز – ژ هەمییان پتر",
      "kuLat": "Hez – pitir hez",
      "de": "gern – lieber – am liebsten",
      "deHint": "گێرن – لیبەر – ئام لیبستن",
@@ -7384,7 +7384,7 @@
     },
     {
      "id": "a13_19",
-     "ku": "گەلەک – پتر – ژ هەمیان پتر",
+     "ku": "گەلەک – پتر – ژ هەمییان پتر",
      "kuLat": "Gelek – pitir – herî pitir",
      "de": "viel – mehr – am meisten",
      "deHint": "فیل – مێر – ئام مایستن",
@@ -7394,12 +7394,12 @@
     },
     {
      "id": "a13_20",
-     "ku": "ژ هەمیان پتر حەز دکەم بچمە بەر دەریایێ.",
+     "ku": "ژ هەمییان پتر حەز دکەم بچمە بەر دەریایێ.",
      "kuLat": "Ji hemiyan pitir hez dikim biçime ber deryayê.",
      "de": "Am liebsten fahre ich ans Meer.",
      "deHint": "ئام لیبستن فارە ئیش ئانس مێر",
      "en": "Most of all I like going to the sea.",
-     "enHint": "مۆست ئۆف ئۆڵ…",
+     "enHint": "مۆست ئۆف ئۆل…",
      "emoji": "🏖️"
     },
     {
@@ -7529,7 +7529,7 @@
     },
     {
      "id": "a14_03",
-     "ku": "تیرمەه / تەممووز",
+     "ku": "تیرمەه (تەممووز)",
      "kuLat": "Tîrmeh",
      "de": "der Juli",
      "deHint": "دێر یولی",
@@ -7581,7 +7581,7 @@
        "Januar",
        "April"
       ],
-      "ku": "کانوونا ئێکێ دویماهیک هەیڤە."
+      "ku": "کانوونا ئێکێ دووماهیک هەیڤە."
      }
     },
     {
@@ -7609,7 +7609,7 @@
      "ku": "رۆژا ژدایکبوونا تە کەنگییە؟",
      "kuLat": "Roja jidayikbûna te kengî ye?",
      "de": "Wann hast du Geburtstag?",
-     "deHint": "ڤان هاست دو گەبوورتس تاگ؟",
+     "deHint": "ڤان هاست دوو گەبوورتس تاگ؟",
      "en": "When is your birthday?",
      "enHint": "وێن ئیز یۆر بێرسدەی؟",
      "emoji": "🎂"
@@ -7671,7 +7671,7 @@
        "Ohr",
        "Amt"
       ],
-      "ku": "ئەڤ دیاریە بۆ تە یە."
+      "ku": "ئەڤ دیارییە بۆ تە یە."
      }
     },
     {
@@ -7795,7 +7795,7 @@
     },
     {
      "id": "a14_20",
-     "ku": "ئەز نایێم، چونکی ئەز نەساخم.",
+     "ku": "ئەز ناهێم، چونکی ئەز نەساخم.",
      "kuLat": "Ez nayêm, çunkî ez nesax im.",
      "de": "Ich komme nicht, denn ich bin krank.",
      "deHint": "ئیش کۆمە نیشت، دێن ئیش بین کرانک",
@@ -7815,7 +7815,7 @@
     },
     {
      "id": "a14_22",
-     "ku": "ئەم ئاهەنگا ماڵئاواییێ دگێڕین.",
+     "ku": "ئەم ئاهەنگا خاترخواستنێ دگێڕین.",
      "kuLat": "Em ahenga xatirxwestinê digêrin.",
      "de": "Wir feiern Abschied.",
      "deHint": "ڤیر فایەرن ئاپشیت",
@@ -7830,7 +7830,7 @@
      "de": "Ich bringe einen Kuchen mit.",
      "deHint": "ئیش برینگە ئاینەن کوخن میت",
      "en": "I'll bring a cake.",
-     "enHint": "ئایڵ برینگ ئە کەیک",
+     "enHint": "ئایل برینگ ئە کەیک",
      "emoji": "🍰"
     },
     {
@@ -7877,7 +7877,7 @@
     },
     {
      "id": "b1_02",
-     "ku": "ماڵ ڤەگوهاستن",
+     "ku": "مال ڤەگوهاستن",
      "kuLat": "Mal veguhastn",
      "de": "umziehen",
      "deHint": "ئومتسیێن",
@@ -7891,7 +7891,7 @@
        "kommen … an",
        "rufen … an"
       ],
-      "ku": "ئەم حەفتیا بهێت دێ چینە بەرلینێ (ماڵا خۆ ڤەگوهێزین)."
+      "ku": "ئەم حەفتیا بهێت دێ چینە بەرلینێ (مالا خۆ ڤەگوهێزین)."
      }
     },
     {
@@ -7995,9 +7995,9 @@
     "titleKu": "weil (چونکی)",
     "titleDe": "weil",
     "lines": [
-     "ب «weil» ئەم ئەگەرەکێ دبێژین. د رستەیا لاوەکی دا کار دچیتە دوماهیێ.",
-     "Warum bist du müde? – Weil ich spät geschlafen habe. — بۆچی تو وەستیایی؟ – چونکی ئەز دەرەنگ نڤستم.",
-     "Ich bin froh, weil die Sonne scheint. — ئەز دلخۆشم، چونکی رۆژ دەردکەڤیت."
+     "ب «weil» ئەم ئەگەرەکێ دبێژین. د رستا لاوەکی دا کار دچیتە دووماهیێ.",
+     "Warum bist du müde? – Weil ich spät geschlafen habe. — بۆچی تو وەستیایی؟ – چونکی ئەز درەنگ نڤستم.",
+     "Ich bin froh, weil die Sonne scheint. — ئەز کەیفخۆشم، چونکی رۆژ دەردکەڤیت."
     ],
     "table": [
      [
@@ -8108,7 +8108,7 @@
        "Tante",
        "Nichte"
       ],
-      "ku": "دایکا زەلامێ من، خەسوویا منە."
+      "ku": "دایکا مێرێ من، خەسوویا منە."
      }
     },
     {
@@ -8145,7 +8145,7 @@
     "titleKu": "دەمێ بۆری (Perfekt) ب کارێن جودا",
     "titleDe": "Perfekt: trennbare, untrennbare Verben, -ieren",
     "lines": [
-     "کارێن لێکڤەبوو: ge- د ناڤەراستێ دا (angekommen). کارێن ب be-, ver-, er- و -ieren: بێ ge- (verloren, telefoniert).",
+     "کارێن لێکڤەبوو: ge- د ناڤەڕاستێ دا (angekommen). کارێن ب be-, ver-, er- و -ieren: بێ ge- (verloren, telefoniert).",
      "Ich habe gestern eingekauft. — من دوهی بازار کر.",
      "Wir haben viel erlebt. — گەلەک تشت ب سەرێ مە هاتن."
     ],
@@ -8205,7 +8205,7 @@
     },
     {
      "id": "b1_18",
-     "ku": "چونکی ئەز دڤێم ل ئەلمانیا کار بکەم.",
+     "ku": "چونکی من دڤێت ل ئەلمانیا کار بکەم.",
      "kuLat": "Çunkî ez dvêm l elmanya kar bkem.",
      "de": "Weil ich in Deutschland arbeiten möchte.",
      "deHint": "ڤایل ئیش ئین دۆیچلاند ئاربایتن مۆشتە",
@@ -8219,7 +8219,7 @@
        "möchten",
        "mag"
       ],
-      "ku": "ئەز ئەلمانی فێر دبم، چونکی ئەز دڤێم ل ئەلمانیا کار بکەم."
+      "ku": "ئەز ئەلمانی فێر دبم، چونکی من دڤێت ل ئەلمانیا کار بکەم."
      }
     },
     {
@@ -8243,7 +8243,7 @@
     },
     {
      "id": "b1_20",
-     "ku": "ئەو نائێت، چونکی ئەو نەساخە.",
+     "ku": "ئەو ناهێت، چونکی ئەو نەساخە.",
      "kuLat": "Ew naêt, çunkî ew nesaxe.",
      "de": "Er kommt nicht, weil er krank ist.",
      "deHint": "ئێر کۆمت نیشت، ڤایل ئێر کرانک ئیست",
@@ -8257,12 +8257,12 @@
        "sind",
        "hat"
       ],
-      "ku": "ئەو نائێت، چونکی ئەو نەساخە."
+      "ku": "ئەو ناهێت، چونکی ئەو نەساخە."
      }
     },
     {
      "id": "b1_21",
-     "ku": "ئەو یا دلخۆشە، چونکی مالباتا وێ دێ بۆ سەرەدانێ ئێن.",
+     "ku": "ئەو یا کەیفخۆشە، چونکی مالباتا وێ دێ بۆ سەرەدانێ ئێن.",
      "kuLat": "Ew ya dlxoşe, çunkî malbata wê dê bo seredanê ên.",
      "de": "Sie ist glücklich, weil ihre Familie zu Besuch kommt.",
      "deHint": "زی ئیست گلیوکلیش، ڤایل ئیرە فامیلیە تسوو بەزووخ کۆمت",
@@ -8306,7 +8306,7 @@
     "lines": [
      "ب ناڤان: ناڤ + s (Peters Bruder = برایێ پێتەری). یان: von + Dativ (der Bruder von meiner Frau).",
      "Das ist Annas Neffe. — ئەڤە برازایێ ئانایە.",
-     "Die Schwester von meinem Mann heißt Dilhin. — ناڤێ خویشکا زەلامێ من دیلهینە."
+     "Die Schwester von meinem Mann heißt Dilhin. — ناڤێ خویشکا مێرێ من دیلهینە."
     ],
     "table": [
      [
@@ -8378,7 +8378,7 @@
     },
     {
      "id": "b1_26",
-     "ku": "ئەم پار ماڵا خۆ ڤەگوهاستین.",
+     "ku": "ئەم پار مالا خۆ ڤەگوهاستین.",
      "kuLat": "Em par mala xo veguhastîn.",
      "de": "Wir sind letztes Jahr umgezogen.",
      "deHint": "ڤیر زیند لێتستەس یار ئومگەتسۆگن",
@@ -8392,7 +8392,7 @@
        "umziehen",
        "gezogenum"
       ],
-      "ku": "ئەم پار ماڵا خۆ ڤەگوهاستین."
+      "ku": "ئەم پار مالا خۆ ڤەگوهاستین."
      }
     },
     {
@@ -8416,7 +8416,7 @@
     },
     {
      "id": "b1_28",
-     "ku": "پاکەت نەگەهشت.",
+     "ku": "پاکێت نەگەهشت.",
      "kuLat": "Paket negehşt.",
      "de": "Das Paket ist nicht angekommen.",
      "deHint": "داس پاکێت ئیست نیشت ئانگەکۆمن",
@@ -8426,7 +8426,7 @@
     },
     {
      "id": "b1_29",
-     "ku": "تە دوماهیا حەفتیێ چ دیت / چ ب سەرێ تە هات؟",
+     "ku": "تە دووماهیا حەفتیێ چ دیت / چ ب سەرێ تە هات؟",
      "kuLat": "Te dumahya heftyê ç dît / ç b serê te hat?",
      "de": "Was hast du am Wochenende erlebt?",
      "deHint": "ڤاس هاست دوو ئام ڤۆخنێندە ئێرلێپت",
@@ -8559,7 +8559,7 @@
        "Tisch",
        "Bett"
       ],
-      "ku": "گێسک ل پشت دەرگەهی یە."
+      "ku": "گێسک ل پشت دەرگەهییە."
      }
     },
     {
@@ -8605,7 +8605,7 @@
     "titleKu": "پێشگرێن دوو رەنگ: ل کیڤە؟ / بۆ کیڤە؟",
     "titleDe": "Wechselpräpositionen: Wo? (Dativ) – Wohin? (Akkusativ)",
     "lines": [
-     "ئەڤ ٩ پێشگرە: ل کیڤە؟ (جهـ) ➔ Dativ. بۆ کیڤە؟ (لڤین) ➔ Akkusativ.",
+     "ئەڤ ٩ ئامرازە: ل کیڤە؟ (جه) ➔ Dativ. بۆ کیڤە؟ (لڤین) ➔ Akkusativ.",
      "Das Buch liegt auf dem Tisch. — پەرتووک ل سەر مێزێ یە.",
      "Ich lege das Buch auf den Tisch. — ئەز پەرتووکێ ددانمە سەر مێزێ."
     ],
@@ -8707,7 +8707,7 @@
     },
     {
      "id": "b2_12",
-     "ku": "تو تەلەفزیۆنێ دێ دانییە کیڤە؟",
+     "ku": "تو تەلەڤزیۆنێ دێ دانییە کیڤە؟",
      "kuLat": "Tu telefzyonê dê danîye kîve?",
      "de": "Wohin stellst du den Fernseher?",
      "deHint": "ڤۆهین شتێلست دوو دێن فێرنزێەر",
@@ -8731,7 +8731,7 @@
        "dem",
        "der"
       ],
-      "ku": "ئەز تەلەفزیۆنێ دانمە نک رەفکێ."
+      "ku": "ئەز تەلەڤزیۆنێ دانمە نک رەفکێ."
      }
     },
     {
@@ -8778,7 +8778,7 @@
     "titleKu": "دانان و هەبوون ل جهەکی",
     "titleDe": "stellen/stehen · legen/liegen · hängen",
     "lines": [
-     "stellen/legen = تو تشتەکی ددانی (لڤین). stehen/liegen = تشت ل جهەکی یە.",
+     "stellen/legen = تو تشتەکی ددانی (لڤین). stehen/liegen = تشت ل جهەکییە.",
      "Ich habe die Vase auf den Tisch gestellt. — من گۆلدان دانا سەر مێزێ.",
      "Die Vase steht auf dem Tisch. — گۆلدان ل سەر مێزێ یە."
     ],
@@ -8892,10 +8892,10 @@
     },
     {
      "id": "b2_23",
-     "ku": "مۆسیقا گەلەک ب دەنگە!",
+     "ku": "موزیک گەلەک ب دەنگە!",
      "kuLat": "Mosîqa gelek b denge!",
      "de": "Die Musik ist zu laut!",
-     "deHint": "دی مووزیک ئیست تسوو لاوت",
+     "deHint": "دی موزیک ئیست تسوو لاوت",
      "en": "The music is too loud!",
      "enHint": "",
      "emoji": "🔊",
@@ -8906,12 +8906,12 @@
        "Leute",
        "leise"
       ],
-      "ku": "مۆسیقا گەلەک ب دەنگە!"
+      "ku": "موزیک گەلەک ب دەنگە!"
      }
     },
     {
      "id": "b2_24",
-     "ku": "هوین دشێن پاکەتەکێ بۆ من وەربگرن؟",
+     "ku": "هوین دشێن پاکێتەکێ بۆ من وەربگرن؟",
      "kuLat": "Huîn dşên paketekê bo mn werbgrn?",
      "de": "Können Sie bitte ein Paket für mich annehmen?",
      "deHint": "کۆنن زی بیتە ئاین پاکێت فیور میش ئاننێمن",
@@ -9065,7 +9065,7 @@
        "Kühlschrank",
        "Kalender"
       ],
-      "ku": "پایسکیل د ژێرزەمینێ دانە."
+      "ku": "پایسکل د ژێرزەمینێ دانە."
      }
     }
    ]
@@ -9144,7 +9144,7 @@
        "Messer",
        "Teller"
       ],
-      "ku": "مرۆڤ شۆربێ ب کەڤچکێ دخوت."
+      "ku": "مرۆڤ شۆربێ ب کەڤچکێ دخۆت."
      }
     },
     {
@@ -9211,7 +9211,7 @@
     "titleDe": "Indefinitpronomen: einer, eins, eine, welche, keiner",
     "lines": [
      "ل جهێ ناڤی: einer/eins/eine = ئێک، keiner = چ … نینە، welche = هندەک (کۆ).",
-     "Ich suche einen Topf. – Da steht einer. — ئەز ل مەنجەلەکێ دگەڕێم. – ئێک ل وێرێ یە.",
+     "Ich suche einen Topf. – Da steht einer. — ئەز ل مەنجەلەکێ دگەڕم. – ئێک ل وێرێ یە.",
      "Hast du Äpfel? – Ja, ich habe welche. — سێڤ ل نک تە هەنە؟ – بەلێ، هندەک هەنە."
     ],
     "table": [
@@ -9470,7 +9470,7 @@
      "ku": "ئەز تێهنیمە.",
      "kuLat": "Ez têhnîme.",
      "de": "Ich habe Durst.",
-     "deHint": "ئیش هابە دورست",
+     "deHint": "ئیش هابە دروست",
      "en": "I'm thirsty.",
      "enHint": "",
      "emoji": "💧",
@@ -9525,7 +9525,7 @@
     },
     {
      "id": "b3_24",
-     "ku": "ل وەلاتێ من مرۆڤ گەلەک نان و ماستی دخوت.",
+     "ku": "ل وەلاتێ من مرۆڤ گەلەک نان و ماستی دخۆت.",
      "kuLat": "L welatê mn mrov gelek nan w mastî dxut.",
      "de": "In meiner Heimat isst man viel Brot und Joghurt.",
      "deHint": "ئین ماینەر هایمات ئیست مان فیل برۆت ئوند یۆگورت",
@@ -9727,7 +9727,7 @@
        "Bestellung",
        "Bewerbung"
       ],
-      "ku": "دەمژمێر دەهـ کۆبوونەک مە هەیە."
+      "ku": "دەمژمێر دەه کۆبوونەک مە هەیە."
      }
     },
     {
@@ -9762,7 +9762,7 @@
     },
     {
      "id": "b4_07",
-     "ku": "دوماهیا کاری یا رۆژێ",
+     "ku": "دووماهیا کاری یا رۆژێ",
      "kuLat": "Dumahya karî ya rojê",
      "de": "der Feierabend",
      "deHint": "دێر فایەرئابنت",
@@ -9776,7 +9776,7 @@
        "Feiertag",
        "Abendessen"
       ],
-      "ku": "دەمژمێر پێنج کارێ من ب دوماهی دهێت."
+      "ku": "دەمژمێر پێنج کارێ من ب دووماهی دهێت."
      }
     },
     {
@@ -9795,15 +9795,15 @@
        "Vollzeit",
        "Freizeit"
       ],
-      "ku": "ئەز تنێ ٢٠ دەمژمێران کار دکەم، واتە نیڤ دەم."
+      "ku": "ئەز تنێ ٢٠ دەمژمێران کار دکەم، ئانکو نیڤ دەم."
      }
     }
    ],
    "grammar": {
-    "titleKu": "رستەیا ئەگەرێ ب «wenn»",
+    "titleKu": "رستا ئەگەرێ ب «wenn»",
     "titleDe": "Nebensatz mit „wenn“",
     "lines": [
-     "«wenn» = ئەگەر یان دەمێ (هەر جارا). کار د رستەیا wenn دا دچیتە دوماهیێ. ئەگەر رستە ب wenn دەستپێبکەت، پاشی کار + کارا.",
+     "«wenn» = ئەگەر یان دەمێ (هەر جارا). کار د رستا wenn دا دچیتە دووماهیێ. ئەگەر رستە ب wenn دەستپێبکەت، پاشی کار + بکەر.",
      "Wenn du willst, können wir zusammen lernen. — ئەگەر تە بڤێت، ئەم دشێین پێکڤە بخوینین.",
      "Ruf mich an, wenn du angekommen bist. — تەلەفۆنێ بۆ من بکە دەمێ تو گەهشتی."
     ],
@@ -9839,7 +9839,7 @@
    "concepts": [
     {
      "id": "b4_09",
-     "ku": "کۆمپانیا ڤایگاند، هوین دگەل خاتوو کۆچەر دئاخڤن.",
+     "ku": "کۆمپانیا ڤایگاند، هوین دگەل خاتوون کۆچەر دئاخڤن.",
      "kuLat": "Kompanya vaygand, huîn dgel xatû kaya daxvn.",
      "de": "Firma Weigand, Sie sprechen mit Frau Koçer.",
      "deHint": "فیرما ڤایگانت، زی شپرێشن میت فراو کۆچەر",
@@ -9849,7 +9849,7 @@
     },
     {
      "id": "b4_10",
-     "ku": "دشێم دگەل کاک شولتس باخڤم؟",
+     "ku": "دشێم دگەل کاک شولتس بئاخڤم؟",
      "kuLat": "Dşêm dgel kak şults baxvm?",
      "de": "Kann ich bitte mit Herrn Schulz sprechen?",
      "deHint": "کان ئیش بیتە میت هێرن شولتس شپرێشن",
@@ -9863,7 +9863,7 @@
        "spreche",
        "gesprochen"
       ],
-      "ku": "دشێم دگەل کاک شولتس باخڤم؟"
+      "ku": "دشێم دگەل کاک شولتس بئاخڤم؟"
      }
     },
     {
@@ -9945,7 +9945,7 @@
     },
     {
      "id": "b4_16",
-     "ku": "من ژمارە شاش لێدا.",
+     "ku": "من ژمارە خەلەت لێدا.",
      "kuLat": "Mn jmare şaş lêda.",
      "de": "Ich habe mich verwählt.",
      "deHint": "ئیش هابە میش فێرڤێلت",
@@ -10060,7 +10060,7 @@
     },
     {
      "id": "b4_21",
-     "ku": "تو چ دکەی دەمێ کارێ تە ب دوماهی دهێت؟",
+     "ku": "تو چ دکەی دەمێ کارێ تە ب دووماهی دهێت؟",
      "kuLat": "Tu ç dkey demê karê te b dumahî dhêt?",
      "de": "Was machst du, wenn du Feierabend hast?",
      "deHint": "ڤاس ماخست دوو، ڤێن دوو فایەرئابنت هاست",
@@ -10178,7 +10178,7 @@
     },
     {
      "id": "b4_28",
-     "ku": "باشترە هوین بەرسڤا ئیمەیلێ دەستبەجه بدەن.",
+     "ku": "باشترە هوین بەرسڤا ئیمەیلێ دەستبەجێ بدەن.",
      "kuLat": "Baştre huîn bersva ymeylê destbech bden.",
      "de": "Ihr solltet die E-Mail sofort beantworten.",
      "deHint": "ئیر زۆلتەت دی ئیمەیل زۆفۆرت بەئانتڤۆرتن",
@@ -10208,7 +10208,7 @@
     },
     {
      "id": "b4_31",
-     "ku": "مووچە / کرێ",
+     "ku": "موچە / کرێ",
      "kuLat": "Mûçe / krê",
      "de": "der Lohn",
      "deHint": "دێر لۆن",
@@ -10222,7 +10222,7 @@
        "Löffel",
        "Lärm"
       ],
-      "ku": "مووچە ل دوماهیا هەیڤێ دهێت."
+      "ku": "موچە ل دووماهیا هەیڤێ دهێت."
      }
     },
     {
@@ -10263,7 +10263,7 @@
        "machen",
        "fahren"
       ],
-      "ku": "دوماهیا حەفتیێ ئەم تۆپا پێ دکەین."
+      "ku": "دووماهیا حەفتیێ ئەم تۆپا پێ دکەین."
      }
     },
     {
@@ -10278,7 +10278,7 @@
     },
     {
      "id": "b5_03",
-     "ku": "پایسکیلێ لێخوڕین",
+     "ku": "هاژۆتنا پایسکلی",
      "kuLat": "Payskîlê lêxurîn",
      "de": "Rad fahren",
      "deHint": "رات فارن",
@@ -10292,7 +10292,7 @@
        "gehe",
        "spiele"
       ],
-      "ku": "ئەز هەر رۆژ ب پایسکیلێ دچمە کاری."
+      "ku": "ئەز هەر رۆژ ب پایسکلێ دچمە کاری."
      }
     },
     {
@@ -10377,7 +10377,7 @@
     "titleKu": "کارێن ڤەگەڕ (sich …)",
     "titleDe": "Reflexive Verben",
     "lines": [
-     "د کارێن ڤەگەڕ دا جهێناڤ دزڤڕیتە سەر کارای: ich wasche mich = ئەز خۆ دشۆم.",
+     "د کارێن ڤەگەڕ دا جهێناڤ دزڤڕیتە سەر بکەری: ich wasche mich = ئەز خۆ دشۆم.",
      "Ich muss mich beeilen. — دڤێت ئەز لەز بکەم.",
      "Wir haben uns im Kurs kennengelernt. — مە ئێک د خولێ دا ناسکر."
     ],
@@ -10446,7 +10446,7 @@
        "bewegst",
        "Bewegung"
       ],
-      "ku": "تو گەلەک روینشتی. باشترە تو خۆ پتر بلڤینی."
+      "ku": "تو گەلەک روونشتی. باشترە تو خۆ پتر بلڤینی."
      }
     },
     {
@@ -10475,7 +10475,7 @@
        "Rock",
        "Rasen"
       ],
-      "ku": "ئەز گەلەک ل بەر کۆمپیوتەری دروینم، لەوما پشتا من دئێشیت."
+      "ku": "ئەز گەلەک ل بەر کۆمپیوتەری دروونم، لەوما پشتا من دئێشیت."
      }
     },
     {
@@ -10548,10 +10548,10 @@
     }
    ],
    "grammar": {
-    "titleKu": "کار + پێشگر: ب هیڤیا چ؟ / ب هیڤیا وێ",
+    "titleKu": "کار + ئامراز: ب هیڤیا چ؟ / ب هیڤیا وێ",
     "titleDe": "Verben mit Präposition · worauf? darauf",
     "lines": [
-     "گەلەک کار پێشگرەکا جێگیر هەنە. پرسیار: worauf, wofür … بەرسڤ: darauf, dafür …",
+     "گەلەک کاران ئامرازەکا جێگیر هەیە. پرسیار: worauf, wofür … بەرسڤ: darauf, dafür …",
      "Worauf wartest du? – Auf meine Freundin. — تو ل هیڤیا چ ی؟ – ل هیڤیا هەڤالا خۆ.",
      "Denkst du an den Termin? – Ja, ich denke daran. — تو بیرا ژڤانێ دکەی؟ – بەلێ، ئەز بیرا وێ دکەم."
     ],
@@ -10596,7 +10596,7 @@
    "concepts": [
     {
      "id": "b5_17",
-     "ku": "ئەز دلخۆشم.",
+     "ku": "ئەز کەیفخۆشم.",
      "kuLat": "Ez dlxoşm.",
      "de": "Ich freue mich.",
      "deHint": "ئیش فرۆیە میش",
@@ -10644,7 +10644,7 @@
     },
     {
      "id": "b5_20",
-     "ku": "روینە!",
+     "ku": "روونە!",
      "kuLat": "Ruîne!",
      "de": "Setz dich!",
      "deHint": "زێتس دیش",
@@ -10724,7 +10724,7 @@
    "concepts": [
     {
      "id": "b5_25",
-     "ku": "ئەز ب هیڤیا دوماهیا حەفتیێ مە (دلخۆشم).",
+     "ku": "ئەز ب هیڤیا دووماهیا حەفتیێ مە (کەیفخۆشم).",
      "kuLat": "Ez b hîvya dumahya heftyê me (dlxoşm).",
      "de": "Ich freue mich auf das Wochenende.",
      "deHint": "ئیش فرۆیە میش ئاوف داس ڤۆخنێندە",
@@ -10738,12 +10738,12 @@
        "über",
        "für"
       ],
-      "ku": "ئەز ب هیڤیا دوماهیا حەفتیێ مە."
+      "ku": "ئەز ب هیڤیا دووماهیا حەفتیێ مە."
      }
     },
     {
      "id": "b5_26",
-     "ku": "ئەز ب دیاریێ دلخۆشم.",
+     "ku": "ئەز ب دیاریێ کەیفخۆشم.",
      "kuLat": "Ez b dyaryê dlxoşm.",
      "de": "Ich freue mich über das Geschenk.",
      "deHint": "ئیش فرۆیە میش ئیوبەر داس گەشێنک",
@@ -10757,7 +10757,7 @@
        "auf",
        "an"
       ],
-      "ku": "ئەز ب دیاریێ دلخۆشم."
+      "ku": "ئەز ب دیاریێ کەیفخۆشم."
      }
     },
     {
@@ -10928,7 +10928,7 @@
     },
     {
      "id": "b6_05",
-     "ku": "بڕوانامە / کارنامە",
+     "ku": "باوەرنامە / کارنامە",
      "kuLat": "Brwaname / karname",
      "de": "das Zeugnis",
      "deHint": "داس تسۆیگنیس",
@@ -10957,7 +10957,7 @@
     },
     {
      "id": "b6_07",
-     "ku": "بڕوانامەیا قوتابخانێ",
+     "ku": "باوەرنامەیا قوتابخانێ",
      "kuLat": "Brwanameya qutabxanê",
      "de": "der Schulabschluss",
      "deHint": "دێر شوولئابشلوس",
@@ -11110,7 +11110,7 @@
        "Lebensmittel",
        "Lauf"
       ],
-      "ku": "هیڤییە ژیاننامە و بڕوانامەیا خۆ بهنێرن."
+      "ku": "هیڤییە ژیاننامە و باوەرنامەیا خۆ بهنێرن."
      }
     },
     {
@@ -11144,7 +11144,7 @@
     },
     {
      "id": "b6_15",
-     "ku": "ئەز دڤێم ببمە پەرستیار.",
+     "ku": "من دڤێت ببمە پەرستیار.",
      "kuLat": "Ez dvêm bbme perstyar.",
      "de": "Ich möchte Krankenpfleger werden.",
      "deHint": "ئیش مۆشتە کرانکنپفلێگەر ڤێردن",
@@ -11158,7 +11158,7 @@
        "wird",
        "worden"
       ],
-      "ku": "ئەز دڤێم ببمە پەرستیار."
+      "ku": "من دڤێت ببمە پەرستیار."
      }
     },
     {
@@ -11173,12 +11173,12 @@
     }
    ],
    "grammar": {
-    "titleKu": "رستەیا لاوەکی ب «dass» (کو)",
+    "titleKu": "رستا لاوەکی ب «dass» (کو)",
     "titleDe": "Nebensatz mit „dass“",
     "lines": [
-     "پشتی کارێن وەکی glauben, finden, wissen, hoffen, sagen گەلەک جاران رستەیا dass دهێت. کار دچیتە دوماهیێ.",
+     "پشتی کارێن وەکی glauben, finden, wissen, hoffen, sagen گەلەک جاران رستا dass دهێت. کار دچیتە دووماهیێ.",
      "Ich finde, dass Deutsch schön ist. — ب دیتنا من ئەلمانی جوانە.",
-     "Er sagt, dass er später kommt. — ئەو دبێژیت کو دێ پاشی ئێت."
+     "Er sagt, dass er später kommt. — ئەو دبێژیت کو دێ پاشی هێت."
     ],
     "table": [
      [
@@ -11216,7 +11216,7 @@
    "concepts": [
     {
      "id": "b6_17",
-     "ku": "دەمێ زارۆک بووم من دڤیا ببمە فرۆکەڤان.",
+     "ku": "دەمێ زارۆک بووم من دڤیا ببمە فڕۆکەڤان.",
      "kuLat": "Demê zarok bûm mn dvya bbme frokevan.",
      "de": "Als Kind wollte ich Pilot werden.",
      "deHint": "ئالس کیند ڤۆلتە ئیش پیلۆت ڤێردن",
@@ -11230,7 +11230,7 @@
        "will",
        "wolle"
       ],
-      "ku": "دەمێ زارۆک بووم من دڤیا ببمە فرۆکەڤان."
+      "ku": "دەمێ زارۆک بووم من دڤیا ببمە فڕۆکەڤان."
      }
     },
     {
@@ -11273,7 +11273,7 @@
     },
     {
      "id": "b6_20",
-     "ku": "دەمێ زارۆک بووی، رێ ب تە ددا گەلەک تەلەفزیۆنێ ببینی؟",
+     "ku": "دەمێ زارۆک بووی، رێ ب تە ددا گەلەک تەلەڤزیۆنێ ببینی؟",
      "kuLat": "Demê zarok bûî, rê b te dda gelek telefzyonê bbînî?",
      "de": "Durftest du als Kind lange fernsehen?",
      "deHint": "دورفتەست دوو ئالس کیند لانگە فێرنزێن",
@@ -11520,7 +11520,7 @@
     },
     {
      "id": "b7_04",
-     "ku": "میڤان",
+     "ku": "مێڤان",
      "kuLat": "Mîvan",
      "de": "die Gäste",
      "deHint": "دی گێستە",
@@ -11877,7 +11877,7 @@
     },
     {
      "id": "b7_23",
-     "ku": "ئەم چایێ دبەینە بۆ میڤانان.",
+     "ku": "ئەم چایێ دبەینە بۆ مێڤانان.",
      "kuLat": "Em çayê dbeyne bo mîvanan.",
      "de": "Wir bringen den Gästen Tee.",
      "deHint": "ڤیر برینگن دێن گێستن تێ",
@@ -11901,7 +11901,7 @@
     "titleDe": "von + Dativ",
     "lines": [
      "«von» هەردەم Dativ: دیاری ژ مەتا منە. بۆ خودانداریێ ژی: ترومبێلا بابێ من.",
-     "Die Blumen sind von meinem Mann. — گول ژ زەلامێ منن.",
+     "Die Blumen sind von meinem Mann. — گول ژ مێرێ منن.",
      "Ich habe eine Karte von meinen Eltern bekommen. — من کارتەک ژ دایک و بابێن خۆ وەرگرت."
     ],
     "table": [
@@ -12064,7 +12064,7 @@
        "aufstehen",
        "einschlafen"
       ],
-      "ku": "یەکشەمبیێ ب دوماهی ئەز دشێم باش بنڤم."
+      "ku": "ئێکشەمبیێ ب دووماهی ئەز دشێم باش بنڤم."
      }
     },
     {
@@ -12088,7 +12088,7 @@
     },
     {
      "id": "b8_03",
-     "ku": "ئاهەنگا مۆسیقایێ (کۆنسێرت)",
+     "ku": "ئاهەنگا موزیکێ (کۆنسێرت)",
      "kuLat": "Ahenga mosîqayê (konsêrt)",
      "de": "das Konzert",
      "deHint": "داس کۆنتسێرت",
@@ -12120,7 +12120,7 @@
      "ku": "خول ل ناڤەندا فێربوونا گەلی",
      "kuLat": "Xul l navenda fêrbûna gelî",
      "de": "der Kurs an der Volkshochschule",
-     "deHint": "دێر کورس ئان دێر فۆلکسهۆخشوولە",
+     "deHint": "دێر کۆرس ئان دێر فۆلکسهۆخشوولە",
      "en": "a course at the adult education centre",
      "enHint": "",
      "emoji": "🧑‍🏫"
@@ -12156,7 +12156,7 @@
     },
     {
      "id": "b8_08",
-     "ku": "دوماهیا حەفتیێ چ پلانێن من نینن.",
+     "ku": "دووماهیا حەفتیێ چ پلانێن من نینن.",
      "kuLat": "Dumahya heftyê ç planên mn nînn.",
      "de": "Am Wochenende habe ich nichts vor.",
      "deHint": "ئام ڤۆخنێندە هابە ئیش نیشتس فۆر",
@@ -12170,7 +12170,7 @@
     "titleDe": "Konjunktiv II: hätte, wäre, würde, könnte",
     "lines": [
      "بۆ خۆزی، خەون و داخوازا ب ئەدەب: hätte (هەبوون)، wäre (بوون)، würde + کار، könnte (شیان).",
-     "Ich hätte gern ein Fahrrad. — خۆزی پایسکیلەک ل نک من با.",
+     "Ich hätte gern ein Fahrrad. — خۆزی پایسکلەک ل نک من با.",
      "Wir wären gern in Kurdistan. — خۆزی ئەم ل کوردستانێ باین."
     ],
     "table": [
@@ -12253,7 +12253,7 @@
      "ku": "شەمبی چاوانە؟",
      "kuLat": "Şembî çawane?",
      "de": "Wie wäre es mit Samstag?",
-     "deHint": "ڤی ڤێرە ئێس میت زامستاگ",
+     "deHint": "ڤی ڤێرێ ئێس میت زامستاگ",
      "en": "How about Saturday?",
      "enHint": "",
      "emoji": "📅",
@@ -12289,7 +12289,7 @@
     },
     {
      "id": "b8_13",
-     "ku": "بیرەکا باشە! وێ دکەین.",
+     "ku": "هزرەکا باشە! وێ دکەین.",
      "kuLat": "Bîreka başe! wê dkeyn.",
      "de": "Gute Idee! Das machen wir.",
      "deHint": "گووتە ئیدێ! داس ماخن ڤیر",
@@ -12341,7 +12341,7 @@
     "titleKu": "دیسا ژی (trotzdem)",
     "titleDe": "trotzdem",
     "lines": [
-     "«trotzdem» دژایەتیەکێ نیشان ددەت: ئەنجام نە وەکی چاڤەڕێکری یە. پشتی trotzdem (ل جهێ ئێکێ) کار دهێت.",
+     "«trotzdem» دژایەتیەکێ نیشان ددەت: ئەنجام نە وەکی چاڤەڕێکرییە. پشتی trotzdem (ل جهێ ئێکێ) کار دهێت.",
      "Das Essen war nicht gut. Trotzdem haben wir alles gegessen. — خوارن نە باش بوو. دیسا ژی مە هەمی خوار.",
      "Sie hat wenig Zeit. Trotzdem hilft sie mir. — دەمێ وێ کێمە. دیسا ژی هاریکاریا من دکەت."
     ],
@@ -12403,7 +12403,7 @@
      "ku": "خۆزی ئەز نوکە ل بەر دەریایێ بام.",
      "kuLat": "Xozî ez nuke l ber deryayê bam.",
      "de": "Ich wäre jetzt gern am Meer.",
-     "deHint": "ئیش ڤێرە یێتست گێرن ئام مێر",
+     "deHint": "ئیش ڤێرێ یێتست گێرن ئام مێر",
      "en": "I'd love to be at the sea now.",
      "enHint": "",
      "emoji": "🌊",
@@ -12467,7 +12467,7 @@
     },
     {
      "id": "b8_22",
-     "ku": "ئەم دشێین یەکشەمبیێ گۆشتێ برژاندی چێکەین.",
+     "ku": "ئەم دشێین ئێکشەمبیێ گۆشتێ برژاندی چێکەین.",
      "kuLat": "Em dşêyn yekşembyê goştê brjandî çêkeyn.",
      "de": "Wir könnten am Sonntag grillen.",
      "deHint": "ڤیر کۆنتن ئام زۆنتاگ گریلن",
@@ -12490,7 +12490,7 @@
      "ku": "ئەڤە دێ گەلەک خۆش بیت!",
      "kuLat": "Eve dê zor xoş bît!",
      "de": "Das wäre toll!",
-     "deHint": "داس ڤێرە تۆل",
+     "deHint": "داس ڤێرێ تۆل",
      "en": "That would be great!",
      "enHint": "",
      "emoji": "🤩"
@@ -12587,7 +12587,7 @@
     },
     {
      "id": "b8_31",
-     "ku": "پاس دەرەنگ هات. دیسا ژی ئەز ل دەمێ خۆ بووم.",
+     "ku": "پاس درەنگ هات. دیسا ژی ئەز ل دەمێ خۆ بووم.",
      "kuLat": "Pas dereng hat. dîsa jî ez l demê xo bûm.",
      "de": "Der Bus kam zu spät. Trotzdem war ich pünktlich.",
      "deHint": "دێر بووس کام تسوو شپێت. ترۆتسدێم ڤار ئیش پیونکتلیش",
@@ -12677,17 +12677,17 @@
     },
     {
      "id": "b9_05",
-     "ku": "کامێرا",
+     "ku": "کامیرا",
      "kuLat": "Kamêra",
      "de": "die Kamera",
-     "deHint": "دی کامێرا",
+     "deHint": "دی کامیرا",
      "en": "the camera",
      "enHint": "",
      "emoji": "📷"
     },
     {
      "id": "b9_06",
-     "ku": "سیبەر (یا بارانێ)",
+     "ku": "سیوان",
      "kuLat": "Sîber (ya baranê)",
      "de": "der Regenschirm",
      "deHint": "دێر رێگنشیرم",
@@ -12701,7 +12701,7 @@
        "Regenbogen",
        "Sonnenbrille"
       ],
-      "ku": "باران دباریت. سیبەرەکێ دگەل خۆ ببە!"
+      "ku": "باران دباریت. سیوانەکێ دگەل خۆ ببە!"
      }
     },
     {
@@ -12730,7 +12730,7 @@
     "titleDe": "Adjektivdeklination nach ein-, kein-, mein-",
     "lines": [
      "پشتی ein/kein/mein، سالۆخ رەگەزێ نیشان ددەت: -er (نێر)، -es (بێلایەن)، -e (مێ). Akkusativ نێر: -en. Dativ و کۆ: -en.",
-     "Ich habe einen roten Mantel gekauft. — من بالتۆیەکێ سۆر کڕی.",
+     "Ich habe einen roten Mantel gekauft. — من قاپووتەکێ سۆر کڕی.",
      "Das ist ein schönes Foto. — ئەڤە وێنەیەکێ جوانە."
     ],
     "table": [
@@ -12864,7 +12864,7 @@
     },
     {
      "id": "b9_15",
-     "ku": "ئەڤە گەلەک ئەرزانە.",
+     "ku": "ئەڤە گەلەک هەرزانە.",
      "kuLat": "Eve gelek erzane.",
      "de": "Das ist ganz billig.",
      "deHint": "داس ئیست گانتس بیلیش",
@@ -12874,7 +12874,7 @@
     },
     {
      "id": "b9_16",
-     "ku": "پایسکیلا من یا خرابە، چ کێر نائێت.",
+     "ku": "پایسکلا من یا خرابە، چ کێر ناهێت.",
      "kuLat": "Payskîla mn ya xrabe, ç kêr naêt.",
      "de": "Mein Fahrrad ist kaputt, es ist nutzlos.",
      "deHint": "ماین فارات ئیست کاپووت، ئێس ئیست نوتسلۆس",
@@ -12888,7 +12888,7 @@
        "voll",
        "bar"
       ],
-      "ku": "مۆبایل کار ناکەت، چ کێر نائێت."
+      "ku": "مۆبایل کار ناکەت، چ کێر ناهێت."
      }
     }
    ],
@@ -12951,7 +12951,7 @@
    "concepts": [
     {
      "id": "b9_17",
-     "ku": "ئەز ل جانتایەکا پشتێ یا نوو دگەڕێم.",
+     "ku": "ئەز ل جانتایەکا پشتێ یا نوو دگەڕم.",
      "kuLat": "Ez l cantayeka pştê ya nû dgerêm.",
      "de": "Ich suche einen neuen Rucksack.",
      "deHint": "ئیش زووخە ئاینن نۆیەن روکزاک",
@@ -12965,7 +12965,7 @@
        "neuer",
        "neue"
       ],
-      "ku": "ئەز ل جانتایەکا پشتێ یا نوو دگەڕێم."
+      "ku": "ئەز ل جانتایەکا پشتێ یا نوو دگەڕم."
      }
     },
     {
@@ -13008,7 +13008,7 @@
     },
     {
      "id": "b9_20",
-     "ku": "ئەو بالتۆیەکێ کەڤن دکەتە بەر خۆ.",
+     "ku": "ئەو قاپووتەکێ کەڤن دکەتە بەر خۆ.",
      "kuLat": "Ew baltoyekê kevn dkete ber xo.",
      "de": "Er trägt einen alten Mantel.",
      "deHint": "ئێر ترێگت ئاینن ئالتن مانتل",
@@ -13071,7 +13071,7 @@
     "titleDe": "Wortbildung: -los",
     "lines": [
      "ناڤ + -los = بێ تشتەکی: arbeitslos (بێ کار)، kostenlos (ب بێ پارە)، nutzlos (بێ مفا).",
-     "Der Eintritt ist kostenlos. — چوونەژوور ب بێ پارە یە.",
+     "Der Eintritt ist kostenlos. — چوونەژوور بێ پارە یە.",
      "Mein Onkel ist seit Mai arbeitslos. — مامێ من ژ گولانێ ڤە بێکارە."
     ],
     "table": [
@@ -13192,7 +13192,7 @@
     },
     {
      "id": "b9_30",
-     "ku": "ئەڤ مۆبایلە ژ هەمییان ئەرزانترە.",
+     "ku": "ئەڤ مۆبایلە ژ هەمییان هەرزانترە.",
      "kuLat": "Ev mobayle j hemîyan erzantre.",
      "de": "Dieses Handy ist am billigsten.",
      "deHint": "دیزەس هێندی ئیست ئام بیلیگستن",
@@ -13413,7 +13413,7 @@
     },
     {
      "id": "b10_10",
-     "ku": "پاکەت",
+     "ku": "پاکێت",
      "kuLat": "Paket",
      "de": "das Paket",
      "deHint": "داس پاکێت",
@@ -13427,7 +13427,7 @@
        "Paar",
        "Pakete"
       ],
-      "ku": "ئەز دڤێم ڤێ پاکەتێ بۆ هەولێرێ بهنێرم."
+      "ku": "من دڤێت ڤێ پاکێتێ بۆ هەولێرێ بهنێرم."
      }
     },
     {
@@ -13471,7 +13471,7 @@
     },
     {
      "id": "b10_14",
-     "ku": "ناڤنیشان",
+     "ku": "ناڤونیشان",
      "kuLat": "Navnîşan",
      "de": "die Adresse",
      "deHint": "دی ئادرێسە",
@@ -13500,7 +13500,7 @@
     },
     {
      "id": "b10_16",
-     "ku": "ئەز پاکەتەکێ وەردگرم (دئینم).",
+     "ku": "ئەز پاکێتەکێ وەردگرم (دئینم).",
      "kuLat": "Ez paketekê werdgrm (dynm).",
      "de": "Ich hole ein Paket ab.",
      "deHint": "ئیش هۆلە ئاین پاکێت ئاپ",
@@ -13561,7 +13561,7 @@
    "concepts": [
     {
      "id": "b10_17",
-     "ku": "پاکەت دێ سبەی هێتە ئینان.",
+     "ku": "پاکێت دێ سوبەهی هێتە ئینان.",
      "kuLat": "Paket dê sbey hête ynan.",
      "de": "Das Paket wird morgen gebracht.",
      "deHint": "داس پاکێت ڤیرت مۆرگن گەبراخت",
@@ -13575,12 +13575,12 @@
        "werden",
        "ist"
       ],
-      "ku": "پاکەت دێ سبەی هێتە ئینان."
+      "ku": "پاکێت دێ سوبەهی هێتە ئینان."
      }
     },
     {
      "id": "b10_18",
-     "ku": "نامە دەمژمێر دەهـ دهێنە برن.",
+     "ku": "نامە دەمژمێر دەه دهێنە برن.",
      "kuLat": "Name demjmêr dehـ dhêne brn.",
      "de": "Die Briefe werden um zehn Uhr abgeholt.",
      "deHint": "دی بریفە ڤێردن ئوم تسێن ئوور ئاپگەهۆلت",
@@ -13594,7 +13594,7 @@
        "wird",
        "worden"
       ],
-      "ku": "نامە دەمژمێر دەهـ دهێنە برن."
+      "ku": "نامە دەمژمێر دەه دهێنە برن."
      }
     },
     {
@@ -13759,7 +13759,7 @@
     },
     {
      "id": "b10_28",
-     "ku": "ئەز ب لاپتۆپا کەڤن ئیدی کار ناکەم.",
+     "ku": "ئەز ب لاپتۆپا کەڤن ئێدی کار ناکەم.",
      "kuLat": "Ez b laptopa kevn ydî kar nakem.",
      "de": "Mit dem alten Laptop arbeite ich nicht mehr.",
      "deHint": "میت دێم ئالتن لێپتۆپ ئاربایتە ئیش نیشت مێر",
@@ -13773,7 +13773,7 @@
        "alte",
        "alter"
       ],
-      "ku": "ئەز ب لاپتۆپا کەڤن ئیدی کار ناکەم."
+      "ku": "ئەز ب لاپتۆپا کەڤن ئێدی کار ناکەم."
      }
     },
     {
@@ -14023,7 +14023,7 @@
    "concepts": [
     {
      "id": "b11_09",
-     "ku": "قەرەباڵغیا ترومبێلان",
+     "ku": "قەرەبالغیا ترومبێلان",
      "kuLat": "Qerebalxya trumbêlan",
      "de": "der Stau",
      "deHint": "دێر شتاو",
@@ -14037,12 +14037,12 @@
        "Staub",
        "Stuhl"
       ],
-      "ku": "ل سەر رێکا ئۆتۆبانێ قەرەباڵغیەکا درێژ هەبوو."
+      "ku": "ل سەر رێکا ئۆتۆبانێ قەرەبالغیەکا درێژ هەبوو."
      }
     },
     {
      "id": "b11_10",
-     "ku": "رووداو (تێکدان)",
+     "ku": "رویدان (تێکدان)",
      "kuLat": "Rûdaw (têkdan)",
      "de": "der Unfall",
      "deHint": "دێر ئونفال",
@@ -14056,12 +14056,12 @@
        "Umfall",
        "Anfall"
       ],
-      "ku": "ل چوارڕێیانێ رووداوەک هەبوو."
+      "ku": "ل چارڕێیانێ رویدانەک هەبوو."
      }
     },
     {
      "id": "b11_11",
-     "ku": "چوارڕێیان",
+     "ku": "چارڕێیان",
      "kuLat": "Çwarrêyan",
      "de": "die Kreuzung",
      "deHint": "دی کرۆیتسونگ",
@@ -14090,7 +14090,7 @@
     },
     {
      "id": "b11_13",
-     "ku": "مۆلەتا لێخوڕینێ",
+     "ku": "مۆلەتا هاژۆتنێ",
      "kuLat": "Moleta lêxurînê",
      "de": "der Führerschein",
      "deHint": "دێر فیورەرشاین",
@@ -14110,7 +14110,7 @@
     },
     {
      "id": "b11_15",
-     "ku": "ئەو گەلەک ب لەز لێخوڕی.",
+     "ku": "ئەو گەلەک ب لەز هاژۆت.",
      "kuLat": "Ew gelek b lez lêxurî.",
      "de": "Er ist zu schnell gefahren.",
      "deHint": "ئێر ئیست تسوو شنێل گەفارن",
@@ -14135,7 +14135,7 @@
     "lines": [
      "«deshalb» = لەوما (ئەنجام). ل جهێ ئێکێ یان سێیێ، پاشی کار دهێت.",
      "Ich habe Hunger, deshalb koche ich jetzt. — ئەز برسیمە، لەوما نوکە خوارنێ چێدکەم.",
-     "Es gab einen Stau. Deshalb bin ich zu spät gekommen. — قەرەباڵغی هەبوو. لەوما ئەز دەرەنگ هاتم."
+     "Es gab einen Stau. Deshalb bin ich zu spät gekommen. — قەرەبالغی هەبوو. لەوما ئەز درەنگ هاتم."
     ],
     "table": [
      [
@@ -14250,7 +14250,7 @@
     },
     {
      "id": "b11_22",
-     "ku": "شەمەندەفەر دەرەنگ کەفتییە، لەوما ئەز دێ پاشی هێم.",
+     "ku": "شەمەندەفەر درەنگ کەفتییە، لەوما ئەز دێ پاشی هێم.",
      "kuLat": "Şemendefer dereng keftîye, lewma ez dê paşî hêm.",
      "de": "Der Zug hat Verspätung, deshalb komme ich später.",
      "deHint": "دێر تسووگ هات فێرشپێتونگ، دێسهالب کۆمە ئیش شپێتەر",
@@ -14264,7 +14264,7 @@
        "kommen",
        "ich komme"
       ],
-      "ku": "شەمەندەفەر دەرەنگ کەفتییە، لەوما ئەز دێ پاشی هێم."
+      "ku": "شەمەندەفەر درەنگ کەفتییە، لەوما ئەز دێ پاشی هێم."
      }
     },
     {
@@ -14294,7 +14294,7 @@
     "lines": [
      "کار + -bar = دشێی بکەی (essbar = دهێتە خوارن). ناڤ + -ig / -isch = سالۆخ (sonnig = رۆژ تێدا، praktisch = ب کێر هاتی).",
      "Das Wasser ist hier nicht trinkbar. — ئاڤا ڤێرێ بۆ ڤەخوارنێ نینە.",
-     "Morgen wird es sonnig. — سبەی دێ رۆژ هەبیت."
+     "Morgen wird es sonnig. — سوبەهی دێ رۆژ هەبیت."
     ],
     "table": [
      [
@@ -14336,7 +14336,7 @@
    "concepts": [
     {
      "id": "b11_25",
-     "ku": "فرۆکە",
+     "ku": "فڕۆکە",
      "kuLat": "Froke",
      "de": "das Flugzeug",
      "deHint": "داس فلووگتسۆیگ",
@@ -14423,7 +14423,7 @@
     },
     {
      "id": "b11_31",
-     "ku": "ب مێترۆیێ هەتا وێستگەها دوماهیێ بچن.",
+     "ku": "ب مێترۆیێ هەتا وێستگەها دووماهیێ بچن.",
      "kuLat": "B mêtroyê heta wêstgeha dumahyê bçn.",
      "de": "Fahren Sie mit der U-Bahn bis zur Endstation.",
      "deHint": "فارن زی میت دێر ئوو-بان بیس تسور ئێنتشتاتسیۆن",
@@ -14433,7 +14433,7 @@
     },
     {
      "id": "b11_32",
-     "ku": "ئەز پتر حەز دکەم ب پایسکیلێ بچم نەک ب ترومبێلێ.",
+     "ku": "ئەز پتر حەز دکەم ب پایسکلێ بچم نە ب ترومبێلێ.",
      "kuLat": "Ez ptr hez dkem b payskîlê bçm nek b trumbêlê.",
      "de": "Ich fahre lieber mit dem Rad als mit dem Auto.",
      "deHint": "ئیش فارە لیبەر میت دێم رات ئالس میت دێم ئاوتۆ",
@@ -14517,7 +14517,7 @@
        "in",
        "an"
       ],
-      "ku": "ئەم دفڕینە دوورگەهەکێ ل دەریایا ناڤەراست."
+      "ku": "ئەم دفڕینە دوورگەهەکێ ل دەریایا ناڤەڕاست."
      }
     },
     {
@@ -14673,7 +14673,7 @@
     },
     {
      "id": "b12_13",
-     "ku": "ژوورەکێ گرتن (حجزکرن)",
+     "ku": "ژوورەکێ گرتن (حەجزکرن)",
      "kuLat": "Jûrekê grtn (hczkrn)",
      "de": "ein Zimmer reservieren",
      "deHint": "ئاین تسیمەر رێزێرڤیرن",
@@ -14687,7 +14687,7 @@
        "reserviert",
        "Reserve"
       ],
-      "ku": "ئەز دڤێم ژوورەکا دوو کەسی بگرم."
+      "ku": "من دڤێت ژوورەکا دوو کەسی بگرم."
      }
     },
     {
@@ -14725,7 +14725,7 @@
     "titleKu": "سالۆخ بێ ئارتیکل · ژ … ڤە · بێ",
     "titleDe": "Adjektiv ohne Artikel · von … an · ohne",
     "lines": [
-     "بێ ئارتیکل، سالۆخ دوماهیکا ئارتیکلی وەردگریت: frische Luft. «von … an» = ژ … ڤە. «ohne» + Akkusativ = بێ.",
+     "بێ ئارتیکل، سالۆخ دووماهیکا ئارتیکلی وەردگریت: frische Luft. «von … an» = ژ … ڤە. «ohne» + Akkusativ = بێ.",
      "Hier gibt es leckeres Essen und kaltes Wasser. — ل ڤێرێ خوارنا ب تام و ئاڤا سار هەیە.",
      "Von Juni an arbeite ich in Berlin. — ژ حوزەیرانێ ڤە ئەز ل بەرلین کار دکەم."
     ],
@@ -14802,7 +14802,7 @@
     },
     {
      "id": "b12_19",
-     "ku": "دەرەنگ کەفتن",
+     "ku": "درەنگ کەفتن",
      "kuLat": "Dereng keftn",
      "de": "die Verspätung",
      "deHint": "دی فێرشپێتونگ",
@@ -14816,7 +14816,7 @@
        "Verletzung",
        "Vorspeise"
       ],
-      "ku": "فڕین دوو دەمژمێران دەرەنگ کەفتییە."
+      "ku": "فڕین دوو دەمژمێران درەنگ کەفتییە."
      }
     },
     {
@@ -14959,7 +14959,7 @@
     },
     {
      "id": "b12_29",
-     "ku": "ئەز دڤێم گازندێ بکەم.",
+     "ku": "من دڤێت گازندێ بکەم.",
      "kuLat": "Ez dvêm gazndê bkem.",
      "de": "Ich möchte mich beschweren.",
      "deHint": "ئیش مۆشتە میش بەشڤێرن",
@@ -15043,7 +15043,7 @@
        "öffnet",
        "eröffnet"
       ],
-      "ku": "ئەز دڤێم حسابەکێ ڤەکەم."
+      "ku": "من دڤێت حسابەکێ ڤەکەم."
      }
     },
     {
@@ -15058,8 +15058,8 @@
     },
     {
      "id": "b13_03",
-     "ku": "پارە دەرێخستن ژ حسابێ",
-     "kuLat": "Pare derêxstn j hsabê",
+     "ku": "پارە دەرێخستن ژ هەژمارێ",
+     "kuLat": "Pare derêxstn j hejmarê",
      "de": "Geld abheben",
      "deHint": "گێلت ئاپهێبن",
      "en": "to withdraw money",
@@ -15106,8 +15106,8 @@
     },
     {
      "id": "b13_06",
-     "ku": "کەشفا حسابێ",
-     "kuLat": "Keşfa hsabê",
+     "ku": "کەشفا هەژمارێ",
+     "kuLat": "Keşfa hejmarê",
      "de": "der Kontoauszug",
      "deHint": "دێر کۆنتۆئاوستسووگ",
      "en": "the bank statement",
@@ -15139,9 +15139,9 @@
     "titleKu": "پرسیارێن نەراستەوخۆ",
     "titleDe": "Indirekte Fragen: ob, wo, wann, wie …",
     "lines": [
-     "پشتی «هوین دزانن …؟»: پەیڤا پرسیارێ (wo, wann …) یان «ob» (بۆ پرسیارا بەلێ/نە)، کار ل دوماهیێ.",
+     "پشتی «هوین دزانن …؟»: پەیڤا پرسیارێ (wo, wann …) یان «ob» (بۆ پرسیارا بەلێ/نە)، کار ل دووماهیێ.",
      "Können Sie mir sagen, wie spät es ist? — هوین دشێن بێژنە من کا دەمژمێر چەندە؟",
-     "Ich weiß nicht, ob ich morgen komme. — ئەز نزانم کا سبەی دێ هێم یان نە."
+     "Ich weiß nicht, ob ich morgen komme. — ئەز نزانم کا سوبەهی دێ هێم یان نە."
     ],
     "table": [
      [
@@ -15408,7 +15408,7 @@
     },
     {
      "id": "b13_20",
-     "ku": "دزانی کا دووکان ئەڤرۆ ڤەکرییە؟",
+     "ku": "دزانی کا دکان ئەڤرۆ ڤەکرییە؟",
      "kuLat": "Dzanî ka dûkan evro vekrîye?",
      "de": "Weißt du, ob der Laden heute offen ist?",
      "deHint": "ڤایست دوو، ئۆپ دێر لادن هۆیتە ئۆفن ئیست",
@@ -15418,7 +15418,7 @@
     },
     {
      "id": "b13_21",
-     "ku": "ئەز پسیار دکەم کا ئەڤە ب چەندە.",
+     "ku": "ئەز پرسیار دکەم کا ئەڤە ب چەندە.",
      "kuLat": "Ez psyar dkem ka eve b çende.",
      "de": "Ich frage, wie viel das kostet.",
      "deHint": "ئیش فراگە، ڤی فیل داس کۆستەت",
@@ -15428,7 +15428,7 @@
     },
     {
      "id": "b13_22",
-     "ku": "تو دشێی بێژیە من کا کێ ئەڤە کر؟",
+     "ku": "تو دشێی بێژییە من کا کێ ئەڤە کر؟",
      "kuLat": "Tu dşêy bêjye mn ka kê eve kr?",
      "de": "Kannst du mir sagen, wer das gemacht hat?",
      "deHint": "کانست دوو میر زاگن، ڤێر داس گەماخت هات",
@@ -15508,7 +15508,7 @@
     },
     {
      "id": "b13_27",
-     "ku": "ئەم خانی ددەینە بۆیاغکرن.",
+     "ku": "ئەم خانی ددەینە بۆیاخکرن.",
      "kuLat": "Em xanî ddeyne boyaxkrn.",
      "de": "Wir lassen die Wohnung streichen.",
      "deHint": "ڤیر لاسن دی ڤۆنونگ شترایشن",
@@ -15547,7 +15547,7 @@
     },
     {
      "id": "b13_30",
-     "ku": "من جلک دانا شویشتنا وشک.",
+     "ku": "من فیستان دا هشکشویێ.",
      "kuLat": "Mn clk dana şuîştna wşk.",
      "de": "Ich habe das Kleid reinigen lassen.",
      "deHint": "ئیش هابە داس کلایت راینیگن لاسن",
@@ -15642,7 +15642,7 @@
        "gebaut",
        "gebracht"
       ],
-      "ku": "ئەز ل ساڵا ١٩٩٨ ل زاخۆ ژ دایک بوویمە."
+      "ku": "ئەز ل سالا ١٩٩٨ ل زاخۆ ژدایک بوویمە."
      }
     },
     {
@@ -15777,7 +15777,7 @@
     },
     {
      "id": "b14_10",
-     "ku": "بەرێ تەلەفزیۆن ل نک مە نەبوو.",
+     "ku": "بەرێ تەلەڤزیۆن ل نک مە نەبوو.",
      "kuLat": "Berê telefzyon l nk me nebû.",
      "de": "Früher hatten wir keinen Fernseher.",
      "deHint": "فریوەر هاتن ڤیر کاینن فێرنزێەر",
@@ -15791,7 +15791,7 @@
        "haben",
        "hätten"
       ],
-      "ku": "بەرێ تەلەفزیۆن ل نک مە نەبوو."
+      "ku": "بەرێ تەلەڤزیۆن ل نک مە نەبوو."
      }
     },
     {
@@ -15834,7 +15834,7 @@
     },
     {
      "id": "b14_13",
-     "ku": "ل ١٨ سالیێ من مۆلەتا لێخوڕینێ وەرگرت.",
+     "ku": "ل ١٨ سالیێ من مۆلەتا هاژۆتنێ وەرگرت.",
      "kuLat": "L ١٨ salyê mn moleta lêxurînê wergrt.",
      "de": "Mit 18 habe ich den Führerschein gemacht.",
      "deHint": "میت ئاختسێن هابە ئیش دێن فیورەرشاین گەماخت",
@@ -15874,10 +15874,10 @@
     }
    ],
    "grammar": {
-    "titleKu": "دووبارەکرن: رستەیێن لاوەکی",
+    "titleKu": "دووبارەکرن: رستێن لاوەکی",
     "titleDe": "Wiederholung: Nebensätze (weil, dass, wenn, ob)",
     "lines": [
-     "د رستەیێن ب weil, dass, wenn, ob و پەیڤێن W دا، کار ل دوماهیێ یە.",
+     "د رستێن ب weil, dass, wenn, ob و پەیڤێن W دا، کار ل دووماهیێ یە.",
      "Ich bleibe zu Hause, weil ich krank bin. — ئەز ل مال دمینم، چونکی نەساخم.",
      "Ich glaube, dass sie recht hat. — ئەز هزر دکەم کو ئەو ل سەر حەقە."
     ],
@@ -15916,13 +15916,13 @@
    "only": "de",
    "icon": "flag",
    "color": "#8E6CC8",
-   "titleKu": "پلانێن پاشەڕۆژێ",
+   "titleKu": "پلانێن پاشەرۆژێ",
    "titleDe": "Zukunftspläne",
    "titleEn": "Plans for the future",
    "concepts": [
     {
      "id": "b14_17",
-     "ku": "پاشی ئەز دڤێم مالباتەکێ پێکبینم.",
+     "ku": "پاشی من دڤێت مالباتەکێ پێکبینم.",
      "kuLat": "Paşî ez dvêm malbatekê pêkbînm.",
      "de": "Ich möchte später eine Familie gründen.",
      "deHint": "ئیش مۆشتە شپێتەر ئاینە فامیلیە گریوندن",
@@ -15936,7 +15936,7 @@
        "grünen",
        "gründet"
       ],
-      "ku": "پاشی ئەز دڤێم مالباتەکێ پێکبینم."
+      "ku": "پاشی من دڤێت مالباتەکێ پێکبینم."
      }
     },
     {
@@ -15960,7 +15960,7 @@
     },
     {
      "id": "b14_19",
-     "ku": "پشتی پێنج سالان من دڤێت دووکانەکا خۆ هەبیت.",
+     "ku": "پشتی پێنج سالان من دڤێت دکانەکا خۆ هەبیت.",
      "kuLat": "Pştî pênc salan mn dvêt dûkaneka xo hebît.",
      "de": "In fünf Jahren würde ich gern ein eigenes Geschäft haben.",
      "deHint": "ئین فیونف یارن ڤوردە ئیش گێرن ئاین ئایگنەس گەشێفت هابن",
@@ -16009,7 +16009,7 @@
     },
     {
      "id": "b14_23",
-     "ku": "پاشەڕۆژ",
+     "ku": "پاشەرۆژ",
      "kuLat": "Paşeroj",
      "de": "die Zukunft",
      "deHint": "دی تسووکونفت",
@@ -16194,13 +16194,13 @@
       "id": "dl1_1",
       "who": "Lehrerin",
       "de": "Guten Tag! Ich bin Frau Weber. Und wie heißen Sie?",
-      "ku": "رۆژ باش! ئەز خاتوو ڤێبەرم. و ناڤێ هەوە چییە؟"
+      "ku": "رۆژ باش! ئەز خاتوون ڤێبەرم. و ناڤێ هەوە چییە؟"
      },
      {
       "id": "dl1_2",
       "who": "Safin",
       "de": "Ich heiße Safin Nerweyi.",
-      "ku": "ناڤێ من سەفین نێروەیی یە."
+      "ku": "ناڤێ من سەفین نێروەییە."
      },
      {
       "id": "dl1_3",
@@ -16260,7 +16260,7 @@
       "id": "dl2_3",
       "who": "Avin",
       "de": "Auch gut. Wer ist das auf dem Foto?",
-      "ku": "ئەز ژی باشم. ئەڤە کێیە ل سەر وێنەی؟"
+      "ku": "ئەز ژی باشم. ئەڤە کییە ل سەر وێنەی؟"
      },
      {
       "id": "dl2_4",
@@ -16272,7 +16272,7 @@
       "id": "dl2_5",
       "who": "Avin",
       "de": "Und wer ist das?",
-      "ku": "و ئەڤە کێیە؟"
+      "ku": "و ئەڤە کییە؟"
      },
      {
       "id": "dl2_6",
@@ -16290,7 +16290,7 @@
    "titleEn": "Food and drink",
    "color": "#FF9600",
    "dialog": {
-    "titleKu": "ل سووپەرمارکێتێ",
+    "titleKu": "ل سوپەرمارکێتێ",
     "lines": [
      {
       "id": "dl3_1",
@@ -16398,7 +16398,7 @@
       "id": "dl5_2",
       "who": "Dilin",
       "de": "Um halb sieben. Dann frühstücke ich.",
-      "ku": "ل شەش و نیڤێ. پاشان تێشتێ دخۆم."
+      "ku": "ل شەش و نیڤێ. پاشی تێشتێ دخۆم."
      },
      {
       "id": "dl5_3",
@@ -16410,7 +16410,7 @@
       "id": "dl5_4",
       "who": "Dilin",
       "de": "Um neun. Von Montag bis Freitag.",
-      "ku": "ل نەهێ. ژ دووشەمبێ هەتا ئەینیێ."
+      "ku": "ل نەهێ. ژ دووشەمبیێ هەتا ئەینیێ."
      },
      {
       "id": "dl5_5",
@@ -16422,7 +16422,7 @@
       "id": "dl5_6",
       "who": "Dilin",
       "de": "Ich koche und sehe ein bisschen fern.",
-      "ku": "ئەز خوارنێ چێدکەم و هندەکێ تەماشەی تەلەفزیۆنێ دکەم."
+      "ku": "ئەز خوارنێ چێدکەم و هندەکێ سەحدکەمە تەلەڤزیۆنێ."
      }
     ]
    }
@@ -16458,19 +16458,19 @@
       "id": "dl6_4",
       "who": "Poya",
       "de": "Nein, ich schwimme nicht gern. Ich fahre lieber Fahrrad.",
-      "ku": "نە، ئەز حەز ژ مەلەڤانیێ ناکەم. پتر حەز ژ پاسکیلێ دکەم."
+      "ku": "نە، ئەز حەز ژ مەلەڤانیێ ناکەم. پتر حەز ژ پایسکلێ دکەم."
      },
      {
       "id": "dl6_5",
       "who": "Mina",
       "de": "Okay. Und danach essen wir eine Bratwurst?",
-      "ku": "باشە. و پاشان سۆسیسەکێ بخۆین؟"
+      "ku": "باشە. و پاشی سۆسیسەکێ بخۆین؟"
      },
      {
       "id": "dl6_6",
       "who": "Poya",
       "de": "Gute Idee!",
-      "ku": "بیرەکا باشە!"
+      "ku": "هزرەکا باشە!"
      }
     ]
    }
@@ -16482,13 +16482,13 @@
    "titleEn": "Lifelong learning",
    "color": "#A560E8",
    "dialog": {
-    "titleKu": "دویماهیا حەفتیێ",
+    "titleKu": "دووماهیا حەفتیێ",
     "lines": [
      {
       "id": "dl7_1",
       "who": "Dilin",
       "de": "Was hast du am Wochenende gemacht?",
-      "ku": "تە ل دویماهیا حەفتیێ چ کر؟"
+      "ku": "تە ل دووماهیا حەفتیێ چ کر؟"
      },
      {
       "id": "dl7_2",
@@ -16530,13 +16530,13 @@
       "id": "dl8_1",
       "who": "Herr Koch",
       "de": "Was sind Sie von Beruf, Frau Samad?",
-      "ku": "خاتوو سەمەد، کارێ هەوە چییە؟"
+      "ku": "خاتوون سەمەد، کارێ هەوە چییە؟"
      },
      {
       "id": "dl8_2",
       "who": "Frau Samad",
       "de": "Ich bin Krankenschwester. Ich arbeite seit drei Jahren im Krankenhaus.",
-      "ku": "ئەز پەرستارم. سێ سالە ئەز ل نەخۆشخانێ کار دکەم."
+      "ku": "ئەز پەرستیارم. سێ سالە ئەز ل نەخۆشخانێ کار دکەم."
      },
      {
       "id": "dl8_3",
@@ -16578,7 +16578,7 @@
       "id": "dl9_1",
       "who": "Gast",
       "de": "Guten Abend! Ich habe ein Zimmer reserviert. Mein Name ist Nerweyi.",
-      "ku": "ئێڤار باش! من ژوورەک گرتییە. ناڤێ من نێروەیی یە."
+      "ku": "ئێڤار باش! من ژوورەک گرتییە. ناڤێ من نێروەییە."
      },
      {
       "id": "dl9_2",
@@ -16602,7 +16602,7 @@
       "id": "dl9_5",
       "who": "Gast",
       "de": "Wo ist der Aufzug?",
-      "ku": "ئاسانسۆر ل کیرێیە؟"
+      "ku": "ئاسانسۆر ل کیڤەیە؟"
      },
      {
       "id": "dl9_6",
@@ -16656,7 +16656,7 @@
       "id": "dl10_6",
       "who": "Patient",
       "de": "Danke, Frau Doktor.",
-      "ku": "سوپاس، خاتوو دکتۆر."
+      "ku": "سوپاس، خاتوون دکتۆر."
      },
      {
       "id": "dl10_7",
@@ -16686,7 +16686,7 @@
       "id": "dl11_2",
       "who": "Frau",
       "de": "Gehen Sie geradeaus bis zur Ampel. Dann rechts.",
-      "ku": "راستەوخۆ هەتا گلۆپا هاتوچۆیێ بچن. پاشان ل راستێ."
+      "ku": "سەراست هەتا گلۆپا هاتوچۆیێ بچن. پاشی ل راستێ."
      },
      {
       "id": "dl11_3",
@@ -16698,19 +16698,19 @@
       "id": "dl11_4",
       "who": "Frau",
       "de": "Nein, nur fünf Minuten zu Fuß. Die Apotheke ist neben der Bank.",
-      "ku": "نە، تنێ پێنج خولەک ب پیان. دەرمانخانە ل تەنشتا بانکێ یە."
+      "ku": "نە، تنێ پێنج خولەک ب پێیان. دەرمانخانە ل تەنشتا بانکێ یە."
      },
      {
       "id": "dl11_5",
       "who": "Tourist",
       "de": "Und wo fährt der Bus zum Bahnhof?",
-      "ku": "و پاسا وێستگەهێ ل کیرێ دچیت؟"
+      "ku": "و پاسا وێستگەهێ ل کیڤە دچیت؟"
      },
      {
       "id": "dl11_6",
       "who": "Frau",
       "de": "Die Haltestelle ist dort, vor dem Supermarkt.",
-      "ku": "وێستگەها پاسێ ل وێرێیە، ل بەر سووپەرمارکێتێ."
+      "ku": "وێستگەها پاسێ ل وێرێیە، ل بەر سوپەرمارکێتێ."
      }
     ]
    }
@@ -16770,13 +16770,13 @@
    "titleEn": "New clothes",
    "color": "#CE82FF",
    "dialog": {
-    "titleKu": "ل دوکانا جلان",
+    "titleKu": "ل دکانا جلان",
     "lines": [
      {
       "id": "dl13_1",
       "who": "Dilin",
       "de": "Sieh mal, die Jacke da! Die ist super!",
-      "ku": "بەرێخۆ بدە، ئەو جاکێتە! گەلەک جوانە!"
+      "ku": "بەرێخۆ بدە، ئەو چاکێتە! گەلەک جوانە!"
      },
      {
       "id": "dl13_2",
@@ -16824,7 +16824,7 @@
       "id": "dl14_1",
       "who": "Dilhin",
       "de": "Hallo Huda! Am Samstag werde ich 30. Ich lade dich zu meiner Party ein!",
-      "ku": "سلاڤ هوودا! شەمبیێ ئەز دبمە ٣٠ سالی. ئەز تە بۆ ئاهەنگا خۆ بانگهێشت دکەم!"
+      "ku": "سلاڤ هودا! شەمبیێ ئەز دبمە ٣٠ سالی. ئەز تە بۆ ئاهەنگا خۆ بانگهێشت دکەم!"
      },
      {
       "id": "dl14_2",
@@ -16848,7 +16848,7 @@
       "id": "dl14_5",
       "who": "Dilhin",
       "de": "Vielleicht einen Salat?",
-      "ku": "بەلکی زەڵاتەکێ؟"
+      "ku": "بەلکی زەلاتەکێ؟"
      },
      {
       "id": "dl14_6",
@@ -16968,13 +16968,13 @@
       "id": "dl16_7",
       "who": "Frau Berger",
       "de": "Und nach zehn Uhr ist hier Ruhe.",
-      "ku": "و پشتی دەمژمێر دەهـ ل ڤێرێ ئارامی یە."
+      "ku": "و پشتی دەمژمێر دەه ل ڤێرێ ئارامییە."
      },
      {
       "id": "dl16_8",
       "who": "Sherwan",
       "de": "Natürlich. Ich mache keine laute Musik.",
-      "ku": "هەلبەت. ئەز مۆسیقایا ب دەنگ لێنادەم."
+      "ku": "هەلبەت. ئەز موزیکا ب دەنگ لێنادەم."
      }
     ]
    }
@@ -16998,7 +16998,7 @@
       "id": "dl17_2",
       "who": "Huda",
       "de": "Ja. Als Vorspeise hätte ich gern einen Salat.",
-      "ku": "بەلێ. وەکی خوارنا دەستپێکێ ئەز سەلاتەکێ دخوازم."
+      "ku": "بەلێ. وەکی خوارنا دەستپێکێ ئەز زەلاتەکێ دخوازم."
      },
      {
       "id": "dl17_3",
@@ -17016,7 +17016,7 @@
       "id": "dl17_5",
       "who": "Huda",
       "de": "Das Gemüse mit Reis, bitte. Ich esse kein Fleisch.",
-      "ku": "سەوزە دگەل برنجی، هیڤییە. ئەز گۆشتی ناخۆم."
+      "ku": "کەسکە دگەل برنجی، هیڤییە. ئەز گۆشتی ناخۆم."
      },
      {
       "id": "dl17_6",
@@ -17052,13 +17052,13 @@
       "id": "dl18_1",
       "who": "Frau Koçer",
       "de": "Firma Weigand, guten Tag. Sie sprechen mit Frau Koçer.",
-      "ku": "کۆمپانیا ڤایگاند، رۆژ باش. هوین دگەل خاتوو کۆچەر دئاخڤن."
+      "ku": "کۆمپانیا ڤایگاند، رۆژ باش. هوین دگەل خاتوون کۆچەر دئاخڤن."
      },
      {
       "id": "dl18_2",
       "who": "Herr Duski",
       "de": "Guten Tag, hier ist Duski. Kann ich bitte mit Herrn Schulz sprechen?",
-      "ku": "رۆژ باش، ئەز دۆسکیمە. دشێم دگەل کاک شولتس باخڤم؟"
+      "ku": "رۆژ باش، ئەز دۆسکیمە. دشێم دگەل کاک شولتس بئاخڤم؟"
      },
      {
       "id": "dl18_3",
@@ -17070,7 +17070,7 @@
       "id": "dl18_4",
       "who": "Herr Duski",
       "de": "Ja, bitte. Mein Paket ist noch nicht angekommen.",
-      "ku": "بەلێ، هیڤییە. پاکەتا من هێشتا نەگەهشتییە."
+      "ku": "بەلێ، هیڤییە. پاکێتا من هێشتا نەگەهشتییە."
      },
      {
       "id": "dl18_5",
@@ -17118,13 +17118,13 @@
       "id": "dl19_2",
       "who": "Max",
       "de": "Ja, heute ist mein erstes Training. Ich bin ein bisschen nervös.",
-      "ku": "بەلێ، ئەڤرۆ راهێنانا من یا ئێکێ یە. ئەز هندەکێ نیگەرانم."
+      "ku": "بەلێ، ئەڤرۆ راهێنانا من یا ئێکێ یە. ئەز پیچەکێ ب ترسم."
      },
      {
       "id": "dl19_3",
       "who": "Dilhin",
       "de": "Keine Sorge! Interessierst du dich schon lange für Volleyball?",
-      "ku": "نە ترسە! ژ مێژە تو حەز ژ ڤۆلیبۆلێ دکەی؟"
+      "ku": "نەترسە! ژ مێژە تو حەز ژ ڤۆلیبۆلێ دکەی؟"
      },
      {
       "id": "dl19_4",
@@ -17136,19 +17136,19 @@
       "id": "dl19_5",
       "who": "Dilhin",
       "de": "Dann solltest du dich am Anfang nicht zu viel bewegen.",
-      "ku": "هنگی باشترە ل دەستپێکێ تو خۆ زێدە نەوەستینی."
+      "ku": "هنگێ باشترە ل دەستپێکێ تو خۆ زێدە نەوەستینی."
      },
      {
       "id": "dl19_6",
       "who": "Max",
       "de": "Gute Idee. Wann trefft ihr euch normalerweise?",
-      "ku": "بیرەکا باشە. هوین ب ئاسایی کەنگی ئێک دبینن؟"
+      "ku": "هزرەکا باشە. هوین ب ئاسایی کەنگی ئێک دبینن؟"
      },
      {
       "id": "dl19_7",
       "who": "Dilhin",
       "de": "Dienstags und donnerstags um sieben. Ich freue mich auf das Spiel am Samstag!",
-      "ku": "سێشەمب و پێنجشەمبیان دەمژمێر حەفت. ئەز ب هیڤیا یاریا شەمبیێ مە!"
+      "ku": "سێشەمبی و پێنجشەمبیان دەمژمێر حەفت. ئەز ب هیڤیا یاریا شەمبیێ مە!"
      },
      {
       "id": "dl19_8",
@@ -17172,13 +17172,13 @@
       "id": "dl20_1",
       "who": "Frau Neumann",
       "de": "Guten Tag, Frau Duski. Bitte setzen Sie sich.",
-      "ku": "رۆژ باش، خاتوو دۆسکی. هیڤییە روینن."
+      "ku": "رۆژ باش، خاتوون دۆسکی. هیڤییە روونن."
      },
      {
       "id": "dl20_2",
       "who": "Huda",
       "de": "Danke. Ich freue mich, dass ich hier sein darf.",
-      "ku": "سوپاس. ئەز دلخۆشم کو ئەز دشێم ل ڤێرێ بم."
+      "ku": "سوپاس. ئەز کەیفخۆشم کو ئەز دشێم ل ڤێرێ بم."
      },
      {
       "id": "dl20_3",
@@ -17244,7 +17244,7 @@
       "id": "dl21_3",
       "who": "Huda",
       "de": "Gute Idee! Und ich backe ihr eine Torte.",
-      "ku": "بیرەکا باشە! و ئەز دێ کێکەکێ بۆ چێکەم."
+      "ku": "هزرەکا باشە! و ئەز دێ کێکەکێ بۆ چێکەم."
      },
      {
       "id": "dl21_4",
@@ -17274,19 +17274,19 @@
       "id": "dl21_8",
       "who": "Sherwan",
       "de": "Super. Mama freut sich bestimmt!",
-      "ku": "گەلەک باشە. دایک هەلبەت دێ دلخۆش بیت!"
+      "ku": "گەلەک باشە. دایک هەلبەت دێ کەیفخۆش بیت!"
      }
     ]
    }
   },
   {
    "n": 22,
-   "titleKu": "دوماهیا حەفتیێ",
+   "titleKu": "دووماهیا حەفتیێ",
    "titleDe": "Am Wochenende",
    "titleEn": "At the weekend",
    "color": "#5C7FC4",
    "dialog": {
-    "titleKu": "پلانا دوماهیا حەفتیێ",
+    "titleKu": "پلانا دووماهیا حەفتیێ",
     "lines": [
      {
       "id": "dl22_1",
@@ -17310,13 +17310,13 @@
       "id": "dl22_4",
       "who": "Lana",
       "de": "Ein Konzert? Das wäre toll! Was für Musik?",
-      "ku": "کۆنسێرت؟ دێ گەلەک خۆش بیت! کیژ مۆسیقا؟"
+      "ku": "کۆنسێرت؟ دێ گەلەک خۆش بیت! کیژ موزیک؟"
      },
      {
       "id": "dl22_5",
       "who": "Metin",
       "de": "Kurdische Musik im Park. Der Eintritt ist frei.",
-      "ku": "مۆسیقا کوردی ل پارکێ. چوونەژوور ب بێ پارە یە."
+      "ku": "موزیک کوردی ل پارکێ. چوونەژوور بێ پارە یە."
      },
      {
       "id": "dl22_6",
@@ -17328,7 +17328,7 @@
       "id": "dl22_7",
       "who": "Metin",
       "de": "Ich gehe trotzdem hin. Wir könnten einen Schirm mitnehmen.",
-      "ku": "ئەز دیسا ژی دچم. ئەم دشێین سیبەرەکێ دگەل خۆ ببەین."
+      "ku": "ئەز دیسا ژی دچم. ئەم دشێین سیوانەکێ دگەل خۆ ببەین."
      },
      {
       "id": "dl22_8",
@@ -17346,7 +17346,7 @@
    "titleEn": "My things",
    "color": "#7FA650",
    "dialog": {
-    "titleKu": "ل فرۆشگەها ئەلێکترۆنیکێ",
+    "titleKu": "ل دکانا ئەلێکترۆنیکێ",
     "lines": [
      {
       "id": "dl23_1",
@@ -17358,7 +17358,7 @@
       "id": "dl23_2",
       "who": "Dilhin",
       "de": "Ja, ich suche eine neue Kamera. Meine alte ist kaputt.",
-      "ku": "بەلێ، ئەز ل کامێرایەکا نوو دگەڕێم. یا من یا کەڤن خراب بوو."
+      "ku": "بەلێ، ئەز ل کامیرایەکا نوو دگەڕم. یا من یا کەڤن خراب بوو."
      },
      {
       "id": "dl23_3",
@@ -17382,13 +17382,13 @@
       "id": "dl23_6",
       "who": "Dilhin",
       "de": "Hm. Ich möchte eine praktische Kamera für die Reise.",
-      "ku": "هم. من کامێرایەکا ب کێر هاتی بۆ گەشتێ دڤێت."
+      "ku": "هم. من کامیرایەکا ب کێر هاتی بۆ گەشتێ دڤێت."
      },
      {
       "id": "dl23_7",
       "who": "Verkäufer",
       "de": "Dann nehmen Sie die kleine. Sie ist fast so gut wie die große.",
-      "ku": "هنگی یا بچووک ببەن. هۆسا وەکی یا مەزن باشە."
+      "ku": "هنگێ یا بچووک ببەن. هندی یا مەزن یا باشە."
      },
      {
       "id": "dl23_8",
@@ -17424,7 +17424,7 @@
       "id": "dl24_3",
       "who": "Safin",
       "de": "Der Akku lädt nicht mehr, und der Bildschirm bleibt schwarz.",
-      "ku": "پاتری ئیدی شەحن نابیت، و شاشە رەش دمینیت."
+      "ku": "پاتری ئێدی شەحن نابیت، و شاشە رەش دمینیت."
      },
      {
       "id": "dl24_4",
@@ -17478,7 +17478,7 @@
       "id": "dl25_2",
       "who": "Frau",
       "de": "Das ist nicht weit. Gehen Sie hier geradeaus bis zur Ampel.",
-      "ku": "نە دویرە. ل ڤێرێ راست بچن هەتا گلۆپا ترافیکێ."
+      "ku": "دوور نینە. ل ڤێرێ راست بچن هەتا گلۆپا ترافیکێ."
      },
      {
       "id": "dl25_3",
@@ -17502,19 +17502,19 @@
       "id": "dl25_6",
       "who": "Frau",
       "de": "Ja, das ist der kürzeste Weg. Das Museum ist gegenüber vom Rathaus.",
-      "ku": "بەلێ، ئەڤە رێکا هەری کورتە. مۆزەخانە بەرانبەر شارەوانیێ یە."
+      "ku": "بەلێ، ئەڤە رێکا هەرە کورتە. مۆزەخانە بەرانبەر شارەوانیێ یە."
      },
      {
       "id": "dl25_7",
       "who": "Tourist",
       "de": "Vielen Dank! Ich habe mich total verlaufen, deshalb frage ich.",
-      "ku": "گەلەک سوپاس! من رێک بەرزە کربوو، لەوما من پسیار کر."
+      "ku": "گەلەک سوپاس! من رێک بەرزە کربوو، لەوما من پرسیار کر."
      },
      {
       "id": "dl25_8",
       "who": "Frau",
       "de": "Kein Problem. Viel Spaß im Museum!",
-      "ku": "چ کێشە نینە. ل مۆزەخانێ خۆش ببیت!"
+      "ku": "چ کێشە نینە. ل مۆزەخانێ خۆشیێ ببینە!"
      }
     ]
    }
@@ -17556,7 +17556,7 @@
       "id": "dl26_5",
       "who": "Gast",
       "de": "Gut. Und gibt es kostenloses WLAN?",
-      "ku": "باشە. و ئەرێ وایفایا ب بێ پارە هەیە؟"
+      "ku": "باشە. و ئەرێ وایفایا بێ پارە هەیە؟"
      },
      {
       "id": "dl26_6",
@@ -17592,7 +17592,7 @@
       "id": "dl27_1",
       "who": "Kundin",
       "de": "Guten Tag. Ich möchte ein Konto eröffnen.",
-      "ku": "رۆژ باش. ئەز دڤێم حسابەکێ ڤەکەم."
+      "ku": "رۆژ باش. من دڤێت حسابەکێ ڤەکەم."
      },
      {
       "id": "dl27_2",
@@ -17604,13 +17604,13 @@
       "id": "dl27_3",
       "who": "Kundin",
       "de": "Ja, hier. Können Sie mir sagen, ob das Konto etwas kostet?",
-      "ku": "بەلێ، ئەڤە. هوین دشێن بێژنە من کا حساب پارە دڤێت؟"
+      "ku": "بەلێ، ئەڤە. هوین دشێن بێژنە من کا هەژمار پارە دڤێت؟"
      },
      {
       "id": "dl27_4",
       "who": "Bankberater",
       "de": "Für Studenten ist es kostenlos. Sie bekommen auch eine Karte.",
-      "ku": "بۆ قوتابیان ب بێ پارە یە. هوین کارتەکێ ژی وەردگرن."
+      "ku": "بۆ قوتابیان بێ پارە یە. هوین کارتەکێ ژی وەردگرن."
      },
      {
       "id": "dl27_5",
@@ -17688,7 +17688,7 @@
       "id": "dl28_7",
       "who": "Oma",
       "de": "Mit zwanzig, auf einer Hochzeit. Ein Jahr später haben wir geheiratet.",
-      "ku": "ل بیست سالیێ، ل داوەتەکێ. سالەک پاشی مە زەواج کر."
+      "ku": "ل بیست سالیێ، ل داوەتەکێ. سالەک پاشی مە داوەت کر."
      },
      {
       "id": "dl28_8",

@@ -77,7 +77,7 @@ class MascotChar {
   static MascotChar byId(String? id) =>
       everyone.firstWhere((c) => c.id == id, orElse: () => hawraz);
 
-  /// کاراکتەرێ بکارهێنەری: یێ وی هەلبژارتی، یان ل دویف ڕەگەزی
+  /// کاراکتەرێ بکارهێنەری: یێ وی هەلبژارتی، یان ل دویف رەگەزی
   static MascotChar forUser() {
     final id = ProgressService.instance.mascotId;
     if (id != null && Pro.char(id)) return byId(id);
@@ -89,7 +89,7 @@ class MascotChar {
   };
   static bool _isFemale(String who) => _female.contains(who) || who.startsWith('Frau') || CastStore.isFemaleName(who);
 
-  /// بۆ دیالۆگان: هەر ئاخفتنکەرەکی کاراکتەرەکێ جودا ل دویف ڕەگەزی
+  /// بۆ دیالۆگان: هەر ئاخفتنکەرەکی کاراکتەرەکێ جودا ل دویف رەگەزی
   static Map<String, MascotChar> castFor(List<String> speakers) {
     final extra = [for (final c in values) if (c.custom) c];
     final men = [
@@ -126,10 +126,10 @@ String randomPraise() => _praise[Random().nextInt(_praise.length)];
 String randomComfort() => _comfort[Random().nextInt(_comfort.length)];
 
 /// 🎭 کاریکاتێرێ زیندی (تنێ وێنە، بێ بالۆن)
-/// 🦜 پیکۆ د جهێ کاراکتەری دا (وانە، ئەنجام، ئاگر …). ل ڕێکخستنێ دهێتە گرتن/ڤەکرن.
+/// 🦜 پیکۆ د جهێ کاراکتەری دا (وانە، ئەنجام، ئاگر …). ل رێکخستنێ دهێتە گرتن/ڤەکرن.
 bool get pikoOn => ProgressService.instance.piko;
 
-/// پیکۆ ل دویف حالەتێ وانێ: پرسیار ➔ هیڤی (٥چ ➔ هزردکەت، ٣٥چ ➔ دنڤیت)، دروست ➔ بازدان، خەلەت ➔ خەمگین (٣ ل دویڤ ئێک ➔ گێژ)
+/// پیکۆ ل دویف حالەتێ وانێ: پرسیار ➔ هیڤی (٥چ ➔ هزردکەت، ٣٥چ ➔ دنڤیت)، دروست ➔ بازدان، خەلەت ➔ خەمگین (٣ ل دویف ئێک ➔ گێژ)
 class PikoMascot extends StatefulWidget {
   final MascotMood mood;
   final double height;
@@ -478,7 +478,7 @@ class _BubbleTail extends CustomPainter {
           ..color = border
           ..style = PaintingStyle.stroke
           ..strokeWidth = 2);
-    // ڕێکا هەڤبەش ب رەنگێ بالۆنێ دا خەت دیار نەبیت
+    // رێکا هەڤبەش ب رەنگێ بالۆنێ دا خەت دیار نەبیت
     canvas.drawRect(Rect.fromLTWH(rtl ? edge - 3 : edge, y - 7, 4, 14), Paint()..color = color);
   }
 

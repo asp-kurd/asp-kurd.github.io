@@ -31,11 +31,11 @@ class ProgressService extends ChangeNotifier {
   bool onboarded = false;
   int xp = 0;
   int streak = 0;
-  int combo = 0, bestCombo = 0; // ⚡ بەرسڤێن دروست ل دویڤ ئێک
+  int combo = 0, bestCombo = 0; // ⚡ بەرسڤێن دروست ل دویف ئێک
   (int, int)? streakEvent; // 🔥 ستریک ژ ٣ بوو ٤ ➔ شاشا ئاهەنگێ
   int hearts = maxHearts;
 
-  /// 🎁 دروست ل دویڤ ئێک د پرسیارێن وانان دا (٣ · ٥ · ١٠ · ٢٠ · ٢٥ ➔ دیاری، پاشی ژ سفرێ)
+  /// 🎁 دروست ل دویف ئێک د پرسیارێن وانان دا (٣ · ٥ · ١٠ · ٢٠ · ٢٥ ➔ دیاری، پاشی ژ سفرێ)
   int heartRun = 0;
   final List<bool?> _runKinds = []; // true = گوهداری · false = نڤیسین · null = یێن دی
   Set<String> completedUnits = {};
@@ -68,7 +68,7 @@ class ProgressService extends ChangeNotifier {
   // ⭐ ستێرێن یاریان: 'game|unitId' ➔ 0..3
   Map<String, int> stars = {};
 
-  // ⚙️ ڕێکخستن
+  // ⚙️ رێکخستن
   bool gameSounds = true;
   bool funnySounds = true;
 
@@ -243,7 +243,7 @@ class ProgressService extends ChangeNotifier {
 
   void _loadPair() {
     completedUnits = (_p.getStringList('done_$_pairKey') ?? []).toSet();
-    // ئینگلیزی: ئەلفوبێیا نوو ب ناڤێن جودا — یێن بەری نوکە تەمامکرین ب جهـ بینە
+    // ئینگلیزی: ئەلفوبێیا نوو ب ناڤێن جودا — یێن بەری نوکە تەمامکرین ب جه بینە
     if (targetLang == AppLanguage.english) {
       for (var k = 1; k <= 3; k++) {
         if (completedUnits.contains('unit_alpha$k')) completedUnits.add('unit_enalpha$k');
@@ -472,7 +472,7 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
-  // 🙊 «نوکە نەشێم باخڤم / گوهداریێ بکەم» — بۆ ٥ خولەکان ئەو پرسیار نائێن
+  // 🙊 «نوکە نەشێم بئاخڤم / گوهداریێ بکەم» — بۆ ٥ خولەکان ئەو پرسیار ناهێن
   static const voicePause = Duration(minutes: 5);
   DateTime? _noSpeakUntil, _noListenUntil;
   bool get speakPaused => _noSpeakUntil != null && DateTime.now().isBefore(_noSpeakUntil!);
@@ -747,7 +747,7 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
-  // ───────── ⚙️ ڕێکخستن ─────────
+  // ───────── ⚙️ رێکخستن ─────────
   Future<void> setGameSounds(bool v) async {
     gameSounds = v;
     await _p.setBool('set_sounds', v);

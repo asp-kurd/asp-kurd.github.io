@@ -109,7 +109,7 @@ class _CastAdminTabState extends State<CastAdminTab> {
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: BorderSide(color: AppColors.gold, width: 1.5)),
           child: ListTile(
             leading: const EmojiPic('🏆', size: 34),
-            title: const Text('پێشبینینا لیگا هەفتانە', style: TextStyle(fontWeight: FontWeight.w900)),
+            title: const Text('پێشبینینا لیگا حەفتیانە', style: TextStyle(fontWeight: FontWeight.w900)),
             subtitle: const Text('مەدال، نیشان، سەکۆ و ئاهەنگ — هێشتا بۆ فێرخوازان نینە'),
             trailing: const Icon(Icons.chevron_left_rounded),
             onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const LeaguePreviewScreen())),
@@ -461,7 +461,7 @@ class _CharEditScreenState extends State<CharEditScreen> {
               onChanged: (_) => setState(() {}),
               decoration: InputDecoration(
                 labelText: 'ناڤێ کاراکتەری',
-                hintText: isNew ? 'بۆ نموونە: ڕێباز' : widget.char!.baseName,
+                hintText: isNew ? 'بۆ نموونە: رێباز' : widget.char!.baseName,
                 filled: true,
                 fillColor: AppColors.card,
                 border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
@@ -470,7 +470,7 @@ class _CharEditScreenState extends State<CharEditScreen> {
             if (isCustom) ...[
               const SizedBox(height: 10),
               Row(children: [
-                const Text('ڕەگەز:', style: TextStyle(fontWeight: FontWeight.bold)),
+                const Text('رەگەز:', style: TextStyle(fontWeight: FontWeight.bold)),
                 const SizedBox(width: 10),
                 ChoiceChip(label: const Text('👨 کوڕ'), selected: gender == 'm', onSelected: (_) => setState(() => gender = 'm')),
                 const SizedBox(width: 8),

@@ -12,7 +12,7 @@ import 'progress_service.dart';
 /// 🪙 خەلات: دینار، بووست (XP ×٢/×٣)، و پاراستنا Streak (قەشا)
 /// - ١٠٠ دینار دیاریا دەستپێکێ
 /// - دەستکەفت ➔ ٥ / ١٠ / ١٥ دینار (یان بووست/قەشا) — بۆ هەر کەسەکی یا جودایە
-/// - دووکان: ×٢ بۆ ٥ خولەکان = ٣٥ · ×٢ بۆ ١٠ خولەکان = ٧٠ · قەشا = ٥٠
+/// - دکان: ×٢ بۆ ٥ خولەکان = ٣٥ · ×٢ بۆ ١٠ خولەکان = ٧٠ · قەشا = ٥٠
 enum RewardKind { dinar, boost, freeze, boostNext }
 
 class Reward {
@@ -24,7 +24,7 @@ class Reward {
         minutes = 0;
   const Reward.boost(this.amount, this.minutes) : kind = RewardKind.boost;
 
-  /// ⚡ بووست بۆ سبەی: دەمێ سبەی دەست ب خواندنێ دکەت، چالاک دبیت
+  /// ⚡ بووست بۆ سوبەهی: دەمێ سوبەهی دەست ب خواندنێ دکەت، چالاک دبیت
   const Reward.boostNext(this.amount, this.minutes) : kind = RewardKind.boostNext;
   const Reward.freeze()
       : kind = RewardKind.freeze,
@@ -38,11 +38,11 @@ class Reward {
         RewardKind.boost => tr(n, 'XP ×$amount بۆ $minutes خولەکان', 'XP ×$amount für $minutes Min.', 'XP ×$amount for $minutes min'),
         RewardKind.freeze => tr(n, '🧊 پاراستنا Streak', '🧊 Serienschutz', '🧊 Streak freeze'),
         RewardKind.boostNext =>
-          tr(n, 'سبەی: XP ×$amount بۆ $minutes خولەکان', 'Morgen: XP ×$amount für $minutes Min.', 'Tomorrow: XP ×$amount for $minutes min'),
+          tr(n, 'سوبەهی: XP ×$amount بۆ $minutes خولەکان', 'Morgen: XP ×$amount für $minutes Min.', 'Tomorrow: XP ×$amount for $minutes min'),
       };
 }
 
-/// رووداوەک بۆ نیشاندانێ (دیالۆگ + فڕینا دیناران / ئەنیمەیشن)
+/// رویدانەک بۆ نیشاندانێ (دیالۆگ + فڕینا دیناران / ئەنیمەیشن)
 enum FxKind { reward, freezeBought, streakSaved, streakLost, quests, bonusOffer }
 
 class RewardEvent {
@@ -102,7 +102,7 @@ class RewardsService extends ChangeNotifier {
   RewardsService._();
   static final RewardsService instance = RewardsService._();
 
-  // ⚙️ ئەدمین دشێت بگوهۆڕیت (ڕێکخستن)
+  // ⚙️ ئەدمین دشێت بگوهۆڕیت (رێکخستن)
   static int get welcomeGift => Cfg.i('gift_welcome');
   static int get priceBoost5 => Cfg.i('price_boost5');
   static int get priceBoost10 => Cfg.i('price_boost10');
@@ -129,7 +129,7 @@ class RewardsService extends ChangeNotifier {
   AppLifecycleListener? _life;
   List<DailyQuest> quests = [];
 
-  /// تۆمارا دویماهیێ (بۆ دووکانێ)
+  /// تۆمارا دووماهیێ (بۆ دکانێ)
   List<String> log = [];
 
   Future<void> init() async {
@@ -209,7 +209,7 @@ class RewardsService extends ChangeNotifier {
         case RewardKind.boostNext:
           final t = DateTime.now().add(const Duration(days: 1));
           await _p.setString('boost_next', '${r.amount}|${r.minutes}|${t.year}-${t.month}-${t.day}');
-          await _logLine('+⚡×${r.amount} ${r.minutes}′ (سبەی) · $why');
+          await _logLine('+⚡×${r.amount} ${r.minutes}′ (سوبەهی) · $why');
           notifyListeners();
         case RewardKind.freeze:
           if (freezes < maxFreezes) freezes++;
@@ -240,7 +240,7 @@ class RewardsService extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// کلیلا حەفتیێ (دووشەمب)
+  /// کلیلا حەفتیێ (دووشەمبی)
   String get _week {
     final n = DateTime.now();
     final m = DateTime(n.year, n.month, n.day).subtract(Duration(days: n.weekday - 1));
@@ -271,7 +271,7 @@ class RewardsService extends ChangeNotifier {
     await _p.setInt('fz_bought', freezesBoughtThisWeek + 1);
     freezes++;
     await _p.setInt('freezes', freezes);
-    pending.add(RewardEvent(FxKind.freezeBought, '🧊', 'ئاگرێ تە هاتە پاراستن! ئەگەر رۆژەکێ نەخوینی، Streak نائێتە بڕین',
+    pending.add(RewardEvent(FxKind.freezeBought, '🧊', 'ئاگرێ تە هاتە پاراستن! ئەگەر رۆژەکێ نەخوینی، Streak ناهێتە بڕین',
         'Deine Serie ist geschützt!', 'Your streak is protected!'));
     notifyListeners();
     return null;
@@ -324,7 +324,7 @@ class RewardsService extends ChangeNotifier {
     await _p.setStringList('rw_claimed', l);
   }
 
-  // ───────── 🔔 رووداو ژ ProgressService / وانەیان ─────────
+  // ───────── 🔔 رویدان ژ ProgressService / وانەیان ─────────
   Future<void> onCombo(int combo) async {
     await _questTick('q_cmb', combo);
   }
@@ -359,7 +359,7 @@ class RewardsService extends ChangeNotifier {
       if (!_claimed(key)) {
         await _claim(key);
         await grant(rw, '🎯 $xpGoal XP');
-        pending.add(RewardEvent(FxKind.reward, '🎯', 'ئارمانجا $xpGoal XP یا ئەڤرۆ ب جهـ ئینا!', 'Tagesziel $xpGoal XP geschafft!',
+        pending.add(RewardEvent(FxKind.reward, '🎯', 'ئارمانجا $xpGoal XP یا ئەڤرۆ ب جه ئینا!', 'Tagesziel $xpGoal XP geschafft!',
             'Daily goal of $xpGoal XP reached!', rw));
         notifyListeners();
       }
@@ -423,7 +423,7 @@ class RewardsService extends ChangeNotifier {
 
   Future<void> _saveQuests() => _p.setString('quests', jsonEncode([for (final q in quests) q.toJson()]));
 
-  /// ڕێژا خەلاتان ژ ئەدمینی × Pro
+  /// رێژا خەلاتان ژ ئەدمینی × Pro
   static int _scaled(int n) => (n * Cfg.i('quest_pct') / 100 * (Pro.active ? Cfg.i('pro_mult') / 100 : 1)).round();
 
   /// 🧊 دیاری بۆ هەڤالەکی: ژ یێن من کێم دبیت
@@ -451,7 +451,7 @@ class RewardsService extends ChangeNotifier {
     for (final k in keys.take(3)) {
       final opts = kinds[k]!;
       final lvl = rng.nextInt(opts.length);
-      final hard = (lvl + 1) / opts.length + (k == 'per' ? 0.6 : 0); // ئەرکێ زەحمەتتر ➔ خەلاتا مەزنتر
+      final hard = (lvl + 1) / opts.length + (k == 'per' ? 0.6 : 0); // ئەرکێ زەحمەتتر ➔ خەلاتێ مەزنتر
       final roll = rng.nextDouble();
       final Reward r;
       if (roll < 0.55) {
@@ -465,7 +465,7 @@ class RewardsService extends ChangeNotifier {
       } else {
         r = const Reward.freeze();
       }
-      // ⚡ هەردەم ئێک ژ ٣ ئەرکان: XP ×٤ بۆ ٥–١٠ خولەکان — بۆ سبەی
+      // ⚡ هەردەم ئێک ژ ٣ ئەرکان: XP ×٤ بۆ ٥–١٠ خولەکان — بۆ سوبەهی
       final last = quests.length == 2;
       quests.add(DailyQuest(k, opts[lvl], last ? Reward.boostNext(4, rng.nextBool() ? 5 : 10) : r,
           !last && rng.nextDouble() < 0.35, false));

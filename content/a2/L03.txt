@@ -4,7 +4,7 @@
 der Teller | دێر تێلەر | تەبەق / دەوری | the plate | 🍽️ | Das Essen ist schon auf dem ___. | Teller | Topf; Tasse | خوارن بەرێ ل سەر تەبەقێ یە.
 das Messer | داس مێسەر | کێر | the knife | 🔪 | Ich schneide das Brot mit dem ___. | Messer | Löffel; Glas | ئەز نانی ب کێرێ دبڕم.
 die Gabel | دی گابەل | چەتال | the fork | 🍴
-der Löffel | دێر لۆفل | کەڤچک | the spoon | 🥄 | Die Suppe isst man mit dem ___. | Löffel | Messer; Teller | مرۆڤ شۆربێ ب کەڤچکێ دخوت.
+der Löffel | دێر لۆفل | کەڤچک | the spoon | 🥄 | Die Suppe isst man mit dem ___. | Löffel | Messer; Teller | مرۆڤ شۆربێ ب کەڤچکێ دخۆت.
 das Glas | داس گلاس | پەرداخ / گلاس | the glass | 🥛
 der Topf | دێر تۆپف | مەنجەل / قازان | the pot | 🍲 | Die Suppe kocht im ___. | Topf | Teller; Löffel | شۆربە د مەنجەلێ دا دکەلیت.
 die Pfanne | دی پفانە | تاوە | the pan | 🍳
@@ -19,17 +19,17 @@ Ich hätte gern eine Gemüsesuppe. | ئیش هێتە گێرن ئاینە گەم�
 Zusammen oder getrennt? | تسووزامن ئۆدەر گەترێنت | پێکڤە یان جودا (دێ پارەی دەن)؟ | Together or separately? | 💳
 Das Essen war sehr lecker. | داس ئێسن ڤار زێر لێکەر | خوارن گەلەک ب تام بوو. | The food was very tasty. | 😋 | Das Essen ___ sehr lecker. | war | ist gewesen; wird | خوارن گەلەک ب تام بوو.
 das Trinkgeld | داس ترینکگێلت | بەخشیش | the tip | 💶 | Wir geben fünf Euro ___. | Trinkgeld | Trinkglas; Taschengeld | ئەم پێنج یۆرۆیان بەخشیش ددەین.
-@CZ Wir möchten ___, bitte. – Gern, ___ oder getrennt? | zahlen … zusammen | bezahlt … zusammen; zahlen … zuerst | ئەم دڤێین پارەی بدەین. – ب دل، پێکڤە یان جودا؟
+@CZ Wir möchten ___, bitte. – Gern, ___ oder getrennt? | zahlen … zusammen | bezahlt … zusammen; zahlen … zuerst | مە دڤێت پارەی بدەین. – ب دل، پێکڤە یان جودا؟
 
 @U c | mood | خوارنا من | Essgewohnheiten | Eating habits
 Ich frühstücke jeden Morgen. | ئیش فریوشتیوکە یێدن مۆرگن | ئەز هەر سپێدە تێشتێ دخۆم. | I have breakfast every morning. | 🥐 | Ich ___ jeden Morgen. | frühstücke | Frühstück; frühstückt | ئەز هەر سپێدە تێشتێ دخۆم.
 Ich esse kein Fleisch. Ich bin Vegetarier. | ئیش ئێسە کاین فلایش. ئیش بین ڤێگەتاریەر | ئەز گۆشتی ناخۆم. ئەز گیاخۆرم. | I don't eat meat. I'm a vegetarian. | 🥦 | Ich esse kein Fleisch. Ich bin ___. | Vegetarier | Fleischer; Verkäufer | ئەز گۆشتی ناخۆم. ئەز گیاخۆرم.
 Ich habe Hunger. | ئیش هابە هونگەر | ئەز برسیمە. | I'm hungry. | 🍽️
-Ich habe Durst. | ئیش هابە دورست | ئەز تێهنیمە. | I'm thirsty. | 💧 | Gib mir bitte Wasser, ich habe ___. | Durst | Hunger; Dusche | هیڤییە ئاڤێ بدە من، ئەز تێهنیمە.
+Ich habe Durst. | ئیش هابە دروست | ئەز تێهنیمە. | I'm thirsty. | 💧 | Gib mir bitte Wasser, ich habe ___. | Durst | Hunger; Dusche | هیڤییە ئاڤێ بدە من، ئەز تێهنیمە.
 Danke, ich bin satt. | دانکە، ئیش بین زات | سوپاس، ئەز تێربووم. | Thanks, I'm full. | 🙏 | Noch etwas Reis? – Nein danke, ich bin ___. | satt | hungrig; durstig | هێشتا برنج دڤێت؟ – نەخێر سوپاس، ئەز تێرم.
 gesund essen | گەزوند ئێسن | خوارنا ساخلەم خوارن | to eat healthily | 🥗
 Zum Mittagessen gibt es Reis mit Hähnchen. | تسووم میتاگئێسن گیپت ئێس رایس میت هێنشن | بۆ خوارنا نیڤرۆ برنج و مریشک هەیە. | For lunch there is rice with chicken. | 🍗
-In meiner Heimat isst man viel Brot und Joghurt. | ئین ماینەر هایمات ئیست مان فیل برۆت ئوند یۆگورت | ل وەلاتێ من مرۆڤ گەلەک نان و ماستی دخوت. | In my country people eat a lot of bread and yoghurt. | 🫓
+In meiner Heimat isst man viel Brot und Joghurt. | ئین ماینەر هایمات ئیست مان فیل برۆت ئوند یۆگورت | ل وەلاتێ من مرۆڤ گەلەک نان و ماستی دخۆت. | In my country people eat a lot of bread and yoghurt. | 🫓
 
 @U d | help | ئێک، چ، کەس | einer, keiner, welche | one, none, some
 Hast du einen Löffel? – Ja, ich habe einen. | هاست دوو ئاینن لۆفل؟ – یا، ئیش هابە ئاینن | کەڤچکەک ل نک تە هەیە؟ – بەلێ، ئێک ل نک من هەیە. | Do you have a spoon? – Yes, I have one. | 🥄 | Hast du einen Löffel? – Ja, ich habe ___. | einen | eins; eine | کەڤچکەک ل نک تە هەیە؟ – بەلێ، ئێک هەیە.
@@ -44,10 +44,10 @@ Alles war lecker! | ئالەس ڤار لێکەر | هەمی تشت ب تام ب�
 
 @D ل خوارنگەهێ
 Kellner: Guten Abend! Haben Sie schon gewählt? || ئێڤار باش! هەوە هەلبژارت؟
-Huda: Ja. Als Vorspeise hätte ich gern einen Salat. || بەلێ. وەکی خوارنا دەستپێکێ ئەز سەلاتەکێ دخوازم.
+Huda: Ja. Als Vorspeise hätte ich gern einen Salat. || بەلێ. وەکی خوارنا دەستپێکێ ئەز زەلاتەکێ دخوازم.
 Metin: Und ich nehme die Linsensuppe. || و ئەز شۆربا نیسکێ دبەم.
 Kellner: Gern. Und als Hauptgericht? || ب دل. و خوارنا سەرەکی؟
-Huda: Das Gemüse mit Reis, bitte. Ich esse kein Fleisch. || سەوزە دگەل برنجی، هیڤییە. ئەز گۆشتی ناخۆم.
+Huda: Das Gemüse mit Reis, bitte. Ich esse kein Fleisch. || کەسکە دگەل برنجی، هیڤییە. ئەز گۆشتی ناخۆم.
 Metin: Für mich das Hähnchen. Haben Sie auch scharfe Soße? || بۆ من مریشک. سۆسا تیژ ژی ل نک هەوە هەیە؟
 Kellner: Ja, natürlich. Und zu trinken? || بەلێ، هەلبەت. و بۆ ڤەخوارنێ؟
 Huda: Zwei Gläser Wasser, bitte. Und später zahlen wir zusammen. || دوو پەرداخێن ئاڤێ، هیڤییە. و پاشی ئەم پێکڤە پارەی ددەین.
@@ -59,14 +59,14 @@ R: der Löffel | einer / keiner | einen / keinen
 R: das Messer | eins / keins | eins / keins
 R: die Tasse | eine / keine | eine / keine
 R: Eier (Plural) | welche / keine | welche / keine
-X: Ich suche einen Topf. – Da steht einer. || ئەز ل مەنجەلەکێ دگەڕێم. – ئێک ل وێرێ یە.
+X: Ich suche einen Topf. – Da steht einer. || ئەز ل مەنجەلەکێ دگەڕم. – ئێک ل وێرێ یە.
 X: Hast du Äpfel? – Ja, ich habe welche. || سێڤ ل نک تە هەنە؟ – بەلێ، هندەک هەنە.
 X: Ich habe kein Glas. – Dort ist eins. || پەرداخەکا من نینە. – ئێک ل وێرێ یە.
 T: Achtung: ein Messer ➔ eins! || ئاگەهدار بە: ein Messer ➔ eins!
-P: Hast du einen Kuli? – Ja, ich habe ___. || پێنووسەک ل نک تە هەیە؟ – بەلێ، ئێک هەیە. || einen || Ja, ich habe einen. || بەلێ، ئێک ل نک من هەیە.
+P: Hast du einen Kuli? – Ja, ich habe ___. || قەلەمەک ل نک تە هەیە؟ – بەلێ، ئێک هەیە. || einen || Ja, ich habe einen. || بەلێ، ئێک ل نک من هەیە.
 P: Gibt es hier ein Café? – Ja, da vorne ist ___. || ل ڤێرێ کافێیەک هەیە؟ – بەلێ، ئێک ل پێش هەیە. || eins || Ja, da vorne ist eins. || بەلێ، ئێک ل پێش هەیە.
 P: Hast du Tomaten? – Nein, ich habe ___. || تەماتە ل نک تە هەنە؟ – نەخێر، چ نینن. || keine || Nein, ich habe keine. || نەخێر، چ ل نک من نینن.
-M: Brauchst du eine Tüte? – Nein, ich habe eine. || تووڕەکەک پێدڤی تە یە؟ – نەخێر، ئێک ل نک من هەیە.
+M: Brauchst du eine Tüte? – Nein, ich habe eine. || کیسەک پێدڤی تە یە؟ – نەخێر، ئێک ل نک من هەیە.
 M: Wir brauchen Gläser. – Im Schrank sind noch welche. || پەرداخ پێدڤی مەنە. – هێشتا هندەک د دۆلابێ دانە.
 
 @G 🍽️ | jemand, niemand, alles, nichts | کەسەک، کەس، هەمی تشت، چ تشت

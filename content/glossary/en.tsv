@@ -1,6 +1,6 @@
 # word|ku|note   (>x = ژ فۆرما بنەڕەت x · N = ناڤ)
 Berlin|بەرلین (پایتەختێ ئەلمانیا)|N
-Cologne|کۆلن (باژێرەک ل ئەلمانیا)|N
+Cologne|کۆلن (باژێڕەک ل ئەلمانیا)|N
 Duhok|دهۆک|N
 Erbil|هەولێر|N
 Iraq|عیراق|N
@@ -16,7 +16,7 @@ Kurdish|کوردی|
 German|ئەلمانی|
 Arabic|عەرەبی|
 March|ئادار (هەیڤا ٣)|
-May|گولان / ئایار (هەیڤا ٥)|
+May|گولان (هەیڤا ٥)|
 may|دشێت / بەلکی|
 Mr|بەڕێز (بۆ زەلامی)|
 Ms|خانم|
@@ -42,20 +42,20 @@ you've|تە … یە (you have)|
 aren't|نینن / … نینن (are not)|
 can't|نەشێم / نەشێت (cannot)|
 couldn't|نەدشیا (could not)|
-didn't|نە … (دەمێ بوری، did not)|
+didn't|نە … (دەمێ بۆری، did not)|
 doesn't|نا … (does not)|
 don't|نا … / نەکە (do not)|
 isn't|نینە (is not)|
 wasn't|نەبوو (was not)|
 children's|یێ زارۆکان|
-doctor's|ل دەف نۆژداری / یێ نۆژداری|
+doctor's|ل دەف نوژداری / یێ نوژداری|
 cleaner's|جلشۆرخانە (dry cleaner's)|
 o'clock|دەمژمێر … (تەمام)|
 part-time|نیڤ-دەم (کارێ نە تەمام)|
 school-leaving|دەرچوونا قوتابخانێ|
 video-call|ب ڤیدیۆ تەلەفۆن کرن|
 a|ئێک / …ەک|
-about|ل دۆر / نێزیکی / د دەربارەی|
+about|ل دۆر / نێزیکی / دەربارەی|
 above|ل سەر (بلندتر)|
 account|هەژمار (یا بانکی)|
 adult|مەزن (کەسێ پێگەهشتی)|
@@ -65,7 +65,7 @@ ahead|ل پێش (straight ahead = راست بەرەڤ پێش)|
 air|هەوا (با)|
 all|هەمی|
 allowed|دروستە / رێپێدای|
-alone|ب تنێ|
+alone|بتنێ|
 along|ب درێژاهیا …|
 already|ژ مێژە / بەری نوکە|
 also|ژی / هەروەسا|
@@ -77,7 +77,7 @@ and|و|
 annoyed|تۆڕە|
 answer|بەرسڤ / بەرسڤ دان|
 any|چ / هەر|
-anyway|هەر چەوا بیت / دگەل هندێ ژی|
+anyway|هەر چاوا بیت / دگەل هندێ ژی|
 app|ئەپ|
 applied|داخواز کر (بۆ کاری)|>apply
 appointment|ژڤان (مەوعید)|
@@ -89,8 +89,8 @@ at|ل / ل دەمژمێر|
 atmosphere|کەش (جەو)|
 b|پیتا b|
 bad|خراب|
-bag|چانتە|
-bake|پێژتن (د فڕنێ دا)|
+bag|جانتا|
+bake|پاتن (د فڕنێ دا)|
 barbecue|براژتنا گۆشتی (باربیکیو)|
 be|بوون|
 bear|هرچ|
@@ -107,9 +107,9 @@ bike|پایسکل|
 birthday|رۆژا ژدایکبوونێ|
 black|رەش|
 board|تەختە / (full board = هەر سێ ژەمێن خوارنێ)|
-booked|جهـ گرت (حجز کر)|>book
+booked|جه گرت (حەجز کر)|>book
 boring|بێزارکەر|
-boxes|سندوق (کۆم)|>box
+boxes|سندووق (کۆم)|>box
 break|بێهنڤەدان / شکاندن|
 breakfast|تێشت (خوارنا سپێدێ)|
 bride|بووک|
@@ -139,7 +139,7 @@ centre|ناڤەند|
 chairs|کورسی (کۆم)|>chair
 change|گوهۆڕین / پارێ هویر|
 charge|شەحن کرن|
-cheapest|ئەرزانترین|>cheap
+cheapest|هەرزانترین|>cheap
 check|پشکنین|
 chen|(پاشگرەکا ئەلمانی)|
 chess|شەترەنج|
@@ -160,8 +160,8 @@ cold|سار / پەرسیڤ|
 collected|ئینا / وەرگرت|>collect
 colour|رەنگ|
 come|هاتن|
-comes|دئێت|>come
-coming|دئێت|>come
+comes|دهێت|>come
+coming|دهێت|>come
 company|کۆمپانی|
 complain|گازندە کرن|
 completed|تەمام کر / پڕ کر|>complete
@@ -173,7 +173,7 @@ copy|کۆپی / کۆپی کرن|
 costs|ب … ە (بها)|>cost
 could|دشیا / دشێی …؟ (ب رێز)|>can
 country|وەلات|
-countryside|دەرڤەی باژێری (گوند و سروشت)|
+countryside|دەرڤەی باژێڕی (گوند و سروشت)|
 cups|کوپ (کۆم)|>cup
 cut|بڕین|
 cycling|پایسکل هاژۆتن|>cycle
@@ -190,7 +190,7 @@ deliver|گەهاندن (ئینانە مال)|
 delivered|هاتە گەهاندن|>deliver
 desert|بیابان|
 dialled|ژمارە لێدا|>dial
-did|کر / (بۆ پرسیارێ د دەمێ بوری دا)|>do
+did|کر / (بۆ پرسیارێ د دەمێ بۆری دا)|>do
 different|جودا|
 dinner|شیڤ (خوارنا ئێڤارێ)|
 dirty|پیس|
@@ -198,7 +198,7 @@ do|کرن / (بۆ پرسیارێ)|
 does|دکەت / (بۆ پرسیارێ: he/she/it)|>do
 doing|دکەت|>do
 dolma|دۆلمە (یاپراخ)|
-door|دەرگەهـ|
+door|دەرگەه|
 down|بۆ خوارێ|
 download|داگرتن (داونلۆد)|
 drawer|چەکمەجە|
@@ -209,9 +209,9 @@ drinking|ڤەدخۆت|>drink
 drive|هاژۆتن (ترومبێل)|
 driving|هاژۆتن|>drive
 drove|هاژۆت|>drive
-drunk|ڤەخوار (ڤەخواریە)|>drink
+drunk|ڤەخوار (ڤەخوارییە)|>drink
 dry|هشک (dry cleaner's = جلشۆرخانە)|
-duck|مراوی (وەردەک)|
+duck|وەردەک|
 e|پیتا e|
 earlier|زووتر / بەری نوکە|>early
 early|زوو|
@@ -221,7 +221,7 @@ education|خواندن / پەروەردە|
 eggs|هێک (کۆم)|>egg
 eight|هەشت (٨)|
 email|ئیمەیل|
-end|دوماهی|
+end|دووماهی|
 enjoy|خۆشی ژێ برن (Enjoy your meal = نۆشی گیان بیت)|
 enough|بەسە / تێرا|
 euros|یۆرۆ (کۆم)|>euro
@@ -234,7 +234,7 @@ explains|شرۆڤە دکەت|>explain
 eyes|چاڤ (کۆم)|>eye
 f|پیتا f|
 fairy|پەری (fairy tale = چیرۆکا خەیالی)|
-family|خێزان / مالبات|
+family|مالبات|
 fancy|حەز ژێ کرن (I don't fancy = حەزا من لێ نینە)|
 far|دوور|
 farewell|خاترخواستن|
@@ -246,7 +246,7 @@ field|زەڤی / کێلگە|
 fill|پڕ کرن (fill in = فۆرمێ پڕ بکە)|
 find|دیتن / پەیدا کرن|
 fine|باش / باشم|
-finish|ب دوماهی ئینان|
+finish|ب دووماهی ئینان|
 first|ئێکێ / پێشیێ|
 fit|ب قەبارە بوون (لێ هاتن) / ساخلەم|
 five|پێنج (٥)|
@@ -261,7 +261,7 @@ forgot|ژ بیر کر|>forget
 form|فۆرم|
 forward|بۆ پێش (look forward to = ل هیڤیا … مە ب کەیف)|
 four|چار (٤)|
-free|ڤالا / ئازاد / ب خۆڕایی|
+free|ڤالا / ئازاد / ب خۆرایی|
 fresh|تازە|
 friends|هەڤال (کۆم)|>friend
 fries|پەتاتێن سۆرکری (فینگەر)|
@@ -291,12 +291,12 @@ groom|زاڤا|
 ground|ئەرد (ground floor = قاتێ ئەردی)|
 guitar|گیتار|
 h|پیتا h|
-had|هەبوو / (بۆ دەمێ بوری)|>have
+had|هەبوو / (بۆ دەمێ بۆری)|>have
 hair|پرچ|
 half|نیڤ|
 hangs|هەلاویستییە / هەلدئاویسیت|>hang
-happy|دلخۆش / پیرۆز|
-hard|ب زەحمەت / ڕەق|
+happy|کەیفخۆش / پیرۆز|
+hard|ب زەحمەت / رەق|
 has|هەیە (he/she/it)|>have
 have|هەبوون|
 having|هەیە / دخۆت|>have
@@ -315,16 +315,16 @@ holidays|بێهنڤەدان (کۆم)|>holiday
 home|مال|
 hope|هیڤی / هیڤی کرن|
 hospital|نەخۆشخانە|
-hostel|هۆستێل (جهێ نڤستنێ یێ ئەرزان)|
+hostel|هۆستێل (جهێ نڤستنێ یێ هەرزان)|
 hour|دەمژمێر (٦٠ خولەک)|
 house|خانی|
-how|چەوا / چەند|
+how|چاوا / چەند|
 hungry|برسی|
 hurry|لەز کرن|
 hurt|ئێشاند / بریندار بوو|
 hurts|دئێشیت|>hurt
 ice|جەمەد (ice cream = بەستەنی)|
-idea|هزر / بیرۆکە|
+idea|هزر|
 if|ئەگەر / کا ئەرێ|
 ill|نەخۆش|
 immediately|ئێکسەر|
@@ -355,7 +355,7 @@ l|پیتا l|
 lake|گۆل|
 languages|زمان (کۆم)|>language
 laptop|لاپتۆپ|
-last|یێ دوماهیێ / یێ بوری|
+last|یێ دووماهیێ / یێ بۆری|
 late|درەنگ|
 later|پاشتر / درەنگتر|
 learn|فێربوون|
@@ -376,23 +376,23 @@ little|بچووک / پیچەک|
 live|ژیان (ئاکنجی بوون)|
 lived|ژیا|>live
 lives|دژیت|>live
-living|دژیت / (living room = ژوورا روینشتنێ)|>live
+living|دژیت / (living room = ژوورا روونشتنێ)|>live
 long|درێژ|
 looking|بەرێ خۆ ددەت / (looking for = لێ دگەڕیت)|>look
 lost|بەرزە کر / دۆڕاند|>lose
 lot|گەلەک (a lot of)|
 loud|ب دەنگێ بلند / قەرەبالغ|
 lucky|ب بەخت|
-luggage|چانتێن گەشتێ (بار)|
+luggage|جانتایێن گەشتێ (بار)|
 lunch|فراڤین (خوارنا نیڤرۆ)|
 m|پیتا m|
-machine|ئامیر (مەکینە)|
+machine|ئامیر (ماکینە)|
 made|چێکر|>make
 main|سەرەکی|
 make|چێکرن / کرن|
 many|گەلەک (بۆ تشتێن دهێنە ژمارتن)|
 mark|نمرە / نیشان|
-married|زەوجی (خێزاندار)|
+married|هەڤژیندار|
 match|یاری (یا تۆپێ)|
 maths|بیرکاری|
 maybe|بەلکی|
@@ -402,7 +402,7 @@ meat|گۆشت|
 meet|دیتن (هەڤدو دیتن)|
 message|نامە / پەیام|
 met|دیت (ناس کر)|>meet
-metal|کانزا (مەعدەن)|
+metal|مەعدەن|
 minutes|خولەک (کۆم)|>minute
 missed|ژ دەست چوو (نەگەهشتێ)|>miss
 mistake|خەلەتی|
@@ -414,7 +414,7 @@ most|پترین / پترییا …|
 mountains|چیا (کۆم)|>mountain
 moved|مال ڤەگوهاست / لڤی|>move
 much|گەلەک (بۆ تشتێن ناهێنە ژمارتن)|
-music|مۆزیک|
+music|موزیک|
 must|دڤێت (پێدڤییە)|
 my|یێ من / یا من|
 n|پیتا n|
@@ -427,7 +427,7 @@ next|یێ بهێت (داهاتی) / ل تەنشت (next to)|
 nice|خۆش / جوان / دلۆڤان|
 nicely|ب جوانی|
 night|شەڤ|
-nine|نەهـ (٩)|
+nine|نەه (٩)|
 no|نە / نەخێر / چ … نینە|
 nobody|کەس نە|
 none|چ نە / ئێک ژی نە|
@@ -436,7 +436,7 @@ number|ژمارە|
 o|پیتا o|
 of|یێ / ژ|
 off|ڤەمرینە / ژێ ڤە (day off = رۆژا بێهنڤەدانێ)|
-office|نڤیسینگەهـ (ئۆفیس)|
+office|نڤیسینگەه (ئۆفیس)|
 officer|ئەفسەر (police officer = پۆلیس)|
 often|گەلەک جاران|
 ok|باشە|
@@ -456,11 +456,11 @@ overnight|ب شەڤێ (مانا شەڤێ)|
 overtime|کارێ زێدە (پشتی دەوامێ)|
 own|یێ خۆ (تایبەت ب خۆ)|
 p|پیتا p|
-painted|بۆیاغ کر / وێنە کێشا|>paint
-park|پارک / ترومبێل ڕاگرتن|
+painted|بۆیاخ کر / وێنە کێشا|>paint
+park|پارک / ترومبێل راگرتن|
 party|ئاهەنگ|
 pass|سەرکەفتن (د ئەزموونێ دا) / دەرباز بوون|
-past|بوری / (half past = و نیڤ)|
+past|بۆری / (half past = و نیڤ)|
 pay|پارە دان|
 pen|قەلەم|
 people|خەلک / مرۆڤ|
@@ -477,7 +477,7 @@ planning|پلان دادنیت|>plan
 plans|پلان (کۆم)|>plan
 plant|شینکاتی (نەبات)|
 plastic|پلاستیک|
-play|یاری کرن / لێدان (مۆزیک)|
+play|یاری کرن / لێدان (موزیک)|
 played|یاری کر|>play
 please|ب هیڤی / کەرەمکە|
 pm|پشتی نیڤرۆ (دەمژمێر)|
@@ -497,14 +497,14 @@ quickly|ب لەز|
 quiet|بێدەنگ / ئارام|
 r|پیتا r|
 rain|باران|
-raining|باران دبارێت|>rain
-rains|باران دبارێت|>rain
+raining|باران دباریت|>rain
+rains|باران دباریت|>rain
 read|خواندن|
 reading|دخوینیت / خواندن|>read
 ready|ئامادە|
 really|ب راستی / گەلەک|
 remember|ل بیر هاتن|
-remembering|ل بیر دئێت|>remember
+remembering|ل بیر دهێت|>remember
 renewed|نوی کر (درێژ کر)|>renew
 repaired|چێکر (تشتەکێ خراب)|>repair
 report|راپۆرت / (school report = کارتا نمران)|
@@ -528,20 +528,20 @@ seaside|لێڤا دەریایێ|
 see|دیتن|
 send|هنارتن|
 separately|ب جودا|
-set|دانان (set the table = مێزێ ڕابخە)|
+set|دانان (set the table = مێزێ رابخە)|
 seven|حەفت (٧)|
 shall|دێ … ین؟ (پێشنیار: Shall we …?)|
 she|ئەو (کچ / ژن)|
 shelf|رەف|
 shining|دهەلێت (رۆژ)|>shine
-shop|دوکان|
+shop|دکان|
 shopping|بازارکرن (کڕین)|
 should|باشترە … (دڤێت)|
 shower|دووش (خۆشووشتن)|
 signal|سیگنال (تۆڕا مۆبایلێ)|
-single|نەزەوجی (سەلت) / ئێک کەسی|
+single|سەلت (بێ هەڤژین) / ئێک کەسی|
 sister|خویشک|
-sit|روینشتن|
+sit|روونشتن|
 six|شەش (٦)|
 size|قەبارە|
 sleeping|دنڤیت / نڤستن|>sleep
@@ -549,7 +549,7 @@ slept|نڤست|>sleep
 smoking|جگارە کێشان|>smoke
 snake|مار|
 snow|بەفر|
-snowing|بەفر دبارێت|>snow
+snowing|بەفر دباریت|>snow
 so|وەسا / هند / لەوما|
 sofa|قەنەفە|
 some|هندەک|
@@ -565,19 +565,19 @@ spelled|پیت ب پیت هاتە نڤیسین|>spell
 spoken|ئاخفت|>speak
 square|گۆڕەپان / چارگۆشە|
 start|دەست پێ کرن|
-starts|دەست پێ دکەت|>start
+starts|دەستپێدکەت|>start
 statement|(bank statement = کەشفا هەژمارا بانکی)|
-station|وێستگەهـ|
+station|وێستگەه|
 stay|مان|
 still|هێشتا|
-stop|راوەستان / وێستگەهـ|
+stop|راوەستان / وێستگەه|
 straight|راست (straight ahead = راست بەرەڤ پێش)|
 stranger|بیانی (کەسێ نەناس)|
 studies|دخوینیت (ل زانکۆیێ) / خواندن|>study
 study|خواندن (ل زانکۆیێ)|
 studying|دخوینیت|>study
 sugar|شەکر|
-suits|لێ دئێت (جلک)|>suit
+suits|لێ دهێت (جلک)|>suit
 summer|هاڤین|
 sun|رۆژ (خۆر)|
 supposed|(supposed to = دڤێت / وەسا هاتییە گۆتن)|
@@ -595,19 +595,19 @@ tasty|ب تام|
 technician|تەکنیکار|
 teeth|ددان (کۆم)|>tooth
 tell|گۆتن (بۆ کەسەکی)|
-ten|دەهـ (١٠)|
+ten|دەه (١٠)|
 tennis|تێنس|
 than|ژ (د بەراوردکرنێ دا)|
 thank|سوپاس کرن|
 thanks|سوپاس|
 that|ئەو / کو|
 the|(ئارتیکلێ ئینگلیزی — بۆ تشتەکێ دیار)|
-then|پاشان / هنگی|
+then|پاشی / هنگێ|
 there|ل وێرێ / (there is = هەیە)|
 think|هزر کرن|
 thirsty|تێهنی|
 this|ئەڤ|
-through|د ناڤ … ڕا|
+through|د ناڤ … را|
 tidy|ب سەر و بەر / (tidy up = ب سەر و بەر کرن)|
 times|جار (three times = سێ جاران)|>time
 tired|وەستیای|
@@ -636,7 +636,7 @@ unfriendly|نە دلۆڤان (روو ترش)|
 university|زانکۆ|
 until|هەتا|
 up|بۆ سەری / (get up = رابە ژ خەو)|
-upright|ب راوەستیانڤە (راست)|
+upright|ب راوەستیانێ ڤە (راست)|
 us|مە|
 useless|بێ مفا|
 v|پیتا v|
@@ -661,7 +661,7 @@ we|ئەم|
 wear|ل بەر کرن (جلک)|
 wearing|ل بەر … ە (جلک)|>wear
 week|حەفتی|
-weekend|دوماهیا حەفتیێ|
+weekend|دووماهیا حەفتیێ|
 well|باش / ب باشی|
 went|چوو|>go
 were|… بوون / … بووی|>be
@@ -698,7 +698,7 @@ years|سال (کۆم)|>year
 yellow|زەر|
 yes|بەلێ|
 yesterday|دوهی|
-yet|هێشتا (د نەرێ دا) / ژ مێژە (د پرسیارێ دا)|
+yet|هێشتا (د نەرێنی دا) / ژ مێژە (د پرسیارێ دا)|
 yoghurt|ماست|
 you|تو / هوین|
 your|یێ تە / یێ هەوە|

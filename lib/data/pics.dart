@@ -18,7 +18,7 @@ const Map<String, String> conceptPics = {
   'abc_kk': 'book', 'abc_kg': 'rose', 'abc_kn': 'bread', 'abc_khh': 'horse', 'abc_ke': 'snow',
   'ab1': 'girl', 'ab2': 'cheese', 'ab4': 'oil', 'ab5': 'bridge', 'ab7': 'road', 'ab9': 'egg', 'ab12': 'book',
   'ab15': 'city', 'ab16': 'ball', 'ab18': 'bird', 'ab22': 'horse',
-  // 👪 خێزان
+  // 👪 مالبات
   'a2_09': 'father', 'a2_10': 'mother', 'a2_11': 'parents', 'a2_12': 'boy', 'a2_13': 'girl', 'a2_14': 'siblings',
   // 🍞 خوارن
   'a3_01': 'bread', 'a3_02': 'cheese', 'a3_03': 'egg', 'a3_04': 'apple', 'a3_05': 'banana', 'a3_06': 'tomato',
@@ -30,12 +30,12 @@ const Map<String, String> conceptPics = {
   'a6_11': 'sausage',
   // 💼 کار
   'a8_01': 'doctor', 'a8_02': 'teacher', 'a8_04': 'worker', 'a8_07': 'nurse',
-  // 🏛️ ئۆفیس و ئوتێل
+  // 🏛️ ئۆفیس و هۆتێل
   'a9_03': 'passport', 'a9_04': 'idcard', 'a9_17': 'hotel', 'a9_18': 'bell', 'a9_20': 'key',
   // 🩺 لەش
   'a10_01': 'face', 'a10_02': 'eye', 'a10_03': 'ear', 'a10_04': 'nose', 'a10_05': 'tooth', 'a10_06': 'hand',
   'a10_07': 'leg', 'a10_08': 'belly',
-  // 🚌 هاتنوچوون و باژێر
+  // 🚌 هاتنوچوون و باژێڕ
   'a11_09': 'bus', 'a11_10': 'train', 'a11_11': 'tram', 'a11_12': 'subway', 'a11_13': 'taxi', 'a11_14': 'plane',
   'a11_15': 'bicycle', 'a11_17': 'bank', 'a11_18': 'pharmacy', 'a11_19': 'postbox', 'a11_20': 'bakery',
   'a11_21': 'supermarket', 'a11_22': 'gasstation', 'a12_12': 'tools',
@@ -88,8 +88,8 @@ class ConceptPic extends StatelessWidget {
 }
 
 
-/// 🖼️ ئایا ئەڤ پەیڤە ب وێنەیەکێ ب تنێ ب ڕوونی دهێتە ناسین؟
-/// ✅ وێنەیێ 3D (تشتێن بەرچاڤ)، یان ناڤەکێ ب تنێ ب ئیمۆجی (der Apfel 🍎)
+/// 🖼️ ئایا ئەڤ پەیڤە ب وێنەیەکێ بتنێ ب روونی دهێتە ناسین؟
+/// ✅ وێنەیێ 3D (تشتێن بەرچاڤ)، یان ناڤەکێ بتنێ ب ئیمۆجی (der Apfel 🍎)
 /// ❌ رستە و سلاڤ (Hallo! · Woher kommen Sie?) — ئیمۆجیا وان (👋 🗺️) بێ رامانە و تێکەل دبیت
 bool picturable(WordConcept c) {
   if (hasPic(c)) return true;

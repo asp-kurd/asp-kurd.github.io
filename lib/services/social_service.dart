@@ -31,10 +31,10 @@ class Buddy {
   MascotChar get char => MascotChar.values.firstWhere((c) => c.id == charId, orElse: () => MascotChar.builtIn[id.hashCode.abs() % MascotChar.builtIn.length]);
 }
 
-/// ⚔️ هەڤڕکێ من: پێشبڕکێیا هەفتیێ دگەل هەڤالێ تایبەت
+/// ⚔️ هەڤڕکێ من: پێشبڕکێیا حەفتیێ دگەل هەڤالێ تایبەت
 class DuelInfo {
   final Buddy who;
-  final bool coop; // سندوقا هەڤپشک یا ڤێ هەفتیێ هاتییە وەرگرتن
+  final bool coop; // سندووقا هەڤپشک یا ڤێ حەفتیێ هاتییە وەرگرتن
   final bool on; // false = داخواز هاتییە هنارتن، هێشتا قەبیل نەکرییە
   final int mine, theirs, wins, losses, draws, together;
   final (int mine, int theirs, bool claimed)? last;
@@ -52,7 +52,7 @@ class DuelInfo {
   static int _i(dynamic v) => (v as num?)?.toInt() ?? 0;
 }
 
-/// 🎁 تشتەک د ناڤبەرا دو هەڤالان دا: quiz (پرسیار) · gift (قەشا) · duo (دیالۆگ)
+/// 🎁 تشتەک د ناڤبەرا دوو هەڤالان دا: quiz (پرسیار) · gift (قەشا) · duo (دیالۆگ)
 class FriendItem {
   final int id;
   final String kind, key;
@@ -154,10 +154,10 @@ class SocialService extends ChangeNotifier {
         : null;
   }
 
-  // ───────── 📈 ڕێزبەندی ل جارا بۆری (بۆ لڤینا نەرم) ─────────
+  // ───────── 📈 رێزبەندی ل جارا بۆری (بۆ لڤینا نەرم) ─────────
   String _week = '';
 
-  /// id ➔ XP ل جارا بۆری؛ null = جارا ئێکێ یان هەفتیەکا نوو
+  /// id ➔ XP ل جارا بۆری؛ null = جارا ئێکێ یان حەفتیەکا نوو
   Future<Map<String, int>?> lastSeen() async {
     if (_demoSeen != null) return _demoSeen;
     try {
@@ -194,7 +194,7 @@ class SocialService extends ChangeNotifier {
     _parse({
       'code': 'K7M2QX',
       'me': p(0, 'پۆیا', myXp, 9, true),
-      'friends': [p(12, 'ئاڤین', 640, 14, true), p(3, 'مەتین', 310, 4, false), p(6, 'هوودا', 95, 0, false, nd: true)],
+      'friends': [p(12, 'ئاڤین', 640, 14, true), p(3, 'مەتین', 310, 4, false), p(6, 'هودا', 95, 0, false, nd: true)],
       'items': duelOn
           ? [
               {'id': 1, 'kind': 'quiz', 'key': demoWord, 'mine': false, 'myDone': false, 'itsDone': true, 'who': p(12, 'ئاڤین', 640, 14, true)},
@@ -235,7 +235,7 @@ class SocialService extends ChangeNotifier {
   Future<String?> nudge(String id) => _do('nudge_send', {'p_to': id});
   Future<String?> askDuel(String id) => _do('duel_ask', {'p_id': id});
   Future<String?> answerDuel(String id, bool yes) => _do('duel_answer', {'p_id': id, 'p_yes': yes});
-  /// 🎯 سندوقا هەڤپشک
+  /// 🎯 سندووقا هەڤپشک
   Future<(String?, int)> claimCoop() async {
     var d = 0;
     final e = await _do('coop_claim', {}, ok: (j) => d = (j['dinar'] as num?)?.toInt() ?? 0);
@@ -245,7 +245,7 @@ class SocialService extends ChangeNotifier {
 
   Future<String?> sendItem(String to, String kind, [String key = '']) => _do('item_send', {'p_to': to, 'p_kind': kind, 'p_key': key});
 
-  /// وەرگر: بەرسڤ دا / وەرگرت / ڕۆلا خۆ خواند ➔ (خەلەتی، XP)
+  /// وەرگر: بەرسڤ دا / وەرگرت / رۆلا خۆ خواند ➔ (خەلەتی، XP)
   Future<(String?, int)> doneItem(int id, bool ok) async {
     var x = 0;
     final e = await _do('item_done', {'p_id': id, 'p_ok': ok}, ok: (j) => x = (j['xp'] as num?)?.toInt() ?? 0);
@@ -340,19 +340,19 @@ class SocialService extends ChangeNotifier {
         'notfound' => 'ئەڤ کۆدە نەهاتە دیتن. جارەکا دی سەحکێ.',
         'self' => 'ئەڤە کۆدێ تە ب خۆ یە 🙂 کۆدێ هەڤالێ خۆ بنڤیسە.',
         'already' => 'ئەڤە بەرێ هاتییە کرن.',
-        'full' => 'جهـ نەمایە.',
+        'full' => 'جه نەمایە.',
         'inteam' => 'تو ژ نوکە د تیمەکێ دایی. پێشی ژێ دەرکەڤە.',
         'name' => 'ناڤێ تیمێ دڤێت ٢–٢٤ پیت بن.',
         'login' => 'پێشی هەژمارا خۆ چێکە.',
-        'alone' => 'سندوق بۆ تیمێن ٢+ کەسانە. هەڤالەکێ بینە!',
+        'alone' => 'سندووق بۆ تیمێن ٢+ کەسانە. هەڤالەکێ بینە!',
         'goal' => 'هێشتا نەگەهشتینە ئارمانجێ. پێکڤە بەردەوام بن!',
-        'study' => 'ڤێ هەفتیێ تە ب خۆ ژی دڤێت وانەیەکێ بخوینی 🙂',
+        'study' => 'ڤێ حەفتیێ تە ب خۆ ژی دڤێت وانەیەکێ بخوینی 🙂',
         'induel' => 'تو ژ نوکە هەڤڕکەک هەی. پێشی یا نوکە ب دووماهی بینە.',
         'busy' => 'ئەڤ هەڤالە نوکە د پێشبڕکێیەکا دی دایە.',
         'gone' => 'ئەڤ داخوازە نەمایە.',
         'limit' => 'ئەڤرۆ بەسە 🙂 سوبەهی دیسا بهنێرە.',
         'today' => 'ئەڤرۆ تە پرسیارەک بۆ وی هنارتییە. سوبەهی دیسا.',
-        'week' => 'ڤێ هەفتیێ تە دیاریا خۆ دایە. هەفتیا بهێت دیسا.',
+        'week' => 'ڤێ حەفتیێ تە دیاریا خۆ دایە. حەفتیا بهێت دیسا.',
         'open' => 'دیالۆگەک د ناڤبەرا هەوە دا هێشتا ڤەکرییە.',
         'notfriend' => 'هوین نوکە نە هەڤالن.',
         'net' => 'ئینتەرنێت نینە. پاشی تاقی بکە.',

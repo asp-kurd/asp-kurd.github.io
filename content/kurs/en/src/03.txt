@@ -5,8 +5,8 @@ s What time is it, please? | دەمژمێر چەندە، ژ کەرەما خۆ؟
 s It's eight o'clock. | دەمژمێر هەشتە.
 clk 8:00 eight o'clock=هەشت; 8:10 ten past eight=هەشت و دەه خولەک; 8:15 quarter past eight=هەشت و چارێک; 8:30 half past eight=هەشت و نیڤ; 8:45 quarter to nine=چارێک مایە بۆ نەه; 8:50 ten to nine=دەه خولەک ماینە بۆ نەه
 r past = پشتی، to = بۆ. هەتا نیڤ دەمژمێرێ past دبێژین، پشتی نیڤێ to.
-! half past eight = ٨:٣٠. د ئینگلیزی دا وەکی کوردی یە: هەشت و نیڤ. (ئەلمانی دبێژن halb neun!)
-== ڕێکا ب ساناهی: ژمارە | The easy way
+! half past eight = ٨:٣٠. د ئینگلیزی دا وەکی کوردییە: هەشت و نیڤ. (ئەلمانی دبێژن halb neun!)
+== رێکا ب ساناهی: ژمارە | The easy way
 p تو دشێی هەردەم بتنێ ژماران بخوینی. ئەڤە ژی دروستە و گەلەک دهێتە ب کارئینان:
 t دەم; ب ژماران; رامان
  7:20; seven twenty; حەفت و بیست
@@ -16,7 +16,7 @@ t دەم; ب ژماران; رامان
 t نیشان; کەنگی؟; نموونە; رامان
  am; ژ نیڤا شەڤێ هەتا نیڤرۆ; 7 am; حەفتێ سپێدێ
  pm; ژ نیڤرۆ هەتا نیڤا شەڤێ; 7 pm; حەفتێ ئێڤاری
-i د ئاخفتنێ دا کەس نابێژیت «هەژدە و سیه». ل بریتانیا ٢٤ دەمژمێر بتنێ د خشتێن شەمەندەفەر و فرۆکان دا دهێن، و ل ئەمریکا گەلەک کێم.
+i د ئاخفتنێ دا کەس نابێژیت «هەژدە و سیه». ل بریتانیا ٢٤ دەمژمێر بتنێ د خشتێن شەمەندەفەر و فڕۆکان دا دهێن، و ل ئەمریکا گەلەک کێم.
 == کەنگی دەستپێدکەت؟ | What time does it start?
 w the clock | دەمژمێرا دیواری | v:clock
 w the watch | دەمژمێرا دەستی | e:⌚
@@ -60,7 +60,7 @@ t پەیڤ; رامان; نموونە; رامان
  Why?; بۆچی؟; Why are you sad?; بۆچی تو یێ خەمگینی؟
  How?; چاوا؟; How's your mother?; دایکا تە چاوایە؟
  Which?; کیژ؟; Which bus is it?; کیژ پاسە؟
- Whose?; یێ کێ؟; Whose bag is this?; ئەڤە چەنتێ کێیە؟
+ Whose?; یێ کێ؟; Whose bag is this?; ئەڤە جانتایا کییە؟
 r پەیڤا پرسیارێ هەردەم ل پێشیێ دهێت: Where is he? نە He is where?
 == How + پەیڤەکا دی | How old? How far?
 t پرسیار; رامان; بەرسڤ
@@ -79,7 +79,7 @@ s I'm at home because I'm {ill~sick}. | ئەز ل مالێمە چونکی ئەز
 p ئەڤ هەردوو وەکی ئێک دهێنە خواندن («هووز»)، بەلێ رامانا وان جودایە:
 t نڤیسین; رامان; نموونە
  Who's = Who is; کییە؟; Who's that man?
- Whose; یێ کێیە؟; Whose car is that?
+ Whose; یێ کییە؟; Whose car is that?
 d
  Zana: Who's that woman? | ئەو ژن کییە؟
  Dilhin: That's my teacher, Mrs{~.} Green. | ئەو مامۆستایا منە، خاتوون گرین.
@@ -87,7 +87,7 @@ d
  Dilhin: She's from {Scotland~Texas}. | ئەو ژ {سکۆتلاندێ~تێکساسێ}یە.
  Zana: And why is she here? | و بۆچی ل ڤێرێیە؟
  Dilhin: Because our lesson starts at ten! | چونکی دەرسا مە دەمژمێر دەه دەستپێدکەت!
-i د {ئینگلیزییا بریتانی~ئینگلیزییا ئەمریکی} دا، ئەگەر تە گوه لێ نەبوو، نەبێژە What? ب تنێ، چونکی پیچەکێ بێ رێزە. بێژە Sorry? یان {Pardon?~Excuse me?}
+i د {ئینگلیزییا بریتانی~ئینگلیزییا ئەمریکی} دا، ئەگەر تە گوه لێ نەبوو، نەبێژە What? بتنێ، چونکی پیچەکێ بێ رێزە. بێژە Sorry? یان {Pardon?~Excuse me?}
 x sel ___ are you from? – From Duhok. | Who | *Where | When
 x sel ___ is your birthday? – In May. | *When | Where | Who
 x sel ___ is that? – He's my brother. | What | *Who | Why
@@ -106,7 +106,7 @@ x de چونکی ئەز نەساخم. = Because I'm {ill~sick}.
 # 17 | Questions with do / does | پرسیار ب do و does | coach
 > ب هەمی کاران پرسیار بکەی؛ بەرسڤا کورت بدەی؛ پرسیارێن درێژ ب where، when و what چێکەی
 == do: هاریکارێ پرسیارێ | The helper "do"
-p د ئینگلیزی دا بۆ پرسیارێ پەیڤەکا هاریکار پێدڤییە: do. ئەو ل پێشیێ دهێت و ناهێتە وەرگێڕان؛ وەکی «ئەرێ …؟» یا کوردی یە.
+p د ئینگلیزی دا بۆ پرسیارێ پەیڤەکا هاریکار پێدڤییە: do. ئەو ل پێشیێ دهێت و ناهێتە وەرگێڕان؛ وەکی «ئەرێ …؟» یا کوردییە.
 b You|*speak|English. = تو ب ئینگلیزی دئاخڤی.
 b *Do|you|speak|English? = ئەرێ تو ب ئینگلیزی دئاخڤی؟
 t کەس; پرسیار; بەلێ; نەخێر
@@ -139,7 +139,7 @@ d
  Safin: From Duhok. Do you live here? | ژ دهۆکێ. تو ل ڤێرێ دژی؟
  Lana: Yes. I work in this hospital. What do you do? | بەلێ. ئەز د ڤێ نەخۆشخانێ دا کار دکەم. پیشەیێ تە چییە؟
  Safin: I'm a student. | ئەز قوتابیمە.
-i بەرسڤا کورت (Yes, I do.) ژ Yes ب تنێ جوانترە. د ئینگلیزی دا Yes یان No ب تنێ هندەک جاران وەکی بێزاربوونێ دهێتە بهیستن.
+i بەرسڤا کورت (Yes, I do.) ژ Yes بتنێ جوانترە. د ئینگلیزی دا Yes یان No بتنێ هندەک جاران وەکی بێزاربوونێ دهێتە بهیستن.
 x sel ___ you like coffee? | Are | *Do | Does
 x sel ___ she work here? | Do | Is | *Does
 x sel ___ you hungry? | Do | *Are | Does
@@ -155,9 +155,9 @@ x ord Where|does|your|brother|work|? | برایێ تە ل کیڤە کار دکە
 x de تو ل کیڤە دژی؟ = Where do you live?
 x de تو ب ئینگلیزی دئاخڤی؟ = Do you speak English?
 
-# 18 | Family and Possession | خێزان، و یێ من: my، your | wave
-> خێزانا خۆ بدەیە ناسین؛ بێژی تشتەک یێ کێیە: my، your، his و 's
-== خێزان | The family
+# 18 | Family and Possession | مالبات، و یێ من: my، your | wave
+> مالباتا خۆ بدەیە ناسین؛ بێژی تشتەک یێ کییە: my، your، his و 's
+== مالبات | The family
 w father / dad | باب | v:father
 w mother / mum | دایک | v:mother
 w parents | دایک و باب | v:parents
@@ -176,20 +176,20 @@ t پەیڤ; رامان
  cousin; پسمام / دۆتمام / پسخال …
  nephew / niece; برازا، خوارزا (کوڕ / کچ)
  mother-in-law; خەسوو
-i ب کوردی مام و خال، مەت و خالەت ژ ئێک جودانە. د ئینگلیزی دا هەر دو uncle نە و هەر دو aunt نە. و cousin هەم کوڕە هەم کچە! {ل بریتانیا دبێژنە دایکێ mum.~ل ئەمریکا دبێژنە دایکێ mom.}
-== یێ کێیە؟ | my, your, his …
+i ب کوردی مام و خال، مەت و خالەت ژ ئێک جودانە. د ئینگلیزی دا هەر دوو uncle نە و هەر دوو aunt نە. و cousin هەم کوڕە هەم کچە! {ل بریتانیا دبێژنە دایکێ mum.~ل ئەمریکا دبێژنە دایکێ mom.}
+== یێ کییە؟ | my, your, his …
 t کەس; یێ …; نموونە; رامان
  I; my; my brother; برایێ من
  you; your; your sister; خویشکا تە
  he; his; his car; ترومبێلا وی
  she; her; her phone; مۆبایلا وێ
- it; its; its name; ناڤێ وێ (تشت، گیانەوەر)
+ it; its; its name; ناڤێ وێ (تشت، ئاژەل)
  we; our; our house; خانیێ مە
  they; their; their children; زارۆکێن وان
-! his یان her ل دویڤ خودانیە، نە تشتی: Zana and his sister (خویشکا وی)، Avin and her brother (برایێ وێ).
+! his یان her ل دویف خودانییە، نە تشتی: Zana and his sister (خویشکا وی)، Avin and her brother (برایێ وێ).
 ! its (یێ وێ) بێ ' ە، it's = it is.
 == 's: یێ Avin | Avin's phone
-p بۆ ناڤان 's زێدە دبیت. رێز بەرەڤاژی کوردی یە: پێشی خودان، پاشی تشت.
+p بۆ ناڤان 's زێدە دبیت. رێز بەرەڤاژی کوردییە: پێشی خودان، پاشی تشت.
 b Avin|*'s|phone = مۆبایلا ئاڤینێ
 t ئینگلیزی; رامان
  my father's car; ترومبێلا بابێ من
@@ -197,7 +197,7 @@ t ئینگلیزی; رامان
  my parents' house; خانیێ دایک و بابێن من
 r ئەگەر ناڤ کۆ بیت و s هەبیت، بتنێ ' دهێت: my parents' house.
 == پێکڤە بخوینە | Reading
-z This is my family. My father's name is Hamid and my mother's name is Amine. I have one brother and one sister. My brother is married. His wife's name is Lana and they have a little son. My sister isn't married. She lives with our parents. | ئەڤە خێزانا منە. ناڤێ بابێ من حەمیدە و ناڤێ دایکا من ئەمینەیە. من برایەک و خویشکەک هەنە. برایێ من یێ ژنئینایە. ناڤێ هەڤژینا وی لانایە و وان کوڕەکێ بچویک هەیە. خویشکا من شوی نەکرییە. ئەو دگەل دایک و بابێن مە دژیت.
+z This is my family. My father's name is Hamid and my mother's name is Amine. I have one brother and one sister. My brother is married. His wife's name is Lana and they have a little son. My sister isn't married. She lives with our parents. | ئەڤە مالباتا منە. ناڤێ بابێ من حەمیدە و ناڤێ دایکا من ئەمینەیە. من برایەک و خویشکەک هەنە. برایێ من یێ ژنئینایە. ناڤێ هەڤژینا وی لانایە و وان کوڕەکێ بچووک هەیە. خویشکا من شوی نەکرییە. ئەو دگەل دایک و بابێن مە دژیت.
 s Are you married? – Yes, I am. / No, I'm single. | تو یێ ژنئینایی؟ (یا ب شویی؟) – بەلێ. / نەخێر، ئەز یێ سەلتم.
 s Do you have any brothers or sisters? | تە خویشک و برا هەنە؟
 x sel بابێ بابێ من: | uncle | *grandfather | brother
@@ -211,7 +211,7 @@ x gap The dog is small. ___ name is Max. = Its
 x gap my mother and my father = my ___ = parents
 x match son=کوڕ; daughter=کچ; wife=هەڤژین; uncle=مام / خال
 x ord My|brother's|name|is|Metin|. | ناڤێ برایێ من مەتینە.
-x ord They|have|two|little|sons|. | وان دو کوڕێن بچویک هەنە.
+x ord They|have|two|little|sons|. | وان دوو کوڕێن بچووک هەنە.
 x de ترومبێلا بابێ من = my father's car
 x de ئەڤە خویشکا منە. = This is my sister.
 
@@ -299,7 +299,7 @@ t بڕ; رامان; نموونە; رامان
  a loaf of; نانەک; a loaf of bread; نانەکێ تەمام
 == ب رێز داخواز بکە | Asking politely
 s I'd like a kilo of tomatoes, please. | من کیلۆیەکا تەماتان دڤێت، ژ کەرەما خۆ.
-s Can I have two bottles of water, please? | دشێم دو شویشەیێن ئاڤێ وەرگرم، ژ کەرەما خۆ؟
+s Can I have two bottles of water, please? | دشێم دوو شویشەیێن ئاڤێ وەرگرم، ژ کەرەما خۆ؟
 s How much is this shirt? | بهایێ ڤی کراسی چەندە؟
 s How much are these shoes? | بهایێ ڤان پێلاڤان چەندە؟
 s Do you have this in blue? | هەوە ئەڤە ب رەنگێ شین هەیە؟
@@ -336,10 +336,10 @@ x de شویشەیەکا ئاڤێ، ژ کەرەما خۆ. = A bottle of water, pl
 # 21 | Review 3 | پێداچوونا ٣: وانێن ١٥–٢٠ | happy
 > وانێن ١٥ هەتا ٢٠ تاقی بکەی؛ نیڤا کتێبێ تەمام بکەی
 == ئەز دشێم … | I can …
-rev 15 دەمژمێرێ بپرسم و بێژم; 16 ب who، what، where پرسیار بکەم; 17 ب do و does پرسیار بکەم; 18 خێزانا خۆ بدەمە ناسین; 19 بێژم حەز ژ چ خوارنێ دکەم; 20 ل دکانێ بازاری بکەم
+rev 15 دەمژمێرێ بپرسم و بێژم; 16 ب who، what، where پرسیار بکەم; 17 ب do و does پرسیار بکەم; 18 مالباتا خۆ بدەمە ناسین; 19 بێژم حەز ژ چ خوارنێ دکەم; 20 ل دکانێ بازاری بکەم
 p دەستخۆش! تو گەهشتییە نیڤا کتێبێ. نوکە تو دشێی خۆ بدەیە ناسین، بازاری بکەی و پرسیاران بکەی.
 == پێکڤە بخوینە | Reading
-z Hi, I'm Dilhin. It's Saturday morning and I'm at the market with my mother. We're here every Saturday at nine o'clock. My mother likes this market because the vegetables are good and cheap. Today we'd like two kilos of tomatoes, some potatoes and a big fish. My brother doesn't like fish, but it's my father's {favourite~favorite} food! | سلاڤ، ئەز دلهینم. سپێدەیا شەمبییە و ئەز دگەل دایکا خۆ ل بازارێمە. ئەم هەر شەمبی دەمژمێر نەه ل ڤێرێنە. دایکا من حەز ژ ڤی بازاڕی دکەت، چونکی کەسکاتی باش و هەرزانە. ئەڤرۆ مە دو کیلۆیێن تەماتان، پیچەکا پەتاتان و ماسیەکێ مەزن دڤێت. برایێ من حەز ژ ماسی ناکەت، بەلێ خوارنا ب دلێ بابێ من یا ئێکێیە!
+z Hi, I'm Dilhin. It's Saturday morning and I'm at the market with my mother. We're here every Saturday at nine o'clock. My mother likes this market because the vegetables are good and cheap. Today we'd like two kilos of tomatoes, some potatoes and a big fish. My brother doesn't like fish, but it's my father's {favourite~favorite} food! | سلاڤ، ئەز دلهینم. سپێدەیا شەمبییە و ئەز دگەل دایکا خۆ ل بازارێمە. ئەم هەر شەمبی دەمژمێر نەه ل ڤێرێنە. دایکا من حەز ژ ڤی بازاری دکەت، چونکی کەسکاتی باش و هەرزانە. ئەڤرۆ مە دوو کیلۆیێن تەماتان، پیچەکا پەتاتان و ماسیەکێ مەزن دڤێت. برایێ من حەز ژ ماسی ناکەت، بەلێ خوارنا ب دلێ بابێ من یا ئێکێیە!
 x sel Where is Dilhin? | at home | *at the market | at school
 x sel What time are they there? | *at nine | at ten | at eight
 x sel Why does her mother like the market? | It's big. | *It's good and cheap. | It's near.

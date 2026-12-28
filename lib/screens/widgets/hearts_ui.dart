@@ -121,7 +121,7 @@ class _NoHeartsState extends State<_NoHearts> {
 
 // ───────────────────────── 🎁 پیکۆ دیاریێ ددەت ─────────────────────────
 
-/// ٣ / ٥ / ١٠ / ٢٠ / ٢٥ دروست ل دویڤ ئێک ➔ پیکۆ دهێت و دلان ددەت (Super: XP)
+/// ٣ / ٥ / ١٠ / ٢٠ / ٢٥ دروست ل دویف ئێک ➔ پیکۆ دهێت و دلان ددەت (Super: XP)
 void showHeartGift(BuildContext context, int run, int hearts, {int xp = 0}) {
   final o = Overlay.maybeOf(context);
   if (o == null || (hearts <= 0 && xp <= 0)) return;
@@ -187,7 +187,7 @@ class _HeartGiftState extends State<_HeartGift> with SingleTickerProviderStateMi
                         boxShadow: [BoxShadow(color: (xp ? const Color(0xFFFFC21A) : col).withValues(alpha: .5), blurRadius: 30)],
                       ),
                       child: Column(mainAxisSize: MainAxisSize.min, children: [
-                        Text(tr(n, '${kuNum(widget.run)} دروست ل دویڤ ئێک!', '${widget.run} richtige am Stück!', '${widget.run} right in a row!'),
+                        Text(tr(n, '${kuNum(widget.run)} دروست ل دویف ئێک!', '${widget.run} richtige am Stück!', '${widget.run} right in a row!'),
                             textDirection: n.direction, style: TextStyle(decoration: TextDecoration.none, fontFamily: ku ? 'Sarchia' : 'Roboto', fontSize: 20, fontWeight: FontWeight.w900, color: Colors.white)),
                         const SizedBox(height: 5),
                         Row(mainAxisSize: MainAxisSize.min, textDirection: TextDirection.ltr, children: [

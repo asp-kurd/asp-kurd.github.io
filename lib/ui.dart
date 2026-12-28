@@ -10,14 +10,14 @@ import 'services/sfx.dart';
 /// رەنگێن ئەپی — 🌙 تاری / ☀️ رۆهن
 /// [dark] ژ لایێ ThemeController ڤە دهێتە گوهۆڕین.
 class AppColors {
-  /// ڕووکار: dark · light · red (ل سەر سۆری) · pink (ل سەر سپی)
+  /// رووکار: dark · light · red (ل سەر سۆری) · pink (ل سەر سپی)
   static String mode = 'dark';
   static bool get dark => mode == 'dark' || mode == 'red';
   static set dark(bool d) => mode = d ? 'dark' : 'light';
   static bool get isRed => mode == 'red';
   static bool get isPink => mode == 'pink';
 
-  /// 👑 ڕووکارێ سەرەکی: شینێ تاری + زێڕ
+  /// 👑 رووکارێ سەرەکی: شینێ تاری + زێڕ
   static bool get royal => mode == 'dark';
 
   static T _m<T>(T d, T l, T r, T p) => switch (mode) { 'light' => l, 'red' => r, 'pink' => p, _ => d };
@@ -33,10 +33,10 @@ class AppColors {
   static Color get tint => _m(const Color(0xFF12336B), const Color(0xFFE2F3FC), const Color(0xFF4A1420), const Color(0xFFFFE4EE));
   static Color get germanText => _m(const Color(0xFFBEE9FF), const Color(0xFF0B6E99), const Color(0xFFFFD3D8), const Color(0xFFB81862));
 
-  /// 🎨 رەنگێ سەرەکی یێ ڕووکاری (دوگمەیێن دەنگی، هەلبژارتن، لینک …)
+  /// 🎨 رەنگێ سەرەکی یێ رووکاری (دوگمەیێن دەنگی، هەلبژارتن، لینک …)
   static Color get accent => _m(blue, blue, const Color(0xFFFF7088), const Color(0xFFEC4899));
 
-  /// شێوەیێن گرتی ل رێکێ (ڕوو / لێڤ) و هێلا دناڤبەرا وان
+  /// شێوەیێن گرتی ل رێکێ (روو / لێڤ) و هێلا دناڤبەرا وان
   static Color get lockFace => _m(const Color(0xFF233561), const Color(0xFFE5E8EA), const Color(0xFF4A2129), const Color(0xFFF6DDE6));
   static Color get lockLip => _m(const Color(0xFF142145), const Color(0xFFC9CED1), const Color(0xFF34141A), const Color(0xFFE6BFCD));
   /// لێڤا ژێر یا کارتێن هەلبژارتنێ
@@ -65,7 +65,7 @@ class AppColors {
   static const orange = Color(0xFFFF9600);
 }
 
-/// وەرگێڕانا دەقێن ڕووکارێ ئەپی ب هەرسێ زمانان
+/// وەرگێڕانا دەقێن رووکارێ ئەپی ب هەرسێ زمانان
 String tr(AppLanguage l, String ku, String de, String en) => switch (l) {
       AppLanguage.badini => ku,
       AppLanguage.german => de,
@@ -234,7 +234,7 @@ class SoundButton extends StatelessWidget {
   }
 }
 
-/// سێبەرا نەرم ل بن تشتەکێ (هێلکەیی)
+/// سیبەرا نەرم ل بن تشتەکێ (هێلکەیی)
 class SoftShadow extends StatelessWidget {
   final double width, height, alpha;
   const SoftShadow({super.key, required this.width, this.height = 10, this.alpha = 0.32});
@@ -332,7 +332,7 @@ class _StateFxState extends State<StateFx> with SingleTickerProviderStateMixin {
 class OptionTile extends StatelessWidget {
   final String text;
   final bool selected;
-  final Color? stateColor; // سەوز/سۆر پشتی پشکنینێ
+  final Color? stateColor; // کەسک/سۆر پشتی پشکنینێ
   final VoidCallback? onTap;
   final TextDirection? textDirection;
   final String? subtitle; // 💬 رامان ل بن هەلبژارتنێ (هاریکاری)
@@ -358,7 +358,7 @@ class OptionTile extends StatelessWidget {
         ? Icons.check_circle_rounded
         : (stateColor == AppColors.red ? Icons.cancel_rounded : (stateColor == AppColors.orange ? Icons.lightbulb_rounded : null));
     final ink = active ? (AppColors.dark ? Color.lerp(c, Colors.white, 0.35)! : lipOf(c, 0.22)) : AppColors.fg;
-    // 🔲 دوگمەیا بچویک (٢×٢ / ٣ د ڕێزەکێ دا): نیشان ل کوژی، و پەیڤ قەت ناهێتە پارچەکرن
+    // 🔲 دوگمەیا بچووک (٢×٢ / ٣ د رێزەکێ دا): نیشان ل کوژی، و پەیڤ قەت ناهێتە پارچەکرن
     final small = minHeight > 0, one = !text.trim().contains(' ');
     return AnimatedOpacity(
       duration: const Duration(milliseconds: 250),
@@ -434,7 +434,7 @@ class EmojiPic extends StatelessWidget {
   static final _cache = <String, String?>{};
   static String? assetOf(String e) => _cache.putIfAbsent(e, () {
         final k = [for (final r in e.trim().runes) if (r != 0xFE0F) r.toRadixString(16)].join('-');
-        if (k == '1f5e3') return 'assets/img/emoji/1f3a4.webp'; // 🗣️ (سێبەرا رەش) ➔ 🎤
+        if (k == '1f5e3') return 'assets/img/emoji/1f3a4.webp'; // 🗣️ (سیبەرا رەش) ➔ 🎤
         return emoji3d.contains(k) ? 'assets/img/emoji/$k.webp' : null;
       });
 

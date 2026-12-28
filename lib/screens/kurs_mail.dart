@@ -5,7 +5,7 @@ part of 'kurs_screen.dart';
 /// QR ➔ وانە (١–٤٠) یان بەشێ ئیمەیلان (٤١)
 Widget kursPage(int n, {WidgetBuilder? exit, bool quiz = false}) => n == Kurs.mailN ? KursMailScreen(exit: exit) : KursLessonScreen(n: n, exit: exit, quiz: quiz);
 
-/// رەنگێن خالان (هەمان رەنگ د پەرتووکێ دا: mails.py)، ڕوونتر بۆ پشتەکا تاری
+/// رەنگێن خالان (هەمان رەنگ د پەرتووکێ دا: mails.py)، روونتر بۆ پشتەکا تاری
 Color _pc(int i) {
   final dark = AppColors.dark;
   return switch (i) {
@@ -111,7 +111,7 @@ class KursMailTask extends StatefulWidget {
   State<KursMailTask> createState() => _KursMailTaskState();
 }
 
-/// ✍️ تێکست ب رەنگێن خەلەتیان: سۆر = خەلەت، پرتەقالی = «درستە، بەلێ …»
+/// ✍️ تێکست ب رەنگێن خەلەتیان: سۆر = خەلەت، پرتەقالی = «دروستە، بەلێ …»
 class _MarkCtrl extends TextEditingController {
   _MarkCtrl({super.text});
   List<Finding> marks = const [];
@@ -149,7 +149,7 @@ class _KursMailTaskState extends State<KursMailTask> {
   List<Finding>? found;
 
   /// چەند جاران هەمان خەلەتی پشتی دوگمەیێ مایە: ١ = «دیسا هەول بدە»، ٢+ = راستکرن دیار دبیت
-  String _snap = ''; // تێکستێ دەمێ پشکنینێ (جهـ ل دویڤ وی نە)
+  String _snap = ''; // تێکستێ دەمێ پشکنینێ (جه ل دویف وی نە)
   final Map<String, int> _tries = {};
   final Set<String> _open = {};
   int _fixed = 0;
@@ -209,7 +209,7 @@ class _KursMailTaskState extends State<KursMailTask> {
 
   // ───────────────────────── ✅ راستکرن ─────────────────────────
 
-  /// ناسناما خەلەتیێ (نە ب جهـ، دا پشتی نڤیسینێ ژی بهێتە نیاسین)
+  /// ناسناما خەلەتیێ (نە ب جه، دا پشتی نڤیسینێ ژی بهێتە نیاسین)
   String _id(Finding f) => '${f.k}|${f.s < 0 ? f.a.join() : _snap.substring(f.s, f.e)}';
   bool _shown(Finding f) => f.soft || (_tries[_id(f)] ?? 0) >= 2 || _open.contains(_id(f));
 
@@ -281,7 +281,7 @@ class _KursMailTaskState extends State<KursMailTask> {
     Kurs.setDraft(widget.i, t);
     cheer = false;
     if (found != null) {
-      c.marks = const []; // جهـ گوهۆڕین ➔ پشتی پیچەکێ ژ نوو
+      c.marks = const []; // جه گوهۆڕین ➔ پشتی پیچەکێ ژ نوو
       _live?.cancel();
       _live = Timer(const Duration(milliseconds: 700), () {
         if (mounted && c.text.trim().isNotEmpty && !c.value.composing.isValid) _set(_review(c.text));
@@ -400,7 +400,7 @@ class _KursMailTaskState extends State<KursMailTask> {
           Expanded(
             child: Text(
               f.soft
-                  ? (info || f.fix == null ? title : tr(_ui, 'درستە، بەلێ دروستتر:', 'Richtig, aber besser:', 'Right, but better:'))
+                  ? (info || f.fix == null ? title : tr(_ui, 'دروستە، بەلێ دروستتر:', 'Richtig, aber besser:', 'Right, but better:'))
                   : open
                       ? tr(_ui, 'راستکرن', 'Korrektur', 'Correction')
                       : tr(_ui, 'خەلەتیەک ل ڤێرێ هەیە. دیسا هەول بدە!', 'Hier stimmt etwas nicht. Versuch es noch einmal!', 'Something is wrong here. Try again!'),
@@ -446,7 +446,7 @@ class _KursMailTaskState extends State<KursMailTask> {
     final r = found!, err = [for (final f in r) if (!f.soft) f], soft = [for (final f in r) if (f.soft) f];
     final miss = {for (final f in r) if (f.k == 'point') int.parse(f.a[1])};
     final ok = err.isEmpty, all = ok && soft.isEmpty;
-    // رستێن مە باش تێنەگەهشتین: ناشێین بێژین «درستە»
+    // رستێن مە باش تێنەگەهشتین: ناشێین بێژین «دروستە»
     final dim = [for (final f in soft) if (f.k == 'unklar' || f.k == 'noverb') f].length;
     String n(int x) => _ui == AppLanguage.badini ? _ar(x) : '$x';
     return _box(
@@ -467,7 +467,7 @@ class _KursMailTaskState extends State<KursMailTask> {
                           : ok && dim > 0
                               ? tr(_ui, '${n(dim)} رستە بۆ مە نە یا دیارە', '$dim ${dim == 1 ? 'Satz ist' : 'Sätze sind'} nicht klar', '$dim ${dim == 1 ? 'sentence is' : 'sentences are'} not clear')
                           : ok
-                              ? tr(_ui, 'درستە! تنێ ${n(soft.length)} پێشنیار هەنە', 'Richtig! Nur ${soft.length} Tipps', 'Correct! Just ${soft.length} tips')
+                              ? tr(_ui, 'دروستە! تنێ ${n(soft.length)} پێشنیار هەنە', 'Richtig! Nur ${soft.length} Tipps', 'Correct! Just ${soft.length} tips')
                               : tr(_ui, '${n(err.length)} خەلەتی هەنە', '${err.length} ${err.length == 1 ? 'Fehler' : 'Fehler'}', '${err.length} ${err.length == 1 ? 'mistake' : 'mistakes'}'),
                       style: TextStyle(fontFamily: 'Sarchia', fontSize: 20, height: 1.45, fontWeight: FontWeight.w900, color: ok ? AppColors.green : AppColors.fg)),
                   Text(
@@ -503,7 +503,7 @@ class _KursMailTaskState extends State<KursMailTask> {
             if (err.any((f) => _shown(f) && f.fix != null) && err.length > 1)
               Padding(
                 padding: const EdgeInsets.only(bottom: 12),
-                child: _pill(tr(_ui, 'هەمیان بۆ من راست بکە', 'Alles korrigieren', 'Fix everything'), AppColors.green, () => _put(WriteCheck.fixAll(c.text, _review)), icon: Icons.auto_fix_high_rounded),
+                child: _pill(tr(_ui, 'هەمییان بۆ من راست بکە', 'Alles korrigieren', 'Fix everything'), AppColors.green, () => _put(WriteCheck.fixAll(c.text, _review)), icon: Icons.auto_fix_high_rounded),
               ),
             for (final f in soft) _card(f),
             Text(

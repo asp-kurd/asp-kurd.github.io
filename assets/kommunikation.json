@@ -15,7 +15,7 @@
       },
       {
        "de": "Guten Morgen, Frau Eco.",
-       "ku": "سپێدە باش، خاتوو ئێکۆ."
+       "ku": "سپێدە باش، خاتوون ئێکۆ."
       },
       {
        "de": "Guten Tag, Herr Yulu.",
@@ -85,7 +85,7 @@
       },
       {
        "de": "Ich komme aus Polen.",
-       "ku": "ئەز ژ پۆڵۆنیا مە."
+       "ku": "ئەز ژ پۆلۆنیا مە."
       },
       {
        "de": "Was sprechen Sie?",
@@ -97,11 +97,11 @@
       },
       {
        "de": "Entschuldigung!",
-       "ku": "ببورە!"
+       "ku": "ببوورە!"
       },
       {
        "de": "Tut mir leid.",
-       "ku": "ببورە / مخابن."
+       "ku": "ببوورە / مخابن."
       }
      ]
     }
@@ -113,11 +113,11 @@
     {
      "emoji": "😊",
      "de": "Befinden",
-     "ku": "تو چەوانی؟",
+     "ku": "تو چاوانی؟",
      "lines": [
       {
        "de": "Wie geht's?",
-       "ku": "چەوانی؟"
+       "ku": "چاوانی؟"
       },
       {
        "de": "Danke, super!",
@@ -129,7 +129,7 @@
       },
       {
        "de": "Wie geht es Ihnen?",
-       "ku": "هوین چەوانن؟"
+       "ku": "هوین چاوانن؟"
       },
       {
        "de": "Na ja, es geht.",
@@ -270,7 +270,7 @@
      "lines": [
       {
        "de": "Wie ist dein Zimmer?",
-       "ku": "ژوورا تە چەوایە؟"
+       "ku": "ژوورا تە چاوایە؟"
       },
       {
        "de": "Es ist nicht teuer.",
@@ -289,11 +289,11 @@
     {
      "emoji": "👍",
      "de": "Gefallen",
-     "ku": "دلچوون",
+     "ku": "ب دل بوون",
      "lines": [
       {
        "de": "Wie gefällt dir der Tisch?",
-       "ku": "مێز چەوا تە دلچوو؟"
+       "ku": "مێز ب دلێ تەیە؟"
       },
       {
        "de": "Sehr gut.",
@@ -371,11 +371,11 @@
       },
       {
        "de": "Das passt gut. Ich komme gern.",
-       "ku": "باشە. ب دلخۆشی دێ هێم."
+       "ku": "باشە. ب کەیفخۆشی دێ هێم."
       },
       {
        "de": "Da habe ich keine Zeit.",
-       "ku": "هینگێ دەمێ من نینە."
+       "ku": "هنگێ دەمێ من نینە."
       }
      ]
     }
@@ -414,7 +414,7 @@
      "lines": [
       {
        "de": "Wie ist das Wetter?",
-       "ku": "کەش و هەوا چەوایە؟"
+       "ku": "کەش و هەوا چاوایە؟"
       },
       {
        "de": "Die Sonne scheint.",
@@ -496,7 +496,7 @@
       },
       {
        "de": "Wollen wir Fahrrad fahren?",
-       "ku": "ئەم پاسکیلێ بهاژۆین؟"
+       "ku": "ئەم پایسکلێ بهاژۆین؟"
       },
       {
        "de": "Ja, super!",
@@ -511,7 +511,7 @@
      "lines": [
       {
        "de": "Bist du schon mal 100 Kilometer Fahrrad gefahren?",
-       "ku": "ئەرێ تە چ جاران ١٠٠ کیلۆمەتر پاسکیل هاژۆتییە؟"
+       "ku": "ئەرێ تە چ جاران ١٠٠ کیلۆمەتر پایسکل هاژۆتییە؟"
       },
       {
        "de": "Ja, schon einmal.",
@@ -593,7 +593,7 @@
       },
       {
        "de": "Wie ist die Arbeitszeit?",
-       "ku": "دەمێ کاری چەوایە؟"
+       "ku": "دەمێ کاری چاوایە؟"
       },
       {
        "de": "Ich hatte viel Arbeit.",
@@ -613,7 +613,7 @@
      "lines": [
       {
        "de": "Wie bitte?",
-       "ku": "چ؟ (ببورە، دووبارە بکە)"
+       "ku": "چ؟ (ببوورە، دووبارە بکە)"
       },
       {
        "de": "Können Sie das bitte wiederholen?",
@@ -632,11 +632,11 @@
     {
      "emoji": "🏨",
      "de": "Im Hotel",
-     "ku": "ل ئوتێلێ",
+     "ku": "ل هۆتێلێ",
      "lines": [
       {
        "de": "Ich habe ein Einzelzimmer reserviert.",
-       "ku": "من ژوورەکا ئێک کەسی حجز کرییە."
+       "ku": "من ژوورەکا ئێک کەسی حەجز کرییە."
       },
       {
        "de": "Nur Frühstück, bitte.",
@@ -659,15 +659,15 @@
      "lines": [
       {
        "de": "Zuerst muss man das Formular ausfüllen.",
-       "ku": "بەری هەمیان دڤێت فۆرم بهێتە پڕکرن."
+       "ku": "بەری هەمییان دڤێت فۆرم بهێتە پڕکرن."
       },
       {
        "de": "Danach …",
-       "ku": "پشتی هینگێ …"
+       "ku": "پشتی هنگێ …"
       },
       {
        "de": "Zum Schluss …",
-       "ku": "ل دوماهیێ …"
+       "ku": "ل دووماهیێ …"
       }
      ]
     }
@@ -687,7 +687,7 @@
       },
       {
        "de": "Gehen Sie gleich ins Bett.",
-       "ku": "یەکسەر بچنە جهێ خەوێ."
+       "ku": "ئێکسەر بچنە جهێ خەوێ."
       },
       {
        "de": "Der Doktor sagt, ich soll Tabletten nehmen.",
@@ -695,7 +695,7 @@
       },
       {
        "de": "Er soll viel trinken.",
-       "ku": "دڤێت ئەو گەلەک ڤەخوت."
+       "ku": "دڤێت ئەو گەلەک ڤەخۆت."
       }
      ]
     },
@@ -714,7 +714,7 @@
       },
       {
        "de": "Kommen Sie am Freitag um zehn Uhr.",
-       "ku": "رۆژا ئەینیێ دەمژمێر دەهـ وەرن."
+       "ku": "رۆژا ئەینیێ دەمژمێر دەه وەرن."
       },
       {
        "de": "Kann ich früher kommen? Es ist dringend.",
@@ -761,15 +761,15 @@
       },
       {
        "de": "Gehen Sie geradeaus und dann links.",
-       "ku": "راستەوخۆ بچن و پاشان بەرەف چەپێ."
+       "ku": "راست بچن و پاشی بەرەڤ چەپێ."
       },
       {
        "de": "Ist hier ein Hotel in der Nähe?",
-       "ku": "ئەرێ ل ڤێرێ ئوتێلەک نێزیک هەیە؟"
+       "ku": "ئەرێ ل ڤێرێ هۆتێلەک نێزیک هەیە؟"
       },
       {
        "de": "Tut mir leid, ich bin auch fremd hier.",
-       "ku": "ببورن، ئەز ژی ل ڤێرێ بیانیمە."
+       "ku": "ببوورن، ئەز ژی ل ڤێرێ بیانیمە."
       },
       {
        "de": "Kann ich zu Fuß gehen?",
@@ -792,7 +792,7 @@
       },
       {
        "de": "Von welchem Gleis fährt der Zug ab?",
-       "ku": "شەمەندەفەر ژ کیژ ڕێکێ دچیت؟"
+       "ku": "شەمەندەفەر ژ کیژ رێکێ دچیت؟"
       },
       {
        "de": "Muss ich umsteigen?",
@@ -824,11 +824,11 @@
       },
       {
        "de": "Würden Sie mir das bitte erklären?",
-       "ku": "هوین دشێن ڤێ بۆ من ڕوون بکەن؟"
+       "ku": "هوین دشێن ڤێ بۆ من روون بکەن؟"
       },
       {
        "de": "Natürlich, gern.",
-       "ku": "بێگومان، ب دلخۆشی."
+       "ku": "بێگومان، ب کەیفخۆشی."
       },
       {
        "de": "Nein, das geht leider gerade nicht.",
@@ -871,15 +871,15 @@
     {
      "emoji": "🧥",
      "de": "Etwas bewerten",
-     "ku": "بۆچوون",
+     "ku": "بیر و را",
      "lines": [
       {
        "de": "Die Jacke ist sehr schön.",
-       "ku": "جاکێت گەلەک یا جوانە."
+       "ku": "چاکێت گەلەک یا جوانە."
       },
       {
        "de": "Die Schuhe sind zu teuer.",
-       "ku": "پێڵاڤ زێدە گرانن."
+       "ku": "پێلاڤ زێدە گرانن."
       },
       {
        "de": "Der Pullover passt dir perfekt.",
@@ -887,7 +887,7 @@
       },
       {
        "de": "Wie findest du das Hemd?",
-       "ku": "تو کراسی چەوا دبینی؟"
+       "ku": "تو کراسی چاوا دبینی؟"
       },
       {
        "de": "Welche Tasche findest du schön? – Diese.",
@@ -902,15 +902,15 @@
      "lines": [
       {
        "de": "Entschuldigen Sie bitte, ich suche Stiefel.",
-       "ku": "ببورن، ئەز ل جزمێن بلند دگەڕێم."
+       "ku": "ببوورن، ئەز ل جزمێن بلند دگەڕم."
       },
       {
        "de": "Haben Sie die Hose auch in Größe 40?",
-       "ku": "ئەرێ ئەڤ پانتۆڵە ب قەبارێ ٤٠ هەیە؟"
+       "ku": "ئەرێ ئەڤ پانتۆلە ب قەبارێ ٤٠ هەیە؟"
       },
       {
        "de": "Was kostet denn der Rock?",
-       "ku": "تەنوور ب چەندە؟"
+       "ku": "تەنوورە ب چەندە؟"
       },
       {
        "de": "Wo ist die Kasse, bitte?",
@@ -984,7 +984,7 @@
       },
       {
        "de": "Ich komme gern!",
-       "ku": "ب دلخۆشی دێ هێم!"
+       "ku": "ب کەیفخۆشی دێ هێم!"
       },
       {
        "de": "Leider kann ich nicht kommen.",
@@ -1031,7 +1031,7 @@
       },
       {
        "de": "Weil ich in Deutschland arbeiten möchte.",
-       "ku": "چونکی ئەز دڤێم ل ئەلمانیا کار بکەم."
+       "ku": "چونکی من دڤێت ل ئەلمانیا کار بکەم."
       },
       {
        "de": "Ich bin müde, weil ich wenig geschlafen habe.",
@@ -1039,11 +1039,11 @@
       },
       {
        "de": "Er kommt nicht, weil er krank ist.",
-       "ku": "ئەو نائێت، چونکی ئەو نەساخە."
+       "ku": "ئەو ناهێت، چونکی ئەو نەساخە."
       },
       {
        "de": "Sie ist glücklich, weil ihre Familie zu Besuch kommt.",
-       "ku": "ئەو یا دلخۆشە، چونکی مالباتا وێ دێ بۆ سەرەدانێ ئێن."
+       "ku": "ئەو یا کەیفخۆشە، چونکی مالباتا وێ دێ بۆ سەرەدانێ ئێن."
       },
       {
        "de": "Wir bleiben zu Hause, weil es regnet.",
@@ -1070,7 +1070,7 @@
       },
       {
        "de": "Wir sind letztes Jahr umgezogen.",
-       "ku": "ئەم پار ماڵا خۆ ڤەگوهاستین."
+       "ku": "ئەم پار مالا خۆ ڤەگوهاستین."
       },
       {
        "de": "Ich habe gestern mit meiner Mutter telefoniert.",
@@ -1078,11 +1078,11 @@
       },
       {
        "de": "Das Paket ist nicht angekommen.",
-       "ku": "پاکەت نەگەهشت."
+       "ku": "پاکێت نەگەهشت."
       },
       {
        "de": "Was hast du am Wochenende erlebt?",
-       "ku": "تە دوماهیا حەفتیێ چ دیت / چ ب سەرێ تە هات؟"
+       "ku": "تە دووماهیا حەفتیێ چ دیت / چ ب سەرێ تە هات؟"
       },
       {
        "de": "Ich habe mein Handy im Zug vergessen.",
@@ -1137,7 +1137,7 @@
      "lines": [
       {
        "de": "Wohin stellst du den Fernseher?",
-       "ku": "تو تەلەفزیۆنێ دێ دانییە کیڤە؟"
+       "ku": "تو تەلەڤزیۆنێ دێ دانییە کیڤە؟"
       },
       {
        "de": "Ich stelle ihn neben das Regal.",
@@ -1176,11 +1176,11 @@
       },
       {
        "de": "Die Musik ist zu laut!",
-       "ku": "مۆسیقا گەلەک ب دەنگە!"
+       "ku": "موزیک گەلەک ب دەنگە!"
       },
       {
        "de": "Können Sie bitte ein Paket für mich annehmen?",
-       "ku": "هوین دشێن پاکەتەکێ بۆ من وەربگرن؟"
+       "ku": "هوین دشێن پاکێتەکێ بۆ من وەربگرن؟"
       }
      ]
     },
@@ -1258,7 +1258,7 @@
       },
       {
        "de": "In meiner Heimat isst man viel Brot und Joghurt.",
-       "ku": "ل وەلاتێ من مرۆڤ گەلەک نان و ماستی دخوت."
+       "ku": "ل وەلاتێ من مرۆڤ گەلەک نان و ماستی دخۆت."
       }
      ]
     },
@@ -1328,11 +1328,11 @@
      "lines": [
       {
        "de": "Firma Weigand, Sie sprechen mit Frau Koçer.",
-       "ku": "کۆمپانیا ڤایگاند، هوین دگەل خاتوو کۆچەر دئاخڤن."
+       "ku": "کۆمپانیا ڤایگاند، هوین دگەل خاتوون کۆچەر دئاخڤن."
       },
       {
        "de": "Kann ich bitte mit Herrn Schulz sprechen?",
-       "ku": "دشێم دگەل کاک شولتس باخڤم؟"
+       "ku": "دشێم دگەل کاک شولتس بئاخڤم؟"
       },
       {
        "de": "Einen Moment, ich verbinde Sie.",
@@ -1379,7 +1379,7 @@
       },
       {
        "de": "Was machst du, wenn du Feierabend hast?",
-       "ku": "تو چ دکەی دەمێ کارێ تە ب دوماهی دهێت؟"
+       "ku": "تو چ دکەی دەمێ کارێ تە ب دووماهی دهێت؟"
       },
       {
        "de": "Wenn ich müde bin, trinke ich einen Tee.",
@@ -1406,7 +1406,7 @@
       },
       {
        "de": "Ihr solltet die E-Mail sofort beantworten.",
-       "ku": "باشترە هوین بەرسڤا ئیمەیلێ دەستبەجه بدەن."
+       "ku": "باشترە هوین بەرسڤا ئیمەیلێ دەستبەجێ بدەن."
       },
       {
        "de": "Was soll ich machen?",
@@ -1453,7 +1453,7 @@
      "lines": [
       {
        "de": "Ich freue mich.",
-       "ku": "ئەز دلخۆشم."
+       "ku": "ئەز کەیفخۆشم."
       },
       {
        "de": "Er ärgert sich.",
@@ -1488,11 +1488,11 @@
      "lines": [
       {
        "de": "Ich freue mich auf das Wochenende.",
-       "ku": "ئەز ب هیڤیا دوماهیا حەفتیێ مە (دلخۆشم)."
+       "ku": "ئەز ب هیڤیا دووماهیا حەفتیێ مە (کەیفخۆشم)."
       },
       {
        "de": "Ich freue mich über das Geschenk.",
-       "ku": "ئەز ب دیاریێ دلخۆشم."
+       "ku": "ئەز ب دیاریێ کەیفخۆشم."
       },
       {
        "de": "Interessierst du dich für Fußball?",
@@ -1528,7 +1528,7 @@
      "lines": [
       {
        "de": "Als Kind wollte ich Pilot werden.",
-       "ku": "دەمێ زارۆک بووم من دڤیا ببمە فرۆکەڤان."
+       "ku": "دەمێ زارۆک بووم من دڤیا ببمە فڕۆکەڤان."
       },
       {
        "de": "Ich musste jeden Tag früh aufstehen.",
@@ -1540,7 +1540,7 @@
       },
       {
        "de": "Durftest du als Kind lange fernsehen?",
-       "ku": "دەمێ زارۆک بووی، رێ ب تە ددا گەلەک تەلەفزیۆنێ ببینی؟"
+       "ku": "دەمێ زارۆک بووی، رێ ب تە ددا گەلەک تەلەڤزیۆنێ ببینی؟"
       },
       {
        "de": "Sie sollte um acht Uhr zu Hause sein.",
@@ -1627,7 +1627,7 @@
       },
       {
        "de": "Wir bringen den Gästen Tee.",
-       "ku": "ئەم چایێ دبەینە بۆ میڤانان."
+       "ku": "ئەم چایێ دبەینە بۆ مێڤانان."
       }
      ]
     },
@@ -1670,7 +1670,7 @@
       },
       {
        "de": "Am Wochenende habe ich nichts vor.",
-       "ku": "دوماهیا حەفتیێ چ پلانێن من نینن."
+       "ku": "دووماهیا حەفتیێ چ پلانێن من نینن."
       }
      ]
     },
@@ -1697,7 +1697,7 @@
       },
       {
        "de": "Gute Idee! Das machen wir.",
-       "ku": "بیرەکا باشە! وێ دکەین."
+       "ku": "هزرەکا باشە! وێ دکەین."
       },
       {
        "de": "Ich habe keine Zeit, ich muss arbeiten.",
@@ -1736,7 +1736,7 @@
       },
       {
        "de": "Wir könnten am Sonntag grillen.",
-       "ku": "ئەم دشێین یەکشەمبیێ گۆشتێ برژاندی چێکەین."
+       "ku": "ئەم دشێین ئێکشەمبیێ گۆشتێ برژاندی چێکەین."
       },
       {
        "de": "An deiner Stelle würde ich früher schlafen.",
@@ -1775,7 +1775,7 @@
       },
       {
        "de": "Der Bus kam zu spät. Trotzdem war ich pünktlich.",
-       "ku": "پاس دەرەنگ هات. دیسا ژی ئەز ل دەمێ خۆ بووم."
+       "ku": "پاس درەنگ هات. دیسا ژی ئەز ل دەمێ خۆ بووم."
       }
      ]
     }
@@ -1791,7 +1791,7 @@
      "lines": [
       {
        "de": "Ich suche einen neuen Rucksack.",
-       "ku": "ئەز ل جانتایەکا پشتێ یا نوو دگەڕێم."
+       "ku": "ئەز ل جانتایەکا پشتێ یا نوو دگەڕم."
       },
       {
        "de": "Das ist ein schönes Geschenk.",
@@ -1803,7 +1803,7 @@
       },
       {
        "de": "Er trägt einen alten Mantel.",
-       "ku": "ئەو بالتۆیەکێ کەڤن دکەتە بەر خۆ."
+       "ku": "ئەو قاپووتەکێ کەڤن دکەتە بەر خۆ."
       },
       {
        "de": "Ich wünsche mir ein großes Zimmer.",
@@ -1846,7 +1846,7 @@
       },
       {
        "de": "Dieses Handy ist am billigsten.",
-       "ku": "ئەڤ مۆبایلە ژ هەمییان ئەرزانترە."
+       "ku": "ئەڤ مۆبایلە ژ هەمییان هەرزانترە."
       },
       {
        "de": "Mein Bruder ist größer als ich.",
@@ -1897,11 +1897,11 @@
      "lines": [
       {
        "de": "Das Paket wird morgen gebracht.",
-       "ku": "پاکەت دێ سبەی هێتە ئینان."
+       "ku": "پاکێت دێ سوبەهی هێتە ئینان."
       },
       {
        "de": "Die Briefe werden um zehn Uhr abgeholt.",
-       "ku": "نامە دەمژمێر دەهـ دهێنە برن."
+       "ku": "نامە دەمژمێر دەه دهێنە برن."
       },
       {
        "de": "Hier wird Deutsch gesprochen.",
@@ -1944,7 +1944,7 @@
       },
       {
        "de": "Mit dem alten Laptop arbeite ich nicht mehr.",
-       "ku": "ئەز ب لاپتۆپا کەڤن ئیدی کار ناکەم."
+       "ku": "ئەز ب لاپتۆپا کەڤن ئێدی کار ناکەم."
       },
       {
        "de": "Was für ein Handy hast du?",
@@ -2011,7 +2011,7 @@
       },
       {
        "de": "Der Zug hat Verspätung, deshalb komme ich später.",
-       "ku": "شەمەندەفەر دەرەنگ کەفتییە، لەوما ئەز دێ پاشی هێم."
+       "ku": "شەمەندەفەر درەنگ کەفتییە، لەوما ئەز دێ پاشی هێم."
       },
       {
        "de": "Die Straße ist gesperrt.",
@@ -2078,7 +2078,7 @@
       },
       {
        "de": "Ich möchte mich beschweren.",
-       "ku": "ئەز دڤێم گازندێ بکەم."
+       "ku": "من دڤێت گازندێ بکەم."
       },
       {
        "de": "frische Luft und gutes Essen",
@@ -2152,15 +2152,15 @@
       },
       {
        "de": "Weißt du, ob der Laden heute offen ist?",
-       "ku": "دزانی کا دووکان ئەڤرۆ ڤەکرییە؟"
+       "ku": "دزانی کا دکان ئەڤرۆ ڤەکرییە؟"
       },
       {
        "de": "Ich frage, wie viel das kostet.",
-       "ku": "ئەز پسیار دکەم کا ئەڤە ب چەندە."
+       "ku": "ئەز پرسیار دکەم کا ئەڤە ب چەندە."
       },
       {
        "de": "Kannst du mir sagen, wer das gemacht hat?",
-       "ku": "تو دشێی بێژیە من کا کێ ئەڤە کر؟"
+       "ku": "تو دشێی بێژییە من کا کێ ئەڤە کر؟"
       },
       {
        "de": "Ich bin nicht sicher, ob das stimmt.",
@@ -2183,7 +2183,7 @@
       },
       {
        "de": "Wir lassen die Wohnung streichen.",
-       "ku": "ئەم خانی ددەینە بۆیاغکرن."
+       "ku": "ئەم خانی ددەینە بۆیاخکرن."
       },
       {
        "de": "Lass mich in Ruhe!",
@@ -2195,7 +2195,7 @@
       },
       {
        "de": "Ich habe das Kleid reinigen lassen.",
-       "ku": "من جلک دانا شویشتنا وشک."
+       "ku": "من فیستان دا هشکشویێ."
       },
       {
        "de": "Wo kann ich meinen Pass verlängern lassen?",
@@ -2219,7 +2219,7 @@
       },
       {
        "de": "Früher hatten wir keinen Fernseher.",
-       "ku": "بەرێ تەلەفزیۆن ل نک مە نەبوو."
+       "ku": "بەرێ تەلەڤزیۆن ل نک مە نەبوو."
       },
       {
        "de": "Damals war alles anders.",
@@ -2231,7 +2231,7 @@
       },
       {
        "de": "Mit 18 habe ich den Führerschein gemacht.",
-       "ku": "ل ١٨ سالیێ من مۆلەتا لێخوڕینێ وەرگرت."
+       "ku": "ل ١٨ سالیێ من مۆلەتا هاژۆتنێ وەرگرت."
       },
       {
        "de": "Wir spielten jeden Tag draußen.",
@@ -2246,11 +2246,11 @@
     {
      "emoji": "👨‍👩‍👧",
      "de": "Zukunftspläne",
-     "ku": "پلانێن پاشەڕۆژێ",
+     "ku": "پلانێن پاشەرۆژێ",
      "lines": [
       {
        "de": "Ich möchte später eine Familie gründen.",
-       "ku": "پاشی ئەز دڤێم مالباتەکێ پێکبینم."
+       "ku": "پاشی من دڤێت مالباتەکێ پێکبینم."
       },
       {
        "de": "Ich hoffe, dass ich die B1-Prüfung schaffe.",
@@ -2258,7 +2258,7 @@
       },
       {
        "de": "In fünf Jahren würde ich gern ein eigenes Geschäft haben.",
-       "ku": "پشتی پێنج سالان من دڤێت دووکانەکا خۆ هەبیت."
+       "ku": "پشتی پێنج سالان من دڤێت دکانەکا خۆ هەبیت."
       },
       {
        "de": "Ich plane, nächstes Jahr nach Hause zu fliegen.",

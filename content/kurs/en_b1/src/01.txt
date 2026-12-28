@@ -1,7 +1,7 @@
 # 1 | The Train Had Already Left | شەمەندەفەر چووبوو: Past Perfect | wave
 > بێژی کیژ رویدان بەری یا دی قەومییە؛ had + شێوازێ سێیێ ب کار بینی
 == ب خێر بێی بۆ ئاستا B1 | Welcome
-p د B1 دا تو سەربەخۆ دبی: دێ چیرۆکان ڤەگێڕی، بیر و رایێن خۆ بپارێزی و دەقێن راستی تێبگەهی. ئەم ب چیرۆکان دەست پێ دکەین: چ بەری چ قەومی؟
+p د B1 دا تو سەربەخۆ دبی: دێ چیرۆکان ڤەگێڕی، بیر و رایێن خۆ بپارێزی و دەقێن راستی تێبگەهی. ئەم ب چیرۆکان دەستپێدکەین: چ بەری چ قەومی؟
 b When we arrived,|the train|*had already left. = دەمێ ئەم گەهشتین، شەمەندەفەر هەر نوکە چووبوو.
 t بەری (Past Perfect); پاشی (Past Simple)
  I **had forgotten** my keys.; I **couldn't** get in.
@@ -19,7 +19,7 @@ w lock | کلیلکرن | e:🔒
 w relieved | دل ئارام بوون | e:😌
 w scared | ترسیای | e:😱
 w whisper | ب پستەپست گۆتن | e:🤫
-z It was after midnight when Huda got home. The front door was open, although she had locked it that morning. Her heart started to beat faster. Had somebody broken in? She took her phone and whispered to her brother, "I think there's a burglar in my {flat~apartment}." Then she heard a noise in the kitchen. She walked slowly towards the door and turned on the light. "Surprise!" shouted twenty voices. Her friends had made a cake, and her brother had given them his key. She had completely forgotten her own birthday! | پشتی نیڤا شەڤێ بوو دەمێ هودا هاتیە مال. دەرگەهێ پێشیێ ڤەکری بوو، هەرچەندە وێ سپێدێ کلیل کربوو. دلێ وێ زووتر لێدا. کەسەک شکاندبوو و هاتبوو ژوور؟ وێ مۆبایل گرت و ب پستەپست گۆتە برایێ خۆ: «هزر دکەم دزەک د شوقا من دایە.» پاشی دەنگەک ل مەتبەخێ بهیست. هێدی چوو بەرەڤ دەرگەهی و چرا هەلکر. بیست دەنگان کرە هەوار: «سۆپرایز!» هەڤالێن وێ کێکەک چێکربوو، و برایێ وێ کلیلا خۆ دابوو وان. وێ ب تەمامی رۆژبوونا خۆ ژ بیر کربوو!
+z It was after midnight when Huda got home. The front door was open, although she had locked it that morning. Her heart started to beat faster. Had somebody broken in? She took her phone and whispered to her brother, "I think there's a burglar in my {flat~apartment}." Then she heard a noise in the kitchen. She walked slowly towards the door and turned on the light. "Surprise!" shouted twenty voices. Her friends had made a cake, and her brother had given them his key. She had completely forgotten her own birthday! | پشتی نیڤا شەڤێ بوو دەمێ هودا هاتییە مال. دەرگەهێ پێشیێ ڤەکری بوو، هەرچەندە وێ سپێدێ کلیل کربوو. دلێ وێ زووتر لێدا. کەسەک شکاندبوو و هاتبوو ژوور؟ وێ مۆبایل گرت و ب پستەپست گۆتە برایێ خۆ: «هزر دکەم دزەک د شوقا من دایە.» پاشی دەنگەک ل مەتبەخێ بهیست. هێدی چوو بەرەڤ دەرگەهی و چرا هەلکر. بیست دەنگان کرە هەوار: «سۆپرایز!» هەڤالێن وێ کێکەک چێکربوو، و برایێ وێ کلیلا خۆ دابوو وان. وێ ب تەمامی رۆژبوونا خۆ ژ بیر کربوو!
 s I {realised~realized} that I had left my phone on the bus. | ئەز پێ حەسیام کو من مۆبایلا خۆ د پاسێ دا هێلابوو.
 s He was relieved because nothing had happened. | دلێ وی ئارام بوو چونکی چ نەقەومیبوو.
 i د چیرۆکان دا هەمی رویدانان ب Past Perfect نەبێژە! بتنێ یێن **بەری** رویدانا سەرەکی. یێن دی هەمی ب Past Simple.
@@ -59,7 +59,7 @@ w a legend | ئەفسانە | e:📜
 w surprise | سۆپرایزکرن | v:gift
 w belong to | یێ کەسەکی بوون | e:🔑
 w nearby | ل نێزیک | e:📍
-z Zakho, which is a small city near the border, is known for the Delal Bridge. The bridge, whose stones are huge, is more than a hundred {metres~meters} long, and nobody knows exactly who built it. There is an old legend about it, which every child in the city has heard. Today families come here on Fridays, when the weather is good, to have a picnic by the river. My grandfather, who has lived nearby all his life, says the same thing every time: "People come and go, but the bridge stays." | زاخۆ، کو باژێڕەکێ بچویکە ل نێزیکی سنووری، ب پرا دەلال یێ ب ناڤ و دەنگە. پر، یا بەرێن وێ مەزن، پتر ژ سەد مەتران درێژە، و کەس ب دروستی نزانیت کێ ئاڤاکرییە. ئەفسانەیەکا کەڤن ل سەر هەیە، یا هەر زارۆکەکێ باژێڕی بهیستی. ئەڤرۆ خێزان رۆژێن ئەینی، دەمێ کەش یێ خۆش بیت، دهێنە ڤێرێ دا ل بەر رووباری سەیرانێ بکەن. باپیرێ من، یێ هەمی ژیانا خۆ ل نێزیک ژیای، هەر جار هەمان تشتی دبێژیت: «مرۆڤ دهێن و دچن، بەلێ پر دمینیت.»
+z Zakho, which is a small city near the border, is known for the Delal Bridge. The bridge, whose stones are huge, is more than a hundred {metres~meters} long, and nobody knows exactly who built it. There is an old legend about it, which every child in the city has heard. Today families come here on Fridays, when the weather is good, to have a picnic by the river. My grandfather, who has lived nearby all his life, says the same thing every time: "People come and go, but the bridge stays." | زاخۆ، کو باژێڕەکێ بچووکە ل نێزیکی سنۆری، ب پرا دەلال یێ ب ناڤ و دەنگە. پر، یا بەرێن وێ مەزن، پتر ژ سەد مەتران درێژە، و کەس ب دروستی نزانیت کێ ئاڤاکرییە. ئەفسانەیەکا کەڤن ل سەر هەیە، یا هەر زارۆکەکێ باژێڕی بهیستی. ئەڤرۆ مالبات رۆژێن ئەینی، دەمێ کەش یێ خۆش بیت، دهێنە ڤێرێ دا ل بەر رووباری سەیرانێ بکەن. باپیرێ من، یێ هەمی ژیانا خۆ ل نێزیک ژیای، هەر جار هەمان تشتی دبێژیت: «مرۆڤ دهێن و دچن، بەلێ پر دمینیت.»
 x sel What is Zakho known for? | its river | its food | *its bridge
 x sel Who built the bridge? | the grandfather | *Nobody knows exactly. | the city
 x sel That's the woman ___ son is in my class. | who | which | *whose
@@ -79,7 +79,7 @@ x de ئەو ژنا کوڕێ وێ د پۆلا من دایە … (the woman) = the
 > بێژی تشتەک چەندە بەردەوامە؛ Present Perfect Simple و Continuous ژ ئێک جودا بکەی
 == have been + ing | How long has it been going on?
 b I|*have been waiting|for an hour. = ئەڤە دەمژمێرەکە ئەز ل هیڤیێ.
-t شێواز; گرنگی ل سەر چیە؟; نموونە
+t شێواز; گرنگی ل سەر چییە؟; نموونە
  Continuous; ماوە، چالاکی; I've been reading this book all day.
  Simple; ئەنجام، ژمارە; I've read 100 pages.
 t پرسیار; بەرسڤ
@@ -87,7 +87,7 @@ t پرسیار; بەرسڤ
  Why are you so dirty?; I've been working in the garden.
  How many e-mails have you written?; I've written twenty.
 r know، be، have (هەبوون)، like د Continuous دا ناهێن: I**'ve known** her for years. (نە: I've been knowing)
-s It's been raining since this morning. | ژ سپێدێ وەرە باران دبارێت.
+s It's been raining since this morning. | ژ سپێدێ وەرە باران دباریت.
 s You look tired. Have you been working too hard? | تو یێ ماندی دیار دکەی. تە زێدە کار کرییە؟
 s She's been looking for a job for months. | ئەڤە چەند هەیڤن ئەو ل کارەکی دگەڕیت.
 w recently | ل ڤێ دووماهیێ | e:📅
@@ -101,7 +101,7 @@ d
  Dilin: Only since quarter to six. What have you been doing? | بتنێ ژ شەش کێم چارێک وەرە. تە چ دکر؟
  Zana: I've been trying to fix my bike. I've been working on it since lunch. | من هەول دا پایسکلا خۆ چاک بکەم. ژ نیڤرۆ وەرە ئەز کار ل سەر دکەم.
  Dilin: And have you fixed it? | و تە چاک کر؟
- Zana: No! I've broken two more things. | نەخێر! من دو تشتێن دی ژی شکاندن.
+ Zana: No! I've broken two more things. | نەخێر! من دوو تشتێن دی ژی شکاندن.
 x sel How long has Dilin been waiting? | since lunch | *since 5:45 | since six o'clock
 x sel Has Zana fixed the bike? | Yes, he has. | *No, he hasn't. | He didn't try.
 x sel I ___ for you since two o'clock! | wait | am waiting | *have been waiting
@@ -113,16 +113,16 @@ x gap They've been living here ___ 2019. = since
 x gap I've ___ him for ten years. (know) = known
 x match recently=ل ڤێ دووماهیێ; improve=باشتر کرن / بوون; exhausted=گەلەک ماندی; all day=هەمی رۆژێ
 x ord How|long|have|you|been|learning|English|? | ژ کەنگی وەرە تو فێری ئینگلیزی دبی؟
-x ord It's|been|raining|since|this|morning|. | ژ سپێدێ وەرە باران دبارێت.
+x ord It's|been|raining|since|this|morning|. | ژ سپێدێ وەرە باران دباریت.
 x de ئەڤە سێ سالە ئەز فێری ئینگلیزی دبم. = I've been learning English for three years. / I have been learning English for three years.
 x de تە چ دکر؟ (ل ڤان رۆژان) = What have you been doing? / What have you been doing lately?
 
 # 4 | Getting {On~Along} with People | لێکهاتن دگەل خەلکی | gift
-> خوویێ کەسان ب هویری وەسف بکەی؛ ل سەر پەیوەندیان ب کارێن دو پەیڤی بئاخڤی
+> خوویێ کەسان ب هویری وەسف بکەی؛ ل سەر پەیوەندیان ب کارێن دوو پەیڤی بئاخڤی
 == خوو | Personality
 t باش; رامان; بەروڤاژی; رامان
  generous; دەستڤەکری; {mean~stingy} / selfish; دەستگرتی / خۆپەرست
- patient; بێهنفرەهـ; impatient; بێهنتەنگ
+ patient; بێهنفرەه; impatient; بێهنتەنگ
  brave; ب جەرگ; cowardly; ترسنۆک
  reliable; جهێ باوەریێ; unreliable; نەجهێ باوەریێ
  polite; ب رێز; rude; بێ رێز
@@ -155,7 +155,7 @@ x gap You can always rely ___ me. = on
 x gap I ___ up in a small town. (grow) = grew
 x gap Don't let me ___! I need your help. = down
 x gap He always says please and thank you. He's very ___. (ب رێز) = polite
-x match patient=بێهنفرەهـ; selfish=خۆپەرست; reliable=جهێ باوەریێ; a secret=نهێنی
+x match patient=بێهنفرەه; selfish=خۆپەرست; reliable=جهێ باوەریێ; a secret=نهێنی
 x ord I|get|{on~along}|well|with|my|colleagues|. | ئەز دگەل هەڤکارێن خۆ باش لێک دهێم.
 x ord You|can|always|rely|on|her|. | تو هەردەم دشێی پشتا خۆ ب وێ گرێبدەی.
 x de ئەز دگەل برایێ خۆ باش لێک دهێم. = I get {on~along} well with my brother. / I get {along~on} well with my brother.
@@ -207,7 +207,7 @@ x gap He ___ to help me, and he did. (promise) = promised
 x gap They told ___ that the shop was closed. (مە) = us
 x gap "I live here." – He said he lived ___. = there
 x match admit=دان پێ دان; refuse=رەتکرن; exactly=ب تەمامی; mention=ئینانە سەر زمانی
-x ord She|said|that|she|was|tired|. | وێ گۆت کو یا ماندیە.
+x ord She|said|that|she|was|tired|. | وێ گۆت کو یا ماندییە.
 x ord He|told|me|that|he|was|moving|. | وی گۆتە من کو دێ مالێ ڤەگوهێزیت.
 x de وی گۆت کو ئەو یێ نەساخە. ({ill~sick}) = He said that {he was ill~he was sick}. / He said {he was ill~he was sick}.
 x de وێ گۆتە من کو دێ تەلەفۆنێ کەت. (call) = She told me that she would call. / She told me she would call.
@@ -243,8 +243,8 @@ w wonder | ژ خۆ پرسین | e:🤔
 d
  Dilhin: I asked you three times to take the {rubbish~trash} out. | من سێ جاران داخواز ژ تە کر گلێشی ببەیە دەرڤە.
  Metin: I'm sorry, I completely forgot. | ببوورە، من ب تەمامی ژ بیر کر.
- Dilhin: I feel I'm doing everything on my own. | ئەز هەست دکەم کو هەمی تشتان ب تنێ دکەم.
- Metin: You're right. Why don't we make a plan? | تو یێ دروستی. بۆچی پلانەکێ دانەنین؟
+ Dilhin: I feel I'm doing everything on my own. | ئەز هەست دکەم کو هەمی تشتان بتنێ دکەم.
+ Metin: You're right. Why don't we make a plan? | تو راست دبێژی. بۆچی پلانەکێ دانەنین؟
  Dilhin: Good idea. You could do the kitchen and I'll do the bathroom. | هزرەکا باش. تو دشێی مەتبەخێ بکەی و ئەز دێ سەرشویکێ کەم.
 i د ئاخفتنا رۆژانە دا گەلەک جاران ئینگلیز ب was like گۆتنێ ڤەدگێڕن: She was like, "No way!" ئەڤە بەربەلاڤە، بەلێ د ئەزموونێ دا said یان told بنڤیسە.
 x sel What does Metin suggest? | a {holiday~vacation} | *making a plan | buying a new {bin~trash can}
@@ -267,7 +267,7 @@ x de دکتۆری گۆتە من جگارێ نەکێشم. (smoke) = The doctor to
 == ئەز دشێم … | I can …
 rev 1 ب had done بێژم چ بەری چ قەومییە; 2 ب whose و which زانیاریان زێدە بکەم; 3 have been doing ب کار بینم; 4 ل سەر پەیوەندیان ب get {on~along} with بئاخڤم; 5 گۆتنا کەسەکێ دی ڤەگێڕم; 6 پرسیار و داخوازان ڤەگێڕم
 == پێکڤە بخوینە | Reading
-z The Letter. When Mrs{~.} Aslan was cleaning the {cellar~basement} in March, she found a letter which was forty years old. Her husband had written it before they got engaged, but he had never sent it. "Dear Bnar," it said, "I've been seeing you on the bus every day for six months, but I haven't had the courage to speak to you." Mrs{~.} Aslan laughed and went to the kitchen, where her husband was making tea. She told him that the answer was yes, and gave him the letter. He went as red as a boy of twenty and asked her where she had found it. | نامە. دەمێ خاتوون ئەسلانێ ل ئادارێ ژێرزەمین پاقژ دکر، وێ نامەیەک دیت کو چل سالی بوو. زەلامێ وێ بەری دەستگرتی ببن نڤیسیبوو، بەلێ چ جاران نەهنارتبوو. تێدا نڤیسی بوو: «بنارا هێژا، ئەڤە شەش هەیڤن ئەز هەر رۆژ تە د پاسێ دا دبینم، بەلێ جەرگێ من نەبووە دگەل تە بئاخڤم.» خاتوون ئەسلان کەنی و چوو مەتبەخێ، جهێ زەلامێ وێ چای چێدکر. وێ گۆتە وی کو بەرسڤ بەلێیە، و نامە دا وی. ئەو وەکی کوڕەکێ بیست سالی سۆر بوو و ژ وێ پرسی کا ل کیڤە دیتبوو.
+z The Letter. When Mrs{~.} Aslan was cleaning the {cellar~basement} in March, she found a letter which was forty years old. Her husband had written it before they got engaged, but he had never sent it. "Dear Bnar," it said, "I've been seeing you on the bus every day for six months, but I haven't had the courage to speak to you." Mrs{~.} Aslan laughed and went to the kitchen, where her husband was making tea. She told him that the answer was yes, and gave him the letter. He went as red as a boy of twenty and asked her where she had found it. | نامە. دەمێ خاتوون ئەسلانێ ل ئادارێ ژێرزەمین پاقژ دکر، وێ نامەیەک دیت کو چل سالی بوو. مێرێ وێ بەری دەستگرتی ببن نڤیسیبوو، بەلێ چ جاران نەهنارتبوو. تێدا نڤیسی بوو: «بنارا هێژا، ئەڤە شەش هەیڤن ئەز هەر رۆژ تە د پاسێ دا دبینم، بەلێ جەرگێ من نەبووە دگەل تە بئاخڤم.» خاتوون ئەسلان کەنی و چوو مەتبەخێ، جهێ مێرێ وێ چای چێدکر. وێ گۆتە وی کو بەرسڤ بەلێیە، و نامە دا وی. ئەو وەکی کوڕەکێ بیست سالی سۆر بوو و ژ وێ پرسی کا ل کیڤە دیتبوو.
 x sel Where did Mrs{~.} Aslan find the letter? | on the bus | in the kitchen | *in the {cellar~basement}
 x sel Why had her husband never sent it? | He had lost it. | *He wasn't brave enough. | He didn't know her address.
 x sel How long had he been seeing her on the bus? | *for six months | for forty years | for one day

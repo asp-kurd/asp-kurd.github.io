@@ -29,7 +29,7 @@ class KaraokeText extends StatefulWidget {
             m.group(0)!.toLowerCase()
       };
 
-  /// ئایا ئەڤ پەیڤە فۆرمەکا پەیڤا سەرەکی یە؟ (Tisch ⇄ Tische، kochen ⇄ koche)
+  /// ئایا ئەڤ پەیڤە فۆرمەکا پەیڤا سەرەکییە؟ (Tisch ⇄ Tische، kochen ⇄ koche)
   static bool matches(String w, Set<String> keys) {
     final a = w.toLowerCase();
     for (final k in keys) {
@@ -90,7 +90,7 @@ class _KaraokeTextState extends State<KaraokeText> {
     final w = [for (final m in ws) m.group(0)!.length + 2.0];
     final sum = w.fold<double>(0, (a, b) => a + b);
     if (sum == 0) return;
-    const lead = 0.06, tail = 0.10; // بێدەنگیا سەر و دوماهیێ
+    const lead = 0.06, tail = 0.10; // بێدەنگیا سەر و دووماهیێ
     _t = Timer.periodic(const Duration(milliseconds: 40), (t) {
       final el = DateTime.now().difference(s.at).inMilliseconds / 1000 / s.seconds;
       if (!mounted || el >= 1) {

@@ -16,7 +16,7 @@ w die Überstunde, -n | دەمژمێرا زێدە | e:⏱
 == د چاڤپێکەفتنێ دا | Im Gespräch
 s Ich interessiere mich für die Stelle als Koch. | ئەز گرنگیێ ددەمە جهێ کاری یێ ئاشپێژی.
 s Ich habe drei Jahre in einem Restaurant gearbeitet. | من سێ سالان ل رێستۆرانەکێ کار کرییە.
-s Wann könnte ich anfangen? | کەنگی دشێم دەست پێ بکەم؟
+s Wann könnte ich anfangen? | کەنگی دشێم دەستپێبکەم؟
 s Wie viele Tage Urlaub gibt es? | چەند رۆژێن بێهنڤەدانێ هەنە؟
 d
  Chef: Warum möchten Sie bei uns arbeiten? | بۆچی دخوازن ل دەف مە کار بکەن؟
@@ -25,7 +25,7 @@ d
  Hamid: Ja, ich war in Duhok fünf Jahre Koch. | بەلێ، ئەز ل دهۆکێ پێنج سالان ئاشپێژ بووم.
  Chef: Können Sie auch am Wochenende arbeiten? | هوین دشێن دووماهیا حەفتیێ ژی کار بکەن؟
  Hamid: Ja, das ist kein Problem. | بەلێ، ئەڤە چ ئاریشە نینە.
-i (m/w/d) د رێکلامێ دا: männlich / weiblich / divers. واتە هەمی کەس دشێن داخوازیێ پێشکێش بکەن.
+i (m/w/d) د رێکلامێ دا: männlich / weiblich / divers. ئانکو هەمی کەس دشێن داخوازیێ پێشکێش بکەن.
 x sel Ich möchte mich um die ___ bewerben. | Gehalt | *Stelle | Urlaub
 x sel Wie viele Stunden arbeitet man in Vollzeit? (رێکلام) | 20 | 26 | *40
 x sel Was braucht man für die Stelle? | *Erfahrung und Deutsch A2 | ein Auto | eine Köchin
@@ -38,15 +38,15 @@ x gap ___ könnte ich anfangen? – Ab Montag. = Wann
 x match das Gehalt=موچە; die Stelle=جهێ کاری; der Arbeitgeber=خودان کار; die Bewerbung=داخوازیا کاری
 x ord Ich|interessiere|mich|für|die|Stelle|. | ئەز گرنگیێ ددەمە ڤی جهێ کاری.
 x ord Ich|war|fünf|Jahre|Koch|. | ئەز پێنج سالان ئاشپێژ بووم.
-x de کەنگی دشێم دەست پێ بکەم؟ = Wann kann ich anfangen? / Wann könnte ich anfangen?
-x de من دو سالان ل ڤێرێ کار کرییە. = Ich habe zwei Jahre hier gearbeitet.
+x de کەنگی دشێم دەستپێبکەم؟ = Wann kann ich anfangen? / Wann könnte ich anfangen?
+x de من دوو سالان ل ڤێرێ کار کرییە. = Ich habe zwei Jahre hier gearbeitet.
 
 # 23 | Schule, Ausbildung, Studium | قوتابخانە، پیشەفێربوون، زانکۆ | think
 > ل سەر خواندنا خۆ بئاخڤی؛ سیستەمێ ئەلمانی بزانی؛ وانێن خۆ بێژی
 == رێکا خواندنێ | Der Bildungsweg
 t قۆناغ; دەم; رامان
  der Kindergarten; ٣–٦ سال; باخچێ زارۆکان
- die Grundschule; ٦–١٠ سال; قوتابخانا بنەرەت
+ die Grundschule; ٦–١٠ سال; قوتابخانا بنەڕەت
  die Gesamtschule / Realschule; ١٠–١٦ سال; ناڤنجی
  das Gymnasium; ١٠–١٨ / ١٩ سال; ئامادەیی (بەرەڤ زانکۆیێ)
  das Abitur; دووماهیا Gymnasium; باوەرناما دەرچوونێ
@@ -58,14 +58,14 @@ w die Note, -n | نمرە | e:🔢
 w die Prüfung, -en | ئەزموون | e:📝
 w bestehen | دەرچوون (ژ ئەزموونێ) | e:✅
 w durchfallen | کەفتن (د ئەزموونێ دا) | e:❌
-w der Abschluss, ¨-e | دەرچوون / بڕوانامە | v:gradcap
+w der Abschluss, ¨-e | دەرچوون / باوەرنامە | v:gradcap
 w die Universität, -en | زانکۆ | v:school
 s Welches Fach mochtest du in der Schule? | تە ل قوتابخانێ حەز ژ کیژ وانێ دکر؟
 s Ich war gut in Mathe, aber schlecht in Kunst. | ئەز د بیرکاریێ دا یێ باش بووم، بەلێ د هونەری دا یێ خراب.
 s Ich habe die Prüfung bestanden! | ئەز ژ ئەزموونێ دەرچووم!
 s Nach der Schule habe ich eine Ausbildung gemacht. | پشتی قوتابخانێ من پیشەفێربوون کر.
 ! نمرێن ئەلمانی بەروڤاژینە: **١** باشترینە (sehr gut)، **٦** خرابترینە.
-z Bnar kommt aus Duhok und hat dort das Abitur gemacht. Sie wollte immer Krankenschwester werden. In Deutschland musste sie zuerst Deutsch lernen. Nach einem Jahr hat sie die B1-Prüfung bestanden. Jetzt macht sie eine Ausbildung im Krankenhaus. Sie arbeitet drei Tage pro Woche und geht zwei Tage in die Berufsschule. Sie verdient schon Geld und ist sehr zufrieden. | بنار خەلکا دهۆکێیە و ل وێرێ ئامادەیی تەمام کر. وێ هەردەم دڤیا ببیتە پەرستار. ل ئەلمانیا دڤیا پێشی فێری ئەلمانی ببیت. پشتی سالەکێ ژ ئەزموونا B1 دەرچوو. نوکە ئەو ل نەخۆشخانێ پیشەفێربوونێ دکەت. حەفتیێ سێ رۆژان کار دکەت و دو رۆژان دچیتە قوتابخانا پیشەیی. ئەو هەر نوکە پارەی وەردگریت و گەلەک یا رازییە.
+z Bnar kommt aus Duhok und hat dort das Abitur gemacht. Sie wollte immer Krankenschwester werden. In Deutschland musste sie zuerst Deutsch lernen. Nach einem Jahr hat sie die B1-Prüfung bestanden. Jetzt macht sie eine Ausbildung im Krankenhaus. Sie arbeitet drei Tage pro Woche und geht zwei Tage in die Berufsschule. Sie verdient schon Geld und ist sehr zufrieden. | بنار خەلکا دهۆکێیە و ل وێرێ ئامادەیی تەمام کر. وێ هەردەم دڤیا ببیتە پەرستیار. ل ئەلمانیا دڤیا پێشی فێری ئەلمانی ببیت. پشتی سالەکێ ژ ئەزموونا B1 دەرچوو. نوکە ئەو ل نەخۆشخانێ پیشەفێربوونێ دکەت. حەفتیێ سێ رۆژان کار دکەت و دوو رۆژان دچیتە قوتابخانا پیشەیی. ئەو هەر نوکە پارەی وەردگریت و گەلەک یا رازییە.
 i Ausbildung ل ئەلمانیا گەلەک ب بهایە: تو کار دکەی، دخوینی و هەر ژ هەیڤا ئێکێ موچەی وەردگری. بۆ پتریا وان ئاستێ B1 یان B2 پێدڤییە.
 x sel Was wollte Bnar werden? | Lehrerin | *Krankenschwester | Ärztin
 x sel Wie viele Tage geht sie in die Berufsschule? | *zwei | drei | fünf
@@ -78,7 +78,7 @@ x gap Sie studiert an der ___ Medizin. = Universität
 x gap Er ist leider durch die Prüfung ___. (fallen) = gefallen
 x match die Note=نمرە; das Zeugnis=باوەرنامە (نمرە); bestehen=دەرچوون; das Fach=وانە (بابەت)
 x ord Ich|habe|die|Prüfung|bestanden|. | ئەز ژ ئەزموونێ دەرچووم.
-x ord Sie|wollte|immer|Krankenschwester|werden|. | وێ هەردەم دڤیا ببیتە پەرستار.
+x ord Sie|wollte|immer|Krankenschwester|werden|. | وێ هەردەم دڤیا ببیتە پەرستیار.
 x de ئەز د بیرکاریێ دا یێ باش بووم. = Ich war gut in Mathe.
 x de ئەو پیشەفێربوونێ دکەت. (مێ) = Sie macht eine Ausbildung.
 
@@ -90,10 +90,10 @@ t کەس; hätte; wäre; würde; könnte
  du; hättest; wärst; würdest; könntest
  wir / sie / Sie; hätten; wären; würden; könnten
  ihr; hättet; wärt; würdet; könntet
-r hätte gern + ناڤ، wäre gern + جهـ یان رەوش، würde gern + کار (ل دووماهیێ):
+r hätte gern + ناڤ، wäre gern + جه یان رەوش، würde gern + کار (ل دووماهیێ):
 s Ich hätte gern mehr Zeit. | خۆزی دەمێ من پتر با.
 s Ich wäre jetzt gern am Meer. | خۆزی نوکە ئەز ل دەریایێ بام.
-s Ich würde gern nach Spanien fliegen. | من حەز دکر بفرمە ئیسپانیایێ.
+s Ich würde gern nach Spanien fliegen. | من حەز دکر بفڕمە ئیسپانیایێ.
 b 1 Ich|2* würde|gern|mehr|reisen. = من حەز دکر پتر گەشتێ بکەم.
 == پێشنیار و رێز | Vorschläge und Höflichkeit
 s Wir könnten heute Abend grillen. | ئەم دشێین ئێڤاری گۆشتی بپێژین.
@@ -110,9 +110,9 @@ w die Idee, -n | هزر | e:💡
 w das Glück | شانس / بەختەوەری | e:🍀
 d
  Poya: Was würdest du gern machen, wenn du viel Geld hättest? | ئەگەر پارێ تە گەلەک با، تە حەز دکر چ بکەی؟
- Avin: Ich würde gern ein kleines Café aufmachen. Und du? | من حەز دکر کافێیەکا بچویک ڤەکەم. و تو؟
+ Avin: Ich würde gern ein kleines Café aufmachen. Und du? | من حەز دکر کافێیەکا بچووک ڤەکەم. و تو؟
  Poya: Ich würde eine Weltreise machen. | من دا گەشتەکێ ل جیهانێ کەم.
- Avin: Dann könntest du in meinem Café anfangen! | کەواتە تو دشێی ژ کافێیا من دەست پێ بکەی!
+ Avin: Dann könntest du in meinem Café anfangen! | ڤێجا تو دشێی ژ کافێیا من دەستپێبکەی!
 x sel Ich ___ gern ein neues Fahrrad. | wäre | *hätte | würde
 x sel Ich ___ jetzt gern in Duhok. | *wäre | hätte | würde
 x sel Ich ___ gern Klavier spielen. | hätte | wäre | *würde
@@ -129,16 +129,16 @@ x de خۆزی دەمێ من پتر با. = Ich hätte gern mehr Zeit.
 x de هوین دشێن هاریکاریا من بکەن؟ (ب رێز) = Könnten Sie mir helfen? / Könnten Sie mir bitte helfen?
 
 # 25 | Feste und Geschenke | جەژن و دیاری | gift
-> دیاریان بدەی و وەرگری؛ دو بەرکار د رستەکێ دا دروست ب رێز بکەی
+> دیاریان بدەی و وەرگری؛ دوو بەرکار د رستەکێ دا دروست ب رێز بکەی
 == کێ؟ چ؟ بۆ کێ؟ | Dativ und Akkusativ
 b 1 Ich|2* schenke|meiner Mutter|eine Kette. = ئەز رستکەکێ دکەمە دیاری بۆ دایکا خۆ.
-r کەس (Dativ) بەری تشتی (Akkusativ) دهێت: Ich gebe **dem Kind** **einen Ball**. بەلێ ئەگەر تشت جێناڤ بیت (ihn, sie, es)، دچیتە پێشیێ: Ich gebe **ihn** dem Kind.
+r کەس (Dativ) بەری تشتی (Akkusativ) دهێت: Ich gebe **dem Kind** **einen Ball**. بەلێ ئەگەر تشت جهێناڤ بیت (ihn, sie, es)، دچیتە پێشیێ: Ich gebe **ihn** dem Kind.
 t ; نموونە
- دو ناڤ; Ich schenke meinem Bruder das Buch.
- کەس جێناڤ; Ich schenke ihm das Buch.
- تشت جێناڤ; Ich schenke es meinem Bruder.
- هەردوو جێناڤ; Ich schenke es ihm.
-p کارێن دو بەرکاری: geben, schenken, zeigen, bringen, schicken, kaufen, empfehlen, erklären, leihen.
+ دوو ناڤ; Ich schenke meinem Bruder das Buch.
+ کەس جهێناڤ; Ich schenke ihm das Buch.
+ تشت جهێناڤ; Ich schenke es meinem Bruder.
+ هەردوو جهێناڤ; Ich schenke es ihm.
+p کارێن دوو بەرکاری: geben, schenken, zeigen, bringen, schicken, kaufen, empfehlen, erklären, leihen.
 == جەژن | Feste
 w das Fest, -e | جەژن / ئاهەنگ | e:🎉
 w die Hochzeit, -en | داوەت | v:weddingrings
@@ -177,7 +177,7 @@ p Aktiv: Der Koch **macht** die Suppe. ➔ Passiv: Die Suppe **wird gemacht**. (
 t کەس; werden; نموونە
  er / sie / es; wird; Das Brot wird gebacken.
  sie (کۆ); werden; Die Briefe werden gebracht.
-r د کوردی دا «دهێتە + کار»: wird gebacken = دهێتە پێتن، wird geöffnet = دهێتە ڤەکرن.
+r د کوردی دا «دهێتە + کار»: wird gebacken = دهێتە پاتن، wird geöffnet = دهێتە ڤەکرن.
 == رێچەتە: چایا مە | Ein Rezept
 t گاڤ; ب ئەلمانی; رامان
  ١; Zuerst wird das Wasser gekocht.; پێشی ئاڤ دهێتە کەلاندن.
@@ -228,7 +228,7 @@ r پەیڤا پرسیارێ دمینیت، بەلێ کار دچیتە **دووم
 b 1 Ich|2* weiß|nicht,|ob er heute|kommt. = ئەز نزانم کا ئەو ئەڤرۆ دهێت.
 == wissen یان kennen؟ | wissen oder kennen
 t wissen; kennen
- زانین (زانیاری، رستە); نیاسین (کەس، جهـ)
+ زانین (زانیاری، رستە); نیاسین (کەس، جه)
  Ich weiß, wo er wohnt.; Ich kenne ihn.
  Weißt du das?; Kennst du Berlin?
 t کەس; wissen
@@ -236,7 +236,7 @@ t کەس; wissen
  du; weißt
  wir / sie / Sie; wissen
  ihr; wisst
-w die Auskunft, ¨-e | زانیاری (پرسگەهـ) | e:💬
+w die Auskunft, ¨-e | زانیاری (پرسگەه) | e:💬
 w das Formular, -e | فۆرم | v:checklist
 w die Öffnungszeiten | دەمێن ڤەکرنێ | v:clock
 w der Schalter, - | پەنجەرا خزمەتێ / سویچ | v:bank
@@ -248,7 +248,7 @@ d
  Beamter: Ja, aber Sie können hier eine Nummer ziehen. | بەلێ، بەس هوین دشێن ل ڤێرێ ژمارەکێ ڤەکێشن.
  Dilhin: Und bis wann haben Sie geöffnet? | و هەتا کەنگی یێ ڤەکرینە؟
  Beamter: Bis 16 Uhr. | هەتا دەمژمێر چارێ ئێڤاری.
-i ل دائیرێن ئەلمانی ژڤان (Termin) هەما هەردەم پێدڤییە. ل ئینتەرنێتێ ب ناڤێ باژێڕی + «Termin buchen» بگەڕە.
+i ل دائیرێن ئەلمانی ژڤان (Termin) نێزیکی هەردەم پێدڤییە. ل ئینتەرنێتێ ب ناڤێ باژێڕی + «Termin buchen» بگەڕە.
 x sel Weißt du, ___ sie heute kommt? (بەلێ/نەخێر) | dass | *ob | wenn
 x sel Können Sie mir sagen, wo die Post ___? | *ist | sein | sind
 x sel ___ du meinen Bruder? | Weißt | *Kennst | Weiß
@@ -261,7 +261,7 @@ x gap Bitte füllen Sie das ___ aus. (فۆرم) = Formular
 x match wissen=زانین; kennen=نیاسین; die Auskunft=زانیاری; die Öffnungszeiten=دەمێن ڤەکرنێ
 x ord Weißt|du|,|wann|der|Bus|kommt|? | تو دزانی کەنگی پاس دهێت؟
 x ord Ich|weiß|nicht|,|ob|er|zu|Hause|ist|. | ئەز نزانم کا ئەو ل مالە.
-x de دشێن بێژن من وێستگەهـ ل کیڤەیە؟ (Bahnhof) = Können Sie mir sagen, wo der Bahnhof ist?
+x de دشێن بێژن من وێستگەه ل کیڤەیە؟ (Bahnhof) = Können Sie mir sagen, wo der Bahnhof ist?
 x de ئەز نزانم. = Ich weiß es nicht. / Ich weiß nicht.
 
 # 28 | Wiederholung 4 | پێداچوونا ٤: وانێن ٢٢–٢٧ | happy
@@ -269,7 +269,7 @@ x de ئەز نزانم. = Ich weiß es nicht. / Ich weiß nicht.
 == ئەز دشێم … | Ich kann …
 rev 22 داخوازیا کاری پێشکێش بکەم; 23 ل سەر خواندنا خۆ بئاخڤم; 24 ب hätte، wäre و würde خەونان بێژم; 25 دیاریان ب Dativ و Akkusativ بدەم; 26 ب Passiv بێژم تشتەک چاوا دهێتە چێکرن; 27 ب ob و wo … ist ب رێز بپرسم
 == پێکڤە بخوینە | Lesen
-z Sehr geehrter Herr Aslan, vielen Dank für Ihre Bewerbung als Verkäufer. Wir würden Sie gern kennenlernen. Hätten Sie am Dienstag, dem 12. März, um 10 Uhr Zeit für ein Gespräch? Bitte bringen Sie Ihren Lebenslauf und Ihre Zeugnisse mit. Das Gespräch dauert ungefähr 45 Minuten. Bitte schreiben Sie uns kurz, ob der Termin für Sie passt. Mit freundlichen Grüßen, Petra Klein | بەڕێز ئەسلان، گەلەک سوپاس بۆ داخوازیا هەوە وەک فرۆشیار. ئەم گەلەک حەز دکەین هەوە بنیاسین. رۆژا سێشەمبی، ١٢ێ ئادارێ، دەمژمێر ١٠ێ دەمێ هەوە بۆ چاڤپێکەفتنێ هەیە؟ ژ کەرەما خۆ ژیاننامە و باوەرنامێن خۆ دگەل خۆ بینن. چاڤپێکەفتن نێزیکی ٤٥ خولەکان ڤەدکێشیت. ژ کەرەما خۆ ب کورتی بۆ مە بنڤیسن کا ژڤان بۆ هەوە گونجایە. ب رێزڤە، پێترا کلاین
+z Sehr geehrter Herr Aslan, vielen Dank für Ihre Bewerbung als Verkäufer. Wir würden Sie gern kennenlernen. Hätten Sie am Dienstag, dem 12. März, um 10 Uhr Zeit für ein Gespräch? Bitte bringen Sie Ihren Lebenslauf und Ihre Zeugnisse mit. Das Gespräch dauert ungefähr 45 Minuten. Bitte schreiben Sie uns kurz, ob der Termin für Sie passt. Mit freundlichen Grüßen, Petra Klein | بەڕێز ئەسلان، گەلەک سوپاس بۆ داخوازیا هەوە وەکی فرۆشیار. ئەم گەلەک حەز دکەین هەوە بنیاسین. رۆژا سێشەمبی، ١٢ێ ئادارێ، دەمژمێر ١٠ێ دەمێ هەوە بۆ چاڤپێکەفتنێ هەیە؟ ژ کەرەما خۆ ژیاننامە و باوەرنامێن خۆ دگەل خۆ بینن. چاڤپێکەفتن نێزیکی ٤٥ خولەکان ڤەدکێشیت. ژ کەرەما خۆ ب کورتی بۆ مە بنڤیسن کا ژڤان بۆ هەوە گونجایە. ب رێزڤە، پێترا کلاین
 x sel Was für eine Stelle ist es? | Koch | *Verkäufer | Lehrer
 x sel Was soll Herr Aslan mitbringen? | *Lebenslauf und Zeugnisse | Blumen | ein Formular
 x sel Was soll er schreiben? | seinen Lebenslauf | wie lange es dauert | *ob der Termin passt
@@ -281,7 +281,7 @@ x gap Ich ___ gern reich. (sein) = wäre
 x gap Er hat die Prüfung ___. (bestehen) = bestanden
 x gap ___ du das neue Restaurant? (نیاسین) = Kennst
 x ord Weißt|du|,|ob|sie|heute|kommt|? | تو دزانی کا ئەو ئەڤرۆ دهێت؟
-x ord Das|Brot|wird|jeden|Tag|gebacken|. | نان هەر رۆژ دهێتە پێتن.
-x match das Vorstellungsgespräch=چاڤپێکەفتنا کاری; der Abschluss=دەرچوون / بڕوانامە; die Idee=هزر; zuerst=پێشی
+x ord Das|Brot|wird|jeden|Tag|gebacken|. | نان هەر رۆژ دهێتە پاتن.
+x match das Vorstellungsgespräch=چاڤپێکەفتنا کاری; der Abschluss=دەرچوون / باوەرنامە; die Idee=هزر; zuerst=پێشی
 x de من حەز دکر پتر بخوینم. (lesen) = Ich würde gern mehr lesen.
 x de تو برایێ من دنیاسی؟ = Kennst du meinen Bruder?

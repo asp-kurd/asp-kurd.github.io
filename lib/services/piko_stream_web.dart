@@ -8,7 +8,7 @@ import 'dart:ui_web' as ui_web;
 import 'package:web/web.dart' as web;
 
 /// 🎞️ لڤینەکا پیکۆی: H.264 ب WebCodecs وێنە ب وێنە دهێتە ڤەکرن (٤٨ وێنە د چرکێ دا).
-/// - بێ <video>: iPhone د «Low Power Mode» دا ڤیدیۆیان ڕادوەستینیت؛ ئەڤە نە.
+/// - بێ <video>: iPhone د «Low Power Mode» دا ڤیدیۆیان رادوەستینیت؛ ئەڤە نە.
 /// - تنێ چەند وێنەیەک پێشوەخت دهێنە ئامادەکرن ➔ مۆبایل گران نابیت.
 /// فایل (PK1): 'PK1\0' · u16 ژمارە، پانی، بلندی، fps · u32 قەبارێ هەر وێنەیەکێ · H.264 (Annex B)
 class PikoStream {
@@ -16,7 +16,7 @@ class PikoStream {
   static bool get supported => _ok ??= globalContext.has('VideoDecoder') && globalContext.has('EncodedVideoChunk');
 
   static const _ahead = 7; // وێنەیێن ئامادە
-  static const _fly = 14; // هەمی یێن د ڕێ دا (بەری کو یێ ئێکێ بهێت)
+  static const _fly = 14; // هەمی یێن د رێ دا (بەری کو یێ ئێکێ بهێت)
 
   final Uint8List _d;
   late final int count, _w, _h, _fps;
@@ -59,7 +59,7 @@ class PikoStream {
   void _fail(Object? e) {
     if (_dead) return;
     failed = true;
-    _ok = false; // جارا دی ئێکسەر وێنەیێ ڕاوەستیای
+    _ok = false; // جارا دی ئێکسەر وێنەیێ راوەستیای
     // ignore: avoid_print
     print('piko: $e');
   }
@@ -100,7 +100,7 @@ class PikoStream {
       try {
         bmp = await web.window.createImageBitmap(f).toDart;
       } catch (_) {
-        // براوزەرێن کو ئێکسەر نەشێن: ب ڕێکا canvas
+        // براوزەرێن کو ئێکسەر نەشێن: ب رێکا canvas
         final c = web.OffscreenCanvas(_w * 2, _h);
         (c.getContext('2d') as web.OffscreenCanvasRenderingContext2D).drawImage(f, 0, 0);
         bmp = c.transferToImageBitmap();

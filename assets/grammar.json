@@ -16,7 +16,7 @@
      },
      "explain": {
       "de": "Personalpronomen ersetzen Personen und Dinge. Sie sind das Subjekt des Satzes: Wer macht etwas?",
-      "ku": "جهێناڤ ل جهێ ناڤێ مرۆڤان و تشتان دهێن. ئەو کارای رستێ نە: کێ کارەکی دکەت؟"
+      "ku": "جهێناڤ ل جهێ ناڤێ مرۆڤان و تشتان دهێن. ئەو بکەرێ رستێ نە: کێ کارەکی دکەت؟"
      },
      "head": [
       "Deutsch",
@@ -137,7 +137,7 @@
      },
      "explain": {
       "de": "Das Verb ändert die Endung je nach Person: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
-      "ku": "دوماهیکا کاری ل دویف کەسی دگوهۆڕیت: ich -e، du -st، er/sie/es -t، wir -en، ihr -t، sie/Sie -en."
+      "ku": "دووماهیکا کاری ل دویف کەسی دگوهۆڕیت: ich -e، du -st، er/sie/es -t، wir -en، ihr -t، sie/Sie -en."
      },
      "head": [
       "",
@@ -257,7 +257,7 @@
      },
      "explain": {
       "de": "Possessivartikel zeigen, wem etwas gehört. Bei feminin und Plural kommt -e dazu: meine Mutter, meine Kinder.",
-      "ku": "ئەڤە نیشان ددەن کا تشت یێ کێیە. بۆ مێ و کۆ -e زێدە دبیت: meine Mutter، meine Kinder."
+      "ku": "ئەڤە نیشان ددەن کا تشت یێ کییە. بۆ مێ و کۆ -e زێدە دبیت: meine Mutter، meine Kinder."
      },
      "head": [
       "Person",
@@ -357,7 +357,7 @@
       },
       {
        "q": "Ist das ___ Tasche, Frau Koçer? (Sie)",
-       "qku": "ئەرێ ئەڤە جانتایا هەوە یە، خاتوو کۆچەر؟",
+       "qku": "ئەرێ ئەڤە جانتایا هەوە یە، خاتوون کۆچەر؟",
        "cue": "Ihre",
        "a": "Ist das Ihre Tasche, Frau Koçer?",
        "aku": "ئەرێ ئەڤە جانتایا هەوە یە؟"
@@ -434,11 +434,11 @@
      "examples": [
       {
        "de": "Ich besuche dich morgen.",
-       "ku": "ئەز سبەی دێ سەرەدانا تە کەم."
+       "ku": "ئەز سوبەهی دێ سەرەدانا تە کەم."
       },
       {
        "de": "Der Lehrer fragt ihn.",
-       "ku": "مامۆستا پسیارێ ژ وی دکەت."
+       "ku": "مامۆستا پرسیارێ ژ وی دکەت."
       },
       {
        "de": "Das Geschenk ist für euch.",
@@ -466,10 +466,10 @@
       },
       {
        "q": "Kannst du ___ abholen? (wir)",
-       "qku": "تو دشێی بهێیە دویڤ مە؟",
+       "qku": "تو دشێی بهێیە دویف مە؟",
        "cue": "uns",
        "a": "Kannst du uns abholen?",
-       "aku": "تو دشێی بهێیە دویڤ مە؟"
+       "aku": "تو دشێی بهێیە دویف مە؟"
       }
      ],
      "more": [
@@ -607,7 +607,7 @@
      },
      "explain": {
       "de": "Hier siehst du alle Formen zusammen: Nominativ (Subjekt), Akkusativ, Dativ, Possessivartikel und Reflexivpronomen.",
-      "ku": "ل ڤێرێ هەمی شێوە پێکڤە: کارا (Nominativ)، بەرکار (Akkusativ)، Dativ، یێ کێ (Possessiv) و خۆ (Reflexiv)."
+      "ku": "ل ڤێرێ هەمی شێوە پێکڤە: بکەر (Nominativ)، بەرکار (Akkusativ)، Dativ، یێ کێ (Possessiv) و خۆ (Reflexiv)."
      },
      "head": [
       "Nom.",
@@ -692,7 +692,7 @@
       },
       {
        "de": "Wir sehen euch morgen.",
-       "ku": "ئەم دێ سبەی هەوە بینین."
+       "ku": "ئەم دێ سوبەهی هەوە بینین."
       }
      ],
      "tip": {
@@ -723,10 +723,10 @@
       },
       {
        "q": "Er freut ___. (er)",
-       "qku": "ئەو دلخۆشە.",
+       "qku": "ئەو کەیفخۆشە.",
        "cue": "Reflexiv",
        "a": "Er freut sich.",
-       "aku": "ئەو دلخۆشە."
+       "aku": "ئەو کەیفخۆشە."
       }
      ],
      "more": []
@@ -744,7 +744,7 @@
      },
      "explain": {
       "de": "Das Verb hat verschiedene Endungen. ich → -e, du → -st, Sie → -en. Das Verb „sein“ ist unregelmäßig: Man muss es lernen. Bei „sprechen“ wird e zu i: du sprichst.",
-      "ku": "کار ل دویف جێناڤی دوماهیا خۆ دگوهۆڕیت: ich ← ‎-e، du ← ‎-st، Sie ← ‎-en. کارێ «sein» (بوون) نە ل سەر یاسایێ یە، دڤێت ژبەر بکەی. د «sprechen» دا ‏e دبیتە i: du sprichst."
+      "ku": "کار ل دویف جهێناڤی دووماهیا خۆ دگوهۆڕیت: ich ← ‎-e، du ← ‎-st، Sie ← ‎-en. کارێ «sein» (بوون) نە ل سەر یاسایێ یە، دڤێت ژبەر بکەی. د «sprechen» دا ‏e دبیتە i: du sprichst."
      },
      "head": [
       "",
@@ -792,7 +792,7 @@
      ],
      "tip": {
       "de": "„Sie“ ist höflich (für Fremde). „du“ ist für Freunde und Familie.",
-      "ku": "«Sie» ب ڕێز و فەرمییە (بۆ کەسێن نەناس). «du» بۆ هەڤال و مالباتێ یە."
+      "ku": "«Sie» ب رێز و فەرمییە (بۆ کەسێن نەناس). «du» بۆ هەڤال و مالباتێ یە."
      },
      "practice": [
       {
@@ -851,7 +851,7 @@
      },
      "explain": {
       "de": "W-Fragen beginnen mit einem W-Wort: wie, wer, woher, wo, was. Das Verb steht immer auf Position 2.",
-      "ku": "پرسیارێن W ب پەیڤەکا W دەستپێدکەن: wie (چەوا)، wer (کی)، woher (ژ کیڤە)، wo (ل کیڤە)، was (چ). کار هەردەم ل جهێ دووێ یە."
+      "ku": "پرسیارێن W ب پەیڤەکا W دەستپێدکەن: wie (چاوا)، wer (کی)، woher (ژ کیڤە)، wo (ل کیڤە)، was (چ). کار هەردەم ل جهێ دووێ یە."
      },
      "head": [
       "Position 1",
@@ -932,7 +932,7 @@
       },
       {
        "de": "Was machst du hier?",
-       "ku": "تو ل ڤێرە چ دکەی؟"
+       "ku": "تو ل ڤێرێ چ دکەی؟"
       }
      ]
     },
@@ -1024,7 +1024,7 @@
       },
       {
        "de": "Huda spricht Arabisch.",
-       "ku": "هوودا ب عەرەبی دئاخڤیت."
+       "ku": "هودا ب عەرەبی دئاخڤیت."
       }
      ]
     },
@@ -1121,11 +1121,11 @@
      "emoji": "👥",
      "title": {
       "de": "Alle Personen: Konjugation",
-      "ku": "هەمی جێناڤ: گوهۆڕینا کاری"
+      "ku": "هەمی جهێناڤ: گوهۆڕینا کاری"
      },
      "explain": {
       "de": "Jetzt lernen wir alle Personen: ich, du, er/sie/es, wir, ihr, sie/Sie. Bei wir, sie und Sie ist die Endung -en.",
-      "ku": "نوکە هەمی جێناڤان فێر دبین: ich (ئەز)، du (تو)، er/sie/es (ئەو)، wir (ئەم)، ihr (هوین)، sie/Sie (ئەو / هوین ب ڕێز). د گەل wir و sie و Sie دوماهی ‎-en ە."
+      "ku": "نوکە هەمی جهێناڤان فێر دبین: ich (ئەز)، du (تو)، er/sie/es (ئەو)، wir (ئەم)، ihr (هوین)، sie/Sie (ئەو / هوین ب رێز). د گەل wir و sie و Sie دووماهی ‎-en ە."
      },
      "head": [
       "",
@@ -1230,7 +1230,7 @@
       },
       {
        "de": "Lebst du allein?",
-       "ku": "ئەرێ تو ب تنێ دژی؟"
+       "ku": "ئەرێ تو بتنێ دژی؟"
       }
      ]
     },
@@ -1242,7 +1242,7 @@
      },
      "explain": {
       "de": "Possessivartikel zeigen: Wem gehört das? Bei der und das: mein. Bei die und Plural: meine.",
-      "ku": "ئەڤ پەیڤە نیشان ددەن کا تشت یێ کێیە. د گەل der و das: ‏mein؛ د گەل die و کۆ: ‏meine."
+      "ku": "ئەڤ پەیڤە نیشان ددەن کا تشت یێ کییە. د گەل der و das: ‏mein؛ د گەل die و کۆ: ‏meine."
      },
      "head": [
       "",
@@ -1460,7 +1460,7 @@
       },
       {
        "de": "Ich möchte eine Banane.",
-       "ku": "ئەز موزەکێ دخوازم."
+       "ku": "ئەز مۆزەکێ دخوازم."
       }
      ],
      "tip": {
@@ -1480,7 +1480,7 @@
        "qku": "ئەڤە چییە؟",
        "cue": "Banane (die)",
        "a": "Das ist eine Banane.",
-       "aku": "ئەڤە موزەکە."
+       "aku": "ئەڤە مۆزەکە."
       },
       {
        "q": "Was ist das? 🥚",
@@ -1505,7 +1505,7 @@
       },
       {
        "de": "Er isst eine Orange.",
-       "ku": "ئەو پرتەقالەکێ دخوت."
+       "ku": "ئەو پرتەقالەکێ دخۆت."
       }
      ]
     },
@@ -1577,7 +1577,7 @@
      "more": [
       {
        "de": "Das ist keine Banane.",
-       "ku": "ئەڤە موز نینە."
+       "ku": "ئەڤە مۆز نینە."
       },
       {
        "de": "Ich habe kein Auto.",
@@ -1601,7 +1601,7 @@
      },
      "explain": {
       "de": "Der Plural-Artikel ist immer „die“. Die Endungen sind verschieden: -e, -en, -n, -er, -s oder ohne Endung, manchmal mit Umlaut (ä, ö, ü).",
-      "ku": "ئارتیکلێ کۆیێ هەردەم «die» یە. دوماهی جودا نە: ‎-e، ‎-en، ‎-n، ‎-er، ‎-s یان بێ دوماهی، و جار جار ب ä، ö، ü."
+      "ku": "ئارتیکلێ کۆیێ هەردەم «die» یە. دووماهی جودا نە: ‎-e، ‎-en، ‎-n، ‎-er، ‎-s یان بێ دووماهی، و جار جار ب ä، ö، ü."
      },
      "head": [
       "Singular",
@@ -1647,7 +1647,7 @@
       },
       {
        "de": "Die Tomaten sind frisch.",
-       "ku": "تەماتە د تازەنە."
+       "ku": "تەماتە تازەنە."
       },
       {
        "de": "Wir brauchen zehn Eier.",
@@ -1671,7 +1671,7 @@
        "qku": "کۆیا ڤێ پەیڤێ؟",
        "cue": "",
        "a": "die Bananen",
-       "aku": "موز"
+       "aku": "مۆز"
       },
       {
        "q": "das Ei → Plural?",
@@ -1692,11 +1692,11 @@
       },
       {
        "de": "Wir kaufen fünf Bananen.",
-       "ku": "ئەم پێنج موزان دکڕین."
+       "ku": "ئەم پێنج مۆزان دکڕین."
       },
       {
        "de": "Die Bücher sind neu.",
-       "ku": "پەرتووک د نوینە."
+       "ku": "پەرتووک نوونە."
       }
      ]
     },
@@ -1735,7 +1735,7 @@
      "examples": [
       {
        "de": "Bist du verheiratet?",
-       "ku": "ئەرێ تو یێ/یا زەویجی؟"
+       "ku": "ئەرێ تە هەڤژینی پێکئینایە؟"
       },
       {
        "de": "Hast du Geschwister?",
@@ -1743,7 +1743,7 @@
       },
       {
        "de": "Nein, ich bin ledig.",
-       "ku": "نەخێر، ئەز یێ/یا سەڵتم."
+       "ku": "نەخێر، ئەز یێ/یا سەلتم."
       }
      ],
      "practice": [
@@ -1752,7 +1752,7 @@
        "qku": "پرسیارا ئەرێ/نەخێر چێکە",
        "cue": "",
        "a": "Bist du verheiratet?",
-       "aku": "ئەرێ تو یێ زەویجی؟"
+       "aku": "ئەرێ تە هەڤژینی پێکئینایە؟"
       },
       {
        "q": "Frage: Sie / haben / Kinder",
@@ -1864,7 +1864,7 @@
       },
       {
        "de": "Wir kaufen Obst und Gemüse.",
-       "ku": "ئەم مێوە و زەرزەواتان دکڕین."
+       "ku": "ئەم فێقی و زەرزەواتان دکڕین."
       },
       {
        "de": "Brauchst du Salz?",
@@ -1919,7 +1919,7 @@
       },
       {
        "de": "Er isst kein Fleisch.",
-       "ku": "ئەو گۆشتی ناخوت."
+       "ku": "ئەو گۆشتی ناخۆت."
       },
       {
        "de": "Wir essen zusammen.",
@@ -1936,10 +1936,10 @@
       },
       {
        "q": "Was isst Dilin?",
-       "qku": "دیلین چ دخوت؟",
+       "qku": "دیلین چ دخۆت؟",
        "cue": "Pizza",
        "a": "Sie isst Pizza.",
-       "aku": "ئەو پیتزایێ دخوت."
+       "aku": "ئەو پیتزایێ دخۆت."
       },
       {
        "q": "Esst ihr Fisch?",
@@ -1960,7 +1960,7 @@
       },
       {
        "de": "Sie isst einen Apfel.",
-       "ku": "ئەو سێڤەکێ دخوت."
+       "ku": "ئەو سێڤەکێ دخۆت."
       },
       {
        "de": "Was esst ihr heute?",
@@ -2051,7 +2051,7 @@
       },
       {
        "de": "Das Zimmer ist hell.",
-       "ku": "ژوور یێ ڕۆهنە."
+       "ku": "ژوور یێ رۆهنە."
       },
       {
        "de": "Wo ist der Stuhl?",
@@ -2059,7 +2059,7 @@
       },
       {
        "de": "Die Stühle sind neu.",
-       "ku": "کورسی د نوینە."
+       "ku": "کورسی نوونە."
       }
      ]
     },
@@ -2071,7 +2071,7 @@
      },
      "explain": {
       "de": "hier = nah bei mir. dort oder da = nicht nah. Wo ist die Küche? – Hier. / Dort.",
-      "ku": "hier = ل ڤێرێ (نێزیک). dort یان da = ل وێرێ (دویر). Wo ist die Küche? – Dort. (مەتبەخ ل کیڤەیە؟ – ل وێرێ.)"
+      "ku": "hier = ل ڤێرێ (نێزیک). dort یان da = ل وێرێ (دوور). Wo ist die Küche? – Dort. (مەتبەخ ل کیڤەیە؟ – ل وێرێ.)"
      },
      "head": [
       "",
@@ -2094,7 +2094,7 @@
      "examples": [
       {
        "de": "Hier ist das Wohnzimmer.",
-       "ku": "ئەڤە ژوورا دانیشتنێ یە ل ڤێرێ."
+       "ku": "ئەڤە دیوەخانە ل ڤێرێ."
       },
       {
        "de": "Das Bad ist dort.",
@@ -2139,7 +2139,7 @@
       },
       {
        "de": "Wo ist die Lampe? – Hier.",
-       "ku": "لامپا ل کیڤەیە؟ – ل ڤێرێ."
+       "ku": "چرا ل کیڤەیە؟ – ل ڤێرێ."
       },
       {
        "de": "Ist das Bad dort? – Ja, dort links.",
@@ -2186,34 +2186,34 @@
       },
       {
        "de": "Wie ist die Küche? – Sie ist klein.",
-       "ku": "مەتبەخ چەوایە؟ – یا بچووکە."
+       "ku": "مەتبەخ چاوایە؟ – یا بچووکە."
       },
       {
        "de": "Das Bett ist alt. Es ist bequem.",
-       "ku": "تەخت یێ کەڤنە. یێ ئارامە."
+       "ku": "تەخت یێ کەڤنە. یێ راحەتە."
       }
      ],
      "practice": [
       {
        "q": "Wie ist der Tisch?",
-       "qku": "مێز چەوایە؟",
+       "qku": "مێز چاوایە؟",
        "cue": "neu",
        "a": "Er ist neu.",
        "aku": "یا نوویە."
       },
       {
        "q": "Wie ist die Lampe?",
-       "qku": "چرا چەوایە؟",
+       "qku": "چرا چاوایە؟",
        "cue": "schön",
        "a": "Sie ist schön.",
        "aku": "یا جوانە."
       },
       {
        "q": "Wie ist das Sofa?",
-       "qku": "قەنەفە چەوایە؟",
+       "qku": "قەنەفە چاوایە؟",
        "cue": "bequem",
        "a": "Es ist bequem.",
-       "aku": "یا ئارامە."
+       "aku": "یا راحەتە."
       }
      ],
      "more": [
@@ -2223,15 +2223,15 @@
       },
       {
        "de": "Die Lampe ist neu. Sie ist modern.",
-       "ku": "لامپا یا نوویە. یا مۆدێرنە."
+       "ku": "چرا یا نوویە. یا مۆدێرنە."
       },
       {
        "de": "Das Sofa ist groß. Es ist bequem.",
-       "ku": "قەنەفە یا مەزنە. یا ئارامە."
+       "ku": "قەنەفە یا مەزنە. یا راحەتە."
       },
       {
        "de": "Wie ist das Zimmer? – Es ist hell.",
-       "ku": "ژوور چەوایە؟ – یێ ڕۆهنە."
+       "ku": "ژوور چاوایە؟ – یێ رۆهنە."
       }
      ]
     },
@@ -2239,11 +2239,11 @@
      "emoji": "🏠",
      "title": {
       "de": "sein + Adjektiv, nicht",
-      "ku": "sein + هەڤاڵناڤ، nicht"
+      "ku": "sein + سالۆخ، nicht"
      },
      "explain": {
       "de": "Nach „sein“ hat das Adjektiv keine Endung: Die Wohnung ist groß. Negation mit „nicht“: Die Wohnung ist nicht groß.",
-      "ku": "پشتی «sein» هەڤاڵناڤ چ دوماهی نینن: Die Wohnung ist groß (خانی یێ مەزنە). بۆ نەرێنیێ «nicht» دهێت: Die Wohnung ist nicht groß."
+      "ku": "پشتی «sein» سالۆخ چ دووماهی نینن: Die Wohnung ist groß (خانی یێ مەزنە). بۆ نەرێنیێ «nicht» دهێت: Die Wohnung ist nicht groß."
      },
      "head": [
       "positiv",
@@ -2262,7 +2262,7 @@
      "examples": [
       {
        "de": "Die Wohnung ist schön und hell.",
-       "ku": "خانی یێ جوان و ڕۆهنە."
+       "ku": "خانی یێ جوان و رۆهنە."
       },
       {
        "de": "Das Bad ist nicht groß.",
@@ -2275,7 +2275,7 @@
      ],
      "tip": {
       "de": "„nicht“ für Adjektive und Verben, „kein“ für Nomen.",
-      "ku": "«nicht» بۆ هەڤاڵناڤ و کاران، «kein» بۆ ناڤان."
+      "ku": "«nicht» بۆ سالۆخ و کاران، «kein» بۆ ناڤان."
      },
      "practice": [
       {
@@ -2315,7 +2315,7 @@
       },
       {
        "de": "Das Zimmer ist nicht groß, aber hell.",
-       "ku": "ژوور نە یێ مەزنە، بەلێ یێ ڕۆهنە."
+       "ku": "ژوور نە یێ مەزنە، بەلێ یێ رۆهنە."
       }
      ]
     },
@@ -2327,7 +2327,7 @@
      },
      "explain": {
       "de": "Aus zwei Wörtern wird ein neues Nomen. Der Artikel kommt immer vom letzten Wort: kühl + der Schrank = der Kühlschrank.",
-      "ku": "ژ دوو پەیڤان ناڤەکێ نوو چێدبیت. ئارتیکل هەردەم ژ پەیڤا دویماهیێ دهێت: kühl + der Schrank = der Kühlschrank (سەلاجە)."
+      "ku": "ژ دوو پەیڤان ناڤەکێ نوو چێدبیت. ئارتیکل هەردەم ژ پەیڤا دووماهیێ دهێت: kühl + der Schrank = der Kühlschrank (سەلاجە)."
      },
      "head": [
       "Wort 1",
@@ -2367,7 +2367,7 @@
       },
       {
        "de": "Wo ist das Wohnzimmer?",
-       "ku": "ژوورا دانیشتنێ ل کیڤەیە؟"
+       "ku": "دیوەخان ل کیڤەیە؟"
       }
      ],
      "practice": [
@@ -2408,7 +2408,7 @@
       },
       {
        "de": "Der Esstisch ist aus Holz.",
-       "ku": "مێزا خوارنێ ژ داری یە."
+       "ku": "مێزا خوارنێ ژ دارییە."
       }
      ]
     },
@@ -2420,7 +2420,7 @@
      },
      "explain": {
       "de": "„sehr“ ist positiv oder neutral. „zu“ bedeutet: zu viel, das ist ein Problem.",
-      "ku": "«sehr» واتە گەلەک (باش یان ئاسایی). «zu» واتە زێدەتر ژ پێدڤی، ئەڤە ئاریشەیە."
+      "ku": "«sehr» ئانکو گەلەک (باش یان ئاسایی). «zu» ئانکو زێدەتر ژ پێدڤی، ئەڤە ئاریشەیە."
      },
      "head": [
       "",
@@ -2450,27 +2450,27 @@
       },
       {
        "de": "Das Zimmer ist zu dunkel.",
-       "ku": "ژوور زێدە یێ تاریە."
+       "ku": "ژوور زێدە یێ تارییە."
       }
      ],
      "practice": [
       {
        "q": "Wie ist das Sofa? 😊",
-       "qku": "قەنەفە چەوایە؟",
+       "qku": "قەنەفە چاوایە؟",
        "cue": "sehr schön",
        "a": "Das Sofa ist sehr schön.",
        "aku": "قەنەفە گەلەک یا جوانە."
       },
       {
        "q": "Wie ist die Miete? 😟",
-       "qku": "کرێ چەوایە؟",
+       "qku": "کرێ چاوایە؟",
        "cue": "zu hoch",
        "a": "Die Miete ist zu hoch.",
        "aku": "کرێ زێدە یا بلندە."
       },
       {
        "q": "Wie ist das Zimmer? 😟",
-       "qku": "ژوور چەوایە؟",
+       "qku": "ژوور چاوایە؟",
        "cue": "zu klein",
        "a": "Das Zimmer ist zu klein.",
        "aku": "ژوور زێدە یێ بچووکە."
@@ -2491,7 +2491,7 @@
       },
       {
        "de": "Die Schuhe sind zu klein.",
-       "ku": "پێڵاڤ زێدە د بچووکن."
+       "ku": "پێلاڤ زێدە د بچووکن."
       }
      ]
     }
@@ -2508,7 +2508,7 @@
      },
      "explain": {
       "de": "Manche Verben haben zwei Teile: aufstehen → ich stehe … auf. Das Verb steht auf Position 2, der kleine Teil (auf, ein, an …) steht am Ende.",
-      "ku": "هندەک کار ژ دوو پارچان پێکدهێن: aufstehen ← ich stehe … auf. کار ل جهێ دووێ یە، پارچا بچووک (auf، ein، an…) دچیتە دوماهیا رستێ."
+      "ku": "هندەک کار ژ دوو پارچان پێکدهێن: aufstehen ← ich stehe … auf. کار ل جهێ دووێ یە، پارچا بچووک (auf، ein، an…) دچیتە دووماهیا رستێ."
      },
      "head": [
       "Infinitiv",
@@ -2545,11 +2545,11 @@
      "examples": [
       {
        "de": "Ich stehe um sieben Uhr auf.",
-       "ku": "ئەز دەمژمێر حەفت ژ خەو ڕادبم."
+       "ku": "ئەز دەمژمێر حەفت ژ خەو رادبم."
       },
       {
        "de": "Sie kauft am Samstag ein.",
-       "ku": "ئەو رۆژا شەمبیێ بازاڕێ دکەت."
+       "ku": "ئەو رۆژا شەمبیێ بازارێ دکەت."
       },
       {
        "de": "Wann rufst du mich an?",
@@ -2559,17 +2559,17 @@
      "practice": [
       {
        "q": "Wann stehst du auf?",
-       "qku": "تو کەنگی ڕادبی؟",
+       "qku": "تو کەنگی رادبی؟",
        "cue": "um 7 Uhr",
        "a": "Ich stehe um 7 Uhr auf.",
-       "aku": "ئەز دەمژمێر ٧ ڕادبم."
+       "aku": "ئەز دەمژمێر ٧ رادبم."
       },
       {
        "q": "Wann kaufst du ein?",
-       "qku": "تو کەنگی بازاڕێ دکەی؟",
+       "qku": "تو کەنگی بازارێ دکەی؟",
        "cue": "am Samstag",
        "a": "Ich kaufe am Samstag ein.",
-       "aku": "ئەز رۆژا شەمبیێ بازاڕێ دکەم."
+       "aku": "ئەز رۆژا شەمبیێ بازارێ دکەم."
       },
       {
        "q": "Wann siehst du fern?",
@@ -2582,11 +2582,11 @@
      "more": [
       {
        "de": "Ich kaufe heute ein.",
-       "ku": "ئەز ئەڤرۆ بازاڕێ دکەم."
+       "ku": "ئەز ئەڤرۆ بازارێ دکەم."
       },
       {
        "de": "Er steht um sechs Uhr auf.",
-       "ku": "ئەو دەمژمێر شەش ژ خەو ڕادبیت."
+       "ku": "ئەو دەمژمێر شەش ژ خەو رادبیت."
       },
       {
        "de": "Ich rufe meine Mutter an.",
@@ -2637,7 +2637,7 @@
       },
       {
        "de": "Der Kurs beginnt um neun Uhr.",
-       "ku": "خول دەمژمێر نەهـ دەستپێدکەت."
+       "ku": "خول دەمژمێر نەه دەستپێدکەت."
       },
       {
        "de": "In der Nacht schlafe ich.",
@@ -2686,7 +2686,7 @@
       },
       {
        "de": "Der Kurs ist von neun bis zwölf Uhr.",
-       "ku": "خول ژ دەمژمێر نەهـ هەتا دوازدێ یە."
+       "ku": "خول ژ دەمژمێر نەه هەتا دوازدێ یە."
       }
      ]
     },
@@ -2698,7 +2698,7 @@
      },
      "explain": {
       "de": "Die Zeit kann auf Position 1 stehen. Dann kommt das Verb auf Position 2 und die Person nach dem Verb.",
-      "ku": "دەم دشێت ل جهێ ئێکێ بیت. هینگێ کار ل جهێ دووێ دمینیت و کەس پشتی کاری دهێت."
+      "ku": "دەم دشێت ل جهێ ئێکێ بیت. هنگێ کار ل جهێ دووێ دمینیت و کەس پشتی کاری دهێت."
      },
      "head": [
       "Position 1",
@@ -2766,11 +2766,11 @@
       },
       {
        "de": "Am Sonntag besuche ich meine Eltern.",
-       "ku": "رۆژا یەکشەمبیێ ئەز سەرا دایک و بابێن خۆ ددەم."
+       "ku": "رۆژا ئێکشەمبیێ ئەز سەرەدانا دایک و بابێن خۆ دکەم."
       },
       {
        "de": "Um neun Uhr beginnt der Unterricht.",
-       "ku": "دەمژمێر نەهـ وانە دەستپێدکەت."
+       "ku": "دەمژمێر نەه وانە دەستپێدکەت."
       },
       {
        "de": "Heute Abend koche ich.",
@@ -2832,7 +2832,7 @@
       },
       {
        "de": "Er schläft bis neun Uhr.",
-       "ku": "ئەو هەتا دەمژمێر نەهـ دنڤیت."
+       "ku": "ئەو هەتا دەمژمێر نەه دنڤیت."
       },
       {
        "de": "Arbeitest du am Samstag?",
@@ -3033,7 +3033,7 @@
       },
       {
        "de": "Fährst du Fahrrad?",
-       "ku": "ئەرێ تو پاسکیلێ دهاژوی؟"
+       "ku": "ئەرێ تو پایسکلێ دهاژوی؟"
       },
       {
        "de": "Sie trifft ihre Freundin.",
@@ -3112,11 +3112,11 @@
      "examples": [
       {
        "de": "Spielst du nicht Fußball? – Doch!",
-       "ku": "ئەرێ تو تەپا پێ یاری ناکەی؟ – بەلێ دکەم!"
+       "ku": "ئەرێ تو تۆپا پێ یاری ناکەی؟ – بەلێ دکەم!"
       },
       {
        "de": "Kommst du nicht mit? – Doch, ich komme.",
-       "ku": "ئەرێ تو دگەل نائێی؟ – بەلێ، ئەز دێ هێم."
+       "ku": "ئەرێ تو دگەل ناهێی؟ – بەلێ، ئەز دێ هێم."
       },
       {
        "de": "Hast du kein Hobby? – Nein.",
@@ -3133,7 +3133,7 @@
       },
       {
        "q": "Kommst du nicht mit? (positiv)",
-       "qku": "ئەرێ تو دگەل نائێی؟",
+       "qku": "ئەرێ تو دگەل ناهێی؟",
        "cue": "doch",
        "a": "Doch, ich komme mit.",
        "aku": "بەلێ، ئەز دگەل دێ هێم."
@@ -3157,7 +3157,7 @@
       },
       {
        "de": "Kommst du heute? – Ja, gern.",
-       "ku": "ئەرێ تو ئەڤرۆ دێ هێی؟ – بەلێ، ب دلخۆشی."
+       "ku": "ئەرێ تو ئەڤرۆ دێ هێی؟ – بەلێ، ب کەیفخۆشی."
       },
       {
        "de": "Magst du keinen Kaffee? – Doch, sehr!",
@@ -3173,7 +3173,7 @@
      },
      "explain": {
       "de": "„möchte“ ist ein höflicher Wunsch. ich möchte, du möchtest, er/sie möchte – ohne -t! Ein zweites Verb steht am Ende.",
-      "ku": "«möchte» داخوازیەکا ب ڕێزە. ich möchte، du möchtest، er/sie möchte — بێ ‎-t! ئەگەر کارەکێ دی هەبیت، دچیتە دوماهیا رستێ."
+      "ku": "«möchte» داخوازیەکا ب رێزە. ich möchte، du möchtest، er/sie möchte — بێ ‎-t! ئەگەر کارەکێ دی هەبیت، دچیتە دووماهیا رستێ."
      },
      "head": [
       "",
@@ -3239,7 +3239,7 @@
        "qku": "لینا چ دخوازیت؟",
        "cue": "ein Eis",
        "a": "Sie möchte ein Eis.",
-       "aku": "ئەو بەفرەکێ (ئایسکرێم) دخوازیت."
+       "aku": "ئەو بەستەنیەکێ دخوازیت."
       }
      ],
      "more": [
@@ -3274,7 +3274,7 @@
      },
      "explain": {
       "de": "„können“ steht auf Position 2. Das zweite Verb steht im Infinitiv am Ende. Das ist die Satzklammer.",
-      "ku": "«können» ل جهێ دووێ یە. کارێ دووێ ب شێوێ سەرەکی (Infinitiv) دچیتە دوماهیا رستێ."
+      "ku": "«können» ل جهێ دووێ یە. کارێ دووێ ب شێوێ سەرەکی (Infinitiv) دچیتە دووماهیا رستێ."
      },
      "head": [
       "",
@@ -3316,11 +3316,11 @@
      "examples": [
       {
        "de": "Ich kann ein bisschen Deutsch sprechen.",
-       "ku": "ئەز دشێم کێمەکێ ب ئەلمانی باخڤم."
+       "ku": "ئەز دشێم کێمەکێ ب ئەلمانی بئاخڤم."
       },
       {
        "de": "Kannst du Fahrrad fahren?",
-       "ku": "ئەرێ تو دشێی پاسکیلێ بهاژوی؟"
+       "ku": "ئەرێ تو دشێی پایسکلێ بهاژوی؟"
       },
       {
        "de": "Er kann nicht gut tanzen.",
@@ -3329,7 +3329,7 @@
      ],
      "tip": {
       "de": "ich kann / er kann: keine Endung!",
-      "ku": "ich kann / er kann: چ دوماهی نینن!"
+      "ku": "ich kann / er kann: چ دووماهی نینن!"
      },
      "practice": [
       {
@@ -3348,10 +3348,10 @@
       },
       {
        "q": "Könnt ihr Deutsch sprechen?",
-       "qku": "ئەرێ هوین دشێن ئەلمانی باخڤن؟",
+       "qku": "ئەرێ هوین دشێن ئەلمانی بئاخڤن؟",
        "cue": "ja, ein bisschen",
        "a": "Ja, wir können ein bisschen Deutsch sprechen.",
-       "aku": "بەلێ، ئەم دشێین کێمەکێ ئەلمانی باخڤین."
+       "aku": "بەلێ، ئەم دشێین کێمەکێ ئەلمانی بئاخڤین."
       }
      ],
      "more": [
@@ -3381,7 +3381,7 @@
      },
      "explain": {
       "de": "„wollen“ ist ein starker Wunsch oder ein Plan. Wie bei können: Modalverb auf Position 2, Infinitiv am Ende.",
-      "ku": "«wollen» ڤیانەکا بهێزە یان پلانەکە. وەکی können: کارێ مۆدال ل جهێ دووێ، کارێ دی ل دوماهیێ."
+      "ku": "«wollen» ڤیانەکا بهێزە یان پلانەکە. وەکی können: کارێ مۆدال ل جهێ دووێ، کارێ دی ل دووماهیێ."
      },
      "head": [
       "",
@@ -3429,7 +3429,7 @@
      ],
      "tip": {
       "de": "möchte = höflich, wollen = direkt und stark.",
-      "ku": "möchte نەرم و ب ڕێزە، wollen ڕاستەوخۆ و بهێزە."
+      "ku": "möchte نەرم و ب رێزە، wollen راستەوخۆ و بهێزە."
      },
      "practice": [
       {
@@ -3469,7 +3469,7 @@
       },
       {
        "de": "Wollt ihr Fußball spielen?",
-       "ku": "ئەرێ هوین دخوازن تەپا پێ یاری بکەن؟"
+       "ku": "ئەرێ هوین دخوازن تۆپا پێ یاری بکەن؟"
       }
      ]
     },
@@ -3481,7 +3481,7 @@
      },
      "explain": {
       "de": "Über die Vergangenheit sprechen: haben (Position 2) + Partizip (am Ende). Viele Partizipien: ge- … -t (lernen → gelernt).",
-      "ku": "بۆ ئاخفتن ل سەر دەمێ بۆری: haben (جهێ دووێ) + Partizip (دوماهیێ). گەلەک Partizip ب ‎ge-…-t دهێن (lernen ← gelernt)."
+      "ku": "بۆ ئاخفتن ل سەر دەمێ بۆری: haben (جهێ دووێ) + Partizip (دووماهیێ). گەلەک Partizip ب ‎ge-…-t دهێن (lernen ← gelernt)."
      },
      "head": [
       "Infinitiv",
@@ -3517,7 +3517,7 @@
       },
       {
        "de": "Was hast du am Wochenende gemacht?",
-       "ku": "تە دویماهیا هەفتیێ چ کر؟"
+       "ku": "تە دووماهیا حەفتیێ چ کر؟"
       },
       {
        "de": "Sie hat einen Brief geschrieben.",
@@ -3537,14 +3537,14 @@
        "qku": "دیلینێ چ چێکر؟",
        "cue": "Suppe",
        "a": "Sie hat Suppe gekocht.",
-       "aku": "وێ شۆرباڤ چێکر."
+       "aku": "وێ شۆربە چێکر."
       },
       {
        "q": "Was habt ihr gespielt?",
        "qku": "هەوە چ یاری کر؟",
        "cue": "Fußball",
        "a": "Wir haben Fußball gespielt.",
-       "aku": "مە تەپا پێ یاری کر."
+       "aku": "مە تۆپا پێ یاری کر."
       }
      ],
      "more": [
@@ -3643,7 +3643,7 @@
      "more": [
       {
        "de": "Ich bin früh aufgestanden.",
-       "ku": "ئەز زوو ژ خەو ڕابووم."
+       "ku": "ئەز زوو ژ خەو رابووم."
       },
       {
        "de": "Sie ist nach Hause gegangen.",
@@ -3667,7 +3667,7 @@
      },
      "explain": {
       "de": "Im Perfekt gibt es eine Satzklammer: haben/sein steht auf Position 2 (bei Ja/Nein-Fragen auf Position 1), das Partizip steht am Ende.",
-      "ku": "د دەمێ بۆری (Perfekt) دا: haben/sein ل جهێ دووێ (د پرسیارا ئەرێ/نەخێر دا ل جهێ ئێکێ)، و Partizip ل دوماهیا رستێ."
+      "ku": "د دەمێ بۆری (Perfekt) دا: haben/sein ل جهێ دووێ (د پرسیارا ئەرێ/نەخێر دا ل جهێ ئێکێ)، و Partizip ل دووماهیا رستێ."
      },
      "head": [
       "Position 1",
@@ -3743,7 +3743,7 @@
       },
       {
        "de": "Am Wochenende sind wir in den Park gegangen.",
-       "ku": "دویماهیا هەفتیێ ئەم چووینە پارکێ."
+       "ku": "دووماهیا حەفتیێ ئەم چووینە پارکێ."
       },
       {
        "de": "Wo hast du Deutsch gelernt?",
@@ -3867,7 +3867,7 @@
      },
      "explain": {
       "de": "vor = Vergangenheit, fertig. seit = von früher bis jetzt. für = eine Zeitdauer (auch in der Zukunft). Nach vor und seit kommt Dativ.",
-      "ku": "vor = بەری (دەمێ بۆری، ب دوماهی هاتی). seit = ژ وی دەمی ڤە هەتا نوکە. für = بۆ ماوەیەکێ. پشتی vor و seit داتیڤ دهێت."
+      "ku": "vor = بەری (دەمێ بۆری، ب دووماهی هاتی). seit = ژ وی دەمی ڤە هەتا نوکە. für = بۆ ماوەیەکێ. پشتی vor و seit داتیڤ دهێت."
      },
      "head": [
       "",
@@ -3894,7 +3894,7 @@
       },
       {
        "de": "Ich arbeite seit drei Monaten hier.",
-       "ku": "ژ سێ هەیڤان ڤە ئەز ل ڤێرە کار دکەم."
+       "ku": "ژ سێ هەیڤان ڤە ئەز ل ڤێرێ کار دکەم."
       },
       {
        "de": "Er geht für ein Jahr nach Spanien.",
@@ -3931,15 +3931,15 @@
       },
       {
        "de": "Vor einer Woche war ich in Erbil.",
-       "ku": "بەری هەفتیەکێ ئەز ل هەولێرێ بووم."
+       "ku": "بەری حەفتیەکێ ئەز ل هەولێرێ بووم."
       },
       {
        "de": "Wir fahren für zwei Wochen nach Duhok.",
-       "ku": "ئەم بۆ دوو هەفتیان دچینە دهۆکێ."
+       "ku": "ئەم بۆ دوو حەفتیان دچینە دهۆکێ."
       },
       {
        "de": "Seit wann wohnst du hier?",
-       "ku": "ژ کەنگی ڤە تو ل ڤێرە دژی؟"
+       "ku": "ژ کەنگی ڤە تو ل ڤێرێ دژی؟"
       }
      ]
     },
@@ -3951,7 +3951,7 @@
      },
      "explain": {
       "de": "Für Frauen kommt meistens -in an das Wort. Wichtig: „Ich bin Lehrerin.“ – ohne Artikel!",
-      "ku": "بۆ ئافرەتان پتریا جاران ‎-in دچیتە دوماهیا پەیڤێ. گرنگ: «Ich bin Lehrerin.» — بێ ئارتیکل!"
+      "ku": "بۆ ئافرەتان پتریا جاران ‎-in دچیتە دووماهیا پەیڤێ. گرنگ: «Ich bin Lehrerin.» — بێ ئارتیکل!"
      },
      "head": [
       "Mann",
@@ -4027,7 +4027,7 @@
       },
       {
        "de": "Sie ist Krankenschwester.",
-       "ku": "ئەو پەرستارە."
+       "ku": "ئەو پەرستیارە."
       },
       {
        "de": "Mein Bruder ist Ingenieur.",
@@ -4043,7 +4043,7 @@
      },
      "explain": {
       "de": "bei + Firma oder Ort: Ich arbeite bei Siemens. als + Beruf (ohne Artikel): Ich arbeite als Kellner.",
-      "ku": "bei + کۆمپانی یان جهـ: Ich arbeite bei Siemens (ئەز ل سیمێنس کار دکەم). als + پیشە (بێ ئارتیکل): Ich arbeite als Kellner (ئەز وەکی گارسۆن کار دکەم)."
+      "ku": "bei + کۆمپانی یان جه: Ich arbeite bei Siemens (ئەز ل سیمێنس کار دکەم). als + پیشە (بێ ئارتیکل): Ich arbeite als Kellner (ئەز وەکی گارسۆن کار دکەم)."
      },
      "head": [
       "",
@@ -4073,7 +4073,7 @@
       },
       {
        "de": "Er arbeitet bei der Post als Fahrer.",
-       "ku": "ئەو ل پۆستێ وەکی شۆفێر کار دکەت."
+       "ku": "ئەو ل پۆستێ وەکی شوفێر کار دکەت."
       }
      ],
      "practice": [
@@ -4089,7 +4089,7 @@
        "qku": "تو وەکی چ کار دکەی؟",
        "cue": "Fahrer",
        "a": "Ich arbeite als Fahrer.",
-       "aku": "ئەز وەکی شۆفێر کار دکەم."
+       "aku": "ئەز وەکی شوفێر کار دکەم."
       },
       {
        "q": "Wo arbeitet Dilin?",
@@ -4114,7 +4114,7 @@
       },
       {
        "de": "Mein Vater arbeitet als Taxifahrer.",
-       "ku": "بابێ من وەکی شۆفێرێ تەکسیێ کار دکەت."
+       "ku": "بابێ من وەکی شوفێرێ تەکسیێ کار دکەت."
       }
      ]
     }
@@ -4131,7 +4131,7 @@
      },
      "explain": {
       "de": "müssen = es ist nötig. dürfen = es ist erlaubt. nicht dürfen = es ist verboten. Satzklammer: Modalverb Position 2, Infinitiv am Ende.",
-      "ku": "müssen = پێدڤییە / دڤێت. dürfen = دەستوور هەیە. nicht dürfen = قەدەغەیە. کارێ مۆدال ل جهێ دووێ، کارێ دی ل دوماهیێ."
+      "ku": "müssen = پێدڤییە / دڤێت. dürfen = دەستوور هەیە. nicht dürfen = قەدەغەیە. کارێ مۆدال ل جهێ دووێ، کارێ دی ل دووماهیێ."
      },
      "head": [
       "",
@@ -4173,15 +4173,15 @@
      "examples": [
       {
        "de": "Ich muss morgen früh aufstehen.",
-       "ku": "دڤێت ئەز سوبەهی زوو ڕابم."
+       "ku": "دڤێت ئەز سوبەهی زوو رابم."
       },
       {
        "de": "Hier darf man nicht rauchen.",
-       "ku": "ل ڤێرە جگارە کێشان قەدەغەیە."
+       "ku": "ل ڤێرێ جگارە کێشان قەدەغەیە."
       },
       {
        "de": "Sie müssen hier umsteigen.",
-       "ku": "دڤێت هوین ل ڤێرە پاسێ بگوهۆڕن."
+       "ku": "دڤێت هوین ل ڤێرێ پاسێ بگوهۆڕن."
       }
      ],
      "practice": [
@@ -4214,11 +4214,11 @@
       },
       {
        "de": "Darf ich hier sitzen?",
-       "ku": "ئەرێ دەستوور هەیە ئەز ل ڤێرە ڕوینم؟"
+       "ku": "ئەرێ دەستوور هەیە ئەز ل ڤێرێ روونم؟"
       },
       {
        "de": "Kinder dürfen hier nicht spielen.",
-       "ku": "یاریکرنا زارۆکان ل ڤێرە قەدەغەیە."
+       "ku": "یاریکرنا زارۆکان ل ڤێرێ قەدەغەیە."
       },
       {
        "de": "Wir müssen jetzt gehen.",
@@ -4230,11 +4230,11 @@
      "emoji": "👥",
      "title": {
       "de": "Pronomen man",
-      "ku": "جێناڤێ man (مرۆڤ / هەر کەسەک)"
+      "ku": "جهێناڤێ man (مرۆڤ / هەر کەسەک)"
      },
      "explain": {
       "de": "„man“ bedeutet: alle Menschen oder jeder. Das Verb ist wie bei er/sie/es: man darf, man muss.",
-      "ku": "«man» واتە هەمی خەلک یان هەر کەسەک. کار وەکی er/sie/es دهێت: man darf، man muss."
+      "ku": "«man» ئانکو هەمی خەلک یان هەر کەسەک. کار وەکی er/sie/es دهێت: man darf، man muss."
      },
      "head": [
       "",
@@ -4257,11 +4257,11 @@
      "examples": [
       {
        "de": "Hier darf man nicht parken.",
-       "ku": "ل ڤێرێ ترومبێل ڕاگرتن قەدەغەیە."
+       "ku": "ل ڤێرێ ترومبێل راگرتن قەدەغەیە."
       },
       {
        "de": "Wie schreibt man das?",
-       "ku": "ئەڤە چەوا دهێتە نڤیسین؟"
+       "ku": "ئەڤە چاوا دهێتە نڤیسین؟"
       },
       {
        "de": "In Deutschland muss man den Müll trennen.",
@@ -4285,7 +4285,7 @@
       },
       {
        "q": "Wie schreibt man das?",
-       "qku": "ئەڤە چەوا دهێتە نڤیسین؟",
+       "qku": "ئەڤە چاوا دهێتە نڤیسین؟",
        "cue": "mit „ß“",
        "a": "Man schreibt das mit „ß“.",
        "aku": "ئەڤە ب «ß» دهێتە نڤیسین."
@@ -4294,11 +4294,11 @@
      "more": [
       {
        "de": "Hier darf man fotografieren.",
-       "ku": "ل ڤێرە وێنەگرتن دەستوورە."
+       "ku": "ل ڤێرێ وێنەگرتن دەستوورە."
       },
       {
        "de": "Wie sagt man das auf Deutsch?",
-       "ku": "ئەڤە ب ئەلمانی چەوا دبێژن؟"
+       "ku": "ئەڤە ب ئەلمانی چاوا دبێژن؟"
       },
       {
        "de": "Im Kino muss man leise sein.",
@@ -4306,7 +4306,7 @@
       },
       {
        "de": "Hier darf man nicht laut sprechen.",
-       "ku": "ل ڤێرە ب دەنگێ بلند ئاخفتن قەدەغەیە."
+       "ku": "ل ڤێرێ ب دەنگێ بلند ئاخفتن قەدەغەیە."
       }
      ]
     },
@@ -4318,7 +4318,7 @@
      },
      "explain": {
       "de": "Mit dem Imperativ gibt man Tipps oder Anweisungen. Sie-Form: Verb + Sie. du-Form: ohne du und ohne -st.",
-      "ku": "ب فەرمانێ ئامۆژگاری و ڕێنمایی ددەین. ب ڕێز: کار + Sie. بۆ du: بێ «du» و بێ ‎-st."
+      "ku": "ب فەرمانێ ئامۆژگاری و رێنمایی ددەین. ب رێز: کار + Sie. بۆ du: بێ «du» و بێ ‎-st."
      },
      "head": [
       "Infinitiv",
@@ -4355,7 +4355,7 @@
      "examples": [
       {
        "de": "Warten Sie bitte!",
-       "ku": "چاڤەڕێ بکەن، ژ کەرەما خۆ!"
+       "ku": "چاڤەڕێ بن، ژ کەرەما خۆ!"
       },
       {
        "de": "Trinken Sie viel Wasser!",
@@ -4369,10 +4369,10 @@
      "practice": [
       {
        "q": "Sag es höflich (Sie): warten",
-       "qku": "ب ڕێز بێژە (Sie)",
+       "qku": "ب رێز بێژە (Sie)",
        "cue": "bitte",
        "a": "Warten Sie bitte!",
-       "aku": "چاڤەڕێ بکەن، ژ کەرەما خۆ!"
+       "aku": "چاڤەڕێ بن، ژ کەرەما خۆ!"
       },
       {
        "q": "Sag es zu deinem Freund (du): trinken / viel Wasser",
@@ -4392,11 +4392,11 @@
      "more": [
       {
        "de": "Komm bitte her!",
-       "ku": "ژ کەرەما خۆ وەرە ڤێرە!"
+       "ku": "ژ کەرەما خۆ وەرە ڤێرێ!"
       },
       {
        "de": "Sprechen Sie bitte langsam!",
-       "ku": "ژ کەرەما خۆ هێدی باخڤن!"
+       "ku": "ژ کەرەما خۆ هێدی بئاخڤن!"
       },
       {
        "de": "Mach das Fenster zu!",
@@ -4482,13 +4482,13 @@
        "qku": "تو دێ هاریکاریا من کەی؟",
        "cue": "ja, gern",
        "a": "Ja, gern helfe ich dir.",
-       "aku": "بەلێ، ب دلخۆشی."
+       "aku": "بەلێ، ب کەیفخۆشی."
       }
      ],
      "more": [
       {
        "de": "Ich helfe dir gern.",
-       "ku": "ئەز ب دلخۆشی هاریکاریا تە دکەم."
+       "ku": "ئەز ب کەیفخۆشی هاریکاریا تە دکەم."
       },
       {
        "de": "Wer hilft mir?",
@@ -4611,7 +4611,7 @@
      "emoji": "🩺",
      "title": {
       "de": "Modalverb sollen",
-      "ku": "کارێ sollen (پێدڤیە / دڤێت)"
+      "ku": "کارێ sollen (پێدڤییە / دڤێت)"
      },
      "explain": {
       "de": "„sollen“ sagt: Eine andere Person (zum Beispiel der Arzt) sagt, was ich machen muss.",
@@ -4654,7 +4654,7 @@
       },
       {
        "de": "Du sollst mehr Obst essen.",
-       "ku": "دڤێت تو پتر مێوە بخۆی."
+       "ku": "دڤێت تو پتر فێقی بخۆی."
       },
       {
        "de": "Soll ich morgen wiederkommen?",
@@ -4674,7 +4674,7 @@
        "qku": "دڤێت تیم چ بکەت؟",
        "cue": "",
        "a": "Er soll viel trinken.",
-       "aku": "دڤێت ئەو گەلەک ڤەخوت."
+       "aku": "دڤێت ئەو گەلەک ڤەخۆت."
       },
       {
        "q": "Soll ich wiederkommen?",
@@ -4837,24 +4837,24 @@
      "practice": [
       {
        "q": "Wie fährst du zur Arbeit?",
-       "qku": "تو چەوا دچییە کاری؟",
+       "qku": "تو چاوا دچییە کاری؟",
        "cue": "der Bus",
        "a": "Ich fahre mit dem Bus.",
        "aku": "ئەز ب پاسێ دچم."
       },
       {
        "q": "Wie fahrt ihr nach Köln?",
-       "qku": "هوین چەوا دچنە کۆلن؟",
+       "qku": "هوین چاوا دچنە کۆلن؟",
        "cue": "der Zug",
        "a": "Wir fahren mit dem Zug.",
        "aku": "ئەم ب شەمەندەفەرێ دچین."
       },
       {
        "q": "Wie kommt Avin?",
-       "qku": "ئاڤین چەوا دهێت؟",
+       "qku": "ئاڤین چاوا دهێت؟",
        "cue": "die U-Bahn",
        "a": "Sie kommt mit der U-Bahn.",
-       "aku": "ئەو ب مەترۆیێ دهێت."
+       "aku": "ئەو ب مێترۆیێ دهێت."
       }
      ],
      "more": [
@@ -4868,11 +4868,11 @@
       },
       {
        "de": "Fährst du mit dem Fahrrad?",
-       "ku": "ئەرێ تو ب پاسکیلێ دچی؟"
+       "ku": "ئەرێ تو ب پایسکلێ دچی؟"
       },
       {
        "de": "Wir fliegen mit dem Flugzeug nach Berlin.",
-       "ku": "ئەم ب فرۆکێ دچینە بەرلینێ."
+       "ku": "ئەم ب فڕۆکێ دچینە بەرلینێ."
       }
      ]
     },
@@ -4960,7 +4960,7 @@
       },
       {
        "de": "Der Parkplatz ist hinter dem Haus.",
-       "ku": "جهێ ترومبێلان ل پشت خانی یە."
+       "ku": "جهێ ترومبێلان ل پشت خانییە."
       },
       {
        "de": "Wir treffen uns vor dem Kino.",
@@ -5012,7 +5012,7 @@
       },
       {
        "de": "Das Auto steht vor dem Haus.",
-       "ku": "ترومبێل ل بەر خانی یە."
+       "ku": "ترومبێل ل بەر خانییە."
       },
       {
        "de": "Er spielt mit den Kindern.",
@@ -5032,7 +5032,7 @@
        "qku": "ترومبێل ل کیڤەیە؟",
        "cue": "vor / das Haus",
        "a": "Das Auto steht vor dem Haus.",
-       "aku": "ترومبێل ل بەر خانی یە."
+       "aku": "ترومبێل ل بەر خانییە."
       },
       {
        "q": "Wo wohnst du?",
@@ -5049,7 +5049,7 @@
       },
       {
        "de": "Sie wohnt bei ihrer Tante.",
-       "ku": "ئەو ل دەڤ خالەتا خۆ دژیت."
+       "ku": "ئەو ل دەڤ مەتا خۆ دژیت."
       },
       {
        "de": "Ich spreche mit der Lehrerin.",
@@ -5100,7 +5100,7 @@
       },
       {
        "de": "Wie komme ich zur Post?",
-       "ku": "ئەز چەوا بگەهمە پۆستێ؟"
+       "ku": "ئەز چاوا بگەهمە پۆستێ؟"
       },
       {
        "de": "Wir fahren nach Hause.",
@@ -5162,11 +5162,11 @@
      "emoji": "🙏",
      "title": {
       "de": "Höfliche Bitten: könnten, würden",
-      "ku": "داخوازیا ب ڕێز: könnten، würden"
+      "ku": "داخوازیا ب رێز: könnten، würden"
      },
      "explain": {
       "de": "Höflich fragen: Könnten Sie …? / Würden Sie bitte …? Das Verb am Ende steht im Infinitiv.",
-      "ku": "بۆ داخوازیەکا ب ڕێز: Könnten Sie …? (هوین دشێن…؟) / Würden Sie bitte …? کارێ دی د دوماهیێ دا ب شێوێ Infinitiv دهێت."
+      "ku": "بۆ داخوازیەکا ب رێز: Könnten Sie …? (هوین دشێن…؟) / Würden Sie bitte …? کارێ دی د دووماهیێ دا ب شێوێ Infinitiv دهێت."
      },
      "head": [
       "",
@@ -5203,21 +5203,21 @@
      "practice": [
       {
        "q": "Bitte höflich: mir helfen (können)",
-       "qku": "ب ڕێز داخواز بکە",
+       "qku": "ب رێز داخواز بکە",
        "cue": "",
        "a": "Könnten Sie mir bitte helfen?",
        "aku": "هوین دشێن هاریکاریا من بکەن؟"
       },
       {
        "q": "Bitte höflich: langsam sprechen (würden)",
-       "qku": "ب ڕێز داخواز بکە",
+       "qku": "ب رێز داخواز بکە",
        "cue": "",
        "a": "Würden Sie bitte langsam sprechen?",
-       "aku": "ب هێدی باخڤن، ژ کەرەما خۆ."
+       "aku": "ب هێدی بئاخڤن، ژ کەرەما خۆ."
       },
       {
        "q": "Bitte höflich: das wiederholen (können)",
-       "qku": "ب ڕێز داخواز بکە",
+       "qku": "ب رێز داخواز بکە",
        "cue": "",
        "a": "Könnten Sie das bitte wiederholen?",
        "aku": "هوین دشێن ڤێ دووبارە بکەن؟"
@@ -5230,7 +5230,7 @@
       },
       {
        "de": "Würden Sie bitte hier unterschreiben?",
-       "ku": "هوین دشێن ل ڤێرە ئیمزا بکەن، ژ کەرەما خۆ؟"
+       "ku": "هوین دشێن ل ڤێرێ ئیمزا بکەن، ژ کەرەما خۆ؟"
       },
       {
        "de": "Ich hätte gern einen Kaffee.",
@@ -5250,7 +5250,7 @@
      },
      "explain": {
       "de": "vor, nach, bei, in + Dativ: nach dem Essen, in einer Woche. „bis“ = Ende, „ab“ = Anfang.",
-      "ku": "vor (بەری)، nach (پشتی)، bei (دەمێ)، in (پشتی ماوەیەکێ) + داتیڤ. «bis» = هەتا (دوماهی)، «ab» = ژ … ڤە (دەستپێک)."
+      "ku": "vor (بەری)، nach (پشتی)، bei (دەمێ)، in (پشتی ماوەیەکێ) + داتیڤ. «bis» = هەتا (دووماهی)، «ab» = ژ … ڤە (دەستپێک)."
      },
      "head": [
       "",
@@ -5285,15 +5285,15 @@
      "examples": [
       {
        "de": "Der Techniker kommt in einer Woche.",
-       "ku": "تەکنیکی پشتی هەفتیەکێ دێ هێت."
+       "ku": "تەکنیکی پشتی حەفتیەکێ دێ هێت."
       },
       {
        "de": "Das Geschäft ist bis 20 Uhr offen.",
-       "ku": "دوکان هەتا دەمژمێر بیستێ یا ڤەکرییە."
+       "ku": "دکان هەتا دەمژمێر بیستێ یا ڤەکرییە."
       },
       {
        "de": "Nach der Arbeit gehe ich einkaufen.",
-       "ku": "پشتی کاری ئەز دچمە بازاڕێ."
+       "ku": "پشتی کاری ئەز دچمە بازارێ."
       }
      ],
      "practice": [
@@ -5306,14 +5306,14 @@
       },
       {
        "q": "Ab wann ist das Geschäft offen?",
-       "qku": "دوکان ژ کەنگی ڤە ڤەکرییە؟",
+       "qku": "دکان ژ کەنگی ڤە ڤەکرییە؟",
        "cue": "ab / morgen",
        "a": "Ab morgen.",
        "aku": "ژ سوبەهی ڤە."
       },
       {
        "q": "Wann gehst du einkaufen?",
-       "qku": "تو کەنگی دچییە بازاڕێ؟",
+       "qku": "تو کەنگی دچییە بازارێ؟",
        "cue": "nach / die Arbeit",
        "a": "Nach der Arbeit.",
        "aku": "پشتی کاری."
@@ -5346,7 +5346,7 @@
      },
      "explain": {
       "de": "Viele Verben bekommen ein Präfix und eine neue Bedeutung: anmachen, ausmachen, aufmachen, zumachen. Das Präfix steht am Ende.",
-      "ku": "گەلەک کار پێشگرەکێ وەردگرن و رامانەکا نوو: anmachen (هەلکرن)، ausmachen (ڤەمراندن)، aufmachen (ڤەکرن)، zumachen (گرتن). پێشگر دچیتە دوماهیا رستێ."
+      "ku": "گەلەک کار پێشگرەکێ وەردگرن و رامانەکا نوو: anmachen (هەلکرن)، ausmachen (ڤەمراندن)، aufmachen (ڤەکرن)، zumachen (گرتن). پێشگر دچیتە دووماهیا رستێ."
      },
      "head": [
       "Verb",
@@ -5387,7 +5387,7 @@
      "practice": [
       {
        "q": "Es ist dunkel. (das Licht / anmachen)",
-       "qku": "تاریە. چ دکەی؟",
+       "qku": "تارییە. چ دکەی؟",
        "cue": "",
        "a": "Ich mache das Licht an.",
        "aku": "ئەز گلۆپێ هەلدکەم."
@@ -5439,7 +5439,7 @@
      },
      "explain": {
       "de": "„welch-“ fragt, „dies-“ zeigt. Die Endung ist wie beim Artikel: der → welcher/dieser, die → welche/diese, das → welches/dieses. Auch der, das, die können zeigen: Die Jacke? – Die ist gut! Dieses Hemd gefällt mir.",
-      "ku": "«welch-» پرسیار دکەت (کیژ؟)، «dies-» نیشان ددەت (ئەڤە). دوماهی وەکی ئارتیکلی یە: der ← welcher/dieser، die ← welche/diese، das ← welches/dieses. der، das، die ژی دشێن نیشان بدەن: Die Jacke? – Die ist gut! (جاکێت؟ – ئەو یا باشە!)"
+      "ku": "«welch-» پرسیار دکەت (کیژ؟)، «dies-» نیشان ددەت (ئەڤە). دووماهی وەکی ئارتیکلییە: der ← welcher/dieser، die ← welche/diese، das ← welches/dieses. der، das، die ژی دشێن نیشان بدەن: Die Jacke? – Die ist gut! (چاکێت؟ – ئەو یا باشە!)"
      },
      "head": [
       "",
@@ -5474,7 +5474,7 @@
      "examples": [
       {
        "de": "Welche Jacke gefällt dir? – Diese hier.",
-       "ku": "کیژ جاکێت تە دلچوون؟ – ئەڤە."
+       "ku": "کیژ چاکێت ب دلێ تەیە؟ – ئەڤە."
       },
       {
        "de": "Welcher Pullover ist billiger?",
@@ -5482,23 +5482,23 @@
       },
       {
        "de": "Dieses Kleid ist sehr schön.",
-       "ku": "ئەڤ کراسە گەلەک یێ جوانە."
+       "ku": "ئەڤ فیستانە گەلەک یێ جوانە."
       }
      ],
      "practice": [
       {
        "q": "Welcher Rock gefällt dir?",
-       "qku": "کیژ تەنوور تە دلچوو؟",
+       "qku": "کیژ تەنوورە ب دلێ تەیە؟",
        "cue": "dieser",
        "a": "Dieser Rock gefällt mir.",
-       "aku": "ئەڤ تەنوورە من دلچوو."
+       "aku": "ئەڤ تەنوورە ب دلێ منە."
       },
       {
        "q": "Welche Jacke nimmst du?",
-       "qku": "تو کیژ جاکێتێ دبەی؟",
+       "qku": "تو کیژ چاکێتێ دبەی؟",
        "cue": "diese",
        "a": "Ich nehme diese Jacke.",
-       "aku": "ئەز ڤێ جاکێتێ دبەم."
+       "aku": "ئەز ڤێ چاکێتێ دبەم."
       },
       {
        "q": "Welches Hemd ist billiger?",
@@ -5515,7 +5515,7 @@
       },
       {
        "de": "Welche Schuhe sind neu?",
-       "ku": "کیژ پێڵاڤ د نوینە؟"
+       "ku": "کیژ پێلاڤ نوونە؟"
       },
       {
        "de": "Dieser Rock ist zu kurz.",
@@ -5523,7 +5523,7 @@
       },
       {
        "de": "Diese Hose passt mir.",
-       "ku": "ئەڤ پانتۆڵە ب قەدەرێ منە."
+       "ku": "ئەڤ پانتۆلە ب قەدەرێ منە."
       }
      ]
     },
@@ -5535,7 +5535,7 @@
      },
      "explain": {
       "de": "Personalpronomen im Dativ: ich → mir, du → dir, er → ihm, sie → ihr, Sie → Ihnen.",
-      "ku": "جێناڤ د داتیڤێ دا: ich ← mir، du ← dir، er ← ihm، sie ← ihr، wir ← uns، Sie ← Ihnen."
+      "ku": "جهێناڤ د داتیڤێ دا: ich ← mir، du ← dir، er ← ihm، sie ← ihr، wir ← uns، Sie ← Ihnen."
      },
      "head": [
       "Nominativ",
@@ -5582,20 +5582,20 @@
       },
       {
        "de": "Wie geht es dir?",
-       "ku": "تو چەوانی؟"
+       "ku": "تو چاوانی؟"
       }
      ],
      "practice": [
       {
        "q": "Wie geht es dir?",
-       "qku": "تو چەوانی؟",
+       "qku": "تو چاوانی؟",
        "cue": "gut",
        "a": "Mir geht es gut.",
        "aku": "ئەز باشم."
       },
       {
        "q": "Wie geht es Ihnen?",
-       "qku": "هوین چەوانن؟",
+       "qku": "هوین چاوانن؟",
        "cue": "sehr gut, danke",
        "a": "Mir geht es sehr gut, danke.",
        "aku": "ئەز گەلەک باشم، سوپاس."
@@ -5623,7 +5623,7 @@
       },
       {
        "de": "Wie geht es Ihnen?",
-       "ku": "هوین چەوانن؟"
+       "ku": "هوین چاوانن؟"
       }
      ]
     },
@@ -5635,7 +5635,7 @@
      },
      "explain": {
       "de": "Einige Verben haben ein Dativ-Objekt: gefallen, passen, stehen, gehören, helfen, danken.",
-      "ku": "هندەک کار بەرکارێ داتیڤ دخوازن: gefallen (دلچوون)، passen (ب قەدەر بوون)، stehen (لێهاتن)، gehören (یێ کەسەکی بوون)، helfen، danken."
+      "ku": "هندەک کار بەرکارێ داتیڤ دخوازن: gefallen (ب دل بوون)، passen (ب قەدەر بوون)، stehen (لێهاتن)، gehören (یێ کەسەکی بوون)، helfen، danken."
      },
      "head": [
       "Verb",
@@ -5662,52 +5662,52 @@
      "examples": [
       {
        "de": "Das Kleid gefällt mir sehr.",
-       "ku": "ئەڤ کراسە گەلەک من دلچوویێ."
+       "ku": "ئەڤ فیستانە گەلەک ب دلێ منە."
       },
       {
        "de": "Die Schuhe passen mir nicht.",
-       "ku": "پێڵاڤ ب قەدەرێ من نینن."
+       "ku": "پێلاڤ ب قەدەرێ من نینن."
       },
       {
        "de": "Blau steht dir gut.",
-       "ku": "ڕەنگێ شین باش ل تە دهێت."
+       "ku": "رەنگێ شین باش ل تە دهێت."
       }
      ],
      "practice": [
       {
        "q": "Gefällt dir das Kleid?",
-       "qku": "ئەرێ کراس تە دلچوو؟",
+       "qku": "ئەرێ فیستان ب دلێ تەیە؟",
        "cue": "ja, sehr",
        "a": "Ja, das Kleid gefällt mir sehr.",
-       "aku": "بەلێ، کراس گەلەک من دلچوو."
+       "aku": "بەلێ، فیستان گەلەک ب دلێ منە."
       },
       {
        "q": "Passt dir die Hose?",
-       "qku": "ئەرێ پانتۆڵ ب قەدەرێ تەیە؟",
+       "qku": "ئەرێ پانتۆل ب قەدەرێ تەیە؟",
        "cue": "nein",
        "a": "Nein, die Hose passt mir nicht.",
-       "aku": "نەخێر، پانتۆڵ ب قەدەرێ من نینە."
+       "aku": "نەخێر، پانتۆل ب قەدەرێ من نینە."
       },
       {
        "q": "Wem gehört die Tasche?",
-       "qku": "جانتە یا کێیە؟",
+       "qku": "جانتە یا کییە؟",
        "cue": "ihr",
        "a": "Die Tasche gehört ihr.",
-       "aku": "جانتە یا وێیە."
+       "aku": "جانتا یا وێیە."
       }
      ],
      "more": [
       {
        "de": "Die Jacke gefällt mir nicht.",
-       "ku": "جاکێت ب دلێ من نینە."
+       "ku": "چاکێت ب دلێ من نینە."
       },
       {
        "de": "Passt dir die Hose?",
-       "ku": "ئەرێ پانتۆڵ ب قەدەرێ تە یە؟"
+       "ku": "ئەرێ پانتۆل ب قەدەرێ تە یە؟"
       },
       {
        "de": "Rot steht ihr gut.",
-       "ku": "ڕەنگێ سۆر باش ل وێ دهێت."
+       "ku": "رەنگێ سۆر باش ل وێ دهێت."
       },
       {
        "de": "Das Buch gehört mir.",
@@ -5723,7 +5723,7 @@
      },
      "explain": {
       "de": "Vergleichen: Adjektiv + -er + als. Das Beste: am + Adjektiv + -sten. Unregelmäßig: gut – besser – am besten, gern – lieber – am liebsten, viel – mehr – am meisten.",
-      "ku": "بۆ بەراوردکرنێ: هەڤاڵناڤ + ‎-er + als (ژ). بۆ یێ هەرە باش: am + هەڤاڵناڤ + ‎-sten. نە ل سەر یاسایێ: gut – besser – am besten، gern – lieber – am liebsten، viel – mehr – am meisten."
+      "ku": "بۆ بەراوردکرنێ: سالۆخ + ‎-er + als (ژ). بۆ یێ هەرە باش: am + سالۆخ + ‎-sten. نە ل سەر یاسایێ: gut – besser – am besten، gern – lieber – am liebsten، viel – mehr – am meisten."
      },
      "head": [
       "",
@@ -5760,7 +5760,7 @@
      "examples": [
       {
        "de": "Die Hose ist billiger als der Rock.",
-       "ku": "پانتۆڵ ژ تەنوورێ هەرزانترە."
+       "ku": "پانتۆل ژ تەنوورەیێ هەرزانترە."
       },
       {
        "de": "Ich trage lieber Jeans.",
@@ -5768,7 +5768,7 @@
       },
       {
        "de": "Dieser Mantel gefällt mir am besten.",
-       "ku": "ئەڤ قاپوتە ژ هەمییان پتر من دلچوویێ."
+       "ku": "ئەڤ قاپووتە ژ هەمییان پتر ب دلێ منە."
       }
      ],
      "practice": [
@@ -5777,7 +5777,7 @@
        "qku": "کیژ هەرزانترە؟",
        "cue": "",
        "a": "Die Hose ist billiger als der Rock.",
-       "aku": "پانتۆڵ ژ تەنوورێ هەرزانترە."
+       "aku": "پانتۆل ژ تەنوورەیێ هەرزانترە."
       },
       {
        "q": "Was trinkst du lieber? (Tee / Kaffee)",
@@ -5788,16 +5788,16 @@
       },
       {
        "q": "Welcher Mantel gefällt dir am besten?",
-       "qku": "کیژ قاپوت ژ هەمییان پتر تە دلچوو؟",
+       "qku": "کیژ قاپووت ژ هەمییان پتر ب دلێ تەیە؟",
        "cue": "der blaue",
        "a": "Der blaue Mantel gefällt mir am besten.",
-       "aku": "قاپوتێ شین ژ هەمییان پتر من دلچوو."
+       "aku": "قاپووتێ شین ژ هەمییان پتر ب دلێ منە."
       }
      ],
      "more": [
       {
        "de": "Der Mantel ist teurer als die Jacke.",
-       "ku": "قاپوت ژ جاکێتێ گرانترە."
+       "ku": "قاپووت ژ چاکێتێ گرانترە."
       },
       {
        "de": "Ich trinke lieber Tee als Kaffee.",
@@ -5809,7 +5809,7 @@
       },
       {
        "de": "Diese Schuhe sind am bequemsten.",
-       "ku": "ئەڤ پێڵاڤە ژ هەمییان ئارامترن."
+       "ku": "ئەڤ پێلاڤە ژ هەمییان راحەتترن."
       }
      ]
     },
@@ -5821,7 +5821,7 @@
      },
      "explain": {
       "de": "„mögen“ heißt gern haben. ich mag, du magst, er/sie mag. Meistens mit einem Nomen: Ich mag Jeans.",
-      "ku": "«mögen» واتە حەز ژێ کرن. ich mag، du magst، er/sie mag. پتریا جاران دگەل ناڤەکی: Ich mag Jeans."
+      "ku": "«mögen» ئانکو حەز ژێ کرن. ich mag، du magst، er/sie mag. پتریا جاران دگەل ناڤەکی: Ich mag Jeans."
      },
      "head": [
       "",
@@ -5856,15 +5856,15 @@
      "examples": [
       {
        "de": "Ich mag die Farbe Blau.",
-       "ku": "ئەز حەز ژ ڕەنگێ شین دکەم."
+       "ku": "ئەز حەز ژ رەنگێ شین دکەم."
       },
       {
        "de": "Magst du diesen Rock?",
-       "ku": "ئەرێ تو حەز ژ ڤێ تەنوورێ دکەی؟"
+       "ku": "ئەرێ تو حەز ژ ڤێ تەنوورەیێ دکەی؟"
       },
       {
        "de": "Sie mag keine Kleider.",
-       "ku": "ئەو حەز ژ کراسان ناکەت."
+       "ku": "ئەو حەز ژ فیستانان ناکەت."
       }
      ],
      "practice": [
@@ -5877,14 +5877,14 @@
       },
       {
        "q": "Mag Avin Röcke?",
-       "qku": "ئەرێ ئاڤین حەز ژ تەنووران دکەت؟",
+       "qku": "ئەرێ ئاڤین حەز ژ تەنوورەیان دکەت؟",
        "cue": "nein",
        "a": "Nein, sie mag keine Röcke.",
-       "aku": "نەخێر، ئەو حەز ژ تەنووران ناکەت."
+       "aku": "نەخێر، ئەو حەز ژ تەنوورەیان ناکەت."
       },
       {
        "q": "Welche Farbe magst du?",
-       "qku": "تو حەز ژ کیژ ڕەنگی دکەی؟",
+       "qku": "تو حەز ژ کیژ رەنگی دکەی؟",
        "cue": "Blau",
        "a": "Ich mag Blau.",
        "aku": "ئەز حەز ژ شینی دکەم."
@@ -5893,7 +5893,7 @@
      "more": [
       {
        "de": "Wir mögen Fußball.",
-       "ku": "ئەم حەز ژ تەپا پێ دکەین."
+       "ku": "ئەم حەز ژ تۆپا پێ دکەین."
       },
       {
        "de": "Mögt ihr Pizza?",
@@ -5918,11 +5918,11 @@
      "emoji": "🎂",
      "title": {
       "de": "Ordinalzahlen und Datum",
-      "ku": "ژمارێن ڕێزبەندی و رێکەفت"
+      "ku": "ژمارێن رێزبەندی و رێکەفت"
      },
      "explain": {
       "de": "Das Datum sagt man mit Ordinalzahlen. 1–19: -te (der zweite), ab 20: -ste (der zwanzigste). Wann? → am …ten.",
-      "ku": "رێکەفت ب ژمارێن ڕێزبەندی دهێتە گۆتن. ١–١٩: ‎-te (der zweite)، ژ ٢٠ ڤە: ‎-ste (der zwanzigste). کەنگی؟ ← am …ten."
+      "ku": "رێکەفت ب ژمارێن رێزبەندی دهێتە گۆتن. ١–١٩: ‎-te (der zweite)، ژ ٢٠ ڤە: ‎-ste (der zwanzigste). کەنگی؟ ← am …ten."
      },
      "head": [
       "",
@@ -6012,7 +6012,7 @@
       },
       {
        "de": "Der Kurs beginnt am ersten September.",
-       "ku": "خول ئێکێ ئیلونێ دەستپێدکەت."
+       "ku": "خول ئێکێ ئەیلوولێ دەستپێدکەت."
       }
      ]
     },
@@ -6024,7 +6024,7 @@
      },
      "explain": {
       "de": "Personalpronomen im Akkusativ: ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, Sie → Sie.",
-      "ku": "جێناڤ د ئاکوزاتیڤێ دا: ich ← mich، du ← dich، er ← ihn، sie ← sie، es ← es، wir ← uns، ihr ← euch، Sie ← Sie."
+      "ku": "جهێناڤ د ئاکوزاتیڤێ دا: ich ← mich، du ← dich، er ← ihn، sie ← sie، es ← es، wir ← uns، ihr ← euch، Sie ← Sie."
      },
      "head": [
       "Nominativ",
@@ -6074,16 +6074,16 @@
       },
       {
        "de": "Wir besuchen euch am Sonntag.",
-       "ku": "ئەم رۆژا یەکشەمبیێ دێ سەرا هەوە دەین."
+       "ku": "ئەم رۆژا ئێکشەمبیێ دێ سەرەدانا هەوە کەین."
       }
      ],
      "practice": [
       {
        "q": "Besuchst du mich?",
-       "qku": "ئەرێ تو دێ سەرا من دەی؟",
+       "qku": "ئەرێ تو دێ سەرەدانا من کەی؟",
        "cue": "ja",
        "a": "Ja, ich besuche dich.",
-       "aku": "بەلێ، ئەز دێ سەرا تە دەم."
+       "aku": "بەلێ، ئەز دێ سەرەدانا تە کەم."
       },
       {
        "q": "Kennst du Poya?",
@@ -6094,7 +6094,7 @@
       },
       {
        "q": "Lädst du Huda ein?",
-       "qku": "ئەرێ تو هوودایێ داخواز دکەی؟",
+       "qku": "ئەرێ تو هودایێ داخواز دکەی؟",
        "cue": "ja",
        "a": "Ja, ich lade sie ein.",
        "aku": "بەلێ، ئەز وێ داخواز دکەم."
@@ -6115,7 +6115,7 @@
       },
       {
        "de": "Wir besuchen ihn im Krankenhaus.",
-       "ku": "ئەم ل نەخۆشخانێ سەرا وی ددەین."
+       "ku": "ئەم ل نەخۆشخانێ سەرەدانا وی دکەین."
       }
      ]
     },
@@ -6127,7 +6127,7 @@
      },
      "explain": {
       "de": "„denn“ nennt einen Grund. Nach denn ist die Wortstellung normal: Das Verb steht auf Position 2.",
-      "ku": "«denn» ئەگەرێ دبێژیت (= چونکی). پشتی denn رێزبەندی وەکی رستا ئاسایی یە: کار ل جهێ دووێ."
+      "ku": "«denn» ئەگەرێ دبێژیت (= چونکی). پشتی denn رێزبەندی وەکی رستا ئاساییە: کار ل جهێ دووێ."
      },
      "head": [
       "Satz 1",
@@ -6157,16 +6157,16 @@
       },
       {
        "de": "Sie kommt nicht, denn sie hat keine Zeit.",
-       "ku": "ئەو نائێت، چونکی دەمێ وێ نینە."
+       "ku": "ئەو ناهێت، چونکی دەمێ وێ نینە."
       }
      ],
      "practice": [
       {
        "q": "Warum kommst du nicht? (krank)",
-       "qku": "بۆچی تو نائێی؟",
+       "qku": "بۆچی تو ناهێی؟",
        "cue": "denn",
        "a": "Ich komme nicht, denn ich bin krank.",
-       "aku": "ئەز نائێم، چونکی ئەز یێ نەساخم."
+       "aku": "ئەز ناهێم، چونکی ئەز یێ نەساخم."
       },
       {
        "q": "Warum feiert ihr? (Geburtstag)",
@@ -6266,7 +6266,7 @@
       },
       {
        "q": "Wie wird das Wetter?",
-       "qku": "هەوا دێ چەوا بیت؟",
+       "qku": "هەوا دێ چاوا بیت؟",
        "cue": "kalt",
        "a": "Es wird kalt.",
        "aku": "هەوا دێ سار بیت."
@@ -6339,7 +6339,7 @@
      "practice": [
       {
        "q": "Für wen ist das Geschenk?",
-       "qku": "دیاری بۆ کێیە؟",
+       "qku": "دیاری بۆ کییە؟",
        "cue": "du",
        "a": "Das Geschenk ist für dich.",
        "aku": "دیاری بۆ تە یە."
@@ -6353,7 +6353,7 @@
       },
       {
        "q": "Für wen ist der Kuchen?",
-       "qku": "کێک بۆ کێیە؟",
+       "qku": "کێک بۆ کییە؟",
        "cue": "meine Mutter",
        "a": "Der Kuchen ist für meine Mutter.",
        "aku": "کێک بۆ دایکا منە."
@@ -6414,11 +6414,11 @@
      "examples": [
       {
        "de": "Warum bist du müde? – Weil ich spät geschlafen habe.",
-       "ku": "بۆچی تو وەستیایی؟ – چونکی ئەز دەرەنگ نڤستم."
+       "ku": "بۆچی تو وەستیایی؟ – چونکی ئەز درەنگ نڤستم."
       },
       {
        "de": "Ich bin froh, weil die Sonne scheint.",
-       "ku": "ئەز دلخۆشم، چونکی رۆژ دەردکەڤیت."
+       "ku": "ئەز کەیفخۆشم، چونکی رۆژ دەردکەڤیت."
       },
       {
        "de": "Sie lernt viel, weil sie eine Prüfung hat.",
@@ -6435,10 +6435,10 @@
       },
       {
        "q": "Er trinkt Kaffee. (Er ist müde.)",
-       "qku": "ئەو قەهوێ ڤەدخوت. (ئەو وەستیایە.)",
+       "qku": "ئەو قەهوێ ڤەدخۆت. (ئەو وەستیایە.)",
        "cue": "weil",
        "a": "Er trinkt Kaffee, weil er müde ist.",
-       "aku": "ئەو قەهوێ ڤەدخوت، چونکی ئەو وەستیایە."
+       "aku": "ئەو قەهوێ ڤەدخۆت، چونکی ئەو وەستیایە."
       },
       {
        "q": "Wir fahren nicht. (Das Auto ist kaputt.)",
@@ -6451,20 +6451,20 @@
      "more": [
       {
        "de": "Ich lerne jeden Tag, weil ich die Prüfung schaffen will.",
-       "ku": "ئەز هەر رۆژ دخوینم، چونکی دڤێم ئەزموونێ دەرباز بکەم."
+       "ku": "ئەز هەر رۆژ دخوینم، چونکی من دڤێت ئەزموونێ دەرباز بکەم."
       },
       {
        "de": "Sie ruft an, weil sie Hilfe braucht.",
-       "ku": "ئەو تەلەفۆنێ دکەت، چونکی هاریکاری پێدڤی یە."
+       "ku": "ئەو تەلەفۆنێ دکەت، چونکی هاریکاری پێدڤییە."
       }
      ],
      "explain": {
       "de": "Mit „weil“ nennen wir einen Grund. Im Nebensatz steht das Verb am Ende.",
-      "ku": "ب «weil» ئەم ئەگەرەکێ دبێژین. د رستەیا لاوەکی دا کار دچیتە دوماهیێ."
+      "ku": "ب «weil» ئەم ئەگەرەکێ دبێژین. د رستا لاوەکی دا کار دچیتە دووماهیێ."
      },
      "tip": {
       "de": "Nach „weil“ immer ein Komma davor, Verb ans Ende!",
-      "ku": "بەری «weil» هەردەم کۆما، و کار ل دوماهیێ!"
+      "ku": "بەری «weil» هەردەم کۆما، و کار ل دووماهیێ!"
      }
     },
     {
@@ -6536,10 +6536,10 @@
       },
       {
        "q": "Wir reparieren das Fahrrad.",
-       "qku": "ئەم پایسکیلێ چاک دکەین.",
+       "qku": "ئەم پایسکلێ چاک دکەین.",
        "cue": "Perfekt",
        "a": "Wir haben das Fahrrad repariert.",
-       "aku": "مە پایسکیل چاک کر."
+       "aku": "مە پایسکل چاک کر."
       }
      ],
      "more": [
@@ -6549,12 +6549,12 @@
       },
       {
        "de": "Ich habe den Film nicht verstanden.",
-       "ku": "من فلم تێنەگەهشت."
+       "ku": "من فیلم تێنەگەهشت."
       }
      ],
      "explain": {
       "de": "Trennbar: ge- steht in der Mitte (angekommen). Untrennbar (be-, ver-, er-…) und -ieren: kein ge- (verloren, telefoniert).",
-      "ku": "کارێن لێکڤەبوو: ge- د ناڤەراستێ دا (angekommen). کارێن ب be-, ver-, er- و -ieren: بێ ge- (verloren, telefoniert)."
+      "ku": "کارێن لێکڤەبوو: ge- د ناڤەڕاستێ دا (angekommen). کارێن ب be-, ver-, er- و -ieren: بێ ge- (verloren, telefoniert)."
      },
      "tip": {
       "de": "Bewegung (gehen, fahren, kommen, umziehen) ➔ meist „sein“.",
@@ -6592,7 +6592,7 @@
       },
       {
        "de": "Die Schwester von meinem Mann heißt Dilhin.",
-       "ku": "ناڤێ خویشکا زەلامێ من دیلهینە."
+       "ku": "ناڤێ خویشکا مێرێ من دیلهینە."
       },
       {
        "de": "Safins Cousine wohnt in Erbil.",
@@ -6706,7 +6706,7 @@
      "more": [
       {
        "de": "Das Auto steht vor dem Haus.",
-       "ku": "ترومبێل ل بەر خانی یە."
+       "ku": "ترومبێل ل بەر خانییە."
       },
       {
        "de": "Ich fahre das Auto vor das Haus.",
@@ -6715,11 +6715,11 @@
      ],
      "explain": {
       "de": "in, an, auf, unter, über, vor, hinter, neben, zwischen: Wo? ➔ Dativ (liegen, stehen, hängen). Wohin? ➔ Akkusativ (legen, stellen, hängen).",
-      "ku": "ئەڤ ٩ پێشگرە: ل کیڤە؟ (جهـ) ➔ Dativ. بۆ کیڤە؟ (لڤین) ➔ Akkusativ."
+      "ku": "ئەڤ ٩ ئامرازە: ل کیڤە؟ (جه) ➔ Dativ. بۆ کیڤە؟ (لڤین) ➔ Akkusativ."
      },
      "tip": {
       "de": "Wo? = Ruhe ➔ dem/der/dem. Wohin? = Bewegung ➔ den/die/das.",
-      "ku": "جهـ ➔ dem/der. لڤین ➔ den/die/das."
+      "ku": "جه ➔ dem/der. لڤین ➔ den/die/das."
      }
     },
     {
@@ -6786,7 +6786,7 @@
      "more": [],
      "explain": {
       "de": "stellen, legen, hängen (Akkusativ) = Bewegung. stehen, liegen, hängen (Dativ) = Position.",
-      "ku": "stellen/legen = تو تشتەکی ددانی (لڤین). stehen/liegen = تشت ل جهەکی یە."
+      "ku": "stellen/legen = تو تشتەکی ددانی (لڤین). stehen/liegen = تشت ل جهەکییە."
      }
     },
     {
@@ -6901,7 +6901,7 @@
      "examples": [
       {
        "de": "Ich suche einen Topf. – Da steht einer.",
-       "ku": "ئەز ل مەنجەلەکێ دگەڕێم. – ئێک ل وێرێ یە."
+       "ku": "ئەز ل مەنجەلەکێ دگەڕم. – ئێک ل وێرێ یە."
       },
       {
        "de": "Hast du Äpfel? – Ja, ich habe welche.",
@@ -6915,7 +6915,7 @@
      "practice": [
       {
        "q": "Hast du einen Kuli? – Ja, ich habe ___.",
-       "qku": "پێنووسەک ل نک تە هەیە؟ – بەلێ، ئێک هەیە.",
+       "qku": "قەلەمەک ل نک تە هەیە؟ – بەلێ، ئێک هەیە.",
        "cue": "einen",
        "a": "Ja, ich habe einen.",
        "aku": "بەلێ، ئێک ل نک من هەیە."
@@ -6938,7 +6938,7 @@
      "more": [
       {
        "de": "Brauchst du eine Tüte? – Nein, ich habe eine.",
-       "ku": "تووڕەکەک پێدڤی تە یە؟ – نەخێر، ئێک ل نک من هەیە."
+       "ku": "کیسەک پێدڤی تە یە؟ – نەخێر، ئێک ل نک من هەیە."
       },
       {
        "de": "Wir brauchen Gläser. – Im Schrank sind noch welche.",
@@ -7030,7 +7030,7 @@
      "emoji": "🔀",
      "title": {
       "de": "Nebensatz mit „wenn“",
-      "ku": "رستەیا ئەگەرێ ب «wenn»"
+      "ku": "رستا ئەگەرێ ب «wenn»"
      },
      "head": [
       "wenn-Satz",
@@ -7095,11 +7095,11 @@
      ],
      "explain": {
       "de": "„wenn“ = Bedingung oder Zeit (immer wenn). Im wenn-Satz steht das Verb am Ende. Beginnt der Satz mit „wenn“, steht danach Verb + Subjekt.",
-      "ku": "«wenn» = ئەگەر یان دەمێ (هەر جارا). کار د رستەیا wenn دا دچیتە دوماهیێ. ئەگەر رستە ب wenn دەستپێبکەت، پاشی کار + کارا."
+      "ku": "«wenn» = ئەگەر یان دەمێ (هەر جارا). کار د رستا wenn دا دچیتە دووماهیێ. ئەگەر رستە ب wenn دەستپێبکەت، پاشی کار + بکەر."
      },
      "tip": {
       "de": "Nach dem wenn-Satz: Komma, dann sofort das Verb!",
-      "ku": "پشتی رستەیا wenn: کۆما، پاشی کار دەستبەجه!"
+      "ku": "پشتی رستا wenn: کۆما، پاشی کار دەستبەجێ!"
      }
     },
     {
@@ -7145,7 +7145,7 @@
       },
       {
        "de": "Sie sollten nicht so viel arbeiten.",
-       "ku": "باشترە هوین ئەڤقاس کار نەکەن."
+       "ku": "باشترە هوین هندە کار نەکەن."
       }
      ],
      "practice": [
@@ -7242,10 +7242,10 @@
      "practice": [
       {
        "q": "Wir ___ morgen am Bahnhof. (sich treffen)",
-       "qku": "ئەم سبەی ل وێستگەهێ ئێک دبینین.",
+       "qku": "ئەم سوبەهی ل وێستگەهێ ئێک دبینین.",
        "cue": "uns",
        "a": "Wir treffen uns morgen am Bahnhof.",
-       "aku": "ئەم سبەی ل وێستگەهێ ئێک دبینین."
+       "aku": "ئەم سوبەهی ل وێستگەهێ ئێک دبینین."
       },
       {
        "q": "Er ___ nach der Arbeit. (sich ausruhen)",
@@ -7265,7 +7265,7 @@
      "more": [],
      "explain": {
       "de": "Bei reflexiven Verben bezieht sich das Pronomen auf das Subjekt: ich wasche mich.",
-      "ku": "د کارێن ڤەگەڕ دا جهێناڤ دزڤڕیتە سەر کارای: ich wasche mich = ئەز خۆ دشۆم."
+      "ku": "د کارێن ڤەگەڕ دا جهێناڤ دزڤڕیتە سەر بکەری: ich wasche mich = ئەز خۆ دشۆم."
      },
      "tip": {
       "de": "Wichtige Verben: sich freuen, sich ärgern, sich ausruhen, sich bewegen, sich setzen, sich treffen, sich beeilen.",
@@ -7276,7 +7276,7 @@
      "emoji": "🔗",
      "title": {
       "de": "Verben mit Präposition · worauf? darauf",
-      "ku": "کار + پێشگر: ب هیڤیا چ؟ / ب هیڤیا وێ"
+      "ku": "کار + ئامراز: ب هیڤیا چ؟ / ب هیڤیا وێ"
      },
      "head": [
       "Verb",
@@ -7316,7 +7316,7 @@
       },
       {
        "de": "Ich interessiere mich für Musik. Und du? – Ich auch dafür.",
-       "ku": "ئەز حەز ژ مۆسیقایێ دکەم. و تو؟ – ئەز ژی."
+       "ku": "ئەز حەز ژ موزیکێ دکەم. و تو؟ – ئەز ژی."
       }
      ],
      "practice": [
@@ -7345,7 +7345,7 @@
      "more": [],
      "explain": {
       "de": "Viele Verben haben eine feste Präposition: warten auf, sich freuen auf/über, sich interessieren für, denken an, träumen von. Frage: wo(r) + Präposition (worauf, wofür). Antwort: da(r) + Präposition (darauf, dafür).",
-      "ku": "گەلەک کار پێشگرەکا جێگیر هەنە. پرسیار: worauf, wofür … بەرسڤ: darauf, dafür …"
+      "ku": "گەلەک کاران ئامرازەکا جێگیر هەیە. پرسیار: worauf, wofür … بەرسڤ: darauf, dafür …"
      },
      "tip": {
       "de": "Bei Personen: auf wen? / auf ihn (nicht: worauf / darauf).",
@@ -7424,7 +7424,7 @@
       },
       {
        "de": "Als Kind durfte ich nicht allein in die Stadt.",
-       "ku": "دەمێ زارۆک بووم رێ ب من نەددا ب تنێ بچمە باژێڕی."
+       "ku": "دەمێ زارۆک بووم رێ ب من نەددا بتنێ بچمە باژێڕی."
       }
      ],
      "practice": [
@@ -7464,7 +7464,7 @@
      "emoji": "💬",
      "title": {
       "de": "Nebensatz mit „dass“",
-      "ku": "رستەیا لاوەکی ب «dass» (کو)"
+      "ku": "رستا لاوەکی ب «dass» (کو)"
      },
      "head": [
       "Hauptsatz",
@@ -7495,20 +7495,20 @@
       },
       {
        "de": "Er sagt, dass er später kommt.",
-       "ku": "ئەو دبێژیت کو دێ پاشی ئێت."
+       "ku": "ئەو دبێژیت کو دێ پاشی هێت."
       },
       {
        "de": "Weißt du, dass morgen kein Unterricht ist?",
-       "ku": "دزانی کو سبەی وانە نینە؟"
+       "ku": "دزانی کو سوبەهی وانە نینە؟"
       }
      ],
      "practice": [
       {
        "q": "Ich glaube: Das Wetter wird morgen gut.",
-       "qku": "ئەز هزر دکەم کو سبەی کەش دێ باش بیت.",
+       "qku": "ئەز هزر دکەم کو سوبەهی کەش دێ باش بیت.",
        "cue": "dass",
        "a": "Ich glaube, dass das Wetter morgen gut wird.",
-       "aku": "ئەز هزر دکەم کو سبەی کەش دێ باش بیت."
+       "aku": "ئەز هزر دکەم کو سوبەهی کەش دێ باش بیت."
       },
       {
        "q": "Er hofft: Er findet eine Wohnung.",
@@ -7528,7 +7528,7 @@
      "more": [],
      "explain": {
       "de": "Nach Verben wie glauben, denken, finden, wissen, hoffen, sagen kommt oft ein dass-Satz. Das Verb steht am Ende.",
-      "ku": "پشتی کارێن وەکی glauben, finden, wissen, hoffen, sagen گەلەک جاران رستەیا dass دهێت. کار دچیتە دوماهیێ."
+      "ku": "پشتی کارێن وەکی glauben, finden, wissen, hoffen, sagen گەلەک جاران رستا dass دهێت. کار دچیتە دووماهیێ."
      },
      "tip": {
       "de": "das (Artikel) ≠ dass (Konjunktion)!",
@@ -7599,10 +7599,10 @@
       },
       {
        "q": "Wir zeigen ___ Gästen die Stadt. (die)",
-       "qku": "ئەم باژێڕی نیشا میڤانان ددەین.",
+       "qku": "ئەم باژێڕی نیشا مێڤانان ددەین.",
        "cue": "Dativ",
        "a": "Wir zeigen den Gästen die Stadt.",
-       "aku": "ئەم باژێڕی نیشا میڤانان ددەین."
+       "aku": "ئەم باژێڕی نیشا مێڤانان ددەین."
       }
      ],
      "more": [],
@@ -7717,7 +7717,7 @@
      "examples": [
       {
        "de": "Die Blumen sind von meinem Mann.",
-       "ku": "گول ژ زەلامێ منن."
+       "ku": "گول ژ مێرێ منن."
       },
       {
        "de": "Ich habe eine Karte von meinen Eltern bekommen.",
@@ -7725,27 +7725,27 @@
       },
       {
        "de": "Das ist das Fahrrad von meiner Nichte.",
-       "ku": "ئەڤە پایسکیلا برازایا منە."
+       "ku": "ئەڤە پایسکلا برازایا منە."
       }
      ],
      "practice": [
       {
        "q": "Von wem ist das Geschenk? (mein Onkel)",
-       "qku": "ئەڤ دیاریە ژ کێیە؟ (مامێ من)",
+       "qku": "ئەڤ دیارییە ژ کییە؟ (مامێ من)",
        "cue": "von + Dativ",
        "a": "Es ist von meinem Onkel.",
        "aku": "ژ مامێ منە."
       },
       {
        "q": "Von wem ist der Brief? (die Firma)",
-       "qku": "ئەڤ نامە ژ کێیە؟ (کۆمپانیا)",
+       "qku": "ئەڤ نامە ژ کییە؟ (کۆمپانیا)",
        "cue": "von + Dativ",
        "a": "Er ist von der Firma.",
-       "aku": "ژ کۆمپانیایێ یە."
+       "aku": "ژ کۆمپانیێ یە."
       },
       {
        "q": "Wessen Auto ist das? (mein Nachbar)",
-       "qku": "ئەڤ ترومبێلە یا کێیە؟ (جیرانێ من)",
+       "qku": "ئەڤ ترومبێلە یا کییە؟ (جیرانێ من)",
        "cue": "von + Dativ",
        "a": "Das ist das Auto von meinem Nachbarn.",
        "aku": "ئەڤە ترومبێلا جیرانێ منە."
@@ -7815,7 +7815,7 @@
      "examples": [
       {
        "de": "Ich hätte gern ein Fahrrad.",
-       "ku": "خۆزی پایسکیلەک ل نک من با."
+       "ku": "خۆزی پایسکلەک ل نک من با."
       },
       {
        "de": "Wir wären gern in Kurdistan.",
@@ -7907,7 +7907,7 @@
       },
       {
        "de": "Der Film war lang, aber ich habe ihn trotzdem gern gesehen.",
-       "ku": "فلم درێژ بوو، بەلێ دیسا ژی ب دل من دیت."
+       "ku": "فیلم درێژ بوو، بەلێ دیسا ژی ب دل من دیت."
       }
      ],
      "practice": [
@@ -7936,7 +7936,7 @@
      "more": [],
      "explain": {
       "de": "„trotzdem“ zeigt einen Gegensatz: Das Ergebnis ist anders als erwartet. Nach „trotzdem“ (Position 1) kommt das Verb.",
-      "ku": "«trotzdem» دژایەتیەکێ نیشان ددەت: ئەنجام نە وەکی چاڤەڕێکری یە. پشتی trotzdem (ل جهێ ئێکێ) کار دهێت."
+      "ku": "«trotzdem» دژایەتیەکێ نیشان ددەت: ئەنجام نە وەکی چاڤەڕێکرییە. پشتی trotzdem (ل جهێ ئێکێ) کار دهێت."
      },
      "tip": {
       "de": "deshalb = Grund ➔ Folge; trotzdem = Grund ➔ unerwartete Folge.",
@@ -7987,7 +7987,7 @@
      "examples": [
       {
        "de": "Ich habe einen roten Mantel gekauft.",
-       "ku": "من بالتۆیەکێ سۆر کڕی."
+       "ku": "من قاپووتەکێ سۆر کڕی."
       },
       {
        "de": "Das ist ein schönes Foto.",
@@ -8008,17 +8008,17 @@
       },
       {
        "q": "Ich suche einen ___ Tisch. (groß)",
-       "qku": "ئەز ل مێزەکا مەزن دگەڕێم.",
+       "qku": "ئەز ل مێزەکا مەزن دگەڕم.",
        "cue": "-en",
        "a": "Ich suche einen großen Tisch.",
-       "aku": "ئەز ل مێزەکا مەزن دگەڕێم."
+       "aku": "ئەز ل مێزەکا مەزن دگەڕم."
       },
       {
        "q": "Er fährt mit seinem ___ Fahrrad. (alt)",
-       "qku": "ئەو ب پایسکیلا خۆ یا کەڤن دچیت.",
+       "qku": "ئەو ب پایسکلا خۆ یا کەڤن دچیت.",
        "cue": "-en",
        "a": "Er fährt mit seinem alten Fahrrad.",
-       "aku": "ئەو ب پایسکیلا خۆ یا کەڤن دچیت."
+       "aku": "ئەو ب پایسکلا خۆ یا کەڤن دچیت."
       }
      ],
      "more": [],
@@ -8091,10 +8091,10 @@
      "practice": [
       {
        "q": "Das Auto ist schnell. Das Fahrrad ist nicht so schnell.",
-       "qku": "ترومبێل زوو دچیت، پایسکیل نە ئەوقاس.",
+       "qku": "ترومبێل زوو دچیت، پایسکل نە هندە.",
        "cue": "als",
        "a": "Das Auto ist schneller als das Fahrrad.",
-       "aku": "ترومبێل ژ پایسکیلێ زووترە."
+       "aku": "ترومبێل ژ پایسکلێ زووترە."
       },
       {
        "q": "Tee ist gesund. Wasser ist gesund. (gleich)",
@@ -8157,7 +8157,7 @@
      "examples": [
       {
        "de": "Der Eintritt ist kostenlos.",
-       "ku": "چوونەژوور ب بێ پارە یە."
+       "ku": "چوونەژوور بێ پارە یە."
       },
       {
        "de": "Mein Onkel ist seit Mai arbeitslos.",
@@ -8178,10 +8178,10 @@
       },
       {
        "q": "Das kostet nichts. Es ist ___.",
-       "qku": "ئەڤە ب بێ پارە یە.",
+       "qku": "ئەڤە بێ پارە یە.",
        "cue": "-los",
        "a": "Es ist kostenlos.",
-       "aku": "ئەڤە ب بێ پارە یە."
+       "aku": "ئەڤە بێ پارە یە."
       },
       {
        "q": "Sie hat keine Sorgen. Sie ist ___.",
@@ -8251,7 +8251,7 @@
       },
       {
        "de": "Ich werde oft nach meiner Heimat gefragt.",
-       "ku": "گەلەک جاران پسیار ل سەر وەلاتێ من ژ من دهێتە کرن."
+       "ku": "گەلەک جاران پرسیار ل سەر وەلاتێ من ژ من دهێتە کرن."
       }
      ],
      "practice": [
@@ -8284,7 +8284,7 @@
      },
      "tip": {
       "de": "Aktiv: Der Postbote bringt das Paket. Passiv: Das Paket wird gebracht.",
-      "ku": "چالاک: پۆستەچی پاکەتێ دئینیت. Passiv: پاکەت دهێتە ئینان."
+      "ku": "چالاک: پۆستەچی پاکێتێ دئینیت. Passiv: پاکێت دهێتە ئینان."
      }
     },
     {
@@ -8526,10 +8526,10 @@
       },
       {
        "q": "Fahren Sie ___ Kreuzung. (هەتا)",
-       "qku": "هەتا چوارڕێیانێ بچن.",
+       "qku": "هەتا چارڕێیانێ بچن.",
        "cue": "bis zur",
        "a": "Fahren Sie bis zur Kreuzung.",
-       "aku": "هەتا چوارڕێیانێ بچن."
+       "aku": "هەتا چارڕێیانێ بچن."
       }
      ],
      "more": [],
@@ -8577,7 +8577,7 @@
       },
       {
        "de": "Es gab einen Stau. Deshalb bin ich zu spät gekommen.",
-       "ku": "قەرەباڵغی هەبوو. لەوما ئەز دەرەنگ هاتم."
+       "ku": "قەرەبالغی هەبوو. لەوما ئەز درەنگ هاتم."
       },
       {
        "de": "Sie lernt Deutsch, deshalb besucht sie einen Kurs.",
@@ -8587,10 +8587,10 @@
      "practice": [
       {
        "q": "Der Bus kommt nicht. Ich gehe zu Fuß.",
-       "qku": "پاس نائێت. ئەز ب پێیان دچم.",
+       "qku": "پاس ناهێت. ئەز ب پێیان دچم.",
        "cue": "deshalb",
        "a": "Der Bus kommt nicht, deshalb gehe ich zu Fuß.",
-       "aku": "پاس نائێت، لەوما ئەز ب پێیان دچم."
+       "aku": "پاس ناهێت، لەوما ئەز ب پێیان دچم."
       },
       {
        "q": "Ich habe kein Geld. Ich kaufe nichts.",
@@ -8614,7 +8614,7 @@
      },
      "tip": {
       "de": "weil = Grund (Verb am Ende); deshalb = Folge (Verb direkt danach).",
-      "ku": "weil = چونکی (کار ل دوماهیێ)؛ deshalb = لەوما (کار دەستبەجه)."
+      "ku": "weil = چونکی (کار ل دووماهیێ)؛ deshalb = لەوما (کار دەستبەجێ)."
      }
     },
     {
@@ -8656,7 +8656,7 @@
       },
       {
        "de": "Morgen wird es sonnig.",
-       "ku": "سبەی دێ رۆژ هەبیت."
+       "ku": "سوبەهی دێ رۆژ هەبیت."
       },
       {
        "de": "Das Wetter ist heute windig.",
@@ -8858,7 +8858,7 @@
      "more": [],
      "explain": {
       "de": "Ohne Artikel trägt das Adjektiv die Endung des Artikels: frische Luft, gutes Essen, mit freundlichem Gruß. „von … an“ = ab diesem Zeitpunkt. „ohne“ + Akkusativ.",
-      "ku": "بێ ئارتیکل، سالۆخ دوماهیکا ئارتیکلی وەردگریت: frische Luft. «von … an» = ژ … ڤە. «ohne» + Akkusativ = بێ."
+      "ku": "بێ ئارتیکل، سالۆخ دووماهیکا ئارتیکلی وەردگریت: frische Luft. «von … an» = ژ … ڤە. «ohne» + Akkusativ = بێ."
      }
     }
    ]
@@ -8901,7 +8901,7 @@
       },
       {
        "de": "Ich weiß nicht, ob ich morgen komme.",
-       "ku": "ئەز نزانم کا سبەی دێ هێم یان نە."
+       "ku": "ئەز نزانم کا سوبەهی دێ هێم یان نە."
       },
       {
        "de": "Weißt du, warum sie nicht da ist?",
@@ -8928,17 +8928,17 @@
        "qku": "ئەڤە ب چەندە؟",
        "cue": "indirekt",
        "a": "Ich möchte wissen, was das kostet.",
-       "aku": "ئەز دڤێم بزانم ئەڤە ب چەندە."
+       "aku": "من دڤێت بزانم ئەڤە ب چەندە."
       }
      ],
      "more": [],
      "explain": {
       "de": "Nach „Wissen Sie …?“, „Können Sie mir sagen …?“, „Ich weiß nicht …“: W-Wort oder „ob“ (bei Ja/Nein-Fragen), Verb am Ende.",
-      "ku": "پشتی «هوین دزانن …؟»: پەیڤا پرسیارێ (wo, wann …) یان «ob» (بۆ پرسیارا بەلێ/نە)، کار ل دوماهیێ."
+      "ku": "پشتی «هوین دزانن …؟»: پەیڤا پرسیارێ (wo, wann …) یان «ob» (بۆ پرسیارا بەلێ/نە)، کار ل دووماهیێ."
      },
      "tip": {
       "de": "Ja/Nein-Frage ➔ ob. W-Frage ➔ W-Wort. Immer: Verb am Ende!",
-      "ku": "پرسیارا بەلێ/نە ➔ ob. پرسیارا W ➔ پەیڤا W. هەردەم: کار ل دوماهیێ!"
+      "ku": "پرسیارا بەلێ/نە ➔ ob. پرسیارا W ➔ پەیڤا W. هەردەم: کار ل دووماهیێ!"
      }
     },
     {
@@ -9004,10 +9004,10 @@
       },
       {
        "q": "Ein Maler streicht seine Wohnung. (lassen)",
-       "qku": "بۆیاغچی خانیێ وی بۆیاغ دکەت.",
+       "qku": "بۆیاخچی خانیێ وی بۆیاخ دکەت.",
        "cue": "lassen",
        "a": "Er lässt seine Wohnung streichen.",
-       "aku": "ئەو خانیێ خۆ ددەتە بۆیاغکرن."
+       "aku": "ئەو خانیێ خۆ ددەتە بۆیاخکرن."
       }
      ],
      "more": [],
@@ -9110,7 +9110,7 @@
      "emoji": "🔁",
      "title": {
       "de": "Wiederholung: Nebensätze (weil, dass, wenn, ob)",
-      "ku": "دووبارەکرن: رستەیێن لاوەکی"
+      "ku": "دووبارەکرن: رستێن لاوەکی"
      },
      "head": [
       "Konnektor",
@@ -9150,23 +9150,23 @@
       },
       {
        "de": "Weißt du, ob der Kurs morgen stattfindet?",
-       "ku": "دزانی کا سبەی خول دێ هەبیت؟"
+       "ku": "دزانی کا سوبەهی خول دێ هەبیت؟"
       }
      ],
      "practice": [
       {
        "q": "Ich lerne Deutsch. Ich will in Deutschland studieren. (weil)",
-       "qku": "ئەز ئەلمانی فێر دبم. دڤێم ل ئەلمانیا بخوینم.",
+       "qku": "ئەز ئەلمانی فێر دبم. من دڤێت ل ئەلمانیا بخوینم.",
        "cue": "weil",
        "a": "Ich lerne Deutsch, weil ich in Deutschland studieren will.",
-       "aku": "ئەز ئەلمانی فێر دبم، چونکی دڤێم ل ئەلمانیا بخوینم."
+       "aku": "ئەز ئەلمانی فێر دبم، چونکی من دڤێت ل ئەلمانیا بخوینم."
       },
       {
        "q": "Hast du morgen Zeit? (Ich frage dich, …)",
-       "qku": "سبەی دەمێ تە هەیە؟",
+       "qku": "سوبەهی دەمێ تە هەیە؟",
        "cue": "ob",
        "a": "Ich frage dich, ob du morgen Zeit hast.",
-       "aku": "ئەز ژ تە دپرسم کا سبەی دەمێ تە هەیە."
+       "aku": "ئەز ژ تە دپرسم کا سوبەهی دەمێ تە هەیە."
       },
       {
        "q": "Das Wetter ist schön. Wir grillen. (wenn)",
@@ -9179,7 +9179,7 @@
      "more": [],
      "explain": {
       "de": "In Nebensätzen mit weil, dass, wenn, ob und W-Wörtern steht das Verb am Ende.",
-      "ku": "د رستەیێن ب weil, dass, wenn, ob و پەیڤێن W دا، کار ل دوماهیێ یە."
+      "ku": "د رستێن ب weil, dass, wenn, ob و پەیڤێن W دا، کار ل دووماهیێ یە."
      }
     },
     {

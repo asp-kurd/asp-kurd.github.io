@@ -157,7 +157,7 @@ def ans(e):
     if t=='match': return '، '.join(f'{cell(a)} = {mix(b)}' for a,b in e['pairs'])
     return '<span class="g" dir="ltr">'+' '.join(E(x) for x in e['a'])+'</span>'
 def lesson(l):
-    n=l['n']; part='پشکا ١' if n<=21 else 'پشکا ٢'; rv='rv' if any(b['k']=='rev' for b in l['blocks']) else ''
+    n=l['n']; part=f'<bdi class="g" style="color:inherit">{cfg.LEVEL if n<21 else cfg.LEVEL+".5"}</bdi>'; rv='rv' if any(b['k']=='rev' for b in l['blocks']) else ''
     o=f'<article class="l{n} {rv}" id="L{n}"><header><div class="num">{kn(n)}</div><div class="ti"><small>{part} · وانە {kn(n)}</small><h1>{mix(l["ku"])}</h1><div class="g gt" dir="ltr">{E(l["de"])}</div></div><img class="pk" src="{piko(l["pose"],420)}"><a class="q" href="{URL}{n}">{qr(URL+str(n))}<span><b>سکان بکە</b>هەمی وانە ب دەنگ</span></a></header>'
     o+='<div class="goal"><b>پشتی ڤێ وانێ تو دشێی:</b><ul>'+''.join(f'<li>{mix(g)}</li>' for g in l['goal'])+'</ul></div>'
     # سەردێڕ دگەل بلۆکا ئێکێ پێکڤە دمینیت
@@ -170,6 +170,6 @@ def lesson(l):
     if l['ex']: o+=exs(l['ex'],n)
     if l['more']: o+=exs(l['more'],n,start=len(l['ex']))
     if f.get('end'): o+=note('تێبینیێن من',f['end'])
-    return o.replace('<article ',f'<article style="zoom:{f.get("z",1)}" ',1)+'</article>'
+    return o.replace('<article class="',f'<article style="zoom:{f.get("z",1)}" class="{"br " if f.get("br") else ""}',1)+'</article>'
 FIT=json.load(open('fit.json')) if os.path.exists('fit.json') else {}
 def note(t,h): return f'<div class="note" style="height:{h:.1f}mm"><b>{t}</b>'+'<i></i>'*max(1,int((h-10)//9))+'</div>'

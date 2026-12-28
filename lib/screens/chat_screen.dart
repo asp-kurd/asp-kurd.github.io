@@ -7,7 +7,7 @@ import '../services/backend.dart';
 import '../ui.dart';
 
 /// 💬 گفتوگۆیا راستەوخۆ: فێرخواز ⇄ ئەدمین
-/// - فێرخواز تنێ نامێن خۆ و بەرسڤێن ئەدمینی دبینیت (کەسێن دی نابینن)
+/// - فێرخواز تنێ نامەیێن خۆ و بەرسڤێن ئەدمینی دبینیت (کەسێن دی نابینن)
 /// - تنێ ئەدمین دشێت نامان ژێببەت (ژ هەردوو لایان)
 class ChatScreen extends StatefulWidget {
   /// null = فێرخواز (گفتوگۆیا من)؛ ئەگەر نە: ئەدمین دگەل ڤی فێرخوازی
@@ -117,7 +117,7 @@ class _ChatScreenState extends State<ChatScreen> {
       builder: (ctx) => Directionality(
         textDirection: TextDirection.rtl,
         child: AlertDialog(
-          title: const Text('🗑️ ژێبرنا نامێ؟'),
+          title: const Text('🗑️ ژێبرنا نامەیێ؟'),
           content: Text(m.body, maxLines: 4, overflow: TextOverflow.ellipsis),
           actions: [
             TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('نە')),
@@ -141,13 +141,13 @@ class _ChatScreenState extends State<ChatScreen> {
         textDirection: TextDirection.rtl,
         child: AlertDialog(
           title: const Text('🗑️ هەمی گفتوگۆیێ ژێببە؟'),
-          content: Text('هەمی نامێن دناڤبەرا تە و ${widget.name ?? ''} دێ ژ هەردوو لایان هێنە ژێبرن.'),
+          content: Text('هەمی نامەیێن دناڤبەرا تە و ${widget.name ?? ''} دێ ژ هەردوو لایان هێنە ژێبرن.'),
           actions: [
             TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('نە')),
             FilledButton(
                 style: FilledButton.styleFrom(backgroundColor: AppColors.red),
                 onPressed: () => Navigator.pop(ctx, true),
-                child: const Text('هەمیان ژێببە')),
+                child: const Text('هەمییان ژێببە')),
           ],
         ),
       ),
@@ -186,7 +186,7 @@ class _ChatScreenState extends State<ChatScreen> {
           ]),
           actions: [
             if (admin && msgs.isNotEmpty)
-              IconButton(tooltip: 'هەمیان ژێببە', icon: const Icon(Icons.delete_sweep_rounded, color: AppColors.red), onPressed: _deleteAll),
+              IconButton(tooltip: 'هەمییان ژێببە', icon: const Icon(Icons.delete_sweep_rounded, color: AppColors.red), onPressed: _deleteAll),
           ],
         ),
         body: Column(children: [
@@ -197,8 +197,8 @@ class _ChatScreenState extends State<ChatScreen> {
             decoration: BoxDecoration(color: AppColors.tint, borderRadius: BorderRadius.circular(12)),
             child: Text(
               admin
-                  ? '🔒 ئەڤ گفتوگۆیە تنێ د ناڤبەرا تە و ڤی فێرخوازی دایە. بۆ ژێبرنا نامەکێ، تبلا خۆ ل سەر بهێلە.'
-                  : '🔒 نامێن تە تنێ بۆ ئەدمینی دیار دبن — کەسەکێ دی نابینیت.',
+                  ? '🔒 ئەڤ گفتوگۆیە تنێ د ناڤبەرا تە و ڤی فێرخوازی دایە. بۆ ژێبرنا نامەیەکێ، تبلا خۆ ل سەر بهێلە.'
+                  : '🔒 نامەیێن تە تنێ بۆ ئەدمینی دیار دبن — کەسەکێ دی نابینیت.',
               style: TextStyle(fontSize: 12, color: AppColors.fg70),
             ),
           ),
@@ -214,7 +214,7 @@ class _ChatScreenState extends State<ChatScreen> {
                               child: Column(mainAxisSize: MainAxisSize.min, children: [
                                 if (admin) const EmojiPic('💬', size: 65) else const AdminAvatar(size: 168),
                                 const SizedBox(height: 18),
-                                Text(admin ? 'هێشتا چ نامە نینن' : 'پرسیار، پێشنیار یان کێشەیەک هەیە؟\nنامەکێ بۆ ئەدمینی بنڤیسە 👇',
+                                Text(admin ? 'هێشتا چ نامە نینن' : 'پرسیار، پێشنیار یان کێشەیەک هەیە؟\nنامەیەکێ بۆ ئەدمینی بنڤیسە 👇',
                                     textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg60, height: 1.6)),
                               ]),
                             ),

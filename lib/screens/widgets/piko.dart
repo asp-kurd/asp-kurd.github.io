@@ -63,7 +63,7 @@ class _PikoState extends State<Piko> with SingleTickerProviderStateMixin {
   static const _fps = 48.0, _fadeS = .17;
   late final Ticker _tick = createTicker(_onTick);
   final _paint = ValueNotifier<int>(0);
-  final List<_Layer> _layers = []; // یێ دویماهیێ = یێ نوکە
+  final List<_Layer> _layers = []; // یێ دووماهیێ = یێ نوکە
   Duration _prev = Duration.zero;
   double _t = 0;
   bool _static = !PikoStream.supported, _loading = false;
@@ -148,7 +148,7 @@ class _PikoState extends State<Piko> with SingleTickerProviderStateMixin {
         while (_layers.length > 2) {
           _layers.removeAt(0).s.dispose();
         }
-        if (_layers.length == 1) setState(() {}); // وێنەیێ ڕاوەستیای دچیت
+        if (_layers.length == 1) setState(() {}); // وێنەیێ راوەستیای دچیت
       }
     }
     if (_layers.isEmpty) {
@@ -172,7 +172,7 @@ class _PikoState extends State<Piko> with SingleTickerProviderStateMixin {
       // چ جاران ژ وێنەیێن ئامادە دەرباز نابیت ➔ ل مۆبایلێن هێدی هێدیتر، بەلێ بێ بازدان
       l.pos = min(l.pos + dt * _fps, min(l.s.last + .99, l.s.count - 1.0));
     }
-    // نێزیکی دویماهیێ ➔ لڤینا پاشتر (idle دووبارە دبیت)
+    // نێزیکی دووماهیێ ➔ لڤینا پاشتر (idle دووبارە دبیت)
     if (cur.pos >= cur.s.count - 1 - _fps * _fadeS && _next == null && !_loading) _play(widget.then);
     _paint.value++;
   }
@@ -258,7 +258,7 @@ class _Shadow extends CustomPainter {
   bool shouldRepaint(_Shadow o) => o.k != k;
 }
 
-/// هەر وێنەیەک: چەپ = ڕەنگ، ڕاست = ئەلفا (سپی = دیار)
+/// هەر وێنەیەک: چەپ = رەنگ، راست = ئەلفا (سپی = دیار)
 class _PikoPainter extends CustomPainter {
   final List<(ui.Image?, double)> layers;
   final double k;
@@ -267,7 +267,7 @@ class _PikoPainter extends CustomPainter {
   final (double, double, double, double)? wearAt;
   _PikoPainter(this.layers, this.k, this.shadow, this.wear, this.wearAt);
 
-  // کەمەک کۆنتراست: ڕەشێ ڤیدیۆیێ (١-٢ ژ ٢٥٥) نەبیتە چارگۆشەکا کال
+  // کەمەک کۆنتراست: رەشێ ڤیدیۆیێ (١-٢ ژ ٢٥٥) نەبیتە چارگۆشەکا کال
   static const _luma = ColorFilter.matrix([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.07, 0, 0, 0, -9]);
 
   @override
@@ -287,7 +287,7 @@ class _PikoPainter extends CustomPainter {
           Paint()
             ..color = Color.fromRGBO(0, 0, 0, u)
             ..blendMode = i == 0 ? BlendMode.srcOver : BlendMode.plus);
-      // ڕەنگ ٣px بچویکترە ژ ئەلفایێ ➔ ل لێڤێن چارگۆشەی چ هێل نامینن
+      // رەنگ ٣px بچووکترە ژ ئەلفایێ ➔ ل لێڤێن چارگۆشەی چ هێل نامینن
       final kx = dst.width / hw, ky = dst.height / hh;
       canvas.drawImageRect(im, Rect.fromLTWH(3, 3, hw - 6, hh - 6), Rect.fromLTWH(3 * kx, 3 * ky, dst.width - 6 * kx, dst.height - 6 * ky), Paint()..filterQuality = FilterQuality.medium);
       canvas.drawImageRect(

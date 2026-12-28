@@ -35,6 +35,12 @@ void main() {
     expect(Kurs.shelf.map((s) => s.$1).toSet(), {'de-a1', 'de-a2', 'de-b1', 'en-a1-uk', 'en-a1-us', 'en-a2-uk', 'en-a2-us', 'en-b1-uk', 'en-b1-us'});
     expect(Kurs.shelf.length, 9);
   });
+  test('📚 هەر ئاست دوو کتێبن', () {
+    final b = kursBooks.first;
+    expect([b.half(1), b.half(20), b.half(21), b.half(40), b.half(41)], ['A1', 'A1', 'A1.5', 'A1.5', 'A1.5']);
+    expect([b.bin(1), b.bin(21)], ['/books/de-a1.bin', '/books/de-a1-5.bin']);
+    expect(b.pdfName(21), 'Deutsch-mit-ASP-A1.5.pdf');
+  });
   test('📷 QR ـا وانێ و QR ـا راهێنانان', () {
     expect(Kurs.parse('7')?.$2, 7);
     expect(Kurs.parse('e40')?.$2, 40);

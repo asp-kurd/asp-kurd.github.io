@@ -15,3 +15,5 @@ content/kurs/**/*.pdf
 content/kurs/**/__pycache__/
 content/kurs/en/work_*/
 content/kurs/*_*/work_*/
+content/kurs/pages*.json
+content/kurs/t.pdf

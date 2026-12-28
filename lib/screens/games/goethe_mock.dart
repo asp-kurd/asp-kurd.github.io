@@ -309,12 +309,12 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
   }
 
   Widget _intro() => ListView(padding: const EdgeInsets.all(20), children: [
-        MascotSays(mood: MascotMood.ask, height: 120, text: osd ? 'ئەڤە ئەزموونەکا وەکی ÖSD A1 یا ڕاستییە (ل نەمسا). بەرهەڤی؟ 💪' : 'ئەڤە ئەزموونەکا وەکی Goethe A1 یا ڕاستییە. بەرهەڤی؟ 💪'),
+        MascotSays(mood: MascotMood.ask, height: 120, text: osd ? 'ئەڤە ئەزموونەکا وەکی ÖSD A1 یا راستییە (ل نەمسا). بەرهەڤی؟ 💪' : 'ئەڤە ئەزموونەکا وەکی Goethe A1 یا راستییە. بەرهەڤی؟ 💪'),
         const SizedBox(height: 14),
         // 📚 کیژ تاقیکرن؟
         Text('تاقیکرنەکێ هەلبژێرە:', style: TextStyle(color: AppColors.fg60, fontWeight: FontWeight.bold)),
         const SizedBox(height: 8),
-        // 🇩🇪 Goethe · 🇦🇹 ÖSD — هەر ئێک ل ڕێزەکا خۆ
+        // 🇩🇪 Goethe · 🇦🇹 ÖSD — هەر ئێک ل رێزەکا خۆ
         for (final o in [false, true]) ...[
           Padding(
             padding: const EdgeInsets.only(bottom: 6),
@@ -353,8 +353,8 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
           ),
         const SizedBox(height: 6),
         Text(osd
-                ? '🏁 کۆی گشتی ١٠٠ خالە: نڤیسکی ٧٥ و دەڤکی ٢٥. بۆ دەرچوونێ ٣٨ خال ل نڤیسکی و ١٢ خال ل دەڤکی پێدڤینە. د خواندن و گوهداریێ دا ژی کێم نە ژ ٦ خالان، و د نامەیێ دا ٤.'
-                : '🏁 کۆی گشتی ٦٠ خالە. بۆ دەرچوونێ ٣٦ خال (٦٠٪) پێدڤینە. دەمێ هەر پشکەکێ ب دوماهی بهێت، پشکا دی دەستپێدکەت.',
+                ? '🏁 هەمی پێکڤە ١٠٠ خالە: نڤیسکی ٧٥ و دەڤکی ٢٥. بۆ دەرچوونێ ٣٨ خال ل نڤیسکی و ١٢ خال ل دەڤکی پێدڤینە. د خواندن و گوهداریێ دا ژی کێم نە ژ ٦ خالان، و د نامەیێ دا ٤.'
+                : '🏁 هەمی پێکڤە ٦٠ خالە. بۆ دەرچوونێ ٣٦ خال (٦٠٪) پێدڤینە. دەمێ هەر پشکەکێ ب دووماهی بهێت، پشکا دی دەستپێدکەت.',
             style: TextStyle(color: AppColors.fg70, height: 1.5)),
         if (ProgressService.instance.examBest(_examId) != null)
           Padding(
@@ -433,7 +433,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
       Padding(
         padding: const EdgeInsets.fromLTRB(18, 0, 18, 14),
         child: BigButton(
-          label: pos + 1 < items.length ? 'پرسیارا دی ➜' : 'ب دوماهی ئینانا پشکێ',
+          label: pos + 1 < items.length ? 'پرسیارا دی ➜' : 'ب دووماهی ئینانا پشکێ',
           onPressed: ready ? _next : null,
         ),
       ),
@@ -534,7 +534,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
         final opts = it['options'] as List;
         final pics = it['pics'] as List?;
         if (pics != null) {
-          // 🖼️ وەکی ئەزموونا ڕاستی: ٣ وێنە (a · b · c)
+          // 🖼️ وەکی ئەزموونا راستی: ٣ وێنە (a · b · c)
           return [
             _q(it['q'] as String, (it['ku'] ?? '') as String),
             Row(textDirection: TextDirection.ltr, children: [
@@ -619,7 +619,7 @@ class _GoetheMockScreenState extends State<GoetheMockScreen> {
           ]),
         ),
       const SizedBox(height: 10),
-      Text('💡 خالێن نڤیسین و ئاخفتنێ ب نێزیکی ب ئەپی دهێنە حسابکرن، ل ئەزموونا ڕاستی مامۆستا نمرێ ددەت.',
+      Text('💡 خالێن نڤیسین و ئاخفتنێ ب نێزیکی ب ئەپی دهێنە حسابکرن، ل ئەزموونا راستی مامۆستا نمرێ ددەت.',
           style: TextStyle(color: AppColors.fg60, fontSize: 13)),
       const SizedBox(height: 16),
       ..._writeFeedback(),
@@ -978,7 +978,7 @@ class _SpeakTaskState extends State<_SpeakTask> {
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(color: AppColors.gold.withValues(alpha: 0.15), borderRadius: BorderRadius.circular(12)),
           child: Column(children: [
-            const Text('ئەڤ مۆبایلە ناسینا دەنگی نینە. ب دەنگێ بلند بێژە، پاشان خۆ هەلسەنگینە:'),
+            const Text('ئەڤ مۆبایلە ناسینا دەنگی نینە. ب دەنگێ بلند بێژە، پاشی خۆ هەلسەنگینە:'),
             const SizedBox(height: 8),
             Row(children: [
               Expanded(

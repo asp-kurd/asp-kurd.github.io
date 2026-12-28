@@ -12,17 +12,17 @@ Der Bildschirm ist kaputt. | دێر بیلتشیرم ئیست کاپووت | ش�
 
 @U b | home | ل پۆستەخانێ | Bei der Post | At the post office
 der Brief | دێر بریف | نامە | the letter | ✉️
-das Paket | داس پاکێت | پاکەت | the parcel | 📦 | Ich möchte dieses ___ nach Erbil schicken. | Paket | Paar; Pakete | ئەز دڤێم ڤێ پاکەتێ بۆ هەولێرێ بهنێرم.
+das Paket | داس پاکێت | پاکێت | the parcel | 📦 | Ich möchte dieses ___ nach Erbil schicken. | Paket | Paar; Pakete | من دڤێت ڤێ پاکێتێ بۆ هەولێرێ بهنێرم.
 die Briefmarke | دی بریفمارکە | پوولا پۆستێ | the stamp | 📮 | Für eine Postkarte brauchst du eine ___. | Briefmarke | Brieftasche; Marke | بۆ کارتەکا پۆستێ پوولەک پێدڤی تە یە.
 der Absender | دێر ئاپزێندەر | هنێرەر | the sender | 📤
 der Empfänger | دێر ئێمپفێنگەر | وەرگر | the recipient | 📥
-die Adresse | دی ئادرێسە | ناڤنیشان | the address | 🏠
+die Adresse | دی ئادرێسە | ناڤونیشان | the address | 🏠
 Wie lange dauert ein Brief in den Irak? | ڤی لانگە داوەرت ئاین بریف ئین دێن ئیراک | نامەیەک چەند دەم دکێشیت هەتا دگەهیتە عیراقێ؟ | How long does a letter take to Iraq? | ⏳ | Wie lange ___ ein Brief in den Irak? | dauert | dauern; Dauer | نامەیەک چەند دەم دکێشیت بۆ عیراقێ؟
-Ich hole ein Paket ab. | ئیش هۆلە ئاین پاکێت ئاپ | ئەز پاکەتەکێ وەردگرم (دئینم). | I'm picking up a parcel. | 🏤
+Ich hole ein Paket ab. | ئیش هۆلە ئاین پاکێت ئاپ | ئەز پاکێتەکێ وەردگرم (دئینم). | I'm picking up a parcel. | 🏤
 
 @U c | work | دهێتە کرن (Passiv) | Das wird gemacht. | Passive
-Das Paket wird morgen gebracht. | داس پاکێت ڤیرت مۆرگن گەبراخت | پاکەت دێ سبەی هێتە ئینان. | The parcel will be delivered tomorrow. | 🚚 | Das Paket ___ morgen gebracht. | wird | werden; ist | پاکەت دێ سبەی هێتە ئینان.
-Die Briefe werden um zehn Uhr abgeholt. | دی بریفە ڤێردن ئوم تسێن ئوور ئاپگەهۆلت | نامە دەمژمێر دەهـ دهێنە برن. | The letters are collected at ten. | 📬 | Die Briefe ___ um zehn Uhr abgeholt. | werden | wird; worden | نامە دەمژمێر دەهـ دهێنە برن.
+Das Paket wird morgen gebracht. | داس پاکێت ڤیرت مۆرگن گەبراخت | پاکێت دێ سوبەهی هێتە ئینان. | The parcel will be delivered tomorrow. | 🚚 | Das Paket ___ morgen gebracht. | wird | werden; ist | پاکێت دێ سوبەهی هێتە ئینان.
+Die Briefe werden um zehn Uhr abgeholt. | دی بریفە ڤێردن ئوم تسێن ئوور ئاپگەهۆلت | نامە دەمژمێر دەه دهێنە برن. | The letters are collected at ten. | 📬 | Die Briefe ___ um zehn Uhr abgeholt. | werden | wird; worden | نامە دەمژمێر دەه دهێنە برن.
 Hier wird Deutsch gesprochen. | هیر ڤیرت دۆیچ گەشپرۆخن | ل ڤێرێ ب ئەلمانی دهێتە ئاخفتن. | German is spoken here. | 🗣️
 Das Handy wird repariert. | داس هێندی ڤیرت رێپاریرت | مۆبایل دهێتە چاککرن. | The phone is being repaired. | 🔧 | Das Handy wird ___. | repariert | reparieren; gerepariert | مۆبایل دهێتە چاککرن.
 Wie wird das Wort geschrieben? | ڤی ڤیرت داس ڤۆرت گەشریبن | ئەڤ پەیڤە چاوا دهێتە نڤیسین؟ | How is the word spelled? | ✍️
@@ -35,7 +35,7 @@ die Lieferung | دی لیفەرونگ | گەهاندن | the delivery | 📦
 Das neue Handy ist toll. | داس نۆیە هێندی ئیست تۆل | مۆبایلا نوو زۆر باشە. | The new phone is great. | 🤩 | Das ___ Handy ist toll. | neue | neues; neuen | مۆبایلا نوو زۆر باشە.
 Ich nehme den blauen Pullover. | ئیش نێمە دێن بلاوەن پولۆڤەر | ئەز بلووزا شین دبەم. | I'll take the blue jumper. | 🧶 | Ich nehme den ___ Pullover. | blauen | blaue; blauer | ئەز بلووزا شین دبەم.
 Wie findest du die rote Jacke? | ڤی فیندەست دوو دی رۆتە یاکە | چاکێتا سۆر ب دیتنا تە چاوانە؟ | What do you think of the red jacket? | 🧥
-Mit dem alten Laptop arbeite ich nicht mehr. | میت دێم ئالتن لێپتۆپ ئاربایتە ئیش نیشت مێر | ئەز ب لاپتۆپا کەڤن ئیدی کار ناکەم. | I don't work with the old laptop any more. | 💻 | Mit dem ___ Laptop arbeite ich nicht mehr. | alten | alte; alter | ئەز ب لاپتۆپا کەڤن ئیدی کار ناکەم.
+Mit dem alten Laptop arbeite ich nicht mehr. | میت دێم ئالتن لێپتۆپ ئاربایتە ئیش نیشت مێر | ئەز ب لاپتۆپا کەڤن ئێدی کار ناکەم. | I don't work with the old laptop any more. | 💻 | Mit dem ___ Laptop arbeite ich nicht mehr. | alten | alte; alter | ئەز ب لاپتۆپا کەڤن ئێدی کار ناکەم.
 Was für ein Handy hast du? | ڤاس فیور ئاین هێندی هاست دوو | چ جۆرە مۆبایلەک ل نک تە هەیە؟ | What kind of phone do you have? | ❓ | Was ___ ein Handy hast du? | für | von; mit | چ جۆرە مۆبایلەک ل نک تە هەیە؟
 Das ist unmöglich! | داس ئیست ئونمۆگلیش | ئەڤە نەگونجایە! | That's impossible! | 😱
 Die Verbindung ist schlecht. | دی فێربیندونگ ئیست شلێشت | پەیوەندی یا خرابە. | The connection is bad. | 📡
@@ -44,7 +44,7 @@ Er ist sehr unfreundlich. | ئێر ئیست زێر ئونفرۆیندلیش | ئ
 @D مۆبایلا خراب
 Safin: Entschuldigung, mein Handy ist kaputt. Können Sie es reparieren? || ببوورە، مۆبایلا من یا خرابە. هوین دشێن چاک بکەن؟
 Mitarbeiterin: Was für ein Problem hat es denn? || چ کێشە پێڤە هەیە؟
-Safin: Der Akku lädt nicht mehr, und der Bildschirm bleibt schwarz. || پاتری ئیدی شەحن نابیت، و شاشە رەش دمینیت.
+Safin: Der Akku lädt nicht mehr, und der Bildschirm bleibt schwarz. || پاتری ئێدی شەحن نابیت، و شاشە رەش دمینیت.
 Mitarbeiterin: Das Handy wird zuerst getestet. Das dauert zwei Tage. || پێشی مۆبایل دهێتە تاقیکرن. دوو رۆژان دکێشیت.
 Safin: Und meine Fotos? Werden die gelöscht? || و وێنەیێن من؟ ئەرێ دێ هێنە ژێبرن؟
 Mitarbeiterin: Nein, keine Sorge. Ihre Daten werden gespeichert. || نەخێر، نە ترسە. زانیاریێن هەوە دهێنە پاراستن.
@@ -61,8 +61,8 @@ R: wir / sie / Sie | werden | gefragt
 R: ihr | werdet | gefragt
 X: Das Essen wird gekocht. || خوارن دهێتە چێکرن.
 X: Die Fenster werden geputzt. || پەنجەرە دهێنە پاقژکرن.
-X: Ich werde oft nach meiner Heimat gefragt. || گەلەک جاران پسیار ل سەر وەلاتێ من ژ من دهێتە کرن.
-T: Aktiv: Der Postbote bringt das Paket. Passiv: Das Paket wird gebracht. || چالاک: پۆستەچی پاکەتێ دئینیت. Passiv: پاکەت دهێتە ئینان.
+X: Ich werde oft nach meiner Heimat gefragt. || گەلەک جاران پرسیار ل سەر وەلاتێ من ژ من دهێتە کرن.
+T: Aktiv: Der Postbote bringt das Paket. Passiv: Das Paket wird gebracht. || چالاک: پۆستەچی پاکێتێ دئینیت. Passiv: پاکێت دهێتە ئینان.
 P: Man repariert das Auto. || مرۆڤ ترومبێلێ چاک دکەت. || Passiv || Das Auto wird repariert. || ترومبێل دهێتە چاککرن.
 P: Man schreibt die Briefe. || مرۆڤ نامان دنڤیسیت. || Passiv || Die Briefe werden geschrieben. || نامە دهێنە نڤیسین.
 P: Man öffnet die Tür um acht. || مرۆڤ دەرگەهی دەمژمێر هەشت ڤەدکەت. || Passiv || Die Tür wird um acht geöffnet. || دەرگەه دەمژمێر هەشت دهێتە ڤەکرن.

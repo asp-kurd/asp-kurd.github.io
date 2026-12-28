@@ -48,7 +48,7 @@ class BookProgress extends ChangeNotifier {
 final _latin = RegExp(r'[A-Za-zÄÖÜäöüß]');
 final _arabic = RegExp(r'[؀-ۿ]');
 
-/// ئاراستە ل دویڤ ئێکەم پیتا ب هێز (وەکی dir="auto")
+/// ئاراستە ل دویف ئێکەم پیتا ب هێز (وەکی dir="auto")
 TextDirection dirOf(String s) {
   for (final r in s.runes) {
     final ch = String.fromCharCode(r);
@@ -581,7 +581,7 @@ class _QuizBlockState extends State<_QuizBlock> {
         child: TextButton.icon(
           onPressed: () => setState(() => all ? shown.clear() : shown.addAll(List.generate(widget.items.length, (i) => i))),
           icon: Icon(all ? Icons.visibility_off_rounded : Icons.visibility_rounded),
-          label: Text(all ? 'هەمیان ڤەشێرە' : 'هەمی بەرسڤان نیشان بدە'),
+          label: Text(all ? 'هەمییان ڤەشێرە' : 'هەمی بەرسڤان نیشان بدە'),
         ),
       ),
       if (shown.isNotEmpty && widget.why.isNotEmpty)
@@ -635,7 +635,7 @@ class _QuizBlockState extends State<_QuizBlock> {
 }
 
 
-/// 🏋️ کارتا راهێنانێ ل دوماهیا بەشی
+/// 🏋️ کارتا راهێنانێ ل دووماهیا بەشی
 class _PracticeCard extends StatelessWidget {
   final BookChapter chapter;
   const _PracticeCard({required this.chapter});

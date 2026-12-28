@@ -97,10 +97,10 @@ Future<void> main() async {
   unawaited(SocialService.rememberInvite()); // 🔗 ?f=… / ?t=…
   startAutoUpdate(const String.fromEnvironment('BUILD_ID'));
   await Backend.instance.init();
-  // ⚡ هەمی پێکڤە (نە ل دویڤ ئێک) ➔ ئەپ زووتر ڤەدبیت
+  // ⚡ هەمی پێکڤە (نە ل دویف ئێک) ➔ ئەپ زووتر ڤەدبیت
   await Cfg.load(); // ⚙️ دل، خەلات، Pro (ژ ئەدمینی)
   await CastStore.load(); // 👥 ناڤێن کاراکتەران (بەری ناڤەرۆکێ)
-  // تاقیکرن: ?demo=…&rn=safin:Rebaz:ڕێباز
+  // تاقیکرن: ?demo=…&rn=safin:Rebaz:رێباز
   final rn = Uri.base.queryParameters['rn'];
   if (Uri.base.queryParameters['demo'] != null && rn != null) {
     final p = rn.split(':');
@@ -154,7 +154,7 @@ Future<void> main() async {
   if (Uri.base.queryParameters['demo'] != null && Uri.base.queryParameters['target'] == 'en') {
     ProgressService.instance.targetLang = AppLanguage.english;
   }
-  // ?native=en|de — زمانێ ڕووکاری
+  // ?native=en|de — زمانێ رووکاری
   if (Uri.base.queryParameters['demo'] != null && Uri.base.queryParameters['native'] != null) {
     ProgressService.instance.nativeLang = Uri.base.queryParameters['native'] == 'de' ? AppLanguage.german : AppLanguage.english;
   }
@@ -349,7 +349,7 @@ class ZimanProApp extends StatelessWidget {
               countUnit: false,
               focus: CourseFocus.values.firstWhere((f) => f.name == Uri.base.queryParameters['f'], orElse: () => CourseFocus.words));
         }(),
-      // 🧪 ?demo=ex&t=article&c=s4a_1 — هەر جۆرەکێ پرسیاران ب تنێ
+      // 🧪 ?demo=ex&t=article&c=s4a_1 — هەر جۆرەکێ پرسیاران بتنێ
       'ex' => () {
           final q = Uri.base.queryParameters;
           final t = ExerciseType.values.firstWhere((x) => x.name == q['t'], orElse: () => ExerciseType.article);
@@ -393,7 +393,7 @@ class ZimanProApp extends StatelessWidget {
               '{"de":"Mein Name ist Avin.","ku":"ناڤێ من ئاڤینە.","kuLat":"Navê min Avîn e."}',
               '{"q":"Was liest Avin?","qku":"ئاڤین چ دخوینیت؟"}',
               '{"de":"Hallo Safin! Wie geht\'s?","ku":"سلاڤ سەفین! چاوانی؟ ئەز سەفینم. سەفینێ تەلەفۆن کر."}',
-              '{"de":"Das ist Safins Buch.","ku":"ئەڤە پەرتووکا سەفینی یە. ئازادی و ئاڤ"}',
+              '{"de":"Das ist Safins Buch.","ku":"ئەڤە پەرتووکا سەفینییە. ئازادی و ئاڤ"}',
               '{"de":"Ich bin Poya.","ku":"ئەز پۆیامە. ناڤێ من پۆیایە."}',
             ])
               Padding(padding: const EdgeInsets.only(bottom: 14), child: Text(CastStore.text(t), style: const TextStyle(fontSize: 15))),
@@ -405,11 +405,11 @@ class ZimanProApp extends StatelessWidget {
               appBar: AppBar(title: const Text('🛡️ رێڤەبەریا ASP')),
               body: AdminHome(loading: false, stats: [(45, 'هەمی', AppColors.accent), (7, 'ئەڤرۆ', AppColors.green), (18, '٧ رۆژ', AppColors.gold), (5, 'نوو', AppColors.orange)], groups: [
                 ('خەلک', [AdminTile('🎓', 'فێرخواز', 'لیست، ئامار، دینار، خەلەتی', () {}), AdminTile('💬', 'گفتوگۆ', '3 نەخواندی', () {}, badge: 3), AdminTile('🛒', 'کتێب کرین', 'کڕیار، ئیمەیل و کتێبێن وان', () {}), AdminTile('📢', 'نامە بۆ هەمییان', 'ئاگەهداری و ئەزموونا دیاری', () {})]),
-                ('ڕێکخستن', [AdminTile('❤️', 'دل', 'هەر رۆژ 24 دل', () {}), AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دووکان', () {}), AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () {}), AdminTile('⭐', 'ASP Pro', 'گرتییە', () {})]),
+                ('رێکخستن', [AdminTile('❤️', 'دل', 'هەر رۆژ 24 دل', () {}), AdminTile('🪙', 'خەلات و بها', 'دیاری، ئەرک، ئارمانج، دکان', () {}), AdminTile('🤝', 'هەڤال و تیم', 'خەلاتێن پێشبڕکێ و هەڤپشک', () {}), AdminTile('⭐', 'ASP Pro', 'گرتییە', () {})]),
                 ('ناڤەرۆک', [AdminTile('✏️', 'پەیڤ و قۆناغ', 'گوهۆڕین و زێدەکرن', () {}), AdminTile('🌳', 'دار', 'ناڤێن دارێ', () {}), AdminTile('🎨', 'کاراکتەر', 'ناڤ و وێنە', () {}), AdminTile('✅', 'وەرگێڕان', 'پشکنینا وەرگێڕانان', () {}), AdminTile('🔗', 'لینک', 'سۆشیال میدیا و پەیوەندی', () {})]),
               ]))),
-      'sethearts' => const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts), ('دیاریا پیکۆی: دروست ل دویڤ ئێک', Cfg.heartGifts)]),
-      'setrewards' => const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دووکانێ', Cfg.shop)]),
+      'sethearts' => const SettingsPage(title: 'دل', hearts: true, groups: [('دلێن فێرخوازان', Cfg.hearts), ('دیاریا پیکۆی: دروست ل دویف ئێک', Cfg.heartGifts)]),
+      'setrewards' => const SettingsPage(title: 'خەلات و بها', groups: [('خەلات', Cfg.rewards), ('بهایێن دکانێ', Cfg.shop)]),
       'setfriends' => const SettingsPage(title: 'هەڤال و تیم', groups: [('خەلاتێن هەڤالان', Cfg.friends)]),
       'proadmin' => const ProAdminPage(learners: [], demo: true),
       'buyers' => const BuyersPage(demo: true),
@@ -426,7 +426,7 @@ class ZimanProApp extends StatelessWidget {
           return Uri.base.queryParameters['list'] == '1' ? const KursScreen() : kursPage(r.$2);
         }(),
       'pro' => () {
-          Cfg.instance.raw = {'pro_on': true, 'pro_wa': '0750 000 0000', 'pro_price': '٥٬٠٠٠ دینار / هەیڤ', 'pro_pay': 'نموونە: ل ڤێرێ دێ ڕێکا پارەدانێ یا تە دیار بیت.'};
+          Cfg.instance.raw = {'pro_on': true, 'pro_wa': '0750 000 0000', 'pro_price': '٥٬٠٠٠ دینار / هەیڤ', 'pro_pay': 'نموونە: ل ڤێرێ دێ رێکا پارەدانێ یا تە دیار بیت.'};
           return const ProScreen();
         }(),
       'duo' => FutureBuilder<List<JobInfo>>(

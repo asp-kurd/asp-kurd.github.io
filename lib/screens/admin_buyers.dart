@@ -1,11 +1,11 @@
 part of 'admin_settings.dart';
 
-/// 🛒 کتێب کرین: ئیمەیل + پاسوورد + ناڤەک ژ دەڤ ئەدمینی + کیژ کتێب. تنێ ئەدمین دبینیت.
+/// 🛒 کتێب کرین: ئیمەیل + پاسۆرد + ناڤەک ژ دەڤ ئەدمینی + کیژ کتێب. تنێ ئەدمین دبینیت.
 const _ever = '2099-12-31';
 String _untilKu(String u) => u.startsWith('2099') ? 'هەر و هەر' : 'هەتا \u2066$u\u2069';
 bool _over(String u) => DateTime.tryParse(u)?.isBefore(DateTime.now().subtract(const Duration(days: 1))) ?? false;
 
-/// پاسووردەک ب ساناهی دهێتە خواندن (بێ 0/o، 1/l)
+/// پاسۆردەک ب ساناهی دهێتە خواندن (بێ 0/o، 1/l)
 String _newPass() {
   const c = 'abcdefghjkmnpqrstuvwxyz', d = '23456789';
   final r = Random.secure();
@@ -17,13 +17,13 @@ String buyerMessage({required String name, required String email, String? passwo
   final mine = [for (final s in Kurs.shelf) if (books.contains(s.$1)) s];
   return [
     'سلاڤ${name.trim().isEmpty ? '' : ' ${name.trim()}'} 👋',
-    'کتێبا تە ڤەکری یە: ${mine.map((s) => s.$3).join('، ')}',
+    'کتێبا تە ڤەکرییە: ${mine.map((s) => s.$3).join('، ')}',
     '',
     '١. ب کامیرا مۆبایلێ QR ـا ناڤ کتێبێ سکان بکە${mine.isEmpty ? '' : '، یان ڤێ لینکێ ڤەکە: ${mine.first.$4}'}',
     '٢. ل «کتێبا من ڤەکە» بدە',
     '٣. ڤان بنڤیسە:',
     'ئیمەیل: $email',
-    password == null ? 'پاسوورد: یێ تە بەرێ هەی' : 'پاسوورد: $password',
+    password == null ? 'پاسۆرد: یێ تە بەرێ هەی' : 'پاسۆرد: $password',
     '',
     'پاشی ناڤ و دەنگێ خۆ هەلبژێرە و دەستپێبکە 📗',
   ].join('\n');
@@ -148,7 +148,7 @@ class _BuyersPageState extends State<BuyersPage> {
                 child: TextField(onChanged: (v) => setState(() => q = v), decoration: const InputDecoration(hintText: 'ناڤ یان ئیمەیل…', prefixIcon: Icon(Icons.search))),
               ),
             if (err != null) ...[
-              Text(err!.contains('404') ? 'ئەڤ پشکە ل سێرڤەری هێشتا نەهاتییە ڤەکرن. هەتا هینگێ کڕیار ناهێنە زێدەکرن.' : 'لیست نەهاتە خواندن. ئینتەرنێتێ بپشکنە و دیسا تاقی بکە.', textAlign: TextAlign.center, style: const TextStyle(color: AppColors.red, fontWeight: FontWeight.w700)),
+              Text(err!.contains('404') ? 'ئەڤ پشکە ل سێرڤەری هێشتا نەهاتییە ڤەکرن. هەتا هنگێ کڕیار ناهێنە زێدەکرن.' : 'لیست نەهاتە خواندن. ئینتەرنێتێ بپشکنە و دیسا تاقی بکە.', textAlign: TextAlign.center, style: const TextStyle(color: AppColors.red, fontWeight: FontWeight.w700)),
               TextButton(onPressed: _load, child: const Text('دیسا')),
             ] else if (list == null)
               const Padding(padding: EdgeInsets.all(30), child: Center(child: CircularProgressIndicator()))
@@ -194,7 +194,7 @@ class _BuyerEditPageState extends State<BuyerEditPage> {
   Future<void> _save() async {
     if (b == null) {
       if (!RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]{2,}$').hasMatch(email.text.trim())) return setState(() => error = 'ئیمەیلەکا دروست بنڤیسە');
-      if (pass.text.length < 6) return setState(() => error = 'پاسوورد دڤێت ب کێمی ٦ پیت بیت');
+      if (pass.text.length < 6) return setState(() => error = 'پاسۆرد دڤێت ب کێمی ٦ پیت بیت');
     }
     if (books.isEmpty) return setState(() => error = 'کێمتر کتێبەکێ هەلبژێرە');
     setState(() {
@@ -237,10 +237,10 @@ class _BuyerEditPageState extends State<BuyerEditPage> {
             child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               Text(
                   existed
-                      ? 'ئەڤ ئیمەیلە بەری نوکە هەژمار هەبوو. کتێب لێ هاتنە ڤەکرن، و ب پاسووردێ خۆ یێ کەڤن دچیتە ژوور.'
+                      ? 'ئەڤ ئیمەیلە بەری نوکە هەژمار هەبوو. کتێب لێ هاتنە ڤەکرن، و ب پاسۆردێ خۆ یێ کەڤن دچیتە ژوور.'
                       : password == null
                           ? 'ڤێ نامەیێ بۆ کڕیاری بهنێرە:'
-                          : 'ڤێ نامەیێ بۆ کڕیاری بهنێرە. پاسوورد پاشی ناهێتە دیتن، لەوما نوکە بهنێرە یان بنڤیسە.',
+                          : 'ڤێ نامەیێ بۆ کڕیاری بهنێرە. پاسۆرد پاشی ناهێتە دیتن، لەوما نوکە بهنێرە یان بنڤیسە.',
                   style: TextStyle(height: 1.7, fontWeight: FontWeight.w700, color: AppColors.fg)),
               const SizedBox(height: 12),
               Container(
@@ -272,7 +272,7 @@ class _BuyerEditPageState extends State<BuyerEditPage> {
       builder: (d) => Directionality(
         textDirection: TextDirection.rtl,
         child: AlertDialog(
-          title: const Text('پاسووردێ نوی'),
+          title: const Text('پاسۆردێ نوی'),
           content: TextField(controller: c, textDirection: TextDirection.ltr, autocorrect: false),
           actions: [TextButton(onPressed: () => Navigator.pop(d), child: const Text('نە')), TextButton(onPressed: () => Navigator.pop(d, c.text.trim()), child: const Text('بگوهۆڕە'))],
         ),
@@ -330,7 +330,7 @@ class _BuyerEditPageState extends State<BuyerEditPage> {
               controller: pass,
               autocorrect: false,
               textDirection: TextDirection.ltr,
-              decoration: dec('پاسوورد', '', end: IconButton(tooltip: 'ئێکێ دی', icon: const Icon(Icons.casino_rounded), onPressed: () => setState(() => pass.text = _newPass()))),
+              decoration: dec('پاسۆرد', '', end: IconButton(tooltip: 'ئێکێ دی', icon: const Icon(Icons.casino_rounded), onPressed: () => setState(() => pass.text = _newPass()))),
             ),
           ],
           head('کیژ کتێب؟'),
@@ -367,7 +367,7 @@ class _BuyerEditPageState extends State<BuyerEditPage> {
           busy ? const Center(child: CircularProgressIndicator()) : BigButton(label: b == null ? 'زێدە بکە' : 'بپارێزە', onPressed: _save),
           if (b != null && !busy) ...[
             const SizedBox(height: 12),
-            if (b!['made'] == true) TextButton.icon(onPressed: _password, icon: const Icon(Icons.key_rounded), label: const Text('پاسووردەکێ نوی بدە')),
+            if (b!['made'] == true) TextButton.icon(onPressed: _password, icon: const Icon(Icons.key_rounded), label: const Text('پاسۆردەکێ نوی بدە')),
             TextButton.icon(onPressed: _remove, icon: const Icon(Icons.delete_outline_rounded, color: AppColors.red), label: const Text('کتێبان ژێ بستینە', style: TextStyle(color: AppColors.red))),
           ],
         ]),

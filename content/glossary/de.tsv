@@ -1,14 +1,14 @@
 # پەیڤ|رامان|تێبینی   (der/die/das = ئارتیکل · pl = کۆم · >x = ژ فۆرما بنەڕەت x · N = ناڤ)
 Abend|ئێڤار|der
 Abschied|خاترخواستن|der
-Ampel|ترافیک لایت (ئیشارەتا هاتنوچوونێ)|die
+Ampel|گلۆپا هاتوچۆیێ|die
 Anfang|دەستپێک|der
 App|ئەپ (پرۆگرامێ مۆبایلێ)|die
 Appetit|ئیشتها|der
 Arabisch|عەرەبی (زمان)|das
 Arbeit|کار|die
 Artikel|ئارتیکل (der/die/das)|der
-Arzt|نۆژدار (زەلام)|der
+Arzt|نوژدار (زەلام)|der
 Aufzug|ئاسانسۆر|der
 Augen|چاڤ (کۆم)|pl>Auge
 Auge|چاڤ|das
@@ -60,8 +60,8 @@ Durst|تێهنی|der
 Eier|هێک (کۆم)|pl>Ei
 Einzelzimmer|ژوورا ئێک کەسی|das
 Eis|بەستەنی / جەمەد|das
-Endstation|وێستگەها دوماهیێ|die
-Ente|مراوی (وەردەک)|die
+Endstation|وێستگەها دووماهیێ|die
+Ente|وەردەک|die
 Erbil|هەولێر|N
 Erde|ئەرد / جیهان|die
 Erdgeschoss|قاتێ ئەردی|das
@@ -71,7 +71,7 @@ Euro|یۆرۆ|der
 E-Mail|ئیمەیل|die
 Fahrrad|پایسکل|das
 Fahrräder|پایسکل (کۆم)|pl>Fahrrad
-Familie|خێزان / مالبات|die
+Familie|مالبات|die
 Farbe|رەنگ|die
 Fehler|خەلەتی|der
 Feiertage|رۆژێن بێهنڤەدانێ (جەژن)|pl>Feiertag
@@ -88,24 +88,24 @@ Flug|گەشتا فڕۆکێ|der
 Fluss|رووبار|der
 Formular|فۆرم|das
 Fragen|پرسیار (کۆم)|pl>Frage
-Frankfurt|فرانکفورت (باژێرەک ل ئەلمانیا)|N
+Frankfurt|فرانکفورت (باژێڕەک ل ئەلمانیا)|N
 Frau|ژن / خانم|die
 Freizeit|دەمێ ڤالا|die
 Freund|هەڤال (کوڕ)|der
 Freunde|هەڤال (کۆم)|pl>Freund
 Freunden|هەڤال (کۆم، Dativ)|pl>Freund
 Frühstück|تێشت (خوارنا سپێدێ)|das
-Fuchs|رۆڤی|der
+Fuchs|رێڤی|der
 Fuß|پێ|der
 Fußball|تۆپا پێ|der
 Garten|باخچە|der
 Geburtstag|رۆژا ژدایکبوونێ|der
-Geh|هەڕە! (فەرمان)|>gehen
+Geh|هەرە! (فەرمان)|>gehen
 Geheimzahl|ژمارا نهێنی (PIN)|die
 Geld|پارە|das
 Gemüsesuppe|شۆربا زەرزەواتی|die
 Gerät|ئامیر|das
-Geschäft|دوکان / بازرگانی|das
+Geschäft|دکان / بازرگانی|das
 Gesundheit|ساخلەمی|die
 Gitarre|گیتار|die
 Glatteis|جەمەدا لووس (ل سەر رێکێ)|das
@@ -123,7 +123,7 @@ Haare|پرچ (کۆم)|pl>Haar
 Haken|چەنگل (بۆ هەلاویستنێ)|der
 Halbpension|نیڤ-پانسیۆن (تێشت + شیڤ)|die
 Hallo|سلاڤ|
-Hamburg|هامبورگ (باژێرەک ل ئەلمانیا)|N
+Hamburg|هامبورگ (باژێڕەک ل ئەلمانیا)|N
 Handy|مۆبایل|das
 Haus|خانی / مال|das
 Hause|مال (zu Hause = ل مال · nach Hause = بۆ مال)|das>Haus
@@ -134,7 +134,7 @@ Himmel|ئەسمان|der
 Holz|دار (تەختە)|das
 Hunger|برس|der
 Hähnchen|مریشک (گۆشت)|das
-Idee|هزر / بیرۆکە|die
+Idee|هزر|die
 Ihnen|بۆ هەوە (ب رێز) / ژ هەوە|>Sie
 Ihre|یا هەوە (ب رێز)|>Ihr
 Ihren|یێ هەوە (ب رێز، Akkusativ)|>Ihr
@@ -158,7 +158,7 @@ Kind|زارۆک|das
 Kinder|زارۆک (کۆم)|pl>Kind
 Kino|سینەما|das
 Kirche|دێر (کەنیسە)|die
-Kisten|سندوق (کۆم)|pl>Kiste
+Kisten|سندووق (کۆم)|pl>Kiste
 Klasse|پۆل|die
 Kleidung|جل و بەرگ|die
 Koch|ئاشپێژ (زەلام)|der
@@ -167,17 +167,17 @@ Kollegen|هەڤکار (کۆم)|pl>Kollege
 Kollegin|هەڤکار (ژن)|die
 Konto|هەژمارا بانکی|das
 Krankenhaus|نەخۆشخانە|das
-Krankenpfleger|پەرستار (زەلام)|der
+Krankenpfleger|پەرستیار (زەلام)|der
 Krankenwagen|ئەمبولانس|der
 Kuchen|کێک|der
 Kurdisch|کوردی (زمان)|das
 Kurdistan|کوردستان|N
 Kurt|ناڤێ بنەمالێ|N
 Köchin|ئاشپێژ (ژن)|die
-Köln|کۆلن (باژێرەک ل ئەلمانیا)|N
+Köln|کۆلن (باژێڕەک ل ئەلمانیا)|N
 Küken|چیچک (چێلکێ مریشکێ)|das
-Laden|دوکان|der
-Land|وەلات / گوند (دەرڤەی باژێری)|das
+Laden|دکان|der
+Land|وەلات / گوند (دەرڤەی باژێڕی)|das
 Laptop|لاپتۆپ|der
 Leder|چەرم|das
 Lehrer|مامۆستا (زەلام)|der
@@ -193,24 +193,24 @@ Luft|هەوا (با)|die
 Lust|حەز / ئارەزوو|die
 Lärm|دەنگەدەنگ (قەرەبالغ)|der
 Löwe|شێر|der
-Mai|گولان / ئایار (هەیڤا ٥)|der
+Mai|گولان (هەیڤا ٥)|der
 Mail|ئیمەیل|die
 Mailbox|پۆستا دەنگی (مەیلبۆکس)|die
 Mann|زەلام / مێر|der
 Mantel|قاپووت|der
 Mathematik|بیرکاری|die
 Mechaniker|میکانیک (وەستا)|der
-Metall|کانزا (مەعدەن)|das
+Metall|مەعدەن|das
 Miete|کرێ|die
 Minuten|خولەک (کۆم)|pl>Minute
 Mittagessen|فراڤین (خوارنا نیڤرۆ)|das
 Mittelmeer|دەریایا ناڤەڕاست|das
 Moment|چرکەک / دەمەک|der
 Monat|هەیڤ (مەه)|der
-Monatsende|دوماهیا هەیڤێ|das
+Monatsende|دووماهیا هەیڤێ|das
 Moschee|مزگەفت|die
 Museum|مۆزەخانە|das
-Musik|مۆزیک|die
+Musik|موزیک|die
 März|ئادار (هەیڤا ٣)|der
 Nachbar|جیران (زەلام)|der
 Nachbarin|جیران (ژن)|die
@@ -228,7 +228,7 @@ Newroz|نەورۆز|N
 Nimm|ببە! / وەرگرە! (فەرمان)|>nehmen
 Notfall|حالەتێ بلەز (ئیمێرجنسی)|der
 Nummer|ژمارە|die
-Ohren|گوهـ (کۆم)|pl>Ohr
+Ohren|گوه (کۆم)|pl>Ohr
 Oma|داپیر (ب خۆشەویستی)|die
 Opa|باپیر (ب خۆشەویستی)|der
 PIN|ژمارا نهێنی یا کارتی|die
@@ -241,7 +241,7 @@ Peters|یێ پێتەری (Peter + s = خودانی)|N
 Pflanze|شینکاتی (نەبات)|die
 Pilot|فڕۆکەڤان|der
 Plastik|پلاستیک|das
-Platz|جهـ / گۆڕەپان|der
+Platz|جه / گۆڕەپان|der
 Polizist|پۆلیس (زەلام)|der
 Polizistin|پۆلیس (ژن)|die
 Postkarte|کارتا پۆستێ|die
@@ -253,12 +253,12 @@ Regen|باران|der
 Reis|برنج|der
 Reise|گەشت|die
 Rente|خانەنشینی|die
-Restaurant|خوارنگەهـ|das
+Restaurant|خوارنگەه|das
 Ruhe|ئارامی / بێدەنگی|die
 Salat|زەلاتە|der
 Salz|خوێ|das
 Schach|شەترەنج|das
-Schirm|چەتر (سیوان)|der
+Schirm|سیوان|der
 Schlaf|خەو|der
 Schlange|مار / رێز (سەرە)|die
 Schnee|بەفر|der
@@ -280,7 +280,7 @@ Sommer|هاڤین|der
 Sonne|رۆژ (خۆر)|die
 Spaß|کەیف / خۆشی|der
 Spiel|یاری|das
-Stelle|جهێ کاری (وەزیفە) / جهـ|die
+Stelle|جهێ کاری (وەزیفە) / جه|die
 Stift|قەلەم|der
 Stimmung|کەش (جەو)|die
 Stock|قات (نهۆم)|der
@@ -297,7 +297,7 @@ Tabletten|حەب (کۆم)|pl>Tablette
 Tag|رۆژ|der
 Tagen|رۆژ (کۆم، Dativ)|pl>Tag
 Tank|تانکیا بەنزینی|der
-Tasche|چانتە / بەریک|die
+Tasche|جانتا / بەریک|die
 Tasse|کوپ (فنجان)|die
 Tassen|کوپ (کۆم)|pl>Tasse
 Techniker|تەکنیکار|der
@@ -312,8 +312,8 @@ Trauben|تری|pl>Traube
 Traum|خەون|der
 Trotzdem|دگەل هندێ ژی|
 trotzdem|دگەل هندێ ژی|
-Tür|دەرگەهـ|die
-U-Bahn|میترۆ (شەمەندەفەرا بن ئەردی)|die
+Tür|دەرگەه|die
+U-Bahn|مێترۆ (شەمەندەفەرا بن ئەردی)|die
 Uhr|دەمژمێر (سەعات)|die
 Vegetarier|گیاخوەر (گۆشتی ناخۆت)|der
 Verbindung|پەیوەندی / گرێدان|die
@@ -332,12 +332,12 @@ Wievielte|چەندێ (Der Wievielte? = چەندێ هەیڤێ؟)|
 Winter|زڤستان|der
 Woche|حەفتی|die
 Wochen|حەفتی (کۆم)|pl>Woche
-Wochenende|دوماهیا حەفتیێ|das
+Wochenende|دووماهیا حەفتیێ|das
 Wort|پەیڤ|das
 Wörter|پەیڤ (کۆم)|pl>Wort
 Wüste|بیابان|die
 Yilmaz|ناڤێ بنەمالێ|N
-Zahnarzt|نۆژدارێ ددانان|der
+Zahnarzt|نوژدارێ ددانان|der
 Zakho|زاخۆ|N
 Zeitung|رۆژنامە|die
 Zelt|خیڤەت (چادر)|das
@@ -345,7 +345,7 @@ Zieh|بکە بەر خۆ! / بکێشە! (فەرمان)|>ziehen
 Zimmer|ژوور|das
 Zucker|شەکر|der
 Zähne|ددان (کۆم)|pl>Zahn
-Ärztin|نۆژدار (ژن)|die
+Ärztin|نوژدار (ژن)|die
 Österreich|نەمسا|das
 Bewegung|لڤین / وەرزش|die
 Flüssigkeiten|شلەمەنی (کۆم)|pl>Flüssigkeit
@@ -364,7 +364,7 @@ acht|هەشت (٨)|
 alle|هەمی|
 alles|هەمی تشت|
 als|ژ (د بەراوردکرنێ دا) / وەکی / دەمێ|
-also|کەواتە / ئانکو|
+also|ڤێجا / ئانکو|
 alte|کەڤن / پیر|>alt
 alten|کەڤن / پیر|>alt
 am|ل / د (an + dem)|
@@ -390,17 +390,17 @@ ausfüllen|پڕکرن (فۆرمێ)|
 ausgefüllt|پڕ کر (پڕکرییە)|>ausfüllen
 ausrichten|گەهاندن (پەیامەکێ)|
 backe|دپێژم (کێک/نان)|>backen
-backen|پێژتن (د فڕنێ دا)|
+backen|پاتن (د فڕنێ دا)|
 backt|دپێژیت|>backen
 bar|ب نەقد (پارێ دەستی)|
 beantworten|بەرسڤ دان|
 beeilen|لەز کرن (sich beeilen)|
-beginnt|دەست پێ دکەت|>beginnen
+beginnt|دەستپێدکەت|>beginnen
 bei|ل دەف / ل نک|
 beim|ل دەف … (bei + dem)|
 bekomme|وەردگرم / دگەهیتە من|>bekommen
 bekommen|وەرگرتن|
-bequemen|رەحەت / ئاسوودە|>bequem
+bequemen|راحەت / ئاسوودە|>bequem
 beschweren|گازندە کرن (sich beschweren)|
 besser|باشتر|>gut
 bestanden|سەرکەفت (د ئەزموونێ دا)|>bestehen
@@ -410,7 +410,7 @@ bewegen|لڤاندن (sich bewegen = لڤین)|
 beworben|داخوازا کاری کر|>bewerben
 bewölkt|ب ئەور (ئەسمان)|
 bezahlen|پارە دان|
-billigsten|ئەرزانترین|>billig
+billigsten|هەرزانترین|>billig
 bin|… م (ئەز … م)|>sein
 bis|هەتا|
 bisschen|پیچەک (ein bisschen)|
@@ -432,11 +432,11 @@ da|ل وێرێ / ل ڤێرێ / ئامادە|
 dabei|دگەل خۆ (dabei haben = دگەل خۆ هەبوون)|
 damals|وی دەمی (بەری نوکە)|
 danke|سوپاس|
-dann|پاشان / هنگی|
+dann|پاشی / هنگێ|
 das|ئەڤە / ئارتیکلێ «das» (بێلایەن)|
 dass|کو|
 dauert|ڤەدکێشیت (دەم دبەت)|>dauern
-decken|مێز ڕاخستن (den Tisch decken)|
+decken|مێز راخستن (den Tisch decken)|
 dein|یێ تە|
 deiner|یا تە (Dativ)|>dein
 dem|ئارتیکل (Dativ یێ der/das)|>der
@@ -455,7 +455,7 @@ draußen|ل دەرڤە|
 dreimal|سێ جاران|
 dritten|سێیێ|>dritte
 du|تو|
-durch|د ناڤ … ڕا|
+durch|د ناڤ … را|
 durftest|رێ ب تە دهاتە دان|>dürfen
 dusche|خۆ دشۆم (دووش دکەم)|>duschen
 dürfen|رێپێدان هەبوون (بۆ من دروستە)|
@@ -468,10 +468,10 @@ einem|…ەک (Dativ)|>ein
 einen|…ەک (Akkusativ یێ der)|>ein
 einer|…ەک (Dativ یێ die)|>ein
 eins|ئێک (١)|
-endlich|ل دوماهیێ / باشە کو|
+endlich|ل دووماهیێ / باشە کو|
 entlang|ب درێژاهیا …|
 er|ئەو (کوڕ / زەلام)|
-erinnere|ل بیرا من دئێت (ich erinnere mich)|>erinnern
+erinnere|ل بیرا من دهێت (ich erinnere mich)|>erinnern
 erklären|شرۆڤە کرن|
 erklärt|شرۆڤە دکەت / کر|>erklären
 erlaubt|دروستە / رێپێدای|
@@ -479,13 +479,13 @@ erlebt|دیت (ب سەرێ … هات)|>erleben
 erste|ئێکێ / ئێکەم|
 erzählt|ڤەدگێڕیت / ڤەگێڕا|>erzählen
 erzählte|ڤەدگێڕا|>erzählen
-eröffnen|ڤەکرن (هەژمارەکێ / دوکانەکێ)|
+eröffnen|ڤەکرن (هەژمارەکێ / دکانەکێ)|
 es|ئەو (بۆ das) / ئەڤە|
 esse|دخۆم|>essen
 etwas|تشتەک / پیچەک|
 euch|هەوە (Akkusativ/Dativ)|>ihr
 f|پیتا f|
-fahr|بهاژۆ! / هەڕە! (فەرمان)|>fahren
+fahr|بهاژۆ! / هەرە! (فەرمان)|>fahren
 fahre|دچم (ب ترومبێل/پاس…) / دهاژۆم|>fahren
 fahren|چوون (ب ترومبێل/پاس…) / هاژۆتن|
 fast|نێزیکی / هندی مایە|
@@ -500,9 +500,9 @@ fotografiere|وێنە دگرم|>fotografieren
 frage|پرسیار دکەم|>fragen
 frei|ڤالا / ئازاد|
 fremd|بیانی / نەناس|
-freue|کەیفا من دئێت (ich freue mich)|>freuen
-freust|کەیفا تە دئێت (du freust dich)|>freuen
-freut|کەیفا … دئێت|>freuen
+freue|کەیفا من دهێت (ich freue mich)|>freuen
+freust|کەیفا تە دهێت (du freust dich)|>freuen
+freut|کەیفا … دهێت|>freuen
 frische|تازە|>frisch
 frohe|پیرۆز / خۆش|>froh
 frohes|پیرۆز / خۆش|>froh
@@ -511,7 +511,7 @@ früher|بەری نوکە / زووتر|
 frühstücke|تێشتێ دخۆم|>frühstücken
 funktioniert|کار دکەت|>funktionieren
 fährt|دچیت (ب ترومبێل/پاس…) / دهاژۆت|>fahren
-fängt|دەست پێ دکەت (fängt … an)|>anfangen
+fängt|دەستپێدکەت (fängt … an)|>anfangen
 fühle|هەست دکەم (ich fühle mich)|>fühlen
 füllen|پڕ کرن|
 fünf|پێنج (٥)|
@@ -527,11 +527,11 @@ gefahren|چوو (ب ترومبێل/پاس…)|>fahren
 gefällt|ب دلێ … ە (gefällt mir = ب دلێ منە)|>gefallen
 gegangen|چوو (چوویە)|>gehen
 gegenüber|بەرامبەر|
-gegessen|خوار (خواریە)|>essen
+gegessen|خوار (خوارییە)|>essen
 gehe|دچم|>gehen
-geht|دچیت / دبیت (Wie geht's? = چەوانی؟)|>gehen
-geht's|چەوانە (Wie geht's? = چەوانی؟)|>gehen
-gehört|یێ … ە (gehört mir = یێ منە) / گوهـ لێ بوو|>gehören
+geht|دچیت / دبیت (Wie geht's? = چاوانی؟)|>gehen
+geht's|چاوانە (Wie geht's? = چاوانی؟)|>gehen
+gehört|یێ … ە (gehört mir = یێ منە) / گوه لێ بوو|>gehören
 gekocht|چێکر (خوارن)|>kochen
 gekommen|هات (هاتییە)|>kommen
 gelb|زەر|
@@ -561,8 +561,8 @@ gibt|ددەت (es gibt = هەیە)|>geben
 glatt|لووس (خلیسک)|
 glaube|باوەر دکەم / هزر دکەم|>glauben
 gleich|هەر نوکە / وەکهەڤ|
-glücklich|دلخۆش / بەختەوەر|
-glückliches|دلخۆش / پیرۆز|>glücklich
+glücklich|کەیفخۆش / بەختەوەر|
+glückliches|کەیفخۆش / پیرۆز|>glücklich
 gratuliere|پیرۆزباهیێ دکەم|>gratulieren
 grillen|براژتن (گۆشت ل سەر ئاگری)|
 große|مەزن|>groß
@@ -574,11 +574,11 @@ guten|باش (Guten Morgen = سپێدە باش)|>gut
 guter|باش|>gut
 gutes|باش|>gut
 h|پیتا h|
-habe|من هەیە / (بۆ دەمێ بوری)|>haben
+habe|من هەیە / (بۆ دەمێ بۆری)|>haben
 haben|هەبوون|
 halb|نیڤ (halb neun = هەشت و نیڤ)|
-hast|تە هەیە / (بۆ دەمێ بوری)|>haben
-hat|وی/وێ هەیە / (بۆ دەمێ بوری)|>haben
+hast|تە هەیە / (بۆ دەمێ بۆری)|>haben
+hat|وی/وێ هەیە / (بۆ دەمێ بۆری)|>haben
 hatte|من هەبوو / وی هەبوو|>haben
 hatten|مە هەبوو / وان هەبوو|>haben
 hattest|تە هەبوو|>haben
@@ -605,8 +605,8 @@ häng|هەلاویسە! (فەرمان)|>hängen
 hänge|هەلدئاویسم|>hängen
 hängt|هەلاویستییە / هەلدئاویسیت|>hängen
 hätte|من دڤیا / دا من هەبیت (ب رێز)|>haben
-hör|گوهـ بدە! (فەرمان)|>hören
-höre|گوهـ ددەم / دبهیسم|>hören
+hör|گوه بدە! (فەرمان)|>hören
+höre|گوه ددەم / دبهیسم|>hören
 ich|ئەز|
 ihm|بۆ وی / ژ وی (Dativ)|>er
 ihn|وی (Akkusativ)|>er
@@ -641,13 +641,13 @@ kleines|بچووک|>klein
 koche|خوارنێ چێدکەم|>kochen
 kocht|خوارنێ چێدکەت|>kochen
 komm|وەرە! (فەرمان)|>kommen
-komme|دئێم / ئەز ژ … مە|>kommen
+komme|دهێم / ئەز ژ … مە|>kommen
 kommen|هاتن|
-kommt|دئێت|>kommen
+kommt|دهێت|>kommen
 konnte|دشیام / دشیا|>können
 konnten|دشیاین / دشیان|>können
 kopieren|کۆپی کرن|
-kostenlos|ب خۆڕایی (بێ پارە)|
+kostenlos|ب خۆرایی (بێ پارە)|
 kostet|ب … ە (بهایێ وی … ە)|>kosten
 krank|نەخۆش|
 können|شیان|
@@ -666,7 +666,7 @@ lassen|هێلان / دانە کرن|
 laut|ب دەنگێ بلند / قەرەبالغ|
 lebt|دژیت|>leben
 lecker|ب تام (خۆش)|
-ledig|نەزەوجی (سەلت)|
+ledig|سەلت (بێ هەڤژین)|
 leer|ڤالا|
 leg|دانە! (فەرمان)|>legen
 leid|(Tut mir leid = ببوورە / دلێ من پێڤە دمینیت)|
@@ -677,12 +677,12 @@ lernen|فێربوون|
 lernst|فێر دبی|>lernen
 lese|دخوینم|>lesen
 lesen|خواندن|
-letzte|یا دوماهیێ / یا بوری|
-letztes|یێ دوماهیێ / یێ بوری|>letzte
+letzte|یا دووماهیێ / یا بۆری|
+letztes|یێ دووماهیێ / یێ بۆری|>letzte
 lieber|پتر حەز دکەم (ژ gern)|>gern
-liebsten|ژ هەمیان پتر حەز دکەم (am liebsten)|>gern
+liebsten|ژ هەمییان پتر حەز دکەم (am liebsten)|>gern
 liefern|گەهاندن (ئینانە مال)|
-liegt|دکەڤیتە … / یێ درێژکری یە|>liegen
+liegt|دکەڤیتە … / یێ درێژکرییە|>liegen
 linkes|یێ چەپێ|>link
 lässt|دهێلیت / ددەتە چێکرن|>lassen
 läuft|دبەزیت / ب رێ ڤە دچیت / کار دکەت|>laufen
@@ -729,7 +729,7 @@ neue|نوو|>neu
 neuen|نوو|>neu
 neuer|نوو|>neu
 neues|نوو|>neu
-neun|نەهـ (٩)|
+neun|نەه (٩)|
 nichts|چ تشت نە|
 nie|چ جاران نە|
 niemand|کەس نە|
@@ -747,11 +747,11 @@ offen|ڤەکری|
 oft|گەلەک جاران|
 ohne|بێ|
 p|پیتا p|
-packe|دکەمە د چانتەی دا (بار دکەم)|>packen
-parken|ترومبێل ڕاگرتن (پارک کرن)|
-passt|ب کێر دئێت / لێ دئێت|>passen
+packe|دکەمە د جانتایێ دا (بار دکەم)|>packen
+parken|ترومبێل راگرتن (پارک کرن)|
+passt|ب کێر دهێت / لێ دهێت|>passen
 per|ب رێکا … (per Video = ب ڤیدیۆ)|
-perfekt|زۆر تەمام (بێ کێماسی)|
+perfekt|بێ کێماسی|
 plane|پلان دادنم|>planen
 pro|بۆ هەر … (pro Woche = د حەفتیێ دا)|
 putze|پاقژ دکەم|>putzen
@@ -764,15 +764,15 @@ rauf|بۆ سەری (سەرکەفتن)|
 raus|بۆ دەرڤە|
 recht|ماف / راست (recht haben = یێ راست بوون)|
 rechten|یا راستێ (دەستێ راستێ)|>recht
-regnet|باران دبارێت|>regnen
+regnet|باران دباریت|>regnen
 reich|زەنگین|
 rein|بۆ ژوور (Komm rein = وەرە ژوور)|
 reinigen|پاقژ کرن|
 reisen|گەشت کرن|
 reparieren|چێکرن (تشتەکێ خراب)|
 repariert|چێدکەت / چێکر|>reparieren
-reservieren|جهـ گرتن (حجز کرن)|
-reserviert|جهـ گرتییە (حجزکرییە)|>reservieren
+reservieren|جه گرتن (حەجز کرن)|
+reserviert|جه گرتییە (حەجز کرییە)|>reservieren
 rieche|بێهن دکەم|>riechen
 rote|سۆر|>rot
 rotes|سۆر|>rot
@@ -802,7 +802,7 @@ schläft|دنڤیت|>schlafen
 schmutzig|پیس|
 schneide|دبڕم|>schneiden
 schneiden|بڕین|
-schneit|بەفر دبارێت|>schneien
+schneit|بەفر دباریت|>schneien
 schnell|زوو / ب لەز|
 schneller|زووتر / ب لەزتر|>schnell
 schon|ژ مێژە / هەر نوکە (بەری نوکە)|
@@ -818,15 +818,15 @@ sehr|گەلەک|
 sei|بە! (فەرمان: Sei leise = بێدەنگ بە)|>sein
 sein|بوون / یێ وی|
 seit|ژ … ڤە (ژ وی دەمی وەرە)|
-setz|روینە! (Setz dich)|>setzen
+setz|روونە! (Setz dich)|>setzen
 sich|خۆ|
 sicher|پشتڕاست / ب ئێمناهی|
 sieben|حەفت (٧)|
 sieh|بەرێ خۆ بدێ! (فەرمان)|>sehen
 sind|… ن (ئەم/ئەو … ین/ن)|>sein
 singt|ستران دبێژیت|>singen
-sitze|دروینم (یێ روینشتی مە)|>sitzen
-sitzt|دروینیت (یێ روینشتی یە)|>sitzen
+sitze|دروونم (یێ روونشتی مە)|>sitzen
+sitzt|دروونیت (یێ روونشتییە)|>sitzen
 so|وەسا / هند|
 sofort|ئێکسەر|
 soll|دڤێت (ئەرکێ منە / وەسا هاتییە گۆتن)|>sollen
@@ -847,20 +847,20 @@ später|پاشتر / درەنگتر|
 statt|ل جهێ|
 stehe|رادوەستم (stehe … auf = رادبم ژ خەو)|>stehen
 stehen|راوەستان|
-steht|یێ راوەستیای یە / (ل وێرێ) هەیە|>stehen
+steht|یێ راوەستیاییە / (ل وێرێ) هەیە|>stehen
 steigen|سەرکەفتن (Treppen steigen = ب پەیسکان سەرکەفتن)|
-stellst|ددانی (ب راوەستیانڤە)|>stellen
-stelle|ددانم (ب راوەستیانڤە)|>stellen
+stellst|ددانی (ب راوەستیانێ ڤە)|>stellen
+stelle|ددانم (ب راوەستیانێ ڤە)|>stellen
 stimmt|راستە / دروستە|>stimmen
-streichen|بۆیاغ کرن (رەنگ کرن)|
+streichen|بۆیاخ کرن (رەنگ کرن)|
 suche|ل … دگەڕم|>suchen
 t|پیتا t|
 tanze|سەمایێ دکەم|>tanzen
 telefonieren|تەلەفۆن کرن|
 telefoniert|تەلەفۆن دکەت / کر|>telefonieren
 teurer|گرانتر (بها)|>teuer
-toll|زۆر خۆش / سەیر|
-trage|ل بەر من ە (جلک) / هەلدگرم|>tragen
+toll|گەلەک خۆش / سەیر|
+trage|ل بەر منە (جلک) / هەلدگرم|>tragen
 trainiere|راهێنانێ دکەم|>trainieren
 treffen|دیتن (هەڤدو دیتن)|
 trennen|جودا کرن|
@@ -889,7 +889,7 @@ verbinde|گرێددەم (تەلەفۆنێ ڤەدگوهێزم)|>verbinden
 verboten|قەدەغەیە|
 verdient|پارە پەیدا دکەت (معاش وەردگریت)|>verdienen
 vergessen|ژ بیر کرن / ژ بیر کر|
-verheiratet|زەوجی (خێزاندار)|
+verheiratet|هەڤژیندار|
 verletzt|بریندار بوویە|
 verloren|بەرزە کر / دۆڕاند|>verlieren
 verlängern|درێژ کرن (دەمی)|
@@ -906,7 +906,7 @@ vier|چار (٤)|
 vom|ژ … (von + dem)|
 von|ژ / یێ …|
 vor|ل بەر / بەری|
-vorbei|دەرباز بوو / ب رەخ … ڕا|
+vorbei|دەرباز بوو / ب رەخ … را|
 vorsichtig|ب هشیاری|
 w|پیتا w|
 wann|کەنگی|
@@ -933,7 +933,7 @@ wenn|ئەگەر / دەمێ|
 wer|کی|
 werden|بوون (دێ … بیت)|
 wichtig|گرنگ|
-wie|چەوا / وەکی|
+wie|چاوا / وەکی|
 will|من دڤێت / وی دڤێت|>wollen
 willkommen|ب خێر هاتی|
 windig|ب با (هەوا)|
@@ -946,7 +946,7 @@ woher|ژ کیڤە|
 wohin|بۆ کیڤە|
 wohne|دژیم (ل … ئاکنجی مە)|>wohnen
 wohnen|ژیان (ئاکنجی بوون)|
-wohnt|دژیت (ل … ئاکنجی یە)|>wohnen
+wohnt|دژیت (ل … ئاکنجییە)|>wohnen
 wohnte|دژیام / دژیا (ل …)|>wohnen
 wollen|ڤیان (خواستن)|
 wollte|من دڤیا / وی دڤیا|>wollen
@@ -960,7 +960,7 @@ x|پیتا x|
 y|پیتا y|
 z|پیتا z|
 zahlen|پارە دان|
-zehn|دەهـ (١٠)|
+zehn|دەه (١٠)|
 ziehe|دکێشم / (ziehe … an = دکەمە بەر خۆ) / (ziehe um = مالێ ڤەدگوهێزم)|>ziehen
 ziehen|کێشان|
 zu|بۆ / گەلەک (zu teuer = گەلەک گرانە)|
@@ -971,10 +971,10 @@ zurück|ڤەگەڕیان / بۆ پاش|
 zusammen|پێکڤە|
 zwischen|د ناڤبەرا|
 zwölf|دوازدە (١٢)|
-ärgere|تۆڕە دبم (ich ärgere mich)|>ärgern
-ärgert|تۆڕە دبیت / تۆڕە دکەت|>ärgern
+ärgere|توڕە دبم (ich ärgere mich)|>ärgern
+ärgert|توڕە دبیت / توڕە دکەت|>ärgern
 öffnet|ڤەدکەت|>öffnen
-über|ل سەر / د دەربارەی|
+über|ل سەر / دەربارەی|
 überweise|پارێ ڤەدگوهێزم (حەوالە دکەم)|>überweisen
 überweisen|پارە ڤەگوهاستن (حەوالە کرن)|
 chen|(پاشگرەکا بچووککرنێ: -chen ➔ هەردەم das)|

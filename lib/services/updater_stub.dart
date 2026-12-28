@@ -1,2 +1,2 @@
-/// ل Android/iOS (ئەپا ئاسایی) نوویکرن ب رێکا store/APK دبیت.
+/// ل Android/iOS (ئەپا ئاسایی) نویکرن ب رێکا store/APK دبیت.
 void startAutoUpdate(String buildId) {}

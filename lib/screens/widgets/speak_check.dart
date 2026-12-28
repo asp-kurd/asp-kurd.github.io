@@ -75,7 +75,7 @@ class _SpeakCheckState extends State<SpeakCheck> {
         ),
       ),
       const SizedBox(height: 8),
-      Text(listening ? '👂 گوهداری دکەم… باخڤە' : (s == null ? 'بکە تپ و بێژە' : 'بکە تپ دا دیسا بێژی'),
+      Text(listening ? '👂 گوهداری دکەم… بئاخڤە' : (s == null ? 'کلیک بکە و بێژە' : 'کلیک بکە دا دیسا بێژی'),
           style: TextStyle(color: AppColors.fg60)),
       if (s != null) ...[
         const SizedBox(height: 12),

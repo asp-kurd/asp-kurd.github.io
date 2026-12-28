@@ -27,7 +27,7 @@ extension _DuelUi on _FriendsScreenState {
             _avatar(a, 54, AppColors.gold),
             const SizedBox(width: 12),
             Expanded(
-              child: Text('${a.name} دخوازیت ڤێ هەفتیێ دگەل تە پێشبڕکێیێ بکەت!',
+              child: Text('${a.name} دخوازیت ڤێ حەفتیێ دگەل تە پێشبڕکێیێ بکەت!',
                   style: TextStyle(fontSize: 16, height: 1.5, fontWeight: FontWeight.w800, color: AppColors.fg)),
             ),
           ]),
@@ -54,7 +54,7 @@ extension _DuelUi on _FriendsScreenState {
         child: Column(children: [
           const Row(mainAxisAlignment: MainAxisAlignment.center, children: [EmojiPic('🏁', size: 40), SizedBox(width: 10), Text('هەڤڕکێ خۆ هەلبژێرە', style: _white20)]),
           const SizedBox(height: 6),
-          const Text('هەڤالەکێ تایبەت هەلبژێرە. هەر هەفتی بزانن کی پتر XP کۆم دکەت، و خەلاتێ وەربگرن.',
+          const Text('هەڤالەکێ تایبەت هەلبژێرە. هەر حەفتی بزانن کی پتر XP کۆم دکەت، و خەلاتێ وەربگرن.',
               textAlign: TextAlign.center, style: TextStyle(color: Colors.white70, height: 1.6)),
           const SizedBox(height: 14),
           SizedBox(
@@ -84,7 +84,7 @@ extension _DuelUi on _FriendsScreenState {
         ]),
       );
 
-  /// 🏁 ئەنجامێ هەفتیا چوویی + خەلات
+  /// 🏁 ئەنجامێ حەفتیا چوویی + خەلات
   Widget _lastWeek(DuelInfo d, int x, int y) {
     final win = x > y, tie = x == y;
     return Container(
@@ -96,7 +96,7 @@ extension _DuelUi on _FriendsScreenState {
         const SizedBox(width: 12),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(win ? 'هەفتیا چوویی تو سەرکەفتی!' : (tie ? 'هەفتیا چوویی وەکهەڤ بوون' : 'هەفتیا چوویی ${d.who.name} سەرکەفت'),
+            Text(win ? 'حەفتیا چوویی تو سەرکەفتی!' : (tie ? 'حەفتیا چوویی وەکهەڤ بوون' : 'حەفتیا چوویی ${d.who.name} سەرکەفت'),
                 style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: AppColors.fg)),
             Text('\u2066$x XP — $y XP\u2069', style: TextStyle(color: AppColors.fg60, fontWeight: FontWeight.w700)),
           ]),
@@ -134,7 +134,7 @@ extension _DuelUi on _FriendsScreenState {
     boxShadow: [BoxShadow(color: Color(0xFF241542), offset: Offset(0, 5))],
   );
 
-  /// ⚔️ دو کاراکتەرێن زیندی بەرامبەری ئێک + شریتا هێزێ
+  /// ⚔️ دوو کاراکتەرێن زیندی بەرامبەری ئێک + شریتا هێزێ
   Widget _duelCard(DuelInfo d) {
     final me = s.me!;
     final sum = d.mine + d.theirs, f = sum == 0 ? .5 : (d.mine / sum).clamp(.08, .92);
@@ -194,12 +194,12 @@ extension _DuelUi on _FriendsScreenState {
         const SizedBox(height: 10),
         Text(
           sum == 0
-              ? 'هەفتیەکا نوو! کی دێ ئێکەم وانە خوینیت؟'
+              ? 'حەفتیەکا نوو! کی دێ ئێکەم وانە خوینیت؟'
               : d.mine == d.theirs
-                  ? 'وەکهەڤن! ئێک وانە بەسە دا بکەڤیە پێشیێ.'
+                  ? 'وەکهەڤن! ئێک وانە بەسە دا بکەڤییە پێشیێ.'
                   : d.mine > d.theirs
                       ? 'تو ب \u2066${diff} XP\u2069 ل پێشیێ یی. نەراوەستە!'
-                      : 'تنێ \u2066$diff XP\u2069 ماینە دا بگەهیە ${d.who.name}.',
+                      : 'تنێ \u2066$diff XP\u2069 ماینە دا بگەهییە ${d.who.name}.',
           textAlign: TextAlign.center,
           style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 15, height: 1.5),
         ),
@@ -209,7 +209,7 @@ extension _DuelUi on _FriendsScreenState {
         Row(children: [
           _chip('🏆', '${kuNum(d.wins)} – ${kuNum(d.losses)}', 'سەرکەفتن'),
           const SizedBox(width: 8),
-          _chip('🔥', kuNum(d.together), 'ڕۆژ پێکڤە'),
+          _chip('🔥', kuNum(d.together), 'رۆژ پێکڤە'),
           const SizedBox(width: 8),
           Expanded(
             child: Pressable(
@@ -254,7 +254,7 @@ extension _DuelUi on _FriendsScreenState {
         child: Row(children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(d.coop ? 'ئارمانجا هەڤپشک تەمام بوو ✓' : (ok ? 'هوین گەهشتن! سندوقێ ڤەکە' : 'پێکڤە: \u2066$sum / $goal XP\u2069'),
+              Text(d.coop ? 'ئارمانجا هەڤپشک تەمام بوو ✓' : (ok ? 'هوین گەهشتن! سندووقێ ڤەکە' : 'پێکڤە: \u2066$sum / $goal XP\u2069'),
                   style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 14)),
               const SizedBox(height: 6),
               ClipRRect(
@@ -322,7 +322,7 @@ class _Count extends StatelessWidget {
       );
 }
 
-/// 📈 لیستا هەڤالان: پێشی ب ڕێزا جارا بۆری، پاشی هەر کەس ب نەرمی دچیتە جهێ خۆ یێ نوو
+/// 📈 لیستا هەڤالان: پێشی ب رێزا جارا بۆری، پاشی هەر کەس ب نەرمی دچیتە جهێ خۆ یێ نوو
 class _RankList extends StatefulWidget {
   final List<Buddy> list;
   final Widget Function(Buddy, int place, int xp) row;
@@ -547,7 +547,7 @@ class _FriendSheetState extends State<_FriendSheet> {
                     padding: const EdgeInsets.only(bottom: 14),
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(b.name, style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.fg)),
-                      Text('\u2066${b.xp} XP\u2069 ڤێ هەفتیێ · 🔥 ${kuNum(b.streak)}', style: TextStyle(color: AppColors.fg60, fontWeight: FontWeight.w700)),
+                      Text('\u2066${b.xp} XP\u2069 ڤێ حەفتیێ · 🔥 ${kuNum(b.streak)}', style: TextStyle(color: AppColors.fg60, fontWeight: FontWeight.w700)),
                     ]),
                   ),
                 ),

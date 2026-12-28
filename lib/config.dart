@@ -1,4 +1,4 @@
-/// ڕێکخستنێن سێرڤەری (Supabase). ئەگەر ڤالا بن، ئەپ بێ هەژمار و بێ ئەدمین کار دکەت.
+/// رێکخستنێن سێرڤەری (Supabase). ئەگەر ڤالا بن، ئەپ بێ هەژمار و بێ ئەدمین کار دکەت.
 /// anon key ئاشکەرایە (public) — پاراستن ب RLS د داتابەیسێ دا دهێتە کرن.
 class AppConfig {
   static const supabaseUrl = 'https://pecnuohpxraoxvfjsngm.supabase.co';

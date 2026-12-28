@@ -6,8 +6,8 @@ import '../../ui.dart';
 import 'living.dart';
 import 'mascot.dart';
 
-/// 🏆 هونەرێ لیگێ ب کۆدی (بێ وێنە): مەدال · نیشانێن باژێران · سەکۆ · چوارچووڤە
-/// هەمی ب ڕەنگێن گرادیێنت، ڕۆناهی و درەوشانا ب لڤین — پاقژ و ب ئێک شێوە.
+/// 🏆 هونەرێ لیگێ ب کۆدی (بێ وێنە): مەدال · نیشانێن باژێڕان · سەکۆ · چوارچووڤە
+/// هەمی ب رەنگێن گرادیێنت، رۆناهی و درەوشانا ب لڤین — پاقژ و ب ئێک شێوە.
 
 enum MedalKind { gold, silver, bronze }
 
@@ -72,7 +72,7 @@ class _MedalPainter extends CustomPainter {
     final r = w * 0.42;
     final center = Offset(w / 2, s.height - r - w * 0.04);
 
-    // 🎗️ پەتک (دوو لا، ب سێبەر)
+    // 🎗️ پەتک (دوو لا، ب سیبەر)
     for (final side in [-1.0, 1.0]) {
       final path = Path()
         ..moveTo(w / 2 + side * w * 0.36, 0)
@@ -88,7 +88,7 @@ class _MedalPainter extends CustomPainter {
       canvas.drawPath(path, Paint()..color = Colors.black.withValues(alpha: side < 0 ? 0.0 : 0.18));
     }
 
-    // 🌑 سێبەر
+    // 🌑 سیبەر
     canvas.drawCircle(center + Offset(0, r * 0.08), r, Paint()..color = Colors.black.withValues(alpha: 0.28)..maskFilter = const MaskFilter.blur(BlurStyle.normal, 8));
     // ⭕ لێڤار
     canvas.drawCircle(
@@ -107,7 +107,7 @@ class _MedalPainter extends CustomPainter {
               .createShader(Rect.fromCircle(center: center, radius: ir)));
     canvas.drawCircle(center, ir, Paint()..style = PaintingStyle.stroke..strokeWidth = r * 0.04..color = cols[3].withValues(alpha: 0.6));
 
-    // ⭐ ستێرک (ب دوو ڕەنگان دا وەکی بلند دیار ببیت)
+    // ⭐ ستێرک (ب دوو رەنگان دا وەکی بلند دیار ببیت)
     final star = _star(center, ir * 0.62, ir * 0.27);
     canvas.drawPath(star.shift(Offset(r * 0.03, r * 0.04)), Paint()..color = cols[3].withValues(alpha: 0.55));
     canvas.drawPath(
@@ -116,7 +116,7 @@ class _MedalPainter extends CustomPainter {
           ..shader = LinearGradient(colors: [cols[0], cols[1], cols[2]], begin: Alignment.topLeft, end: Alignment.bottomRight)
               .createShader(Rect.fromCircle(center: center, radius: ir)));
 
-    // ✨ درەوشان: خەتەکا ڕۆهن دبوریت
+    // ✨ درەوشان: خەتەکا رۆهن دبۆریت
     canvas.save();
     canvas.clipPath(Path()..addOval(Rect.fromCircle(center: center, radius: r)));
     final x = -r * 1.5 + (r * 4) * ((t * 1.4) % 1.4);
@@ -149,7 +149,7 @@ class _MedalPainter extends CustomPainter {
   bool shouldRepaint(_MedalPainter o) => o.t != t || o.kind != kind;
 }
 
-/// 🏙️ ئاستێن لیگێ: ڕێکا ئەلمانیا (دهۆک ➔ بەرلین)
+/// 🏙️ ئاستێن لیگێ: رێکا ئەلمانیا (دهۆک ➔ بەرلین)
 class LeagueLevel {
   final String ku, de, icon;
   final List<Color> colors;
@@ -159,8 +159,8 @@ class LeagueLevel {
 const leagueLevels = <LeagueLevel>[
   LeagueLevel('دهۆک', 'Duhok', '🏔️', [Color(0xFF64B5F6), Color(0xFF1565C0)]),
   LeagueLevel('هەولێر', 'Erbil', '🏰', [Color(0xFF4DD0E1), Color(0xFF00838F)]),
-  LeagueLevel('ئەستەنبوڵ', 'Istanbul', '🌉', [Color(0xFFFF8A80), Color(0xFFC62828)]),
-  LeagueLevel('ڤیەنا', 'Wien', '🎡', [Color(0xFFCE93D8), Color(0xFF6A1B9A)]),
+  LeagueLevel('ئەستەنبول', 'Istanbul', '🌉', [Color(0xFFFF8A80), Color(0xFFC62828)]),
+  LeagueLevel('ڤیەننا', 'Wien', '🎡', [Color(0xFFCE93D8), Color(0xFF6A1B9A)]),
   LeagueLevel('میونشن', 'München', '⛪', [Color(0xFFE0E0E0), Color(0xFF616161)]),
   LeagueLevel('بەرلین', 'Berlin', '🏛️', [Color(0xFFFFE082), Color(0xFFFF8F00)]),
 ];
@@ -246,7 +246,7 @@ class _ShieldPainter extends CustomPainter {
         inner,
         Paint()
           ..shader = RadialGradient(colors: [colors[0], colors[1]], center: const Alignment(-0.3, -0.5), radius: 1.0).createShader(Offset.zero & s));
-    // ڕۆناهیا سەری
+    // رۆناهیا سەری
     canvas.save();
     canvas.clipPath(inner);
     canvas.drawOval(Rect.fromLTWH(-s.width * 0.2, -s.height * 0.35, s.width * 1.1, s.height * 0.7),
@@ -281,7 +281,7 @@ class _RaysPainter extends CustomPainter {
   bool shouldRepaint(_RaysPainter o) => false;
 }
 
-/// 🖼️ چوارچووڤێ وێنەیێ پرۆفایلێ (ب ڕەنگێ ئاستی + درەوشانا زڤڕۆک)
+/// 🖼️ چوارچووڤێ وێنەیێ پرۆفایلێ (ب رەنگێ ئاستی + درەوشانا زڤڕۆک)
 class AvatarFrame extends StatefulWidget {
   final int level;
   final double size;

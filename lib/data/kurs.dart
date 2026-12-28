@@ -89,11 +89,11 @@ const _b1 = [
 /// 📚 هەر زمان و ئاست کتێبەکا جودا
 class KursBook {
   /// [code]: پێشگرا QR ـێ (?b=<code><وانە>) — ئەلمانی A1 بێ پێشگرە دا پەرتووکێن چاپکری کار بکەن
-  final String id, code, level, title, cover, file;
+  final String id, code, level, title, _cover, file;
   final AppLanguage lang;
   final int hours;
   final List<KursPlan> plans;
-  const KursBook(this.id, this.code, this.lang, this.level, this.title, this.cover, this.file, this.hours, this.plans);
+  const KursBook(this.id, this.code, this.lang, this.level, this.title, this._cover, this.file, this.hours, this.plans);
   bool get en => lang == AppLanguage.english;
 
   String get asset => id == 'de-a1' ? 'assets/kurs.json' : 'assets/kurs/$id${en ? '-${Kurs.edition}' : ''}.json';
@@ -101,7 +101,13 @@ class KursBook {
   /// فایلا قفلکری و کلیلا وێ
   String get lock => en ? '$id-${Kurs.edition}' : id;
   String get probe => '/$file${level == 'A1' ? '' : '-$level'}${en ? '-${Kurs.edition.toUpperCase()}' : ''}-Probe.pdf';
-  String get pdfName => '$file-$level${en ? '-${Kurs.edition.toUpperCase()}' : ''}.pdf';
+  /// بەرگێ ئینگلیزیا ئەمریکی وێنەیێ خۆ هەیە
+  String get cover => en && Kurs.edition == 'us' ? _cover.replaceFirst('.webp', '_us.webp') : _cover;
+  /// 📚 هەر ئاست دوو کتێبن: A1 = وانێن ١–٢٠، A1.5 = وانێن ٢١–٤٠
+  String half(int n) => n <= 20 ? level : '$level.5';
+  String halfCover(int n) => n <= 20 ? cover : cover.replaceFirst('.webp', '_5.webp');
+  String bin(int n) => '/books/$lock${n <= 20 ? '' : '-5'}.bin';
+  String pdfName(int n) => '$file-${half(n)}${en ? '-${Kurs.edition.toUpperCase()}' : ''}.pdf';
 }
 
 const kursBooks = [

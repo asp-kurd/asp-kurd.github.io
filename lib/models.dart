@@ -23,9 +23,9 @@ enum AppLanguage {
 /// ٢. پەیڤ / رستە ب هەرسێ زمانان
 class WordConcept {
   final String id;
-  final String ku, kuLat; // بادینی + خوێندنا لاتینی
-  final String de, deHint; // ئەلمانی + خوێندن ب کوردی / تێبینیا رێزمانێ
-  final String en, enHint; // ئینگلیزی + خوێندن ب کوردی
+  final String ku, kuLat; // بادینی + خواندنا لاتینی
+  final String de, deHint; // ئەلمانی + خواندن ب کوردی / تێبینیا رێزمانێ
+  final String en, enHint; // ئینگلیزی + خواندن ب کوردی
   final String emoji; // وێنەیێ پەیڤێ (ئیمۆجی)
   final LetterInfo? letter; // تنێ بۆ قۆناغێن ئەلفوبێ
   final ClozeInfo? cloze; // رستەکا نموونە بۆ پڕکرنا جهێ ڤالا (ئەلمانی)
@@ -169,7 +169,7 @@ class LektionInfo {
   int get section => n + 1;
 }
 
-/// ٤. جۆرێن ڕاهێنانان
+/// ٤. جۆرێن راهێنانان
 enum ExerciseType {
   translate, // زمانێ دایکێ ➔ زمانێ فێربوونێ
   reverse, // زمانێ فێربوونێ ➔ زمانێ دایکێ

@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
-/// بێ WebCodecs (مۆبایلێ ناڤخۆیی یان براوزەرێ کەڤن) ➔ وێنەیێ ڕاوەستیای
+/// بێ WebCodecs (مۆبایلێ ناڤخۆیی یان براوزەرێ کەڤن) ➔ وێنەیێ راوەستیای
 class PikoStream {
   static bool get supported => false;
   PikoStream(Uint8List data);

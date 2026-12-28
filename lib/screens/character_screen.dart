@@ -23,7 +23,7 @@ class _CharacterPickerScreenState extends State<CharacterPickerScreen> {
   List<MascotChar> get _ordered {
     final g = Backend.instance.gender;
     final list = [...MascotChar.values];
-    // پێشی یێن ڤەکری، پاشی یێن هەمان ڕەگەز
+    // پێشی یێن ڤەکری، پاشی یێن هەمان رەگەز
     int w(MascotChar c) => (Pro.char(c.id) ? 0 : 2) + (g == null || c.gender == g ? 0 : 1);
     final at = {for (final (i, c) in list.indexed) c.id: i};
     list.sort((a, b) => w(a) != w(b) ? w(a) - w(b) : at[a.id]! - at[b.id]!);

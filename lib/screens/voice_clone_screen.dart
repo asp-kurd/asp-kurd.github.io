@@ -84,7 +84,7 @@ class _VoiceCloneScreenState extends State<VoiceCloneScreen> {
     }
   }
 
-  /// هاوردەکرنا voice_pack.zip کو ژ Colab هاتیە داگرتن (Downloads)
+  /// ئینانا voice_pack.zip کو ژ Colab هاتییە داگرتن (Downloads)
   Future<void> _importPack() async {
     final res = await FilePicker.platform.pickFiles(type: FileType.custom, allowedExtensions: ['zip'], withData: true);
     final bytes = res?.files.single.bytes;
@@ -94,7 +94,7 @@ class _VoiceCloneScreenState extends State<VoiceCloneScreen> {
       final n = await voice.importPack(bytes);
       if (!mounted) return;
       _snack(n > 0
-          ? tr(ui, '🎉 $n دەنگ هاتنە هاوردەکرن!', '🎉 $n Stimmen importiert!', '🎉 Imported $n voices!')
+          ? tr(ui, '🎉 $n دەنگ هاتنە ئینان!', '🎉 $n Stimmen importiert!', '🎉 Imported $n voices!')
           : tr(ui, '❌ د ڤێ zip دا چ دەنگ نەبوون', '❌ Keine Stimmen gefunden', '❌ No voices found in this zip'));
     } catch (e) {
       if (mounted) _snack('❌ $e');
@@ -200,7 +200,7 @@ class _VoiceCloneScreenState extends State<VoiceCloneScreen> {
             Row(children: [
               Text('${lang.flag} ${lang.title}', style: const TextStyle(fontWeight: FontWeight.bold)),
               const SizedBox(width: 8),
-              Text(required ? tr(ui, '(پێدڤی)', '(Pflicht)', '(required)') : tr(ui, '(ئارەزوومەندانە)', '(optional)', '(optional)'),
+              Text(required ? tr(ui, '(پێدڤی)', '(Pflicht)', '(required)') : tr(ui, '(ب دلێ تەیە)', '(optional)', '(optional)'),
                   style: TextStyle(color: required ? AppColors.orange : AppColors.fg38, fontSize: 12)),
               const Spacer(),
               if (has) const Icon(Icons.check_circle, color: AppColors.green),
@@ -272,7 +272,7 @@ class _VoiceCloneScreenState extends State<VoiceCloneScreen> {
           SizedBox(
             width: double.infinity,
             child: BigButton(
-              label: tr(ui, 'هاوردەکرنا voice_pack.zip', 'voice_pack.zip importieren', 'Import voice_pack.zip'),
+              label: tr(ui, 'ئینانا voice_pack.zip', 'voice_pack.zip importieren', 'Import voice_pack.zip'),
               icon: Icons.file_open_rounded,
               color: const Color(0xFF8E2DE2),
               onPressed: busy ? null : _importPack,
@@ -286,7 +286,7 @@ class _VoiceCloneScreenState extends State<VoiceCloneScreen> {
         padding: const EdgeInsets.all(14),
         decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(16)),
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Text(tr(ui, '🅱️ راستەوخۆ ژ ئەپی (سێرڤەر)', '🅱️ Direkt aus der App (Server)', '🅱️ Directly from the app (server)'),
+          Text(tr(ui, '🅱️ ئێکسەر ژ ئەپی (سێرڤەر)', '🅱️ Direkt aus der App (Server)', '🅱️ Directly from the app (server)'),
               style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
           const SizedBox(height: 10),
           TextField(

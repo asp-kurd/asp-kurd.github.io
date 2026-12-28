@@ -5,7 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models.dart';
 import 'curriculum.dart';
 
-/// ⏯️ بەردەوامی د وانێ دا: پشتی هەر پرسیارەکێ جهـ دهێتە پاراستن.
+/// ⏯️ بەردەوامی د وانێ دا: پشتی هەر پرسیارەکێ جه دهێتە پاراستن.
 /// ئەگەر فێرخواز ژ ئەپێ دەرکەفت (یان ئەپ هاتە گرتن)، دەمێ دزڤڕیت دشێت ژ هەمان جهی بەردەوام بیت.
 class LessonResume {
   static const _ttl = Duration(days: 14);

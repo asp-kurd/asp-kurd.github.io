@@ -1,8 +1,8 @@
 part of 'kurs_screen.dart';
 
-/// 🛒 کتێبا کڕی: ئیمەیل و پاسوورد (ژ فرۆشیاری) ➔ تنێ ئەو کتێب ڤەدبیت. نە Super.
+/// 🛒 کتێبا کڕی: ئیمەیل و پاسۆرد (ژ فرۆشیاری) ➔ تنێ ئەو کتێب ڤەدبیت. نە Super.
 
-/// نیشانا بچویک: قفلکرییە. (Super ڤەکری ➔ Super، دەنا تنێ قفل)
+/// نیشانا بچووک: قفلکرییە. (Super ڤەکری ➔ Super، دەنا تنێ قفل)
 class BookLock extends StatelessWidget {
   const BookLock({super.key});
   @override
@@ -27,7 +27,7 @@ class BuyCard extends StatelessWidget {
   final int? n;
   final WidgetBuilder? exit;
 
-  /// کارتەکا بچویک: وانە ڤەکرییە، تنێ بیر دئینیت
+  /// کارتەکا بچووک: وانە ڤەکرییە، تنێ بیر دئینیت
   final bool slim, sheet;
   const BuyCard({super.key, this.n, this.exit, this.slim = false, this.sheet = false});
 
@@ -52,7 +52,7 @@ class BuyCard extends StatelessWidget {
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(tr(_ui, 'کتێبا من ڤەکە', 'Mein Buch öffnen', 'Open my book'), style: TextStyle(fontFamily: 'Sarchia', fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.goldText)),
-              Text(tr(_ui, 'ب ئیمەیل و پاسووردێ یێ دگەل کتێبێ', 'Mit E-Mail und Passwort vom Kauf', 'With the e-mail and password from your purchase'),
+              Text(tr(_ui, 'ب ئیمەیل و پاسۆردێ یێ دگەل کتێبێ', 'Mit E-Mail und Passwort vom Kauf', 'With the e-mail and password from your purchase'),
                   style: TextStyle(fontSize: 13.5, height: 1.5, fontWeight: FontWeight.w700, color: AppColors.fg70)),
             ]),
           ),
@@ -72,7 +72,7 @@ class BuyCard extends StatelessWidget {
             Text(
                 other
                     ? tr(_ui, 'کتێبێن تە ب \u2066${b.email}\u2069 ڤەکرینە، بەلێ ئەڤە نە ئێک ژ وانە.', 'Mit ${b.email} sind andere Bücher offen, dieses nicht.', '${b.email} has other books, but not this one.')
-                    : tr(_ui, 'کتێب تە کڕییە؟ ب ئیمەیل و پاسووردێ خۆ ڤەکە.', 'Schon gekauft? Öffne es mit deiner E-Mail und deinem Passwort.', 'Bought it? Open it with your e-mail and password.'),
+                    : tr(_ui, 'کتێب تە کڕییە؟ ب ئیمەیل و پاسۆردێ خۆ ڤەکە.', 'Schon gekauft? Öffne es mit deiner E-Mail und deinem Passwort.', 'Bought it? Open it with your e-mail and password.'),
                 style: TextStyle(fontSize: 14.5, height: 1.6, fontWeight: FontWeight.w700, color: AppColors.fg70)),
           ]),
         ),
@@ -227,7 +227,7 @@ class _BookLoginScreenState extends State<BookLoginScreen> {
               BigButton(label: 'بۆ فرۆشیاری بنڤیسە', icon: Icons.chat_rounded, color: const Color(0xFF1FAF55), onPressed: () => openExternal(wa)),
             ],
           ] else ...[
-            Text('ئەو ئیمەیل و پاسوورد بنڤیسە یێن دەمێ کڕینێ بۆ تە هاتینە دان.', textAlign: TextAlign.center, style: TextStyle(fontSize: 16, height: 1.7, fontWeight: FontWeight.w700, color: AppColors.fg70)),
+            Text('ئەو ئیمەیل و پاسۆرد بنڤیسە یێن دەمێ کڕینێ بۆ تە هاتینە دان.', textAlign: TextAlign.center, style: TextStyle(fontSize: 16, height: 1.7, fontWeight: FontWeight.w700, color: AppColors.fg70)),
             const SizedBox(height: 18),
             TextField(
               controller: email,
@@ -244,7 +244,7 @@ class _BookLoginScreenState extends State<BookLoginScreen> {
               autocorrect: false,
               textDirection: TextDirection.ltr,
               onSubmitted: (_) => busy ? null : _go(),
-              decoration: authDec('پاسوورد', Icons.lock_rounded).copyWith(
+              decoration: authDec('پاسۆرد', Icons.lock_rounded).copyWith(
                 suffixIcon: IconButton(icon: Icon(show ? Icons.visibility_off_rounded : Icons.visibility_rounded), onPressed: () => setState(() => show = !show)),
               ),
             ),

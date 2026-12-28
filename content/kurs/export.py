@@ -53,9 +53,8 @@ def wbase(w):
 def pages():
     """لاپەڕێ هەر پارچەیەکێ د PDF ـێ دا — ب نڤیسینا ئەلمانی دهێتە دیتن"""
     from pypdf import PdfReader
-    r = PdfReader(WORK / "buch.pdf")
     nz = lambda s: re.sub(r"[^a-zäöüß0-9]", "", s.lower())
-    return [nz(p.extract_text()) for p in r.pages], nz
+    return {t: [nz(p.extract_text()) for p in PdfReader(WORK / f"roh{t}.pdf").pages] for t in (1, 2)}, nz   # دوو کتێب: وانێن ١–٢٠ و ٢١–٤٠
 
 
 def ex_page(l, a, z, PG, nz):
@@ -137,6 +136,12 @@ def voices(lines):
         if w not in NEUTRAL: g[w] = "f" if w not in FEM_NOT and FEM.match(w) else "m"
     for w in who:
         if w not in g: g[w] = "m" if "f" in g.values() else "f"
+    # A/B: ناڤێ ئەو دبێژیت دەنگی دیار دکەت («Ich heiße Safin» ➔ زەلام)
+    for x in lines:
+        n = re.search(r"(?:heiße|name's|name is) (\w+)", x[1])
+        if n and len(x[0]) == 1 and len(who) == 2:
+            s = "f" if n[1] not in FEM_NOT and FEM.match(n[1]) else "m"
+            g = {w: s if w == x[0] else ("m" if s == "f" else "f") for w in who}
     seen = set()
     for w in who:
         if g[w] in seen: g[w] += "2"
@@ -204,14 +209,15 @@ def quiz(l, rng):
 
 def main():
     L, out = parse.load(), []
-    PG, nz = pages()
-    start = json.loads((WORK / "pages.json").read_text())
-    start = {int(k): v for k, v in start.items() if k.isdigit()}
-    start[41] = json.loads((WORK / "pages.json").read_text())["A7"]
+    PAG, nz = pages()
+    raw = {t: json.loads((WORK / f"pages{t}.json").read_text()) for t in (1, 2)}
+    start = {int(k): v for t in (1, 2) for k, v in raw[t].items() if k.isdigit()}
+    stop = {20: raw[1]["T1"], 40: raw[2]["A7"]}
     for l in L:
         rng = random.Random(l["n"])
         bl = []
-        a, z = start[l["n"]], start[l["n"] + 1] - 1; cur = a
+        PG = PAG[1 if l["n"] <= 20 else 2]
+        a = cur = start[l["n"]]; z = (stop.get(l["n"]) or start[l["n"] + 1]) - 1
         for b in l["blocks"]:
             k = b["k"]; c = json.loads(json.dumps(b))
             for t in first_de(b)[:3]:
@@ -238,7 +244,7 @@ def main():
             if bl[i]["k"] == "h": bl[i]["pg"] = bl[i + 1]["pg"]
         out.append(dict(n=l["n"], de=l["de"], ku=iso(l["ku"]), pose=l["pose"], goal=[iso(g) for g in l["goal"]], page=a, exPage=max(ex_page(l, a, z, PG, nz), bl[-1]["pg"]), blocks=bl, quiz=quiz(l, rng), **({"say": 1} if sayable(l["de"]) else {})))
     (ROOT / OUT).parent.mkdir(exist_ok=True)
-    (ROOT / OUT).write_text(json.dumps(dict(version=1, lessons=out, mailPage=start[41], mails=[dict(m, taskKu=iso(m["taskKu"]), tr=iso(m["tr"])) for m in mails.load()]), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (ROOT / OUT).write_text(json.dumps(dict(version=1, lessons=out, mailPage=raw[2]["A7"], mails=[dict(m, taskKu=iso(m["taskKu"]), tr=iso(m["tr"])) for m in mails.load()]), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     from collections import Counter
     print(len(out), "lessons", Counter(q["type"] for l in out for q in l["quiz"]), min(len(l["quiz"]) for l in out), max(len(l["quiz"]) for l in out))
 

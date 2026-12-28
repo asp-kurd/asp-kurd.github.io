@@ -5,7 +5,7 @@ import 'package:flutter/services.dart';
 import '../models.dart';
 import 'cast.dart';
 
-/// 📝 رستەیێن جهێ ڤالا یێن زێدە بۆ هەر قۆناغەکێ (assets/cloze.json)
+/// 📝 رستێن جهێ ڤالا یێن زێدە بۆ هەر قۆناغەکێ (assets/cloze.json)
 /// «Ich ___ gern Musik.» ➔ höre — و ژ قۆناغا ~٢٠ ڤە هندەک ب ٢ جهێن ڤالا: «Ich ___ um 7 Uhr ___.» ➔ stehe … auf
 class ClozeEntry {
   final ClozeInfo info;
@@ -38,7 +38,7 @@ Future<void> loadClozeBank() async {
 
 List<ClozeEntry> clozeBankFor(String unitId, AppLanguage target) => _bank[unitId]?[target.code] ?? const [];
 
-/// هەمی رستەیێن ڤی زمانی (بۆ دووبارەکرنا خەلەتیان)
+/// هەمی رستێن ڤی زمانی (بۆ دووبارەکرنا خەلەتیان)
 ClozeEntry? clozeForConcept(String conceptId, AppLanguage target) {
   for (final u in _bank.values) {
     for (final e in u[target.code] ?? const <ClozeEntry>[]) {
@@ -48,5 +48,5 @@ ClozeEntry? clozeForConcept(String conceptId, AppLanguage target) {
   return null;
 }
 
-/// رستا تەمام بۆ دەنگی — بێ (8:30) ل دویماهیێ
+/// رستا تەمام بۆ دەنگی — بێ (8:30) ل دووماهیێ
 String clozeSpeech(ClozeInfo z) => z.filled(z.answer).replaceAll(RegExp(r'\s*\([^)]*\)\s*$'), '').trim();

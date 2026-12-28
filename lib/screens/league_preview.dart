@@ -7,8 +7,8 @@ import '../ui.dart';
 import 'widgets/league_art.dart';
 import 'widgets/mascot.dart';
 
-/// 🏆 پێشبینینا لیگا هەفتانە (تنێ بۆ ئەدمینی — هێشتا بۆ فێرخوازان نینە)
-/// مەدال، نیشانێن باژێران، سەکۆ، چوارچووڤە، لیستا گرووپێ و ئاهەنگا شەمبیێ — هەمی ب کۆدی.
+/// 🏆 پێشبینینا لیگا حەفتیانە (تنێ بۆ ئەدمینی — هێشتا بۆ فێرخوازان نینە)
+/// مەدال، نیشانێن باژێڕان، سەکۆ، چوارچووڤە، لیستا گرووپێ و ئاهەنگا شەمبیێ — هەمی ب کۆدی.
 class LeaguePreviewScreen extends StatelessWidget {
   const LeaguePreviewScreen({super.key});
 
@@ -40,7 +40,7 @@ class LeaguePreviewScreen extends StatelessWidget {
             Medal(kind: MedalKind.bronze, size: 82),
           ]),
           const SizedBox(height: 22),
-          _h('🗺️ ئاستێن لیگێ: ڕێکا ئەلمانیا'),
+          _h('🗺️ ئاستێن لیگێ: رێکا ئەلمانیا'),
           Wrap(alignment: WrapAlignment.center, spacing: 14, runSpacing: 14, children: [
             for (var k = 0; k < leagueLevels.length; k++)
               Column(mainAxisSize: MainAxisSize.min, children: [
@@ -65,7 +65,7 @@ class LeaguePreviewScreen extends StatelessWidget {
               AvatarFrame(level: k, size: 64, child: Image(image: me.img('base'), fit: BoxFit.cover)),
           ]),
           const SizedBox(height: 22),
-          _h('📋 گرووپا هەفتێ (نموونە)'),
+          _h('📋 گرووپا حەفتیێ (نموونە)'),
           const _Board(),
           const SizedBox(height: 26),
           _h('👥 هەڤال و تیم (پلان)'),
@@ -81,7 +81,7 @@ class LeaguePreviewScreen extends StatelessWidget {
       );
 }
 
-/// 📋 لیستا گرووپێ: ٣ یێن ئێکێ ⬆️ · ٢ یێن دوماهیێ ⬇️
+/// 📋 لیستا گرووپێ: ٣ یێن ئێکێ ⬆️ · ٢ یێن دووماهیێ ⬇️
 class _Board extends StatelessWidget {
   const _Board();
 
@@ -103,15 +103,15 @@ class _Board extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                const Text('لیگا ئەستەنبوڵێ', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
-                Text('⏳ ٢ ڕۆژ و ٥ دەمژمێر مان', style: TextStyle(color: AppColors.fg60, fontSize: 12)),
+                const Text('لیگا ئەستەنبولێ', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16)),
+                Text('⏳ ٢ رۆژ و ٥ دەمژمێر مان', style: TextStyle(color: AppColors.fg60, fontSize: 12)),
               ]),
             ),
           ]),
         ),
         for (var k = 0; k < rows.length; k++) ...[
-          if (k == 3) _zone('⬆️ ٣ یێن ئێکێ دچنە ڤیەنا', AppColors.green),
-          if (k == 8) _zone('⬇️ ٢ یێن دوماهیێ دزڤڕنە هەولێرێ', AppColors.red),
+          if (k == 3) _zone('⬆️ ٣ یێن ئێکێ دچنە ڤیەننا', AppColors.green),
+          if (k == 8) _zone('⬇️ ٢ یێن دووماهیێ دزڤڕنە هەولێرێ', AppColors.red),
           Container(
             color: k == 4 ? AppColors.accent.withValues(alpha: 0.12) : null,
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
@@ -142,7 +142,7 @@ class _Board extends StatelessWidget {
       );
 }
 
-/// 👥 پلانا هەڤالان و تیمان: کۆدا ڤەخواندنێ، لیستا هەڤالان یا هەفتێ، تیمەکا ٣–٥ کەسی کو XP پێکڤە کۆم دکەن
+/// 👥 پلانا هەڤالان و تیمان: کۆدا ڤەخواندنێ، لیستا هەڤالان یا حەفتیێ، تیمەکا ٣–٥ کەسی کو XP پێکڤە کۆم دکەن
 class _FriendsPlan extends StatelessWidget {
   const _FriendsPlan();
 
@@ -182,7 +182,7 @@ class _FriendsPlan extends StatelessWidget {
           ),
           const SizedBox(width: 10),
           Column(children: [
-            _pill('🔗 لینک بنێرە', AppColors.green),
+            _pill('🔗 لینکی بهنێرە', AppColors.green),
             const SizedBox(height: 6),
             _pill('📷 QR', AppColors.blue),
           ]),
@@ -193,7 +193,7 @@ class _FriendsPlan extends StatelessWidget {
       ])),
       // ٢. لیستا هەڤالان
       card(Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        sub('٢. هەڤالێن من — ڤێ هەفتێ'),
+        sub('٢. هەڤالێن من — ڤێ حەفتیێ'),
         for (var k = 0; k < friends.length; k++)
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 5),
@@ -204,7 +204,7 @@ class _FriendsPlan extends StatelessWidget {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(k == 1 ? '${friends[k].$1.name} (تو)' : friends[k].$1.name, style: const TextStyle(fontWeight: FontWeight.bold)),
-                  Text('🔥 ${friends[k].$3} ڕۆژ', style: TextStyle(color: AppColors.fg54, fontSize: 12)),
+                  Text('🔥 ${friends[k].$3} رۆژ', style: TextStyle(color: AppColors.fg54, fontSize: 12)),
                 ]),
               ),
               Text('${friends[k].$2} XP', textDirection: TextDirection.ltr, style: TextStyle(color: AppColors.goldText, fontWeight: FontWeight.bold)),
@@ -213,7 +213,7 @@ class _FriendsPlan extends StatelessWidget {
             ]),
           ),
         const SizedBox(height: 6),
-        Text('👋 = هاندان بنێرە ("وەرە، ئەڤرۆ دەرسا خۆ بخوینە!")', style: TextStyle(color: AppColors.fg60, fontSize: 13)),
+        Text('👋 = هاندانێ بهنێرە ("وەرە، ئەڤرۆ وانەیا خۆ بخوینە!")', style: TextStyle(color: AppColors.fg60, fontSize: 13)),
       ])),
       // ٣. تیم
       card(Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -240,22 +240,22 @@ class _FriendsPlan extends StatelessWidget {
         const SizedBox(height: 6),
         Row(children: [
           Expanded(child: Text('$teamXp / $goal XP', textDirection: TextDirection.ltr, textAlign: TextAlign.right, style: const TextStyle(fontWeight: FontWeight.bold))),
-          const Text('🎁 سندوقا تیمێ'),
+          const Text('🎁 سندووقا تیمێ'),
         ]),
         const SizedBox(height: 8),
-        Text('تیم ٣–٥ کەسن. XP یا هەمییان پێکڤە کۆم دبیت. ئەگەر تیم گەهشتە ئارمانجا هەفتێ ➔ هەر ئێک سندوقەکێ وەردگریت.',
+        Text('تیم ٣–٥ کەسن. XP یا هەمییان پێکڤە کۆم دبیت. ئەگەر تیم گەهشتە ئارمانجا حەفتیێ ➔ هەر ئێک سندووقەکێ وەردگریت.',
             style: TextStyle(color: AppColors.fg60, fontSize: 13)),
       ])),
       // ٤. پلان
       card(Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         sub('📝 پلان چاوا کار دکەت'),
         for (final t in const [
-          '🏆 لیگ: گرووپێن ١٠–٣٠ کەسی (ل دویڤ ژمارا فێرخوازان)، هەر دووشەمبی ژ نوو دەست پێ دکەت.',
-          '⬆️⬇️ ٣ یێن ئێکێ دچنە ئاستێ پاشتر، ٢ یێن دوماهیێ دزڤڕن. ئەوێن ٠ XP ناکەڤنە گرووپێ.',
-          '👥 هەڤال: ب کۆد/لینک/QR. لیستا هەڤالان ب XP یا هەفتێ، و هاندان (👋).',
-          '🦅 تیم: ٣–٥ هەڤال، ئارمانجا هەفتێ پێکڤە، خەلاتێ پێکڤە. کەس ناهێتە دەرێخستن ژبەر کێم خواندنێ.',
+          '🏆 لیگ: گرووپێن ١٠–٣٠ کەسی (ل دویف ژمارا فێرخوازان)، هەر دووشەمبی ژ نوو دەستپێدکەت.',
+          '⬆️⬇️ ٣ یێن ئێکێ دچنە ئاستێ پاشتر، ٢ یێن دووماهیێ دزڤڕن. ئەوێن ٠ XP ناکەڤنە گرووپێ.',
+          '👥 هەڤال: ب کۆد/لینک/QR. لیستا هەڤالان ب XP یا حەفتیێ، و هاندان (👋).',
+          '🦅 تیم: ٣–٥ هەڤال، ئارمانجا حەفتیێ پێکڤە، خەلاتێ پێکڤە. کەس ناهێتە دەرێخستن ژبەر کێم خواندنێ.',
           '🔒 ناڤ تنێ ناڤێ پرۆفایلێ و کاراکتەرە — نە ژمارا تەلەفۆنێ نە ئیمەیل.',
-          '⚙️ بۆ ڤەکرنا ڕاستەقینە: خشتەیێن نوو ل Supabase (پێدڤی ب ڕەزامەندیا تە یە).',
+          '⚙️ بۆ ڤەکرنا راستەقینە: خشتەیێن نوو ل Supabase (پێدڤی ب رەزامەندیا تە یە).',
         ])
           Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(t, style: const TextStyle(fontSize: 14, height: 1.5))),
       ])),
@@ -269,7 +269,7 @@ class _FriendsPlan extends StatelessWidget {
       );
 }
 
-/// 🎉 ئاهەنگا شەمبیێ: تاری ➔ ڕۆناهی ➔ سەکۆ ➔ مەدال دکەڤیت ➔ کۆنفێتی ➔ کوین ➔ ئاستێ نوو
+/// 🎉 ئاهەنگا شەمبیێ: تاری ➔ رۆناهی ➔ سەکۆ ➔ مەدال دکەڤیت ➔ کۆنفێتی ➔ کوین ➔ ئاستێ نوو
 class LeagueCeremony extends StatefulWidget {
   const LeagueCeremony({super.key});
 
@@ -324,7 +324,7 @@ class _LeagueCeremonyState extends State<LeagueCeremony> with SingleTickerProvid
             return Material(
               color: Colors.black.withValues(alpha: 0.92 * dark),
               child: Stack(children: [
-                // 🔦 ڕۆناهیا ژ سەری
+                // 🔦 رۆناهیا ژ سەری
                 Positioned.fill(
                   child: Opacity(
                     opacity: spot,
@@ -341,7 +341,7 @@ class _LeagueCeremonyState extends State<LeagueCeremony> with SingleTickerProvid
                     const SizedBox(height: 16),
                     Opacity(
                       opacity: spot,
-                      child: const Text('🏆 ئەنجامێن هەفتێ', style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w900)),
+                      child: const Text('🏆 ئەنجامێن حەفتیێ', style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w900)),
                     ),
                     const SizedBox(height: 10),
                     // 🥇 مەدال دکەڤیت

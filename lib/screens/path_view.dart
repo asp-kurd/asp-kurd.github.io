@@ -735,7 +735,7 @@ void startPathLesson(BuildContext context, PathLesson l) {
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 22, 20, 26),
           child: Column(mainAxisSize: MainAxisSize.min, children: [
-            Text(tr(n, 'تە ئەڤ وانە ب دوماهی نەئینایە', 'Du hast diese Lektion nicht beendet', 'You didn’t finish this lesson'),
+            Text(tr(n, 'تە ئەڤ وانە ب دووماهی نەئینایە', 'Du hast diese Lektion nicht beendet', 'You didn’t finish this lesson'),
                 style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: AppColors.fg)),
             const SizedBox(height: 14),
             ClipRRect(
@@ -819,7 +819,7 @@ List<Widget> buildPathItems(BuildContext context, {required GlobalKey currentKey
       out.add(const SizedBox(height: 12));
     }
   }
-  // 🔒 بەشێ داهاتی: دیار نابیت هەتا بەشێ نوکە ب دوماهی بهێت — تنێ ئەڤ کارتە
+  // 🔒 بەشێ داهاتی: دیار نابیت هەتا بەشێ نوکە ب دووماهی بهێت — تنێ ئەڤ کارتە
   if (only == null) {
     final a = p.activeSection, nx = p.nextSection;
     if (a != null && nx != null) out.add(_NextSectionCard(a, nx));
@@ -864,7 +864,7 @@ class _FinishedChip extends StatelessWidget {
   }
 }
 
-/// 🔒 کارتا بەشێ داهاتی ل دوماهیا بەشێ نوکە
+/// 🔒 کارتا بەشێ داهاتی ل دووماهیا بەشێ نوکە
 class _NextSectionCard extends StatelessWidget {
   final PathSection cur, next;
   const _NextSectionCard(this.cur, this.next);
@@ -900,10 +900,10 @@ class _NextSectionCard extends StatelessWidget {
         const SizedBox(height: 6),
         Text(
           next.comingSoon
-              ? tr(n, '🔒 زوو دێ ئێت', '🔒 Bald verfügbar', '🔒 Coming soon')
+              ? tr(n, '🔒 زوو دێ هێت', '🔒 Bald verfügbar', '🔒 Coming soon')
               : tr(
                   n,
-                  'دەمێ تو هەمی قۆناغێن «${cur.title(n)}» ب دوماهی بینی، «${next.title(n)}» بۆ تە ڤەدبیت و «${cur.title(n)}» دچیتە د پرۆفایلا تە دا.',
+                  'دەمێ تو هەمی قۆناغێن «${cur.title(n)}» ب دووماهی بینی، «${next.title(n)}» بۆ تە ڤەدبیت و «${cur.title(n)}» دچیتە د پرۆفایلا تە دا.',
                   'Wenn du alle Stufen von „${cur.title(n)}“ geschafft hast, öffnet sich „${next.title(n)}“ und „${cur.title(n)}“ wandert in dein Profil.',
                   'Finish every stage of “${cur.title(n)}” to open “${next.title(n)}”. “${cur.title(n)}” then moves to your profile.'),
           textAlign: TextAlign.center,
@@ -1032,11 +1032,11 @@ class _StageGrid extends StatelessWidget {
 
   List<_Item> _items() {
     final items = [for (final l in st.lessons) _Item(_Kind.lesson, l)];
-    // 🔁 بازنا دووبارەکرنێ: د ناڤەراستا قۆناغێ دا (ژ قۆناغا دووێ ڤە)
+    // 🔁 بازنا دووبارەکرنێ: د ناڤەڕاستا قۆناغێ دا (ژ قۆناغا دووێ ڤە)
     if (st.section > 0 && pathStages.any((x) => x.gIndex < st.gIndex && x.section > 0)) {
       items.insert((st.lessons.length / 2).ceil(), const _Item(_Kind.review));
     }
-    // 🏁 بازنا ئەزموونێ: دوماهیا قۆناغێ
+    // 🏁 بازنا ئەزموونێ: دووماهیا قۆناغێ
     if (st.section > 0) items.add(const _Item(_Kind.exam));
     return items;
   }
@@ -1098,7 +1098,7 @@ class _StageGrid extends StatelessWidget {
         final ox = i.isEven == rtl ? 0.17 : 0.83; // لایێ دی
         final y = cy(i);
         if (i == curIdx && unlocked) {
-          // وانەیا ئێکێ: جهـ مەزنە ➔ کاراکتەرێ مەزن؛ یان د ناڤبەرا دوو گرێیان دا یێ بچووکتر
+          // وانەیا ئێکێ: جه مەزنە ➔ کاراکتەرێ مەزن؛ یان د ناڤبەرا دوو گرێیان دا یێ بچووکتر
           final hh = size * (i == 0 ? 0.98 : 0.66);
           final x = i == 0 ? w * ox : (ox < 0.5 ? hh * 0.34 : w - hh * 0.34);
           children.add(Positioned(
@@ -1508,7 +1508,7 @@ class _LinkPainter extends CustomPainter {
 void _lockedTip(BuildContext context, AppLanguage n, {bool exam = false}) {
   ScaffoldMessenger.of(context).showSnackBar(SnackBar(
       content: Text(exam
-          ? tr(n, 'پێشی هەمی وانەیێن ڤێ قۆناغێ تەمام بکە، پاشان ئەزموون ڤەدبیت 🔒', 'Erst alle Lektionen dieser Stufe 🔒',
+          ? tr(n, 'پێشی هەمی وانەیێن ڤێ قۆناغێ تەمام بکە، پاشی ئەزموون ڤەدبیت 🔒', 'Erst alle Lektionen dieser Stufe 🔒',
               'Finish all lessons of this stage first 🔒')
           : tr(n, 'پێشی وانەیێن بەری ڤێ تەمام بکە 🔒', 'Erst die Lektionen davor 🔒', 'Finish the lessons before first 🔒'))));
 }
@@ -1534,7 +1534,7 @@ void _openReview(BuildContext context, PathStage st) {
   );
 }
 
-/// 🏁 ئەزموونا قۆناغێ (یان ئەزموونا وانێ ل دوماهیا وانەکا پەرتووکێ)
+/// 🏁 ئەزموونا قۆناغێ (یان ئەزموونا وانێ ل دووماهیا وانەکا پەرتووکێ)
 void _openExam(BuildContext context, PathStage st, LektionInfo? lek) {
   final p = ProgressService.instance;
   if (lek != null) {
@@ -1594,7 +1594,7 @@ void _tapLesson(BuildContext context, PathLesson l) {
           title: Text(tr(n, '⤴️ بازدان بۆ قۆناغا ${kuNum(st.no)}؟', '⤴️ Zu Stufe ${st.no} springen?', '⤴️ Jump to stage ${st.no}?')),
           content: Text(tr(
               n,
-              'ئەگەر تو ڤان بابەتان دزانی، دشێی ژ ڤێرێ دەست پێبکەی. بەلێ تێبینی: پشتی دەستپێکرنێ، دڤێت هەمی وانەیێن ڤێ قۆناغێ تەمام بکەی (هەتا ئەگەر ئێک ژی مابیت).',
+              'ئەگەر تو ڤان بابەتان دزانی، دشێی ژ ڤێرێ دەستپێبکەی. بەلێ تێبینی: پشتی دەستپێکرنێ، دڤێت هەمی وانەیێن ڤێ قۆناغێ تەمام بکەی (هەتا ئەگەر ئێک ژی مابیت).',
               'Wenn du das schon kannst, starte hier. Aber: Einmal begonnen, musst du alle Lektionen dieser Stufe abschließen.',
               'If you already know this, start here. Once started, you must finish all lessons of this stage.')),
           actions: [
@@ -1693,7 +1693,7 @@ class _SectionHeader extends StatelessWidget {
             Text('${sec.title(n)}${gold ? '  👑' : ''}', style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w900)),
             const SizedBox(height: 8),
             if (sec.comingSoon)
-              Text(tr(n, '🔒 زوو دێ ئێت', '🔒 Bald verfügbar', '🔒 Coming soon'),
+              Text(tr(n, '🔒 زوو دێ هێت', '🔒 Bald verfügbar', '🔒 Coming soon'),
                   style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold))
             else ...[
               ClipRRect(
@@ -1905,7 +1905,7 @@ class _ShinePainter extends CustomPainter {
   _ShinePainter(this.t);
   @override
   void paint(Canvas canvas, Size size) {
-    // تیشکا خوار ب سەر دا دچیت (ل ٤٥٪ ێ دەمی، پاشان بێهنڤەدان)
+    // تیشکا خوار ب سەر دا دچیت (ل ٤٥٪ ێ دەمی، پاشی بێهنڤەدان)
     final k = (t / 0.45).clamp(0.0, 1.0);
     if (k < 1) {
       final x = -size.width * 0.4 + k * size.width * 1.8;

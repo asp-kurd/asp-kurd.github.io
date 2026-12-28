@@ -3,7 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../ui.dart';
 
-/// 🌗 ڕووکار: تاری / رۆهن / سۆر / پەمبەیی / وەکی مۆبایلێ
+/// 🌗 رووکار: تاری / رۆهن / سۆر / پەمبەیی / وەکی مۆبایلێ
 class ThemeController extends ChangeNotifier with WidgetsBindingObserver {
   ThemeController._();
   static final instance = ThemeController._();

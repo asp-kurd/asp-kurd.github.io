@@ -13,7 +13,7 @@ import 'cast.dart';
 List<LessonUnit> _allUnits = [];
 int _bundledVersion = 0;
 
-/// قۆناغێن زمانێ هەلبژارتی (ئەلفوبێیا کوردی بۆ فێربوونا ئەلمانی نائێت، و هوسا)
+/// قۆناغێن زمانێ هەلبژارتی (ئەلفوبێیا کوردی بۆ فێربوونا ئەلمانی ناهێت، و هوسا)
 List<LessonUnit> get appCurriculum => _visible();
 List<WordConcept> get allConcepts {
   _visible(); // دڤێت لیست یا نوو بیت (نە بەری هەلبژارتنا زمانی)
@@ -101,7 +101,7 @@ Future<void> loadCurriculum([String? override]) async {
   _bundledVersion = ((jsonDecode(bundled) as Map)['version'] as num?)?.toInt() ?? 0;
   if (override != null) {
     try {
-      // ناڤەرۆکا ئەدمینی یا کەڤن (بەری نوویکرنا ئەپێ) نابیت یا نوو بشێلیت
+      // ناڤەرۆکا ئەدمینی یا کەڤن (بەری نویکرنا ئەپێ) نابیت یا نوو بشێلیت
       _parse(CastStore.text(override), minVersion: _bundledVersion);
       return;
     } catch (_) {

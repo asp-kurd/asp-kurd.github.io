@@ -96,9 +96,9 @@ const _palette = <Color>[
   Color(0xFFC9A227), // زەردێ گەنمی
   Color(0xFF5C7FC4), // شینێ ئێڤاری
   Color(0xFF7FA650), // کەسکێ زەیتوونی
-  Color(0xFFCB6F9E), // پەمەیی
+  Color(0xFFCB6F9E), // پەمبەیی
   Color(0xFF4F9FC0), // شینێ ئاڤێ
-  Color(0xFFB7794A), // قاوەیی
+  Color(0xFFB7794A), // قەهوەیی
 ];
 
 String? _cacheKey;
@@ -221,14 +221,14 @@ List<PathSection> _build() {
   return _sections;
 }
 
-/// پەیڤێن Lektionەکێ ب [k] پشکان دابەش دکەت — هەولددەت ل سەر سنوورێ قۆناغێن کەڤن ببڕیت
+/// پەیڤێن Lektionەکێ ب [k] پشکان دابەش دکەت — هەولددەت ل سەر سنۆرێ قۆناغێن کەڤن ببڕیت
 List<List<(LessonUnit, WordConcept)>> _split(List<(LessonUnit, WordConcept)> items, int k) {
   if (k <= 1) return [items];
   final n = items.length;
   final cuts = <int>[0];
   for (var i = 1; i < k; i++) {
     var c = (i * n / k).round();
-    // نێزیکی سنوورێ unitێ؟ ➔ ل وێرێ ببڕە
+    // نێزیکی سنۆرێ unitێ؟ ➔ ل وێرێ ببڕە
     for (var d = 0; d <= 1; d++) {
       if (c - d > cuts.last && c - d < n && items[c - d].$1 != items[c - d - 1].$1) {
         c = c - d;
@@ -307,7 +307,7 @@ List<int> stageShapes(String sid, int n) {
     pool[i] = pool[j];
     pool[j] = t;
   }
-  // دوو شێوێن مەزن (٥/٦) ل دویڤ ئێک نەبن ئەگەر ب کار بێت
+  // دوو شێوێن مەزن (٥/٦) ل دویف ئێک نەبن ئەگەر ب کار بێت
   for (var i = 1; i < pool.length; i++) {
     if (pool[i] >= 5 && pool[i - 1] >= 5) {
       final k = pool.indexWhere((x) => x < 5, i + 1);
@@ -328,7 +328,7 @@ int stageNumber(PathStage s) => s.section == 0 ? 0 : pathStages.where((x) => x.s
 /// 👤 کۆرسا تایبەت یا جهێناڤان: کۆرسا سێیێ د وانێن ٤+ کۆرسی دا
 bool isPronounCourse(PathLesson l, int c) => !l.isAlphabet && l.courses >= 4 && c == 2;
 
-/// پەیڤێن کۆرسێ [c] ژ وانەیا [l]: کۆرسا ئێکێ = پەیڤێن نوو؛ پاشان تێکەل دگەل دووبارەکرنێ
+/// پەیڤێن کۆرسێ [c] ژ وانەیا [l]: کۆرسا ئێکێ = پەیڤێن نوو؛ پاشی تێکەل دگەل دووبارەکرنێ
 List<WordConcept> courseConcepts(PathLesson l, int c, {bool hard = false}) {
   // 🔁 دووبارەکرنا زیرەک: پەیڤێن لاواز و یێن دەمێ وان هاتی ل پێشیێ، ژ وانەیێن بەرێ
   final p = ProgressService.instance;

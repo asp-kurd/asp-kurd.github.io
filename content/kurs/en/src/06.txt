@@ -3,7 +3,7 @@
 == هەڤال یان فەرمی؟ | Informal or formal?
 t پشک; هەڤال; فەرمی
  سلاڤ; Hi Avin, / Hello Zana,; Dear Mr{~.} Brown, / Dear Ms{~.} Hill,
- ناڤ نەیێ زانینە; Hi everyone,; Dear Sir or Madam,
+ ناڤ نەهاتییە زانین; Hi everyone,; Dear Sir or Madam,
  سوپاس; Thanks!; Thank you very much.
  دووماهی; See you soon, / Love,; {Kind regards, / Yours sincerely,~Best regards, / Sincerely,}
 ! د ئیمەیلا فەرمی دا کورتکرن نابیت: I am، نە I'm. I would like، نە I'd like.
@@ -45,22 +45,22 @@ x ord I|have|to|see|a|doctor|. | دڤێت ئەز سەرەدانا دکتۆری �
 wr نامەیەکێ بۆ هەڤالێ خۆ بنڤیسە: شەمبی دێ بچیە سینەمایێ، دەمژمێر ٧. بپرسە کا دهێت. (٢٥ پەیڤ) = Hi Metin,#I'm going to the {cinema~movies} on Saturday at seven o'clock. Do you want to come? We can meet at the station.#See you soon,#…
 
 # 37 | Comparing Things | مەزنتر، باشترین | think
-> تشتان پێکڤە هەڤبەر بکەی: bigger than؛ یێ هەرە مەزن بێژی: the biggest
+> تشتان پێکڤە بەراورد بکەی: bigger than؛ یێ هەرە مەزن بێژی: the biggest
 == er- یان more؟ | Comparatives
-t جۆر; رەوش; هەڤبەرکرن; رامان
+t جۆر; رەوش; بەراوردکرن; رامان
  کورت; cheap; cheap**er**; هەرزانتر
  ب e; nice; nice**r**; جوانتر، خۆشتر
  دەنگدار + ئێک پیت; big; big**ger**; مەزنتر
  ب y; easy; eas**ier**; ب ساناهیتر
  درێژ; expensive; **more** expensive; گرانتر
 b My car|*is|bigger than|your car. = ترومبێلا من ژ یا تە مەزنترە.
-s Duhok is smaller than Erbil. | دهۆک ژ هەولێرێ بچویکترە.
+s Duhok is smaller than Erbil. | دهۆک ژ هەولێرێ بچووکترە.
 s English is easier than German! | ئینگلیزی ژ ئەلمانی ب ساناهیترە!
 s This hotel is more expensive than that one. | ئەڤ هۆتێلە ژ یێ دی گرانترە.
 ! ئێک ژ وان: er یان more، نە هەردوو. نەبێژە more bigger.
 r «ژ» یا کوردی = than. نە then (پاشی)!
 == یێن تایبەت | Irregular
-t رەوش; هەڤبەرکرن; یێ هەرە …; رامان
+t رەوش; بەراوردکرن; یێ هەرە …; رامان
  good; better; the best; باش، باشتر، باشترین
  bad; worse; the worst; خراب، خرابتر، خرابترین
  far; further; the furthest; دوور، دوورتر، دوورترین
@@ -71,9 +71,9 @@ t رەوش; یێ هەرە …; رامان
  big; the big**gest**; یێ هەرە مەزن
  easy; the eas**iest**; یێ هەرە ب ساناهی
  expensive; the **most** expensive; یێ هەرە گران
-s Who's the tallest in your family? – My brother. | د خێزانا تە دا کی ژ هەمییان درێژترە؟ – برایێ من.
+s Who's the tallest in your family? – My brother. | د مالباتا تە دا کی ژ هەمییان درێژترە؟ – برایێ من.
 s This is the best restaurant in the city. | ئەڤە باشترین رێستۆرانا باژێڕییە.
-s What's the most beautiful place in Kurdistan? | جوانترین جهـ ل کوردستانێ کیژە؟
+s What's the most beautiful place in Kurdistan? | جوانترین جه ل کوردستانێ کیژە؟
 == وەکی ئێک | as … as
 s My sister is as tall as me. | خویشکا من وەکی من درێژە.
 s The bus isn't as fast as the train. | پاس وەکی شەمەندەفەرێ ب لەز نینە.
@@ -93,7 +93,7 @@ x gap This is the ___ day of my life! (good) = best
 x gap Today is ___ than yesterday. (hot) = hotter
 x gap It's the ___ expensive car. = most
 x match better=باشتر; worse=خرابتر; the best=باشترین; bigger=مەزنتر
-x ord My|house|is|smaller|than|your|house|. | خانیێ من ژ یێ تە بچویکترە.
+x ord My|house|is|smaller|than|your|house|. | خانیێ من ژ یێ تە بچووکترە.
 x ord This|is|the|best|restaurant|. | ئەڤە باشترین رێستۆرانە.
 x de دهۆک ژ زاخۆ مەزنترە. = Duhok is bigger than Zakho.
 x de قەهوە ژ چایێ گرانترە. = Coffee is more expensive than tea.
@@ -140,10 +140,10 @@ t نوکە; بۆری; رامان; نموونە
 t دەم; رامان
  yesterday; دوهی
  last night / last week; دوهی شەڤ / حەفتیا بۆری
- two days ago; بەری دو رۆژان
+ two days ago; بەری دوو رۆژان
  in 2020; ل سالا ٢٠٢٠ێ
 == پێکڤە بخوینە | Reading
-z Last Friday was a great day! In the morning I met my friend Zana and we went to the mountains. The weather was warm and sunny. We had lunch near a small lake and I took a lot of photos. In the evening we were very tired, so we watched a {film~movie} at home. I didn't do my homework, but I was very happy! | ئەینیا بۆری رۆژەکا گەلەک خۆش بوو! سپێدێ من هەڤالێ خۆ زانا دیت و ئەم چووینە چیای. کەش گەرم و رۆژ بوو. مە ل نێزیکی گۆلەکا بچویک فراڤین خوار و من گەلەک وێنە گرتن. ئێڤاری ئەم گەلەک ماندی بووین، لەوما مە ل مالێ فیلمەک سەحکر. من ئەرکێ مالێ نەکر، بەلێ ئەز گەلەک یێ کەیفخۆش بووم!
+z Last Friday was a great day! In the morning I met my friend Zana and we went to the mountains. The weather was warm and sunny. We had lunch near a small lake and I took a lot of photos. In the evening we were very tired, so we watched a {film~movie} at home. I didn't do my homework, but I was very happy! | ئەینیا بۆری رۆژەکا گەلەک خۆش بوو! سپێدێ من هەڤالێ خۆ زانا دیت و ئەم چووینە چیای. کەش گەرم بوو و رۆژ یا دەرکەفتی بوو. مە ل نێزیکی گۆلەکا بچووک فراڤین خوار و من گەلەک وێنە گرتن. ئێڤاری ئەم گەلەک ماندی بووین، لەوما مە ل مالێ فیلمەک سەحکر. من ئەرکێ مالێ نەکر، بەلێ ئەز گەلەک یێ کەیفخۆش بووم!
 x sel I ___ at home yesterday. | am | were | *was
 x sel They ___ to the park last week. | go | *went | gone
 x sel Did you ___ a good weekend? | had | *have | has
@@ -173,12 +173,12 @@ t کەس; نموونە; رامان
 s What are you going to do tomorrow? | تو سوبەهی دێ چ کەی؟
 s I'm going to learn English every day. | ئەز دێ هەر رۆژ فێری ئینگلیزی بم.
 s They're going to buy a house next year. | ئەو سالا بهێت دێ خانیەکی کڕن.
-! دگەل go پتریا جاران دو جاران ناهێتە گۆتن: I'm going to the {cinema~movies} tomorrow. (نە going to go، هەرچەندە دروستە.)
+! دگەل go پتریا جاران دوو جاران ناهێتە گۆتن: I'm going to the {cinema~movies} tomorrow. (نە going to go، هەرچەندە دروستە.)
 == will: نوکە بڕیار دا | Quick decisions and promises
 s I'm cold. – I'll close the window. | من سارە. – ئەز دێ پەنجەرێ گرم.
 s Don't worry, I'll help you. | خەما نەخۆ، ئەز دێ هاریکاریا تە کەم.
 s I'll call you later. | ئەز پاشی دێ تەلەفۆنێ بۆ تە کەم.
-s I think it'll rain tomorrow. | هزر دکەم سوبەهی دێ باران بارێت.
+s I think it'll rain tomorrow. | هزر دکەم سوبەهی دێ باران باریت.
 t going to; will
  پلانا بەری نوکە; بڕیارا نوکە، سۆز، هزر
  I'm going to visit Avin on Friday.; Oh, Avin is {ill~sick}? I'll visit her!
@@ -187,13 +187,13 @@ r will بۆ هەمی کەسان ئێکە: I will, she will, they will. کورت:
 t پەیڤ; رامان
  tomorrow; سوبەهی
  next week / month / year; حەفتیا / هەیڤا / سالا بهێت
- in two days; پشتی دو رۆژان
+ in two days; پشتی دوو رۆژان
  soon; د نێزیک دا
  one day; رۆژەکێ
 d
  Avin: What are you going to do next summer, Poya? | هاڤینا بهێت تو دێ چ کەی، پۆیا؟
  Poya: We're going to travel to {Scotland~California}! I have the tickets. | ئەم دێ گەشتێ کەینە {سکۆتلاندێ~کالیفۆرنیایێ}! بلیت ل دەف من هەنە.
- Avin: Really? That's wonderful! I'll buy a new suitcase. | ب راستی؟ گەلەک خۆشە! ئەز دێ چانتەیەکێ گەشتێ یێ نوو کڕم.
+ Avin: Really? That's wonderful! I'll buy a new suitcase. | ب راستی؟ گەلەک خۆشە! ئەز دێ جانتایەکا گەشتێ یا نوو کڕم.
  Poya: And I'll take a lot of photos. | و ئەز دێ گەلەک وێنەیان گرم.
  Avin: I think it'll be a great {holiday~vacation}! | هزر دکەم دێ بێهنڤەدانەکا گەلەک خۆش بیت!
 i د ئاخفتنا بلەز دا going to وەکی «gonna» دهێتە خواندن: I'm gonna go. بهیستن گرنگە، بەلێ د نڤیسینا فەرمی دا ب کار نەئینە.
@@ -206,7 +206,7 @@ x gap What ___ you going to do? = are
 x gap Don't worry, I ___ help you. (دێ) = will
 x gap See you ___ week! (بهێت) = next
 x gap I think it ___ snow tomorrow. (دێ) = will
-x match tomorrow=سوبەهی; soon=د نێزیک دا; next year=سالا بهێت; in two days=پشتی دو رۆژان
+x match tomorrow=سوبەهی; soon=د نێزیک دا; next year=سالا بهێت; in two days=پشتی دوو رۆژان
 x ord I'm|going|to|learn|English|. | ئەز دێ فێری ئینگلیزی بم.
 x ord What|are|you|going|to|do|tomorrow|? | تو سوبەهی دێ چ کەی؟
 x de ئەم دێ خوارنێ چێکەین. (پلان) = We're going to cook. / We are going to cook.
@@ -216,7 +216,7 @@ x de ئەز دێ هاریکاریا تە کەم. (نوکە بڕیار) = I'll he
 > ئەزموونەکا نموونەیی ب هەر چار بەشان تەمام بکەی: گوهداری، خواندن، نڤیسین، ئاخفتن
 p ئەڤ ئەزموونە وەکی یێن راستییە: چار بەش، هەر بەشەک ٢٥ خال. بۆ سەرکەفتنێ **٦٠ ژ ١٠٠** پێدڤینە. دەمێ خۆ بگرە و سەحکە بەرسڤان بتنێ پشتی تەمامبوونێ!
 == بەشێ ١: گوهداری (٢٥ خال، ٥ بۆ هەر ئێکێ) | Listening
-p QR سکان بکە و دو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
+p QR سکان بکە و دوو جاران گوهداری بکە. پاشی بەرسڤێ هەلبژێرە.
 h Good morning. The train to {Oxford~Boston} leaves at ten twenty from platform seven.
 h Hi Safin, this is Metin. Let's meet on Saturday at three o'clock at the station. Bye!
 h Hello, this is Doctor Hill's office. Your appointment isn't on Monday. It's on Wednesday at nine o'clock.
@@ -237,7 +237,7 @@ x sel 8. The {flat~apartment} has three bedrooms. | true | *false
 x sel 9. Sarah's birthday is on Saturday. | *true | false
 x sel 10. Tom should bring a cake. | true | *false
 == بەشێ ٣: نڤیسین (٢٥ خال) | Writing
-p ئیمەیلەکێ بۆ هۆتێلا City Hotel بنڤیسە (نێزیکی ٣٠ پەیڤان). هەر سێ خالان بنڤیسە: ١) تو ئەینیێ دەمژمێر ٧ێ ئێڤاری دگەهی. ٢) تە ژوورەکا دو کەسی دگەل تێشتێ دڤێت. ٣) بهای بپرسە.
+p ئیمەیلەکێ بۆ هۆتێلا City Hotel بنڤیسە (نێزیکی ٣٠ پەیڤان). هەر سێ خالان بنڤیسە: ١) تو ئەینیێ دەمژمێر ٧ێ ئێڤاری دگەهی. ٢) تە ژوورەکا دوو کەسی دگەل تێشتێ دڤێت. ٣) بهای بپرسە.
 wr نامەیا خۆ ل ڤێرێ بنڤیسە: = Dear Sir or Madam,#I am going to arrive on Friday at 7 pm. I would like a double room with breakfast, please. How much is the room per night?#Thank you very much.#{Kind regards~Best regards},#…
 t خالدان; خال
  هەر سێ خال هاتینە نڤیسین; ٣ × ٥ = ١٥

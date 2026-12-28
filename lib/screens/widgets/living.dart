@@ -8,7 +8,7 @@ import 'package:flutter/scheduler.dart';
 import 'mascot.dart';
 
 // 🎭 کاراکتەرێن زیندی: وێنە ل سەر تۆڕەکا نەرم (mesh) دهێنە کێشان و ب «سپرینگ»ان دلڤن —
-// سەر دزڤڕیت و خوار دبیت، سینگ بێهنێ ددەت، پرچ ل دویڤ دهێت، دەڤ و چاڤ ب نەرمی دگوهۆڕن.
+// سەر دزڤڕیت و خوار دبیت، سینگ بێهنێ ددەت، پرچ ل دویف دهێت، دەڤ و چاڤ ب نەرمی دگوهۆڕن.
 
 double _ss(double a, double b, double v) {
   final t = ((v - a) / (b - a)).clamp(0.0, 1.0);
@@ -294,7 +294,7 @@ class _LivePainter extends CustomPainter {
     if (rig.mix >= 1 || from == null || from == base) {
       pose(base);
     } else {
-      // گوهۆڕینەکا نەرم د ناڤبەرا دو حالەتان دا (بێ رۆنبوون)
+      // گوهۆڕینەکا نەرم د ناڤبەرا دوو حالەتان دا (بێ رۆنبوون)
       final k = _ss(0, 1, rig.mix);
       canvas.saveLayer(null, Paint());
       one(from, 1 - k);

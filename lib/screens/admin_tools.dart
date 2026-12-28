@@ -217,7 +217,7 @@ class _LearnerInsightsState extends State<LearnerInsights> {
             padding: EdgeInsets.all(12),
             child: Text('⚠️ خەلەتیێن ڤی فێرخوازی ناهێنە خواندن.\n'
                 'ئەگەر ئێکەم جارە: فایلا backend/admin_tools.sql د Supabase ➔ SQL Editor دا Run بکە (ئێک جار).\n'
-                'یان هێشتا ئەڤی فێرخوازی پێشکەفتن نەپاراستییە.'),
+                'یان هێشتا ڤی فێرخوازی پێشکەفتن نەپاراستییە.'),
           ),
         ),
       const SizedBox(height: 14),
@@ -253,7 +253,7 @@ class _LearnerInsightsState extends State<LearnerInsights> {
                 picked.addAll(mist.map((e) => e.key));
               }
             }),
-            child: Text(picked.length == mist.length ? 'هیچ' : 'هەمی'),
+            child: Text(picked.length == mist.length ? 'چ' : 'هەمی'),
           ),
       ]),
       for (final e in mist.take(40))
@@ -339,7 +339,7 @@ class _TreeEditorState extends State<TreeEditor> {
     InputDecoration dec(String l) => InputDecoration(labelText: l, isDense: true, border: const OutlineInputBorder());
     return ListView(padding: const EdgeInsets.fromLTRB(14, 14, 14, 90), children: [
       const Text('🌳 قۆناغێن دارێ — ناڤ، ئیمۆجی و XP ب دلێ خۆ بگوهۆڕە', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
-      Text('هەر قۆناغەکا نوو کو فێرخواز دگەهیتێ، خەلاتا دیناران وەردگریت.', style: TextStyle(color: AppColors.fg54, fontSize: 12)),
+      Text('هەر قۆناغەکا نوو کو فێرخواز دگەهیتێ، خەلاتێ دیناران وەردگریت.', style: TextStyle(color: AppColors.fg54, fontSize: 12)),
       const SizedBox(height: 10),
       for (var i = 0; i < rows.length; i++)
         Card(

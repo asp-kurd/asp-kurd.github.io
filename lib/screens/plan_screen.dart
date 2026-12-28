@@ -113,7 +113,7 @@ class PlanScreen extends StatelessWidget {
         Expanded(child: Text(t, style: const TextStyle(color: Colors.white, fontSize: 14.5, fontWeight: FontWeight.w700))),
       ]);
 
-  /// هەر وانەیەک چەوا دهێتە خواندن
+  /// هەر وانەیەک چاوا دهێتە خواندن
   Widget _howCard(AppLanguage n) => Container(
         padding: const EdgeInsets.fromLTRB(14, 14, 14, 14),
         decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(20), border: Border.all(color: AppColors.fg12, width: 2)),
@@ -214,9 +214,9 @@ class PlanScreen extends StatelessWidget {
           Expanded(
             child: Text(
                 german
-                    ? tr(n, 'ل ڤێرێ تو دشێی ل ژیانا رۆژانە ب ئەلمانی باخڤی و بنڤیسی: ئاستێ A2.', 'Hier kannst du dich im Alltag verständigen: Niveau A2.',
+                    ? tr(n, 'ل ڤێرێ تو دشێی ل ژیانا رۆژانە ب ئەلمانی بئاخڤی و بنڤیسی: ئاستێ A2.', 'Hier kannst du dich im Alltag verständigen: Niveau A2.',
                         'Here you can handle everyday German: level A2.')
-                    : tr(n, 'ل ڤێرێ بنگەهێ ئینگلیزی (A1) تەمام دبیت. A2 یا ئینگلیزی زوو دێ ئێت.', 'Hier ist A1 geschafft.', 'Here you finish A1. English A2 is coming.'),
+                    : tr(n, 'ل ڤێرێ بنگەهێ ئینگلیزی (A1) تەمام دبیت. A2 یا ئینگلیزی زوو دێ هێت.', 'Hier ist A1 geschafft.', 'Here you finish A1. English A2 is coming.'),
                 style: TextStyle(fontSize: 15.5, height: 1.6, fontWeight: FontWeight.w700, color: AppColors.fg)),
           ),
         ]),

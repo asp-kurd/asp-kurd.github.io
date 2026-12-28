@@ -13,7 +13,7 @@ class CfgItem {
   const CfgItem(this.key, this.emoji, this.ku, this.def, this.min, this.max, this.step, {this.unit = '', this.hint = ''});
 }
 
-/// ⚙️ ڕێکخستنێن ئەپێ (Supabase ➔ content.settings). بێ ئینتەرنێت: یێن دویماهیێ یان بنەڕەت.
+/// ⚙️ رێکخستنێن ئەپێ (Supabase ➔ content.settings). بێ ئینتەرنێت: یێن دووماهیێ یان بنەڕەت.
 class Cfg extends ChangeNotifier {
   Cfg._();
   static final Cfg instance = Cfg._();
@@ -22,21 +22,21 @@ class Cfg extends ChangeNotifier {
     CfgItem('hearts_day', '❤️', 'دلێن هەر رۆژێ', 24, 5, 200, 1, unit: 'دل', hint: 'هەر پرسیارەک ١ دل. ب شەڤ دیسا تژی دبن'),
   ];
 
-  /// 🎁 دیاریا پیکۆی: چەند دروست ل دویڤ ئێک ➔ چەند دل (h = پرسیارێن تێکەل: دەنگ + نڤیسین)
+  /// 🎁 دیاریا پیکۆی: چەند دروست ل دویف ئێک ➔ چەند دل (h = پرسیارێن تێکەل: دەنگ + نڤیسین)
   static const heartGifts = [
-    CfgItem('hg3', '3️⃣', '٣ ل دویڤ ئێک', 1, 0, 20, 1, unit: 'دل'),
-    CfgItem('hg3h', '3️⃣', '٣ ل دویڤ ئێک (زەحمەت)', 2, 0, 20, 1, unit: 'دل', hint: 'زەحمەت = گوهداری و نڤیسین تێدا هەنە'),
-    CfgItem('hg5', '5️⃣', '٥ ل دویڤ ئێک', 3, 0, 20, 1, unit: 'دل'),
-    CfgItem('hg10', '🔟', '١٠ ل دویڤ ئێک', 3, 0, 20, 1, unit: 'دل'),
-    CfgItem('hg10h', '🔟', '١٠ ل دویڤ ئێک (زەحمەت)', 4, 0, 20, 1, unit: 'دل'),
-    CfgItem('hg20', '🔥', '٢٠ ل دویڤ ئێک', 3, 0, 20, 1, unit: 'دل'),
-    CfgItem('hg25', '👑', '٢٥ ل دویڤ ئێک', 4, 0, 20, 1, unit: 'دل', hint: 'پاشی هەژمار ژ سفرێ دەستپێدکەت'),
+    CfgItem('hg3', '3️⃣', '٣ ل دویف ئێک', 1, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg3h', '3️⃣', '٣ ل دویف ئێک (زەحمەت)', 2, 0, 20, 1, unit: 'دل', hint: 'زەحمەت = گوهداری و نڤیسین تێدا هەنە'),
+    CfgItem('hg5', '5️⃣', '٥ ل دویف ئێک', 3, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg10', '🔟', '١٠ ل دویف ئێک', 3, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg10h', '🔟', '١٠ ل دویف ئێک (زەحمەت)', 4, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg20', '🔥', '٢٠ ل دویف ئێک', 3, 0, 20, 1, unit: 'دل'),
+    CfgItem('hg25', '👑', '٢٥ ل دویف ئێک', 4, 0, 20, 1, unit: 'دل', hint: 'پاشی هەژمار ژ سفرێ دەستپێدکەت'),
     CfgItem('hg_xp', '⚡', 'Super: ل جهێ هەر دلەکێ', 5, 0, 50, 1, unit: 'XP'),
   ];
   static const rewards = [
     CfgItem('gift_welcome', '🎁', 'دیاریا دەستپێکێ بۆ کەسێ نوو', 100, 0, 1000, 10, unit: 'دینار'),
     CfgItem('lesson_dinar', '📚', 'بۆ هەر پرسیارەکا دروست د وانێ دا', 2, 0, 50, 1, unit: 'دینار', hint: 'دەمێ وانە تەمام دبیت. دووبارەکرن: نیڤ'),
-    CfgItem('quest_pct', '🎯', 'خەلاتێ ئەرکێن رۆژانە', 100, 0, 500, 25, unit: '٪', hint: '١٠٠٪ = وەکی نوکە، ٢٠٠٪ = دوجار'),
+    CfgItem('quest_pct', '🎯', 'خەلاتێ ئەرکێن رۆژانە', 100, 0, 500, 25, unit: '٪', hint: '١٠٠٪ = وەکی نوکە، ٢٠٠٪ = دووجار'),
     CfgItem('goal_250', '⚡', 'ئارمانجا ٢٥٠ XP', 15, 0, 500, 5, unit: 'دینار'),
     CfgItem('goal_400', '⚡', 'ئارمانجا ٤٠٠ XP', 25, 0, 500, 5, unit: 'دینار'),
     CfgItem('goal_500', '⚡', 'ئارمانجا ٥٠٠ XP', 35, 0, 500, 5, unit: 'دینار'),
@@ -47,22 +47,22 @@ class Cfg extends ChangeNotifier {
     CfgItem('price_boost5', '⚡', 'XP ×٢ بۆ ٥ خولەکان', 35, 0, 20000, 5, unit: 'دینار'),
     CfgItem('price_boost10', '⚡', 'XP ×٢ بۆ ١٠ خولەکان', 70, 0, 20000, 5, unit: 'دینار'),
     CfgItem('price_freeze', '🧊', 'قەشایا ئاگری', 50, 0, 20000, 5, unit: 'دینار'),
-    CfgItem('freeze_week', '🧊', 'د هەفتیێ دا چەند قەشا دشێت بکڕیت', 3, 0, 20, 1),
+    CfgItem('freeze_week', '🧊', 'د حەفتیێ دا چەند قەشا دشێت بکڕیت', 3, 0, 20, 1),
     CfgItem('freeze_max', '🧊', 'پترین قەشا ل دەف کەسەکی', 3, 1, 20, 1),
   ];
   static const friends = [
     CfgItem('duel_win', '🏆', 'هەڤڕک: سەرکەفتی', 25, 0, 500, 5, unit: 'دینار'),
     CfgItem('duel_draw', '🤝', 'هەڤڕک: وەکهەڤ', 15, 0, 500, 5, unit: 'دینار'),
     CfgItem('duel_lose', '💪', 'هەڤڕک: یێ دی', 10, 0, 500, 5, unit: 'دینار'),
-    CfgItem('coop_goal', '🎯', 'ئارمانجا هەڤپشک یا هەفتیێ', 500, 50, 20000, 50, unit: 'XP'),
-    CfgItem('coop_reward', '🎁', 'سندوقا ئارمانجا هەڤپشک', 20, 0, 500, 5, unit: 'دینار'),
-    CfgItem('team_chest', '🦅', 'سندوقا تیمێ', 30, 0, 500, 5, unit: 'دینار'),
+    CfgItem('coop_goal', '🎯', 'ئارمانجا هەڤپشک یا حەفتیێ', 500, 50, 20000, 50, unit: 'XP'),
+    CfgItem('coop_reward', '🎁', 'سندووقا ئارمانجا هەڤپشک', 20, 0, 500, 5, unit: 'دینار'),
+    CfgItem('team_chest', '🦅', 'سندووقا تیمێ', 30, 0, 500, 5, unit: 'دینار'),
     CfgItem('ask_xp', '❓', 'پرسیارا هەڤالی (بۆ هەردووان)', 10, 0, 200, 5, unit: 'XP'),
     CfgItem('duo_reward', '🎭', 'دیالۆگ پێکڤە (بۆ هەر ئێکی)', 15, 0, 500, 5, unit: 'دینار'),
-    CfgItem('gift_freeze_week', '🧊', 'د هەفتیێ دا چەند قەشا دشێت بکەتە دیاری', 1, 0, 20, 1),
+    CfgItem('gift_freeze_week', '🧊', 'د حەفتیێ دا چەند قەشا دشێت بکەتە دیاری', 1, 0, 20, 1),
   ];
   static const pro = [
-    CfgItem('pro_mult', '🪙', 'دینارێن ئەرکان بۆ Super', 200, 100, 500, 50, unit: '٪', hint: '٢٠٠٪ = دوجار'),
+    CfgItem('pro_mult', '🪙', 'دینارێن ئەرکان بۆ Super', 200, 100, 500, 50, unit: '٪', hint: '٢٠٠٪ = دووجار'),
   ];
   /// 🔓 چەند بێ پارە بۆ کەسێ بێ Pro (تنێ دەمێ Pro ڤەکری بیت)
   static const free = [
@@ -97,7 +97,7 @@ class Cfg extends ChangeNotifier {
     }
   }
 
-  /// زوی: یێن پاشەکەفتکری؛ پاشی ل پشتێ ژ سێرڤەری نوی دبن
+  /// زوو: یێن پاشەکەفتکری؛ پاشی ل پشتێ ژ سێرڤەری نوی دبن
   static Future<void> load() async {
     final p = await SharedPreferences.getInstance();
     _parse(p.getString('content_settings'));
@@ -131,7 +131,7 @@ class Cfg extends ChangeNotifier {
   }
 }
 
-/// ⭐ ASP Pro — ئەدمین ددەت (هەتا ڕۆژەکێ). دیاربوونا پەڕی ب «pro_on» ڤەدبیت.
+/// ⭐ ASP Pro — ئەدمین ددەت (هەتا رۆژەکێ). دیاربوونا پەڕی ب «pro_on» ڤەدبیت.
 class Pro {
   Pro._();
   static DateTime? until;
@@ -154,7 +154,7 @@ class Pro {
     Cfg.instance.notifyListeners();
   }
 
-  /// سێرڤەری بەرسڤ دایە (دەمێ Pro ڤەکری): هەتا هینگێ کەس ناهێتە راوەستاندن
+  /// سێرڤەری بەرسڤ دایە (دەمێ Pro ڤەکری): هەتا هنگێ کەس ناهێتە راوەستاندن
   static bool _checked = false;
 
   /// 🔓 هەمی تشت ڤەکرینە؟ (Pro گرتییە، یان ئەندام، یان ئەدمین)

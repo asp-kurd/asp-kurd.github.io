@@ -43,7 +43,7 @@ String fold(String s) => s.replaceAll(_r('ae|ä'), 'a').replaceAll(_r('oe|ö'), 
 class GermanCheck {
   late final Lex lex;
   final Map<String, Map<String, int>> N = {}; // ناڤ ➔ جنس/حالەت
-  final Map<String, List<(String, int)>> V = {}; // فۆرم ➔ (بناغە، جهـ)
+  final Map<String, List<(String, int)>> V = {}; // فۆرم ➔ (بناغە، جه)
   final Map<String, List<String>?> LM = {};
   final Map<String, String> SEP = {};
   final Map<String, _Det> DET = {};

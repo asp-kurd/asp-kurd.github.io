@@ -21,7 +21,7 @@ import 'widgets/combo.dart' show kuNum, showXpPop;
 import 'widgets/mascot.dart';
 import 'widgets/reorder_wrap.dart';
 
-/// 📘 رێزمان ل دویف وانێ (Lektion 1–14): ڕوونکرن ب ئەلمانی، ب دوگمەیەکێ دبیتە کوردی.
+/// 📘 رێزمان ل دویف وانێ (Lektion 1–14): روونکرن ب ئەلمانی، ب دوگمەیەکێ دبیتە کوردی.
 
 class GramText {
   final String de, ku;
@@ -76,7 +76,7 @@ class Grammar {
 
   static Color _hex(String s) => Color(int.parse('FF${s.replaceAll('#', '')}', radix: 16));
 
-  /// ناڤ و ڕەنگێ وانێ: (کوردی، زمانێ فێربوونێ، ڕەنگ)
+  /// ناڤ و رەنگێ وانێ: (کوردی، زمانێ فێربوونێ، رەنگ)
   static (String, String, Color)? unitInfo(int n) {
     if (en) return _units[n];
     if (n == 0) return ('👤 هەمی جهێناڤ ب ئێک جار', 'Pronomen – Übersicht', const Color(0xFF8E6CC8));
@@ -213,7 +213,7 @@ class _GrammarListScreenState extends State<GrammarListScreen> {
               if (widget.embedded) ...[
                 Text(Grammar.en ? '📘 English Grammar A1' : '📘 رێزمان ل دویف وانێ',
                     textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900)),
-                Text('ڕوونکرن ب ئینگلیزی و کوردی، خشتە، نموونە ب دەنگ، و 🎯 راهێنان', style: TextStyle(color: AppColors.fg60)),
+                Text('روونکرن ب ئینگلیزی و کوردی، خشتە، نموونە ب دەنگ، و 🎯 راهێنان', style: TextStyle(color: AppColors.fg60)),
                 const SizedBox(height: 14),
               ],
               for (final n in ns) ...[
@@ -326,7 +326,7 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
 
   bool _kommOpen = false;
 
-  /// 💬 Kommunikation: رستێن ئامادە یێن پەرتووکێ — بکە تپ دا گوهداری بکەی
+  /// 💬 Kommunikation: رستێن ئامادە یێن پەرتووکێ — کلیک بکە دا گوهداری بکەی
   Widget _kommCard(List<KommGroup> groups, Color color) {
     final count = groups.fold<int>(0, (a, g) => a + g.lines.length);
     return Container(
@@ -348,7 +348,7 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   const Text('Kommunikation — رستێن ئامادە', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900)),
-                  Text('$count رستە ژ پەرتووکێ · بکە تپ دا گوهداری بکەی', style: TextStyle(color: AppColors.fg60, fontSize: 13)),
+                  Text('$count رستە ژ پەرتووکێ · کلیک بکە دا گوهداری بکەی', style: TextStyle(color: AppColors.fg60, fontSize: 13)),
                 ]),
               ),
               Icon(_kommOpen ? Icons.expand_less_rounded : Icons.expand_more_rounded, color: AppColors.fg60),
@@ -431,7 +431,7 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
           padding: const EdgeInsets.only(top: 2, bottom: 10),
           child: Text(t.title.ku, textDirection: TextDirection.rtl, style: TextStyle(color: AppColors.fg54, fontSize: 14)),
         ),
-        // ڕوونکرن
+        // روونکرن
         AnimatedSwitcher(
           duration: const Duration(milliseconds: 200),
           child: Text(t.explain.get(ku),
@@ -445,7 +445,7 @@ class _GrammarLektionScreenState extends State<GrammarLektionScreen> {
           ),
         ],
         const SizedBox(height: 12),
-        Text(ku ? '🔊 نموونە — بکە تپ دا گوهداری بکەی' : (Grammar.en ? '🔊 Examples — tap to listen' : '🔊 Beispiele — tippen zum Anhören'),
+        Text(ku ? '🔊 نموونە — کلیک بکە دا گوهداری بکەی' : (Grammar.en ? '🔊 Examples — tap to listen' : '🔊 Beispiele — tippen zum Anhören'),
             textDirection: dir, style: TextStyle(color: AppColors.fg60, fontSize: 13, fontWeight: FontWeight.bold)),
         const SizedBox(height: 6),
         for (final e in Pro.open ? t.examples : t.examples.take(Cfg.i('free_gram'))) _example(e, color),
@@ -539,7 +539,7 @@ class _MoreExamplesState extends State<_MoreExamples> {
 
 
 // ═════════════════════════ 🎯 راهێنانا رێزمانێ ═════════════════════════
-/// ئێکەم: نموونە (پرسیار + بەرسڤ). پاشان: پرسیار دهێت و تو بەرسڤێ ددەی —
+/// ئێکەم: نموونە (پرسیار + بەرسڤ). پاشی: پرسیار دهێت و تو بەرسڤێ ددەی —
 /// ✍️ بنڤیسە، یان 🧩 پەیڤان هەلبژێرە، یان ⏭️ دەرباز بکە.
 class GrammarPracticeScreen extends StatefulWidget {
   final GramTopic topic;
@@ -730,7 +730,7 @@ class _GrammarPracticeScreenState extends State<GrammarPracticeScreen> {
           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
           alignment: Alignment.center,
           decoration: BoxDecoration(color: color.withValues(alpha: 0.15), borderRadius: BorderRadius.circular(12)),
-          child: const Text('👀 نموونە — بەری هەمیان گوهداری بکە', style: TextStyle(fontWeight: FontWeight.bold)),
+          child: const Text('👀 نموونە — بەری هەمییان گوهداری بکە', style: TextStyle(fontWeight: FontWeight.bold)),
         ),
         const SizedBox(height: 16),
         _bubble(asker, model.q, model.qku,

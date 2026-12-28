@@ -110,7 +110,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ProfileScreen(),
               ],
             ),
-            // 🖥️ ل شاشەیێن مەزن مینیو ل لایەکی یە
+            // 🖥️ ل شاشەیێن مەزن مێنیو ل لایەکییە
             bottomNavigationBar: WideInfo.sideOf(context) ? null : RoyalNavBar(index: tab, onTap: (i) => homeTab.value = i, items: homeTabs()),
             ),
           ),
@@ -224,7 +224,7 @@ class _LearnPathState extends State<_LearnPath> {
   /// 🎯 بچە سەر وانەیا نوکە (ListView تنێ یێن نێزیک ئاڤا دکەت ➔ گاڤ ب گاڤ)
   bool _seeking = false;
 
-  /// تنێ ئێک گەڕیان د ئێک دەم دا (نە ئەو ژ ڤێ ڕێکێ دەرباز ببیت)
+  /// تنێ ئێک گەڕیان د ئێک دەم دا (نە ئەو ژ ڤێ رێکێ دەرباز ببیت)
   void _toCurrent({bool animate = false}) {
     if (_seeking || !mounted || !_scroll.hasClients) return;
     _seeking = true;
@@ -291,7 +291,7 @@ class _LearnPathState extends State<_LearnPath> {
             child: Text('${tr(n, 'سلاڤ', 'Hallo', 'Hi')} ${aspHandle(Backend.instance.name)} 👋',
                 textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Sarchia', fontSize: 23, fontWeight: FontWeight.bold)),
           ),
-        // 🔒 هەژمارێن ب ناڤ تنێ: ٣ رۆژ — پاشان دڤێت Google / Facebook / ئیمەیل گرێبدەت
+        // 🔒 هەژمارێن ب ناڤ تنێ: ٣ رۆژ — پاشی دڤێت Google / Facebook / ئیمەیل گرێبدەت
         if (Backend.instance.isGuest &&
             !Backend.instance.flag('nag_${DateTime.now().toIso8601String().substring(0, 10)}'))
           Padding(
@@ -455,7 +455,7 @@ class _LearnPathState extends State<_LearnPath> {
     );
   }
 
-  /// 🔁 دووبارەکرن · خەلەتی · ڕاهێنانا ئازاد · 💼 کار — کارتێن بچووک، دوو ل ڕەخ ئێک
+  /// 🔁 دووبارەکرن · خەلەتی · راهێنانا ئازاد · 💼 کار — کارتێن بچووک، دوو ل رەخ ئێک
   Widget _quickRow(BuildContext context, ProgressService p, List<WordConcept> weak) {
     final n = p.nativeLang;
     final tiles = <Widget>[
@@ -468,7 +468,7 @@ class _LearnPathState extends State<_LearnPath> {
       if (weak.isNotEmpty)
         _mini('🏅', const Color(0xFFE8891C), tr(n, 'خەلەتی', 'Fehler', 'Mistakes'),
             tr(n, '${weak.length} پەیڤ', '${weak.length} Wörter', '${weak.length} words'), () => _open(context, null, weak)),
-      _mini('🏋️', const Color(0xFF1E90FF), tr(n, 'ڕاهێنانا ئازاد', 'Freies Training', 'Free practice'),
+      _mini('🏋️', const Color(0xFF1E90FF), tr(n, 'راهێنانا ئازاد', 'Freies Training', 'Free practice'),
           tr(n, '٨ پەیڤ', '8 Wörter', '8 words'), () {
         final pool = [
           for (final l in pathLessons)
