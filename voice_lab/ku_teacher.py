@@ -34,7 +34,7 @@ def main(spec, src):
             for x in txt if isinstance(txt, list) else [txt]:
                 dst = out / f"{fnv(plain(x))}.mp3"
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", str(Path(src) / t["file"]),
-                                "-af", CHAIN, "-ac", "1", "-ar", "24000", "-codec:a", "libmp3lame", "-b:a", "64k", str(dst)], check=True)
+                                "-af", CHAIN, "-ac", "1", "-ar", "24000", "-codec:a", "libmp3lame", "-b:a", "48k", str(dst)], check=True)
                 n += 1
     print(n, "clips")
 

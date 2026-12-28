@@ -94,15 +94,24 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
   int _talk = 0;
   Future<void> intro = Future.value();
 
-  List<String> _lines(_Step s) => s.kind == _StepKind.hello
-      ? [_say0(s), _kuTitle(widget.lesson), 'ئەڤرۆ دێ فێری ڤان تشتان بی:', ...widget.lesson.goal]
-      : [if (s.kind != _StepKind.explain && s.title.isNotEmpty) s.title, _say0(s)];
+  /// ب خۆ: بتنێ رستەیەک یان دوو (دا گوهـ بۆ زمانێ نوی بمینیت)؛ [all] = ب داخوازا فێرخوازی، هەمی شرۆڤە
+  List<String> _lines(_Step s, {bool all = false}) => switch (s.kind) {
+        _StepKind.hello => [_say0(s), _kuTitle(widget.lesson), if (all) ...['ئەڤرۆ دێ فێری ڤان تشتان بی:', ...widget.lesson.goal]],
+        _StepKind.explain => [
+            if (all) ...[
+              if (s.title.isNotEmpty) s.title,
+              for (final b in s.blocks)
+                if (const {'p', 'r', 'info', 'warn'}.contains(b['k'])) '${b['text'] ?? ''}',
+            ],
+          ],
+        _ => [_say0(s)],
+      };
 
   Future<void> _tell({bool again = false}) async {
     final me = ++_talk;
     bool ok() => mounted && me == _talk;
     await Future.delayed(Duration(milliseconds: again ? 60 : 550));
-    for (final t in _lines(steps[i])) {
+    for (final t in _lines(steps[i], all: again)) {
       if (!ok()) return;
       if (_told.add(t) || again) await _kuSay(t, ok);
     }
@@ -112,7 +121,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
     rd?.dispose();
     rd = null;
     if (steps[i].kind != _StepKind.explain) return;
-    final s = steps[i], xs = [if (_kuCan(s.title)) _Say(-3, _plain(s.title), null, true), ...readList(s.blocks)];
+    final xs = readList(steps[i].blocks, talk: false);
     if (xs.isEmpty) return;
     final r = rd = KursReader(xs)..addListener(() => mounted ? setState(() {}) : null);
     Future.wait([intro, Future.delayed(const Duration(milliseconds: 1200))]).then((_) {
@@ -294,7 +303,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
           ),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(t, style: TextStyle(fontSize: 15.5, height: 1.7, fontWeight: FontWeight.w700, color: AppColors.fg)),
-            if (_ui == AppLanguage.badini && VoiceService.instance.hasKu(_plain(t))) _kuBar(),
+            if (_ui == AppLanguage.badini && _lines(s, all: true).any((x) => VoiceService.instance.hasKu(_plain(x)))) _kuBar(s.kind == _StepKind.explain),
           ]),
         ),
       ),
@@ -302,7 +311,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
   }
 
   /// 🎙️ دیسا بێژە · دەنگێ کوردی ڤەکە / بگرە
-  Widget _kuBar() {
+  Widget _kuBar(bool explain) {
     final v = VoiceService.instance;
     Widget b(IconData ic, String t, VoidCallback f, bool on) => Pressable(
           onTap: f,
@@ -319,7 +328,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
       padding: const EdgeInsets.only(top: 8),
       child: Wrap(spacing: 8, runSpacing: 6, children: [
         if (v.kuOn)
-          b(Icons.replay_rounded, 'دیسا بێژە', () {
+          b(explain ? Icons.record_voice_over_rounded : Icons.replay_rounded, explain ? 'شرۆڤەیێ بۆ من بخوینە' : 'دیسا بێژە', () {
             rd?.pause();
             _tell(again: true);
           }, true),
@@ -388,6 +397,7 @@ class _Repeat extends StatefulWidget {
 class _RepeatState extends State<_Repeat> with SingleTickerProviderStateMixin {
   late final AnimationController turn = AnimationController(vsync: this);
   int k = 0, run = 0;
+  int stage = 0; // ٠ گوهداری · ١ رامان · ٢ دیسا · ٣ نۆرا تە
   bool auto = true, mine = false, finished = false;
 
   _Item get it => widget.items[k];
@@ -410,17 +420,34 @@ class _RepeatState extends State<_Repeat> with SingleTickerProviderStateMixin {
   Future<void> _play({double rate = 1}) async {
     final me = ++run;
     turn.stop();
-    setState(() => mine = false);
+    setState(() {
+      mine = false;
+      stage = 0;
+    });
     bool ok() => mounted && me == run;
-    await _say(it.de, rate: rate);
-    await Future.delayed(const Duration(milliseconds: 250));
-    while (ok() && VoiceService.instance.speaking.value) {
-      await Future.delayed(const Duration(milliseconds: 80));
+    Future<void> de() async {
+      await _say(it.de, rate: rate);
+      await Future.delayed(const Duration(milliseconds: 250));
+      while (ok() && VoiceService.instance.speaking.value) {
+        await Future.delayed(const Duration(milliseconds: 80));
+      }
     }
-    if (it.ku.isNotEmpty) await _kuSay(it.ku, ok); // 🎙️ رامان ب کوردی
+
+    await de();
+    // 🎙️ رامان ب کوردی، و پاشی دیسا زمانێ نوی: دووماهی دەنگێ بەری «نۆرا تە» هەردەم یێ زمانێ فێربوونێ یە
+    if (ok() && it.ku.isNotEmpty && _kuCan(it.ku)) {
+      setState(() => stage = 1);
+      await _kuSay(it.ku, ok);
+      if (!ok()) return;
+      setState(() => stage = 2);
+      await de();
+    }
     if (!ok() || !auto) return;
     // 🗣️ وەختێ تە: ل دویف درێژیا رستێ
-    setState(() => mine = true);
+    setState(() {
+      mine = true;
+      stage = 3;
+    });
     turn.duration = Duration(milliseconds: (1300 + it.de.length * 95).clamp(1700, 6500));
     try {
       await turn.forward(from: 0);
@@ -489,6 +516,7 @@ class _RepeatState extends State<_Repeat> with SingleTickerProviderStateMixin {
           if (it.laut.isNotEmpty) Text(it.laut, textAlign: TextAlign.center, style: TextStyle(fontSize: 16, height: 1.6, color: AppColors.goldText)),
           if (it.ku.isNotEmpty) _tx(it.ku, size: 17, align: TextAlign.center, color: AppColors.fg70),
           const SizedBox(height: 12),
+          if (it.ku.isNotEmpty && _kuCan(it.ku)) ...[_order(), const SizedBox(height: 10)],
           AnimatedBuilder(
             animation: turn,
             builder: (_, __) => Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -537,6 +565,23 @@ class _RepeatState extends State<_Repeat> with SingleTickerProviderStateMixin {
       ),
     ]);
   }
+
+  /// رێز ل بەر چاڤان: گوهداری ➔ رامان ➔ دیسا ➔ نۆرا تە
+  Widget _order() => Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+        for (final (n, t) in const ['گوهداری', 'رامان', 'دیسا', 'نۆرا تە'].indexed) ...[
+          if (n > 0) Container(width: 12, height: 2, color: AppColors.fg12),
+          AnimatedContainer(
+            duration: const Duration(milliseconds: 200),
+            padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
+            decoration: BoxDecoration(
+              color: !finished && n == stage ? (n == 3 ? AppColors.gold : AppColors.accent) : Colors.transparent,
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: finished || n <= stage ? (n == 3 ? AppColors.gold : AppColors.accent) : AppColors.fg12, width: 1.4),
+            ),
+            child: Text(t, style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: !finished && n == stage ? (n == 3 ? Colors.black : Colors.white) : AppColors.fg54)),
+          ),
+        ],
+      ]);
 
   /// 🎤 مامۆستا گوهداریا تە دکەت
   Future<void> _mic() async {
@@ -692,6 +737,8 @@ class _DialogState extends State<_Dialog> {
   late final who = <String>{for (final x in lines) '${x[0]}'}.toList();
   int at = -1, run = 0;
   String? me; // کیژ کەسە فێرخواز
+  static const _mean = '\u0000'; // ٢: رستە ب رستە دگەل رامانا کوردی
+  bool get _hasKu => lines.any((x) => _kuCan('${x[2]}'));
 
   @override
   void initState() {
@@ -725,7 +772,10 @@ class _DialogState extends State<_Dialog> {
           await Future.delayed(const Duration(milliseconds: 80));
         }
         await Future.delayed(const Duration(milliseconds: 350));
-        if (role == null) await _kuSay('${lines[k][2]}', ok); // 🎙️ جارا ئێکێ: رامان ژی
+        if (role == _mean && _kuCan('${lines[k][2]}')) {
+          await _kuSay('${lines[k][2]}', ok);
+          await Future.delayed(const Duration(milliseconds: 450));
+        }
       }
     }
     if (ok()) setState(() => at = -1);
@@ -734,8 +784,9 @@ class _DialogState extends State<_Dialog> {
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Wrap(spacing: 8, runSpacing: 8, children: [
-          _chip('🔊 گوهداری بکە', null),
-          for (final w in who.take(2)) _chip('🎭 تو \u2066$w\u2069 بە', w),
+          _chip(_hasKu ? '١ 🔊 گوهداری بکە' : '🔊 گوهداری بکە', null),
+          if (_hasKu) _chip('٢ 💬 دگەل رامانێ', _mean),
+          for (final w in who.take(2)) _chip('${_hasKu ? '٣ ' : ''}🎭 تو \u2066$w\u2069 بە', w),
         ]),
         const SizedBox(height: 12),
         for (final (k, x) in lines.indexed)
