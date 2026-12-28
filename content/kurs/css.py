@@ -2,7 +2,8 @@ import os as _o; HERE=_o.path.dirname(_o.path.abspath(__file__))+'/'; REPO=_o.pa
 R=REPO+'assets/fonts/'; U=R
 import cfg
 # رەنگێ هەر کتێبێ: a = سەرەکی، d = تاری، v = پێداچوون
-FARBE={'A1':('#B23A1E','#5a1026','#0f6b46'),'A1.5':('#0E7A5F','#04352b','#B45309'),'A2':('#0F62B8','#06306b','#0f6b46'),'A2.5':('#C2356B','#4d0f3a','#0f6b46'),'B1':('#6A2BB8','#2a0c5c','#0f6b46'),'B1.5':('#123E7C','#04122e','#0f6b46')}
+R_,G_,L_,V_,O_,N_,M_=('#A3182C','#4a0a18','#0f6b46'),('#0B7A66','#04352b','#B45309'),('#0F4FA8','#0a2448','#0f6b46'),('#6326B0','#2a0f58','#0f6b46'),('#BD5A10','#4a1f06','#0f6b46'),('#134A7C','#061a30','#0f6b46'),('#8E1450','#45081f','#0f6b46')   # رەنگێ بەرگی
+FARBE=dict(zip(('A1','A1.5','A2','A2.5','B1','B1.5'),(R_,V_,L_,G_,O_,M_) if cfg.EN else (L_,G_,R_,O_,V_,N_)))
 def css():
     import mails,cover,teil; a,d,v=FARBE[cfg.STUFE]
     return f':root{{--a:{a};--d:{d};--v:{v}}}'+_css()+EXTRA+mails.CSS+cover.CSS+teil.CSS

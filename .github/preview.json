@@ -1,7 +1,7 @@
 [
  [
-  "k1",
-  "demo=kurs&own=de-a1&theme=dark&quiet=1",
+  "b1",
+  "demo=kurs&own=de-a1&quiet=1",
   [
    [
     "wait",
@@ -34,6 +34,32 @@
    [
     "shot",
     "c"
+   ]
+  ]
+ ],
+ [
+  "b2",
+  "demo=kurs&book=en-a2&quiet=1",
+  [
+   [
+    "wait",
+    6
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    900
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
    ]
   ]
  ]

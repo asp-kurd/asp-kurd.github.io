@@ -60,7 +60,7 @@ dday = lambda n, d: 1 + (n - 1) * d // 40
 
 def start(L, draft=False):
     g = lambda s: f'<bdi class="g">{s}</bdi>'
-    c = C.cover('en', cfg.STUFE, cfg.ED, T.slogan('ئینگلیزی ژ سفرێ هەتا ئەزموونێ، ب بادینی'), ['ئینگلیزییا ' + ('بریتانی' if UK else 'ئەمریکی'), T.RANGE, 'دەنگ و راهێنان د ئەپی دا']) + T.owner()
+    c = C.bild('v') + T.owner()
     c += f'''<section class="fm" id="F1"><h2 class="big">چاوا ڤێ پەرتووکێ ب کار بینی؟</h2><p>ئەڤ پەرتووکە و ئەپا {g('ASP')} پێکڤە کار دکەن: پەرتووک شرۆڤە دکەت، ئەپ دەنگ و راهێنانان ددەتە تە. هەر وانەیەک ب ڤی رەنگی بخوینە:</p>
 <div class="how eng"><div><img src="{piko('coach',300)}"><b>١. بخوینە</b>شرۆڤەیێ ب هێمنی بخوینە و نموونەیان ب دەنگێ بلند بێژە.</div><div><img src="{piko('talk',300)}"><b>٢. گوهداری بکە</b>{g('QR')} ـا وانێ سکان بکە و ل «هەمی وانێ بۆ من بخوینە» بدە. مامۆستا هەر پەیڤ و هەر رستەکێ بۆ تە دخوینیت.</div><div><img src="{piko('happy',300)}"><b>٣. تاقی بکە</b>«نۆرا تە یە» چارسەر بکە. پاشی {g('QR')} ـا وێرێ سکان بکە: ئەپ بەرسڤێن تە راست دکەت.</div></div>
 {C.OEFFNEN}
@@ -114,6 +114,6 @@ def end(L, ans):
         if k[0].upper() != cur: cur = k[0].upper(); o += f'<h5>{cur}</h5>'
         o += f'<div><b>{E(x[0])} <small>{x[2]}</small></b><span>{E(x[1])}</span></div>'
     o += '</div></section>' + T.notes()
-    o += f'''<div class="full cert" id="A6"><div><img src="{im(V+'ui/hero.webp','hero_dark.png',900)}" style="width:70mm;background:#061230;border-radius:4mm;padding:3mm"><h1>باوەرنامە</h1><div class="g" style="font-size:15pt;color:#7788a8" dir="ltr">Certificate · English with ASP · {cfg.STUFE}</div><div class="ln"></div><p class="m">ناڤ</p><p style="font-size:14pt;margin-top:8mm">{T.done()}</p><p style="font:700 16pt Sa;color:#E08E0B;margin-top:5mm">خال: ........ / ١٠٠</p><img src="{piko('fire',420)}" style="height:46mm;margin-top:4mm"><p class="m" style="margin-top:2mm">رۆژ: ........................</p><p class="m" style="font-size:8pt;margin-top:3mm">ئەڤە باوەرنامەیا خۆفێربوونێ یە، نە باوەرنامەیەکا فەرمی یا ئەزموونێ.</p></div></div>'''
-    o += f'''{C.back(cfg.STUFE)}<img src="{piko('jump',620)}" style="height:80mm"><h2>دەستخۆش!</h2><p style="font-size:13pt;line-height:2">{T.weiter("تە بناغەیەکێ باش دانا. نوکە هەر رۆژ پیچەکێ بخوینە، گوهداری بکە و بئاخڤە. ئاستا A2 ل هیڤیا تە یە.")}</p><div class="g" style="font-size:22pt;font-weight:900;margin:7mm 0" dir="ltr">Well done!</div><div style="width:34mm;margin:0 auto">{qr("https://asp-poya.com")}</div><div class="g" style="font-weight:700;font-size:13pt;color:#FFD97A;margin-top:3mm">asp-poya.com</div></div>'''
+    o += f'''<div class="full cert" id="A6"><div><img src="{im(V+'ui/hero.webp','hero_dark.png',900)}" style="width:70mm;background:#061230;border-radius:4mm;padding:3mm"><h1>باوەرنامە</h1><div class="g" style="font-size:15pt;color:#7788a8" dir="ltr">Certificate · English with ASP · {cfg.STUFE}</div><div class="ln"></div><p class="m">ناڤ</p><p style="font-size:14pt;margin-top:8mm">{T.done()}</p><p style="font:700 16pt Sa;color:#E08E0B;margin-top:5mm">خال: ........ / ١٠٠</p><img src="{piko('fire',420)}" style="height:46mm;margin-top:4mm"><p class="m" style="margin-top:2mm">رۆژ: ........................</p><p class="m" style="font-size:8pt;margin-top:3mm">ئەڤە باوەرنامەیا خۆفێربوونێ یە، نە باوەرنامەیەکا فەرمی یا ئەزموونێ.</p><p class="nx"><b>دەستخۆش!</b>{T.weiter("تە بناغەیەکێ باش دانا. نوکە هەر رۆژ پیچەکێ بخوینە، گوهداری بکە و بئاخڤە. ئاستا A2 ل هیڤیا تە یە.")}</p></div></div>'''
+    o += C.bild('h')
     return o

@@ -11,32 +11,24 @@ PF = f'pages{cfg.TEIL}.json'
 PG = json.load(open(PF)) if os.path.exists(PF) else {}
 OTHER = cfg.LEVEL + ('.5' if T1 else '')
 g = lambda s: f'<bdi class="g">{s}</bdi>'
-ORT = {'A1.5': 'پرا دەلال، زاخۆ', 'A2.5': 'کەلەها هەولێرێ', 'B1.5': 'ئامێدی'}
-SL = {'A1': 'دەستپێکا تە: ژ پیتان هەتا رستان', 'A1.5': 'نوکە بئاخڤە: ژیانا هەر رۆژ و ئەزموون'}
+ORT = {'A1.5': 'پرا دەلال، زاخۆ', 'A2.5': 'کەلەها هەولێرێ', 'B1.5': 'ئامێدی'} | dict(zip(('A1', 'A2', 'B1'), {'de': ('دەروازەیا براندنبورگ، بەرلین', 'کاتدرالا کۆلنێ', 'دۆما بەرلینێ و بورجا تەلەفزیۆنێ'), 'uk': ('Big Ben، لەندەن', 'Tower Bridge، لەندەن', 'London Eye، لەندەن'), 'us': ('Capitol، واشنتۆن', 'Golden Gate، سان فرانسیسکۆ', 'نیویۆرک')}[cfg.ED if EN else 'de']))
 WB = f'تە کتێبا {cfg.LEVEL} تەمام کر، دەستخۆش! ئەڤە کتێبا دووێ یا هەمان ئاستە: وانێن ٢١ هەتا ٤٠. ل ڤێرێ رستە درێژتر دبن، ئیمەیلان دنڤیسی، و ل دووماهیێ ب ئەزموونەکا نموونەیی خۆ تاقی دکەی. ئەگەر تشتەک ژ کتێبا ئێکێ ژ بیرا تە چووبیت، ل دووماهیا ڤێ کتێبێ رێزمان ب ئێک نێرین هەیە.'
-
-
-def slogan(s): return SL.get(cfg.STUFE, s)
-
 
 def extra(z):
     x = [('S1', 'رستێن هەر رۆژ'), ('A1', 'رێزمان ب ئێک نێرین'), ('A2', 'کارێن هەرە گرنگ')]
     x = [('T1', f'تاقیکرنا مەزن: {RANGE}')] + x if T1 else [('A7', 'ئیمەیل بۆ ئەزموونێ')] + x + [('A3', z + ' شاشیێن بەربەلاڤ')]
     return x + [('A4', 'بەرسڤێن راهێنانان'), ('A5', 'فەرهەنگۆک'), ('A6', 'باوەرنامە')]
 
-
 def owner():
     """پەڕێ دووێ: ناڤێ خودانی + هەردوو کتێبێن ئاستی"""
     def b(t, r, on, l): return f'<div class="{"on" if on else ""}"><b class="g">{t}</b><span>{r}</span><small>{l}</small>{"<em>ئەڤ کتێبە</em>" if on else ""}</div>'
     k = lambda a: ' · '.join(mix(re.sub(r':.*|^پێداچوونا.*|^ئەزموونا.*', '', l['ku']).strip()) for l in ALL if l['n'] in a)
-    return f'''<section class="fm own" id="F0"><div class="big2"><small class="g" dir="ltr">{cfg.TITLE}</small><b class="g">{cfg.STUFE}</b><span>{RANGE}</span></div>
+    return f'''<section class="fm own" id="F0"><div class="big2"><small class="g" dir="ltr">{cfg.TITLE}</small><b class="g">{cfg.STUFE}</b><span>کتێبا {'١' if T1 else '٢'} · {RANGE}</span></div>
 <img src="{piko('wave', 520)}"><div class="nm"><h3><span>ئەڤ کتێبە یا …</span><em class="g" dir="ltr">{"This book belongs to …" if EN else "Dieses Buch gehört …"}</em></h3><p>ناڤ<i></i></p><p>رۆژا دەستپێکێ<i></i></p><p>رۆژا تەمامکرنێ<i></i></p></div>
-<h3><span>ئاستێ {g(cfg.LEVEL)} دوو کتێبن</span></h3><div class="two">{b(cfg.LEVEL, 'وانە ١–٢٠', T1, k((2, 9, 16, 19)))}{b(cfg.LEVEL + '.5', 'وانە ٢١–٤٠', not T1, k((24, 30, 34, 38)))}</div>
-<p class="imp">© {kn(2026)} {g('ASP')} · {g('asp-poya.com')}{' · وێنەیێ بەرگی: ' + ORT[cfg.STUFE] if cfg.STUFE in ORT else ''}<br>هەمی ماف پاراستینە. کۆپیکرن و بەلاڤکرنا ڤێ کتێبێ بێ دەستووری قەدەغەیە.<br><a href="#F3">ناڤەرۆک: لاپەڕێ {kn(PG.get("F3",""))}</a></p></section>'''
-
+<h3><span>ئاستێ {g(cfg.LEVEL)} دوو کتێبن</span></h3><div class="two">{b(cfg.LEVEL, 'کتێبا ١ · وانە ١–٢٠', T1, k((2, 9, 16, 19)))}{b(cfg.LEVEL + '.5', 'کتێبا ٢ · وانە ٢١–٤٠', not T1, k((24, 30, 34, 38)))}</div>
+<p class="imp">© {kn(2026)} {g('ASP')} · {g('asp-poya.com')}{' · وێنەیێ بەرگی: ' + mix(ORT[cfg.STUFE]) if cfg.STUFE in ORT else ''}<br>هەمی ماف پاراستینە. کۆپیکرن و بەلاڤکرنا ڤێ کتێبێ بێ دەستووری قەدەغەیە.<br><a href="#F3">ناڤەرۆک: لاپەڕێ {kn(PG.get("F3",""))}</a></p></section>'''
 
 def both(): return f'<p>ئەڤ ئاستە دوو کتێبە: {g(cfg.LEVEL)} (وانێن ١–٢٠) و {g(cfg.LEVEL + ".5")} (وانێن ٢١–٤٠). پلان بۆ هەردووکان پێکڤەیە، و ئەڤ کتێبە نیڤا {"ئێکێ" if T1 else "دووێ"} یە.</p>'
-
 
 def toc(L, EX):
     rv = lambda l: any(x['k'] == 'rev' for x in l['blocks']) or l['n'] == 40
@@ -45,7 +37,6 @@ def toc(L, EX):
     o += ''.join(a(k, '•', t, '', 'x') for k, t in (('F0', 'ئەڤ کتێبە یا …'), ('F1', 'چاوا ڤێ پەرتووکێ ب کار بینی؟'), ('F2', 'پلانا خۆ هەلبژێرە')))
     o += ''.join(a(f'L{l["n"]}', kn(l['n']), mix(l['ku']), f'<small>{E(l["de"])}</small>', 'rv' if rv(l) else '') for l in L)
     return o + ''.join(a(k, '+', t, '', 'x') for k, t in EX) + f'</div><div class="pkr"><img src="{piko("coach", 420)}"></div></section>'
-
 
 def _test():
     """٣٠ پرسیار ژ هەمی وانێن ڤێ کتێبێ (هەردەم هەمان ئەنجام)"""
@@ -63,9 +54,7 @@ def _test():
     ex += [dict(t='ord', tok=s[:-1].split() + [s[-1]], ku=k) for s, k in S[:8]]
     return ex + [dict(t='de', q=k, a=[w]) for w, k in W[20:30]]
 
-
 TEST = _test() if T1 else []
-
 
 def phrases(L):
     o = ''
@@ -82,21 +71,16 @@ def phrases(L):
     o += f'<section class="fm" id="S1"><h2 class="big">رستێن هەر رۆژ <small>{len(P)} {"sentences" if EN else "Sätze"}</small></h2><p>ئەڤ رستە ژ وانێن ڤێ کتێبێ نە. رۆژێ پێنج رستان ب دەنگێ بلند بێژە، پاشی لایێ کوردی ڤەشێرە و دووبارە بکە. ژمارە وانەیا وێ یە؛ دەنگێ وێ د ئەپی دایە.</p><div class="ph">' + ''.join(f'<div><i>{kn(n)}</i><p><b class="g" dir="ltr">{E(a)}</b><span>{mix(k)}</span></p></div>' for n, a, k in P) + '</div></section>'
     return o
 
-
 def test_ans(ans):
     return '<h4>تاقیکرنا مەزن</h4>' + ''.join(f'<p><b>{kn(i)}</b>{ans(e)}</p>' for i, e in enumerate(sorted(TEST, key=lambda e: e['i']), 1)) if T1 else ''
-
 
 def notes():
     """پەڕێن تێبینیان: دا ژمارا پەڕان ل سەر ٤ بهێتە پارڤەکرن (بۆ چاپێ)"""
     return ''.join(f'<section class="fm nts"><h2 class="big">تێبینیێن من <small>{"My notes" if EN else "Meine Notizen"}</small></h2>' + '<i></i>' * 21 + '</section>' for _ in range(PG.get('pad', 0)))
 
-
 def done(): return f'ب سەرکەفتیانە وانێن {kn(cfg.VON)} هەتا {kn(cfg.BIS)} یێن کتێبا {g(cfg.TITLE + " " + cfg.STUFE)} تەمام کرن.'
 
-
 def weiter(s): return f'تە نیڤا ئێکێ یا ئاستێ {g(cfg.LEVEL)} تەمام کر! کتێبا {g(OTHER)} ل هیڤیا تەیە: وانێن ٢١ هەتا ٤٠، ئیمەیل و ئەزموون.' if T1 else s
-
 
 CSS = '''.own{text-align:center}.own .big2{background:linear-gradient(120deg,var(--a),var(--d) 78%);color:#fff;border-radius:6mm;padding:7mm 6mm 6mm;border-bottom:1.6mm solid #E9A21B}.big2 small{display:block;font:700 13pt Rb;color:#FFD97A}.big2 b{display:block;font:900 62pt/1.05 Rb}.big2 span{font:700 15pt Sa;color:#ffe9b8}.own>img{height:47mm;margin:4mm 0 -2mm}.nm{text-align:right}.nm p{display:flex;gap:4mm;align-items:end;font:700 11.5pt Sa;color:#0b2a5b;margin:5mm 0 0}.nm p i{flex:1;border-bottom:.35mm dashed #9fb0cf}.own h3{margin-top:5mm;text-align:right}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin:3mm 0}.two>div{border:.5mm solid #cfdaee;border-radius:4mm;padding:3mm;color:#7788a8;position:relative}.two b{font:900 21pt/1.2 Rb;margin-left:3mm}.two span{font:700 12pt Sa}.two small{display:block;font-size:8.8pt;line-height:1.6;margin-top:1mm}.two .on{border-color:#E9A21B;background:#FFF9E8;color:#13203a}.two em{display:inline-block;margin-top:1.4mm;font:700 9pt Sa;color:#fff;background:var(--a);border-radius:9mm;padding:.2mm 4mm}.imp a{color:var(--a);text-decoration:none;font:700 9.4pt Sa}.imp{font-size:8.4pt;color:#7788a8;margin-top:6mm;line-height:1.7}
