@@ -1,93 +1,94 @@
 [
  [
-  "k1",
-  "demo=teach&n=1&quiet=1",
-  [
-   [
-    "wait",
-    14
-   ],
-   [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    12
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "wait",
-    12
-   ],
-   [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    9
-   ],
-   [
-    "shot",
-    "b"
-   ],
-   [
-    "wait",
-    25
-   ],
-   [
-    "shot",
-    "c"
-   ],
-   [
-    "wait",
-    60
-   ],
-   [
-    "shot",
-    "d"
-   ],
-   [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    10
-   ],
-   [
-    "shot",
-    "e"
-   ]
-  ]
- ],
- [
-  "k2",
-  "demo=teach&n=1&quiet=1",
+  "r1",
+  "demo=result&p=1&quiet=1",
   [
    [
     "wait",
     3
    ],
    [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "r0",
+  "demo=result&p=0&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ]
+  ]
+ ],
+ [
+  "l1",
+  "demo=letters&quiet=1",
+  [
+   [
+    "shot",
+    "a"
+   ],
+   [
     "click",
-    145,
-    154
+    110,
+    560
+   ],
+   [
+    "wait",
+    4
+   ],
+   [
+    "click",
+    290,
+    560
+   ],
+   [
+    "wait",
+    4
+   ],
+   [
+    "click",
+    110,
+    700
+   ],
+   [
+    "wait",
+    4
+   ],
+   [
+    "click",
+    290,
+    700
+   ],
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "c1",
+  "demo=cloze&quiet=1",
+  [
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "click",
+    200,
+    560
    ],
    [
     "wait",
     1
-   ],
-   [
-    "shot",
-    "a"
    ],
    [
     "click",
@@ -96,11 +97,38 @@
    ],
    [
     "wait",
-    6
+    3
    ],
    [
     "shot",
     "b"
+   ],
+   [
+    "click",
+    201,
+    828
+   ],
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "c"
+   ]
+  ]
+ ],
+ [
+  "s1",
+  "demo=settings&quiet=1",
+  [
+   [
+    "wheel",
+    500
+   ],
+   [
+    "shot",
+    "a"
    ]
   ]
  ]

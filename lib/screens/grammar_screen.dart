@@ -637,7 +637,7 @@ class _GrammarPracticeScreenState extends State<GrammarPracticeScreen> {
     final ok = _norm(_answerText) == _norm(task.a);
     setState(() => result = ok);
     if (ok) {
-      Sfx.correct();
+      Sfx.good();
       correct++;
       xp += 3;
       showXpPop(context, 3);

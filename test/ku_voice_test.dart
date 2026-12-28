@@ -2,12 +2,20 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:zimanpro/services/sfx.dart';
 import 'package:zimanpro/services/voice_service.dart';
 
 /// 🎙️ وانە ١ ب کوردی: هەر دەقەکێ مامۆستا دبێژیت، فایلێ دەنگی هەیە
 void main() {
   String plain(String s) => s.replaceAll(RegExp('[\u2066\u2069]|\\*\\*'), '').trim();
   bool has(String t) => File('assets/tts/ku_t/${VoiceService.textKey(plain(t))}.mp3').existsSync();
+
+  test('👏 هەر رستەیەکا مەدحکرنێ دەنگ هەیە', () {
+    expect([for (final t in VoiceService.kuCheers) if (!has(t)) t], isEmpty);
+    for (final p in [...Sfx.praises, Sfx.perfectLine, Sfx.doneLine]) {
+      expect(VoiceService.kuCheers, contains(p.replaceAll(RegExp(r'[👏🌟🎉✅]', unicode: true), '').trim()));
+    }
+  });
 
   test('وانە ١: دەنگێ کوردی یێ تەمامە', () {
     final l = (jsonDecode(File('assets/kurs.json').readAsStringSync())['lessons'] as List).first as Map<String, dynamic>;

@@ -160,7 +160,7 @@ class _QuizScreenState extends State<QuizScreen> {
       verdict = v;
     });
     if (good) {
-      Sfx.correct();
+      Sfx.good();
     } else {
       Sfx.wrong();
     }
@@ -198,6 +198,7 @@ class _QuizScreenState extends State<QuizScreen> {
       widget.onDone!(context, results);
       return;
     }
+    if (pct >= 60) Sfx.praise(pct == 100 ? Sfx.perfectLine : 'دەستخۆش!', delay: 1300);
     await Navigator.pushReplacement(
         context, MaterialPageRoute(builder: (_) => QuizResultScreen(title: widget.title, score: score, total: results.length)));
   }

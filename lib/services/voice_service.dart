@@ -340,6 +340,7 @@ class VoiceService {
   // ───────── لێدان ─────────
   Future<bool> speak(WordConcept c, AppLanguage lang, {double rate = 1.0}) async {
     await init();
+    if (!await _afterCheer()) return false;
     await stopPlayback();
     _nowText = c.text(lang);
     _talkFor(_estimate(c.text(lang), rate));
@@ -377,6 +378,7 @@ class VoiceService {
   Future<void> speakText(String text, AppLanguage lang, {double rate = 1.0, String? gender}) async {
     if (text.trim().isEmpty) return;
     await init();
+    if (!await _afterCheer()) return;
     await stopPlayback();
     _nowText = text;
     _talkFor(_estimate(text, rate));
@@ -407,10 +409,56 @@ class VoiceService {
   /// ئەڤ وانە ب تەمامی ب کوردی هاتییە تۆمارکرن؟ — دا وانەیێن نیڤە نەئاخڤن (kurs_screen: _kuReady)
   bool kuLesson = false;
 
-  bool hasKu(String text) => kuLesson && _aiHas('ku_t', text);
+  bool hasKu(String text) => (kuLesson || kuCheers.contains(text)) && _aiHas('ku_t', text);
+
+  /// 👏 رستێن مەدحکرنێ: ل هەمی ئەپی دهێنە بکارئینان (نە بتنێ د وانەیێن ب کوردی تەمام دا)
+  static const kuCheers = {
+    'دەستخۆش!',
+    'تەمام!',
+    'گەلەک باشە!',
+    'تەمام! گەلەک باشە',
+    'گەلەک باشە! دا بچینە پێش.',
+    'دەستخۆش! وانە تەمامە.',
+    'بێ خەلەتی! ئەز پێ سەربلندم',
+    'خەم نینە.',
+  };
+  Future<void>? _cheering;
+  int _sayRun = 0;
+
+  /// 👏 مەدحکرنەکا کورت؛ دەنگێ بەرسڤێ (speak / speakText) ل هیڤیێ دبیت هەتا خلاس دبیت
+  void cheer(String text, {int delay = 280}) {
+    if (!_aiHas('ku_t', text)) return;
+    late final Future<void> me;
+    me = _cheer(text, delay).whenComplete(() {
+      if (identical(_cheering, me)) _cheering = null;
+    });
+    _cheering = me;
+  }
+
+  Future<void> _cheer(String text, int delay) async {
+    final g0 = _gen;
+    await Future.delayed(Duration(milliseconds: delay));
+    if (g0 != _gen) return; // د ڤی دەمی دا دەنگ هاتە گرتن (شاشە هاتە گوهۆڕین)
+    await stopPlayback();
+    final g = _gen;
+    _nowText = text;
+    if (!await _playAsset('assets/tts/ku_t/${textKey(text)}.mp3', 1)) return;
+    for (var i = 0; i < 50 && g == _gen && speaking.value; i++) {
+      await Future.delayed(const Duration(milliseconds: 60));
+    }
+  }
+
+  /// false = د دەمێ چاڤەرێبوونێ دا دەنگەکێ نویتر هات
+  Future<bool> _afterCheer() async {
+    final me = ++_sayRun;
+    final c = _cheering;
+    if (c != null) await c;
+    return me == _sayRun;
+  }
 
   Future<bool> speakKu(String text) async {
     await init();
+    if (!await _afterCheer()) return false;
     await stopPlayback();
     if (!hasKu(text)) return false;
     _nowText = text;
