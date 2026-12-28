@@ -125,6 +125,7 @@ class VoiceService {
     _prefs = await SharedPreferences.getInstance();
     ttsRate = _prefs!.getDouble('tts_rate') ?? 0.42;
     aiGender = _prefs!.getString('ai_gender') ?? 'm';
+    kuOn = _prefs!.getBool('ku_teacher') ?? true;
     for (final l in AppLanguage.values) {
       final v = _prefs!.getString('voice_${l.code}');
       if (v != null) _preferredVoice[l.code] = v;
@@ -392,6 +393,29 @@ class VoiceService {
       await _tts.setSpeechRate(ttsRate * rate);
       await _tts.speak(text);
     } catch (_) {}
+  }
+
+  // ───────── 🎙️ مامۆستا ب بادینی ─────────
+  /// assets/tts/ku_t/<hash>.mp3 — هەر دەقەکێ کوردی یێ کو دەنگێ وی هەیە (voice_lab/ku_teacher.py)
+  bool kuOn = true;
+  Future<void> setKu(bool on) async {
+    kuOn = on;
+    if (!on) await stopPlayback();
+    await _prefs?.setBool('ku_teacher', on);
+  }
+
+  /// ئەڤ وانە ب تەمامی ب کوردی هاتییە تۆمارکرن؟ — دا وانەیێن نیڤە نەئاخڤن (kurs_screen: _kuReady)
+  bool kuLesson = false;
+
+  bool hasKu(String text) => kuLesson && _aiHas('ku_t', text);
+
+  Future<bool> speakKu(String text) async {
+    await init();
+    await stopPlayback();
+    if (!hasKu(text)) return false;
+    _nowText = text;
+    _talkFor(_estimate(text, 1));
+    return _playAsset('assets/tts/ku_t/${textKey(text)}.mp3', 1);
   }
 
   // ───────── 🔊 هەلبژارتنا باشترین دەنگێ TTS ─────────

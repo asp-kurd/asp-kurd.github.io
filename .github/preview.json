@@ -1,65 +1,49 @@
 [
  [
-  "b1",
-  "demo=kurs&own=de-a1&quiet=1",
+  "k1",
+  "demo=teach&n=1&quiet=1",
   [
    [
     "wait",
-    6
+    5
    ],
    [
     "shot",
     "a"
    ],
    [
-    "wheel",
-    900
+    "wait",
+    22
+   ],
+   [
+    "click",
+    195,
+    790
    ],
    [
     "wait",
-    1
+    16
    ],
    [
     "shot",
     "b"
    ],
    [
-    "wheel",
-    1650
+    "wait",
+    18
+   ],
+   [
+    "click",
+    195,
+    790
    ],
    [
     "wait",
-    1
+    12
    ],
    [
     "shot",
     "c"
-   ]
-  ]
- ],
- [
-  "b2",
-  "demo=kurs&book=en-a2&quiet=1",
-  [
-   [
-    "wait",
-    6
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "wheel",
-    900
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "shot",
-    "b"
    ]
   ]
  ]

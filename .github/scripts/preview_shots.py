@@ -16,6 +16,7 @@ with sync_playwright() as p:
         pg = b.new_page(viewport={"width": big[0], "height": big[1]}, device_scale_factor=1) if big else b.new_page(viewport={"width": 402, "height": 874}, device_scale_factor=1080 / 402 if name.startswith("hd_") else 1.5, **({"user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1"} if name.startswith("ip") else {}))
         logs = []
         pg.on("console", lambda m: logs.append(f"[{m.type}] {m.text}"))
+        pg.on("request", lambda r: "/assets/tts/" in r.url and logs.append("[tts] " + r.url.split("/tts/")[1]))
         pg.on("pageerror", lambda e: logs.append(f"[pageerror] {e}"))
         try:
             pg.goto(f"http://127.0.0.1:8080/?{q}", wait_until="networkidle", timeout=60000)

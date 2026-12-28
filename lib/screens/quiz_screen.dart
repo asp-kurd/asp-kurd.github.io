@@ -96,6 +96,10 @@ class _QuizScreenState extends State<QuizScreen> {
     }
     if (q.audio != null && (q.type == QType.listen || q.q == '🎧')) {
       WidgetsBinding.instance.addPostFrameCallback((_) => _play());
+    } else if (q.audio == null && ui == AppLanguage.badini && voice.kuOn) {
+      // 🎙️ پرسیار ب کوردی
+      final t = q.q.replaceAll(RegExp('[\u2066\u2069]|\\*\\*'), '').trim(), k = i;
+      if (voice.hasKu(t)) Future.delayed(const Duration(milliseconds: 450), () => mounted && i == k && !checked ? voice.speakKu(t) : null);
     }
   }
 
