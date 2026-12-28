@@ -8,11 +8,14 @@ class _Say {
   final String t;
   final String? g; // دەنگێ دیالۆگێ: f · m · f2 · m2
   final bool ku; // 🎙️ ب کوردی (دەنگێ مامۆستای)
-  const _Say(this.id, this.t, [this.g, this.ku = false]);
+  final bool end; // دووماهیا پەیڤەکێ یان رێزەکێ ➔ بێهنەکا درێژتر
+  const _Say(this.id, this.t, [this.g, this.ku = false, this.end = false]);
+  _Say get last => _Say(id, t, g, ku, true);
 }
 
 /// هەمان دەقێن kurs_texts د voice_lab/make_ai_voices.py دا (دەنگێ هەر ئێکی هەیە)
-List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title}) {
+/// [talk] = شرۆڤەیێن درێژ ژی ب کوردی بخوینە (د وانا مامۆستای دا بتنێ ب داخوازێ)
+List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title, bool talk = true}) {
   final out = <_Say>[if (title != null) _Say(-2, _plain(title))];
   final split = RegExp(r'(?<=[.?!])(?<!\d\.) +');
   for (final (i, b) in blocks.indexed) {
@@ -28,15 +31,28 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title}) {
       if (_isKu(x) && _kuCan(x)) out.add(_Say(i, _plain(x), null, true));
     }
 
-    // پەیڤ + رامانا وێ ب کوردی
-    void pair(Iterable<List<dynamic>> xs, String Function(List<dynamic>) de, int k) {
-      for (final x in xs) {
-        add([de(x)]);
-        ku('${x[k]}');
+    void close() {
+      if (out.isNotEmpty) out.add(out.removeLast().last);
+    }
+
+    // پەیڤ ➔ رامانا وێ ب کوردی ➔ دیسا پەیڤ
+    void word(String de, String mean) {
+      add([de]);
+      final n = out.length;
+      ku(mean);
+      if (out.length > n) {
+        add([de]);
+        close();
       }
     }
 
-    if (const {'p', 'r', 'info', 'warn'}.contains(b['k'])) ku('${b['text'] ?? ''}');
+    void pair(Iterable<List<dynamic>> xs, String Function(List<dynamic>) de, int k) {
+      for (final x in xs) {
+        word(de(x), '${x[k]}');
+      }
+    }
+
+    if (talk && const {'p', 'r', 'info', 'warn'}.contains(b['k'])) ku('${b['text'] ?? ''}');
     switch (b['k']) {
       case 'h':
         ku('${b['ku'] ?? ''}');
@@ -53,8 +69,8 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title}) {
         add([for (final x in rows('items')) _clk('${x[1]}')]);
       case 'abc':
         for (final x in rows('items')) {
-          add(['${x[0]}', '${x[2]}']);
-          ku('${x[3]}');
+          add(['${x[0]}']);
+          word('${x[2]}', '${x[3]}');
         }
       case 'art':
         add([for (final x in rows('items')) for (final y in x[2] as List) '${y[0]}']);
@@ -81,6 +97,7 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title}) {
               add(['$c']);
             }
           }
+          if (r.any((c) => _isKu('$c') && _kuCan('$c'))) close();
         }
     }
   }
@@ -133,7 +150,7 @@ class KursReader extends ChangeNotifier {
         await Future.delayed(const Duration(milliseconds: 60));
       }
       if (!ok()) return;
-      await Future.delayed(Duration(milliseconds: slow ? 900 : 480));
+      await Future.delayed(Duration(milliseconds: (slow ? 900 : 480) + (s.end ? 650 : 0)));
       if (!ok()) return;
       if (k + 1 >= all.length) {
         done = true;

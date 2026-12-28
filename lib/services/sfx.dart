@@ -21,8 +21,11 @@ class Sfx {
   }
 
   /// 👏 بەرسڤا دروست: دەنگێ یاریێ + مەدحکرن ب کوردی. [shown] = دەقێ ل سەر شاشێ (دا دەنگ و نڤیسین ئێک بن)
+  /// نە پشتی هەر بەرسڤەکێ: یا ئێکێ، پاشی هەر یا سێیێ، و یا پشتی خەلەتیێ — دا لەز و گوهـ بۆ زمانی بمینن
+  static int _run = 0;
   static void good([String? shown]) {
     correct();
+    if (_run++ % 3 != 0) return;
     praise(shown == null ? nextPraise() : shown);
   }
 
@@ -47,6 +50,7 @@ class Sfx {
 
   /// پشتی خەلەتیێ؛ جار جار دەنگەکێ کەنی (ئەگەر ڤەکری بیت)
   static void wrong() {
+    _run = 0;
     final funny = _p.funnySounds && _rng.nextInt(3) == 0;
     _fx(funny ? 'v3_funny' : 'v3_wrong');
   }
