@@ -739,7 +739,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
 
   Future<void> _check() async {
     final ex = current;
-    _praiseText = native == AppLanguage.badini ? randomPraise() : tr(native, '', 'Super! 🎉', 'Great! 🎉');
+    _praiseText = native == AppLanguage.badini ? (Sfx.kuVoice ? Sfx.nextPraise() : randomPraise()) : tr(native, '', 'Super! 🎉', 'Great! 🎉');
     _comfortText = native == AppLanguage.badini ? randomComfort() : tr(native, '', 'Fast! 💪', 'Almost! 💪');
     AnswerResult? v;
     // 🇩🇪 بەرسڤ ب زمانێ فێربوونێ: شێوازەکێ دی یێ هەمان رامانێ ژی دروستە (دگەل تێبینیێ)
@@ -780,7 +780,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       });
     }
     if (ok) {
-      Sfx.correct();
+      ex.type == ExerciseType.speak && (_speechPct ?? 100) < 50 ? Sfx.correct() : Sfx.good(_praiseText);
     } else if (ex.type != ExerciseType.match) {
       Sfx.wrong();
     }
@@ -2383,13 +2383,16 @@ class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderS
     'دەستخۆش! هندەک خەلەتی هەبوون — جارا بێت بێ خەلەتی',
     'باشە! ب دووبارەکرنێ دێ بێ خەلەتی بی',
   ];
-  late final String _msg = widget.perfect
+  late final String _msg = widget.lang == AppLanguage.badini && Sfx.kuVoice
+      ? (widget.perfect ? Sfx.perfectLine : Sfx.doneLine)
+      : widget.perfect
       ? (widget.lang == AppLanguage.badini ? _perfectKu[_rng.nextInt(_perfectKu.length)] : tr(widget.lang, '', 'Fehlerfrei!', 'Perfect — no mistakes!'))
       : (widget.lang == AppLanguage.badini ? _doneKu[_rng.nextInt(_doneKu.length)] : tr(widget.lang, '', 'Lektion geschafft!', 'Lesson complete!'));
 
   @override
   void initState() {
     super.initState();
+    Sfx.praise(widget.perfect ? Sfx.perfectLine : Sfx.doneLine, delay: 1300); // 🎙️ پشتی مۆزیکا دووماهیێ
     // 🪙 خەلاتێن ڤێ وانێ (پشتی ئەنیمەیشنا ئەنجامێ)
     Future.delayed(const Duration(milliseconds: 3400), () {
       if (mounted) showPendingRewards(context);
@@ -2615,6 +2618,7 @@ class LetterLessonScreen extends StatefulWidget {
 }
 
 class _LetterLessonScreenState extends State<LetterLessonScreen> {
+  String _praiseText = '';
   final progress = ProgressService.instance;
   final voice = VoiceService.instance;
   final _rng = Random();
@@ -2723,7 +2727,8 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
       }
       return;
     }
-    Sfx.correct();
+    _praiseText = Sfx.kuVoice ? Sfx.nextPraise() : randomPraise();
+    Sfx.good(_praiseText);
     setState(() => solved = true);
     int gained;
     if (wrong.isEmpty) {
@@ -2824,7 +2829,7 @@ class _LetterLessonScreenState extends State<LetterLessonScreen> {
                     ? (wrong.isEmpty ? _instruction : tr(native, 'نێزیکە! دیسا هەول بدە 💪', 'Fast! Nochmal 💪', 'Close! Try again 💪'))
                     : (wrong.length >= 3
                         ? tr(native, 'ئەڤ پیتە دێ ل دووماهیێ دووبارە بیت 🔁', 'Kommt am Ende nochmal 🔁', 'This one comes back at the end 🔁')
-                        : (native == AppLanguage.badini ? randomPraise() : 'Super! 🎉')),
+                        : (native == AppLanguage.badini ? _praiseText : 'Super! 🎉')),
                 height: 120,
                 textDirection: native.direction,
               ),

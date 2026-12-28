@@ -188,6 +188,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       'In Dialogen sprechen Frauen immer mit Frauen- und Männer mit Männerstimme.',
                       'In dialogs, women always speak with a female voice and men with a male voice.'),
                   style: TextStyle(color: AppColors.fg54, fontSize: 13)),
+              if (n == AppLanguage.badini) ...[
+                const SizedBox(height: 12),
+                _switch('🎙️', 'مامۆستا ب کوردی', '«دەستخۆش!» پشتی بەرسڤا دروست، و شرۆڤەکرنا وانان ب دەنگێ کوردی', v.kuOn, (x) async {
+                  await v.setKu(x);
+                  if (x) v.cheer('دەستخۆش!');
+                  if (mounted) setState(() {});
+                }),
+              ],
               const SizedBox(height: 18),
               _header(tr(n, 'دەنگ ل سەر مۆبایلێ', 'Töne auf dem Handy', 'Sounds on your phone')),
               const OfflineSounds(),
