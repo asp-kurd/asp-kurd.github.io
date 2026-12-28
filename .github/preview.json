@@ -1,61 +1,102 @@
 [
  [
-  "b1",
-  "demo=kurs&own=de-a1&quiet=1",
+  "k1",
+  "demo=teach&n=1&quiet=1",
   [
    [
     "wait",
-    6
+    14
+   ],
+   [
+    "click",
+    201,
+    828
+   ],
+   [
+    "wait",
+    12
    ],
    [
     "shot",
     "a"
    ],
    [
-    "wheel",
-    900
+    "wait",
+    12
+   ],
+   [
+    "click",
+    201,
+    828
    ],
    [
     "wait",
-    1
+    9
    ],
    [
     "shot",
     "b"
    ],
    [
-    "wheel",
-    1650
-   ],
-   [
     "wait",
-    1
+    25
    ],
    [
     "shot",
     "c"
+   ],
+   [
+    "wait",
+    60
+   ],
+   [
+    "shot",
+    "d"
+   ],
+   [
+    "click",
+    201,
+    828
+   ],
+   [
+    "wait",
+    10
+   ],
+   [
+    "shot",
+    "e"
    ]
   ]
  ],
  [
-  "b2",
-  "demo=kurs&book=en-a2&quiet=1",
+  "k2",
+  "demo=teach&n=1&quiet=1",
   [
    [
     "wait",
-    6
+    3
+   ],
+   [
+    "click",
+    145,
+    154
+   ],
+   [
+    "wait",
+    1
    ],
    [
     "shot",
     "a"
    ],
    [
-    "wheel",
-    900
+    "click",
+    201,
+    828
    ],
    [
     "wait",
-    1
+    6
    ],
    [
     "shot",

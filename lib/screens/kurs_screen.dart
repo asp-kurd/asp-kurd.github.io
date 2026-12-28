@@ -48,6 +48,28 @@ String _ar(Object n) => _ui == AppLanguage.badini
     : '$n';
 Future<void> _say(String t, {double rate = 1, String? gender}) => VoiceService.instance.speakText(_plain(t), Kurs.book.lang, rate: rate, gender: gender);
 
+/// 🎙️ ئەڤ دەقێ کوردی دەنگ هەیە و دەنگێ مامۆستای ڤەکریە؟ (بتنێ دەمێ زمانێ ئەپی بادینی بیت)
+bool _kuCan(String t) => _ui == AppLanguage.badini && VoiceService.instance.kuOn && VoiceService.instance.hasKu(_plain(t));
+
+/// 🎙️ چەند وانەیێن هەر کتێبەکێ ب دەنگێ کوردی تەمامن
+const _kuReady = {'de-a1': 1};
+void _kuOpen(KursLesson l) => VoiceService.instance.kuLesson = l.n <= (_kuReady[Kurs.book.id] ?? 0);
+
+/// 🎙️ ناڤونیشانێ وانێ وەکی مامۆستا دبێژیت
+String _kuTitle(KursLesson l) => 'وانە ${_ar(l.n)}: ${l.ku}';
+
+/// 🎙️ ب کوردی بێژە و ل هیڤیێ بە هەتا خلاس دبیت
+Future<void> _kuSay(String t, bool Function() ok) async {
+  if (!ok() || !_kuCan(t)) return;
+  final v = VoiceService.instance;
+  await v.speakKu(_plain(t));
+  await Future.delayed(const Duration(milliseconds: 200));
+  while (ok() && v.speaking.value) {
+    await Future.delayed(const Duration(milliseconds: 70));
+  }
+  if (ok()) await Future.delayed(const Duration(milliseconds: 260));
+}
+
 /// دەقێ خواندنێ: بێ **ستوور** و نیشانێن ئاراستەیێ (هەمان plain د make_ai_voices.py دا)
 String _plain(String t) => t.replaceAll(RegExp('[\u2066\u2069]|\\*\\*'), '').trim();
 
@@ -654,6 +676,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
     if (!mounted) return;
     setState(() {
       l = Kurs.lessons.where((x) => x.n == widget.n).firstOrNull;
+      if (l != null) _kuOpen(l!);
       if (l != null && rd == null && !l!.isFinal) rd = KursReader(readList(l!.blocks, title: l!.say ? l!.de : null))..addListener(_tick);
       failed = l == null;
     });
@@ -671,6 +694,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
   void dispose() {
     rd?.dispose();
     VoiceService.instance.stopPlayback();
+    VoiceService.instance.kuLesson = false;
     super.dispose();
   }
 

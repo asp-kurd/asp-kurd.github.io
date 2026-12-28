@@ -53,6 +53,7 @@ flutter:
     - assets/tts/de/
     - assets/tts/en/
     - assets/tts/ku/
+    - assets/tts/ku_t/
     - assets/tts/de_f/
     - assets/tts/en_m/
     - assets/tts/de_w/

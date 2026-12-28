@@ -7,7 +7,8 @@ class _Say {
   final int id; // ژمارا پارچێ د وانێ دا
   final String t;
   final String? g; // دەنگێ دیالۆگێ: f · m · f2 · m2
-  const _Say(this.id, this.t, [this.g]);
+  final bool ku; // 🎙️ ب کوردی (دەنگێ مامۆستای)
+  const _Say(this.id, this.t, [this.g, this.ku = false]);
 }
 
 /// هەمان دەقێن kurs_texts د voice_lab/make_ai_voices.py دا (دەنگێ هەر ئێکی هەیە)
@@ -23,21 +24,38 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title}) {
       }
     }
 
+    void ku(String x) {
+      if (_isKu(x) && _kuCan(x)) out.add(_Say(i, _plain(x), null, true));
+    }
+
+    // پەیڤ + رامانا وێ ب کوردی
+    void pair(Iterable<List<dynamic>> xs, String Function(List<dynamic>) de, int k) {
+      for (final x in xs) {
+        add([de(x)]);
+        ku('${x[k]}');
+      }
+    }
+
+    if (const {'p', 'r', 'info', 'warn'}.contains(b['k'])) ku('${b['text'] ?? ''}');
     switch (b['k']) {
       case 'h':
+        ku('${b['ku'] ?? ''}');
         if (b['say'] != null) add(['${b['de']}']);
       case 'p' || 'r' || 'info' || 'warn':
         add([for (final x in (b['say'] as List?) ?? const []) x is List ? '${x[1]}' : '$x']);
       case 'w':
-        add([for (final x in rows('items')) _base('${x[0]}')]);
+        pair(rows('items'), (x) => _base('${x[0]}'), 1);
       case 's' || 'col':
-        add([for (final x in rows('items')) '${x[0]}']);
+        pair(rows('items'), (x) => '${x[0]}', 1);
       case 'n' || 'v7':
-        add([for (final x in rows('items')) '${x[1]}']);
+        pair(rows('items'), (x) => '${x[1]}', 2);
       case 'clk':
         add([for (final x in rows('items')) _clk('${x[1]}')]);
       case 'abc':
-        add([for (final x in rows('items')) ...['${x[0]}', '${x[2]}']]);
+        for (final x in rows('items')) {
+          add(['${x[0]}', '${x[2]}']);
+          ku('${x[3]}');
+        }
       case 'art':
         add([for (final x in rows('items')) for (final y in x[2] as List) '${y[0]}']);
       case 'listen':
@@ -52,13 +70,18 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title}) {
         final who = <String>{for (final x in rows('lines')) '${x[0]}'}.toList();
         for (final x in rows('lines')) {
           add(['${x[1]}'], KursBlock.voice(who, x));
+          ku('${x[2]}');
         }
       case 't':
-        add([
-          for (final r in rows('rows'))
-            for (final c in r)
-              if (!_isKu('$c') && !'$c'.contains('→') && !'$c'.startsWith('-')) '$c'
-        ]);
+        for (final r in rows('rows')) {
+          for (final c in r) {
+            if (_isKu('$c')) {
+              ku('$c');
+            } else if (!'$c'.contains('→') && !'$c'.startsWith('-')) {
+              add(['$c']);
+            }
+          }
+        }
     }
   }
   return out;
@@ -103,8 +126,8 @@ class KursReader extends ChangeNotifier {
       final s = all[k];
       now.value = s;
       notifyListeners();
-      if (k + 1 < all.length) v.preload(all[k + 1].t, Kurs.book.lang, gender: all[k + 1].g);
-      await _say(s.t, rate: slow ? .7 : 1, gender: s.g);
+      if (k + 1 < all.length && !all[k + 1].ku) v.preload(all[k + 1].t, Kurs.book.lang, gender: all[k + 1].g);
+      await (s.ku ? v.speakKu(s.t) : _say(s.t, rate: slow ? .7 : 1, gender: s.g));
       await Future.delayed(const Duration(milliseconds: 150));
       while (ok() && v.speaking.value) {
         await Future.delayed(const Duration(milliseconds: 60));
