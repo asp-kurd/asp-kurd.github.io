@@ -13,6 +13,7 @@ import 'data/examples.dart';
 import 'data/replies.dart';
 import 'data/course_plan.dart';
 import 'data/exams.dart';
+import 'screens/widgets/lesson_note.dart';
 import 'screens/account_screens.dart';
 import 'screens/pro_screen.dart';
 import 'screens/admin_settings.dart';
@@ -118,6 +119,7 @@ Future<void> main() async {
     CloneService.instance.load(),
     ThemeController.instance.load(),
     Glossary.load(),
+    LessonNote.load(),
     SocialLinks.load(),
   ]);
   Backend.instance.contentOverride('tree', fresh: false).then(loadTree); // 🌳 ناڤێن دارێ ژ ئەدمینی
@@ -343,11 +345,10 @@ class ZimanProApp extends StatelessWidget {
       // ✨ وانەیەکا نوو (کارتێن پەیڤێن نوو + ریزبەندی): ?demo=lesson&u=unit_s3a
       'lesson' => () {
           final u = appCurriculum.firstWhere((u) => u.id == (Uri.base.queryParameters['u'] ?? 'unit_s3a'));
-          return InteractiveLessonScreen(
-              unit: u,
-              concepts: u.concepts.take(4).toList(),
-              countUnit: false,
-              focus: CourseFocus.values.firstWhere((f) => f.name == Uri.base.queryParameters['f'], orElse: () => CourseFocus.words));
+          final cs = u.concepts.skip(int.tryParse(Uri.base.queryParameters['i'] ?? '') ?? 0).take(4).toList(), note = LessonNote.of(u);
+          final screen = InteractiveLessonScreen(
+              unit: u, concepts: cs, countUnit: false, focus: CourseFocus.values.firstWhere((f) => f.name == Uri.base.queryParameters['f'], orElse: () => CourseFocus.words));
+          return note != null && Uri.base.queryParameters['note'] == '1' ? LessonNoteScreen(note: note, words: cs, lesson: screen) : screen;
         }(),
       // 🧪 ?demo=ex&t=article&c=s4a_1 — هەر جۆرەکێ پرسیاران بتنێ
       'ex' => () {
@@ -369,7 +370,7 @@ class ZimanProApp extends StatelessWidget {
           unit: null,
           concepts: [allConcepts.firstWhere((c) => c.id == (Uri.base.queryParameters['c'] ?? 'a3_04'))],
           onlyType: ExerciseType.intro),
-      'result' => LessonResultDemo(perfect: Uri.base.queryParameters['p'] == '1'),
+      'result' => LessonResultDemo(perfect: Uri.base.queryParameters['p'] == '1', note: Uri.base.queryParameters['note'] == '1'),
       'pics' => InteractiveLessonScreen(unit: null, concepts: allConcepts.where(hasPic).skip(20).take(5).toList(), onlyType: ExerciseType.pickPicture),
       'match' => InteractiveLessonScreen(
           unit: null, concepts: appCurriculum.firstWhere((u) => u.id == 'unit_s3a').concepts, onlyType: ExerciseType.match),

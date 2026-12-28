@@ -24,6 +24,7 @@ import 'plan_screen.dart';
 import 'pro_screen.dart';
 import 'widgets/combo.dart' show kuNum;
 import 'widgets/hearts_ui.dart';
+import 'widgets/lesson_note.dart';
 import 'widgets/living.dart';
 import 'widgets/mascot.dart' show MascotChar;
 
@@ -717,7 +718,9 @@ void startPathLesson(BuildContext context, PathLesson l) {
       focus: l.isAlphabet || done ? CourseFocus.mix : focusOf(l, c),
     );
   }
-  void push() => Navigator.push(context, MaterialPageRoute(builder: (_) => screen));
+  // 📖 کۆرسا ئێکێ: پێشی لاپەڕێ تێبینیان، پاشی پرسیار
+  final note = c == 0 && !done ? LessonNote.of(l.unit) : null;
+  void push() => Navigator.push(context, MaterialPageRoute(builder: (_) => note == null ? screen : LessonNoteScreen(note: note, words: l.concepts, lesson: screen)));
   // ⏯️ وانا نیڤەکری ➔ بەردەوام بکە یان ژ نوو
   Future<void> go() async {
     final saved = screen is InteractiveLessonScreen ? await LessonResume.load(rkey) : null;
