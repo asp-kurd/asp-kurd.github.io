@@ -52,7 +52,7 @@ Future<void> _say(String t, {double rate = 1, String? gender}) => VoiceService.i
 bool _kuCan(String t) => _ui == AppLanguage.badini && VoiceService.instance.kuOn && VoiceService.instance.hasKu(_plain(t));
 
 /// 🎙️ چەند وانەیێن هەر کتێبەکێ ب دەنگێ کوردی تەمامن
-const _kuReady = {'de-a1': 1};
+const _kuReady = {'de-a1': 2};
 void _kuOpen(KursLesson l) => VoiceService.instance.kuLesson = l.n <= (_kuReady[Kurs.book.id] ?? 0);
 
 /// 🎙️ ناڤونیشانێ وانێ وەکی مامۆستا دبێژیت

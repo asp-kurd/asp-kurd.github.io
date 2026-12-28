@@ -96,7 +96,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
 
   /// ب خۆ: بتنێ رستەیەک یان دوو (دا گوهـ بۆ زمانێ نوی بمینیت)؛ [all] = ب داخوازا فێرخوازی، هەمی شرۆڤە
   List<String> _lines(_Step s, {bool all = false}) => switch (s.kind) {
-        _StepKind.hello => [_say0(s), _kuTitle(widget.lesson), if (all) ...['ئەڤرۆ دێ فێری ڤان تشتان بی:', ...widget.lesson.goal]],
+        _StepKind.hello => [_spoken(s), if (widget.lesson.n == 1) _kuTitle(widget.lesson) else ...['وانە ${_ar(widget.lesson.n)}', widget.lesson.ku], if (all) ...['ئەڤرۆ دێ فێری ڤان تشتان بی:', ...widget.lesson.goal]],
         _StepKind.explain => [
             if (all) ...[
               if (s.title.isNotEmpty) s.title,
@@ -104,8 +104,17 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
                 if (const {'p', 'r', 'info', 'warn'}.contains(b['k'])) '${b['text'] ?? ''}',
             ],
           ],
-        _ => [_say0(s)],
+        _ => [_spoken(s)],
       };
+
+  /// دەنگ: هەمان رستە بێ ژمارا لاپەڕی (ژمارە ل سەرێ شاشێ دیارە) ➔ ئێک تۆمار بۆ هەمی وانەیان
+  String _spoken(_Step s) => widget.lesson.n == 1
+      ? _say0(s)
+      : switch (s.kind) {
+          _StepKind.hello => 'سلاڤ! ئەز مامۆستایێ تە مە. پەرتووکا خۆ ڤەکە، قەلەمەکی بگرە و دا دەستپێبکەین.',
+          _StepKind.write => 'دەستخۆش! نوکە قەلەمی بگرە و راهێنانێن «نۆرا تە یە» چارسەر بکە. پاشی ئەز دێ پشکنم.',
+          _ => _say0(s),
+        };
 
   Future<void> _tell({bool again = false}) async {
     final me = ++_talk;
@@ -303,7 +312,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
           ),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(t, style: TextStyle(fontSize: 15.5, height: 1.7, fontWeight: FontWeight.w700, color: AppColors.fg)),
-            if (_ui == AppLanguage.badini && _lines(s, all: true).any((x) => VoiceService.instance.hasKu(_plain(x)))) _kuBar(s.kind == _StepKind.explain),
+            if (_ui == AppLanguage.badini && _lines(s, all: true).skip(s.kind == _StepKind.explain && s.title.isNotEmpty ? 1 : 0).any((x) => VoiceService.instance.hasKu(_plain(x)))) _kuBar(s.kind == _StepKind.explain),
           ]),
         ),
       ),

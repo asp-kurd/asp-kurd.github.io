@@ -26,6 +26,7 @@ import 'widgets/confetti.dart';
 import 'widgets/example_card.dart';
 import 'widgets/feedback_sheet.dart';
 import 'widgets/hearts_ui.dart';
+import 'widgets/lesson_note.dart';
 import 'widgets/reward_fx.dart';
 import 'widgets/living.dart';
 import 'widgets/mascot.dart';
@@ -107,6 +108,10 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
 
   late final AppLanguage native = progress.nativeLang;
   late final AppLanguage target = progress.targetLang;
+
+  /// 📖 لاپەڕێ تێبینیان (ئەگەر ئەڤ پشکە هەبیت) و پەیڤێن خەلەت بۆ کورتییا دووماهیێ
+  late final LessonNote? note = LessonNote.of(widget.unit);
+  final Map<String, WordConcept> _missed = {};
 
   late List<Exercise> queue;
   final Set<String> _requeued = {};
@@ -740,6 +745,10 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   Future<void> _check() async {
     final ex = current;
     _praiseText = native == AppLanguage.badini ? (Sfx.kuVoice ? Sfx.nextPraise() : randomPraise()) : tr(native, '', 'Super! 🎉', 'Great! 🎉');
+    void miss(WordConcept c) {
+      if (widget.concepts.any((x) => x.id == c.id)) _missed[c.id] = c;
+    }
+
     _comfortText = native == AppLanguage.badini ? randomComfort() : tr(native, '', 'Fast! 💪', 'Almost! 💪');
     AnswerResult? v;
     // 🇩🇪 بەرسڤ ب زمانێ فێربوونێ: شێوازەکێ دی یێ هەمان رامانێ ژی دروستە (دگەل تێبینیێ)
@@ -766,6 +775,13 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       ExerciseType.write || ExerciseType.dictation => v?.accepted ?? false,
       _ => selected == _correctAnswer || (v?.accepted ?? false),
     };
+    if (ex.type == ExerciseType.match) {
+      for (final c in ex.group) {
+        if (matchMissed.contains(c.id)) miss(c);
+      }
+    } else if (!ok) {
+      miss(ex.concept);
+    }
     setState(() {
       checked = true;
       isCorrect = ok;
@@ -908,6 +924,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           correct: firstCorrect.clamp(0, totalInitial),
           total: totalInitial,
           time: _watch.elapsed,
+          recap: note == null ? null : NoteRecap(note!, concepts, _missed.values.toList()),
           onRetry: (ctx) => Navigator.pushReplacement(
               ctx,
               MaterialPageRoute(
@@ -958,6 +975,26 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
             ]),
           ),
           actions: [
+            // 💡 تێبینییا وانێ د هەر دەمەکێ دا
+            if (note != null)
+              Padding(
+                padding: const EdgeInsetsDirectional.only(start: 10),
+                child: Pressable(
+                  onTap: () => showLessonNote(context, note!, widget.concepts),
+                  face: AppColors.gold.withValues(alpha: .2),
+                  lip: AppColors.optionLip,
+                  border: AppColors.gold,
+                  radius: 13,
+                  depth: 2,
+                  borderWidth: 1.4,
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: Row(mainAxisSize: MainAxisSize.min, children: [
+                    const EmojiPic('💡', size: 20),
+                    const SizedBox(width: 4),
+                    Text('تێبینی', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w900, color: AppColors.goldText)),
+                  ]),
+                ),
+              ),
             const SizedBox(width: 12),
             ListenableBuilder(listenable: progress, builder: (_, __) => HeartCount(progress.heartsText)),
             const SizedBox(width: 14),
@@ -2117,6 +2154,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           style: TextStyle(fontSize: 14.5, height: 1.5, color: AppColors.fg60),
         ),
       ],
+      if (!isCorrect && note?.why(c.id) != null) WhyBox(note!.why(c.id)!),
     ]);
   }
 }
@@ -2332,6 +2370,7 @@ class _ResultScreen extends StatefulWidget {
   final int percent, correct, total;
   final Duration time;
   final void Function(BuildContext context) onRetry;
+  final Widget? recap; // 📝 کورتییا وانێ
   const _ResultScreen({
     required this.xp,
     required this.parts,
@@ -2342,6 +2381,7 @@ class _ResultScreen extends StatefulWidget {
     required this.correct,
     required this.total,
     required this.time,
+    this.recap,
     required this.onRetry,
   });
 
@@ -2351,8 +2391,12 @@ class _ResultScreen extends StatefulWidget {
 
 /// 🧪 ?demo=result&p=1
 class LessonResultDemo extends StatelessWidget {
-  final bool perfect;
-  const LessonResultDemo({super.key, this.perfect = false});
+  final bool perfect, note;
+  const LessonResultDemo({super.key, this.perfect = false, this.note = false});
+  Widget? get _recap {
+    final u = appCurriculum.firstWhere((u) => u.id == 'unit_s1a'), n = LessonNote.of(u);
+    return !note || n == null ? null : NoteRecap(n, u.concepts, perfect ? const [] : u.concepts.skip(3).take(2).toList());
+  }
   @override
   Widget build(BuildContext context) => _ResultScreen(
       xp: perfect ? 61 : 31,
@@ -2364,6 +2408,7 @@ class LessonResultDemo extends StatelessWidget {
       correct: perfect ? 14 : 11,
       total: 14,
       time: const Duration(minutes: 3, seconds: 7),
+      recap: _recap,
       onRetry: (_) {});
 }
 
@@ -2503,6 +2548,9 @@ class _ResultScreenState extends State<_ResultScreen> with SingleTickerProviderS
                     _stat(2, const Color(0xFFE08A00), tr(lang, 'دینار', 'Dinar', 'Dinars'), Icons.monetization_on_rounded, (v) => '+${_n((widget.coins * v).round())}'),
                   ]),
                   const SizedBox(height: 13),
+                  if (widget.recap != null)
+                    Appear(index: 7, child: widget.recap!)
+                  else
                   // ⚡ XP ژ کیڤە هاتینە؟
                   Appear(
                     index: 7,

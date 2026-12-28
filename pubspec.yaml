@@ -68,6 +68,7 @@ flutter:
     - assets/book.json
     - assets/kurs.json
     - assets/kurs/
+    - assets/notes/
     - assets/check/
     - assets/piko/wear/
     - assets/a1_summary.json
