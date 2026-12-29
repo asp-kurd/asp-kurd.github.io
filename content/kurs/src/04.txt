@@ -72,6 +72,7 @@ t من / تە / وی …; پەیڤ; نموونە
  وی / وێ / وێ (بێلایەن); ihn / sie / es; Ich kenne ihn.
  مە / هەوە; uns / euch; Er besucht uns.
  وان / هەوە (ب رێز); sie / Sie; Ich verstehe Sie nicht.
+ref 5
 x gap Du ___ nach Berlin. (fahren) = fährst
 x gap Er ___ Deutsch. (sprechen) = spricht
 x gap Dilin ___ einen Film. (sehen) = sieht
@@ -154,6 +155,7 @@ t ئامراز; رامان; نموونە; رامان
  an; ب ... ڤە; an der Wand; ب دیواری ڤە
  über; ل سەر (بێ دەستلێدان); über dem Tisch; ل سەر مێزێ را
  zwischen; د ناڤبەرا; zwischen den Stühlen; د ناڤبەرا کورسییان دا
+ref 6
 s Wo ist der Schlüssel? – Er ist auf dem Tisch. | کلیل ل کیڤەیە؟ – ئەو ل سەر مێزێ یە.
 s Der Kühlschrank steht in der Küche. | سەلاجە ل مەتبەخێ یە.
 s Meine Wohnung hat drei Zimmer. | خانیێ من سێ ژوور هەنە.
@@ -197,6 +199,7 @@ s Ich ziehe die Jacke an. | ئەز چاکێتی لبەر خۆ دکەم.
 s Die Hose passt mir nicht. Sie ist zu klein. | پانتۆل ل من ناهێت. گەلەک بچووکە.
 s Wie gefällt dir das Kleid? – Es gefällt mir sehr gut. | فیستان ب دلێ تەیە؟ – گەلەک ب دلێ منە.
 r passen و gefallen دگەل mir / dir دهێن (Dativ): Das passt mir. Das gefällt dir. جهێناڤ: mir، dir، ihm، ihr، uns، euch، ihnen / Ihnen.
+ref 6
 == den, die, das – diesen, diese, dieses | dieser
 t رەگەز; ئەڤ ...; Akkusativ
  نێر; dieser Mantel; Ich nehme diesen Mantel.

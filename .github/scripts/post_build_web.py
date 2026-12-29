@@ -31,7 +31,14 @@ s = idx.read_text(encoding="utf-8")
 s = re.sub(r'src="flutter_bootstrap\.js(\?v=[^"]*)?"', f'src="flutter_bootstrap.js?v={bid}"', s)
 s = re.sub(r'src="main\.dart\.js(\?v=[^"]*)?"', f'src="main.dart.js?v={bid}"', s)
 s = re.sub(r'href="main\.dart\.js(\?v=[^"]*)?"', f'href="main.dart.js?v={bid}"', s)  # ⚡ preload
+# 🖼️ ئایکۆنێ نوو: ژمارەکا نوو د لینکی دا، دا مۆبایل یێ کەڤن ژ کاشی نەئینن
+ICON_V = "3"
+s = re.sub(r'href="apple-touch-icon\.png(\?v=[^"]*)?"', f'href="apple-touch-icon.png?v={ICON_V}"', s)
 idx.write_text(s, encoding="utf-8")
+import json as _j
+_m = _j.loads((web / "manifest.json").read_text(encoding="utf-8"))
+for _i in _m.get("icons", []): _i["src"] = _i["src"].split("?")[0] + f"?v={ICON_V}"
+(web / "manifest.json").write_text(_j.dumps(_m, ensure_ascii=False, indent=2), encoding="utf-8")
 print("build id:", bid)
 
 # 🛡️ پەڕێ ئەدمینی یێ جودا: /asp-d7k2/ — manifest و ناڤێ خۆ هەنە دا ل Home Screen وەکی «ASP Admin» بمینیت

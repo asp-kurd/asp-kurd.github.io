@@ -74,9 +74,16 @@ t بۆ کێ؟; چاوا؟; نموونە
  du; کار بێ -st; Geh geradeaus! Nimm den Bus!
  ihr; وەکی نوکە، بێ ihr; Geht nach links!
 == Akkusativ و Dativ دگەل ئامرازان | Präpositionen
-t هەردەم Dativ; هەردەم Akkusativ
- mit, aus, bei, nach, seit, von, zu; für, durch, ohne, gegen, um
-r zu + dem = zum (zum Bahnhof) · zu + der = zur (zur Post) · nach بۆ باژێڕ و وەلاتان (nach Berlin) · nach Hause (بۆ مال).
+p پشتی هەر ئامرازەکی ئارتیکل دهێتە گوهۆڕین. دوو گرووپ هەنە؛ هەردوویان ژبەر بکە:
+t حالەت; ئامراز; نموونە; رامان
+ هەردەم **Dativ**; mit, aus, bei, nach, seit, von, zu; Ich fahre mit **dem** Bus.; ئەز ب پاسێ دچم.
+ هەردەم **Akkusativ**; für, durch, ohne, gegen, um; Ich gehe durch **den** Park.; ئەز د ناڤ پارکێ را دچم.
+t بۆ کیڤە؟; ئامراز; نموونە; رامان
+ جهەک یان کەسەک (نێر، بێلایەن); zum = zu + dem; Wie komme ich zum Bahnhof?; چاوا بگەهمە وێستگەهێ؟
+ جهەک (مێ); zur = zu + der; Ich gehe zur Post.; ئەز دچمە پۆستێ.
+ باژێڕ و وەلات; nach; Ich fahre nach Berlin.; ئەز دچمە بەرلینێ.
+ مال; nach Hause; Ich gehe nach Hause.; ئەز دچمە مال.
+ref 7
 d
  Tourist: Entschuldigung, wie komme ich zum Bahnhof? | ببوورە، چاوا بگەهمە وێستگەهێ؟
  Metin: Gehen Sie geradeaus, dann die zweite Straße links. | راست و راست هەرن، پاشی کۆلانا دووێ ل چەپێ.
@@ -210,6 +217,7 @@ s Ich spiele nicht gern Fußball. | ئەز حەز ژ یاریا فوتبۆلێ �
 s Mein Hobby ist Lesen. | هوایەتا من خواندنە.
 s Meine Hobbys sind Schwimmen und Reisen. | هوایەتێن من مەلەڤانی و گەشتن.
 r gern دکەڤیتە پشتی کاری: Ich lese **gern**. پتر = lieber، ژ هەمییان پتر = am liebsten.
+ref 8
 == داخوازکرن | Einladen
 s Hast du Lust? – Ja, gern! / Nein, ich habe keine Lust. | تە دل هەیە؟ – بەلێ، ب کەیفخۆشی! / نەخێر، من دل نینە.
 s Wollen wir am Samstag ins Kino gehen? | شەمبی بچینە سینەمایێ؟
@@ -219,6 +227,7 @@ t بۆ کیڤە؟; رامان
  in den Park, in den Zoo; پارک، باخچێ ئاژەلان (der ➔ in den)
  in die Stadt, in die Disko; باژێڕ، دیسکۆ (die ➔ in die)
 ! Wohin? ➔ Akkusativ: Ich gehe **in den** Park. · Wo? ➔ Dativ: Ich bin **im** Park.
+ref 7
 d
  Zana: Hallo Metin! Was machst du am Wochenende? | سلاڤ مەتین! ل دووماهیا حەفتیێ چ دکەی؟
  Metin: Am Samstag spiele ich Fußball. Am Sonntag habe ich Zeit. | شەمبی فوتبۆل دکەم. ئێکشەمبی دەمێ من هەیە.
@@ -334,6 +343,7 @@ wr نامەیەکێ بۆ هەڤالێ خۆ Metin بنڤیسە: تو نەخۆشی
 == رێزبەندی | Satzbau
 b 1 Ich|2* kann|gut Deutsch|sprechen* = ئەز دشێم باش ب ئەلمانی بئاخڤم.
 p کارێ هاریکار ل جهێ دووێ یە و دهێتە گوهۆڕین. کارێ سەرەکی دچیتە **دووماهیێ** و وەکی خۆ (Infinitiv) دمینیت.
+ref 9
 == شەش کار | Sechs Verben
 t کەس; können (شیان); müssen (دڤێت); wollen (ڤیان); dürfen (دەستوور); sollen (دبێژن بکە); möchten (خواستن)
  ich; kann; muss; will; darf; soll; möchte
@@ -432,6 +442,7 @@ t هاریکار; کەنگی؟; نموونە
  sein; لڤین ژ جهەکی بۆ جهەکی، و گوهۆڕین; Ich bin gegangen. Ich bin aufgestanden.
  sein; sein و bleiben ژی; Ich bin zu Hause geblieben.
 ! نەبێژە Ich habe gekommen. دروست: Ich **bin** gekommen.
+ref 10
 == ١٢ کارێن گرنگ: ژبەر بکە | Liste
 t کار; رامان; Perfekt
  machen; کرن; hat gemacht

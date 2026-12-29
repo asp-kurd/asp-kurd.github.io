@@ -22,7 +22,13 @@ class KursLesson {
 
   /// ناڤونیشانێ بیانی دهێتە خواندن
   final bool say;
-  const KursLesson(this.n, this.de, this.ku, this.pose, this.goal, this.blocks, this.quiz, this.page, this.exPage, {this.say = false});
+
+  /// 📖 شرۆڤەیا رێزمانێ: ژمارا وێ (١، ٢ …) و پشتی کیژ وانێ دهێت. ٠ = وانەیەکا ئاسایی
+  final int gram, after;
+  const KursLesson(this.n, this.de, this.ku, this.pose, this.goal, this.blocks, this.quiz, this.page, this.exPage, {this.say = false, this.gram = 0, this.after = 0});
+
+  /// د کیژ نیڤا کتێبێ دا یە (A1 یان A1.5)
+  int get spot => gram > 0 ? after : n;
 
   /// پێداچوون = ئەزموونا حەفتیێ
   bool get review => blocks.any((b) => b['k'] == 'rev');
@@ -134,6 +140,12 @@ class Kurs {
   static final Map<String, List<KursLesson>> _all = {};
   static final Map<String, Future<void>> _loads = {};
   static List<KursLesson> get lessons => _all[book.asset] ?? const [];
+
+  /// 📖 شرۆڤەیێن رێزمانێ (n = ٥١، ٥٢ …؛ QR: ?b=51)
+  static const gramN = 50;
+  static final Map<String, List<KursLesson>> _gram = {};
+  static List<KursLesson> get grammar => _gram[book.asset] ?? const [];
+  static KursLesson? find(int n) => (n > gramN ? grammar : lessons).where((x) => x.n == n).firstOrNull;
   static final Map<String, List<KursMail>> _mails = {};
   static List<KursMail> get mails => _mails[book.asset] ?? const [];
 
@@ -191,7 +203,7 @@ class Kurs {
     final m = RegExp(r'^([a-z]?(?:\d-)?)(\d{1,2})q?$').firstMatch((s ?? '').trim().toLowerCase());
     if (m == null) return null;
     final n = int.parse(m[2]!);
-    if (n < 1 || n > mailN) return null;
+    if (n < 1 || (n > mailN && n <= gramN)) return null;
     for (final b in kursBooks) {
       if (b.code == m[1]) return (b, n);
     }
@@ -214,8 +226,8 @@ class Kurs {
       final j = jsonDecode(CastStore.text(await rootBundle.loadString(asset))) as Map<String, dynamic>;
       _mails[asset] = [for (final m in (j['mails'] as List?) ?? const []) KursMail(m as Map)];
       _mailPage[asset] = (j['mailPage'] as num?)?.toInt() ?? 0;
-      _all[asset] = [
-        for (final l in j['lessons'] as List)
+      List<KursLesson> read(List? xs) => [
+        for (final l in xs ?? const [])
           KursLesson(
             (l['n'] as num).toInt(),
             '${l['de']}',
@@ -227,8 +239,12 @@ class Kurs {
             (l['page'] as num).toInt(),
             (l['exPage'] as num).toInt(),
             say: l['say'] != null,
+            gram: (l['gram'] as num?)?.toInt() ?? 0,
+            after: (l['after'] as num?)?.toInt() ?? 0,
           ),
       ];
+      _gram[asset] = read(j['grammar'] as List?);
+      _all[asset] = read(j['lessons'] as List);
     } catch (_) {
       _loads.remove(asset); // جارەکا دی دهێتە تاقیکرن
     }

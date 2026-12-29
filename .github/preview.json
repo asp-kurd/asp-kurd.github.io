@@ -1,65 +1,35 @@
 [
  [
-  "n3",
-  "demo=lesson&u=unit_s1a&i=1&f=mix&quiet=1",
+  "g1",
+  "demo=kurslock&n=55&quiet=1",
   [
-   [
-    "click",
-    201,
-    828
-   ],
    [
     "wait",
     2
    ],
    [
-    "click",
-    107,
-    441
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    700
    ],
    [
     "wait",
     1
-   ],
-   [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    3
    ],
    [
     "shot",
     "b"
    ],
    [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "click",
-    107,
-    441
+    "wheel",
+    900
    ],
    [
     "wait",
     1
-   ],
-   [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    3
    ],
    [
     "shot",
@@ -68,138 +38,73 @@
   ]
  ],
  [
-  "n4",
-  "demo=lesson&u=unit_s1a&i=1&f=mix&quiet=1",
+  "g2",
+  "demo=kurslock&n=30&quiet=1",
   [
-   [
-    "click",
-    201,
-    828
-   ],
    [
     "wait",
     2
    ],
    [
-    "click",
-    107,
-    441
+    "wheel",
+    1750
    ],
    [
     "wait",
     1
    ],
    [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
     "shot",
-    "b"
-   ],
-   [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "click",
-    107,
-    441
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "c"
+    "a"
    ]
   ]
  ],
  [
-  "n5",
-  "demo=lesson&u=unit_s1a&i=1&f=mix&quiet=1",
+  "g3",
+  "demo=teach&n=59&quiet=1",
   [
    [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
     "click",
-    201,
+    170,
     828
    ],
+   [
+    "wait",
+    4
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "g4",
+  "demo=kurs&quiet=1",
+  [
    [
     "wait",
     2
    ],
    [
-    "click",
-    107,
-    455
+    "wheel",
+    2300
    ],
    [
     "wait",
     1
    ],
    [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
     "shot",
-    "b"
-   ],
-   [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "click",
-    107,
-    455
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "click",
-    201,
-    828
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "c"
+    "a"
    ]
   ]
  ]

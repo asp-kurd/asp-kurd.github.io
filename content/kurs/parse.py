@@ -2,9 +2,17 @@ import os as _o; HERE=_o.path.dirname(_o.path.abspath(__file__))+'/'; REPO=_o.pa
 import re,glob,random,json,cfg
 if cfg.EN: from en_laut import laut
 else: from lautschrift import laut
-def load():
+G0=50   # 📖 شرۆڤەیێن رێزمانێ: ژمارا ناڤخۆیی ٥١، ٥٢ … (د QR ـێ دا ژی: ?b=51)
+GF=HERE+f'gram/{cfg.LANG}_{cfg.LEVEL.lower()}.txt'
+def gram():
+    if not _o.path.exists(GF): return []
+    X=load([GF])
+    for i,g in enumerate(X,1): assert g['n']==i,(i,g['ku']); g['n']=G0+i; g['gram']=i
+    assert [g['after'] for g in X]==sorted(g['after'] for g in X)
+    return X
+def load(files=None):
     L=[];cur=None;mode=None
-    for f in sorted(glob.glob(cfg.SRC+'*.txt')):
+    for f in files or sorted(glob.glob(cfg.SRC+'*.txt')):
         for no,l in enumerate(open(f),1):
             l=cfg.pick(l.rstrip('\n')); w=f'{f[-6:]}:{no}'
             if not l.strip(): mode=None; continue
@@ -18,7 +26,19 @@ def load():
                 continue
             k,_,r=l.partition(' '); r=r.strip(); mode=None
             if k=='#':
-                n,de,ku,pose=sp(r); cur=dict(n=int(n),de=de,ku=ku,pose=pose,blocks=[],ex=[],goal=[]); L.append(cur)
+                a=sp(r); n,de,ku,pose=a[:4]; cur=dict(n=int(n),de=de,ku=ku,pose=pose,blocks=[],ex=[],goal=[]); L.append(cur)
+                if len(a)>4: cur['after']=int(a[4])
+            elif k=='ref': cur['blocks'].append(dict(k='ref',n=G0+int(r)))
+            elif k=='tea': cur['blocks'].append(dict(k='tea',text=r))
+            elif k=='st': cur['blocks'].append(dict(k='st',items=[x.strip() for x in r.split('؛')]))
+            elif k=='+':
+                a=sp(r); assert len(a)==4,w; last=cur['blocks'][-1]
+                if last['k']!='pm': last=dict(k='pm',items=[]); cur['blocks'].append(last)
+                last['items'].append(a)
+            elif k=='cs':
+                a,ku=r.rsplit(' = ',1); ps=[x.split(':',1) for x in a.split('|')]; assert all(len(x)==2 and x[0] in 'NADVX' for x in ps),w; last=cur['blocks'][-1]
+                if last['k']!='cs': last=dict(k='cs',items=[]); cur['blocks'].append(last)
+                last['items'].append([ps,ku])
             elif k=='>': cur['goal']=[x.strip() for x in r.split('؛')]
             elif k=='==': ku,de=sp(r); cur['blocks'].append(dict(k='h',ku=ku,de=de))
             elif k=='w':

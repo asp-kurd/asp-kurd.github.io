@@ -55,6 +55,9 @@ bool _kuCan(String t) => _ui == AppLanguage.badini && VoiceService.instance.kuOn
 const _kuReady = {'de-a1': 2};
 void _kuOpen(KursLesson l) => VoiceService.instance.kuLesson = l.n <= (_kuReady[Kurs.book.id] ?? 0);
 
+/// «وانە ٣» یان «رێزمان ٥»
+String _name(KursLesson l) => l.gram > 0 ? '${tr(_ui, 'رێزمان', 'Grammatik', 'Grammar')} ${_ar(l.gram)}' : '${tr(_ui, 'وانە', 'Lektion', 'Lesson')} ${_ar(l.n)}';
+
 /// 🎙️ ناڤونیشانێ وانێ وەکی مامۆستا دبێژیت
 String _kuTitle(KursLesson l) => 'وانە ${_ar(l.n)}: ${l.ku}';
 
@@ -79,6 +82,9 @@ String _base(String w) => _en ? w : w.replaceAll(RegExp(r' \(Pl\.\)'), '').repla
 final _arRe = RegExp('[\u0620-\u06d5]');
 final _latRe = RegExp('[A-Za-zÄÖÜäöüß]');
 bool _isKu(String s) => _arRe.hasMatch(s);
+
+/// «zu + Dativ»، «be-، ver-»: ناهێنە خواندن (هەمان NO_SAY د make_ai_voices.py دا)
+final _noSay = RegExp(r'→|[+=]|… -|-(?=,|$| /)|^-');
 
 /// نڤیسین ب **ستوور** و ئاراستەیا دروست
 Widget _tx(String s, {double size = 16, Color? color, FontWeight? w, TextAlign? align, double h = 1.6}) {
@@ -574,9 +580,37 @@ class _KursScreenState extends State<KursScreen> {
             ]),
           ),
         ),
+        for (final g in Kurs.grammar) if (g.after == l.n) _gramTile(g),
       ],
     ];
   }
+
+  /// 📖 «رێزمان ٥: Akkusativ» د ناڤ لیستا وانەیان دا
+  Widget _gramTile(KursLesson g) => Padding(
+        padding: const EdgeInsetsDirectional.only(start: 22, bottom: 9),
+        child: Pressable(
+          onTap: () => _open(g),
+          face: Color.alphaBlend(AppColors.gold.withValues(alpha: .15), AppColors.card),
+          lip: AppColors.optionLip,
+          border: Kurs.done(g.n) ? AppColors.green : AppColors.gold,
+          radius: 18,
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+          child: Row(children: [
+            Kurs.done(g.n) ? const Icon(Icons.check_circle_rounded, color: AppColors.green, size: 32) : const EmojiPic('📖', size: 32),
+            const SizedBox(width: 11),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(_name(g), style: TextStyle(fontSize: 12.5, height: 1.4, fontWeight: FontWeight.w900, color: AppColors.goldText)),
+                Text(g.ku, style: TextStyle(fontSize: 15.5, fontWeight: FontWeight.w800, color: AppColors.fg, height: 1.45)),
+              ]),
+            ),
+            if (!Books.free(Kurs.book.lock, g.n))
+              const BookLock()
+            else if (Kurs.best(g.n) != null)
+              Text('\u2066${Kurs.best(g.n)}%\u2069', style: TextStyle(fontWeight: FontWeight.w900, color: Kurs.done(g.n) ? AppColors.green : AppColors.orange)),
+          ]),
+        ),
+      );
 }
 
 /// ⬇️ PDF: بۆ Pro کتێبا تەمام (کلیل ژ سێرڤەری)، بۆ هەمییان نموونەیا بێ پارە
@@ -675,7 +709,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
     await Kurs.load();
     if (!mounted) return;
     setState(() {
-      l = Kurs.lessons.where((x) => x.n == widget.n).firstOrNull;
+      l = Kurs.find(widget.n);
       if (l != null) _kuOpen(l!);
       if (l != null && rd == null && !l!.isFinal) rd = KursReader(readList(l!.blocks, title: l!.say ? l!.de : null))..addListener(_tick);
       failed = l == null;
@@ -744,7 +778,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                       ? tr(_ui, 'ئەزموونا دووماهیێ', 'Abschlusstest', 'Final exam')
                       : x.review
                           ? tr(_ui, 'ئەزموونا حەفتیێ', 'Wochentest', 'Weekly test')
-                          : '${tr(_ui, 'وانە', 'Lektion', 'Lesson')} ${_ar(x.n)}',
+                          : _name(x),
                   questions: fin ? Kurs.finalExam() : x.quiz,
                   onDone: !fin
                       ? (ctx, res) => Navigator.pushReplacement(ctx, MaterialPageRoute(builder: (_) => KursReportScreen(lesson: x, results: res)))
@@ -773,7 +807,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
       child: Scaffold(
         appBar: AppBar(
           leading: IconButton(icon: Icon(widget.exit == null ? Icons.arrow_back_rounded : Icons.close_rounded), onPressed: _close),
-          title: Text(x == null ? '' : 'وانە ${_ar(x.n)}', style: const TextStyle(fontFamily: 'Sarchia', fontWeight: FontWeight.w900)),
+          title: Text(x == null ? '' : _name(x), style: const TextStyle(fontFamily: 'Sarchia', fontWeight: FontWeight.w900)),
           actions: [
             if (x != null && Kurs.best(x.n) != null)
               Padding(
@@ -828,7 +862,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
           borderRadius: BorderRadius.circular(24),
           border: Border.all(color: AppColors.gold.withValues(alpha: .6), width: 1.6),
           gradient: LinearGradient(
-              begin: Alignment.topRight, end: Alignment.bottomLeft, colors: x.review ? const [Color(0xFF0F6B46), Color(0xFF06301F)] : const [Color(0xFF14468F), Color(0xFF061230)]),
+              begin: Alignment.topRight, end: Alignment.bottomLeft, colors: x.gram > 0 ? const [Color(0xFF7A5200), Color(0xFF2B1A00)] : x.review ? const [Color(0xFF0F6B46), Color(0xFF06301F)] : const [Color(0xFF14468F), Color(0xFF061230)]),
         ),
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 16),
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -917,8 +951,78 @@ class KursBlock extends StatelessWidget {
       Text(s, textDirection: TextDirection.ltr, textAlign: align, style: TextStyle(fontSize: size, fontWeight: FontWeight.w800, height: 1.35, color: color ?? AppColors.germanText));
   Widget _pr(String s) => s.isEmpty ? const SizedBox.shrink() : Text(s, textAlign: TextAlign.center, style: TextStyle(fontSize: 12.5, height: 1.5, color: AppColors.goldText));
 
+  /// ➕ ئەرێ (کەسک) · ➖ نەرێ (سۆر)
+  Widget _pm(String de, String ku, bool yes) {
+    final c = yes ? const Color(0xFF2E9E44) : const Color(0xFFE8395B);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 4),
+      child: _lit(
+        de,
+        InkWell(
+          borderRadius: BorderRadius.circular(14),
+          onTap: () => _tap(de),
+          child: Container(
+            padding: const EdgeInsets.fromLTRB(11, 7, 11, 8),
+            decoration: BoxDecoration(color: Color.alphaBlend(c.withValues(alpha: .15), AppColors.card), borderRadius: BorderRadius.circular(14), border: Border.all(color: c.withValues(alpha: .5), width: 1.3)),
+            child: Row(children: [
+              Container(width: 25, height: 25, alignment: Alignment.center, decoration: BoxDecoration(shape: BoxShape.circle, color: c), child: Icon(yes ? Icons.add_rounded : Icons.remove_rounded, size: 20, color: Colors.white)),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  _tx(de, size: 16, h: 1.4, w: FontWeight.w800, color: AppColors.germanText),
+                  _tx(ku, size: 14, color: AppColors.fg70, h: 1.5),
+                ]),
+              ),
+              Icon(Icons.volume_up_rounded, size: 19, color: AppColors.accent),
+            ]),
+          ),
+        ),
+        r: 14,
+      ),
+    );
+  }
+
+  /// 🎨 رستە ب رەنگێن حالەتان: کی؟ (شین) · Akkusativ (پرتەقالی) · Dativ (مۆر) · کار (زەر)
+  Widget _case(List<(String, String)> ps, String ku) {
+    final all = ps.map((p) => p.$2).join(' ');
+    (String, Color, Color) look(String r) => switch (r) {
+          'N' => ('کی؟ چ؟', const Color(0xFF1E63D0), Colors.white),
+          'A' => (_en ? 'بەرکار' : 'Akkusativ', const Color(0xFFD96A00), Colors.white),
+          'D' => (_en ? 'بۆ کێ؟' : 'Dativ', const Color(0xFF7A3FC4), Colors.white),
+          'V' => ('کار', const Color(0xFFFFC531), const Color(0xFF2A1C00)),
+          _ => ('', AppColors.cardAlt, AppColors.fg),
+        };
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Column(children: [
+        _lit(
+          all,
+          GestureDetector(
+            onTap: () => _tap(all),
+            child: Directionality(
+              textDirection: TextDirection.ltr,
+              child: Wrap(alignment: WrapAlignment.center, spacing: 6, runSpacing: 6, children: [
+                for (final p in ps)
+                  Column(mainAxisSize: MainAxisSize.min, children: [
+                    Text(look(p.$1).$1, style: TextStyle(fontSize: 11, height: 1.5, fontWeight: FontWeight.w800, color: AppColors.fg60)),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+                      decoration: BoxDecoration(borderRadius: BorderRadius.circular(12), color: look(p.$1).$2),
+                      child: Text(p.$2, style: TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: look(p.$1).$3)),
+                    ),
+                  ]),
+              ]),
+            ),
+          ),
+        ),
+        const SizedBox(height: 5),
+        _tx(ku, size: 14.5, color: AppColors.fg70, align: TextAlign.center),
+      ]),
+    );
+  }
+
   @override
-  Widget build(BuildContext context) => Padding(padding: EdgeInsets.only(bottom: b['k'] == 'h' ? 8 : 12, top: b['k'] == 'h' ? 10 : 0), child: _body());
+  Widget build(BuildContext context) => Padding(padding: EdgeInsets.only(bottom: b['k'] == 'h' ? 8 : 12, top: b['k'] == 'h' ? 10 : 0), child: _body(context));
 
   Widget _box(String label, Color c, String text) => Container(
         padding: const EdgeInsets.fromLTRB(14, 11, 14, 12),
@@ -934,7 +1038,7 @@ class KursBlock extends StatelessWidget {
         ]),
       );
 
-  Widget _body() {
+  Widget _body(BuildContext context) {
     switch (b['k']) {
       case 'h':
         return Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
@@ -1100,6 +1204,76 @@ class KursBlock extends StatelessWidget {
               )),
           ]),
         );
+      case 'tea':
+        return Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
+          if (pikoOn) const Piko(clip: PikoClip.coach, size: 74),
+          const SizedBox(width: 6),
+          Expanded(
+            child: Container(
+              padding: const EdgeInsets.fromLTRB(14, 10, 14, 12),
+              decoration: BoxDecoration(
+                color: Color.alphaBlend(AppColors.accent.withValues(alpha: .13), AppColors.card),
+                borderRadius: const BorderRadius.only(topLeft: Radius.circular(18), bottomLeft: Radius.circular(18), bottomRight: Radius.circular(18), topRight: Radius.circular(4)),
+                border: Border.all(color: AppColors.accent.withValues(alpha: .5), width: 1.5),
+              ),
+              child: _boxText('${b['text']}', size: 15.5, h: 1.8),
+            ),
+          ),
+        ]);
+      case 'st':
+        return Column(children: [
+          for (final (i, x) in (b['items'] as List).indexed)
+            Container(
+              margin: const EdgeInsets.only(bottom: 7),
+              padding: const EdgeInsets.fromLTRB(12, 9, 12, 9),
+              decoration: BoxDecoration(color: AppColors.cardAlt, borderRadius: BorderRadius.circular(14)),
+              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Container(
+                  width: 28,
+                  height: 28,
+                  alignment: Alignment.center,
+                  decoration: const BoxDecoration(shape: BoxShape.circle, color: goldDeep),
+                  child: Text(_ar(i + 1), style: const TextStyle(fontFamily: 'Sarchia', fontSize: 15, height: 1.2, fontWeight: FontWeight.w900, color: Color(0xFF2A1C00))),
+                ),
+                const SizedBox(width: 10),
+                Expanded(child: _tx('$x', size: 15, h: 1.7)),
+              ]),
+            ),
+        ]);
+      case 'pm':
+        return Column(children: [
+          for (final x in _rows('items')) ...[
+            _pm('${x[0]}', '${x[1]}', true),
+            _pm('${x[2]}', '${x[3]}', false),
+            const SizedBox(height: 7),
+          ],
+        ]);
+      case 'cs':
+        return Column(children: [for (final x in _rows('items')) _case([for (final p in x[0] as List) ('${p[0]}', '${p[1]}')], '${x[1]}')]);
+      case 'ref':
+        return Pressable(
+          onTap: () {
+            KursReader.active?.pause();
+            Navigator.push(context, MaterialPageRoute(builder: (_) => kursPage((b['n'] as num).toInt())));
+          },
+          face: Color.alphaBlend(AppColors.gold.withValues(alpha: .16), AppColors.card),
+          lip: AppColors.optionLip,
+          border: AppColors.gold,
+          radius: 16,
+          depth: 3,
+          padding: const EdgeInsets.fromLTRB(12, 9, 12, 10),
+          child: Row(children: [
+            const EmojiPic('📖', size: 30),
+            const SizedBox(width: 11),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text('شرۆڤەیا تەمام · رێزمان ${_ar((b['gram'] as num).toInt())} · لاپەڕێ ${_ar((b['page'] as num).toInt())}', style: TextStyle(fontSize: 12.5, height: 1.5, fontWeight: FontWeight.w800, color: AppColors.goldText)),
+                _tx('${b['ku']}', size: 15.5, h: 1.5, w: FontWeight.w800),
+              ]),
+            ),
+            Icon(Icons.chevron_right_rounded, color: AppColors.goldText),
+          ]),
+        );
       case 't':
         return _table();
       case 'b':
@@ -1245,7 +1419,7 @@ class KursBlock extends StatelessWidget {
         padding: EdgeInsets.symmetric(horizontal: small ? 9 : (n >= 4 ? 5 : 8), vertical: 8),
         child: _tx(s, size: fs, h: 1.45, w: top || de ? FontWeight.w800 : null, color: top ? Colors.white : (de ? AppColors.germanText : null)),
       );
-      return top || !de || s.contains('→') || s.startsWith('-') ? w : _lit(s, r: 6, InkWell(onTap: () => _tap(s), child: w));
+      return top || !de || _noSay.hasMatch(s) ? w : _lit(s, r: 6, InkWell(onTap: () => _tap(s), child: w));
     }
 
     return Container(

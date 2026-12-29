@@ -9,6 +9,7 @@ RANGE = f'وانە {kn(cfg.VON)}–{kn(cfg.BIS)}'
 DAYS = [cfg.VON + i for i in (0, 4, 9, 14, 19)]
 PF = f'pages{cfg.TEIL}.json'
 PG = json.load(open(PF)) if os.path.exists(PF) else {}
+import build as _B; _B.PGS.update({str(k): v for k, v in PG.items()})
 OTHER = cfg.LEVEL + ('.5' if T1 else '')
 g = lambda s: f'<bdi class="g">{s}</bdi>'
 ORT = {'A1.5': 'پرا دەلال، زاخۆ', 'A2.5': 'کەلەها هەولێرێ', 'B1.5': 'ئامێدی'} | dict(zip(('A1', 'A2', 'B1'), {'de': ('دەروازەیا براندنبورگ، بەرلین', 'کاتدرالا کۆلنێ', 'دۆما بەرلینێ و بورجا تەلەفزیۆنێ'), 'uk': ('Big Ben، لەندەن', 'Tower Bridge، لەندەن', 'London Eye، لەندەن'), 'us': ('Capitol، واشنتۆن', 'Golden Gate، سان فرانسیسکۆ', 'نیویۆرک')}[cfg.ED if EN else 'de']))
@@ -35,7 +36,7 @@ def toc(L, EX):
     a = lambda k, n, t, s, c='': f'<a href="#{k}" class="{c}"><b>{n}</b><span>{t}{s}</span><i>{kn(PG.get(k.lstrip("L"), ""))}</i></a>'
     o = f'<section class="fm" id="F3"><h2 class="big">ناڤەرۆک <small>{cfg.TITLE} · {cfg.STUFE}</small></h2><div class="toc t2">'
     o += ''.join(a(k, '•', t, '', 'x') for k, t in (('F0', 'ئەڤ کتێبە یا …'), ('F1', 'چاوا ڤێ پەرتووکێ ب کار بینی؟'), ('F2', 'پلانا خۆ هەلبژێرە')))
-    o += ''.join(a(f'L{l["n"]}', kn(l['n']), mix(l['ku']), f'<small>{E(l["de"])}</small>', 'rv' if rv(l) else '') for l in L)
+    o += ''.join(a(f'L{l["n"]}', 'ر' + kn(l['gram']) if l.get('gram') else kn(l['n']), mix(l['ku']), f'<small>{E(l["de"])}</small>', 'gm' if l.get('gram') else 'rv' if rv(l) else '') for l in _B.seq(L))
     return o + ''.join(a(k, '+', t, '', 'x') for k, t in EX) + f'</div><div class="pkr"><img src="{piko("coach", 420)}"></div></section>'
 
 def _test():

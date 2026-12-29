@@ -52,12 +52,12 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title, bool talk
       }
     }
 
-    if (talk && const {'p', 'r', 'info', 'warn'}.contains(b['k'])) ku('${b['text'] ?? ''}');
+    if (talk && const {'p', 'r', 'info', 'warn', 'tea'}.contains(b['k'])) ku('${b['text'] ?? ''}');
     switch (b['k']) {
       case 'h':
         ku('${b['ku'] ?? ''}');
         if (b['say'] != null) add(['${b['de']}']);
-      case 'p' || 'r' || 'info' || 'warn':
+      case 'p' || 'r' || 'info' || 'warn' || 'tea':
         add([for (final x in (b['say'] as List?) ?? const []) x is List ? '${x[1]}' : '$x']);
       case 'w':
         pair(rows('items'), (x) => _base('${x[0]}'), 1);
@@ -65,6 +65,15 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title, bool talk
         pair(rows('items'), (x) => '${x[0]}', 1);
       case 'n' || 'v7':
         pair(rows('items'), (x) => '${x[1]}', 2);
+      case 'pm':
+        for (final x in rows('items')) {
+          word('${x[0]}', '${x[1]}');
+          word('${x[2]}', '${x[3]}');
+        }
+      case 'cs':
+        for (final x in rows('items')) {
+          word([for (final p in x[0] as List) '${p[1]}'].join(' '), '${x[1]}');
+        }
       case 'clk':
         add([for (final x in rows('items')) _clk('${x[1]}')]);
       case 'abc':
@@ -93,7 +102,7 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title, bool talk
           for (final c in r) {
             if (_isKu('$c')) {
               ku('$c');
-            } else if (!'$c'.contains('→') && !'$c'.startsWith('-')) {
+            } else if (!_noSay.hasMatch('$c')) {
               add(['$c']);
             }
           }
