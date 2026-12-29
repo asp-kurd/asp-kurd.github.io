@@ -79,7 +79,7 @@ t پێشناڤ; نموونە; رامان
  auf + Akkusativ; Der Brief, auf den ich warte, ist wichtig.; نامەیا ئەز ل هیڤیێ، یا گرنگە.
  in + Dativ; Das Haus, in dem wir wohnen, ist alt.; خانیێ ئەم تێدا دژین، یێ کەڤنە.
 + Das ist ein Buch, das ich gern lese. | ئەڤە پەرتووکەکە ئەز حەز ژ خواندنا وێ دکەم. | Das ist ein Buch, das ich **nicht** gern lese. | ئەڤە پەرتووکەکە ئەز حەز ژ خواندنا وێ ناکەم.
-! پەیڤا گرێدانێ نەهێلە! د ئینگلیزی دا دشێی بێژی «the man I know»، د ئەلمانی دا نە: der Mann, **den** ich kenne.
+! پەیڤا گرێدانێ ژ بیر نەکە! د ئەلمانی دا هەردەم دڤێت: der Mann, **den** ich kenne.
 x sel Die Frau, ___ dort steht, ist meine Lehrerin. | der | *die | den
 x sel Der Film, ___ wir gesehen haben, war toll. | der | *den | dem
 x sel Die Kinder, mit ___ ich spiele, sind klein. | den | die | *denen
@@ -321,7 +321,7 @@ t گرێدەر; رامان; نموونە
  nicht nur … sondern auch; نە بتنێ … بەلکی; Sie ist nicht nur nett, sondern auch klug.
  zwar … aber; راستە … بەلێ; Es ist zwar teuer, aber gut.
  je … desto; چەند … هند; Je mehr ich übe, desto besser spreche ich.
-! پشتی weder … noch **nicht** یان **kein** ناهێت. ئەو بخۆ نەرێنە.
+! دگەل weder … noch پەیڤێن **nicht** و **kein** ناهێن. ئەو بخۆ نەرێنە.
 x sel Es regnet, trotzdem ___ joggen. | ich gehe | *gehe ich | gehe
 x sel Ich bleibe hier, ___ es regnet. | deshalb | *weil | trotzdem
 x sel ___ er müde ist, arbeitet er. | Deshalb | Denn | *Obwohl
@@ -341,15 +341,16 @@ t حالەت; نێر; مێ; بێلایەن; کۆ
  Dativ; dem / einem gut**en** Tee; der / einer gut**en** Idee; dem / einem gut**en** Brot; den gut**en** Eiern
  Genitiv; des / eines gut**en** Tees; der / einer gut**en** Idee; des / eines gut**en** Brotes; der gut**en** Eier
  بێ ئارتیکل; gut**er** Tee; gut**e** Idee; gut**es** Brot; gut**e** Eier
-r Dativ و Genitiv ب ئارتیکلی: هەردەم **-en**. بێ ئارتیکل: رەوش **پیتا ئارتیکلی** وەردگریت: mit heiß**em** Tee (de**m**).
+r Dativ و Genitiv ب ئارتیکلی: هەردەم **-en**. بێ ئارتیکل: رەوش **پیتا ئارتیکلی** وەردگریت: mit heiß**em** Tee، چونکی de**m**.
 == Partizip وەکی رەوش | Partizip als Adjektiv
 t جۆر; چێکرن; نموونە; رامان
  نوکە یێ دبیت; Infinitiv + d; das schlafende Kind; زارۆکێ نڤستی (نوکە)
  خلاس بوویە; Partizip II; das gekochte Ei; هێکا کەلاندی
  نوکە یێ دبیت; Infinitiv + d; der fahrende Zug; شەمەندەفەرێ ب رێڤە دچیت
  خلاس بوویە; Partizip II; das verlorene Handy; مۆبایلا بەرزە بووی
-s Das Kind, das schläft = das schlafende Kind | زارۆکێ دنڤیت = زارۆکێ نڤستی
-s Die Tür, die geschlossen ist = die geschlossene Tür | دەرگەهێ گرتی
+t ب رستا گرێدانێ; ب رەوشێ; رامان
+ Das Kind, das schläft; das schlafende Kind; زارۆکێ دنڤیت
+ Die Tür, die geschlossen ist; die geschlossene Tür; دەرگەهێ گرتی
 == ناڤێن ب -n: n-Deklination | der Student, den Studenten
 p هندەک ناڤێن **نێر** (بتنێ نێر!) ژبلی Nominativ د هەمی حالەتان دا **-(e)n** وەردگرن:
 t جۆر; نموونە; Akkusativ / Dativ; رامان

@@ -92,10 +92,10 @@ def first_de(b):
 # 🔊 هەمی تشتێ بیانی د وانێ دا دهێتە خواندن: رستێن ناڤ شرۆڤەیان ژی (نە یێن خەلەت: «نەبێژە …»)
 OK = re.compile(rf"[{LAT}][{LAT}0-9 ,.'’:!?–„“\"-]*")
 NO = re.compile(r"(?:نەبێژە|نابێژن|نابێژیت|خەلەت\S*)[\s:(«]*$|\(نە:?\s*$|(?:^|\s)نە\s*$")
-RHO = re.compile(r"^\s*(?:✗|خەلەت|\)?\s*ناهێت|رامانا وێ ناکەت)")
+RHO = re.compile(r"^\s*(?:✗|نابیت:|خەلەت|\)?\s*ناهێت|رامانا وێ ناکەت)")
 
 
-DROP = {"ing", "nach, dass", "e – st – t – en – t – en", "Sie", "halb neun!", "halb neun"} if cfg.EN else {"become", "nach, dass", "e – st – t – en – t – en"}
+DROP = {"ing", "nach, dass", "e – st – t – en – t – en", "Sie", "halb neun!", "halb neun", "der", "die", "das", "kein", "good. However,"} if cfg.EN else {"become", "nach, dass", "e – st – t – en – t – en"}
 
 
 def sayable(s):
@@ -107,6 +107,7 @@ def sayable(s):
     s = re.sub(r"\s*\(-[^)]*\)", "", s)
     s = re.sub(r"(?<=\S) \(([^()]*)\)(?=$| [·/→])", r", \1", s); s = re.sub(r"[()„“”\"]", "", s)
     s = re.sub(r"(?<=[.?!]) [/·] ", " ", s); s = re.sub(r" [/·→] ", ", ", s)
+    s = re.sub(r"^.*-ing: (?=\w)", "", s)
     s = re.sub(r"\s*…\s*[?!]?$", "", s).strip(" …:+"); s = re.sub(r" … ", ", ", s)
     s = re.sub(r"^[\w' +]{1,24}: (?=.)", "", s).replace(" + ", ", ").replace(", ing", "")
     s = re.sub(r"([.?!,]), ", r"\1 ", re.sub(r"^s\. ", "", s))
@@ -128,7 +129,12 @@ def inline(t):
         b0 = re.search(r"\sنە\s*$", t[:m.start()]) and re.match(r"\w+: \w", m[1])   # «نە has: He doesn't have a car»
         bad = not b0 and bool(NO.search(t[:m.start()]) or RHO.search(t[m.end():]) or (bad and t[end:m.start()].strip() in ("یان", "،", "و")))
         end = m.end()
-        if not bad or m[1] in ("I never smoke.", "he works"): add(m[1].strip())
+        raw = m[1].strip()
+        if " = " in raw and re.search(r"\d\.?\s*(?:=\s*)?$", t[:m.start()].rstrip("\u2066 ")):   # «14 April = the fourteenth …» ➔ تنێ لایێ راستێ
+            s = sayable(raw.split(" = ", 1)[1])
+            if s and not bad: out.append([raw, s])
+            continue
+        if not bad or m[1] in ("I never smoke.", "he works"): add(raw)
     return out
 
 
@@ -251,7 +257,7 @@ def main():
             if k == "rev": c["items"] = [[x[0], iso(x[1])] for x in b["items"]]
             if k == "h":
                 c["ku"] = iso(b["ku"])
-                if sayable(b["de"]) and not b["de"].startswith("Wh-"): c["say"] = 1
+                if sayable(b["de"]) and not re.search(r"[+=]", b["de"]) and not b["de"].startswith("Wh-"): c["say"] = 1
             if k in ("b", "z", "mail") and b.get("ku"): c["ku"] = iso(b["ku"])
             bl.append(c)
         for i in range(len(bl) - 2, -1, -1):  # سەردێڕ دگەل پارچەیا پشتی خۆ یە

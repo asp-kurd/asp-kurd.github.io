@@ -9,7 +9,7 @@ t دەنگێ ئێکێ; پەیڤ; نموونە; رامان
  دەنگدار (a, e, i, o, u); an; an apple, an egg, an orange; سێڤ، هێک، پرتەقال
  h ناهێتە خواندن; an; an hour; دەمژمێرەک
  u ب دەنگێ «یوو»; a; a university, a uniform; زانکۆ، جلکێ کاری
-r گوه بدە دەنگێ **پەیڤا پشتی** a / an: **an** apple، بەلێ **a** big apple.
+r دەنگێ **پەیڤا ئێکسەر ل دویف دهێت** گرنگە: **an** apple، بەلێ **a** big apple.
 == جارا ئێکێ، جارا دووێ | First time, second time
 s I have a cat and a dog. The cat is black. | من پشیکەک و سەیەک هەنە. پشیک رەشە.
 s There's a bank here. The bank is open. | بانکەک ل ڤێرێ هەیە. بانک ڤەکرییە.
@@ -226,10 +226,10 @@ t کار; ing; کەنگی؟
 == کارێن بێ ing | Verbs without -ing
 p ئەڤ کارە هەست، هزر و هەبوونێ دیار دکەن، نە لڤینێ. لەوما هەردەم Present Simple:
 t کار; دروست; خەلەت
- like, love, hate; I like it.; I'm liking it.
- want, need; I want water.; I'm wanting water.
- know, understand; I understand you.; I'm understanding you.
- have (هەبوون); I have a car.; I'm having a car.
+ like, love, hate; I like it.; ✗ I'm liking it.
+ want, need; I want water.; ✗ I'm wanting water.
+ know, understand; I understand you.; ✗ I'm understanding you.
+ have (هەبوون); I have a car.; ✗ I'm having a car.
 x sel Look! The baby ___. | sleeps | *is sleeping | sleep
 x sel I ___ tea every day. | *drink | am drinking | drinks
 x sel I ___ a glass of water, please. | am wanting | *want | wants
@@ -335,7 +335,7 @@ t ; be; کارێن دی
  ئەرێ; I was at home.; I worked at home.
  نەرێ; I wasn't at home.; I didn't work at home.
  پرسیار; Were you at home?; Did you work at home?
-r **was**: I، he، she، it. **were**: you، we، they.
+r **was** دگەل I، he، she، it دهێت، و **were** دگەل you، we، they.
 == نڤیسینا -ed | Spelling
 t کار; بۆری; کەنگی؟
  work, play; worked, played; پتریا کاران

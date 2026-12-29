@@ -6,7 +6,7 @@ t دەم; بۆ چ؟; نموونە; رامان
  Past Simple; خلاس بوو; I broke my leg.; پێیێ من شکەست.
  Past Continuous; د ناڤا کاری دا بوو; I was skiing.; من سکی دکر.
  used to; بەرێ هەردەم، نوکە نە; I used to ski.; بەرێ من سکی دکر.
-b 1 When she called,|2* I was|having|a shower = دەمێ وێ تەلەفۆن کری، من خۆ دشووشت.
+cs X:When she called,|N:I|V:was having|A:a shower. = دەمێ وێ تەلەفۆن کری، من خۆ دشووشت.
 == چاوا دهێنە چێکرن؟ | How to make them
 t ; ئەرێ; نەرێ; پرسیار
  Past Simple; I worked.; I didn't work.; Did you work?
@@ -88,7 +88,7 @@ t رامان; نوکە; بۆری; پاشەرۆژ
  دەستووری; can, may; could; can
  شیرەت; should; –; should
  گومان; might, may; –; might, may
-r must بۆری نینە: دوهی = **had to**. I **had to** wait for two hours.
+r must بۆری نینە: دوهی = **had to**: I **had to** wait for two hours.
 == نموونە بۆ هەر ئێکێ | One example each
 s I could swim when I was five. | دەمێ ژیێ من پێنج سال، ئەز دشیام مەلەڤانیێ بکەم.
 s You must show your passport. | دڤێت تو پاسپۆرتێ نیشا بدەی.
@@ -277,7 +277,7 @@ t کار; سێیێ; نموونە
  steal; stolen; My phone was stolen.
  sell; sold; Tickets are sold online.
  grow; grown; Rice is grown in Asia.
-! کارێن بێ بەرکار (go, come, happen, arrive) Passive نینن: It **happened** yesterday. (نە: It was happened)
+! کارێن بێ بەرکار (go، come، happen، arrive) Passive نینن. دروست: It **happened** yesterday. (نە: It was happened)
 x sel This cheese ___ in France. | makes | *is made | made
 x sel The bridge ___ in 1900. | is built | built | *was built
 x sel My bike was ___ last night. | stole | *stolen | steal

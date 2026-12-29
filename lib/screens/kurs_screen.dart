@@ -84,7 +84,7 @@ final _latRe = RegExp('[A-Za-zÄÖÜäöüß]');
 bool _isKu(String s) => _arRe.hasMatch(s);
 
 /// «zu + Dativ»، «be-، ver-»: ناهێنە خواندن (هەمان NO_SAY د make_ai_voices.py دا)
-final _noSay = RegExp(r'→|[+=]|… -|-(?=,|$| /)|^-');
+final _noSay = RegExp(r'✗|→|[+=]|… -|-(?=,|$| /)|^-');
 
 /// نڤیسین ب **ستوور** و ئاراستەیا دروست
 Widget _tx(String s, {double size = 16, Color? color, FontWeight? w, TextAlign? align, double h = 1.6}) {

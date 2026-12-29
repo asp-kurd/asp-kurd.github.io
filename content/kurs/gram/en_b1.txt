@@ -15,7 +15,7 @@ t دەم; نموونە; رامان
  Past Continuous; I was reading at ten.; دەهێ من دخواند.
  Future Continuous; I'll be working at ten.; دەهێ ئەز دێ یێ کار دکەم.
 == بۆریا بۆری | Past Perfect
-b 1 When I arrived,|2* the train|had already|left = دەمێ ئەز گەهشتیم، شەمەندەفەر چووبوو.
+cs X:When I arrived,|N:the train|V:had already left. = دەمێ ئەز گەهشتیم، شەمەندەفەر چووبوو.
 p دوو تشت د بۆری دا قەومین. یێ **پێشتر** Past Perfect ە:
 t رستە; رێز; رامان
  When I arrived, he **left**.; پێشی ئەز، پاشی ئەو; ئەز هاتم، پاشی ئەو چوو.
@@ -126,7 +126,7 @@ t جۆر; if …; ئەنجام; رامان
  ١: دبیت; If it rains,; I will stay.; پاشەرۆژەکا راستەقینە
  ٢: خەیال; If I had money,; I would travel.; نوکە نینە
  ٣: بۆری; If I had studied,; I would have passed.; درەنگە، خلاس بوو
-b 1 If I had more time,|2* I would|learn|Spanish = ئەگەر دەمێ من پتر هەبا، ئەز دا فێری ئیسپانی بم.
+cs X:If I had more time,|N:I|V:would learn|A:Spanish. = ئەگەر دەمێ من پتر هەبا، ئەز دا فێری ئیسپانی بم.
 r **would** قەت د پارچا if دا ناهێت: If I **had** … (نە: If I would have)
 + If I were rich, I would buy a house. | ئەگەر ئەز یێ زەنگین بام، ئەز دا خانییەکێ کڕم. | If I were rich, I **wouldn't** work. | ئەگەر ئەز یێ زەنگین بام، من کار نەدکر.
 + If you had called, I would have come. | ئەگەر تە تەلەفۆن کربا، ئەز دا هێم. | If you **hadn't** called, I **wouldn't have** come. | ئەگەر تە تەلەفۆن نەکربا، ئەز نەدهاتم.

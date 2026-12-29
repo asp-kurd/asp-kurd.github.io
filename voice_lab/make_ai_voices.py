@@ -248,10 +248,22 @@ def list_parts(t):
     ps = [x.strip() for x in re.split(r", | / | · ", s)]
     if len(ps) < 2 or any(len(x.split()) > 3 or not re.match(r"[A-Za-zÄÖÜäöüß’'(]", x) or re.search(r"[.?!:;…=+]|\d", x) for x in ps):
         return []
+    if "/" not in s and "·" not in s and len(ps) == 2 and _sent(ps):
+        return []
     return ps
 
 
-NO_SAY = re.compile(r"→|[+=]|… -|-(?=,|$| /)|^-")   # «zu + Dativ»، «be-، ver-»: ناهێنە خواندن (هەمان _noSay د kurs_screen.dart دا)
+_PRON = re.compile(r"(?:^| )(?:ich|du|er|es|wir|man|I|he|she|it|we|you|they|let's|we'd)(?: |$)")
+
+
+def _sent(ps):
+    """«Hätte ich Zeit, würde ich kommen» · «der Mann, den ich kenne» ➔ رستەیە، نە لیست"""
+    if any(len(x.split()) > 1 and _PRON.search(x) for x in ps): return True
+    w = ps[1].split()
+    return len(w) > 1 and w[0] in ("der", "die", "das", "den", "dem", "who", "which", "that") and w[-1][0].islower() and "ein" not in w and not ps[0].startswith(("the ", "a "))
+
+
+NO_SAY = re.compile(r"✗|→|[+=]|… -|-(?=,|$| /)|^-")   # «zu + Dativ»، «be-، ver-»: ناهێنە خواندن (هەمان _noSay د kurs_screen.dart دا)
 
 
 def kurs_texts(k, en=False):
@@ -431,7 +443,7 @@ def say_as(t: str, lang: str) -> str:
 
 def clean(t: str) -> str:
     t = t.replace("...", " ").replace("…", " ").replace("___", " ").replace(" / ", ", ").replace("–", ",")
-    return " ".join(t.split())
+    return " ".join(t.split()).lstrip(",;: ")
 
 
 # 🎚️ پاقژکرنا دەنگی (بێ پارە): بڕینا بێدەنگیێ، لابرنا کلیک و خشخشێ، EQ بۆ ئاشکەرایێ،

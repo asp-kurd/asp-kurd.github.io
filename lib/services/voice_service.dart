@@ -406,7 +406,23 @@ class VoiceService {
     for (final x in ps) {
       if (x.split(RegExp(r'\s+')).length > 3 || !start.hasMatch(x) || bad.hasMatch(x)) return const [];
     }
+    if (!s.contains('/') && !s.contains('·') && ps.length == 2 && _sentence(ps)) return const [];
     return ps;
+  }
+
+  static final _pron = RegExp(r"(?:^| )(?:ich|du|er|es|wir|man|I|he|she|it|we|you|they|let's|we'd)(?: |$)");
+
+  /// «Hätte ich Zeit, würde ich kommen» · «der Mann, den ich kenne» ➔ رستەیە، نە لیست (هەمان _sent د make_ai_voices.py دا)
+  static bool _sentence(List<String> ps) {
+    if (ps.any((x) => x.contains(' ') && _pron.hasMatch(x))) return true;
+    final w = ps[1].split(RegExp(r'\s+')), z = w.last[0];
+    return w.length > 1 &&
+        const {'der', 'die', 'das', 'den', 'dem', 'who', 'which', 'that'}.contains(w.first) &&
+        z == z.toLowerCase() &&
+        z != z.toUpperCase() &&
+        !w.contains('ein') &&
+        !ps[0].startsWith('the ') &&
+        !ps[0].startsWith('a ');
   }
 
   Future<void> _speakOne(String text, AppLanguage lang, double rate, String? gender) async {

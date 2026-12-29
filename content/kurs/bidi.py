@@ -3,6 +3,8 @@ import re
 _lab=re.compile(r'(\x01?[+\-–]?[^\W\d_][\w\-/ ]{0,21}\x01?)(: )(?=[„(\x01]*(?:[A-ZÄÖÜ]|der |die |das |ein ))')
 def cuts(s):
     """پارچەیا لاتینی ل جهێ کەوانەیا بێ جووت و «پەیڤ: نموونە» دابەش بکە ➔ رێزا راست بۆ چەپ دروست دمینیت"""
+    m=re.match(r'(\x01?\([^()]*\)\x01?)( ➔ )(?=\S)',s) or re.match(r'(.*?\w)(\.\x01? )(?=\d{4} = )',s)
+    if m: return [m[1],m[2],*cuts(s[m.end():])]
     m=_lab.match(s)
     if m: return [m[1],': ',*cuts(s[m.end():])]
     if s.count('\x01')%2:

@@ -21,7 +21,7 @@ with sync_playwright() as p:
         k=str(l['n'])
         if ONLY and k not in ONLY and not ('G' in ONLY and l.get('gram')): continue
         F[k]={'z':1}; n0=run(l); best=(n0,1)
-        for z in(.97,.94,.91,.89,.87):
+        for z in((.97,.94) if l.get('gram') else (.97,.94,.91,.89,.87)):   # شرۆڤە: نڤیسین بچووک نەبیت
             F[k]={'z':z}; n=run(l)
             if n<best[0]: best=(n,z); break
         n,z=best; F[k]={'z':1,'br':1}; nb=run(l)   # br: چوارچووڤەیێ راهێنانان دشێت بهێتە پارڤەکرن
