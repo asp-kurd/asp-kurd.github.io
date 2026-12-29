@@ -12,7 +12,7 @@
   }
   function lesson(t) {
     var m = /[?&]b=([a-z]?(?:\d-)?)(\d{1,2}q?)(?:&|#|$)/i.exec(t || '');
-    return m && /asp-poya\.com|localhost|127\.0\.0\.1/.test(t) && +m[2] >= 1 && +m[2] <= 41 ? (m[1] + m[2]).toLowerCase() : null;
+    return m && /asp-poya\.com|localhost|127\.0\.0\.1/.test(t) && ((n) => (n >= 1 && n <= 41) || (n > 50 && n < 80))(parseInt(m[2], 10)) ? (m[1] + m[2]).toLowerCase() : null;
   }
   window.aspScanLesson = lesson;
   window.aspScan = function (L) {

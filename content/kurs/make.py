@@ -7,7 +7,7 @@ import teil as T
 from playwright.sync_api import sync_playwright
 which=sys.argv[1] if len(sys.argv)>1 else 'all'
 A=[l for l in L if cfg.VON<=l['n']<=cfg.BIS]
-sel=A if which=='all' else [l for l in L if str(l['n']) in which.split(',')]
+A2=seq(A); sel=A2 if which=='all' else [l for l in L+GR if str(l['n']) in which.split(',')]
 def html(body,extra=''): return f'<!doctype html><html lang="ckb"><meta charset="utf-8"><title>{cfg.TITLE} · {cfg.STUFE}</title><style>{css()}{extra}</style><body>{body}</body></html>'
 def pdf(h,out,outline=False):
     f=f'{out}.html'; open(f,'w').write(h)
@@ -30,27 +30,29 @@ for k in range(9):
     r=PdfReader(roh); n=len(r.pages); P={}
     for d,v in r.named_destinations.items():
         if re.match(r'/?[LAFTS]\d+$',d): P[d.strip('/').lstrip('L')]=r.get_destination_page_number(v)+1
-    nx=dict(zip([l['n'] for l in A],[P[str(l['n']+1)] if l['n']<cfg.BIS else P['T1' if T.T1 else 'A7'] for l in A])); zu=[l['n'] for l in A if nx[l['n']]-P[str(l['n'])]>fitf[str(l['n'])]['n']]
+    nx=dict(zip([l['n'] for l in A2],[P[str(m['n'])] for m in A2[1:]]+[P['T1' if T.T1 else 'A7']])); zu=[l['n'] for l in A2 if nx[l['n']]-P[str(l['n'])]>fitf[str(l['n'])]['n']]
     for m in zu:   # تێبینی ل پەڕەکێ جودا نەمینن
         d=fitf[str(m)]; kk='end' if 'end' in d else 'pre'
         if kk in d: d[kk]-=9; d[kk]<16 and d.pop(kk)
     BB.FIT.update(fitf)
-    P['pad']=(T.PG['pad']-n)%4; ok=P==T.PG and not zu; T.PG.clear(); T.PG.update(P)
+    P['pad']=(T.PG['pad']-n)%4; ok=P==T.PG and not zu; T.PG.clear(); T.PG.update(P); PGS.clear(); PGS.update(P)
     print(roh,n,'pages','stable' if ok else 'changed',zu,flush=True)
     if ok: break
 assert ok and n%4==0
 json.dump(P,open(T.PF,'w'))
 # ── سەر و بنێ لاپەڕی: لایێ راستێ کوردی، لایێ چەپێ زمانێ کتێبێ ──
 SEC=dict(F0=('ئەڤ کتێبە یا …','',''),F1=('چاوا ب کار بینی؟','So lernst du mit dem Buch','How to use this book'),F2=('پلانا خۆ هەلبژێرە','Dein Lernplan','Your study plan'),F3=('ناڤەرۆک','Inhalt','Contents'),T1=('تاقیکرنا مەزن','Der große Test','The big test'),S1=('رستێن هەر رۆژ','Sätze für jeden Tag','Everyday sentences'),A7=('ئیمەیل بۆ ئەزموونێ','E-Mails schreiben','Writing e-mails'),A1=('رێزمان ب ئێک نێرین','Grammatik im Überblick','Grammar at a glance'),A2=('کارێن هەرە گرنگ','Wichtige Verben','Important verbs'),A3=('شاشیێن بەربەلاڤ','Typische Fehler','Common mistakes'),A4=('بەرسڤ','Lösungen','Answers'),A5=('فەرهەنگۆک','Wörterliste','Word list'))
-where=sorted((v,k) for k,v in P.items() if k!='pad'); LN={str(l['n']):l for l in L}
+where=sorted((v,k) for k,v in P.items() if k!='pad'); LN={str(l['n']):l for l in L+GR}
 full={1,P['A6'],n}; nts=set(range(P['A6']-P['pad'],P['A6']))
 def bar(i):
     if i in full: return '<div class="pg"></div>'
     k=[b for a,b in where if a<=i][-1]
     if i in nts: ku,fr=('تێبینیێن من','My notes' if EN else 'Meine Notizen')
+    elif k in LN and LN[k].get('gram'): g=LN[k]; ku,fr=f'<b>رێزمان {kn(g["gram"])}</b> · {mix(g["ku"])}',f'<b>{"Grammar" if EN else "Grammatik"} {g["gram"]}</b> · {E(g["de"])}'
     elif k in LN: ku,fr=f'<b>وانە {kn(k)}</b> · {mix(re.sub(r"^پێداچوونا (.): .*",r"پێداچوونا \1",LN[k]["ku"]))}',f'<b>{"Lesson" if EN else "Lektion"} {k}</b> · {E(LN[k]["de"])}'
     else: ku,fr=SEC[k][0],SEC[k][2 if EN else 1]
-    dots=''.join(f'<i class="{"on" if m<int(k) else "now" if m==int(k) else ""}"></i>' for m in range(cfg.VON,cfg.BIS+1)) if k in LN else ''
+    cu=(LN[k].get('after') or int(k)) if k in LN else 0
+    dots=''.join(f'<i class="{"on" if m<cu else "now" if m==cu else ""}"></i>' for m in range(cfg.VON,cfg.BIS+1)) if k in LN else ''
     return f'<div class="pg {"o" if i%2 else "e"}"><div class="hd"><span class="g" dir="ltr">{cfg.TITLE} <b>{cfg.STUFE}</b></span><div class="dt" dir="rtl">{dots}</div></div><div class="ft"><div class="ku"><u>{kn(i)}</u><span>{ku}</span></div><div class="fr" dir="ltr"><u>{i}</u><span>{fr}</span></div></div></div>'
 BAR='''@page{margin:0!important}.pg{position:relative;width:176mm;height:249.9mm;break-after:page;overflow:hidden}.o{--l:11mm;--r:15mm}.e{--l:15mm;--r:11mm}
 .hd{position:absolute;top:6.6mm;left:var(--l);right:var(--r);display:flex;justify-content:space-between;align-items:center;flex-direction:row-reverse}.hd .g{font:500 7.6pt Rb;color:#8a97b1}.hd b{color:#fff;background:var(--a);border-radius:9mm;padding:.1mm 2mm;margin-left:.8mm;font-weight:900}

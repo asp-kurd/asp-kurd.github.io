@@ -56,9 +56,9 @@ def end(L, ans):
     if cfg.TEIL == 2: o += '<section class="fm" id="A3"><h2 class="big">دوازدە شاشیێن بەربەلاڤ</h2><p>ئەم ب کوردی هزر دکەین، لەوما ئەڤ شاشییە گەلەک جاران دهێنە کرن. یێن دروست ب دەنگێ بلند بخوینە.</p><div class="mis">' + ''.join(f'<div><s class="g">{E(pick(a))}</s><b class="g">{E(pick(b))}</b><span>{mix(c)}</span></div>' for a, b, c in D.FEHLER) + f'</div><div style="text-align:center;margin-top:3mm"><img src="{piko("think",420)}" style="height:25mm"></div></section>'
     assert len(D.FEHLER) == 12
     o += '<section class="fm" id="A4"><h2 class="big">بەرسڤێن راهێنانان</h2><div class="ans">'
-    for l in L:
+    for l in seq(L):
         ex = sorted(l['ex'] + l['more'], key=lambda e: e.get('i', 0)) if l['ex'] else [b['ex'] for b in l['blocks'] if b['k'] == 'ex']
-        o += f'<h4>وانە {kn(l["n"])}</h4>' + ''.join(f'<p><b>{kn(i+1)}</b>{ans(e)}</p>' for i, e in enumerate(ex))
+        o += f'<h4>{f"رێزمان {kn(l['gram'])}" if l.get("gram") else f"وانە {kn(l['n'])}"}</h4>' + ''.join(f'<p><b>{kn(i+1)}</b>{ans(e)}</p>' for i, e in enumerate(ex))
         if l['n'] == 40:
             o += '<h4>وانە ٤٠: دەقێن گوهداریێ</h4>' + ''.join(f'<p><b>{kn(i+1)}</b><span class="g" dir="ltr">{E(x)}</span></p>' for b in l['blocks'] if b['k'] == 'listen' for i, x in enumerate(b['items']))
     o += T.test_ans(ans) + '</div></section>'

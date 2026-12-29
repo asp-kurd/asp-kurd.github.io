@@ -379,6 +379,53 @@ class VoiceService {
     if (text.trim().isEmpty) return;
     await init();
     if (!await _afterCheer()) return;
+    final ps = listParts(text);
+    if (ps.isEmpty) return _speakOne(text, lang, rate, gender);
+    // 📃 لیست: هەر پەیڤەک ب تنێ و بێهنەک د ناڤبەرێ دا
+    final me = _sayRun;
+    for (final (i, p) in ps.indexed) {
+      await _speakOne(p, lang, rate, gender);
+      if (me != _sayRun || i == ps.length - 1) return;
+      final g = _gen;
+      await Future.delayed(const Duration(milliseconds: 220));
+      while (g == _gen && speaking.value) {
+        await Future.delayed(const Duration(milliseconds: 60));
+      }
+      await Future.delayed(Duration(milliseconds: rate < .9 ? 750 : 430));
+      if (g != _gen || me != _sayRun) return; // دەنگەکێ دی هات یان هاتە راوەستاندن
+    }
+  }
+
+  /// «mit, aus, bei» ➔ [mit، aus، bei]؛ رستە ➔ []. هەمان list_parts د voice_lab/make_ai_voices.py دا
+  static List<String> listParts(String text) {
+    final s = text.trim().replaceFirst(RegExp(r'\s*…\s*$'), '');
+    if (s.isEmpty || '.?!:'.contains(s[s.length - 1])) return const [];
+    final ps = [for (final x in s.split(RegExp(', | / | · '))) x.trim()];
+    if (ps.length < 2) return const [];
+    final start = RegExp("^[A-Za-zÄÖÜäöüß’'(]"), bad = RegExp(r'[.?!:;…=+]|\d');
+    for (final x in ps) {
+      if (x.split(RegExp(r'\s+')).length > 3 || !start.hasMatch(x) || bad.hasMatch(x)) return const [];
+    }
+    if (!s.contains('/') && !s.contains('·') && ps.length == 2 && _sentence(ps)) return const [];
+    return ps;
+  }
+
+  static final _pron = RegExp(r"(?:^| )(?:ich|du|er|es|wir|man|I|he|she|it|we|you|they|let's|we'd)(?: |$)");
+
+  /// «Hätte ich Zeit, würde ich kommen» · «der Mann, den ich kenne» ➔ رستەیە، نە لیست (هەمان _sent د make_ai_voices.py دا)
+  static bool _sentence(List<String> ps) {
+    if (ps.any((x) => x.contains(' ') && _pron.hasMatch(x))) return true;
+    final w = ps[1].split(RegExp(r'\s+')), z = w.last[0];
+    return w.length > 1 &&
+        const {'der', 'die', 'das', 'den', 'dem', 'who', 'which', 'that'}.contains(w.first) &&
+        z == z.toLowerCase() &&
+        z != z.toUpperCase() &&
+        !w.contains('ein') &&
+        !ps[0].startsWith('the ') &&
+        !ps[0].startsWith('a ');
+  }
+
+  Future<void> _speakOne(String text, AppLanguage lang, double rate, String? gender) async {
     await stopPlayback();
     _nowText = text;
     _talkFor(_estimate(text, rate));

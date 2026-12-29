@@ -23,6 +23,7 @@ t نوکە; بۆری; سێیێ; رامان
  fly; flew; flown; فڕین
  break; broke; broken; شکاندن
 ! been to = چوو و زڤڕی: She's **been** to Rome. gone to = چوویە و هێشتا ل وێرێیە: She's **gone** to Rome.
+ref 5
 d
  Zana: Have you ever flown in a plane? | تە چ جاران ب فڕۆکێ فڕییە؟
  Dilin: Yes, I have. I flew to Istanbul last year. | بەلێ. سالا بۆری فڕیمە ئەستەنبولێ.
@@ -63,6 +64,7 @@ t پەیڤ; رامان; نموونە
  not … yet; هێشتا نە; I haven't finished yet.
  still not; هێشتا هەر نە; He still hasn't called!
 r just و already د **ناڤبەرا** have و کاری دا. yet ل **دووماهیێ**.
+ref 5
 b She|*has just|left|the office. = ئەو هەر نوکە ژ نڤیسینگەهێ دەرکەفت.
 {r just د ئاخفتنێ دا گەلەک دهێت: I've just seen him. (من هەر نوکە ئەو دیت)~! ل ئەمریکا د ئاخفتنێ دا گەلەک جاران Past Simple دبێژن: Did you eat yet? I already ate. هەردوو دروستن.}
 s Have you done the shopping yet? – No, not yet. | تە بازار کر؟ – نەخێر، هێشتا نە.
@@ -106,6 +108,7 @@ t for + ماوە; since + دەستپێک
  for a long time; since I was a child
 r تشتێ د بۆری دا دەست پێ کری و **هێشتا بەردەوامە** ➔ Present Perfect: I**'ve lived** here **for** two years. (هێشتا ل ڤێرێمە)
 ! د کوردی دا دەمێ نوکە دبێژین (ئەز ژ دوو سالان وەرە ل ڤێرێ دژیم)، بەلێ د ئینگلیزی دا **نابیت**: I live here for two years ✗
+ref 5
 t نموونە; رامان
  I've lived here for two years.; هێشتا ل ڤێرێ دژیم
  I lived there for two years.; خلاس بوو، ئێدی ل وێرێ ناژیم
@@ -238,6 +241,7 @@ t راستەوخۆ; نەراستەوخۆ
  Is there a toilet here?; Do you know if there is a toilet here?
  How much is this?; Can you tell me how much this is?
 r پشتی where، what، if رێزا رستا **ئاسایی** دهێت: where the bank **is** (نە: where is the bank)، و do / does نامینن.
+ref 8
 b Do you know|*if|the shop|is open? = تو دزانی کا دکان ڤەکرییە؟
 s Excuse me, could you tell me where the station is? | ببوورە، دشێی بێژییە من کا وێستگەه ل کیڤەیە؟
 s I'd like to know how much it costs. | من دڤێت بزانم کا بهایێ وێ چەندە.

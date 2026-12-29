@@ -8,6 +8,7 @@ t راستی; خەیال
  Ich kann nicht kommen.; Wenn ich kommen **könnte**, …
  Ich weiß es nicht.; Wenn ich es **wüsste**, **würde** ich es dir **sagen**.
 r بۆ پتریا کاران: **würde** + کار ل دووماهیێ. بۆ sein، haben، کارێن هاریکار و هندەکێن دی شێوازێن تایبەت: wäre، hätte، könnte، müsste، dürfte، käme، ginge، wüsste.
+ref 5
 == بۆری: پەشیمانی | Vergangenheit
 r hätte / wäre + Partizip: Ich **hätte** mehr **gelernt**. = من دڤیا پتر فێر ببام (بەلێ نەبووم).
 t نموونە; رامان
@@ -95,6 +96,7 @@ t دەم; نموونە; رامان
  دگەل müssen; Das Haus **muss** gebaut **werden**.; دڤێت بهێتە ئاڤاکرن
  دگەل können; Das kann nicht repariert werden.; نەشێت بهێتە چاککرن
 r د Perfekt دا **worden** (نە geworden): Ich bin operiert **worden**. geworden = بوویە: Er ist Arzt **geworden**.
+ref 6
 b 1 Die Rechnung|2* muss|bis Freitag|bezahlt|werden. = دڤێت حیساب هەتا ئەینیێ بهێتە دان.
 == ژ لایێ کێ ڤە؟ | von oder durch
 t پەیڤ; بۆ; نموونە
@@ -226,6 +228,7 @@ t پەیڤ; رامان; نموونە
  einerseits …, andererseits; ژ لایەکی … ژ لایێ دی; Einerseits will ich gehen, andererseits bin ich müde.
  je …, desto; چەند … هند; Je mehr, desto besser.
 ! weder … noch هەر ب خۆ «نە»یە، پەیڤا nicht یان kein زێدە نەکە: Ich habe **weder** Hunger **noch** Durst.
+ref 8
 r ئەگەر noch رستەکا تەمام ل دویف بهێت، کار ئێکسەر پشتی وێ دهێت: Er hat weder angerufen, noch **hat** er geschrieben.
 s Entweder du hilfst mir, oder ich mache es allein. | یان تو هاریکاریا من دکەی، یان ئەز بتنێ دکەم.
 s Der Kurs ist nicht nur interessant, sondern auch kostenlos. | کۆرس نە بتنێ خۆشە، بەلکی بێ بەرامبەرە ژی.

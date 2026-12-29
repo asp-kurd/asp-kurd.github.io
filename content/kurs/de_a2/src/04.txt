@@ -91,6 +91,7 @@ t کەس; hätte; wäre; würde; könnte
  wir / sie / Sie; hätten; wären; würden; könnten
  ihr; hättet; wärt; würdet; könntet
 r hätte gern + ناڤ، wäre gern + جه یان رەوش، würde gern + کار (ل دووماهیێ):
+ref 6
 s Ich hätte gern mehr Zeit. | خۆزی دەمێ من پتر با.
 s Ich wäre jetzt gern am Meer. | خۆزی نوکە ئەز ل دەریایێ بام.
 s Ich würde gern nach Spanien fliegen. | من حەز دکر بفڕمە ئیسپانیایێ.
@@ -133,6 +134,7 @@ x de هوین دشێن هاریکاریا من بکەن؟ (ب رێز) = Könnten
 == کێ؟ چ؟ بۆ کێ؟ | Dativ und Akkusativ
 b 1 Ich|2* schenke|meiner Mutter|eine Kette. = ئەز رستکەکێ دکەمە دیاری بۆ دایکا خۆ.
 r کەس (Dativ) بەری تشتی (Akkusativ) دهێت: Ich gebe **dem Kind** **einen Ball**. بەلێ ئەگەر تشت جهێناڤ بیت (ihn, sie, es)، دچیتە پێشیێ: Ich gebe **ihn** dem Kind.
+ref 2
 t ; نموونە
  دوو ناڤ; Ich schenke meinem Bruder das Buch.
  کەس جهێناڤ; Ich schenke ihm das Buch.
@@ -178,6 +180,7 @@ t کەس; werden; نموونە
  er / sie / es; wird; Das Brot wird gebacken.
  sie (کۆ); werden; Die Briefe werden gebracht.
 r د کوردی دا «دهێتە + کار»: wird gebacken = دهێتە پاتن، wird geöffnet = دهێتە ڤەکرن.
+ref 8
 == رێچەتە: چایا مە | Ein Rezept
 t گاڤ; ب ئەلمانی; رامان
  ١; Zuerst wird das Wasser gekocht.; پێشی ئاڤ دهێتە کەلاندن.

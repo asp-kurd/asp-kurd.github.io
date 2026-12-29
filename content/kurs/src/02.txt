@@ -27,6 +27,7 @@ s Ich habe kein Geld. | پارێ من نینە.
 s Ich habe keine Zeit. | دەمێ من نینە.
 s Er hat keinen Hunger. | ئەو یێ برسی نینە.
 r بۆ «نینە» دگەل ناڤی kein دبێژین: das ➔ kein، die ➔ keine، der ➔ keinen. دێ د وانا ١٢ دا ب هوورکی خوینی.
+ref 2
 d
  Avin: Poya, hast du Hunger? | پۆیا، تو یێ برسیی؟
  Poya: Ja, ich habe Hunger. Und du? | بەلێ، ئەز یێ برسیمە. و تو؟
@@ -136,6 +137,7 @@ t رەگەز; دووماهی; نموونە; رامان
  die (پتریا جاران); -e; die Lampe, die Schule; چرا، قوتابخانە
  der (پتریا جاران); -er; der Lehrer, der Computer; مامۆستا، کۆمپیوتەر
 ! -e و -er هەردەم دروست نینن: der Käse (پەنیر)، das Zimmer (ژوور)، die Mutter (دایک).
+ref 1
 == کۆ: پێنج رێک | Plural
 t پاشگر; تاک; کۆ; رامان
  -e; der Tag; die Tage; رۆژ
@@ -177,6 +179,7 @@ s Ich komme nicht. | ئەز ناهێم.
 s Das ist nicht mein Auto. | ئەڤە نە ترومبێلا منە.
 s Ich spreche kein Arabisch. | ئەز ب عەرەبی نائاخڤم.
 ! نەبێژە Ich habe nicht Auto. دروست: Ich habe kein Auto.
+ref 2
 d
  A: Ist das ein Restaurant? | ئەرێ ئەڤە خوارنگەهەکە؟
  B: Nein, das ist kein Restaurant. Das ist eine Schule. | نەخێر، ئەڤە نە خوارنگەهە. ئەڤە قوتابخانەیەکە.
@@ -203,6 +206,7 @@ s Welche Farbe hat das Auto? – Das Auto ist rot. | رەنگێ ترومبێلێ
 s Was ist deine Lieblingsfarbe? – Meine Lieblingsfarbe ist Blau. | رەنگێ تە یێ دلخواز چییە؟ – رەنگێ من یێ دلخواز شینە.
 s Der Himmel ist blau und die Sonne ist gelb. | عەسمان شینە و رۆژ زەرە.
 r رەنگ پشتی sein ناگوهۆڕیت: Das Auto ist rot. بەلێ ئەگەر ل پێشیا ناڤی بیت، پاشگر وەردگریت: ein rotes Auto (ترومبێلەکا سۆر)، eine rote Tasche، ein roter Apfel.
+ref 3
 == سالۆخێن دژی ئێک | Gegenteile
 t سالۆخ; رامان; دژ; رامان
  groß; مەزن; klein; بچووک

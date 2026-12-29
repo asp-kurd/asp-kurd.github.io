@@ -137,6 +137,7 @@ t نوکە; بۆری; رامان; نموونە
 7 پرسیار | Did you go to work? | ئەرێ تو چوویە سەر کاری؟
 7 ب پەیڤێ | When did you go to work? | تو کەنگی چوویە سەر کاری؟
 ! پشتی did و didn't کار ل شێوازێ نوکەیە: I didn't **go**. نەبێژە I didn't went.
+ref 9
 t دەم; رامان
  yesterday; دوهی
  last night / last week; دوهی شەڤ / حەفتیا بۆری
@@ -183,6 +184,7 @@ t going to; will
  پلانا بەری نوکە; بڕیارا نوکە، سۆز، هزر
  I'm going to visit Avin on Friday.; Oh, Avin is {ill~sick}? I'll visit her!
 r will بۆ هەمی کەسان ئێکە: I will, she will, they will. کورت: I'll، she'll. نە: won't.
+ref 10
 == پەیڤێن دەمی | Time words
 t پەیڤ; رامان
  tomorrow; سوبەهی

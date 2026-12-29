@@ -1,0 +1,325 @@
+# 1 | Three Ways to Talk about the Past | بۆری ب سێ رێکان: did، was doing، used to | think | 4
+> بزانی کیژ بۆری ل کیڤە دهێت؛ چیرۆکەکێ بێ خەلەتی ڤەگێڕی
+tea د چیرۆکەکێ دا هەر سێ دەم پێکڤە دهێن. هزر بکە فیلمەکە: **was doing** وێنەیێ پشتێ یە، **did** لڤینا کورتە، و **used to** ژیانا بەرێ یە.
+== هەر سێ ل ئێک جهی | Side by side
+t دەم; بۆ چ؟; نموونە; رامان
+ Past Simple; خلاس بوو; I broke my leg.; پێیێ من شکەست.
+ Past Continuous; د ناڤا کاری دا بوو; I was skiing.; من سکی دکر.
+ used to; بەرێ هەردەم، نوکە نە; I used to ski.; بەرێ من سکی دکر.
+cs X:When she called,|N:I|V:was having|A:a shower. = دەمێ وێ تەلەفۆن کری، من خۆ دشووشت.
+== چاوا دهێنە چێکرن؟ | How to make them
+t ; ئەرێ; نەرێ; پرسیار
+ Past Simple; I worked.; I didn't work.; Did you work?
+ Past Continuous; I was working.; I wasn't working.; Were you working?
+ used to; I used to work.; I didn't use to work.; Did you use to work?
++ It was raining. | باران دباری. | It **wasn't** raining. | باران نەدباری.
++ I saw the accident. | من رویدان دیت. | I **didn't see** the accident. | من رویدان نەدیت.
++ She used to live here. | بەرێ ئەو ل ڤێرێ دژیا. | She **didn't use to** live here. | بەرێ ئەو ل ڤێرێ نەدژیا.
+== when یان while؟ | when and while
+t پەیڤ; پشتی وێ; نموونە; رامان
+ when; رویدانا کورت; I was cooking when the phone rang.; من خوارن چێدکر دەمێ تەلەفۆن لێدای.
+ while; کارێ درێژ; While I was cooking, the phone rang.; د دەمێ من خوارن چێدکر، تەلەفۆن لێدا.
+r دوو کارێن کورت ل دویف ئێک: هەردوو Past Simple: I **got up** and **opened** the door.
+! used to بتنێ بۆ بۆرییە. تشتەک کو **جارەکێ** قەومی used to وەرناگریت: Last year I **went** to Turkey. (نە: I used to go)
+x sel I ___ TV when you called. | watched | *was watching | used to watch
+x sel When I was a child, I ___ in a village. | was living | *used to live | use to live
+x sel Suddenly the lights ___ out. | were going | used to go | *went
+x sel She ___ to like fish. | didn't used | *didn't use | wasn't use
+x gap While we ___ walking, it started to rain. = were
+x gap He broke his arm ___ he was playing football. = while / when
+x ord What|were|you|doing|at|eight|? | دەمژمێر هەشتێ تو چ دکر؟
+x ord I|used|to|live|in|a|village|. | بەرێ ئەز ل گوندەکی دژیام.
+
+# 2 | Adjectives, Adverbs and Comparing | good، well، better، the best، as … as | gift | 11
+> بزانی رەوش یان پەیڤا ly؛ بەراوردێ ب هەمی شێوەیان بکەی؛ too و enough دروست ب کار بینی
+tea رەوش بەرسڤا «**چاوایە؟**» ددەت و دگەل ناڤی یان be دهێت: a **quick** answer. پەیڤا ly بەرسڤا «**چاوا دکەت؟**» ددەت و دگەل کاری دهێت: She answers **quickly**.
+== چاوایە یان چاوا دکەت؟ | Adjective or adverb
+t رەوش (دگەل ناڤی / be); پەیڤا کاری; چاوا؟
+ a slow car; He drives slowly.; + ly
+ an easy test; I did it easily.; y ➔ ily
+ a **good** cook; She cooks **well**.; تایبەت
+ a **fast** car; He drives **fast**.; ناگوهۆڕیت
+ a **hard** job; They work **hard**.; ناگوهۆڕیت
+r پشتی be، feel، look، smell، taste **رەوش** دهێت: The soup tastes **good**. You look **tired**.
+== سێ پلە | Three levels
+t جۆر; رەوش; پتر; ژ هەمییان پتر
+ کورت; old; older; the oldest
+ کورت ب e; nice; nicer; the nicest
+ پیت دوو جاران; big; bigger; the biggest
+ ب y; happy; happier; the happiest
+ درێژ; expensive; more expensive; the most expensive
+ تایبەت; good; better; the best
+ تایبەت; bad; worse; the worst
+ تایبەت; far; further; the furthest
+== شەش رێکێن بەراوردێ | Ways to compare
+t رێک; نموونە; رامان
+ پتر; Zana is taller than me.; زانا ژ من بلندترە.
+ گەلەک پتر; She's much older than him.; ئەو ژ وی گەلەک مەزنترە.
+ وەکی ئێک; He's as tall as his father.; ئەو ب قەدەر بابێ خۆ بلندە.
+ نە هند; It isn't as cold as yesterday.; نە هند سارە وەکی دوهی.
+ کێمتر; This bag is less expensive.; ئەڤ جانتایە کێمتر گرانە.
+ ژ هەمییان; It's the best {film~movie} ever.; باشترین فیلمە.
++ My bag is as heavy as yours. | جانتا من ب قەدەر یا تە گرانە. | My bag is **not** as heavy as yours. | جانتا من نە هند گرانە وەکی یا تە.
++ This exercise is easier. | ئەڤ راهێنانە ساناهیترە. | This exercise is **not** easier. | ئەڤ راهێنانە نە ساناهیترە.
+== too و enough | too, enough
+t پەیڤ; جه; نموونە; رامان
+ too; بەری رەوشێ; It's too small.; زێدە بچووکە.
+ enough; پشتی رەوشێ; It's big enough.; ب تێرا خۆ مەزنە.
+ enough; بەری ناڤی; We have enough time.; مە دەمێ تێرا خۆ هەیە.
+! نەبێژە more better یان the most biggest. و پشتی better **than** دهێت، نە then.
+x sel She sings very ___. | good | *well | goodly
+x sel This road is ___ than the other one. | dangerous | *more dangerous | most dangerous
+x sel He isn't as old ___ me. | than | *as | like
+x sel I can't reach it. I'm not ___. | enough tall | *tall enough | too tall
+x gap Today is the ___ day of the year. (hot) = hottest
+x gap My English is ___ than last year. (good) = better
+x gap Please speak more ___. (slow) = slowly
+x ord Your|house|is|bigger|than|ours|. | خانیێ تە ژ یێ مە مەزنترە.
+
+# 3 | All Modal Verbs for A2 | هەمی کارێن هاریکار: رێسا، شیرەت و ئەگەر | coach | 18
+> رێسا، شیرەت و گومانێ بێژی؛ هەر Modal ـێ د نوکە و بۆری دا بزانی؛ mustn't و don't have to جودا بکەی
+tea د A1 دا تە can، must، should … دیتن. نوکە دوو تشتێن نوو: **گومان** (might) و **بۆری** (could، had to). بیرا خۆ بینە: پشتی کارێ هاریکار، کار **رووت** دهێت: بێ to، بێ s.
+== خشتا تەمام | The full table
+t رامان; نوکە; بۆری; پاشەرۆژ
+ شیان; can; could; will be able to
+ ناچاری; must, have to; had to; will have to
+ نە پێدڤی; don't have to; didn't have to; won't have to
+ قەدەغە; mustn't, can't; couldn't; mustn't
+ دەستووری; can, may; could; can
+ شیرەت; should; –; should
+ گومان; might, may; –; might, may
+r must بۆری نینە: دوهی = **had to**: I **had to** wait for two hours.
+== نموونە بۆ هەر ئێکێ | One example each
+s I could swim when I was five. | دەمێ ژیێ من پێنج سال، ئەز دشیام مەلەڤانیێ بکەم.
+s You must show your passport. | دڤێت تو پاسپۆرتێ نیشا بدەی.
+s We had to walk home. | ناچار بووین ب پێیان بچینە مال.
+s You should see a doctor. | باشترە تو بچیە دەف دکتۆری.
+s It might rain later. | دبیت پاشی باران بباریت.
+s I'll have to work on Saturday. | دێ ناچار بم شەمبیێ کار بکەم.
+== ئەرێ و نەرێ | Positive and negative
++ You have to pay. | دڤێت تو پارەی بدەی. | You **don't have to** pay. | پێدڤی ناکەت تو پارەی بدەی.
++ You can take photos. | دەستوورە وێنەیان بگری. | You **mustn't** take photos. | قەدەغەیە وێنەیان بگری.
++ I could sleep well. | ئەز شیام باش بنڤم. | I **couldn't** sleep. | ئەز نەشیام بنڤم.
++ He should drive faster. | باشترە ئەو زووتر بهاژۆت. | He **shouldn't** drive so fast. | باشترە ئەو هند زوو نەهاژۆت.
++ She might come. | دبیت ئەو بهێت. | She **might not** come. | دبیت ئەو نەهێت.
+== پەیڤێن نێزیک | Similar phrases
+t ئینگلیزی; وەکی; نموونە; رامان
+ be able to; can; I'm able to help you.; ئەز دشێم هاریکاریا تە بکەم.
+ be allowed to; دەستوورە; Are we allowed to park here?; دەستوورە ئەم ل ڤێرێ راوەستین؟
+ need to; have to; I need to buy bread.; پێدڤییە ئەز نانی بکڕم.
+ don't need to; don't have to; You don't need to wait.; پێدڤی ناکەت تو بمینی.
+! نەبێژە He musts، to can، should to. و Do you must …? نابیت: **Do you have to** …? یان **Must** you …?
+x sel The museum is free. You ___ pay. | mustn't | *don't have to | shouldn't
+x sel Yesterday I ___ work late. | must | have to | *had to
+x sel Take an umbrella. It ___ rain. | must to | *might | has
+x sel You ___ touch that! It's hot! | *mustn't | don't have to | might not
+x gap When I was three, I ___ read. (نەرێ، شیان) = couldn't
+x gap You look {ill~sick}. You ___ go home. (شیرەت) = should
+x gap We are not ___ to smoke here. = allowed
+x ord You|don't|have|to|wait|for|me|. | پێدڤی ناکەت تو ل هیڤیا من بمینی.
+
+# 4 | Verb + -ing or Verb + to | پشتی کاری: -ing یان to؟ | think | 20
+> بزانی کیژ کار ing و کیژ to دخوازیت؛ پێشناڤێن دگەل کاران ژبەر بکەی
+tea دەمێ دوو کار ل دویف ئێک دهێن، یێ **ئێکێ** دیار دکەت کا یێ دووێ چاوایە. نهێنی: **to** پتریا جاران بەرەف پاشەرۆژێ یە (want to go)، و **-ing** بۆ تشتێ هەیە یان دهێتە کرن (enjoy swimming).
+== سێ گرووپ | Three groups
+t + to; + -ing; هەردوو دروستن
+ want to go; enjoy going; like
+ would like to go; finish working; love
+ need to go; stop smoking; hate
+ decide to go; don't mind waiting; start
+ hope to go; keep trying; begin
+ learn to drive; {practise~practice} speaking; prefer
+ plan, promise, forget; be good at, be tired of; continue
++ I want to go home. | ئەز دخوازم بچمە مال. | I **don't want** to go home. | ئەز ناخوازم بچمە مال.
++ She enjoys cooking. | ئەو کەیفێ ژ چێکرنا خوارنێ دبینیت. | She **doesn't enjoy** cooking. | ئەو کەیفێ ژ چێکرنا خوارنێ نابینیت.
++ We decided to stay. | مە بڕیار دا بمینین. | We decided **not to** stay. | مە بڕیار دا نەمینین.
+== پشتی پێشناڤێ هەردەم -ing | After a preposition
+s I'm good at playing chess. | ئەز د یاریا شەترەنجێ دا یێ باشم.
+s Thank you for helping me. | سوپاس کو تە هاریکاریا من کر.
+s She left without saying goodbye. | ئەو بێ خاترخواستن چوو.
+== کار + پێشناڤ | Verb + preposition
+t کار; رامان; نموونە
+ wait for; ل هیڤیێ مان; I'm waiting for the bus.
+ listen to; گوهداریکرن; Listen to me!
+ look at; سەحکرن; Look at this photo!
+ look for; گەڕیان ل; I'm looking for my keys.
+ think about; هزرکرن ل; I'm thinking about you.
+ talk to / with; ئاخفتن دگەل; Can I talk to you?
+ belong to; یێ کەسەکی بوون; This belongs to Zana.
+ depend on; ب ڤە گرێدایی; It depends on the weather.
+r بۆ مەبەستێ **to + کار**: I went to the shop **to buy** bread. (نە: for buy)
+! نەبێژە I want that you come. دروست: I want you **to come**.
+x sel I enjoy ___ to music. | listen | to listen | *listening
+x sel We hope ___ you soon. | *to see | seeing | see
+x sel Thank you for ___. | come | to come | *coming
+x sel I went to the shop ___ milk. | for buy | *to buy | buying
+x gap Can you wait ___ me? = for
+x gap Stop ___! I can't sleep. (talk) = talking
+x gap He decided ___ to go. (نەرێ) = not
+x ord She|wants|to|learn|English|. | ئەو دخوازیت فێری ئینگلیزی ببیت.
+
+# 5 | Present Perfect or Past Simple? | I have done یان I did؟ | fire | 24
+> جوداهیا هەردووکان بزانی؛ just، already، yet، ever، never ل جهێ دروست دانی؛ for و since هەلبژێری
+tea ئەڤە زەحمەتترین بابەتێ A2 یە، بەلێ پرسیارەکا تنێ بەسە: **«کەنگی؟» گرنگە؟** ئەگەر دەم دیار بیت (yesterday) ➔ Past Simple. ئەگەر دەم نە گرنگ بیت، یان هێشتا بەردەوام بیت ➔ Present Perfect.
+== ل تەنشت ئێک | Side by side
+t Present Perfect; Past Simple
+ have / has + شێوازێ سێیێ; شێوازێ دووێ
+ دەم نە دیارە; دەم دیارە
+ I have been to London.; I went to London in 2022.
+ She has lost her keys. (هێشتا نینن); She lost her keys yesterday.
+ I have lived here for two years. (بەردەوامە); I lived there for two years. (خلاس)
+t پەیڤێن نیشانێ; پەیڤێن نیشانێ
+ ever, never, just, already, yet; yesterday, last week
+ for, since, so far; two days ago, in 2020
+== چاوا دهێتە چێکرن؟ | How to make it
+t ; I / you / we / they; he / she / it
+ ئەرێ; I have finished.; She has finished.
+ نەرێ; I haven't finished.; She hasn't finished.
+ پرسیار; Have you finished?; Has she finished?
++ I've eaten. | من خوارییە. | I **haven't** eaten yet. | من هێشتا نەخوارییە.
++ He has seen this {film~movie}. | وی ئەڤ فیلمە دیتییە. | He has **never** seen this {film~movie}. | وی قەت ئەڤ فیلمە نەدیتییە.
++ They have arrived. | ئەو گەهشتینە. | They **haven't** arrived yet. | ئەو هێشتا نەگەهشتینە.
+== جهێ پەیڤێن بچووک | Small words
+t پەیڤ; رامان; جه; نموونە
+ just; هەر نوکە; د ناڤبەرێ دا; I've just arrived.
+ already; ژ مێژە، بەرێ; د ناڤبەرێ دا; She's already left.
+ yet; هێشتا; دووماهی; Have you finished yet?
+ ever; چ جاران; پرسیار; Have you ever been to Rome?
+ never; قەت; د ناڤبەرێ دا; I've never tried sushi.
+== for یان since؟ | for or since
+t for + ماوە; since + دەستپێک
+ for two hours; since eight o'clock
+ for three weeks; since Monday
+ for five years; since 2021
+ for a long time; since I was a child
+== سێ شێوازێن کاری | Three forms
+t کار; بۆری; سێیێ; رامان
+ be; was / were; been; بوون
+ do; did; done; کرن
+ go; went; gone; چوون
+ see; saw; seen; دیتن
+ eat; ate; eaten; خوارن
+ write; wrote; written; نڤیسین
+ buy; bought; bought; کڕین
+ have; had; had; هەبوون
+ lose; lost; lost; بەرزەکرن
+ make; made; made; چێکرن
+! نەبێژە I have seen him yesterday. دروست: I **saw** him yesterday.
+x sel I ___ him last week. | have seen | *saw | seen
+x sel ___ you ever been to Paris? | Did | Were | *Have
+x sel She has worked here ___ 2020. | for | *since | ago
+x sel I've ___ finished. Here it is! | yet | ever | *just
+x gap We have lived here ___ ten years. = for
+x gap Have you done your homework ___? = yet
+x gap He has ___ a letter. (write) = written
+x ord I|have|never|been|to|America|. | ئەز قەت نەچوویمە ئەمریکا.
+
+# 6 | Future and if-Sentences | پاشەرۆژ و ئەگەر | jump | 31
+> چار رێکێن پاشەرۆژێ ژ ئێک جودا بکەی؛ رستێن if ل سەر نوکە و پاشەرۆژێ چێکەی
+tea ئینگلیزی **چ دەمێ پاشەرۆژێ یێ تایبەت** نینە. ئەو چار رێکان ب کار دئینیت. هەر ئێک تشتەکێ دبێژیت ل سەر بڕیارا تە: یا ئامادەیە؟ پلانە؟ یان هەر نوکە هاتە سەرێ تە؟
+== چار رێک | Four ways
+t رێک; بۆ چ؟; نموونە; رامان
+ Present Continuous; ژڤانێ پشتڕاست; I'm meeting Avin at six.; شەشێ ژڤانێ من دگەل ئاڤینێ هەیە.
+ going to; پلان، نیشانەکا دیار; I'm going to learn Spanish.; ئەز دێ فێری ئیسپانی بم.
+ will; بڕیارا نوکە، سۆز، هزر; I'll help you.; ئەز دێ هاریکاریا تە کەم.
+ Present Simple; خشتەیێ دەمی; The train leaves at 7.; شەمەندەفەر حەفتێ دچیت.
++ I'm working tomorrow. | ئەز سوبەهی کار دکەم. | I'm **not** working tomorrow. | ئەز سوبەهی کار ناکەم.
++ I think it will rain. | هزر دکەم باران دێ باریت. | I **don't think** it will rain. | هزر ناکەم باران بباریت.
+== ئەگەر: دوو جۆر | Two kinds of if
+t جۆر; if …; پارچا دی; رامان
+ هەردەم راستە; If you heat ice,; it melts.; ئەگەر بەستەیێ گەرم بکەی، دحەلیت.
+ پاشەرۆژ; If it rains,; we will stay at home.; ئەگەر باران بباریت، ئەم دێ ل مال مینین.
+ شیرەت; If you are tired,; go to bed!; ئەگەر تو یێ ماندی بی، بنڤە!
+ شیان; If you want,; you can come with us.; ئەگەر تە بڤێت، دشێی دگەل مە بهێی.
+r پشتی if هەردەم **نوکە** (Present Simple). **will** بتنێ د پارچا دی دا دهێت.
++ If I have time, I'll come. | ئەگەر دەمێ من هەبیت، ئەز دێ هێم. | If I **don't** have time, I **won't** come. | ئەگەر دەمێ من نەبیت، ئەز ناهێم.
+== وەکی if | Words like if
+t پەیڤ; رامان; نموونە
+ when; دەمێ; When I get home, I'll call you.
+ before; بەری; I'll eat before I go.
+ after; پشتی; After I finish, I'll help you.
+ as soon as; هەر دەمێ; I'll write as soon as I arrive.
+ unless; ئەگەر … نە; We'll be late unless we hurry.
+! پشتی when، before، after، as soon as ژی **will ناهێت**: When I **get** home … (نە: When I will get home)
+x sel If it ___ tomorrow, we'll stay at home. | will rain | *rains | rained
+x sel What ___ this evening? I have tickets! | do you do | *are you doing | did you do
+x sel The bags look heavy. I ___ you! | help | am helping | *'ll help
+x sel I'll call you when I ___. | will arrive | *arrive | arrived
+x gap If you don't hurry, you ___ miss the bus. = will
+x gap The train ___ at 7:15. (leave, خشتە) = leaves
+x gap We're ___ to buy a new car. = going
+x ord If|you|are|tired|,|go|to|bed|. | ئەگەر تو یێ ماندی بی، بنڤە.
+
+# 7 | The Passive | Passive: چ دهێتە کرن؟ | coach | 33
+> Passive د نوکە و بۆری دا چێکەی؛ بزانی کەنگی by دهێت؛ رستەیەکێ ژ Active بگوهۆڕیە Passive
+tea د Active دا **کی** گرنگە: My brother repaired the car. د Passive دا **چ** گرنگە: The car was repaired. ئەگەر تو نەزانی کێ کرییە، یان نە گرنگ بیت، Passive بێژە.
+== چاوا دهێتە چێکرن؟ | be + third form
+t دەم; چاوا؟; نموونە; رامان
+ نوکە; am / is / are + سێیێ; The rooms are cleaned every day.; ژوور هەر رۆژ دهێنە پاقژکرن.
+ بۆری; was / were + سێیێ; The house was built in 1990.; خانی سالا ١٩٩٠ هاتە ئاڤاکرن.
+ دگەل Modal; can be + سێیێ; It can be repaired.; دشێن چاک بکەن.
+ پاشەرۆژ; will be + سێیێ; It will be finished soon.; دێ زوو خلاس بیت.
+st **بەرکاری** ژ رستێ وەرگرە و دانە پێشیێ: They make **these shoes** in Italy ➔ **These shoes** …؛ کارێ **be** ل دویف دەمی و کەسی دانە: … **are** …؛ شێوازێ **سێیێ** یێ کاری دانە: … **made** in Italy.
+== ژ Active بۆ Passive | Change it
+t Active; Passive
+ They speak English here.; English is spoken here.
+ Somebody stole my bike.; My bike was stolen.
+ Avin wrote this book.; This book was written by Avin.
+r **by** بتنێ ئەگەر گرنگ بیت کێ کرییە: by Avin. نەبێژە by somebody.
++ Breakfast is included. | تێشت تێدایە. | Breakfast is **not** included. | تێشت تێدا نینە.
++ I was invited. | ئەز هاتمە داخوازکرن. | I was **not** invited. | ئەز نەهاتمە داخوازکرن.
+== شێوازێ سێیێ | Third forms
+t کار; سێیێ; نموونە
+ make; made; made in Germany
+ build; built; built in 1950
+ speak; spoken; French is spoken here.
+ write; written; written by a friend
+ steal; stolen; My phone was stolen.
+ sell; sold; Tickets are sold online.
+ grow; grown; Rice is grown in Asia.
+! کارێن بێ بەرکار (go، come، happen، arrive) Passive نینن. دروست: It **happened** yesterday. (نە: It was happened)
+x sel This cheese ___ in France. | makes | *is made | made
+x sel The bridge ___ in 1900. | is built | built | *was built
+x sel My bike was ___ last night. | stole | *stolen | steal
+x gap English ___ spoken in many countries. = is
+x gap The letters ___ sent yesterday. = were
+x gap This song was written ___ my uncle. = by
+x ord The|house|was|built|in|1990|. | خانی سالا ١٩٩٠ هاتە ئاڤاکرن.
+x ord Are|the|rooms|cleaned|every|day|? | ژوور هەر رۆژ دهێنە پاقژکرن؟
+
+# 8 | Joining Sentences | رستان پێکڤە گرێدە: who، which، because، so | think | 36
+> دوو رستان ب who، which، that بکەیە ئێک؛ because، so، although، but دروست ب کار بینی
+tea ئاخفتنا جوان ژ رستێن گرێدای دهێت. ل جهێ «I have a friend. He lives in London.» بێژە: «I have a friend **who** lives in London.»
+== who، which، that، where | Relative words
+t پەیڤ; بۆ; نموونە; رامان
+ who; کەس; The man who called is my uncle.; زەلامێ تەلەفۆن کری مامێ منە.
+ which; تشت; The bus which goes to Zakho is late.; پاسێ دچیتە زاخۆ درەنگ مایە.
+ that; هەردوو; The {film~movie} that I saw was good.; فیلمێ من دیتی یێ باش بوو.
+ where; جه; The shop where I work is small.; دکانا ئەز لێ کار دکەم یا بچووکە.
+ whose; یێ وی; The girl whose bag is red is Lana.; کچا جانتا وێ سۆر، لانایە.
+== ژ دوو رستان بۆ ئێکێ | From two to one
+st بەرهەڤ بکە: I know a woman. **She** speaks five languages.؛ جهێناڤی (She) راکە و **who** دانە.؛ پێکڤە: I know a woman **who** speaks five languages.
+r ئەگەر پشتی who / which / that **کەسەکێ دی** بهێت، دشێی وێ نەبێژی: The {film~movie} (that) **I** saw …
++ This is the phone that works. | ئەڤە ئەو مۆبایلە یا کار دکەت. | This is the phone that **doesn't** work. | ئەڤە ئەو مۆبایلە یا کار ناکەت.
+== هۆکار، ئەنجام، دژ | Reason, result, contrast
+t پەیڤ; رامان; نموونە; رامان
+ because; چونکی; I'm late because I missed the bus.; ئەز درەنگ مام چونکی پاس ژ دەستێ من چوو.
+ because of; ژ بەر + ناڤ; We stayed in because of the rain.; ئەم ژ بەر بارانێ ل مال ماین.
+ so; لەوما; I missed the bus, so I'm late.; پاس ژ دەستێ من چوو، لەوما درەنگ مام.
+ but; بەلێ; It's small but nice.; بچووکە بەلێ جوانە.
+ although; هەرچەندە; Although it was cold, we went out.; هەرچەندە سار بوو، ئەم دەرکەفتین.
+! **ئێک** پەیڤ بەسە: because … so … پێکڤە نابیت، although … but … ژی نابیت.
+== پرسیارا ناڤخۆیی | Indirect questions
+t راستەوخۆ; ب رێز
+ Where is the bank?; Can you tell me where the bank **is**?
+ When does it start?; Do you know when it **starts**?
+ Is he here?; Do you know **if** he is here?
+r د پرسیارا ناڤخۆیی دا رێز یا **ئاسایی** یە: do / does / did نامینن.
+x sel The woman ___ lives here is a doctor. | which | *who | where
+x sel That's the town ___ I was born. | who | which | *where
+x sel ___ he was tired, he helped us. | Because | *Although | So
+x sel Do you know where ___? | is the station | *the station is | does the station
+x gap It was raining, ___ we took a taxi. = so
+x gap We stayed at home because ___ the weather. = of
+x gap Do you know ___ the shop is open? = if
+x ord I|have|a|friend|who|lives|in|London|. | هەڤالەکێ من هەیە ل لەندەنێ دژیت.

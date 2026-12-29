@@ -39,6 +39,7 @@ s Are you from Duhok? – Yes, I am. | تو ژ دهۆکێیی؟ – بەلێ.
 s Is she your sister? – No, she isn't. | ئەو خویشکا تە یە؟ – نەخێر.
 s Are they at work? – Yes, they are. | ئەو ل سەر کارینە؟ – بەلێ.
 ! د بەرسڤا کورت یا Yes دا کورتکرن نابیت: Yes, I am. نەبێژە Yes, I'm.
+ref 2
 d
  Dilin: Hi, Bnar! Are you OK? | سلاڤ بنار! تو باشی؟
  Bnar: No, I'm not. I'm very tired. | نەخێر، ئەز گەلەک یا ماندیمە.
@@ -116,6 +117,7 @@ s I don't have a car. | من ترومبێل نینە.
 s He doesn't have a passport. | وی پاسپۆرت نینە.
 s We don't have time. | دەمێ مە نینە.
 ! پشتی doesn't هەردەم have دهێت، نە has: He doesn't have a car. نەبێژە He doesn't has.
+ref 2
 d
  Zana: Do you have a pen, please? | قەلەمەک ل دەف تە هەیە، ژ کەرەما خۆ؟
  Huda: Yes, I do. Here you are. | بەلێ، فەرموو.
@@ -284,6 +286,7 @@ t کەنگی؟; نموونە; رامان
 s I'm a student. | ئەز قوتابیمە.
 s She's an engineer. | ئەو ئەندازیارە.
 ! د ئینگلیزی دا پیشە هەردەم a یان an وەردگریت: I'm a teacher. نەبێژە I'm teacher. (د ئەلمانی دا بەرەڤاژییە!)
+ref 1
 d
  Hamid: What's this? | ئەڤە چییە؟
  Dilin: It's a present for you! | دیاریەکە بۆ تە!
@@ -341,6 +344,7 @@ s a glass of water | پەرداخەکا ئاڤێ
 s two bottles of milk | دوو شویشەیێن شیری
 s a kilo of rice | کیلۆیەکا برنجی
 ! نەبێژە two breads یان a money. بێژە some bread (پیچەکا نانی)، some money (پیچەکا پارەی).
+ref 1
 == چەند؟ | How many? How much?
 t پرسیار; بۆ چ؟; نموونە; رامان
  How many?; دهێنە ژمارتن; How many children?; چەند زارۆک؟

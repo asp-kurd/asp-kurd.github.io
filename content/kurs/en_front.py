@@ -93,9 +93,9 @@ def end(L, ans):
     o += f'<section class="fm" id="A2"><h2 class="big">{kn(len(v))} کارێن هەرە گرنگ</h2>' + tb(['کار', 'رامان', 'he / she / it', 'بۆری'], v).replace('<table', '<table data-vt style="break-inside:auto"') + '</section>'
     if cfg.TEIL == 2: o += '<section class="fm" id="A3"><h2 class="big">دوازدە شاشیێن بەربەلاڤ</h2><p>ئەم ب کوردی هزر دکەین، لەوما ئەڤ شاشییە گەلەک جاران دهێنە کرن. یێن دروست ب دەنگێ بلند بخوینە.</p><div class="mis">' + ''.join(f'<div><s class="g">{E(a)}</s><b class="g">{E(b)}</b><span>{mix(c)}</span></div>' for a, b, c in MIS) + f'</div><div style="text-align:center;margin-top:6mm"><img src="{piko("think",420)}" style="height:48mm"></div></section>'
     o += '<section class="fm" id="A4"><h2 class="big">بەرسڤێن راهێنانان</h2><div class="ans">'
-    for l in L:
+    for l in seq(L):
         ex = sorted(l['ex'] + l['more'], key=lambda e: e.get('i', 0)) if l['ex'] else [b['ex'] for b in l['blocks'] if b['k'] == 'ex']
-        o += f'<h4>وانە {kn(l["n"])}</h4>' + ''.join(f'<p><b>{kn(i+1)}</b>{ans(e)}</p>' for i, e in enumerate(ex))
+        o += (f'<h4>رێزمان {kn(l["gram"])}</h4>' if l.get('gram') else f'<h4>وانە {kn(l["n"])}</h4>') + ''.join(f'<p><b>{kn(i+1)}</b>{ans(e)}</p>' for i, e in enumerate(ex))
     o += T.test_ans(ans) + '</div></section>'
     W = {}
     for l in L:

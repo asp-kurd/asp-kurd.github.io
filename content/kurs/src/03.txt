@@ -74,6 +74,7 @@ x sel ___ kostet das? | Wie viele | *Wie viel | Wie alt
 b 1 Du|2* lernst|Deutsch. = تو ئەلمانی فێردبی.
 b 1* Lernst|2 du|Deutsch? = ئەرێ تو ئەلمانی فێردبی؟
 p د کوردی دا «ئەرێ» زێدە دبیت. د ئەلمانی دا بتنێ کار دچیتە جهێ ئێکێ، و دەنگ ل دووماهیێ بلند دبیت.
+ref 4
 == Ja / Nein / Doch | Antworten
 t پرسیار; بەلێ; نەخێر
  Hast du Zeit?; Ja, ich habe Zeit.; Nein, ich habe keine Zeit.
@@ -225,6 +226,7 @@ t رەگەز; Nominativ; Akkusativ
  مێ; die / eine Tomate; die / eine Tomate
  بێلایەن; das / ein Brot; das / ein Brot
  کۆ; die Eier; die Eier
+ref 5
 s Ich brauche einen Salat und ein Brot. | من زەلاتەیەک و نانەک دڤێت.
 s Ich nehme den Käse. | ئەز پەنیری دبەم.
 s Haben Sie frische Tomaten? | هەوە تەماتەیێن تازە هەنە؟

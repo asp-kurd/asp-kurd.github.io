@@ -230,23 +230,56 @@ def collect():
     for lang, ts in generated(cur).items():
         for t in ts:
             jobs[lang].setdefault(t, t)
+    # 📃 لیست («mit, aus, bei»): هەر پەیڤەک ب تنێ، دا وەکی رستەکێ نەهێتە خواندن
+    for lang in ("de", "en"):
+        for t in list(jobs[lang]):
+            for x in list_parts(t):
+                jobs[lang].setdefault(x, x)
     for k, src in SAME_TEXT.items():
         jobs[k] = {**jobs[src], **jobs[k]}
     return jobs
+
+
+def list_parts(t):
+    """«mit, aus, bei» ➔ [mit، aus، bei]؛ رستە ➔ []. هەمان VoiceService.listParts د Dart دا"""
+    s = re.sub(r"\s*…\s*$", "", t.strip())
+    if not s or s[-1] in ".?!:":
+        return []
+    ps = [x.strip() for x in re.split(r", | / | · ", s)]
+    if len(ps) < 2 or any(len(x.split()) > 3 or not re.match(r"[A-Za-zÄÖÜäöüß’'(]", x) or re.search(r"[.?!:;…=+]|\d", x) for x in ps):
+        return []
+    if "/" not in s and "·" not in s and len(ps) == 2 and _sent(ps):
+        return []
+    return ps
+
+
+_PRON = re.compile(r"(?:^| )(?:ich|du|er|es|wir|man|I|he|she|it|we|you|they|let's|we'd)(?: |$)")
+
+
+def _sent(ps):
+    """«Hätte ich Zeit, würde ich kommen» · «der Mann, den ich kenne» ➔ رستەیە، نە لیست"""
+    if any(len(x.split()) > 1 and _PRON.search(x) for x in ps): return True
+    w = ps[1].split()
+    return len(w) > 1 and w[0] in ("der", "die", "das", "den", "dem", "who", "which", "that") and w[-1][0].islower() and "ein" not in w and not ps[0].startswith(("the ", "a "))
+
+
+NO_SAY = re.compile(r"✗|→|[+=]|… -|-(?=,|$| /)|^-")   # «zu + Dativ»، «be-، ver-»: ناهێنە خواندن (هەمان _noSay د kurs_screen.dart دا)
 
 
 def kurs_texts(k, en=False):
     """هەمان دەقێن kurs_screen.dart (say…) دخوینیت"""
     out = []
     base = (lambda w: w) if en else lambda w: re.sub(r", (¨?-\S*|-)", "", re.sub(r" \(Pl\.\)", "", w))
-    for l in k["lessons"]:
+    for l in k["lessons"] + k.get("grammar", []):
         if l.get("say"): out.append(l["de"])
         for b in l["blocks"]:
             t = b["k"]
             if t == "h" and b.get("say"): out.append(b["de"])
-            if t in ("p", "r", "warn", "info"): out += [x if isinstance(x, str) else x[1] for x in b.get("say", [])]
+            if t in ("p", "r", "warn", "info", "tea"): out += [x if isinstance(x, str) else x[1] for x in b.get("say", [])]
             if t in ("w", "s"): out += [base(x[0]) for x in b["items"]]
             elif t in ("n", "v7"): out += [x[1] for x in b["items"]]
+            elif t == "pm": out += [y for x in b["items"] for y in (x[0], x[2])]
+            elif t == "cs": out += [" ".join(p[1] for p in x[0]) for x in b["items"]]
             elif t == "clk": out += [f"It's {x[1]}." if en else f"Es ist {x[1]}." for x in b["items"]]
             elif t == "col": out += [x[0] for x in b["items"]]
             elif t == "abc": out += [x[2] for x in b["items"]] + [x[0] for x in b["items"]]
@@ -255,7 +288,7 @@ def kurs_texts(k, en=False):
             elif t == "mail": out += [s for p in b["body"] for s in re.split(r"(?<=[.?!])(?<!\d\.) +", p)]
             elif t == "art": out += [y[0] for x in b["items"] for y in x[2]]
             elif t == "b": out.append(re.sub(r"\d+\*? |\*", "", " ".join(b["parts"])))
-            elif t == "t": out += [c for r in b["rows"] for c in r if german_only(c) and "→" not in c and not c.startswith("-")]
+            elif t == "t": out += [c for r in b["rows"] for c in r if german_only(c) and not NO_SAY.search(c)]
         for q in l["quiz"]:
             out += [x for x in (q.get("audio"), q.get("explain"), q.get("say")) if x]
             a = q["answer"] if q["type"] in ("type", "order") else q["options"][q["answer"]]
@@ -270,7 +303,8 @@ def second_voices():
     out = {}
     for kf in [ROOT / "assets/kurs.json", *sorted((ROOT / "assets/kurs").glob("*.json"))]:
         lang = "en" if kf.stem.startswith("en") else "de"
-        for l in json.loads(kf.read_text(encoding="utf-8"))["lessons"]:
+        kj = json.loads(kf.read_text(encoding="utf-8"))
+        for l in kj["lessons"] + kj.get("grammar", []):
             for b in l["blocks"]:
                 if b["k"] == "d":
                     for x in b["lines"]:
@@ -409,7 +443,7 @@ def say_as(t: str, lang: str) -> str:
 
 def clean(t: str) -> str:
     t = t.replace("...", " ").replace("…", " ").replace("___", " ").replace(" / ", ", ").replace("–", ",")
-    return " ".join(t.split())
+    return " ".join(t.split()).lstrip(",;: ")
 
 
 # 🎚️ پاقژکرنا دەنگی (بێ پارە): بڕینا بێدەنگیێ، لابرنا کلیک و خشخشێ، EQ بۆ ئاشکەرایێ،

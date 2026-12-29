@@ -6,6 +6,7 @@ t پەیڤ; جهێ کاری; نموونە; رامان
  denn; ٢ (وەکی هەردەم); Ich bleibe zu Hause, denn ich bin krank.; چونکی نەساخم
  deshalb; ئێکسەر پشتی وێ; Ich bin krank, deshalb bleibe ich zu Hause.; لەوما ل مال دمینم
 r weil کاری دهاڤێتە دووماهیێ. denn چ ناگوهۆڕیت. deshalb جهێ ئێکێ دگریت، لەوما کار ئێکسەر پشتی وێ دهێت.
+ref 4
 b 1 Ich|2* lerne|Deutsch,|weil ich in Berlin|arbeite. = ئەز فێری ئەلمانی دبم، چونکی ل بەرلینێ کار دکەم.
 == weil دگەل دوو کاران | weil mit zwei Verben
 t رستا ئاسایی; پشتی weil
@@ -47,6 +48,7 @@ x de باران دباریت، لەوما ئەم ل مال دمینین. = Es re
 == dass: کو | Nebensatz
 b 1 Ich|2* glaube,|dass du recht|hast. = هزر دکەم کو تو راست دبێژی.
 r dass وەکی weil ـە: کار دچیتە **دووماهیێ**. بەری dass هەردەم فاریزە (,) هەیە.
+ref 4
 t دەستپێک; رامان
  Ich glaube, dass …; هزر دکەم (باوەر دکەم) کو …
  Ich denke, dass …; هزر دکەم کو …
@@ -97,6 +99,7 @@ x de ب دیتنا من ئەڤە گرنگە. (dass) = Ich finde, dass das wichti
 == wenn: ئەگەر / دەمێ | Bedingung
 b 1 Wenn ich Zeit habe,|2* gehe|ich schwimmen. = ئەگەر دەمێ من هەبیت، دچمە مەلەڤانیێ.
 r دەمێ رستا wenn ل پێشیێ بیت، هەمی پێکڤە جهێ **ئێکێ** دگرن. لەوما دوو کار دکەڤنە تەنشت ئێکدو: …habe, gehe ich…
+ref 4
 t رێز; نموونە
  wenn ل پێشیێ; Wenn es regnet, bleiben wir zu Hause.
  wenn ل پاشیێ; Wir bleiben zu Hause, wenn es regnet.
@@ -108,6 +111,7 @@ t کەس; sollte; رامان
  du; solltest; باشترە تو …
  wir / sie / Sie; sollten; باشترە …
  ihr; solltet; باشترە هوین …
+ref 6
 s Du solltest mehr schlafen. | باشترە تو پتر بنڤی.
 s Sie sollten zum Arzt gehen. | باشترە هوین بچنە دەف دکتۆری.
 s An deiner Stelle würde ich zu Hause bleiben. | ئەگەر ئەز ل جهێ تە بام، دا ل مال مینم.
@@ -199,6 +203,7 @@ t کەس; جهێناڤ; نموونە; رامان
  ihr; euch; Ihr freut euch.; هوین کەیفخۆش دبن
  sie / Sie; sich; Sie freuen sich.; ئەو کەیفخۆش دبن
 r بتنێ er / sie / es و sie / Sie ب **sich** ـن. یێن دی وەکی Akkusativ ـن: mich، dich، uns، euch.
+ref 5
 b 1 Heute|2* fühle|ich|mich|gut. = ئەڤرۆ ئەز هەست ب باشیێ دکەم.
 == کارێن هەرە گرنگ | Wichtige Verben
 w sich freuen | کەیفخۆش بوون | e:😄
@@ -246,6 +251,7 @@ t کار; حالەت; نموونە; رامان
  Angst haben vor; Dat.; Sie hat Angst vor Hunden.; ترسیان ژ
  zufrieden sein mit; Dat.; Er ist zufrieden mit der Arbeit.; رازیبوون ژ
 r پێشناڤی دگەل کاری فێر ببە، نە بتنێ! نە «warten» بەلکی «warten **auf**».
+ref 5
 == پرسیار: تشت یان کەس؟ | Worauf? oder Auf wen?
 t ; تشت; کەس
  پرسیار; wo(r) + پێشناڤ; پێشناڤ + wen / wem

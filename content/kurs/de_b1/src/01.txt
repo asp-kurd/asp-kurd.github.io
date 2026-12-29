@@ -13,6 +13,7 @@ t کەس; رێکوپێک: -te; نەرێکوپێک
  wir / sie / Sie; machten; gingen
  ihr; machtet; gingt
 r ل نەرێکوپێکان، ich و er **چ دووماهی** نینن: ich ging، er ging (نە: er gingt).
+ref 1
 t کار; Präteritum; رامان
  gehen; ging; چوون
  kommen; kam; هاتن
@@ -59,6 +60,7 @@ t بەری; پاشی
  Der Zug **war** schon **abgefahren**.; Wir kamen zu spät.
  Sie **hatte** viel **gelernt**.; Sie bestand die Prüfung.
 r sein یان haben هەمان رێسایا Perfekt ـێ یە: ist gefahren ➔ **war** gefahren، hat gegessen ➔ **hatte** gegessen.
+ref 1
 t nachdem; رێز
  بۆری; Nachdem ich **gegessen hatte**, **ging** ich.
  نوکە; Nachdem ich **gegessen habe**, **gehe** ich immer spazieren.
@@ -100,6 +102,7 @@ t حالەت; نێر; مێ; بێلایەن; کۆ
  Nominativ; der; die; das; die
  Akkusativ; den; die; das; die
 r رەگەز ژ ناڤی دهێت، حالەت ژ رستا گرێدانێ. کار دچیتە **دووماهیێ** و فاریزە هەردەم هەیە.
+ref 2
 t نموونە; بۆچی؟
  Der Mann, **der** dort steht, ist mein Chef.; ئەو راوەستیایە ➔ Nominativ
  Der Mann, **den** ich gestern traf, ist Arzt.; من ئەو دیت ➔ Akkusativ
@@ -148,6 +151,7 @@ t رەگەز; Dativ; نموونە
  بێلایەن; dem; Das Kind, **dem** ich das Buch gebe, …
  کۆ; denen; Die Leute, **denen** wir geholfen haben, …
 ! بتنێ د کۆ دا جودایە: **denen** (نە den).
+ref 2
 == پێشناڤ دکەڤیتە پێشیێ | mit Präposition
 r پێشناڤ دگەل جهێناڤی دچیت و حالەتی دیار دکەت: Der Kollege, **mit dem** ich arbeite. Die Firma, **für die** ich arbeite.
 t نموونە; رامان
@@ -238,6 +242,7 @@ t پەیڤ; جهێ کاری; نموونە
  zwar … aber; ٢ + ٢; Er ist zwar krank, aber er kommt.
  während; دووماهی; Ich mag Tee, während sie lieber Kaffee trinkt.
 r obwohl بەرسڤا «بۆچی نە؟» ددەت، weil بەرسڤا «بۆچی؟»: Ich gehe, **weil** ich will. Ich gehe, **obwohl** ich nicht will.
+ref 8
 == ب هێمنی بئاخڤە | Konflikte lösen
 t نە هۆسا; بەلکی هۆسا
  Du hörst nie zu!; Ich habe das Gefühl, dass du mir nicht zuhörst.

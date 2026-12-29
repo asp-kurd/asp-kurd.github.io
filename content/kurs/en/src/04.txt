@@ -36,6 +36,7 @@ b I|*don't|work|on Friday. = ئەز ئەینیێ کار ناکەم.
 s We don't live in the city. | ئەم ل باژێڕی ناژین.
 s He doesn't eat meat. | ئەو گۆشتی ناخۆت.
 ! پشتی doesn't کار بێ s ە: He doesn't eat. نەبێژە He doesn't eats.
+ref 5
 7 بەلێ | She drinks coffee. | ئەو قەهوێ ڤەدخۆت.
 7 نە | She doesn't drink coffee. | ئەو قەهوێ ڤەناخۆت.
 7 پرسیار | Does she drink coffee? | ئەرێ ئەو قەهوێ ڤەدخۆت؟
@@ -78,6 +79,7 @@ s He's always late. | ئەو هەردەم درەنگ دهێت.
 s We sometimes eat fish. | ئەم جاران ماسی دخۆین.
 s She never drinks coffee. | ئەو قەت قەهوێ ڤەناخۆت.
 ! never ب خۆ «نە» یە. don't دگەل نەبێژە: I never smoke. نە I don't never smoke.
+ref 5
 == چەند جاران؟ | How often?
 t بەرسڤ; رامان
  every day; هەر رۆژ
@@ -252,6 +254,7 @@ t هەر رۆژ (Simple); نوکە (Continuous)
  He works in a bank.; He's working today.
  It often rains here.; Look! It's raining.
 ! کارێن وەکی like، want، know، have (هەبوون)، understand بێ ing نە: I want a coffee. نەبێژە I'm wanting.
+ref 6
 s What are you doing? – I'm cooking. | تو چ دکەی؟ – ئەز خوارنێ چێدکەم.
 s What's he wearing? – A white shirt and black shoes. | وی چ ل بەرە؟ – کراسەکێ سپی و پێلاڤێن رەش.
 s Are you listening to me? | تو گوه ددەیە من؟

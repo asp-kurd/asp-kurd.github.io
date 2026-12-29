@@ -4,6 +4,7 @@
 p تە A1 تەمام کر، دەستخۆش! د A2 دا تو دێ پتر ئاخڤی: ل سەر بۆری، کاری، تەندروستیێ و پلانان. ئەم ب Perfekt دەستپێدکەین، چونکی ئەلمان د ئاخفتنێ دا بۆ بۆری هەردەم وێ ب کار دئینن.
 b 1 Ich|2* habe|gestern|einen Kuchen|gebacken. = من دوهی کێکەک چێکر.
 r haben یان sein ل جهێ دووێ یە، و Partizip (gebacken) ل دووماهیا رستێ. ئەڤە وەکی دوو دەستێن دەرگەهی نە.
+ref 1
 == haben یان sein؟ | haben oder sein
 t هاریکار; کەنگی؟; نموونە; رامان
  haben; پتریا کاران; Ich habe gearbeitet.; من کار کر.
@@ -69,6 +70,7 @@ w verkaufen | فرۆتن | v:cash
 w reparieren | چاککرن | v:tools
 w umziehen | مال ڤەگوهاستن | v:movebox
 ! bekommen رامانا become یا ئینگلیزی نینە! bekommen = وەرگرتن: Ich habe einen Brief bekommen.
+ref 1
 s Meine Oma hat mich gestern besucht. | داپیرا من دوهی سەرەدانا من کر.
 s Der Lehrer hat die Grammatik gut erklärt. | مامۆستای رێزمان باش شرۆڤە کر.
 s Wann bist du angekommen? | تو کەنگی گەهشتی؟
@@ -106,6 +108,7 @@ t نوکە; بۆری (ich / er); رامان
  darf; durfte; دەستوور هەبوو
  soll; sollte; دڤیا
 r د بۆری دا Umlaut نامینیت: können ➔ konnte، müssen ➔ musste، dürfen ➔ durfte.
+ref 1
 b 1 Als Kind|2* durfte|ich|nicht lange|fernsehen. = دەمێ زارۆک بووم، من دەستوور نەبوو گەلەک سەحکەمە تەلەڤزیۆنێ.
 s Früher musste ich um fünf Uhr aufstehen. | بەرێ دڤیا ئەز دەمژمێر پێنج رابم.
 s Ich wollte Arzt werden. | من دڤیا ببمە دکتۆر.
@@ -157,6 +160,7 @@ t ئەلمانی; رامان
  der Bruder von Avin; برایێ ئاڤینێ
  das Auto von meinem Vater; ترومبێلا بابێ من
  die Tasche von meiner Schwester; جانتایا خویشکا من
+ref 2
 r ناڤ + s بێ ': Avins Auto (د ئینگلیزی دا Avin's). پشتی von هەردەم Dativ دهێت: von meinem Vater، von meiner Mutter، von meinen Eltern.
 == mein د سێ حالەتان دا | mein, meinen, meinem
 t حالەت; نێر; مێ; بێلایەن; کۆ
@@ -188,6 +192,7 @@ p in, an, auf, über, unter, vor, hinter, neben, zwischen. ئەڤ نەه پێش�
 t پرسیار; حالەت; نموونە; رامان
  Wo? (ل کیڤە؟); Dativ; Das Buch ist auf dem Tisch.; پەرتووک ل سەر مێزێیە.
  Wohin? (بۆ کیڤە؟); Akkusativ; Ich lege das Buch auf den Tisch.; ئەز پەرتووکێ ددانمە سەر مێزێ.
+ref 2
 r لڤین ژ جهەکی بۆ جهەکی ➔ Akkusativ. بێ لڤین ➔ Dativ.
 t ; Dativ (Wo?); Akkusativ (Wohin?)
  نێر; auf dem Tisch; auf den Tisch
@@ -236,6 +241,7 @@ t چالاکی (Wohin? + Akk.); رەوش (Wo? + Dat.); چاوا؟
  hängen; hängen; هەلاویستی (وێنە، چاکێت)
  setzen; sitzen; روونشتی (زارۆک)
  stecken; stecken; د ناڤ دا (کلیل، دەست)
+ref 2
 s Ich stelle die Flasche auf den Tisch. Jetzt steht sie auf dem Tisch. | ئەز شویشێ ددانمە سەر مێزێ. نوکە ل سەر مێزێیە.
 s Leg das Buch ins Regal! – Es liegt schon im Regal. | پەرتووکێ دانە رەفکێ! – هەر نوکە د رەفکێ دایە.
 s Ich hänge die Jacke in den Schrank. | ئەز چاکێتی د دۆلابێ دا هەلاویسم.

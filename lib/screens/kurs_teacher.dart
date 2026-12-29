@@ -30,6 +30,7 @@ List<_Item> _itemsOf(Map<String, dynamic> b) {
     'clk' => [for (final x in rows('items')) _Item(_clk('${x[1]}'), '${x[2]}', '', '-')],
     'abc' => [for (final x in rows('items')) _Item('${x[2]}', '${x[3]}', '', '${x[4]}')],
     'v7' => [for (final x in rows('items')) _Item('${x[1]}', '${x[2]}', '', '-')],
+    'pm' => [for (final x in rows('items')) ...[_Item(_plain('${x[0]}'), '${x[1]}', '', '-'), _Item(_plain('${x[2]}'), '${x[3]}', '', '-')]],
     _ => const [],
   };
 }
@@ -51,14 +52,16 @@ List<_Step> _stepsOf(KursLesson l) {
       head = '${b['ku']}';
       continue;
     }
-    if (const {'w', 's', 'n', 'col', 'clk', 'abc', 'v7'}.contains(k)) {
+    if (k == 'ref') continue;
+    if (const {'w', 's', 'n', 'col', 'clk', 'abc', 'v7', 'pm'}.contains(k)) {
       flush();
       final it = _itemsOf(b);
-      for (var i = 0; i < it.length; i += 9) {
+      final many = k == 'pm' ? 8 : 9; // ئەرێ و نەرێ ژ ئێک نەهێنە ڤەقەتاندن
+      for (var i = 0; i < it.length; i += many) {
         // گرووپێن بچووک (هەتا ٩) ➔ پاشی پرسیار
-        final part = it.sublist(i, (i + 9).clamp(0, it.length));
+        final part = it.sublist(i, (i + many).clamp(0, it.length));
         out.add(_Step(_StepKind.repeat, head, pageOf(b), items: part, blocks: [b]));
-        if (part.length >= 4) out.add(_Step(_StepKind.check, head, pageOf(b), items: part));
+        if (part.length >= 4 && k != 'pm') out.add(_Step(_StepKind.check, head, pageOf(b), items: part));
       }
     } else if (k == 'd') {
       flush();
@@ -173,13 +176,13 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
   }
 
   String _say0(_Step s) => switch (s.kind) {
-        _StepKind.hello => i == 0 ? 'سلاڤ! ئەز مامۆستایێ تە مە. کتێبا \u2066${Kurs.book.half(widget.lesson.n)}\u2069 ڤەکە ل لاپەڕێ ${_ar(s.page)}، قەلەمەکی بگرە و دا دەستپێبکەین.' : '',
+        _StepKind.hello => i == 0 ? 'سلاڤ! ئەز مامۆستایێ تە مە. کتێبێ ڤەکە ل وی لاپەڕێ ل سەر شاشێ دیار، قەلەمەکی بگرە و دا دەستپێبکەین.' : '',
         _StepKind.explain => const ['ڤێ ب هێدی د پەرتووکێ دا بخوینە. ئەز هەمی نموونەیان بۆ تە دخوینم.', 'ئەڤە گرنگە! بخوینە و د پەرتووکێ دا هێلەکێ ل بن پەیڤا سەرەکی بینە.', 'هەول بدە تێبگەهی، نە ژبەر بکەی. ل پەیڤان بدە دا بخوینم.'][i % 3],
         _StepKind.repeat => 'ئەز دبێژم، تو ل دویف من ب دەنگێ بلند بێژە. چاڤێ تە بلا ل پەرتووکێ بیت.',
         _StepKind.check => 'پەرتووکێ بگرە! 📕 دا ببینم تە چەند ل بیرە.',
         _StepKind.dialog => 'پێشی گوهداری بکە. پاشی تو دبیە ئێک ژ وان و ئەز یێ دی.',
         _StepKind.read => 'دەقی د پەرتووکێ دا ببینە. ئەز رستە ب رستە دخوینم، تو ل دویف من بخوینە.',
-        _StepKind.write => 'دەستخۆش! نوکە قەلەمی بگرە: راهێنانێن «نۆرا تە یە» ل لاپەڕێ ${_ar(s.page)} چارسەر بکە. پاشی ئەز دێ پشکنم.',
+        _StepKind.write => 'دەستخۆش! نوکە قەلەمی بگرە: راهێنانێن «نۆرا تە یە» د کتێبێ دا چارسەر بکە. پاشی ئەز دێ پشکنم.',
       };
 
   @override
@@ -206,7 +209,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
               margin: const EdgeInsets.symmetric(horizontal: 12),
               padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 5),
               decoration: BoxDecoration(color: AppColors.gold.withValues(alpha: .16), borderRadius: BorderRadius.circular(14), border: Border.all(color: AppColors.gold, width: 1.4)),
-              child: Text('📖 \u2066${Kurs.book.half(l.n)}\u2069 · لاپەڕێ ${_ar(s.page)}', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 14, color: AppColors.goldText)),
+              child: Text('📖 \u2066${Kurs.book.half(l.spot)}\u2069 · لاپەڕێ ${_ar(s.page)}', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 14, color: AppColors.goldText)),
             ),
           ],
         ),
@@ -356,7 +359,7 @@ class _KursTeacherScreenState extends State<KursTeacherScreen> {
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(20), border: Border.all(color: AppColors.fg12, width: 1.5)),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text('وانە ${_ar(l.n)}: ${l.ku}', style: TextStyle(fontFamily: 'Sarchia', fontSize: 21, height: 1.5, fontWeight: FontWeight.w900, color: AppColors.goldText)),
+            Text('${_name(l)}: ${l.ku}', style: TextStyle(fontFamily: 'Sarchia', fontSize: 21, height: 1.5, fontWeight: FontWeight.w900, color: AppColors.goldText)),
             const SizedBox(height: 8),
             const Text('ئەڤرۆ دێ فێری ڤان تشتان بی:', style: TextStyle(fontWeight: FontWeight.w700)),
             for (final g in l.goal) Padding(padding: const EdgeInsets.only(top: 6), child: _tx('✓ $g', size: 15.5)),
@@ -886,7 +889,7 @@ class KursReportScreen extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
                 child: BigButton(
-                  label: pass && lesson.n < 40 ? 'باشە! وانا بهێت: ${_ar(lesson.n + 1)}' : 'باشە',
+                  label: pass && lesson.gram == 0 && lesson.n < 40 ? 'باشە! وانا بهێت: ${_ar(lesson.n + 1)}' : 'باشە',
                   onPressed: () async {
                     await showKeepSheet(context); // 📲 ئەپ ل سەر شاشێ نینە؟
                     if (!context.mounted) return;

@@ -1,0 +1,370 @@
+# 1 | Alle Zeiten auf einen Blick | هەمی دەم ل ئێک جهی: ژ بۆریا بۆری هەتا پاشەرۆژێ | think | 2
+> هەمی دەمێن ئەلمانی ژ ئێک جودا بکەی؛ بزانی کیژ دەم د ئاخفتنێ دا و کیژ د نڤیسینێ دا دهێت؛ چیرۆکەکێ ب رێزا دروست ڤەگێڕی
+tea تو نوکە هەمی دەمان دزانی، بەلێ جاران تێکەل دبن. هزر بکە ژیان **هێلەکە**: ل چەپێ بۆری، ل ناڤەڕاستێ نوکە، ل راستێ پاشەرۆژ. هەر دەمەک جهێ خۆ ل سەر وێ هێلێ هەیە.
+== هێلا دەمی | Der Zeitstrahl
+t دەم; چاوا؟; نموونە; رامان
+ Plusquamperfekt; hatte / war + Partizip; Ich hatte gegessen.; من خواربوو.
+ Präteritum; رەگ + -te / گوهۆڕین; Ich aß. Ich kochte.; من خوار. من چێکر.
+ Perfekt; habe / bin + Partizip; Ich habe gegessen.; من خوارییە.
+ Präsens; رەگ + پاشگر; Ich esse.; ئەز دخۆم.
+ Futur; werde + Infinitiv; Ich werde essen.; ئەز دێ خۆم.
+== Perfekt یان Präteritum؟ | Sprechen oder Schreiben
+t ل کیڤە؟; دەم; نموونە
+ دگەل هەڤالان، ب تەلەفۆنێ; Perfekt; Gestern bin ich ins Kino gegangen.
+ چیرۆک، رۆژنامە، پەرتووک; Präteritum; Der König ging in den Wald.
+ sein, haben, Modalverben: هەردەم; Präteritum; Ich war müde und wollte schlafen.
+r د نڤیسینا ئەزموونێ دا (ئیمەیل بۆ هەڤالەکی) Perfekt باشە؛ د چیرۆکێ دا Präteritum.
+== Präteritum: دوو گرووپ | Zwei Gruppen
+t کەس; رێکوپێک: machen; نەرێکوپێک: gehen; تێکەل: bringen
+ ich; machte; ging; brachte
+ du; machtest; gingst; brachtest
+ er / sie / es; machte; ging; brachte
+ wir; machten; gingen; brachten
+ ihr; machtet; gingt; brachtet
+ sie / Sie; machten; gingen; brachten
+t کار; Präteritum; Perfekt; رامان
+ kommen; kam; ist gekommen; هاتن
+ gehen; ging; ist gegangen; چوون
+ sehen; sah; hat gesehen; دیتن
+ geben; gab; hat gegeben; دان
+ nehmen; nahm; hat genommen; بردن
+ finden; fand; hat gefunden; دیتن
+ sprechen; sprach; hat gesprochen; ئاخفتن
+ schreiben; schrieb; hat geschrieben; نڤیسین
+ bleiben; blieb; ist geblieben; مان
+ wissen; wusste; hat gewusst; زانین
+ denken; dachte; hat gedacht; هزرکرن
+ werden; wurde; ist geworden; بوون
+== Plusquamperfekt: تشتێ پێشتر | Was vorher war
+b 1 Nachdem ich gegessen hatte,|2* ging|ich ins Bett = پشتی من خواری، ئەز چوومە نڤستنێ.
+p دوو تشت د بۆری دا قەومین. یێ **پێشتر** Plusquamperfekt ە، یێ **پاشتر** Präteritum یان Perfekt ە.
++ Als ich kam, war der Zug schon abgefahren. | دەمێ ئەز هاتم، شەمەندەفەر چووبوو. | Als ich kam, war der Zug noch **nicht** abgefahren. | دەمێ ئەز هاتم، شەمەندەفەر هێشتا نەچووبوو.
++ Sie hatte den Film schon gesehen. | وێ فیلم بەرێ دیتبوو. | Sie hatte den Film noch **nie** gesehen. | وێ فیلم قەت نەدیتبوو.
+! نەبێژە Nachdem ich esse, ging ich. پشتی nachdem هەردەم دەمەکێ **پێشتر** دهێت: Nachdem ich gegessen **hatte**, ging ich.
+x sel Nachdem er ___ hatte, ging er nach Hause. | arbeitet | arbeitete | *gearbeitet
+x sel Der Junge ___ in den Wald. (چیرۆک) | geht | *ging | gegangen
+x sel Als wir ankamen, ___ der Film schon begonnen. | hat | *hatte | war
+x gap Er ___ gestern nicht, was er sagen sollte. (wissen) = wusste
+x gap Wir ___ drei Tage in Rom. (bleiben, Präteritum) = blieben
+x gap Sie ___ sehr müde. (sein, Präteritum) = war
+x ord Nachdem|ich|gegessen|hatte|,|ging|ich|schlafen|. | پشتی من خواری، ئەز چوومە نڤستنێ.
+
+# 2 | Relativsätze Schritt für Schritt | رستا گرێدانێ: der، den یان dem؟ | coach | 4
+> دوو رستان بکەیە ئێک؛ جهێناڤێ گرێدانێ ب دوو پرسیاران هەلبژێری؛ پێشناڤێ ل جهێ دروست دانی
+tea د کوردی دا دبێژین: «زەلامێ **ل وێرێ** رادوەستیت». ئەم تشتەکێ ب رستەیەکا بچووک وەسف دکەین. ئەلمانی ژی هەمان تشتی دکەت، بەلێ پەیڤا گرێدانێ (der، die، das …) دڤێت **دوو** زانیاریان ددەت: رەگەزی و حالەتی.
+== ژ دوو رستان بۆ ئێکێ | Aus zwei mach eins
+t رستا ١; رستا ٢; پێکڤە
+ Das ist der Mann.; **Er** wohnt hier.; Das ist der Mann, **der** hier wohnt.
+ Das ist der Mann.; Ich kenne **ihn**.; Das ist der Mann, **den** ich kenne.
+ Das ist der Mann.; Ich helfe **ihm**.; Das ist der Mann, **dem** ich helfe.
+st ناڤ کیژە؟ **رەگەزێ** وی: نێر، مێ، بێلایەن یان کۆ.؛ د رستا دووێ دا ئەو چییە؟ کی دکەت ➔ Nominativ، چ / کێ ➔ Akkusativ، بۆ کێ ➔ Dativ.؛ پەیڤا دروست دانە، فاریزێ دانە، و کاری بهاڤێژە **دووماهیێ**.
+== خشتا تەمام | Alle Formen
+t حالەت; نێر; مێ; بێلایەن; کۆ
+ Nominativ; der; die; das; die
+ Akkusativ; den; die; das; die
+ Dativ; dem; der; dem; **denen**
+ Genitiv; **dessen**; **deren**; **dessen**; **deren**
+r نێزیکی هەمی وەکی ئارتیکلێن دیارن. بتنێ ئەڤێن درێژ ژبەر بکە: **denen، dessen، deren**.
+== نموونە بۆ هەر رەگەزی | Beispiele
+s Der Bus, der um acht kommt, ist immer voll. | پاسێ هەشتێ دهێت، هەردەم یێ تژییە.
+s Die Frau, die ich gestern getroffen habe, ist Ärztin. | ژنا من دوهی دیتی، دکتۆرە.
+s Das Kind, dem ich geholfen habe, heißt Metin. | زارۆکێ من هاریکاریا وی کری، ناڤێ وی مەتینە.
+s Die Leute, denen das Haus gehört, sind nett. | ئەو کەسێن خانی یێ وان، دلۆڤانن.
+s Der Mann, dessen Auto rot ist, wohnt hier. | زەلامێ ترومبێلا وی سۆر، ل ڤێرێ دژیت.
+== دگەل پێشناڤێ | mit Präposition
+p پێشناڤ **بەری** پەیڤا گرێدانێ دهێت و حالەتی دیار دکەت:
+t پێشناڤ; نموونە; رامان
+ mit + Dativ; Der Freund, mit dem ich reise, heißt Zana.; هەڤالێ ئەز دگەل دچمە گەشتێ، ناڤێ وی زانایە.
+ für + Akkusativ; Die Firma, für die ich arbeite, ist groß.; کۆمپانیا ئەز بۆ کار دکەم، یا مەزنە.
+ auf + Akkusativ; Der Brief, auf den ich warte, ist wichtig.; نامەیا ئەز ل هیڤیێ، یا گرنگە.
+ in + Dativ; Das Haus, in dem wir wohnen, ist alt.; خانیێ ئەم تێدا دژین، یێ کەڤنە.
++ Das ist ein Buch, das ich gern lese. | ئەڤە پەرتووکەکە ئەز حەز ژ خواندنا وێ دکەم. | Das ist ein Buch, das ich **nicht** gern lese. | ئەڤە پەرتووکەکە ئەز حەز ژ خواندنا وێ ناکەم.
+! پەیڤا گرێدانێ ژ بیر نەکە! د ئەلمانی دا هەردەم دڤێت: der Mann, **den** ich kenne.
+x sel Die Frau, ___ dort steht, ist meine Lehrerin. | der | *die | den
+x sel Der Film, ___ wir gesehen haben, war toll. | der | *den | dem
+x sel Die Kinder, mit ___ ich spiele, sind klein. | den | die | *denen
+x gap Das ist der Kollege, ___ ich geholfen habe. = dem
+x gap Das Hotel, in ___ wir waren, war teuer. = dem
+x gap Der Zug, auf ___ ich warte, hat Verspätung. = den
+x ord Das|ist|der|Mann|,|den|ich|kenne|. | ئەڤە ئەو زەلامە یێ ئەز دنیاسم.
+
+# 3 | Die vier Fälle und alle Präpositionen | هەر چار حالەت و هەمی پێشناڤ | think | 8
+> هەر چار حالەتان ب پرسیارێ بنیاسی؛ بزانی هەر پێشناڤەک کیژ حالەتێ دخوازیت
+tea تو سێ حالەتان دزانی. نوکە یێ چارێ هات: **Genitiv** (یێ کێ؟). ئەڤە هەمی خێزانا حالەتانە. پشتی ڤان لاپەڕان دێ بشێی هەر ئارتیکلەکی شرۆڤە بکەی.
+== چار پرسیار | Vier Fragen
+t حالەت; پرسیار; نموونە; رامان
+ Nominativ; Wer? Was?; **Der Mann** schläft.; زەلام دنڤیت.
+ Akkusativ; Wen? Was?; Ich sehe **den Mann**.; ئەز زەلامی دبینم.
+ Dativ; Wem?; Ich helfe **dem Mann**.; ئەز هاریکاریا زەلامی دکەم.
+ Genitiv; Wessen?; Das ist das Auto **des Mannes**.; ئەڤە ترومبێلا زەلامی یە.
+t حالەت; نێر; مێ; بێلایەن; کۆ
+ Nominativ; der / ein; die / eine; das / ein; die / meine
+ Akkusativ; den / einen; die / eine; das / ein; die / meine
+ Dativ; dem / einem; der / einer; dem / einem; den / meinen … -n
+ Genitiv; des / eines … -(e)s; der / einer; des / eines … -(e)s; der / meiner
+== پێشناڤ ل دویف حالەتی | Präpositionen nach Fall
+t حالەت; پێشناڤ; نموونە
+ Akkusativ; durch, für, gegen, ohne, um, bis; ohne **meinen** Pass
+ Dativ; aus, bei, mit, nach, seit, von, zu, ab, gegenüber; seit **einem** Jahr
+ Genitiv; wegen, trotz, während, innerhalb, außerhalb; wegen **des** Wetters
+ Wo? Dativ / Wohin? Akkusativ; in, an, auf, unter, über, vor, hinter, neben, zwischen; im Park / in den Park
+== Genitiv د رستێ دا | Genitiv im Satz
+s Wegen des Regens bleiben wir zu Hause. | ژ بەر بارانێ ئەم ل مال دمینین.
+s Trotz der Kälte gehen sie spazieren. | سەرەڕای سەرمایێ ئەو دچنە گەڕیانێ.
+s Während der Prüfung darf man nicht sprechen. | د دەمێ ئەزموونێ دا ئاخفتن قەدەغەیە.
+s Das ist die Meinung meiner Eltern. | ئەڤە بیر و رایا دایک و بابێن منە.
+r د ئاخفتنێ دا ل جهێ Genitiv پتریا جاران **von + Dativ** دبێژن: das Auto **von dem** Mann. د نڤیسینا فەرمی دا Genitiv باشترە.
+== پێشناڤێن دەمی | Zeit
+t پێشناڤ; رامان; نموونە; رامان
+ vor + Dativ; بەری; vor einem Jahr; بەری سالەکێ
+ seit + Dativ; ژ … وەرە; seit drei Monaten; ژ سێ هەیڤان وەرە
+ ab + Dativ; ژ … پێڤە; ab nächster Woche; ژ حەفتیا بهێت پێڤە
+ bis zu + Dativ; هەتا; bis zum Ende; هەتا دووماهیێ
+ innerhalb + Genitiv; د ماوێ … دا; innerhalb eines Jahres; د ماوێ سالەکێ دا
+! vor و seit تێکەل نەکە: **vor** zwei Jahren (تشتەک قەومی و خلاس) · **seit** zwei Jahren (هێشتا بەردەوامە).
+x sel Wegen ___ Staus komme ich später. | dem | *des | der
+x sel Ich wohne ___ zwei Jahren hier. | vor | *seit | ab
+x sel Das ist das Büro ___ Chefin. | die | *der | des
+x gap Trotz ___ Regens gehen wir. (der) = des
+x gap Er ging ohne ___ Koffer. (sein) = seinen
+x gap Während ___ Pause trinke ich Kaffee. (die) = der
+x ord Wegen|der|Krankheit|bleibt|er|zu|Hause|. | ژ بەر نەخۆشیێ ئەو ل مال دمینیت.
+
+# 4 | Infinitiv mit und ohne zu | zu هەیە یان نینە؟ um … zu، ohne … zu | coach | 10
+> بزانی کەنگی zu دهێت و کەنگی ناهێت؛ مەبەستا خۆ ب um … zu یان damit بێژی
+tea د کوردی دا دبێژین «ئەز دخوازم **بچم**». د ئەلمانی دا جار بتنێ کار دهێت (Ich will **gehen**) و جار **zu** ژی دهێت (Ich hoffe **zu gehen**). ئەڤە لیستا تەمامە.
+== بێ zu | Ohne zu
+t پشتی چ؟; نموونە; رامان
+ Modalverben; Ich muss arbeiten.; دڤێت ئەز کار بکەم.
+ werden, würde; Ich werde arbeiten.; ئەز دێ کار کەم.
+ gehen, fahren; Wir gehen schwimmen.; ئەم دچینە مەلەڤانیێ.
+ bleiben; Ich bleibe sitzen.; ئەز روونشتی دمینم.
+ lassen; Er lässt das Auto reparieren.; ئەو ترومبێلێ ددەتە چێکرن.
+ sehen, hören; Ich höre ihn singen.; ئەز گوهـ ل ستراندنا وی دبم.
+== دگەل zu | Mit zu
+t پشتی چ؟; نموونە; رامان
+ versuchen, hoffen, vergessen; Ich versuche, dir zu helfen.; ئەز هەول ددەم هاریکاریا تە بکەم.
+ anfangen, aufhören; Er hat aufgehört zu rauchen.; وی جگارەکێشان هێلا.
+ Lust / Zeit / Angst haben; Ich habe keine Lust zu kochen.; من دل نینە خوارنێ چێکەم.
+ Es ist + رەوش; Es ist wichtig, pünktlich zu sein.; گرنگە تو د دەمێ خۆ دا بی.
+ brauchen + nicht; Du brauchst nicht zu kommen.; پێدڤی ناکەت تو بێی.
+b 1 Ich|2* versuche,|jeden Tag Deutsch|zu lernen* = ئەز هەول ددەم هەر رۆژ ئەلمانی بخوینم.
+r کارێن دوو پارچە: zu دکەڤیتە **ناڤدا**: aufstehen ➔ auf**zu**stehen، anrufen ➔ an**zu**rufen.
++ Es ist erlaubt, hier zu parken. | دەستوورە ل ڤێرێ راوەستی. | Es ist **nicht** erlaubt, hier zu parken. | دەستوور نینە ل ڤێرێ راوەستی.
++ Ich habe Zeit, dir zu helfen. | دەمێ من هەیە هاریکاریا تە بکەم. | Ich habe **keine** Zeit, dir zu helfen. | دەمێ من نینە هاریکاریا تە بکەم.
+== مەبەست: um … zu یان damit؟ | Zweck
+t ; بکەر; نموونە; رامان
+ um … zu; هەمان کەس; Ich spare, um ein Auto zu kaufen.; ئەز پاشەکەفت دکەم دا ترومبێلەکێ بکڕم.
+ damit; دوو کەسێن جودا; Ich spare, damit mein Sohn studieren kann.; ئەز پاشەکەفت دکەم دا کوڕێ من بشێت بخوینیت.
+ ohne … zu; بێ کو; Er geht, ohne Tschüss zu sagen.; ئەو دچیت بێ کو خاتر بخوازیت.
+ statt … zu; ل جهێ; Sie spielt, statt zu lernen.; ئەو یاریان دکەت ل جهێ خواندنێ.
+! د um … zu دا **wollen** ناهێت، چونکی um … zu بخۆ مەبەستە: Ich spare, um ein Auto zu kaufen.
+x sel Ich muss heute ___. | zu arbeiten | *arbeiten | gearbeitet
+x sel Ich hoffe, dich bald ___. | sehen | *zu sehen | gesehen
+x sel Er lernt, ___ die Prüfung zu bestehen. | damit | *um | ohne
+x gap Es ist schwer, früh ___. (aufstehen) = aufzustehen
+x gap Ich gebe dir Geld, ___ du etwas essen kannst. = damit
+x gap Sie geht, ohne etwas ___ sagen. = zu
+x ord Ich|versuche|,|dir|zu|helfen|. | ئەز هەول ددەم هاریکاریا تە بکەم.
+
+# 5 | Konjunktiv II: Wünsche und Irreales | Konjunktiv II: خۆزی، ئەگەر و رێز | jump | 15
+> خۆزیێن خۆ بێژی؛ «ئەگەر … با» ل نوکە و بۆری چێکەی؛ ب رێز داخواز بکەی
+tea Konjunktiv II زمانێ **خەیالێ** یە: ئەو تشتێن راست **نینن**. د کوردی دا ئەم «با» و «خۆزی» دبێژین. د ئەلمانی دا کار ب خۆ دهێتە گوهۆڕین: ist ➔ **wäre**، hat ➔ **hätte**.
+== دوو رێک | Zwei Wege
+t رێک; بۆ کیژ کاران؟; نموونە; رامان
+ پەیڤەکا کورت; sein, haben, Modalverben; Ich wäre gern reich.; خۆزی ئەز یێ زەنگین بام.
+ würde + Infinitiv; هەمی کارێن دی; Ich würde gern reisen.; خۆزی ئەز چووبامە گەشتێ.
+t کەس; sein; haben; werden; können
+ ich; wäre; hätte; würde; könnte
+ du; wärst; hättest; würdest; könntest
+ er / sie / es; wäre; hätte; würde; könnte
+ wir; wären; hätten; würden; könnten
+ ihr; wärt; hättet; würdet; könntet
+ sie / Sie; wären; hätten; würden; könnten
+== راستی و خەیال | Realität und Traum
+t راستی; خەیال; رامان
+ Ich habe keine Zeit.; Wenn ich Zeit hätte, würde ich kommen.; ئەگەر دەمێ من هەبا، ئەز دا هێم.
+ Ich bin nicht reich.; Wenn ich reich wäre, würde ich ein Haus kaufen.; ئەگەر ئەز یێ زەنگین بام، ئەز دا خانییەکێ کڕم.
+ Ich kann nicht fliegen.; Wenn ich fliegen könnte, wäre ich frei.; ئەگەر من شیابا بفڕم، ئەز دا یێ ئازاد بم.
+b 1 Wenn ich Zeit hätte,|2* würde|ich dir|helfen* = ئەگەر دەمێ من هەبا، ئەز دا هاریکاریا تە کەم.
+r wenn نەبیت ژی دبیت: کار دچیتە جهێ ئێکێ: **Hätte** ich Zeit, würde ich kommen.
+== بۆری: پەشیمانی | Vergangenheit
+p بۆ بۆری: **hätte / wäre + Partizip II**. تشتەک نەقەومییە، و نوکە نەشێی بگوهۆڕی:
+t راستی; پەشیمانی; رامان
+ Ich habe nicht gelernt.; Ich hätte mehr gelernt.; من دا پتر خوینم.
+ Ich bin zu spät gekommen.; Ich wäre früher gekommen.; ئەز دا زووتر هێم.
+ Ich habe es nicht gewusst.; Wenn ich es gewusst hätte, …; ئەگەر من زانیبا، …
++ Wenn es nicht geregnet hätte, wären wir gegangen. | ئەگەر باران نەباریبا، ئەم دا چین. | Wenn es geregnet hätte, wären wir **nicht** gegangen. | ئەگەر باران باریبا، ئەم نەدچووین.
+== ب رێز و شیرەت | Höflichkeit und Rat
+s Könnten Sie mir bitte sagen, wo der Bahnhof ist? | هوین دشێن بێژنە من وێستگەه ل کیڤەیە؟
+s An deiner Stelle würde ich zum Arzt gehen. | ئەگەر ئەز ل جهێ تە بام، ئەز دا چمە دەف دکتۆری.
+s Du solltest weniger arbeiten. | باشترە تو کێمتر کار بکەی.
+! نەبێژە Wenn ich würde Zeit haben. دروست: Wenn ich Zeit **hätte**.
+x sel Wenn ich Geld ___, würde ich reisen. | habe | *hätte | wäre
+x sel Ich ___ gern am Meer. | hätte | *wäre | würde
+x sel Wenn ich das gewusst ___, wäre ich gekommen. | habe | wäre | *hätte
+x gap An deiner Stelle ___ ich mehr schlafen. = würde
+x gap ___ du mir bitte helfen? (können, ب رێز) = Könntest
+x gap Wir ___ früher losgefahren. (بۆری، پەشیمانی) = wären
+x ord Wenn|ich|Zeit|hätte|,|würde|ich|kommen|. | ئەگەر دەمێ من هەبا، ئەز دا هێم.
+
+# 6 | Passiv in allen Zeiten | Passiv د هەمی دەمان دا و دگەل Modalverben | think | 17
+> Passiv د هەمی دەمان دا چێکەی؛ Passiv دگەل können، müssen ب کار بینی؛ wird و ist ژ ئێک جودا بکەی
+tea Passiv وەکی وێنەیەکییە کو کەسێ کار دکەت تێدا **ناهێتە دیتن**. ل کارگەهان، د رۆژنامان دا و د رێچەتان دا هەردەم Passiv دهێت، چونکی **تشت** گرنگە، نە کەس.
+== هەمی دەم | Alle Zeiten
+t دەم; چاوا؟; نموونە; رامان
+ Präsens; wird + Partizip; Das Haus wird gebaut.; خانی دهێتە ئاڤاکرن.
+ Präteritum; wurde + Partizip; Das Haus wurde gebaut.; خانی هاتە ئاڤاکرن.
+ Perfekt; ist + Partizip + worden; Das Haus ist gebaut worden.; خانی هاتییە ئاڤاکرن.
+ Plusquamperfekt; war + Partizip + worden; Das Haus war gebaut worden.; خانی هاتبوو ئاڤاکرن.
+ دگەل Modalverb; muss + Partizip + werden; Das Haus muss gebaut werden.; دڤێت خانی بهێتە ئاڤاکرن.
+b 1 Der Brief|2* muss|heute|geschrieben werden* = دڤێت نامە ئەڤرۆ بهێتە نڤیسین.
+== ژ Aktiv بۆ Passiv | Umformen
+st Akkusativ ببە پێشیێ و بکە Nominativ: Man baut **den Turm** ➔ **Der Turm** …؛ دەمێ Aktiv ببینە و werden ل دویف وی بگوهۆڕە: baut ➔ **wird**، baute ➔ **wurde**؛ Partizip II بهاڤێژە دووماهیێ: **gebaut**؛ کی کری؟ ئەگەر گرنگ بیت: **von** + Dativ (کەس) یان **durch** + Akkusativ (هۆکار).
+s Das Bild wurde von einem Kind gemalt. | وێنە ژ لایێ زارۆکەکی ڤە هاتە کێشان.
+s Die Stadt wurde durch ein Erdbeben zerstört. | باژێڕ ب ئەرد لەرزەکێ هاتە وێرانکرن.
++ Die Rechnung wurde bezahlt. | حیساب هاتە دان. | Die Rechnung wurde **nicht** bezahlt. | حیساب نەهاتە دان.
++ Hier kann geparkt werden. | ل ڤێرێ دشێن راوەستینن. | Hier darf **nicht** geparkt werden. | ل ڤێرێ نابیت کەس راوەستینیت.
+== wird geöffnet یان ist geöffnet؟ | Vorgang oder Zustand
+t ; رامان; نموونە; ب کوردی
+ werden + Partizip; کار یێ دهێتە کرن; Die Tür wird geöffnet.; دەرگەه یێ دهێتە ڤەکرن.
+ sein + Partizip; کار خلاس بوو، ئەنجام مایە; Die Tür ist geöffnet.; دەرگەه یێ ڤەکرییە.
+== man: رێکا ساناهی | man
+r د ئاخفتنێ دا ل جهێ Passiv گەلەک جاران **man** دبێژن: Hier spricht **man** Deutsch = Hier wird Deutsch gesprochen.
+! د Perfekt دا **worden** (بێ ge): ist gebaut **worden**. geworden بتنێ دەمێ werden = بوون: Er ist krank **geworden**.
+x sel Die Suppe ___ gerade gekocht. | ist | *wird | hat
+x sel Das Museum ist 1990 gebaut ___. | geworden | *worden | wurde
+x sel Das Formular muss ___ werden. | ausfüllen | *ausgefüllt | ausfüllt
+x gap Das Auto ___ gestern repariert. (بۆری) = wurde
+x gap Der Brief wurde ___ meiner Mutter geschrieben. = von
+x gap Die Fenster müssen geputzt ___. = werden
+x ord Der|Wagen|muss|repariert|werden|. | دڤێت ترومبێل بهێتە چاککرن.
+
+# 7 | Modalverben: alle Bedeutungen | Modalverben: هەمی رامان و گومان | coach | 27
+> دوو رامانێن هەر Modalverb ـێ بزانی؛ بێژی تو چەند پشتڕاستی؛ Modalverben د هەمی دەمان دا ب کار بینی
+tea هەر Modalverb ـەک **دوو** رامان هەنە. رامانا ئێکێ تە د A1 دا دیت (شیان، ناچاری …). رامانا دووێ **گومانە**: Er **muss** krank sein = ئەز نێزیکی پشتڕاستم کو ئەو یێ نەخۆشە.
+== رامانا ١ و رامانا ٢ | Zwei Bedeutungen
+t کار; رامانا ١; رامانا ٢ (گومان); نموونەیا گومانێ
+ müssen; ناچاری; ٩٥٪ پشتڕاستم; Er muss zu Hause sein.
+ dürfte; دەستووری (dürfen); ٨٠٪؛ ئەز هزر دکەم; Sie dürfte schon schlafen.
+ können; شیان; ٥٠٪؛ دبیت; Es kann regnen.
+ könnte; ب رێز; ٤٠٪؛ دبیت; Er könnte krank sein.
+ sollen; کەسەکی گۆتییە; دبێژن …; Er soll reich sein.
+ wollen; ڤیان; ئەو بخۆ دبێژیت; Er will alles gesehen haben.
+== چەند پشتڕاستی؟ | Wie sicher bist du?
+t ٪; رستە; رامان
+ ١٠٠; Er ist krank.; ئەو یێ نەخۆشە.
+ ٩٥; Er muss krank sein.; پشتڕاستم، ئەو یێ نەخۆشە.
+ ٨٠; Er dürfte krank sein.; هزر دکەم ئەو یێ نەخۆشە.
+ ٥٠; Er kann / könnte krank sein.; دبیت ئەو یێ نەخۆش بیت.
+ ٠; Er kann nicht krank sein.; نابیت ئەو یێ نەخۆش بیت.
++ Das muss stimmen. | بێگومان راستە. | Das kann **nicht** stimmen. | نابیت راست بیت.
++ Sie könnte zu Hause sein. | دبیت ئەو ل مال بیت. | Sie kann **nicht** zu Hause sein. | نابیت ئەو ل مال بیت.
+== هەمی دەم | Alle Zeiten
+t دەم; نموونە; رامان
+ Präsens; Ich muss arbeiten.; دڤێت ئەز کار بکەم.
+ Präteritum; Ich musste arbeiten.; ناچار بووم کار بکەم.
+ Perfekt (کێم); Ich habe arbeiten müssen.; ناچار بووم کار بکەم.
+ Futur; Ich werde arbeiten müssen.; دێ ناچار بم کار بکەم.
+ Konjunktiv II; Ich müsste arbeiten.; دڤیا ئەز کار بکەم.
+ بۆری + پەشیمانی; Ich hätte arbeiten müssen.; دڤیا من کار کربا.
+r د Perfekt و پەشیمانیێ دا دوو Infinitiv ل دووماهیێ دهێن: … arbeiten **müssen** (نە gemusst).
+== brauchen + nicht + zu | brauchen
+s Du musst nicht kommen. | پێدڤی ناکەت تو بێی.
+s Du brauchst nicht zu kommen. | پێدڤی ناکەت تو بێی.
+s Du brauchst nur anzurufen. | بتنێ تەلەفۆنێ بکە، بەسە.
+! nicht müssen = nicht brauchen (پێدڤی نینە). nicht dürfen = verboten (قەدەغەیە).
+x sel Das Licht ist an. Er ___ zu Hause sein. (٩٥٪) | kann | *muss | will
+x sel Man sagt, das Restaurant ___ gut sein. | muss | *soll | darf
+x sel Das ___ nicht wahr sein! | muss | soll | *kann
+x gap Du ___ nicht zu warten. (پێدڤی نینە) = brauchst
+x gap Ich hätte mehr lernen ___. (müssen) = müssen
+x gap Vielleicht ist er krank. Er ___ krank sein. (٤٠٪) = könnte
+x ord Er|muss|schon|zu|Hause|sein|. | بێگومان ئەو نوکە یێ ل مال.
+
+# 8 | Alle Konnektoren: Wo steht das Verb? | هەمی گرێدەر: کار ل کیڤەیە؟ | think | 31
+> هەر گرێدەرەکێ د گرووپێ وێ یێ دروست دا دانی؛ جهێ کاری بێ هزرکرن بزانی
+tea د B1 دا گرێدەر گەلەکن: weil، obwohl، deshalb، trotzdem، damit، sodass … مزگینی: هەمی دکەڤنە **سێ** گرووپان. گرووپی بزانە، و جهێ کاری ب خۆ دزانی.
+== سێ گرووپ | Drei Gruppen
+t گرووپ; جهێ کاری; گرێدەر
+ ١؛ دژمێریت سفر; رستا ئاسایی، کار ل ٢; und, aber, oder, denn, sondern
+ ٢؛ جهێ ئێکێ دگریت; کار ئێکسەر پشتی; deshalb, deswegen, daher, trotzdem, dann, außerdem, sonst
+ ٣؛ رستا لاوەکی; کار ل دووماهیێ; weil, da, obwohl, dass, ob, wenn, als, damit, sodass, bevor, nachdem, während, bis, seit, indem
+== ئێک هزر د سێ گرووپان دا | Eine Idee, drei Muster
+t رامان; گرووپ ١; گرووپ ٢; گرووپ ٣
+ هۆکار یان ئەنجام; …, denn es **regnet**.; Es regnet, deshalb **bleibe** ich hier.; …, weil es **regnet**.
+ دژ; …, aber ich **gehe**.; Es regnet, trotzdem **gehe** ich.; …, obwohl es **regnet**.
+b 1 Obwohl es regnet,|2* gehe|ich spazieren = هەرچەندە باران دباریت، ئەز دچمە گەڕیانێ.
+b 1 Trotzdem|2* gehe|ich spazieren = دگەل هندێ ژی ئەز دچمە گەڕیانێ.
+== گرێدەر ل دویف رامانێ | Nach Bedeutung
+t رامان; گرێدەر; نموونە; ب کوردی
+ هۆکار; weil, da, denn; Da er krank ist, bleibt er hier.; چونکی یێ نەخۆشە، ل ڤێرێ دمینیت.
+ ئەنجام; deshalb, sodass; Es war laut, sodass ich nicht schlafen konnte.; دەنگەدەنگ بوو، لەوما نەشیام بنڤم.
+ دژ; obwohl, trotzdem; Obwohl er müde ist, arbeitet er.; هەرچەندە یێ وەستیایە، کار دکەت.
+ مەبەست; damit, um … zu; Ich helfe dir, damit du fertig wirst.; ئەز هاریکاریا تە دکەم دا خلاس بکەی.
+ مەرج; wenn, falls; Falls du Zeit hast, ruf mich an.; ئەگەر دەمێ تە هەبیت، تەلەفۆنا من بکە.
+ رێک; indem; Man lernt, indem man übt.; مرۆڤ ب راهێنانێ فێر دبیت.
+== دەم | Zeit
+t گرێدەر; رامان; نموونە; ب کوردی
+ als; دەمێ (جارەکێ د بۆری دا); Als ich klein war, wohnte ich in Zaxo.; دەمێ ئەز بچووک، ل زاخۆ دژیام.
+ wenn; هەر جار، یان بهێت; Wenn ich komme, rufe ich an.; دەمێ ئەز بێم، دێ تەلەفۆنێ کەم.
+ während; د دەمێ … دا; Während ich koche, liest er.; دەمێ ئەز خوارنێ چێدکەم، ئەو دخوینیت.
+ bevor; بەری; Bevor ich gehe, esse ich.; بەری بچم، ئەز دخۆم.
+ nachdem; پشتی; Nachdem ich gegessen habe, gehe ich.; پشتی من خواری، ئەز دچم.
+ bis; هەتا; Warte, bis ich komme!; خۆ بگرە هەتا ئەز دهێم!
+ seit; ژ هنگێ وەرە; Seit ich hier wohne, lerne ich Deutsch.; ژ هنگێ وەرە ل ڤێرێ دژیم، ئەلمانی دخوینم.
+== جۆتگرێدەر | Zweiteilige Konnektoren
+t گرێدەر; رامان; نموونە
+ sowohl … als auch; هەم … هەم; Er spricht sowohl Kurdisch als auch Deutsch.
+ weder … noch; نە … نە; Ich habe weder Zeit noch Geld.
+ entweder … oder; یان … یان; Entweder heute oder morgen.
+ nicht nur … sondern auch; نە بتنێ … بەلکی; Sie ist nicht nur nett, sondern auch klug.
+ zwar … aber; راستە … بەلێ; Es ist zwar teuer, aber gut.
+ je … desto; چەند … هند; Je mehr ich übe, desto besser spreche ich.
+! دگەل weder … noch پەیڤێن **nicht** و **kein** ناهێن. ئەو بخۆ نەرێنە.
+x sel Es regnet, trotzdem ___ joggen. | ich gehe | *gehe ich | gehe
+x sel Ich bleibe hier, ___ es regnet. | deshalb | *weil | trotzdem
+x sel ___ er müde ist, arbeitet er. | Deshalb | Denn | *Obwohl
+x gap Ich habe weder Zeit ___ Geld. = noch
+x gap Je mehr ich lese, ___ besser verstehe ich. = desto
+x gap Ruf mich an, ___ du kommst! (بەری) = bevor
+x ord Obwohl|es|kalt|ist|,|geht|er|schwimmen|. | هەرچەندە سارە، ئەو دچیتە مەلەڤانیێ.
+
+# 9 | Adjektive, Partizipien und n-Deklination | رەوش، Partizip و ناڤێن ب -n | fire | 34
+> پاشگرێ رەوشێ د هەر چار حالەتان دا بزانی؛ laufend و gekocht وەکی رەوش ب کار بینی؛ den Studenten دروست بێژی
+tea د A2 دا تە «پیتا نیشانێ» دیت. ل ڤێرێ خشتا تەمامە، دگەل Genitiv و بێ ئارتیکل. و دوو تشتێن نوو: کار دشێت ببیتە رەوش، و هندەک ناڤ -n وەردگرن.
+== خشتا تەمام | Alle Endungen
+t حالەت; نێر; مێ; بێلایەن; کۆ
+ Nom. ب der; der gut**e** Tee; die gut**e** Idee; das gut**e** Brot; die gut**en** Eier
+ Nom. ب ein; ein gut**er** Tee; eine gut**e** Idee; ein gut**es** Brot; keine gut**en** Eier
+ Akk.; den / einen gut**en** Tee; die / eine gut**e** Idee; das gut**e** / ein gut**es** Brot; die gut**en** Eier
+ Dativ; dem / einem gut**en** Tee; der / einer gut**en** Idee; dem / einem gut**en** Brot; den gut**en** Eiern
+ Genitiv; des / eines gut**en** Tees; der / einer gut**en** Idee; des / eines gut**en** Brotes; der gut**en** Eier
+ بێ ئارتیکل; gut**er** Tee; gut**e** Idee; gut**es** Brot; gut**e** Eier
+r Dativ و Genitiv ب ئارتیکلی: هەردەم **-en**. بێ ئارتیکل: رەوش **پیتا ئارتیکلی** وەردگریت: mit heiß**em** Tee، چونکی de**m**.
+== Partizip وەکی رەوش | Partizip als Adjektiv
+t جۆر; چێکرن; نموونە; رامان
+ نوکە یێ دبیت; Infinitiv + d; das schlafende Kind; زارۆکێ نڤستی (نوکە)
+ خلاس بوویە; Partizip II; das gekochte Ei; هێکا کەلاندی
+ نوکە یێ دبیت; Infinitiv + d; der fahrende Zug; شەمەندەفەرێ ب رێڤە دچیت
+ خلاس بوویە; Partizip II; das verlorene Handy; مۆبایلا بەرزە بووی
+t ب رستا گرێدانێ; ب رەوشێ; رامان
+ Das Kind, das schläft; das schlafende Kind; زارۆکێ دنڤیت
+ Die Tür, die geschlossen ist; die geschlossene Tür; دەرگەهێ گرتی
+== ناڤێن ب -n: n-Deklination | der Student, den Studenten
+p هندەک ناڤێن **نێر** (بتنێ نێر!) ژبلی Nominativ د هەمی حالەتان دا **-(e)n** وەردگرن:
+t جۆر; نموونە; Akkusativ / Dativ; رامان
+ -e; der Kollege, der Junge, der Kunde; den / dem Kollegen; هەڤکار، کوڕ، کڕیار
+ -ent, -ant; der Student, der Präsident; den / dem Studenten; قوتابی، سەرۆک
+ -ist; der Polizist, der Tourist; den / dem Polizisten; پۆلیس، گەشتیار
+ تایبەت; der Herr, der Mensch, der Nachbar; den / dem Herrn, Menschen, Nachbarn; بەڕێز، مرۆڤ، جیران
++ Ich kenne den Studenten. | ئەز قوتابی دنیاسم. | Ich kenne den Studenten **nicht**. | ئەز قوتابی نانیاسم.
++ Wir helfen dem Nachbarn. | ئەم هاریکاریا جیرانی دکەین. | Wir helfen dem Nachbarn **nicht**. | ئەم هاریکاریا جیرانی ناکەین.
+! نەبێژە Ich sehe den Student. دروست: Ich sehe den **Studenten**.
+x sel Ich trinke gern ___ Kaffee. (stark, der) | starker | *starken | starkem
+x sel Das ist die Tasche des ___ Mannes. (alt) | alte | alter | *alten
+x sel Ich spreche mit dem ___. | Student | *Studenten | Studentin
+x gap das ___ Kind (schlafen, نوکە) = schlafende
+x gap die ___ Eier (kochen, خلاس بوویە) = gekochten
+x gap Kennst du den ___? (der Kollege) = Kollegen
+x ord Wir|essen|frisches|Brot|mit|gekochten|Eiern|. | ئەم نانێ تازە دگەل هێکێن کەلاندی دخۆین.

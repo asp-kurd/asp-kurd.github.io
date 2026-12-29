@@ -29,6 +29,7 @@ class QuizScreen extends StatefulWidget {
   final String title;
   final List<ExamQuestion> questions;
   final List<String> partTitles; // بۆ ئەزموونا A1: ناڤێ پشکێ بۆ هەر پرسیارەکێ
+  final Map<String, (String, String)> partNotes; // پشک ➔ (ئیمۆجی، چاوا دهێتە کرن)
   final void Function(BuildContext context, List<bool> results)? onDone;
 
   /// زمانێ پرسیاران (کتێبا ئینگلیزی د دەمێ فێربوونا ئەلمانی دا ژی دهێتە ڤەکرن)
@@ -40,9 +41,19 @@ class QuizScreen extends StatefulWidget {
     required this.title,
     required this.questions,
     this.partTitles = const [],
+    this.partNotes = const {},
     this.onDone,
     this.lang,
   });
+
+  /// «بەشێ ١: گوهداری · ٤/٥» بۆ هەر پشکەکێ
+  static String? partReport(List<String> parts, List<bool> res) {
+    if (parts.length != res.length || parts.toSet().length < 2) return null;
+    return [
+      for (final p in parts.toSet())
+        '$p · \u2066${[for (final (k, r) in res.indexed) if (parts[k] == p && r) 1].length}/${parts.where((x) => x == p).length}\u2069'
+    ].join('\n');
+  }
 
   @override
   State<QuizScreen> createState() => _QuizScreenState();
@@ -82,8 +93,23 @@ class _QuizScreenState extends State<QuizScreen> {
     super.dispose();
   }
 
+  /// 🧭 بەری هەر پشکەکێ لاپەڕەکێ بچووک: چ پشکە، چەند پرسیارن و چاوا دهێتە کرن
+  bool intro = false;
+  String _part(int k) => k >= 0 && k < widget.partTitles.length ? widget.partTitles[k] : '';
+  List<String> get _parts => widget.partTitles.toSet().toList();
+  (int, int) _partScore(String p) {
+    var a = 0, n = 0;
+    for (final (k, t) in widget.partTitles.indexed) {
+      if (t != p) continue;
+      n++;
+      if (k < results.length && results[k]) a++;
+    }
+    return (a, n);
+  }
+
   void _prepare() {
     voice.stopPlayback(); // دەنگێ پرسیارا بەرێ راوەستینە
+    intro = _part(i).isNotEmpty && _part(i) != _part(i - 1);
     picked = null;
     checked = false;
     ok = false;
@@ -94,6 +120,10 @@ class _QuizScreenState extends State<QuizScreen> {
     if (q.type == QType.order) {
       tiles = q.q.split('|').map((e) => e.trim()).where((e) => e.isNotEmpty).toList()..shuffle(Random());
     }
+    if (!intro) _autoPlay();
+  }
+
+  void _autoPlay() {
     if (q.audio != null && (q.type == QType.listen || q.q == '🎧')) {
       WidgetsBinding.instance.addPostFrameCallback((_) => _play());
     } else if (q.audio == null && ui == AppLanguage.badini && voice.kuOn) {
@@ -200,11 +230,60 @@ class _QuizScreenState extends State<QuizScreen> {
     }
     if (pct >= 60) Sfx.praise(pct == 100 ? Sfx.perfectLine : 'دەستخۆش!', delay: 1300);
     await Navigator.pushReplacement(
-        context, MaterialPageRoute(builder: (_) => QuizResultScreen(title: widget.title, score: score, total: results.length)));
+        context,
+        MaterialPageRoute(
+            builder: (_) => QuizResultScreen(
+                title: widget.title, score: score, total: results.length, extra: QuizScreen.partReport(widget.partTitles, results))));
   }
 
   // ─────────────────────────── UI ───────────────────────────
   Color get _stateColor => ok ? ((verdict?.soft ?? false) ? AppColors.orange : AppColors.green) : AppColors.red;
+
+  Widget _introCard() {
+    final ps = _parts, p = _part(i), k = ps.indexOf(p), note = widget.partNotes[p];
+    final (_, n) = _partScore(p);
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      const SizedBox(height: 14),
+      Appear(
+        child: Container(
+          padding: const EdgeInsets.fromLTRB(20, 24, 20, 24),
+          decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(24), border: Border.all(color: AppColors.gold, width: 2.5)),
+          child: Column(children: [
+            EmojiPic(note?.$1 ?? '📝', size: 84),
+            const SizedBox(height: 12),
+            Text(tr(ui, 'پشکا ${kuNum(k + 1)} ژ ${kuNum(ps.length)}', 'Teil ${k + 1} von ${ps.length}', 'Part ${k + 1} of ${ps.length}'),
+                style: TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: AppColors.goldText)),
+            const SizedBox(height: 4),
+            Text(p, textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Sarchia', fontSize: 27, height: 1.5, fontWeight: FontWeight.w900)),
+            const SizedBox(height: 4),
+            Text(tr(ui, '${kuNum(n)} پرسیار', '$n Fragen', '$n questions'), style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.fg70)),
+            if (note != null) ...[
+              const SizedBox(height: 14),
+              Text(note.$2, textAlign: TextAlign.center, style: TextStyle(fontSize: 16, height: 1.75, color: AppColors.fg70)),
+            ],
+          ]),
+        ),
+      ),
+      const SizedBox(height: 16),
+      // پشکێن بەرێ: ئەنجام · یێن بهێن: ژمارا پرسیاران
+      for (final (j, x) in ps.indexed)
+        if (j != k)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              decoration: BoxDecoration(color: AppColors.cardAlt, borderRadius: BorderRadius.circular(16), border: Border.all(color: AppColors.fg12)),
+              child: Row(children: [
+                Icon(j < k ? Icons.check_circle_rounded : Icons.radio_button_unchecked_rounded, size: 22, color: j < k ? AppColors.green : AppColors.fg38),
+                const SizedBox(width: 10),
+                Expanded(child: Text(x, style: const TextStyle(fontSize: 15.5, fontWeight: FontWeight.w800))),
+                Text(j < k ? '\u2066${_partScore(x).$1}/${_partScore(x).$2}\u2069' : tr(ui, '${kuNum(_partScore(x).$2)} پرسیار', '${_partScore(x).$2} Fragen', '${_partScore(x).$2} questions'),
+                    style: TextStyle(fontSize: 14.5, fontWeight: FontWeight.w900, color: j < k ? AppColors.green : AppColors.fg54)),
+              ]),
+            ),
+          ),
+    ]);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -239,8 +318,8 @@ class _QuizScreenState extends State<QuizScreen> {
               child: SingleChildScrollView(
                 padding: const EdgeInsets.fromLTRB(20, 6, 20, 16),
                 child: KeyedSubtree(
-                  key: ValueKey('q$i'),
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                  key: ValueKey('q$i$intro'),
+                  child: intro ? _introCard() : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                     Text(part.isNotEmpty ? part : widget.title, style: TextStyle(color: AppColors.goldText, fontWeight: FontWeight.bold, fontSize: 14)),
                     const SizedBox(height: 4),
                     Text(_instruction(), style: TextStyle(color: AppColors.fg, fontSize: 21, fontWeight: FontWeight.w900, height: 1.4)),
@@ -279,7 +358,14 @@ class _QuizScreenState extends State<QuizScreen> {
                 width: double.infinity,
                 decoration: BoxDecoration(color: AppColors.bg, border: Border(top: BorderSide(color: AppColors.fg10, width: 1.5))),
                 padding: EdgeInsets.fromLTRB(20, 12, 20, 14 + MediaQuery.paddingOf(context).bottom * 0.6),
-                child: BigButton(label: tr(ui, 'پشکنین', 'Prüfen', 'Check'), onPressed: _canCheck ? _check : null),
+                child: intro
+                    ? BigButton(
+                        label: tr(ui, 'دەستپێبکە', 'Los geht\'s', 'Start'),
+                        onPressed: () {
+                          setState(() => intro = false);
+                          _autoPlay();
+                        })
+                    : BigButton(label: tr(ui, 'پشکنین', 'Prüfen', 'Check'), onPressed: _canCheck ? _check : null),
               ),
           ]),
         ),

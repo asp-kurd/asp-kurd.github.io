@@ -7,6 +7,7 @@ t ئەلمانی; رامان
  Man **muss** leise sein.; دڤێت بێ دەنگ بیت.
  Man **muss nicht** bezahlen.; نە پێدڤییە پارەی بدەی.
 ! nicht dürfen = قەدەغەیە. nicht müssen = پێدڤی ناکەت (بەلێ دەستوورە). ئەڤ دووە نە وەکی ئێکن!
+ref 6
 sign Hausordnung|Ruhezeiten: 13 – 15 Uhr und 22 – 7 Uhr|Müll bitte trennen!|Fahrräder nur im Keller|Grillen auf dem Balkon verboten
 w der Nachbar, -n | جیران (نێر) | e:👨
 w der Lärm | دەنگەدەنگ | e:🔊
@@ -55,6 +56,7 @@ t دووماهی; ئارتیکل; نموونە; رامان
  -chen; das; der Hund ➔ das Hündchen; بچووککرن
  Infinitiv; das; essen ➔ das Essen; کار وەکی ناڤ
 r ئەڤ دووماهییە هەردەم **die** ـنە: -ung، -heit، -keit، -schaft، -tion، -ei. و -chen هەردەم **das**.
+ref 7
 == رەوش و دژواتا | Adjektive
 t پارچە; رامان; نموونە
  un-; نە-; glücklich ➔ unglücklich (نەبەختەوەر)
@@ -109,6 +111,7 @@ t رامان; نموونە; ب کوردی
  بوون (گوهۆڕین); Ich werde Lehrer.; ئەز دێ بمە مامۆستا.
  پاشەرۆژ; Ich werde kommen.; ئەز دێ هێم.
  Passiv; Das Haus wird gebaut.; خانی دهێتە ئاڤاکرن.
+ref 8
 == ژینگەه | Umwelt
 w die Umwelt | ژینگەه | e:🌍
 w die Zukunft | پاشەرۆژ | e:🔮

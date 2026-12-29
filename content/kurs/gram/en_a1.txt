@@ -1,0 +1,405 @@
+# 1 | a, an, the or nothing? | a، an، the یان چ نینە؟ | think | 12
+> a یان an دروست هەلبژێری؛ جوداهیا a و the بزانی؛ بزانی کەنگی چ ئارتیکل ناهێت
+tea مزگینی: ئینگلیزی **der، die، das** نینن! بتنێ دوو پەیڤ هەنە: **a / an** (ئێک، نەدیار) و **the** (ئەو یێ دیار). بەلێ جار ژی **چ** ناهێت. ب سێ پرسیاران دێ هەردەم دروست بێژی.
+== سێ پرسیار | Three questions
+st ئێک تشتە و گوهدار نزانیت کیژە؟ ➔ **a / an**: I have a car.؛ گوهدار دزانیت کیژە؟ ➔ **the**: The car is red.؛ ب گشتی یە (هەمی دنیا)، یان ناڤێ کەسی و وەلاتی یە؟ ➔ **چ ناهێت**: I like cars.
+== a یان an؟ گوه بدە دەنگی | Listen to the sound
+t دەنگێ ئێکێ; پەیڤ; نموونە; رامان
+ بێدەنگ; a; a book, a car, a dog; پەرتووک، ترومبێل، سە
+ دەنگدار (a, e, i, o, u); an; an apple, an egg, an orange; سێڤ، هێک، پرتەقال
+ h ناهێتە خواندن; an; an hour; دەمژمێرەک
+ u ب دەنگێ «یوو»; a; a university, a uniform; زانکۆ، جلکێ کاری
+r دەنگێ **پەیڤا ئێکسەر ل دویف دهێت** گرنگە: **an** apple، بەلێ **a** big apple.
+== جارا ئێکێ، جارا دووێ | First time, second time
+s I have a cat and a dog. The cat is black. | من پشیکەک و سەیەک هەنە. پشیک رەشە.
+s There's a bank here. The bank is open. | بانکەک ل ڤێرێ هەیە. بانک ڤەکرییە.
+s Close the door, please. | دەرگەهی بگرە، ژ کەرەما خۆ. (هەردوو دزانن کیژ دەرگەهە)
+== کەنگی چ ناهێت؟ | No article
+t کەنگی؟; دروست; رامان
+ ب گشتی، کۆ; I like apples.; ئەز حەز ژ سێڤان دکەم.
+ ب گشتی، ناهێتە هژمارتن; Water is important.; ئاڤ گرنگە.
+ ناڤێ کەسی و باژێڕی; Zana lives in London.; زانا ل لەندەنێ دژیت.
+ زمان و وەلات; I speak Kurdish.; ئەز ب کوردی دئاخڤم.
+ ژەم; We have breakfast at eight.; ئەم هەشتێ تێشتێ دخۆین.
+ home, work, school, bed; I go to school.; ئەز دچمە قوتابخانێ.
+! the USA و the UK تایبەتن: ب **the** دهێن. و پیشە هەردەم **a / an**: I'm **a** driver.
+== ئەرێ و نەرێ | Positive and negative
++ I have a car. | من ترومبێلەک هەیە. | I **don't** have a car. | من ترومبێل نینە.
++ She's a doctor. | ئەو دکتۆرە. | She's **not** a doctor. | ئەو نە دکتۆرە.
++ The shop is open. | دکان ڤەکرییە. | The shop **isn't** open. | دکان نە ڤەکرییە.
+r د ئینگلیزی دا پەیڤەکا وەکی **kein** نینە: **not a** = نە … ەک.
+x sel I have ___ orange. | a | *an | the
+x sel She is ___ teacher. | *a | an | –
+x sel I like ___ music. (ب گشتی) | a | the | *–
+x sel There's a dog. ___ dog is brown. | A | An | *The
+x gap He works for ___ hour. = an
+x gap It's ___ big egg. = a
+x gap Open ___ window, please! (ئەوا ل ڤێرێ) = the
+
+# 2 | am / is / are or do / does? | ئەرێ، نەرێ و پرسیار: be یان do؟ | coach | 17
+> هەر رستەکێ بکەیە نەرێ و پرسیار؛ بزانی کەنگی am / is / are و کەنگی do / does
+tea ئەڤە پرسیارا هەرە مەزن یا ئینگلیزی یە: «Are you …?» یان «Do you …?» بەرسڤ ساناهییە: ئەگەر د رستێ دا **بوون** (am, is, are) هەبیت، ئەو بخۆ کار دکەت. ئەگەر **کارەکێ دی** هەبیت، هاریکارەک دڤێت: **do / does**.
+== دوو جیهان | Two worlds
+t ; be: بوون; کارێن دی
+ ئەرێ; You are tired.; You work here.
+ نەرێ; You are **not** tired.; You **don't** work here.
+ پرسیار; **Are** you tired?; **Do** you work here?
+ بەرسڤا کورت; Yes, I am. / No, I'm not.; Yes, I do. / No, I don't.
+== be: هەمی شێوە | The verb be
+t کەس; ئەرێ; نەرێ; پرسیار
+ I; I'm; I'm not; Am I …?
+ you / we / they; you're, we're, they're; you aren't; Are you …?
+ he / she / it; he's, she's, it's; he isn't; Is he …?
+r be دگەل: **ناڤ** (I'm a student)، **رەوش** (I'm hungry)، **جه** (I'm at home)، **ژی** (I'm 30).
+== do / does: هاریکار | The helper do
+t کەس; ئەرێ; نەرێ; پرسیار
+ I / you / we / they; work; don't work; Do you work?
+ he / she / it; work**s**; doesn't work; Does she work?
+cs X:Does|N:she|V:work|X:here? = ئەو ل ڤێرێ کار دکەت؟
+cs N:She|X:doesn't|V:work|X:here. = ئەو ل ڤێرێ کار ناکەت.
+r **s** بتنێ جارەکێ دهێت: یان د کاری دا (She work**s**)، یان د هاریکاری دا (**does**). چ جار د هەردووکان دا نە.
+== ئەرێ و نەرێ ل تەنشت ئێک | Side by side
++ I am hungry. | ئەز یێ برسیمە. | I am **not** hungry. | ئەز نە یێ برسیمە.
++ He is at work. | ئەو ل کارییە. | He is **not** at work. | ئەو نە ل کارییە.
++ I like coffee. | ئەز حەز ژ قەهوێ دکەم. | I **don't** like coffee. | ئەز حەز ژ قەهوێ ناکەم.
++ She speaks English. | ئەو ب ئینگلیزی دئاخڤیت. | She **doesn't** speak English. | ئەو ب ئینگلیزی نائاخڤیت.
++ We have a garden. | مە باخچەیەک هەیە. | We **don't** have a garden. | مە باخچە نینە.
+== پرسیار ب پەیڤا پرسیارێ | Question words
+t پەیڤ; هاریکار; کەس; کار یان یێ مایی
+ Where; do; you; live?
+ What; does; he; do?
+ When; do; they; start?
+ Where; is; she; now?
+ Why; are; you; late?
+! نەبێژە Do you are tired? یان Are you work here? هەردەم بتنێ **ئێک** ژ وان: be یان do.
+x sel ___ you hungry? | Do | *Are | Does
+x sel ___ he live in Zakho? | Is | Do | *Does
+x sel She ___ like fish. | isn't | don't | *doesn't
+x sel They ___ at home. | don't | *aren't | doesn't
+x gap Where ___ you work? = do
+x gap What ___ your name? = is
+x gap He doesn't ___ here. (works) = work
+x ord Does|your|brother|speak|English|? | برایێ تە ب ئینگلیزی دئاخڤیت؟
+x ord I|am|not|tired|. | ئەز نە ماندیمە.
+
+# 3 | I, me, my, mine | ئەز، من، یێ من: هەمی جهێناڤ | wave | 18
+> بزانی I یان me؛ my و mine ژ ئێک جودا بکەی؛ 's بۆ خودانیێ ب کار بینی
+tea د کوردی دا ژی ئەم «ئەز» و «من» دبێژین. ئینگلیزی وەکی وێ یە: **I** ئەوە یێ کاری دکەت، **me** ئەوە یێ کار ب سەری دهێت. و بۆ خودانیێ **my** یان **mine**.
+== خشتا تەمام | The full table
+t کی دکەت؟; کێ؟ / بۆ کێ؟; یێ من + ناڤ; یێ منە (ب تنێ)
+ I; me; my; mine
+ you; you; your; yours
+ he; him; his; his
+ she; her; her; hers
+ it; it; its; –
+ we; us; our; ours
+ they; them; their; theirs
+== I یان me؟ | Subject or object
+cs N:I|V:see|A:him. = ئەز وی دبینم.
+cs N:He|V:helps|A:me. = ئەو هاریکاریا من دکەت.
+cs N:She|V:calls|A:them. = ئەو تەلەفۆنا وان دکەت.
+r بەری کاری: **I، he، she، we، they**. پشتی کاری و پشتی with، for، to، at: **me، him، her، us، them**.
+s Come with me! | دگەل من وەرە!
+s This is for her. | ئەڤە بۆ وێ یە.
+s Can you help us? | دشێی هاریکاریا مە بکەی؟
+== my یان mine؟ | Possession
+t دگەل ناڤی; ب تنێ; رامان
+ This is **my** book.; This book is **mine**.; ئەڤ پەرتووکە یا منە.
+ Is this **your** car?; Is this car **yours**?; ئەڤ ترومبێلە یا تەیە؟
+ It's **her** phone.; The phone is **hers**.; مۆبایل یا وێ یە.
+== 's: یێ کێ؟ | Zana's car
+t کی؟; چاوا؟; نموونە; رامان
+ ئێک کەس; + 's; Zana's car; ترومبێلا زانای
+ کۆ ب s; + '; my parents' house; خانیێ دایک و بابێن من
+ کۆ بێ s; + 's; the children's room; ژوورا زارۆکان
++ This is my coat. | ئەڤە چاکەتێ منە. | This is **not** my coat. | ئەڤە نە چاکەتێ منە.
++ I know him. | ئەز وی دنیاسم. | I **don't** know him. | ئەز وی نانیاسم.
+! its (یێ وێ) و it's (it is) نە ئێکن. their (یێ وان)، there (ل وێرێ) و they're (they are) وەکی ئێک دهێنە خواندن، بەلێ رامانا وان جودایە.
+x sel Can you help ___? | I | my | *me
+x sel ___ is my sister. | Her | *She | Hers
+x sel This bag is ___. | my | me | *mine
+x sel I live with ___. | they | *them | their
+x gap This is Avin and this is ___ husband. = her
+x gap That is ___ car. (Zana) = Zana's
+x gap We love ___ city. (we) = our
+x ord She|calls|me|every|day|. | ئەو هەر رۆژ تەلەفۆنا من دکەت.
+
+# 4 | some, any, much, many | چەند؟ some، any، much، many | gift | 19
+> بزانی کیژ ناڤ دهێنە هژمارتن؛ some و any دروست هەلبژێری؛ ب how much و how many بپرسی
+tea بەری هەر تشتی پرسیارەکێ ژ خۆ بکە: **ئەز دشێم بێژم «ئێک، دوو، سێ»؟** ئێک سێڤ، دوو سێڤ ✓. ئێک ئاڤ، دوو ئاڤ ✗. ئەڤ پرسیارە هەمی پەیڤێن ڤی لاپەڕی دیار دکەت.
+== دوو جۆرێن ناڤان | Countable or not?
+t دهێنە هژمارتن; ناهێنە هژمارتن
+ an apple, two apples; water, milk, tea
+ a chair, chairs; bread, rice, sugar
+ a friend, friends; money, time, work
+ an egg, eggs; music, information
+r یێن ناهێنە هژمارتن: بێ a، بێ s، و دگەل **is**: The milk **is** cold. بۆ هژمارتنێ: a **glass of** water، a **piece of** bread.
+== some یان any؟ | some or any
+t رستە; پەیڤ; نموونە; رامان
+ ئەرێ; some; I have some bread.; من پیچەکا نانی هەیە.
+ نەرێ; any; I don't have any bread.; من چ نان نینە.
+ پرسیار; any; Do you have any bread?; تە نان هەیە؟
+ پێشکێشکرن / داخواز; some; Would you like some tea?; تە چای دڤێت؟
++ There are some eggs. | هندەک هێک هەنە. | There **aren't any** eggs. | چ هێک نینن.
++ We have some time. | مە پیچەکا دەمی هەیە. | We **don't** have **any** time. | مە چ دەم نینە.
++ I need some money. | من پارە پێدڤینە. | I **don't** need **any** money. | من پارە پێدڤی نینن.
+== much یان many؟ | How much? How many?
+t ; دهێنە هژمارتن; ناهێنە هژمارتن
+ پرسیار; How many apples?; How much water?
+ گەلەک (ئەرێ); a lot of apples; a lot of water
+ نە گەلەک; not many apples; not much water
+ پیچەک / هندەک; a few apples; a little water
+s How many children do you have? | چەند زارۆکێن تە هەنە؟
+s How much is it? | ب چەندێ یە؟
+s I don't have much time today. | ئەڤرۆ گەلەک دەمێ من نینە.
+! بهایێ هەردەم ب **How much**: How much is the jacket? How much are the shoes?
+x sel I don't have ___ sugar. | some | *any | many
+x sel How ___ eggs do you need? | much | *many | any
+x sel Would you like ___ coffee? | many | a | *some
+x sel How ___ money do you have? | *much | many | some
+x gap There aren't ___ chairs. = any
+x gap I need a ___ of bread. (پارچەیەک) = piece
+x gap The milk ___ in the fridge. = is
+x ord How|many|friends|do|you|have|? | چەند هەڤالێن تە هەنە؟
+
+# 5 | Present Simple: all about -s | کارێن هەر رۆژ: نهێنیا s | coach | 23
+> s ل جهێ دروست دانی؛ کارێن ب es و ies بنڤیسی؛ جهێ always و never بزانی
+tea Present Simple بۆ تشتێن **هەر رۆژ** و **هەردەم راستن** ە. د ئەلمانی دا شەش پاشگر هەنە، د ئینگلیزی دا بتنێ **ئێک**: پیتا **s** بۆ he، she، it. هند ساناهییە کو خەلک ژ بیر دکەن!
+== چاوا s دهێتە نڤیسین؟ | Spelling
+t کار; he / she / it; کەنگی؟
+ work; works; پتریا کاران: + s
+ play; plays; دەنگدار + y: + s
+ study; studies; بێدەنگ + y ➔ ies
+ watch, wash, finish; watches, washes, finishes; ch, sh, s, x: + es
+ go, do; goes, does; o: + es
+ have; **has**; تایبەت
+cs N:He|V:works|X:in a hotel. = ئەو ل ئوتێلەکێ کار دکەت.
+cs N:They|V:work|X:in a hotel. = ئەو ل ئوتێلەکێ کار دکەن.
+== کەنگی Present Simple؟ | When?
+t بۆ چ؟; نموونە; رامان
+ هەر رۆژ; I get up at six.; ئەز شەشێ رادبم.
+ هەردەم راستە; Water boils at 100 degrees.; ئاڤ ل ١٠٠ پلان دکەلیت.
+ خشتەیێ دەمی; The bus leaves at nine.; پاس نەهێ دچیت.
+ هەست و هزر; I love my city.; ئەز حەز ژ باژێڕێ خۆ دکەم.
+== چەند جاران؟ | How often?
+t ٪; پەیڤ; نموونە; رامان
+ ١٠٠; always; I always drink tea.; ئەز هەردەم چایێ ڤەدخۆم.
+ ٨٠; usually; She usually walks.; ئەو پتریا جاران ب پێیان دچیت.
+ ٦٠; often; We often eat rice.; ئەم گەلەک جاران برنجی دخۆین.
+ ٤٠; sometimes; He sometimes cooks.; ئەو جار جار خوارنێ چێدکەت.
+ ٠; never; I never smoke.; ئەز قەت جگارێ ناکێشم.
+r جه: **بەری** کاری (I **always** drink)، بەلێ **پشتی** be ـێ (I am **always** tired).
++ He eats meat. | ئەو گۆشتی دخۆت. | He **doesn't** eat meat. | ئەو گۆشتی ناخۆت.
++ My shop opens on Friday. | دکانا من ئەینیێ ڤەدبیت. | My shop **doesn't** open on Friday. | دکانا من ئەینیێ ڤەنابیت.
++ They get up early. | ئەو زوو رادبن. | They **don't** get up early. | ئەو زوو رانابن.
+! پشتی doesn't و does چ **s** ناهێت: He doesn't **eat**. Does he **eat**?
+x sel My sister ___ in a bank. | work | *works | working
+x sel He ___ TV every evening. | watch | watchs | *watches
+x sel She ___ English at school. | studys | *studies | study
+x sel I ___ late. | never am | *am never | am not never
+x gap The {film~movie} ___ at eight. (start) = starts
+x gap He ___ two brothers. (have) = has
+x gap She doesn't ___ coffee. (drinks) = drink
+x ord She|always|goes|to|work|by|bus|. | ئەو هەردەم ب پاسێ دچیتە سەر کاری.
+
+# 6 | I work or I'm working? | هەر رۆژ یان نوکە؟ I work، I'm working | think | 26
+> جوداهیا هەر رۆژ و نوکە بزانی؛ ing دروست بنڤیسی؛ بزانی کیژ کار ing وەرناگرن
+tea د کوردی دا «ئەز دخوینم» دو رامانان ددەت: هەر رۆژ، یان هەر نوکە. ئینگلیزی دوو رستێن جودا هەنە: **I read** (هەر رۆژ) و **I'm reading** (نوکە، پەرتووک د دەستێ من دا یە).
+== ل تەنشت ئێک | Side by side
+t هەر رۆژ; نوکە
+ I drink tea every morning.; I'm drinking tea now.
+ She works in a shop.; She's working today.
+ It rains a lot in winter.; Look! It's raining.
+ What do you do?; What are you doing?
+t پەیڤێن نیشانێ: هەر رۆژ; پەیڤێن نیشانێ: نوکە
+ every day, always, on Mondays; now, at the moment, today
+ usually, often, never; Look! Listen!
+== چاوا دهێتە چێکرن؟ | How to make it
+st کەس دگەل be ـێ بێژە: **I am، you are، she is**؛ ing بدە کاری: **working**؛ بۆ نەرێ not زێدە بکە: She is **not** working.؛ بۆ پرسیارێ جهان بگوهۆڕە: **Is she** working?
+t کار; ing; کەنگی؟
+ work, read, eat; working, reading, eating; پتریا کاران
+ make, write, drive; making, writing, driving; e ل دووماهیێ نامینیت
+ sit, run, swim; sitting, running, swimming; پیتا دووماهیێ دو جاران
++ I'm listening to you. | ئەز گوهداریا تە دکەم. | I'm **not** listening to you. | ئەز گوهداریا تە ناکەم.
++ They're sleeping. | ئەو دنڤن. | They're **not** sleeping. | ئەو نانڤن.
++ He's wearing a coat. | وی چاکەتەک لبەرە. | He's **not** wearing a coat. | وی چاکەت لبەر نینە.
+== کارێن بێ ing | Verbs without -ing
+p ئەڤ کارە هەست، هزر و هەبوونێ دیار دکەن، نە لڤینێ. لەوما هەردەم Present Simple:
+t کار; دروست; خەلەت
+ like, love, hate; I like it.; ✗ I'm liking it.
+ want, need; I want water.; ✗ I'm wanting water.
+ know, understand; I understand you.; ✗ I'm understanding you.
+ have (هەبوون); I have a car.; ✗ I'm having a car.
+x sel Look! The baby ___. | sleeps | *is sleeping | sleep
+x sel I ___ tea every day. | *drink | am drinking | drinks
+x sel I ___ a glass of water, please. | am wanting | *want | wants
+x sel What ___ now? | do you do | you do | *are you doing
+x gap She's ___ a letter. (write) = writing
+x gap They ___ playing in the garden. = are
+x gap He's ___ in the sea. (swim) = swimming
+x ord What|are|you|doing|? | تو چ دکەی؟
+
+# 7 | in, on, at: time and place | in، on، at: دەم و جه | fire | 30
+> بۆ دەمی in، on یان at هەلبژێری؛ بۆ جهی ژی؛ پێشناڤێن دی یێن جهی بزانی
+tea هەر سێ پەیڤ د کوردی دا بتنێ «ل» یان «د … دا» نە. نهێنی ئەڤەیە: هزرا **قەبارەیێ** بکە. **in** مەزنە (دەورووبەر)، **on** رۆژەک یان روویەکە، **at** خالەکا بچووکە.
+== سێ قەبارە | From big to small
+t پەیڤ; دەم; جه
+ in: مەزن; in 2026, in May, in summer, in the morning; in Kurdistan, in Duhok, in the room
+ on: ناڤنجی; on Monday, {on 5 May~on May 5}, on my birthday; on the table, on the wall, on the bus
+ at: خال; at 8 o'clock, at noon, at night; at home, at work, at the door
+r تایبەت: **at** night، {**at** the weekend~**on** the weekend}. بەلێ **in** the morning، **in** the evening.
+== نموونە: دەم | Time
+s The meeting is on Monday at ten. | کۆمبوون دوشەمبی دەمژمێر دەهە.
+s I was born in June. | ئەز د حوزەیرانێ دا ژ دایک بوویمە.
+s We sleep at night. | ئەم ب شەڤ دنڤین.
+s She works from nine to five. | ئەو ژ نەهێ هەتا پێنجێ کار دکەت.
+== نموونە: جه | Place
+s My keys are on the table. | کلیلێن من ل سەر مێزێ نە.
+s The milk is in the fridge. | شیر د سەلاجێ دا یە.
+s I'm at the bus stop. | ئەز ل راوەستگەها پاسێ مە.
+t پێشناڤ; رامان; نموونە; رامان
+ under; ل بن; under the chair; ل بن کورسیێ
+ next to; ل تەنشت; next to the bank; ل تەنشت بانکێ
+ between; د ناڤبەرا; between the shops; د ناڤبەرا دکانان دا
+ behind; ل پشت; behind the house; ل پشت خانی
+ in front of; ل پێشیا; in front of the school; ل پێشیا قوتابخانێ
+ opposite; هەمبەر; opposite the park; هەمبەر پارکێ
+== لڤین: to, from, by | Movement
+t پەیڤ; نموونە; رامان
+ to; I go to work.; ئەز دچمە سەر کاری.
+ from; I come from Duhok.; ئەز خەلکێ دهۆکێ مە.
+ by; We go by car.; ئەم ب ترومبێلێ دچین.
+ with; I live with my family.; ئەز دگەل مالباتا خۆ دژیم.
+ چ ناهێت; Go home!; هەرە مال!
++ The bank is next to the school. | بانک ل تەنشت قوتابخانێ یە. | The bank is **not** next to the school. | بانک نە ل تەنشت قوتابخانێ یە.
+! today، tomorrow، next week، last year، every day: چ in / on / at ناهێت.
+x sel The class starts ___ nine o'clock. | in | on | *at
+x sel My birthday is ___ March. | *in | on | at
+x sel See you ___ Friday! | in | *on | at
+x sel The picture is ___ the wall. | in | *on | at
+x gap I get up early ___ the morning. = in
+x gap I'm ___ home. = at
+x gap We go to school ___ bus. = by
+x ord The|book|is|on|the|table|. | پەرتووک ل سەر مێزێ یە.
+
+# 8 | Modal verbs: can, must, should … | هەمی کارێن هاریکار: دشێم، دڤێت، باشترە … | talk | 34
+> هەمی Modal verbs یێن A1 بزانی؛ رستا وان بکەیە نەرێ و پرسیار؛ ب رێز داخواز بکەی
+tea کارێن هاریکار **هێزا** کاری دیار دکەن: ئەز دشێم، دڤێت، باشترە، دێ … مزگینی: د ئینگلیزی دا ساناهینە. بۆ هەمی کەسان **ئێک شێوە**، بێ s، و کارێ پشتی وان بێ to.
+== هەمی ل ئێک جهی | All modal verbs
+t کار; رامان; نموونە; رامان
+ can; شیان، دەستووری; I can swim.; ئەز دشێم مەلەڤانیێ بکەم.
+ could; ب رێز، یان بۆری; Could you help me?; دشێی هاریکاریا من بکەی؟
+ must; دڤێت (رێسا); You must stop here.; دڤێت تو ل ڤێرێ راوەستی.
+ have to; ناچار; I have to work today.; دڤێت ئەز ئەڤرۆ کار بکەم.
+ should; باشترە (شیرەت); You should sleep.; باشترە تو بنڤی.
+ may; دەستووری، ب رێز; May I come in?; دەستوورە بهێمە ژوور؟
+ will; دێ (سۆز، بڕیار); I will call you.; ئەز دێ تەلەفۆنا تە کەم.
+ would like; من دڤێت (ب رێز); I would like a coffee.; من قەهوەیەک دڤێت.
+== بۆچی کارێ دی بێ to؟ | The rule
+cs N:She|X:can|V:drive|A:a car. = ئەو دشێت ترومبێلێ بهاژۆت.
+cs N:You|X:should|V:drink|A:more water. = باشترە تو پتر ئاڤێ ڤەخۆی.
+st کارێ هاریکار هەردەم **وەکی خۆ** دمینیت: I can، she can (نە cans)؛ پشتی وی کارێ سەرەکی **رووت** دهێت: can **swim** (نە to swim، نە swims)؛ بۆ نەرێ **not** پشتی هاریکاری: can**not**، must **not**، should **not**؛ بۆ پرسیارێ هاریکار دچیتە **پێشیێ**: **Can** she swim?
+! دوو یێن تایبەت: **have to** و **would like** هەردوو **to** وەردگرن: I have **to go**. I'd like **to go**. و have to پێدڤی do ـێ یە: I **don't have to** go.
+== ئەرێ و نەرێ | Positive and negative
++ I can cook. | ئەز دشێم خوارنێ چێکەم. | I **can't** cook. | ئەز نەشێم خوارنێ چێکەم.
++ You should eat more fruit. | باشترە تو پتر فێقی بخۆی. | You **shouldn't** eat so much sugar. | باشترە تو هندە شەکرێ نەخۆی.
++ You must wear a seat belt. | دڤێت تو قایشی گرێدەی. | You **must not** use your phone. | نابیت تو مۆبایلێ ب کار بینی.
++ She has to work on Friday. | دڤێت ئەو ئەینیێ کار بکەت. | She **doesn't have to** work on Friday. | پێدڤی ناکەت ئەو ئەینیێ کار بکەت.
++ He will help you. | ئەو دێ هاریکاریا تە کەت. | He **won't** help you. | ئەو هاریکاریا تە ناکەت.
+== جوداهیا مەزن | mustn't or don't have to?
+t رستە; رامان; چەند ئازادی؟
+ You **mustn't** go.; نابیت بچی!; ٠٪: قەدەغەیە
+ You **don't have to** go.; پێدڤی ناکەت بچی.; ١٠٠٪: ب کەیفا خۆ
+ You **shouldn't** go.; باشترە نەچی.; شیرەتە
+== پلەیێن رێزێ | How polite?
+t پلە; نموونە; رامان
+ هەڤال; Can you help me?; دشێی هاریکاریا من بکەی؟
+ ب رێز; Could you help me, please?; دشێی هاریکاریا من بکەی، ژ کەرەما خۆ؟
+ دەستووری; May I sit here?; دەستوورە ل ڤێرێ روونم؟
+ ل دکانێ; I'd like two tickets, please.; من دوو بلیت دڤێن، ژ کەرەما خۆ.
+x sel She can ___ very well. | sings | to sing | *sing
+x sel It's free. You ___ pay. | mustn't | *don't have to | can't
+x sel You're tired. You ___ go to bed. | *should | would | may not
+x sel ___ you help me, please? | Must | *Could | Should
+x gap He ___ to work tomorrow. (have) = has
+x gap Stop! You ___ not smoke here. = must / may
+x gap I ___ like a glass of water, please. = would
+x ord You|should|drink|more|water|. | باشترە تو پتر ئاڤێ ڤەخۆی.
+x ord May|I|sit|here|? | دەستوورە ل ڤێرێ روونم؟
+
+# 9 | The Past: was, did, -ed | بۆری: was، did و کارێن تایبەت | wave | 38
+> بۆریێ دروست بێژی؛ نەرێ و پرسیار ب did چێکەی؛ کارێن تایبەت ب گرووپ ژبەر بکەی
+tea بۆری د ئینگلیزی دا ساناهییە: **ئێک شێوە بۆ هەمی کەسان**. بتنێ دوو تشت بزانە: کارێن رێکوپێک **-ed** وەردگرن، و کارێن تایبەت دڤێت بهێنە ژبەرکرن.
+== دیسا دوو جیهان | was or did?
+t ; be; کارێن دی
+ ئەرێ; I was at home.; I worked at home.
+ نەرێ; I wasn't at home.; I didn't work at home.
+ پرسیار; Were you at home?; Did you work at home?
+r **was** دگەل I، he، she، it دهێت، و **were** دگەل you، we، they.
+== نڤیسینا -ed | Spelling
+t کار; بۆری; کەنگی؟
+ work, play; worked, played; پتریا کاران
+ live, like; lived, liked; e هەیە: بتنێ d
+ study, try; studied, tried; y ➔ ied
+ stop, plan; stopped, planned; پیتا دووماهیێ دو جاران
+== کارێن تایبەت ب گرووپ | Irregular verbs in groups
+t گرووپ; کار ➔ بۆری; رامان
+ ناگوهۆڕیت; put ➔ put, cut ➔ cut; دانان، بڕین
+ -ght; buy ➔ bought, think ➔ thought, bring ➔ brought; کڕین، هزرکرن، ئینان
+ i ➔ a; drink ➔ drank, swim ➔ swam, give ➔ gave; ڤەخوارن، مەلەڤانی، دان
+ -ew; know ➔ knew, fly ➔ flew; زانین، فڕین
+ -t; sleep ➔ slept, feel ➔ felt; نڤستن، هەستکرن
+ تایبەت; go ➔ went, have ➔ had, do ➔ did; چوون، هەبوون، کرن
+ تایبەت; see ➔ saw, eat ➔ ate, come ➔ came; دیتن، خوارن، هاتن
+== ئەرێ و نەرێ | Positive and negative
++ I went to work. | ئەز چوومە سەر کاری. | I **didn't go** to work. | ئەز نەچوومە سەر کاری.
++ She was tired. | ئەو یا ماندی بوو. | She **wasn't** tired. | ئەو نە یا ماندی بوو.
++ We had lunch at home. | مە فراڤین ل مال خوار. | We **didn't have** lunch at home. | مە فراڤین ل مال نەخوار.
++ They saw the {film~movie}. | وان فیلم دیت. | They **didn't see** the {film~movie}. | وان فیلم نەدیت.
+! بۆری بتنێ **جارەکێ** دهێت: یان د کاری دا (went)، یان د did دا. نەبێژە I didn't went. دروست: I didn't **go**.
+t پەیڤێن دەمی; رامان
+ yesterday; دوهی
+ last week, last year; حەفتیا بۆری، سالا بۆری
+ two days ago; بەری دوو رۆژان
+ in 2020; د سالا ٢٠٢٠ دا
+x sel We ___ at home yesterday. | was | *were | are
+x sel I ___ a new phone last week. | buyed | buy | *bought
+x sel She didn't ___ to school. | went | *go | goes
+x sel ___ you see Avin? | Were | Do | *Did
+x gap He ___ English for two years. (study) = studied
+x gap I ___ very tired yesterday. = was
+x gap They ___ to Zakho by bus. (go) = went
+x ord Did|you|sleep|well|? | تو باش نڤستی؟
+x ord I|didn't|have|time|. | دەمێ من نەبوو.
+
+# 10 | The Future: going to and will | پاشەرۆژ: going to یان will؟ | jump | 39
+> پلانێن خۆ بێژی؛ going to و will ژ ئێک جودا بکەی؛ نەرێ و پرسیارێ چێکەی
+tea د کوردی دا بتنێ «دێ» هەیە. د ئینگلیزی دا دوو رێک: **going to** ئەگەر تە **بەرێ** بڕیار دابیت، و **will** ئەگەر تو **هەر نوکە** بڕیارێ بدەی یان سۆزێ بدەی.
+== ل تەنشت ئێک | Side by side
+t going to; will
+ پلان یا ئامادەیە; بڕیارا هەر نوکە
+ I'm going to buy a car.; The phone! I'll answer it.
+ نیشان دیارە; سۆز، هاریکاری
+ Look at the clouds! It's going to rain.; I'll help you.
+== چاوا دهێتە چێکرن؟ | How to make it
+t ; going to; will
+ ئەرێ; I'm going to cook.; I'll cook.
+ نەرێ; I'm not going to cook.; I won't cook.
+ پرسیار; Are you going to cook?; Will you cook?
+r going to پێدڤی **be** ـێ یە: I **am** going to، she **is** going to. will بۆ هەمی کەسان ئێکە.
++ I'm going to learn German. | ئەز دێ فێری ئەلمانی بم. | I'm **not** going to learn German. | ئەز فێری ئەلمانی نابم.
++ It will be cold. | دێ سار بیت. | It **won't** be cold. | سار نابیت.
++ She's going to call us. | ئەو دێ تەلەفۆنا مە کەت. | She's **not** going to call us. | ئەو تەلەفۆنا مە ناکەت.
+== پەیڤێن دەمی | Time words
+s I'm going to visit my parents tomorrow. | ئەز دێ سوبەهی سەرەدانا دایک و بابێن خۆ کەم.
+s We'll see you next week. | ئەم دێ حەفتیا بهێت تە بینین.
+s What are you going to do on Friday? | تو دێ ئەینیێ چ کەی؟
+! نەبێژە I will to go یان I going to cook. دروست: I will **go**. I**'m** going to cook.
+x sel Look at the sky! It ___ rain. | will to | *is going to | going to
+x sel The door! I ___ open it. | *will | am | going to
+x sel She ___ going to travel. | will | are | *is
+x sel They ___ come. They're busy. | willn't | *won't | aren't
+x gap We're ___ to eat pizza tonight. = going
+x gap I ___ help you. I promise! = will
+x gap ___ you going to work tomorrow? = Are
+x ord I'm|going|to|buy|a|new|phone|. | ئەز دێ مۆبایلەکا نوو کڕم.

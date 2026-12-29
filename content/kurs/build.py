@@ -4,15 +4,21 @@ from PIL import Image
 import parse,cfg; from cfg import EN; sys.path.insert(0,cfg.HERE)
 from parse import laut
 R=REPO; V=R+'assets/img/'; IM=HERE+'img/'; os.chdir(cfg.WORK or HERE)
-L=parse.load(); E=html.escape
+L=parse.load(); GR=parse.gram(); GN={g['n']:g for g in GR}; E=html.escape
+PGS={}   # لاپەڕێن دوماهیێ (make.py تژی دکەت)
+def seq(A): return [x for l in A for x in [l]+[g for g in GR if g['after']==l['n']]]
 KD=str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'); kn=lambda n:str(n).translate(KD)
 URL=cfg.URL
 LAT=r"A-Za-zÀ-ÖØ-öø-ÿÄÖÜäöüßî"
-run=re.compile(rf"(?:[\x01„“\"(]*[+\-–]?)(?:[{LAT}][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()·\x01]*[{LAT}\x01!?.…\-“)]|[{LAT}]\d(?!\d)|[{LAT}])")
+run=re.compile(rf"(?:[\x01„“\"(]*[+\-–]?)(?:[{LAT}][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()=£€$%\x01]*[{LAT}\x01!?.…\-“)]|[{LAT}]\d(?!\d)|[{LAT}])")
+from bidi import cuts
 def mix(t):
-    t=t.replace('...','…').replace('**','\x01')
+    t=t.replace('...','…').replace('**','\x01'); ar=re.search('[\u0620-\u06d5]',t)
     def f(m):
-        s=m.group(0); tail=''
+        p=cuts(m.group(0)) if ar else [m.group(0)]
+        return ''.join(E(x).replace('➔','←') if i%2 or not re.search(f'[{LAT}]',x) else f1(x) for i,x in enumerate(p))
+    def f1(s):
+        tail=''
         if s.count('\x01')%2:
             if s.endswith('\x01'): s=s[:-1]; tail='\x01'
             elif s.startswith('\x01'): return '\x01'+f2(s[1:],'')
@@ -24,7 +30,7 @@ def mix(t):
         if s.endswith('.') and not s.endswith('…') and not re.match(r'[A-ZÄÖÜ„][^.]* ',s): tail='.'+tail; s=s[:-1]
         head=''
         while s and s.startswith('(') and s.count('(')>s.count(')'): head+=s[0]; s=s[1:]
-        return f'{E(head)}<bdi class="g" dir="ltr">{E(s)}</bdi>{E(tail)}' if s else E(head+tail)
+        return f'{E(head)}<bdi class="g{" nw" if len(s)<=22 else ""}" dir="ltr">{E(s)}</bdi>{E(tail)}' if s else E(head+tail)
     out='';i=0
     for m in run.finditer(t):
         out+=E(t[i:m.start()]).replace('➔','←')+f(m); i=m.end()
@@ -63,6 +69,7 @@ def word(w):
     h=de(w if not pl else base); h=re.sub(r'\b(der|die|das)\b',lambda k:f'<i class="{k[1]}">{k[1]}</i>',h,count=2 if ' / ' in w else 1)
     return h+(f'<small>, {de(pl)}</small>' if pl else '')
 wbase=(lambda w:w) if EN else lambda w:re.sub(r', (¨?-\S*|-)','',re.sub(r' \(Pl\.\)','',w))
+for _g in GR: _g['more']=[]
 for _l in L:  # ➕ پتر راهێنان؛ پێداچوون ژ هەمی وانێن پشکا خۆ
     _rv=[int(x[0]) for b in _l['blocks'] if b['k']=='rev' for x in b['items']]
     _l['more']=_more.more(_l,[x for x in L if x['n'] in _rv] if _rv else [_l],wbase,EN)
@@ -88,7 +95,7 @@ def block(b,n):
     if k=='s': return '<div class="ss">'+''.join(f'<div><div class="g de" dir="ltr">{de(x[0])}</div>{pr(x[0]) if "€" not in x[0] else ""}<div class="m">{mix(x[1])}</div></div>' for x in b['items'])+'</div>'
     if k=='v7': return '<div class="v7"><b class="tt">ئێک رستە، چەند شێوە</b>'+''.join(f'<div><i>{x[0]}</i><span class="g" dir="ltr">{de(x[1])}</span><span class="m">{mix(x[2])}</span></div>' for x in b['items'])+'</div>'
     if k=='t':
-        rows=''.join('<tr>'+''.join(f'<td>{cell(c)}</td>' for c in r)+'</tr>' for r in b['rows']); return f'<table class="n{len(b["head"])}"><tr>'+''.join(f'<th>{cell(c)}</th>' for c in b['head'])+f'</tr>{rows}</table>'
+        rows=''.join('<tr>'+''.join(f'<td>{cell(c)}</td>' for c in r)+'</tr>' for r in b['rows']); h='<tr>'+''.join(f'<th>{cell(c)}</th>' for c in b['head'])+'</tr>'; lg=n>=50 and len(b['rows'])>5; return f'<table class="n{len(b["head"])}{" lg" if lg else ""}">{f"<thead>{h}</thead><tbody>{rows}</tbody>" if lg else h+rows}</table>'
     if k=='b':
         o=''
         for x in b['parts']:
@@ -105,7 +112,19 @@ def block(b,n):
     if k=='sign': return '<div class="sign g" dir="ltr">'+''.join(f'<p>{E(x)}</p>' for x in b['lines'])+'</div>'
     if k=='listen': return f'<a class="lis" href="{URL}{n}"><b>گوهداری</b><span>QR ـا دەستپێکا ڤێ وانێ سکان بکە، پاشی د ئەپی دا دەنگێ ١ هەتا {kn(len(b["items"]))} لێبدە.</span></a>'
     if k=='ex': return exs([b['ex']],n,False)
+    if k=='xg': return '<div class="xg">'+''.join(quest(e) for e in b['items'])+'</div>'
+    if k=='tk': return task(b['text'])
+    if k=='tot': return '<div class="tot"><h5>خالێن من</h5>'+''.join(f'<div><span>{x}</span><i></i><small>/ {y}</small></div>' for x,y in (('گوهداری','٢٥'),('خواندن','٢٥'),('نڤیسین','٢٥'),('ئاخفتن','٢٥'),('هەمی','١٠٠')))+'</div>'
+    if k=='tea': return f'<div class="tea"><img src="{piko("coach",300)}"><p>{mix(b["text"])}</p></div>'
+    if k=='st': return '<ol class="st">'+''.join(f'<li><b>{kn(i)}</b><span>{mix(x)}</span></li>' for i,x in enumerate(b['items'],1))+'</ol>'
+    if k=='pm': return '<div class="pm">'+''.join(f'<div class="y"><i>+</i><p><b class="g" dir="ltr">{de(x[0])}</b><span class="m">{mix(x[1])}</span></p></div><div class="nn"><i>–</i><p><b class="g" dir="ltr">{de(x[2])}</b><span class="m">{mix(x[3])}</span></p></div>' for x in b['items'])+'</div>'
+    if k=='cs': return '<div class="csx">'+''.join('<div class="cs"><div class="r" dir="ltr">'+''.join(f'<div class="{r}"><small>{ROLE[r]}</small><b class="g">{de(t)}</b></div>' for r,t in ps)+f'</div><span class="m">{mix(ku)}</span></div>' for ps,ku in b['items'])+'</div>'
+    if k=='ref':
+        g=GN[b['n']]; me=(g['after']<=20)==(cfg.TEIL==1)
+        w=f'لاپەڕێ {kn(PGS.get(str(b["n"]),"٠٠"))}' if me else f'کتێبا {"١" if g["after"]<=20 else "٢"}، پشتی وانا {kn(g["after"])}'
+        return f'<a class="ref" href="#L{b["n"]}"><b>شرۆڤەیا تەمام</b><span>رێزمان {kn(g["gram"])}: {mix(g["ku"])}</span><i>{w}</i></a>'
     raise SystemExit(k)
+ROLE=dict(N='کی؟ چ؟',A='Akkusativ',D='Dativ',V='کار',X='&nbsp;') if not EN else dict(N='کی؟ چ؟',A='بەرکار',D='بۆ کێ؟',V='کار',X='&nbsp;')
 RN=random.Random(5)
 def shuf(x):
     y=x[:]
@@ -156,14 +175,40 @@ def ans(e):
     if t=='ord': return cell(re.sub(r' ([.?!])',r'\1',' '.join(e['tok'])))
     if t=='match': return '، '.join(f'{cell(a)} = {mix(b)}' for a,b in e['pairs'])
     return '<span class="g" dir="ltr">'+' '.join(E(x) for x in e['a'])+'</span>'
+def test40(bl):
+    """🏁 ئەزموونا دووماهیێ: پرسیار د کارتان دا، ئەرک ب پیت و خال، و ل دووماهیێ خشتا خالان"""
+    o=[]
+    for b in bl:
+        if b['k']=='ex' and b['ex']['t']=='sel':
+            if o and o[-1]['k']=='xg': o[-1]['items'].append(b['ex'])
+            else: o.append(dict(k='xg',items=[b['ex']]))
+        elif b['k']=='p' and (re.match(r'\*\*[ئبپت]ا?\) ',b['text']) or '١) ' in b['text']): o.append(dict(k='tk',text=b['text']))
+        else: o.append(b)
+    return o+[dict(k='tot')]
+def task(t):
+    m=re.match(r'\*\*(\S+)\) (.+?)\*\*\s*(.*)$',t); let,ti,r=m.groups() if m else ('','',t)
+    pt=re.search(r'\(([^()]*خال)[^()]*\)',ti+' '+r); em=''
+    if pt:
+        em=f'<em>{mix(pt[1].strip("، "))}</em>'; g=pt[0]; ex=re.sub(r'^\([^،)]*خال،? ?|\)$','',g); ex=f'({ex})' if ex else ''
+        ti=re.sub(r'\s+([.:])',r'\1',ti.replace(g,ex)).strip(); r=re.sub(r'\s+([.:])',r'\1',r.replace(g,ex)).strip()
+    ti=ti.rstrip('.'); ch=''
+    if ' · ' in r:
+        i=r.index(' · '); a=max(r.rfind(x,0,i)+2 if x in r[:i] else 0 for x in (': ','؟ '))
+        its=[x.strip() for x in r[a:].split(' · ')]; its[-1]=its[-1].rstrip('.') if not re.search('[a-z] [a-z]',its[-1]) else its[-1]
+        ch='<div class="ch">'+''.join(f'<span>{cell(x)}</span>' for x in its)+'</div>'; r=r[:a].strip()
+    if '١) ' in r:
+        p=re.split(r'\s*[١٢٣٤]\) ',r); r=p[0]; ch+='<ol>'+''.join(f'<li><b>{kn(i)}</b><span>{mix(x.strip())}</span></li>' for i,x in enumerate(p[1:],1))+'</ol>'
+    return f'<div class="tk">{f"<b class=bd>{let}</b>" if let else ""}<div>{f"<h5>{mix(ti)}{em}</h5>" if ti else ""}{f"<p>{mix(r)}</p>" if r else ""}{ch}</div></div>'
+def quest(e):
+    m=re.match(r'(\d+)\. (.*)',e['q']); return one({**e,'q':m[2]},int(m[1]))
 def lesson(l):
-    n=l['n']; part=f'<bdi class="g" style="color:inherit">{cfg.LEVEL if n<21 else cfg.LEVEL+".5"}</bdi>'; rv='rv' if any(b['k']=='rev' for b in l['blocks']) else ''
-    o=f'<article class="l{n} {rv}" id="L{n}"><header><div class="num">{kn(n)}</div><div class="ti"><small>{part} · وانە {kn(n)}</small><h1>{mix(l["ku"])}</h1><div class="g gt" dir="ltr">{E(l["de"])}</div></div><img class="pk" src="{piko(l["pose"],420)}"><a class="q" href="{URL}{n}">{qr(URL+str(n))}<span><b>سکان بکە</b>هەمی وانە ب دەنگ</span></a></header>'
-    o+='<div class="goal"><b>پشتی ڤێ وانێ تو دشێی:</b><ul>'+''.join(f'<li>{mix(g)}</li>' for g in l['goal'])+'</ul></div>'
+    n=l['n']; gm=l.get('gram'); part=f'<bdi class="g" style="color:inherit">{cfg.LEVEL if (l["after"] if gm else n)<21 else cfg.LEVEL+".5"}</bdi>'; rv='gram' if gm else 'rv' if any(b['k']=='rev' for b in l['blocks']) else ''
+    o=f'<article class="l{n} {rv}" id="L{n}"><header><div class="num">{"<small>رێزمان</small>" if gm else ""}{kn(gm or n)}</div><div class="ti"><small>{part} · {f"رێزمان {kn(gm)}: مامۆستا شرۆڤە دکەت" if gm else f"وانە {kn(n)}"}</small><h1>{mix(l["ku"])}</h1><div class="g gt" dir="ltr">{E(l["de"])}</div></div><img class="pk" src="{piko(l["pose"],420)}"><a class="q" href="{URL}{n}">{qr(URL+str(n))}<span><b>سکان بکە</b>هەمی وانە ب دەنگ</span></a></header>'
+    o+=f'<div class="goal"><b>{"پشتی ڤان لاپەڕان تو دشێی:" if gm else "پشتی ڤێ وانێ تو دشێی:"}</b><ul>'+''.join(f'<li>{mix(g)}</li>' for g in l['goal'])+'</ul></div>'
     # سەردێڕ دگەل بلۆکا ئێکێ پێکڤە دمینیت
-    bl=l['blocks']; i=0
+    bl=test40(l['blocks']) if n==40 else l['blocks']; i=0
     while i<len(bl):
-        if bl[i]['k']=='h' and i+1<len(bl): o+=f'<div class="kp">{block(bl[i],n)}{block(bl[i+1],n)}</div>' if bl[i+1]['k'] in('p','b','r','t','v7') else f'{block(bl[i],n)}{block(bl[i+1],n)}'; i+=2
+        if bl[i]['k']=='h' and i+1<len(bl): o+=f'<div class="kp">{block(bl[i],n)}{block(bl[i+1],n)}</div>' if bl[i+1]['k'] in('p','b','r','t','v7','tk') and not (gm and bl[i+1]['k']=='t' and len(bl[i+1]['rows'])>5) else f'{block(bl[i],n)}{block(bl[i+1],n)}'; i+=2
         else: o+=block(bl[i],n); i+=1
     f=FIT.get(str(n),{})
     if f.get('pre'): o+=note('رستێن من: ب پەیڤێن ڤێ وانێ چەند رستەیان بنڤیسە',f['pre'])

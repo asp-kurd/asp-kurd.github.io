@@ -106,6 +106,7 @@ t شێواز; بۆ چ؟; نموونە
  will; پێشبینی، هزر; I think it'll be fine.
  will; سۆز; I'll always love you.
 r پرسیارا بڕیارێ: تە دەفتەرا ژڤانان ڤەکرییە؟ ➔ **I'm meeting**. تە پلانەک د سەری دا هەیە؟ ➔ **going to**. تە نوکە هزر کر؟ ➔ **will**.
+ref 6
 s What are you doing on Saturday? – I'm working. | رۆژا شەمبی تو دێ چ کەی؟ – ئەز کار دکەم.
 s We're going to buy a house next year. | ئەم سالا بهێت دێ خانیەکی کڕین.
 s Don't worry, I won't tell anybody. | خەما نەخۆ، ئەز نابێژمە کەسێ.
@@ -197,6 +198,7 @@ t دەم; نموونە; رامان
  بۆری (ئێک); The bridge was built in 1950.; هاتە ئاڤاکرن
  بۆری (کۆ); The letters were sent yesterday.; هاتنە هنارتن
 r Passive = **be** + شێوازێ سێیێ (made, built, sent). دەمێ گرنگ نەبیت کێ کرییە. ئەگەر گرنگ بیت: **by**: This book was written **by** a teacher.
+ref 7
 t نوکە; سێیێ; رامان
  make; made; چێکرن
  build; built; ئاڤاکرن

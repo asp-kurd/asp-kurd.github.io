@@ -8,6 +8,7 @@ t راستی; خەیال
  I can't help you.; If I **could** help you, I **would**.
 r پشتی if کار ب بۆرییە، بەلێ رامانا وێ **نوکە**یە! would د پارچا if دا ناهێت: If I **had**… (نە: If I would have)
 r بۆ هەمی کەسان **were** دروستە: If I were you, If she were here. (was ژی د ئاخفتنێ دا دبیت)
+ref 4
 t جۆر; نموونە; ئەگەر
  First; If it rains, I'll stay at home.; دبیت چێببیت
  Second; If it rained in the desert, plants would grow.; خەیال، ئەگەرەکێ کێم
@@ -56,6 +57,7 @@ t بۆ چ؟; نموونە; رامان
  بۆری; I **should have called** her.; دڤیا من تەلەفۆن بۆ کربا
  بۆری; I **shouldn't have said** that.; نەدڤیا من ئەو گۆتبا
 ! I should **have** gone (نە: should of gone). د ئاخفتنێ دا وەکی «شودەڤ» دهێتە گوهلێبوون.
+ref 4
 s I wish you were here. | خۆزی تو ل ڤێرێ بای.
 s If only I had taken my umbrella! | خۆزی من سیوانا خۆ ئینابا!
 w regret | پەشیمانبوون | e:😞
@@ -89,6 +91,7 @@ t پلە; نموونە; رامان
  ٥٠٪; He might / may / could be at home.; دبیت ل مال بیت
  ٥٪; He can't be at home. I just saw him in town.; نابیت ل مال بیت
 r د گومانێ دا دژواتیا **must** پەیڤا **can't**ـە، نە mustn't: She **must** be {ill~sick}. ↔ She **{can't** be ill~can't** be sick}.
+ref 5
 t دەم; نموونە; رامان
  نوکە; She must be tired.; ب راستی یا ماندییە
  نوکە + ing; He might be sleeping.; دبیت نڤستی بیت
@@ -226,6 +229,7 @@ t کار; رامان; نموونە
  work out; وەرزشکرن (ل جیمێ); I work out twice a week.
  get used to + ing; فێربوون ل سەر; I got used to getting up early.
 ! **used to do** (بەرێ من دکر) ≠ **be / get used to doing** (یێ فێربوویمە): I **used to live** alone. I**'m used to living** alone.
+ref 7
 w a diet | خوارن (وەکی عادەت) / رژێم | e:🥗
 w vegetables | زەرزەوات | e:🥦
 w fat | چەوری | e:🧈

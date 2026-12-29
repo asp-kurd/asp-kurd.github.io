@@ -4,6 +4,7 @@
 p تە A1 تەمام کر، دەستخۆش! د A2 دا تو دێ پتر ئاخڤی: ل سەر بۆری، ئەزموونان، کاری و پلانان. ئەم ب چیرۆکان دەستپێدکەین، ئانکو ب Past Simple.
 b Last weekend|we|*visited|my grandparents. = دووماهیا حەفتیا بۆری ئەم چووینە سەرەدانا داپیر و باپیرێن من.
 r د بۆری دا کار بۆ هەمی کەسان ئێکە: I went، she went، they went. دگەل did و didn't کار دزڤڕیتە شێوازێ نوکە: Did you **go**? I didn't **go**.
+ref 1
 == کارێن نەرێکوپێک | Irregular verbs
 t نوکە; بۆری; رامان
  lose; lost; بەرزەکرن
@@ -94,6 +95,7 @@ t کەس; نموونە; رامان
  نە; I wasn't listening.; من گوهداری نەدکر
  پرسیار; Were you driving?; تە دهاژۆت؟
 r رویدانا **درێژ** ب was / were + ing، یا **کورت** ب Past Simple: I **was walking** home when it **started** to rain.
+ref 1
 == when و while | when and while
 t پەیڤ; نموونە; رامان
  when + کورت; I was reading when the phone rang.; دەمێ تەلەفۆن لێدا
@@ -140,6 +142,7 @@ t ; نموونە; رامان
  پرسیار; Did you use to walk to school?; بەرێ تو ب پێیان دچوویە قوتابخانێ؟
 r دگەل did / didn't پیتا d ناهێت: I **used** to … بەلێ I didn't **use** to …
 ! used to بتنێ بۆ بۆرییە. بۆ نوکە بێژە: I **usually** get up at six.
+ref 1
 w childhood | زارۆکینی | e:🧒
 w a village | گوند | v:village
 w strict | توند (دایک و باب، مامۆستا) | e:😠
@@ -236,6 +239,7 @@ t رەوش (بۆ ناڤی); چاوا؟ (بۆ کاری); رامان
  hard; hard; ب زەحمەت، گەلەک
  late; late; درەنگ
 r رەوش + **ly**: She's a careful driver. ➔ She drives careful**ly**. بەلێ good ➔ **well**، و fast، hard، late ناگوهۆڕن.
+ref 2
 ! hardly = ب زەحمەت / کێم He works **hard** (گەلەک کار دکەت). He **hardly** works (گەلەک کێم کار دکەت).
 b She|*speaks|English|very well. = ئەو گەلەک باش ب ئینگلیزی دئاخڤیت.
 s Can you speak more slowly, please? | دشێی هێدیتر بئاخڤی، ژ کەرەما خۆ؟
