@@ -1,11 +1,225 @@
 [
  [
-  "g1",
-  "demo=kurslock&n=55&quiet=1",
+  "a1",
+  "demo=home&reg=1&theme=dark&quiet=1",
   [
    [
     "wait",
-    2
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    900
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "a2",
+  "demo=home&reg=1&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "a3",
+  "demo=games&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "a4",
+  "demo=shop&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "a5",
+  "demo=profile&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "a6",
+  "demo=settings&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "a7",
+  "demo=pro&theme=dark&quiet=1&pro=0",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "a8",
+  "demo=grammarlist&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "a9",
+  "demo=goethe&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "b1",
+  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=light&quiet=1&n=f56",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    800
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "wheel",
+    900
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "c"
+   ]
+  ]
+ ],
+ [
+  "b2",
+  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=dark&quiet=1&n=e58",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    900
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "wheel",
+    900
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "c"
+   ]
+  ]
+ ],
+ [
+  "b3",
+  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=light&quiet=1&n=40",
+  [
+   [
+    "wait",
+    3
    ],
    [
     "shot",
@@ -38,16 +252,43 @@
   ]
  ],
  [
-  "g2",
-  "demo=kurslock&n=30&quiet=1",
+  "b4",
+  "demo=booklock&own=de-a1,de-a2,de-b1,en-a1-uk&theme=dark&quiet=1&n=25",
   [
    [
     "wait",
-    2
+    3
+   ],
+   [
+    "shot",
+    "a"
    ],
    [
     "wheel",
-    1750
+    1500
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "b5",
+  "demo=exam40&n=40&i=5&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "click",
+    195,
+    800
    ],
    [
     "wait",
@@ -56,12 +297,47 @@
    [
     "shot",
     "a"
+   ],
+   [
+    "click",
+    195,
+    560
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "click",
+    195,
+    800
+   ],
+   [
+    "wait",
+    2
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "click",
+    195,
+    800
+   ],
+   [
+    "wait",
+    2
+   ],
+   [
+    "shot",
+    "c"
    ]
   ]
  ],
  [
-  "g3",
-  "demo=teach&n=59&quiet=1",
+  "b6",
+  "demo=teach&n=f52&quiet=1",
   [
    [
     "wait",
@@ -78,87 +354,37 @@
    ],
    [
     "wait",
-    4
+    3
    ],
    [
     "shot",
     "b"
-   ]
-  ]
- ],
- [
-  "g4",
-  "demo=kurs&quiet=1",
-  [
-   [
-    "wait",
-    2
    ],
    [
-    "wheel",
-    2300
+    "click",
+    170,
+    828
    ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "g5",
-  "demo=exam40&n=40&quiet=1",
-  [
    [
     "wait",
     3
    ],
    [
     "shot",
-    "a"
+    "c"
    ],
    [
     "click",
-    195,
-    800
+    170,
+    828
    ],
-   [
-    "wait",
-    2
-   ],
-   [
-    "shot",
-    "b"
-   ]
-  ]
- ],
- [
-  "g6",
-  "demo=exam40&n=40&i=8&quiet=1",
-  [
    [
     "wait",
     3
    ],
    [
     "shot",
-    "a"
-   ],
-   [
-    "click",
-    195,
-    800
-   ],
-   [
-    "wait",
-    2
-   ],
-   [
-    "shot",
-    "b"
+    "d"
    ]
   ]
  ]
