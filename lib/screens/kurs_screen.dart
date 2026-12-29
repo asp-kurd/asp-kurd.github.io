@@ -768,6 +768,8 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
     rd?.close();
     VoiceService.instance.stopPlayback();
     final fin = x.isFinal;
+    final qs = fin ? Kurs.finalExam() : x.quiz;
+    final (parts, notes) = fin ? Kurs.finalParts(qs.length) : (const <String>[], const <String, (String, String)>{});
     await Navigator.push(
         context,
         MaterialPageRoute(
@@ -779,7 +781,9 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                       : x.review
                           ? tr(_ui, 'ئەزموونا حەفتیێ', 'Wochentest', 'Weekly test')
                           : _name(x),
-                  questions: fin ? Kurs.finalExam() : x.quiz,
+                  questions: qs,
+                  partTitles: parts,
+                  partNotes: notes,
                   onDone: !fin
                       ? (ctx, res) => Navigator.pushReplacement(ctx, MaterialPageRoute(builder: (_) => KursReportScreen(lesson: x, results: res)))
                       : (ctx, res) {
@@ -789,7 +793,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
                               MaterialPageRoute(
                                   builder: (_) => pct >= Kurs.pass
                                       ? KursCertScreen(percent: pct, fresh: true)
-                                      : QuizResultScreen(title: tr(_ui, 'ئەزموونا دووماهیێ', 'Abschlusstest', 'Final exam'), score: ok, total: res.length)));
+                                      : QuizResultScreen(title: tr(_ui, 'ئەزموونا دووماهیێ', 'Abschlusstest', 'Final exam'), score: ok, total: res.length, extra: QuizScreen.partReport(parts, res))));
                         },
                 )));
     if (!mounted) return;

@@ -7,6 +7,7 @@ t رەگەز; Genitiv; نموونە; رامان
  بێلایەن; des … -(e)s; das Ende des Films; دووماهیا فیلمی
  کۆ; der …; die Namen der Kinder; ناڤێن زارۆکان
 r نێر و بێلایەن: **des** + ناڤ + **-(e)s**: des Mannes، des Autos. مێ و کۆ: **der** بێ s. ein ➔ eines / einer، mein ➔ meines / meiner.
+ref 3
 t د ئاخفتنێ دا; د نڤیسینێ دا
  das Auto von meinem Bruder; das Auto meines Bruders
  am Ende vom Jahr; am Ende des Jahres
@@ -55,6 +56,7 @@ t پشتی چ؟; نموونە; رامان
  کار; Sie hat aufgehört zu rauchen.; وێ دەست ژ جگارێ بەردا
 r ل کارێن دوو پارچە zu دکەڤیتە **ناڤدا**: an**zu**rufen، auf**zu**stehen، ein**zu**kaufen.
 ! پشتی کارێن هاریکار (können, müssen, wollen …)، gehen، lassen، sehen، hören zu **ناهێت**: Ich muss arbeiten. (نە: Ich muss zu arbeiten)
+ref 4
 t کارێن دگەل zu; رامان
  versuchen; هەولدان
  anfangen / beginnen; دەستپێکرن
@@ -101,6 +103,7 @@ t ; کەنگی؟; نموونە
  um … zu; هەمان کەس; **Ich** spare, um ein Auto zu kaufen.
  damit; کەسەکێ دی; **Ich** spare, damit **mein Sohn** studieren kann.
 r um … zu بێ بکەرە و kann / will تێدا ناهێن. damit بکەر هەیە و کار ل **دووماهیێ**.
+ref 4
 t پرسیار; بەرسڤ
  Wozu lernst du?; Um die Prüfung zu bestehen.
  Wozu brauchst du das?; Zum Kochen. (ناڤ)

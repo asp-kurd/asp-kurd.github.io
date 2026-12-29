@@ -219,6 +219,7 @@ t شێواز; نموونە; رامان
  might / may; Robots might do this job.; دبیت
  be likely to; It's likely to rain.; ئەگەرەکێ مەزنە
 r پشتی when، as soon as، before، until، by the time بۆ پاشەرۆژێ **Present** دهێت: I'll call you **when I arrive**. (نە: when I will arrive ✗)
+ref 9
 t پلە; پەیڤ
  ١٠٠٪; will definitely
  ٨٠٪; will probably

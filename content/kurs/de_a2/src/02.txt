@@ -102,6 +102,7 @@ t حالەت; نێر; مێ; بێلایەن; کۆ
  Akkusativ; einen groß**en** Tisch; eine groß**e** Lampe; ein groß**es** Bett; groß**e** Stühle
  Dativ; einem groß**en** Tisch; einer groß**en** Lampe; einem groß**en** Bett; groß**en** Stühlen
 r کلیل: ein نابێژیت کا نێرە یان بێلایەنە، لەوما رەوش وێ دبێژیت: (d)er ➔ großer، (da)s ➔ großes. د Dativ دا هەمی -en.
+ref 3
 == وەسفکرن | Beschreiben
 w bequem | راحەت | v:sofa
 w praktisch | ب کێرهاتی | v:tools
@@ -147,6 +148,7 @@ t حالەت; نێر; مێ; بێلایەن; کۆ
  Akkusativ; den rot**en** Rock; die rot**e** Jacke; das rot**e** Kleid; die rot**en** Schuhe
  Dativ; dem rot**en** Rock; der rot**en** Jacke; dem rot**en** Kleid; den rot**en** Schuhen
 r مزگینی: پشتی der، die، das یا ب ساناهیترە: پێنج جاران -e، یێن دی هەمی -en.
+ref 3
 == Welcher? – Dieser! | کیژ؟ – ئەڤە!
 t پرسیار; بەرسڤ; رامان
  Welcher Mantel?; Der blaue.; کیژ قاپووت؟ – یێ شین.

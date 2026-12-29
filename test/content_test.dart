@@ -190,6 +190,7 @@ void main() {
         expect(l['exPage'] >= l['page'] && l['exPage'] < end, isTrue, reason: '$f ${l['n']} exPage');
         var pg = l['page'] as int;
         for (final b in l['blocks'] as List) {
+          if (b['k'] == 'ref') continue;
           expect(b['pg'] >= pg && b['pg'] < end, isTrue, reason: '$f ${l['n']} ${b['k']}');
           pg = b['pg'] as int;
         }

@@ -15,6 +15,7 @@ s Welche Möglichkeiten habe ich jetzt? | نوکە چ دەرفەت بۆ من ه�
 s Das Zimmer entspricht nicht der Beschreibung. | ژوور وەکی وەسفێ نینە.
 == رەوش وەکی ناڤ | Adjektive als Nomen
 r رەوش دشێت ببیتە ناڤ، بەلێ دووماهیێن خۆ دپارێزیت: der Reisend**e**، ein Reisend**er**، die Reisend**en**.
+ref 9
 t رەوش / کار; نێر; مێ; کۆ
  deutsch; der Deutsche / ein Deutscher; die Deutsche; die Deutschen
  bekannt; der Bekannte / ein Bekannter; die Bekannte; die Bekannten
@@ -54,6 +55,7 @@ t پەیڤ; جهێ کاری; نموونە
  weil / da; دووماهی; Da es heiß war, konnten wir nicht schlafen.
  nämlich; پشتی کاری; Wir konnten nicht schlafen. Es war nämlich heiß.
 r da = چونکی، پتریا جاران ل **دەستپێکا** رستێ: **Da** ich krank bin, bleibe ich hier.
+ref 8
 w das Klima | کەش و هەوایێ درێژدەم | e:🌡
 w der Klimawandel | گوهۆڕینا کەشی | e:🌍
 w die Dürre, -n | هشکاتی | v:desert
@@ -94,6 +96,7 @@ t پەیڤ; رامان; نموونە
  solange; هندی کو; Solange es regnet, bleiben wir hier.
  als / wenn; دەمێ; Als ich klein war, … / Immer wenn …
 r هەمی کاری دهاڤێنە **دووماهیێ**. هشیار بە: vor / nach / während / seit + **ناڤ** (vor dem Essen)، bevor / nachdem / während / seit + **رستە** (bevor wir essen).
+ref 8
 s Während du schläfst, arbeite ich. | دەمێ تو دنڤی، ئەز کار دکەم.
 s Bleib sitzen, bis der Bus hält! | روونشتی بمینە هەتا پاس راوەستیت!
 == باژێڕ یان گوند؟ | Stadt oder Land?
@@ -207,6 +210,7 @@ t جۆر; چێکرن; نموونە; رامان
  Partizip II (هاتییە کرن); ge…t / ge…en; das gekocht**e** Ei; هێکا کەلاندی
  Partizip II; ge…t / ge…en; ein geöffnet**es** Fenster; پەنجەرەیەکا ڤەکری
 r د کوردی دا ژی وەیە: کەلاندی = gekocht، شکەستی = gebrochen. دووماهی وەکی هەر رەوشەکا دی: d**er** gebraten**e** Fisch، mit gebraten**em** Fisch.
+ref 9
 t نموونە; رستا درێژ
  der einfahrende Zug; der Zug, der gerade einfährt
  die verkauften Karten; die Karten, die verkauft wurden

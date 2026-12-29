@@ -130,6 +130,7 @@ t پرسیار; رامان
 ! What do you do? رامانا «پیشەیێ تە چییە؟» ددەت، نە «تو نوکە چ دکەی؟». (نوکە: What are you doing?)
 == do یان am / is / are؟ | Which one?
 r ئەگەر «بوون» د پرسیارێ دا بیت (ماندی، ل مالێ، مامۆستا) ➔ Are you …? ئەگەر کارەکێ دی بیت (ژیان، خوارن، زانین) ➔ Do you …?
+ref 2
 t بوون; کارەکێ دی
  Are you tired?; Do you sleep a lot?
  Is he a doctor?; Does he work here?
@@ -196,6 +197,7 @@ t ئینگلیزی; رامان
  Safin's sister; خویشکا سەفینی
  my parents' house; خانیێ دایک و بابێن من
 r ئەگەر ناڤ کۆ بیت و s هەبیت، بتنێ ' دهێت: my parents' house.
+ref 3
 == پێکڤە بخوینە | Reading
 z This is my family. My father's name is Hamid and my mother's name is Amine. I have one brother and one sister. My brother is married. His wife's name is Lana and they have a little son. My sister isn't married. She lives with our parents. | ئەڤە مالباتا منە. ناڤێ بابێ من حەمیدە و ناڤێ دایکا من ئەمینەیە. من برایەک و خویشکەک هەنە. برایێ من یێ ژنئینایە. ناڤێ هەڤژینا وی لانایە و وان کوڕەکێ بچووک هەیە. خویشکا من شوی نەکرییە. ئەو دگەل دایک و بابێن مە دژیت.
 s Are you married? – Yes, I am. / No, I'm single. | تو یێ ژنئینایی؟ (یا ب شویی؟) – بەلێ. / نەخێر، ئەز یێ سەلتم.
@@ -258,6 +260,7 @@ t رستە; پەیڤ; نموونە; رامان
  نە; any; We don't have any milk.; مە چ شیر نینە.
  پرسیار; any; Do we have any milk?; مە شیر هەیە؟
 r دەمێ تشتەکی پێشکێش دکەی یان داخواز دکەی، پرسیار ژی ب some دهێت: Would you like some tea?
+ref 4
 d
  Avin: I'm hungry. Do we have any bread? | ئەز یا برسیمە. ئەرێ مە نان هەیە؟
  Poya: Yes, we have some bread and some cheese. | بەلێ، مە پیچەکا نانی و پیچەکا پەنیری هەیە.

@@ -157,6 +157,7 @@ s These shoes are too small for me. | ئەڤ پێلاڤە بۆ من زێدە ب�
 s Is the room big enough for four people? | ژوور تێرا چار کەسان مەزنە؟
 s It's much better than the old one. | گەلەک ژ یێ کەڤن باشترە.
 ! too = زێدە (خرابە). very = گەلەک: The tea is **very** hot (بەلێ دشێم ڤەخۆم). The tea is **too** hot (نەشێم ڤەخۆم).
+ref 2
 z Three friends are looking for a {flat~apartment}. The first one is the cheapest, but it's too small and it's far from {the city centre~downtown}. The second one is bigger and more modern, but it isn't as quiet as the first. The third one is the most beautiful. It has a balcony and enough space for everybody. "It's perfect!" says Bnar. "Yes," says Samad, "but it isn't cheap enough for us." In the end they take the second one. | سێ هەڤال ل شوقەیەکێ دگەڕن. یا ئێکێ ژ هەمییان هەرزانترە، بەلێ زێدە بچووکە و ژ سەنتەرێ باژێڕی دوورە. یا دووێ مەزنتر و مۆدێرنترە، بەلێ نە وەکی یا ئێکێ بێدەنگە. یا سێیێ ژ هەمییان جوانترە. بالکۆن هەیە و جهەکێ تێرا هەمییان. بنار دبێژیت: «گەلەک باشە!» سەمەد دبێژیت: «بەلێ، بەس نە هند هەرزانە کو تێرا مە بکەت.» ل دووماهیێ ئەو یا دووێ دبەن.
 w cheap | هەرزان | e:💸
 w noisy | ب دەنگەدەنگ | e:🔊
@@ -239,6 +240,7 @@ t ; نموونە; رامان
  پرسیار; Should I call a doctor?; باشترە تەلەفۆنێ بۆ دکتۆری بکەم؟
  ب رێزتر; Why don't you take a break?; بۆچی بێهنا خۆ نادەی؟
 r should وەکی can: بێ to و بێ s: She should **go**. (نە: should to go, shoulds)
+ref 3
 == نەساخی | Illnesses
 t I have / I've got …; رامان
  a cold; پەرسیڤ

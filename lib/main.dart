@@ -243,6 +243,16 @@ class ZimanProApp extends StatelessWidget {
               future: Kurs.load(),
               builder: (_, s) => Kurs.lessons.isEmpty ? const SizedBox() : KursTeacherScreen(lesson: Kurs.find(r.$2)!, onQuiz: () {}));
         }(),
+      'exam40' => () {
+          Kurs.book = Kurs.parse(Uri.base.queryParameters['n'] ?? '40')!.$1;
+          return FutureBuilder<void>(
+              future: Kurs.load(),
+              builder: (_, s) {
+                if (Kurs.lessons.isEmpty) return const SizedBox();
+                final k = int.tryParse(Uri.base.queryParameters['i'] ?? '') ?? 0, qs = Kurs.finalExam().sublist(k), (p, n) = Kurs.finalParts(25);
+                return QuizScreen(examId: 'demo', title: 'ئەزموونا دووماهیێ', lang: Kurs.book.lang, questions: qs, partTitles: p.sublist(k), partNotes: n);
+              });
+        }(),
       'mail' => () {
           Kurs.book = Kurs.parse(Uri.base.queryParameters['n'] ?? '41')!.$1;
           return FutureBuilder<void>(future: Kurs.load(), builder: (_, s) => Kurs.mails.isEmpty ? const SizedBox() : const KursMailTask(i: 0, demo: true));

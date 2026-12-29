@@ -53,6 +53,7 @@ t دەم; نموونە; رامان
  Future; It will be repaired.; دێ هێتە چاککرن
  must / can / should; It must be repaired.; دڤێت بهێتە چاککرن
 r هەردەم **be** د وی دەمی دا + شێوازێ سێیێ. Passive د نوچەیان و نامەیێن فەرمی دا گەلەک دهێت.
+ref 6
 == have something done | ب کەسەکی دانە کرن
 b I|*had|my hair|cut. = من پرچا خۆ دا برین.
 t نموونە; رامان
@@ -149,6 +150,7 @@ t کار; نموونە; رامان
  let (بێ to); Let me go!; بهێلە بچم
  make (بێ to); It made me laugh.; ئەز ئینامە پێکەنینێ
 ! I want you **to help** me. (نە: I want that you help me ✗) ئەڤە شاشیا هەرە بەربەلاڤە ل دەف مە.
+ref 7
 s I'm thinking of changing my job. | ئەز هزرا گوهۆڕینا کارێ خۆ دکەم.
 s It's no use worrying about it. | چ مفا د خەم خوارنێ دا نینە.
 w stress | سترێس | e:🤯
@@ -184,6 +186,7 @@ t پەیڤ; پشتی چ؟; نموونە
  while / whereas; بەراوردکرن; I like tea, while she prefers coffee.
 ! despite **بێ of**: despite the rain. in spite **of** the rain. (نە: despite of ✗)
 r despite the fact **that** + رستە: Despite the fact that {he was ill~he was sick}, he worked.
+ref 8
 t رێزکرن د نڤیسینێ دا; رامان
  Firstly, … Secondly, … Finally, …; ئێک … دوو … ل دووماهیێ …
  In addition, / Moreover,; سەرەرای وێ
@@ -228,6 +231,7 @@ t ئەز ژی; بۆ رستا بەلێ; بۆ رستا نە
  هەمان تشت; So do I. / So am I. / Me too.; Neither do I. / Neither am I. / Me neither.
  بەروڤاژی; I don't. / I'm not.; I do. / I am.
 r کارێ هاریکار ژ رستا وی دهێت: I **can** swim. – So **can** I. · I **haven't** eaten. – Neither **have** I.
+ref 8
 w bilingual | دوو زمانی | e:💬
 w a mother tongue | زمانێ دایکێ | e:👩
 w a dialect | زاراڤ | e:🗣

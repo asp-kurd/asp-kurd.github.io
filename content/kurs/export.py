@@ -10,29 +10,35 @@ import os
 os.chdir(HERE)
 import cfg, mails, parse
 from parse import laut
+from bidi import cuts
 WORK = Path(cfg.WORK or HERE)
 OUT = f"assets/kurs/en-{cfg.LEVEL.lower()}-{cfg.ED}.json" if cfg.EN else ("assets/kurs.json" if cfg.LEVEL == "A1" else f"assets/kurs/de-{cfg.LEVEL.lower()}.json")
 
 ROOT = HERE.parent.parent
 AR = re.compile("[\u0620-\u06d5]")
 LAT = "A-Za-zÀ-ÖØ-öø-ÿ"
-RUN = re.compile(rf"(?:[„“\"(]*[+\-–]?)(?:[{LAT}*][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()=*]*[{LAT}*!?.…\-“)]|[{LAT}]\d(?!\d)|[{LAT}])")
+RUN = re.compile(rf"(?:[„“\"(]*[+\-–]?)(?:[{LAT}*][{LAT}0-9 ,.'’:\-–/!?…&→➔„“\"+()=£€$%*]*[{LAT}*!?.…\-“)]|[{LAT}]\d(?!\d)|[{LAT}])")
 
 
 def iso(t):
     """لاتینی د ناڤ کوردی دا: ⁦…⁩ دا رێزا پەیڤان تێک نەچیت"""
-    t = t.replace("...", "…").replace("➔", "→")
+    t = t.replace("...", "…")
     if not AR.search(t):
-        return t
+        return t.replace("➔", "→")
 
     def f(m):
-        s, tail, head = m.group(0), "", ""
+        p = cuts(m.group(0).replace("**", "\x01"))
+        return "".join(x.replace("\x01", "**").replace("➔", "←") if i % 2 or not re.search(f"[{LAT}]", x) else f1(x.replace("\x01", "**").replace("➔", "→")) for i, x in enumerate(p))
+
+    def f1(s):
+        tail, head = "", ""
         while s and ((s.endswith(")") and s.count(")") > s.count("(")) or s[-1] == " "):
             tail, s = s[-1] + tail, s[:-1]
         while s.startswith("(") and s.count("(") > s.count(")"):
             head, s = head + s[0], s[1:]
         if s.count("**") % 2:
             if s.endswith("**"): s, tail = s[:-2], "**" + tail
+            elif s.endswith("**."): s, tail = s[:-3], "**." + tail
             elif s.startswith("**"): s, head = s[2:], head + "**"
             else: s, tail = s.replace("**", ""), tail
         if s.endswith(".") and not re.match(r"[A-ZÄÖÜ„][^.]* ", s):
@@ -40,9 +46,9 @@ def iso(t):
         return f"{head}\u2066{s}\u2069{tail}" if re.search(f"[{LAT}]", s) else head + s + tail
     out, i = "", 0
     for m in RUN.finditer(t):
-        out += t[i:m.start()].replace("→", "←") + f(m)
+        out += t[i:m.start()].replace("➔", "←") + f(m)
         i = m.end()
-    return out + t[i:].replace("→", "←")
+    return out + t[i:].replace("➔", "←")
 
 
 def wbase(w):

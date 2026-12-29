@@ -96,6 +96,7 @@ t جۆر; نموونە; رامان
 b If I|*have|time,|I'll call you. = ئەگەر دەمێ من هەبیت، دێ تەلەفۆنێ بۆ تە کەم.
 r پشتی if کار ب **Present Simple** دهێت، نە will: If it **rains** … (نە: If it will rain). will بتنێ د پارچا دی دا.
 ! ئەگەر if ل پێشیێ بیت، فاریزە پێدڤییە: If you're late, call me. = Call me if you're late.
+ref 6
 s If you don't hurry, you'll miss the bus. | ئەگەر لەزێ نەکەی، پاس دێ ژ دەستێ تە چیت.
 s What will you do if you don't pass? | ئەگەر دەرنەچی، دێ چ کەی؟
 s If you need help, ask me! | ئەگەر تە هاریکاری ڤیا، ژ من بپرسە!
@@ -135,6 +136,7 @@ t ئینگلیزی; رامان; نموونە
  don't have to; نە پێدڤییە; You don't have to pay.
  can / may; دەستوورە; You can park here.
 ! mustn't و don't have to نە وەکی ئێکن! You **mustn't** come = نابیت بهێی. You **don't have to** come = پێدڤی نینە بهێی (بەلێ دشێی).
+ref 3
 t دەم; نموونە; رامان
  نوکە (he / she); She has to work on Sunday.; دڤێت ئێکشەمبی کار بکەت
  بۆری; I had to wait for two hours.; دڤیا دوو دەمژمێران بمینمە ل هیڤیێ
@@ -251,6 +253,7 @@ t کار; نموونە; رامان
  afraid of; He's afraid of dogs.; ترسیان ژ
  good at; I'm good at {maths~math}.; باش بوون د … دا
 ! د پرسیارێ دا پێشناڤ دچیتە **دووماهیێ**: What are you waiting **for**? Who are you talking **to**?
+ref 4
 d
  Avin: What are you interested in, Poya? | تو گرنگیێ ددەیە چ، پۆیا؟
  Poya: Photography. I'd like to buy a better camera. | وێنەگرتنێ. من دڤێت کامیرەیەکا باشتر بکڕم.

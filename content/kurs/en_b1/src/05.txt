@@ -100,6 +100,7 @@ t پەیڤ; رامان; نموونە
  once; پشتی کو (جارەکێ); Once you try it, you'll love it.
  whenever; هەر دەمێ; Whenever I see him, he's smiling.
 r بۆ پاشەرۆژێ پشتی ڤان **Present** دهێت: I'll wait **until** you **come**.
+ref 9
 ! **during** + ناڤ: during the {film~movie}. **while** + رستە: while I was watching the {film~movie}. **for** + ماوە: for two hours.
 == باژێڕ و گوند | Places to live
 w a suburb | رەخێ باژێڕی | v:road

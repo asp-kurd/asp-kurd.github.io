@@ -9,6 +9,7 @@ t پەیڤ; بۆ; نموونە; رامان
 b That's|the woman|*who|helped me. = ئەڤە ئەو ژنە یا هاریکاریا من کری.
 r د کوردی دا «یێ / یا»: the man **who** called = زەلامێ تەلەفۆن کری. جهێناڤ دووبارە نابیت: نە the man who he called
 ! ئەگەر پشتی who / which / that کەسەکێ دی بهێت، دشێی نەبێژی: the {film~movie} (that) **we** saw. بەلێ ئەگەر کار ئێکسەر بهێت، پێدڤییە: the man **who called**.
+ref 8
 s A vegetarian is a person who doesn't eat meat. | ڤیجیتێرین کەسەکە یێ گۆشتی نەخۆت.
 s This is the restaurant where we met. | ئەڤە ئەو رێستۆرانە یا ئەم لێ ئێکدو دیتین.
 s Have you seen the keys that were on the table? | تە ئەو کلیل دیتینە یێن ل سەر مێزێ؟

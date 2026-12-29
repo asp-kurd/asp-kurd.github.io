@@ -60,6 +60,7 @@ t رەگەز; ئارتیکل; بێ ئارتیکل; دگەل mit (Dativ)
  بێلایەن; da**s** Brot; frisch**es** Brot; mit frisch**em** Brot
  کۆ; di**e** Eier; frisch**e** Eier; mit frisch**en** Eiern
 r ئەگەر تو ئارتیکلی بزانی، تو دووماهیێ ژی دزانی: de**r** ➔ -e**r**، da**s** ➔ -e**s**، di**e** ➔ -**e**. د Akkusativ دا نێر -en: Ich kaufe frisch**en** Käse.
+ref 3
 == تام و خوارن | Geschmack
 w süß | شیرین | e:🍭
 w sauer | ترش | e:🍇
@@ -111,6 +112,7 @@ t پێشناڤ; حالەت; نموونە; رامان
  bis zu; Dat.; bis zur Kreuzung; هەتا چارڕێ
  von … aus; Dat.; vom Bahnhof aus; ژ وێستگەهێ
 r Dativ یێ ژبەرکرنێ: **aus, bei, mit, nach, seit, von, zu, gegenüber**. Akkusativ: **durch, für, gegen, ohne, um**.
+ref 2
 == ل باژێڕی | In der Stadt
 w die Kreuzung, -en | چارڕێ | v:road
 w die Brücke, -n | پر | v:bridge

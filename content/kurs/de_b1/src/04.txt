@@ -136,6 +136,7 @@ t شێواز; نموونە; رامان
  ob; Er fragte, ob ich Zeit habe.; پرسی کا دەمێ من هەیە
  sei (د رۆژنامان دا); Der Minister sagte, er sei zufrieden.; گۆت کو یێ رازییە
 r sollen لڤێرێ «دڤێت» نینە، بەلکی «دبێژن»: Er **soll** krank sein. = دبێژن نەساخە.
+ref 7
 == راست یان نەراست؟ | Falschmeldungen
 w die Nachrichten (Pl.) | نوچە | e:📰
 w die Quelle, -n | ژێدەر | e:🔎
@@ -225,6 +226,7 @@ t پەیڤ; رامان
  vermutlich; ب گومانا من
  vielleicht; بەلکی
 r werden + wohl ژی گومانە: Er **wird wohl** im Stau stehen. = دیارە د قەرەبالغیێ دایە.
+ref 7
 s Das Licht ist an. Sie müssen zu Hause sein. | چرا هەلە. ئەو ب راستی ل مالن.
 s Es könnte morgen schneien. | دبیت سوبەهی بەفر بباریت.
 w vermuten | گومانکرن | e:🤔

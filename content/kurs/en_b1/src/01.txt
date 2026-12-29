@@ -8,6 +8,7 @@ t بەری (Past Perfect); پاشی (Past Simple)
  She **had studied** hard.; She **passed** the exam.
  The {film~movie} **had started**.; We **missed** the beginning.
 r had + شێوازێ سێیێ بۆ هەمی کەسان ئێکە: I had seen، she had seen. کورت: I'**d** seen. نە: I **hadn't** seen.
+ref 1
 t پەیڤ; نموونە; رامان
  before; I had never flown before that day.; بەری وێ رۆژێ
  after; After he had eaten, he went out.; پشتی کو
@@ -45,6 +46,7 @@ t جۆر; نموونە; رامان
  پێدڤی (بێ فاریزە); The man who called is my uncle.; کیژ زەلام؟ یێ تەلەفۆن کری
  زێدە (ب فاریزە); My uncle, who lives in Duhok, called.; ناڤبەرەکە، دشێی ژێ ببەی
 r د رستا زێدە دا **that** ناهێت، و who / which نابیت بهێنە ژێبرن: My car, **which** is ten years old, still runs well.
+ref 2
 t پەیڤ; بۆ; نموونە
  who; کەسان; Avin, who is a nurse, helped us.
  which; تشتان; The book, which I bought in Erbil, is great.
@@ -87,6 +89,7 @@ t پرسیار; بەرسڤ
  Why are you so dirty?; I've been working in the garden.
  How many e-mails have you written?; I've written twenty.
 r know، be، have (هەبوون)، like د Continuous دا ناهێن: I**'ve known** her for years. (نە: I've been knowing)
+ref 1
 s It's been raining since this morning. | ژ سپێدێ وەرە باران دباریت.
 s You look tired. Have you been working too hard? | تو یێ ماندی دیار دکەی. تە زێدە کار کرییە؟
 s She's been looking for a job for months. | ئەڤە چەند هەیڤن ئەو ل کارەکی دگەڕیت.
@@ -175,6 +178,7 @@ t راستەوخۆ; ڤەگوهاستی
  "I **must** go."; She said she **had to** go.
 r کەس و دەم ژی دگوهۆڕن: my ➔ her، here ➔ there، today ➔ that day، tomorrow ➔ the next day، yesterday ➔ the day before.
 ! **say** و **tell**: She **said** (that) … (بێ کەس). She **told me** (that) … (ب کەس). نە: She said me ✗
+ref 3
 s He told me that he was moving to {Leeds~Denver}. | وی گۆتە من کو دێ چیتە {لیدزێ~دێنڤەرێ}.
 s They said they had already eaten. | وان گۆت کو وان هەر نوکە خواربوو.
 == کارێن گۆتنێ | Reporting verbs
@@ -221,6 +225,7 @@ t راستەوخۆ; ڤەگوهاستی
  "Are you married?"; They asked me **if** I was married.
  "Did you call?"; She asked **if** I had called.
 r رێزا رستا **ئاسایی** (کەس بەری کاری)، بێ do / does / did، و بێ نیشانا پرسیارێ: He asked where I **lived**. (نە: where did I live)
+ref 3
 == داخواز و فەرمان | Requests and orders
 t راستەوخۆ; ڤەگوهاستی
  "Please sit down."; She **asked me to sit** down.

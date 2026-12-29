@@ -22,6 +22,7 @@ t پەیڤ; کەنگی؟; نموونە
  before / after; بەری / پشتی; before lunch, after work
 r کلیلا ژبەرکرنێ: **at** خالەکا بچووکە (دەمژمێر)، **on** رۆژەکە، **in** پارچەیەکا مەزنە (هەیڤ، سال).
 ! دگەل today، tomorrow، this week و next Monday چ پەیڤ ناهێن: See you next Monday. نەبێژە on next Monday.
+ref 7
 == ڤەخواندن | Inviting friends
 s Let's go to the {cinema~movies}! | دا بچینە سینەمایێ!
 s Do you want to come to my party? | تە دڤێت بهێیە ئاهەنگا من؟
@@ -65,6 +66,7 @@ w on foot | ب پێیان | e:🚶
 s I go to work by bus. | ئەز ب پاسێ دچمە سەر کاری.
 s How do you get to school? – I walk. | تو چاوا دچیە قوتابخانێ؟ – ب پێیان.
 r by + ئامراز، بێ the: by bus، by car، by train. بەلێ: on foot.
+ref 7
 == ل باژێڕی | In the city
 w the bank | بانک | v:bank
 w the post office | پۆستە | v:stamp
@@ -267,6 +269,7 @@ s Can I sit here? | دشێم ل ڤێرێ روونم؟
 s Can you help me, please? | دشێی هاریکاریا من بکەی، ژ کەرەما خۆ؟
 s You can't park here. | تو نەشێی ل ڤێرێ ترومبێلێ راوەستینی. (قەدەغەیە)
 r Could you …? ژ Can you …? ب رێزترە: Could you help me, please?
+ref 8
 d
  Samad: What do you do {at the weekend~on the weekend}, Dilhin? | دووماهیا حەفتیێ تو چ دکەی، دلهین؟
  Dilhin: I love hiking. I go to the mountains with my sister. | ئەز گەلەک حەز ژ گەڕیانا چیای دکەم. دگەل خویشکا خۆ دچمە چیای.
@@ -321,6 +324,7 @@ s Nurses often have to work at night. | پەرستیار گەلەک جاران �
 s He has to wear a uniform. | دڤێت ئەو جلکێن کاری بکەتە بەر خۆ.
 s You don't have to come tomorrow. | پێدڤی ناکەت تو سوبەهی بهێی.
 ! don't have to = پێدڤی ناکەت (تو ئازادی). mustn't / can't = قەدەغەیە. جوداهی مەزنە!
+ref 8
 == دیدارا کاری | A job interview
 d
  Mrs{~.} Hill: Good morning. Please sit down. Tell me about yourself. | سپێدە باش. ژ کەرەما خۆ روونە. ل سەر خۆ بۆ من بێژە.
