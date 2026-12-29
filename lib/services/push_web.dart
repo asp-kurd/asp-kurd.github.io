@@ -130,6 +130,12 @@ void prepareHomeScreenHandoff(String code) {
   _setStart('$path?h=$code${k == null ? '' : '&k=$k'}');
 }
 
+/// «ئەز یێ نوومە» ل Safari هاتە هەلبژارتن ➔ د ئەپا سەر شاشێ دا دووبارە ناهێتە پرسیارکرن
+void prepareNewHome() {
+  final k = web.URL(web.window.location.href).searchParams.get('k');
+  _setStart('${web.window.location.pathname}?new=1${k == null ? '' : '&k=$k'}');
+}
+
 /// 📲 لینکێ دەستپێکێ یێ ئەپا سەر شاشێ (دگەل کۆدی).
 /// manifest دمینیت (ب start_url ـا نوو): بێی وێ iPhone نزانیت asp-poya.com ئەپە، و پشتی Google بارێن Safari دمینن.
 /// ئەگەر Safari ڤێ manifest نەخوینیت ➔ لینکێ نوکە ب کار دئینیت (وەکی بەرێ).

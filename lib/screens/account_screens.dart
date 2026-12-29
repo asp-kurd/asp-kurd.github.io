@@ -7,6 +7,7 @@ import '../services/app_settings.dart' show Books;
 import '../services/backend.dart';
 import '../services/rewards_service.dart';
 import '../services/progress_service.dart';
+import 'install_gate.dart' show installGateNeeded;
 import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart';
 import '../royal.dart';
 import '../ui.dart';
@@ -489,7 +490,7 @@ class _SetupScreenState extends State<SetupScreen> {
     super.initState();
     // 📲 iPhone: دا ئەپا سەر شاشێ هەمان ئیمەیلێ بزانیت
     if (_ios && !isStandalone) {
-      unawaited(Backend.instance.handoffCode().then((c) {
+      unawaited(Backend.instance.handoffCode(install: true).then((c) {
         if (c != null) prepareHomeScreenHandoff(c);
       }).catchError((_) {}));
     }
@@ -703,7 +704,7 @@ class _LoginScreenState extends State<LoginScreen> {
     if (err == null || err == Backend.noProfile) await Books.refresh(); // 🛒 کتێبێن کڕی
     if (err == Backend.noProfile) {
       if (!mounted) return;
-      Navigator.pushAndRemoveUntil(context, MaterialPageRoute(builder: (_) => RegisterScreen(next: widget.next)), (_) => false);
+      Navigator.pushAndRemoveUntil(context, MaterialPageRoute(builder: (_) => installGateNeeded ? widget.next : RegisterScreen(next: widget.next)), (_) => false);
       return;
     }
     if (err == null) {
@@ -720,7 +721,7 @@ class _LoginScreenState extends State<LoginScreen> {
     }
     Navigator.pushAndRemoveUntil(
       context,
-      MaterialPageRoute(builder: (_) => SetupScreen.needed() ? SetupScreen(next: widget.next) : widget.next),
+      MaterialPageRoute(builder: (_) => !installGateNeeded && SetupScreen.needed() ? SetupScreen(next: widget.next) : widget.next),
       (_) => false,
     );
   }
@@ -751,7 +752,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 MaterialPageRoute(
                     builder: (_) => !b.registered
                         ? RegisterScreen(next: widget.next)
-                        : (SetupScreen.needed() ? SetupScreen(next: widget.next) : widget.next)),
+                        : (!installGateNeeded && SetupScreen.needed() ? SetupScreen(next: widget.next) : widget.next)),
                 (_) => false,
               );
             },

@@ -10,7 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../config.dart';
 import 'app_settings.dart' show Books;
-import 'push_stub.dart' if (dart.library.js_interop) 'push_web.dart' show openUrl, oauthOverlay;
+import 'push_stub.dart' if (dart.library.js_interop) 'push_web.dart' show openUrl, oauthOverlay, platformKind, isStandalone;
 
 /// پەیوەندی دگەل Supabase (REST + Auth) — بێ پاکێجێن زێدە.
 /// - فێرخواز: هەژمارا بێناڤ (anonymous) + پرۆفایل (ناڤ، تەمەن، جه)
@@ -248,11 +248,32 @@ class Backend extends ChangeNotifier {
         return null;
       }
       final j = jsonDecode(r.body) as Map<String, dynamic>;
+      await _mintHand('id_token', {'provider': 'google', 'id_token': q['id_token'], 'nonce': n[1]});
       return {'access_token': '${j['access_token']}', 'refresh_token': '${j['refresh_token']}', 'expires_in': '${j['expires_in'] ?? 3600}'};
     } catch (_) {
       oauthError = 'ئینتەرنێت لاوازە. جارەکا دی تاقی بکە.';
       return null;
     }
+  }
+
+  /// 📲 iPhone/Safari: چوونا ژوور یا دووێ یا جودا بۆ ئەپا سەر شاشێ ➔ ئەپ ب هەژمارێ ڤە ڤەدبیت (بێ Google، بێ بارێن Safari).
+  /// کۆد ئێک جار کار دکەت و پشتی ٢٤ دەمژمێران ناهێتە دان.
+  Future<void> _mintHand(String grant, Map<String, dynamic> body) async {
+    if (platformKind != 'ios' || isStandalone) return;
+    try {
+      final r = await http
+          .post(Uri.parse('$_base/auth/v1/token?grant_type=$grant'),
+              headers: {'apikey': AppConfig.supabaseAnonKey, 'Content-Type': 'application/json'}, body: jsonEncode(body))
+          .timeout(const Duration(seconds: 10));
+      final t = r.statusCode == 200 ? (jsonDecode(r.body) as Map<String, dynamic>)['refresh_token'] : null;
+      if (t is String && t.isNotEmpty) await _p.setString('sb_hand', '${DateTime.now().millisecondsSinceEpoch} $t');
+    } catch (_) {}
+  }
+
+  String? get _hand {
+    final h = (_p.getString('sb_hand') ?? '').split(' ');
+    if (h.length != 2) return null;
+    return DateTime.now().millisecondsSinceEpoch - (int.tryParse(h[0]) ?? 0) < 86400000 ? h[1] : null;
   }
 
   /// 🔐 دەستپێکرنا Google/Facebook. هەژمارا ب ناڤ تنێ ➔ گرێدان (پێشکەفتن دمینیت)
@@ -452,9 +473,11 @@ class Backend extends ChangeNotifier {
   // ───────── 📲 دەربازکرنا هەژمارێ بۆ ئەپا سەر شاشێ (iPhone) ─────────
 
   /// کۆدەک بۆ لینکێ ئەپا سەر شاشێ. هەژمارێن ب ناڤ تنێ ئیمەیل/پاسۆردەکێ ڤەشارتی وەردگرن (ب خۆ).
-  Future<String?> handoffCode() async {
-    if (!enabled || !registered || isAdmin || userId == null) return null;
+  Future<String?> handoffCode({bool install = false}) async {
+    if (!enabled || isAdmin || userId == null) return null;
     String enc(String v) => base64Url.encode(utf8.encode(v)).replaceAll('=', '');
+    if (install && _hand != null) return 'r${enc('$_hand\n${provider ?? ''}\n${email ?? ''}')}';
+    if (!registered) return null;
     if (provider != null) return 'o${enc(provider!)}';
     if (hasEmail) return 'e${enc(email!)}';
     var em = _p.getString('sb_gem'), pw = _p.getString('sb_gpw');
@@ -488,6 +511,7 @@ class Backend extends ChangeNotifier {
       final body = dec(code.substring(1));
       if (code[0] == 'e') return 'email:$body';
       if (code[0] == 'o') return 'oauth:$body';
+      if (code[0] == 'r') return _handLogin(body.split('\n'));
       if (code[0] != 'g') return 'bad';
       final parts = body.split('\n');
       if (parts.length != 2) return 'bad';
@@ -511,6 +535,28 @@ class Backend extends ChangeNotifier {
     }
   }
 
+  Future<String?> _handLogin(List<String> x) async {
+    if (x.length != 3 || userId != null) return 'bad';
+    final r = await http.post(Uri.parse('$_base/auth/v1/token?grant_type=refresh_token'),
+        headers: {'apikey': AppConfig.supabaseAnonKey, 'Content-Type': 'application/json'}, body: jsonEncode({'refresh_token': x[0]}));
+    if (r.statusCode != 200) return x[1].isEmpty ? 'email:${x[2]}' : 'oauth:${x[1]}';
+    isAdmin = false;
+    await _p.setBool('sb_admin', false);
+    final j = jsonDecode(r.body) as Map<String, dynamic>;
+    _saveSession(j);
+    if (x[2].isNotEmpty) await _p.setString('sb_email', x[2]);
+    if (x[1].isNotEmpty) await _p.setString('sb_provider', x[1]);
+    final m = ((j['user'] as Map?)?['user_metadata'] as Map?) ?? const {};
+    final nm = m['full_name'] ?? m['name'];
+    if (nm is String) await _p.setString('sb_oname', nm);
+    await _loadProfile();
+    if (profile == null) return 'new'; // هێشتا ناڤ نەنڤیسییە ➔ RegisterScreen
+    unawaited(track(open: true));
+    unawaited(loadMessages());
+    notifyListeners();
+    return null;
+  }
+
   /// هەژمار هەیە، بەلێ ناڤ و زانیاریێن وێ هێشتا نەهاتینە نڤیسین (بۆ نموونە: کڕیارێ کتێبێ جارا ئێکێ) ➔ RegisterScreen
   static const noProfile = 'no_profile';
 
@@ -530,6 +576,7 @@ class Backend extends ChangeNotifier {
       await _p.setBool('sb_admin', false);
       _saveSession(jsonDecode(r.body) as Map<String, dynamic>);
       await _p.setString('sb_email', email.trim().toLowerCase());
+      await _mintHand('password', {'email': email.trim().toLowerCase(), 'password': password});
       for (final k in const ['sb_gem', 'sb_gpw', 'sb_provider', 'sb_oname', 'sb_profile']) {
         await _p.remove(k);
       }
