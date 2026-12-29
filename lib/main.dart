@@ -243,6 +243,8 @@ class ZimanProApp extends StatelessWidget {
               future: Kurs.load(),
               builder: (_, s) => Kurs.lessons.isEmpty ? const SizedBox() : KursTeacherScreen(lesson: Kurs.find(r.$2)!, onQuiz: () {}));
         }(),
+      'reopen' => ReopenScreen(next: () => const HomeScreen(), force: true),
+      'setup' => const SetupScreen(next: HomeScreen()),
       'exam40' => () {
           Kurs.book = Kurs.parse(Uri.base.queryParameters['n'] ?? '40')!.$1;
           return FutureBuilder<void>(
@@ -538,6 +540,8 @@ class ZimanProApp extends StatelessWidget {
   }
 
   static Widget _start() =>
+      // 🧭 iPhone: پشتی Google بارێن Safari ماینە ➔ جارەکێ بگرە و ژ ئایکۆنێ ڤەکە
+      (Backend.instance.oauthReturned && barsVisible ? ReopenScreen(next: _start) : null) ??
       // 📲 بەری هەر تشتەکی: ئەپ ل سەر شاشێ (Home Screen)
       // 🛒 کڕیارێ کتێبێ: ئەپ نە فەرە، د براوزەری دا ژی کتێبا خۆ دخوینیت
       (installGateNeeded ? (Backend.instance.registered && Books.any ? const KursScreen(home: true) : const InstallGateScreen()) : null) ??

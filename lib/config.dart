@@ -7,5 +7,9 @@ class AppConfig {
   /// کلیلا گشتی یا Web Push (VAPID). کلیلا تایبەت د داتابەیسێ دایە (app_secrets).
   static const vapidPublicKey = 'BKA7MxlgyAAeqpH2XfLsbFtw2qRCdqwJB0InMLm3i8o8Kcux8O55-G5N9dHO8x5GwZA0ewGzia18f8yqWd6yERo';
 
+  /// 🟢 Google: Client ID (ئاشکەرایە). ڤالا ➔ رێکا کەڤن ب رێیا سێرڤەری.
+  /// پێدڤی: https://asp-poya.com/ د «Authorized redirect URIs» دا بیت.
+  static const googleClientId = '';
+
   static bool get backendEnabled => supabaseUrl.isNotEmpty && supabaseAnonKey.isNotEmpty;
 }

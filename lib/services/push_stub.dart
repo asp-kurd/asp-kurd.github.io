@@ -24,6 +24,7 @@ Future<String> scanBook(Map<String, String> labels) async => 'manual';
 void carryToHomeScreen(String k) {}
 void openExternal(String url) {}
 bool get oauthOverlay => false;
+bool get barsVisible => false;
 bool get inAppBrowser => false;
 bool get iosNonSafari => false;
 Future<void> copyText(String t) async {}

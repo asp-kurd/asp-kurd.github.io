@@ -81,7 +81,7 @@ i.write_text(s, encoding="utf-8")
 s = i.read_text(encoding="utf-8")
 if "__aspOAuth" not in s:
     js = ("<script>(function(){try{var h=location.hash||'';"
-          "if(h.indexOf('access_token=')>-1||h.indexOf('error_description=')>-1){"
+          "if(h.indexOf('access_token=')>-1||h.indexOf('id_token=')>-1||h.indexOf('#error=')===0||h.indexOf('error_description=')>-1){"
           "localStorage.setItem('flutter.oauth_hash',JSON.stringify(h.substring(1)));"
           "history.replaceState(null,'',location.pathname+location.search);"
           "var sa=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;"

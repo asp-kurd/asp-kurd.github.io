@@ -428,7 +428,7 @@ class _NotifyCardState extends State<NotifyCard> {
                       await Backend.instance.savePushSubscription(sub);
                       msg = '✅ ڤەبوو!';
                     } else {
-                      msg = 'ل iPhone: ئێکەم ئەپی بکە سەر Home Screen، پاشی ژ وێرێ ڤەکە.';
+                      msg = pushHelp();
                     }
                   } catch (e) {
                     msg = 'سەرنەکەفت: $e';
@@ -440,6 +440,19 @@ class _NotifyCardState extends State<NotifyCard> {
       ]),
     );
   }
+}
+
+/// 🔔 دەستووری نەهات: ب گۆتنا ساناهی چ بکەت
+String pushHelp() {
+  final ios = platformKind == 'ios';
+  if (barsVisible) return 'ئەپێ ب تەمامی بگرە و ژ ئایکۆنا سەر شاشێ ڤەکە، پاشی ژ «پرۆفایل» ئاگەهداریان ڤەکە.';
+  if (ios && !isStandalone) return 'ل iPhone: ئێکەم ئەپی بکە سەر Home Screen، پاشی ژ وێرێ ڤەکە.';
+  if (pushPermission == 'denied') {
+    return ios
+        ? 'مۆبایلێ رێ نەدا. بچە: Settings ➔ Notifications ➔ ASP ➔ «Allow Notifications» ڤەکە.'
+        : 'مۆبایلێ رێ نەدا. د رێکخستنێن براوزەری دا ئاگەهداریێن asp-poya.com ڤەکە.';
+  }
+  return 'باشە، کێشە نینە. هەر دەمێ تە ڤیا، ژ «پرۆفایل» ڤەکە.';
 }
 
 // ───────────────────────── 📲🔔 ئامادەکرنا مۆبایلێ ─────────────────────────
@@ -454,8 +467,9 @@ class SetupScreen extends StatefulWidget {
   static bool needed() {
     final b = Backend.instance;
     if (!b.enabled || !b.registered || b.isAdmin) return false;
+    if (barsVisible) return false; // د ڤێ پەنجەرێ دا iPhone دەستووریێ نادەت ➔ جارا بهێت
     if (!pushSupported) return !isStandalone && platformKind != 'other' && !b.flag('asked_install');
-    return pushPermission == 'default' && (isStandalone || platformKind == 'android') && !b.flag('asked_push_${isStandalone ? 'app' : 'web'}');
+    return pushPermission == 'default' && (isStandalone || platformKind == 'android') && !b.flag('asked_push_${isStandalone ? 'app2' : 'web'}');
   }
 
   @override
@@ -492,7 +506,7 @@ class _SetupScreenState extends State<SetupScreen> {
 
   void _done() {
     Backend.instance.setFlag('asked_install');
-    Backend.instance.setFlag('asked_push_${isStandalone ? 'app' : 'web'}');
+    Backend.instance.setFlag('asked_push_${isStandalone ? 'app2' : 'web'}');
     Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => widget.next));
   }
 
@@ -518,7 +532,7 @@ class _SetupScreenState extends State<SetupScreen> {
         _afterPush();
         return;
       }
-      note = 'دەستووری نەهاتە دان. دشێی پاشی ژ پرۆفایلێ ڤەکەی.';
+      note = pushHelp();
     } catch (e) {
       note = 'سەرنەکەفت: $e';
     }

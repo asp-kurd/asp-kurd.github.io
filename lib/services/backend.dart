@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter/foundation.dart';
+import 'package:crypto/crypto.dart' show sha256;
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -59,6 +60,9 @@ class Backend extends ChangeNotifier {
 
   /// ناڤێ ژ Google/Facebook (بۆ پڕکرنا فۆرمێ)
   String? get oauthName => _p.getString('sb_oname');
+
+  /// تازە ژ Google/Facebook زڤڕی (بۆ شاشا «ئەپێ جارەکێ بگرە» ل iPhone)
+  bool oauthReturned = false;
 
   bool get oauthPending => _p.getString('oauth_pending') != null;
 
@@ -138,9 +142,15 @@ class Backend extends ChangeNotifier {
   /// #access_token=…&refresh_token=… ➔ هەژمار
   Future<void> _consumeOAuth(String frag) async {
     await _p.remove('oauth_pending');
-    final q = Uri.splitQueryString(frag);
+    var q = Uri.splitQueryString(frag);
+    if (q['id_token'] != null) {
+      final r = await _googleToken(q);
+      if (r == null) return;
+      q = r;
+    }
     if (q['access_token'] == null) {
       final d = q['error_description'] ?? q['error'] ?? 'error';
+      if (d == 'access_denied') return; // کەسی «لغو» کر
       oauthError = d.contains('already') || d.contains('identity_already_exists')
           ? 'ئەڤ هەژمارا Google/Facebook ب هەژمارەکا دی یا ASP ڤە گرێدایە. «چوونا ژوور» ب کار بینە یان ئێکا دی هەلبژێرە.'
           : 'چوونا ژوور سەرنەکەفت: $d';
@@ -191,6 +201,54 @@ class Backend extends ChangeNotifier {
     await _p.remove('sb_gem');
     await _p.remove('sb_gpw');
     await _p.remove('sb_guest_since');
+    oauthReturned = true;
+  }
+
+  /// 🟢 Google ئێکسەر بۆ asp-poya.com دزڤڕیت ➔ د لاپەڕێ Google دا ناڤێ asp-poya.com دیار دبیت (نە supabase.co)
+  Future<String> _googleUrl({required bool link}) async {
+    final rnd = Random.secure();
+    String tok() => base64Url.encode(List.generate(24, (_) => rnd.nextInt(256))).replaceAll('=', '');
+    final nonce = tok(), state = '${link ? 'l' : 's'}${tok()}';
+    await _p.setString('oauth_nonce', '$state $nonce');
+    return Uri.https('accounts.google.com', '/o/oauth2/v2/auth', {
+      'client_id': AppConfig.googleClientId,
+      'redirect_uri': '${Uri.base.origin}/',
+      'response_type': 'id_token',
+      'scope': 'openid email profile',
+      'nonce': '${sha256.convert(utf8.encode(nonce))}',
+      'state': state,
+      'prompt': 'select_account',
+    }).toString();
+  }
+
+  /// #id_token=… (Google) ➔ هەژمارا ASP. null ➔ خەلەتی د [oauthError] دا
+  Future<Map<String, String>?> _googleToken(Map<String, String> q) async {
+    final n = (_p.getString('oauth_nonce') ?? '').split(' ');
+    await _p.remove('oauth_nonce');
+    if (n.length != 2 || q['state'] != n[0]) {
+      oauthError = 'چوونا ژوور تەمام نەبوو. جارەکا دی تاقی بکە.';
+      return null;
+    }
+    final link = n[0].startsWith('l') && userId != null;
+    try {
+      if (link) await _ensureToken();
+      final r = await http
+          .post(Uri.parse('$_base/auth/v1/token?grant_type=id_token'),
+              headers: link ? _h : {'apikey': AppConfig.supabaseAnonKey, 'Content-Type': 'application/json'},
+              body: jsonEncode({'provider': 'google', 'id_token': q['id_token'], 'nonce': n[1], if (link) 'link_identity': true}))
+          .timeout(const Duration(seconds: 15));
+      if (r.statusCode != 200) {
+        oauthError = link && r.body.contains('already')
+            ? 'ئەڤ هەژمارا Google ب هەژمارەکا دی یا ASP ڤە گرێدایە. «چوونا ژوور» ب کار بینە یان ئێکا دی هەلبژێرە.'
+            : authError(r.body);
+        return null;
+      }
+      final j = jsonDecode(r.body) as Map<String, dynamic>;
+      return {'access_token': '${j['access_token']}', 'refresh_token': '${j['refresh_token']}', 'expires_in': '${j['expires_in'] ?? 3600}'};
+    } catch (_) {
+      oauthError = 'ئینتەرنێت لاوازە. جارەکا دی تاقی بکە.';
+      return null;
+    }
   }
 
   /// 🔐 دەستپێکرنا Google/Facebook. هەژمارا ب ناڤ تنێ ➔ گرێدان (پێشکەفتن دمینیت)
@@ -201,7 +259,9 @@ class Backend extends ChangeNotifier {
     try {
       String url;
       final link = !signInOnly && userId != null && !isAdmin && registered && !hasEmail;
-      if (link) {
+      if (provider == 'google' && AppConfig.googleClientId.isNotEmpty) {
+        url = await _googleUrl(link: link);
+      } else if (link) {
         await _ensureToken();
         final r = await http.get(
             Uri.parse('$_base/auth/v1/user/identities/authorize?provider=$provider&redirect_to=$back&skip_http_redirect=true'),
