@@ -539,6 +539,13 @@ class ZimanProApp extends StatelessWidget {
     return kursPage(r.$2, exit: (_) => _start(), quiz: Kurs.wantsQuiz(Uri.base.queryParameters['b']));
   }
 
+  /// 🧪 تاقیکرنا رێکا نوو یا Google (?gd=1)، و ئەنجام پشتی زڤڕینێ
+  static Widget? _googleTest() {
+    final b = Backend.instance, back = b.googleTest && (b.oauthReturned || b.oauthError != null);
+    if (Uri.base.queryParameters['gd'] != '1' && !back) return null;
+    return GoogleTestScreen(done: back && b.oauthReturned, error: back ? b.oauthError : null, next: _start);
+  }
+
   static Widget _start() =>
       // 🧭 iPhone: پشتی Google بارێن Safari ماینە ➔ جارەکێ بگرە و ژ ئایکۆنێ ڤەکە
       (Backend.instance.oauthReturned && barsVisible ? ReopenScreen(next: _start) : null) ??
@@ -565,7 +572,7 @@ class ZimanProApp extends StatelessWidget {
       navigatorObservers: [RouteCounter.instance],
       scrollBehavior: const AspScroll(),
       builder: (context, child) => WideShell(child: child ?? const SizedBox.shrink()), // 🖥️ شاشەیێن مەزن
-      home: (adminMode ? const AdminEntry() : null) ?? _demo() ?? _bookLink() ?? _start(),
+      home: (adminMode ? const AdminEntry() : null) ?? _demo() ?? _googleTest() ?? _bookLink() ?? _start(),
       ),
     );
   }

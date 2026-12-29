@@ -1,62 +1,21 @@
 [
  [
-  "r1",
+  "t1",
+  "gd=1",
+  [
+   [
+    "wait",
+    5
+   ],
+   [
+    "shot",
+    "a"
+   ]
+  ]
+ ],
+ [
+  "t2",
   "demo=reopen&quiet=1&theme=dark",
-  [
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "r2",
-  "demo=reopen&quiet=1&theme=light",
-  [
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ],
-   [
-    "click",
-    195,
-    760
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "b"
-   ]
-  ]
- ],
- [
-  "r3",
-  "demo=setup&quiet=1&theme=dark",
-  [
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "r4",
-  "demo=home&reg=1&theme=dark&quiet=1",
   [
    [
     "wait",

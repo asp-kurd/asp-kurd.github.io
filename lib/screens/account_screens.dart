@@ -1159,3 +1159,48 @@ String aspHandle(String fullName) {
   final first = fullName.trim().split(RegExp(r'\s+')).firstOrNull ?? '';
   return first.isEmpty ? 'ASP' : '$first ASP';
 }
+
+/// 🧪 asp-poya.com/?gd=1 — Google ب ناڤێ asp-poya.com (بەری کو بۆ هەمییان بهێتە ڤەکرن)
+class GoogleTestScreen extends StatefulWidget {
+  final bool done;
+  final String? error;
+  final Widget Function() next;
+  const GoogleTestScreen({super.key, required this.done, this.error, required this.next});
+  @override
+  State<GoogleTestScreen> createState() => _GoogleTestScreenState();
+}
+
+class _GoogleTestScreenState extends State<GoogleTestScreen> {
+  @override
+  void initState() {
+    super.initState();
+    Backend.instance.setGoogleTest(!widget.done && widget.error == null);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final d = widget.done, e = widget.error;
+    return Directionality(
+      textDirection: TextDirection.rtl,
+      child: Scaffold(
+        body: SafeArea(
+          child: ListView(padding: const EdgeInsets.all(24), children: [
+            const SizedBox(height: 40),
+            Center(child: EmojiPic(d ? '✅' : e != null ? '❌' : '🔐', size: 92)),
+            const SizedBox(height: 16),
+            Text(d ? 'کار دکەت!' : e != null ? 'کار نەکر' : 'تاقیکرنا Google',
+                textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Sarchia', fontSize: 28, fontWeight: FontWeight.bold)),
+            const SizedBox(height: 10),
+            Text(d ? 'تو ب Google چوویە ژوور.' : e ?? 'ل دوگمێ بدە. د لاپەڕێ Google دا دڤێت asp-poya.com دیار بیت.',
+                textAlign: TextAlign.center, style: TextStyle(fontSize: 17, height: 1.7, color: AppColors.fg70)),
+            const SizedBox(height: 28),
+            if (d || e != null)
+              BigButton(label: 'بەردەوام بە', onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => widget.next())))
+            else
+              const SocialButtons(signInOnly: true),
+          ]),
+        ),
+      ),
+    );
+  }
+}

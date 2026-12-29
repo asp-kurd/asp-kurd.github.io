@@ -61,6 +61,10 @@ class Backend extends ChangeNotifier {
   /// ناڤێ ژ Google/Facebook (بۆ پڕکرنا فۆرمێ)
   String? get oauthName => _p.getString('sb_oname');
 
+  /// 🧪 asp-poya.com/?gd=1: رێکا نوو یا Google بتنێ ل سەر ڤێ مۆبایلێ تاقی بکە
+  bool get googleTest => _p.getBool('gtest') ?? false;
+  Future<void> setGoogleTest(bool v) => v ? _p.setBool('gtest', true) : _p.remove('gtest');
+
   /// تازە ژ Google/Facebook زڤڕی (بۆ شاشا «ئەپێ جارەکێ بگرە» ل iPhone)
   bool oauthReturned = false;
 
@@ -259,7 +263,7 @@ class Backend extends ChangeNotifier {
     try {
       String url;
       final link = !signInOnly && userId != null && !isAdmin && registered && !hasEmail;
-      if (provider == 'google' && AppConfig.googleClientId.isNotEmpty) {
+      if (provider == 'google' && (AppConfig.googleDirect || googleTest)) {
         url = await _googleUrl(link: link);
       } else if (link) {
         await _ensureToken();
