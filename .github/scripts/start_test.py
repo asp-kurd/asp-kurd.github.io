@@ -59,7 +59,7 @@ def handoff(b, dev):
         cx = b.new_context(**dev); cx.route(re.compile("supabase\\.co"), srv)
         cx.route(re.compile("accounts\\.google"), lambda r: (calls.append(("GOOGLE", "")), r.abort()))
         cx.add_init_script("if(location.hash.indexOf('id_token')>0)localStorage.setItem('flutter.oauth_nonce',JSON.stringify('sST NN'))")
-        pg = cx.new_page(); pg.goto(U + "#id_token=IDT&state=sST", timeout=60000); time.sleep(12)
+        pg = cx.new_page(); pg.goto(U + "#id_token=IDT&state=sST", timeout=60000); pg.wait_for_timeout(14000)
         m = pg.evaluate("(document.querySelector('link[rel=manifest]')||{}).href||''"); st = ""
         if m.startswith("data:"): st = json.loads(unquote(m.split(",", 1)[1]))["start_url"]
         tag = "have" if have else "new"; pg.screenshot(path=f"{out}/hand_{tag}_safari.png"); safari = list(calls); calls.clear(); cx.close()
@@ -67,7 +67,7 @@ def handoff(b, dev):
         cx = b.new_context(**dev); cx.route(re.compile("supabase\\.co"), srv)
         cx.route(re.compile("accounts\\.google"), lambda r: (calls.append(("GOOGLE", "")), r.abort()))
         cx.add_init_script("Object.defineProperty(navigator,'standalone',{value:true})")
-        pg = cx.new_page(); pg.goto(st or U, timeout=60000); time.sleep(12); pg.screenshot(path=f"{out}/hand_{tag}_app.png")
+        pg = cx.new_page(); pg.goto(st or U, timeout=60000); pg.wait_for_timeout(14000); pg.screenshot(path=f"{out}/hand_{tag}_app.png")
         us = pg.evaluate("localStorage.getItem('flutter.sb_user')"); cx.close()
         log.append(f"HANDOFF {tag}: start_code={'h=r' in st} safari={safari} app={calls} same_account={us == json.dumps(uid)}")
 with sync_playwright() as p:
