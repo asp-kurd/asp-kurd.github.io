@@ -4,9 +4,12 @@
 //   وەشانەکا نوو هەبیت ➔ یا کەڤن دهێتە ژێبرن؛ updater ئێکسەر یا نوو بار دکەت (و ئەگەر نەشیا: جارا بهێت)
 // - Supabase و مالپەڕێن دی: دەست لێ نادەین
 const V = 'asp-v1';
-// دەنگ: ناڤ = hash ـا نڤیسینێ. دەمێ دەنگەکێ نوو (کەسەکێ دی) دهێت، ناڤ وەکی خۆ دمینیت ➔ دڤێت کاش بهێتە گوهۆڕین،
-// ئەگەر نە دەنگێن کەڤن ل سەر مۆبایلان دمینن. post_build_web.py ژمارا وەشانا دەنگی ل جهێ v2 دادنێت.
-const MEDIA = 'asp-media-v2';
+// دەنگ: ئێک جار دهێنە داگرتن و ل سەر مۆبایلێ دمینن. ناڤێ کاشی چ جاران ناهێتە گوهۆڕین (ئەگەر نە هەمی دەنگ دووبارە بار دبن).
+// دەمێ دەنگێ فۆلدەرەکێ (de، en_m، …) دهێتە گوهۆڕین، .version ـا وی دهێتە گوهۆڕین ➔ بتنێ ئەو فۆلدەر دهێتە ژێبرن (freshVoices).
+const MEDIA = 'asp-media-92db5e95';
+const VOICES = {}; // post_build_web.py تژی دکەت: {"de":"5-st3", …}
+const VOICES_0 = '5-st3'; // وەشانا وان دەنگێن کو بەری ڤێ گوهۆڕینێ ل سەر مۆبایلان بوون
+const VOICES_KEY = '/__voices';
 const PICS = 'asp-pics-v1'; // وێنە (دبیت بهێنە گوهۆڕین ➔ ل پشتێ نوو دبن)
 const SHELL = 'asp-shell-v2'; // index.html, main.dart.js, JSON …
 const META = 'asp-meta-v1'; // ناسناما وەشانێ
@@ -17,9 +20,28 @@ self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
     const keep = [MEDIA, PICS, SHELL, META];
     for (const k of await caches.keys()) if (!keep.includes(k)) await caches.delete(k);
+    await freshVoices().catch(() => {});
     await self.clients.claim();
   })());
 });
+
+// 🔊 بتنێ دەنگێن فۆلدەرێن گوهۆڕی ژێببە؛ یێن دی دمینن
+async function freshVoices() {
+  const names = Object.keys(VOICES);
+  if (!names.length) return;
+  const c = await caches.open(MEDIA);
+  const saved = await c.match(VOICES_KEY);
+  const old = saved ? await saved.json() : null;
+  const was = (f) => (old ? old[f] : f === 'ku' ? '4-clean' : VOICES_0);
+  const changed = names.filter((f) => was(f) && was(f) !== VOICES[f]);
+  if (changed.length) {
+    for (const k of await c.keys()) {
+      const m = /\/assets\/tts\/([^/]+)\//.exec(new URL(k.url).pathname);
+      if (m && changed.includes(m[1])) await c.delete(k);
+    }
+  }
+  await c.put(VOICES_KEY, new Response(JSON.stringify(VOICES)));
+}
 
 function kind(url) {
   const p = url.pathname;
@@ -43,7 +65,7 @@ function kind(url) {
 }
 
 async function trim(cache) {
-  const keys = await cache.keys();
+  const keys = (await cache.keys()).filter((k) => !k.url.endsWith(VOICES_KEY));
   if (keys.length > MAX_MEDIA) for (const k of keys.slice(0, keys.length - MAX_MEDIA + 300)) await cache.delete(k);
 }
 
