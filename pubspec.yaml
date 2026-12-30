@@ -24,6 +24,7 @@ dependencies:
   flutter_tts: ^4.2.0
   # پەیوەندی ب سێرڤەرێ کلۆنکرنا دەنگی (voice_lab/server.py)
   http: ^1.2.2
+  crypto: ^3.0.3
   # هنارتنا نموونەیا دەنگێ تە (بۆ Colab / Telegram / ...)
   share_plus: ^10.1.0
   # هەلبژارتنا voice_pack.zip ژ مۆبایلێ (بێ پێدڤی ب کۆمپیوتەری)

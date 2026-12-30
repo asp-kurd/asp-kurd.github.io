@@ -3,7 +3,9 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart';
+import '../services/backend.dart';
 import '../ui.dart';
+import 'account_screens.dart' show LoginScreen;
 
 /// 📲 بەری هەر تشتەکی: ئەپ دڤێت ل سەر شاشێ (Home Screen) بیت.
 /// iPhone: Safari ➔ Share ➔ Add to Home Screen · Android: دامەزراندن
@@ -187,6 +189,17 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
       s = s.replaceAll('{${e.key}}', e.value);
     }
     return s;
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    if (platformKind != 'ios' || isStandalone) return;
+    // 📲 ئەپا سەر شاشێ دێ ب هەمان هەژمارێ ڤەبیت (یان: «ئەز یێ نوومە»)
+    Backend.instance.handoffCode(install: true).then((x) {
+      if (x != null) prepareHomeScreenHandoff(x);
+      if (x == null && WelcomeScreen.passed) prepareNewHome();
+    }).catchError((_) {});
   }
 
   @override
@@ -419,6 +432,123 @@ class OAuthDoneScreen extends StatelessWidget {
       );
 }
 
+
+/// 👋 ئێکەم شاشە: «ئەز یێ نوومە» یان «هەژمارا من هەیە» (بەری دانانا سەر شاشێ).
+/// iPhone: چوونا ژوور ل Safari دهێتە کرن ➔ پاشی ئەپا سەر شاشێ ئێکسەر ب هەژمارێ ڤە ڤەدبیت.
+class WelcomeScreen extends StatelessWidget {
+  final Widget Function() next;
+  const WelcomeScreen({super.key, required this.next});
+
+  static bool passed = Uri.base.queryParameters['new'] == '1';
+
+  /// براوزەرێن ناڤ ئەپان: پێشی دڤێت ل Safari/Chrome ڤەببیت
+  static bool get needed {
+    final b = Backend.instance;
+    return !passed && b.enabled && !b.registered && !b.isAdmin && b.userId == null && !(installGateNeeded && (inAppBrowser || iosNonSafari));
+  }
+
+  void _new(BuildContext c) {
+    passed = true;
+    Navigator.pushReplacement(c, MaterialPageRoute(builder: (_) => next()));
+  }
+
+  @override
+  Widget build(BuildContext context) => Directionality(
+        textDirection: TextDirection.rtl,
+        child: Scaffold(
+          body: SafeArea(
+            child: Center(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(24, 24, 24, 24),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                  Center(child: Image.asset('assets/brand/logo.png', width: 148, height: 148)),
+                  const SizedBox(height: 22),
+                  const Text('ب خێر بێی بۆ ASP',
+                      textAlign: TextAlign.center, style: TextStyle(fontFamily: 'Sarchia', fontSize: 32, fontWeight: FontWeight.bold)),
+                  const SizedBox(height: 6),
+                  Text('ئەلمانی و ئینگلیزی ب زمانێ خۆ فێر ببە',
+                      textAlign: TextAlign.center, style: TextStyle(fontSize: 17, height: 1.6, color: AppColors.fg70)),
+                  const SizedBox(height: 44),
+                  BigButton(label: 'ئەز یێ نوومە', onPressed: () => _new(context)),
+                  const SizedBox(height: 14),
+                  BigButton(
+                    label: 'هەژمارا من هەیە',
+                    color: AppColors.blue,
+                    onPressed: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (_) => LoginScreen(next: Builder(builder: (_) {
+                                  passed = true;
+                                  return next();
+                                })))),
+                  ),
+                  const SizedBox(height: 18),
+                  Text('ئەگەر تو بەرێ ب Google یان ئیمەیلێ هاتبی، ل «هەژمارا من هەیە» بدە. هەمی پێشکەفتنا تە دزڤڕیت.',
+                      textAlign: TextAlign.center, style: TextStyle(fontSize: 14.5, height: 1.7, color: AppColors.fg54)),
+                ]),
+              ),
+            ),
+          ),
+        ),
+      );
+}
+
+/// 🧭 iPhone: پشتی چوونا ژوور ب Google، بارێن Safari ل سەر و بن دمینن هەتا ئەپ جارەکێ دهێتە گرتن.
+/// هەژمار یا پاشەکەفتکرییە؛ بتنێ پێدڤییە ئەپ ژ ئایکۆنێ بهێتە ڤەکرن.
+class ReopenScreen extends StatelessWidget {
+  final Widget Function() next;
+  final bool force; // بۆ تاقیکرنێ
+  const ReopenScreen({super.key, required this.next, this.force = false});
+
+  void _go(BuildContext c) => Navigator.pushReplacement(c, MaterialPageRoute(builder: (_) => next()));
+
+  @override
+  Widget build(BuildContext context) {
+    MediaQuery.sizeOf(context); // بارێن Safari ب خۆ چوون ➔ ئێکسەر بەردەوام بە
+    if (!force && !barsVisible) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (context.mounted) _go(context);
+      });
+    }
+    Widget row(String n, IconData i, String t) => Container(
+          margin: const EdgeInsets.only(bottom: 12),
+          padding: const EdgeInsets.all(14),
+          decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.fg12)),
+          child: Row(children: [
+            CircleAvatar(radius: 16, backgroundColor: AppColors.green, child: Text(n, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold))),
+            const SizedBox(width: 12),
+            Icon(i, size: 28, color: AppColors.goldText),
+            const SizedBox(width: 12),
+            Expanded(child: Text(t, style: const TextStyle(fontSize: 16.5, height: 1.6))),
+          ]),
+        );
+    return Directionality(
+      textDirection: TextDirection.rtl,
+      child: Scaffold(
+        body: SafeArea(
+          child: ListView(padding: const EdgeInsets.all(24), children: [
+            const SizedBox(height: 12),
+            const Center(child: EmojiPic('✅', size: 92)),
+            const SizedBox(height: 14),
+            const Text('تەمام! تو چوویە ژوور', textAlign: TextAlign.center, style: TextStyle(fontFamily: 'Sarchia', fontSize: 28, fontWeight: FontWeight.bold)),
+            const SizedBox(height: 8),
+            Text('جارەکێ ئەپێ بگرە و ڤەکە، دا ASP هەمی شاشێ بگریت و ئاگەهداری ژی کار بکەن.',
+                textAlign: TextAlign.center, style: TextStyle(fontSize: 16, height: 1.7, color: AppColors.fg70)),
+            const SizedBox(height: 24),
+            row('١', Icons.swipe_up_rounded, 'ژ بنێ شاشێ تبلا خۆ بکێشە سەر و ل ناڤەڕاستێ راوەستینە'),
+            row('٢', Icons.close_rounded, 'ASP بکێشە سەر دا بهێتە گرتن'),
+            row('٣', Icons.touch_app_rounded, 'ئایکۆنا ASP ل سەر شاشێ ڤەکە'),
+            const SizedBox(height: 6),
+            TextButton(
+              onPressed: () => _go(context),
+              child: Text('پاشی، نوکە بەردەوام بە', style: TextStyle(color: AppColors.fg54, fontSize: 15)),
+            ),
+          ]),
+        ),
+      ),
+    );
+  }
+}
 
 /// 🎬 نیشاندانا ب لڤین (٥ چرکە): Share ➔ Add to Home Screen ➔ Add ➔ ئایکۆنا ASP ل سەر شاشێ
 class _IosDemo extends StatefulWidget {

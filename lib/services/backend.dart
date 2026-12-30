@@ -4,12 +4,13 @@ import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter/foundation.dart';
+import 'package:crypto/crypto.dart' show sha256;
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../config.dart';
 import 'app_settings.dart' show Books;
-import 'push_stub.dart' if (dart.library.js_interop) 'push_web.dart' show openUrl, oauthOverlay;
+import 'push_stub.dart' if (dart.library.js_interop) 'push_web.dart' show openUrl, oauthOverlay, platformKind, isStandalone;
 
 /// پەیوەندی دگەل Supabase (REST + Auth) — بێ پاکێجێن زێدە.
 /// - فێرخواز: هەژمارا بێناڤ (anonymous) + پرۆفایل (ناڤ، تەمەن، جه)
@@ -59,6 +60,13 @@ class Backend extends ChangeNotifier {
 
   /// ناڤێ ژ Google/Facebook (بۆ پڕکرنا فۆرمێ)
   String? get oauthName => _p.getString('sb_oname');
+
+  /// 🧪 asp-poya.com/?gd=1: رێکا نوو یا Google بتنێ ل سەر ڤێ مۆبایلێ تاقی بکە
+  bool get googleTest => _p.getBool('gtest') ?? false;
+  Future<void> setGoogleTest(bool v) => v ? _p.setBool('gtest', true) : _p.remove('gtest');
+
+  /// تازە ژ Google/Facebook زڤڕی (بۆ شاشا «ئەپێ جارەکێ بگرە» ل iPhone)
+  bool oauthReturned = false;
 
   bool get oauthPending => _p.getString('oauth_pending') != null;
 
@@ -138,9 +146,15 @@ class Backend extends ChangeNotifier {
   /// #access_token=…&refresh_token=… ➔ هەژمار
   Future<void> _consumeOAuth(String frag) async {
     await _p.remove('oauth_pending');
-    final q = Uri.splitQueryString(frag);
+    var q = Uri.splitQueryString(frag);
+    if (q['id_token'] != null) {
+      final r = await _googleToken(q);
+      if (r == null) return;
+      q = r;
+    }
     if (q['access_token'] == null) {
       final d = q['error_description'] ?? q['error'] ?? 'error';
+      if (d == 'access_denied') return; // کەسی «لغو» کر
       oauthError = d.contains('already') || d.contains('identity_already_exists')
           ? 'ئەڤ هەژمارا Google/Facebook ب هەژمارەکا دی یا ASP ڤە گرێدایە. «چوونا ژوور» ب کار بینە یان ئێکا دی هەلبژێرە.'
           : 'چوونا ژوور سەرنەکەفت: $d';
@@ -191,6 +205,75 @@ class Backend extends ChangeNotifier {
     await _p.remove('sb_gem');
     await _p.remove('sb_gpw');
     await _p.remove('sb_guest_since');
+    oauthReturned = true;
+  }
+
+  /// 🟢 Google ئێکسەر بۆ asp-poya.com دزڤڕیت ➔ د لاپەڕێ Google دا ناڤێ asp-poya.com دیار دبیت (نە supabase.co)
+  Future<String> _googleUrl({required bool link}) async {
+    final rnd = Random.secure();
+    String tok() => base64Url.encode(List.generate(24, (_) => rnd.nextInt(256))).replaceAll('=', '');
+    final nonce = tok(), state = '${link ? 'l' : 's'}${tok()}';
+    await _p.setString('oauth_nonce', '$state $nonce');
+    return Uri.https('accounts.google.com', '/o/oauth2/v2/auth', {
+      'client_id': AppConfig.googleClientId,
+      'redirect_uri': '${Uri.base.origin}/',
+      'response_type': 'id_token',
+      'scope': 'openid email profile',
+      'nonce': '${sha256.convert(utf8.encode(nonce))}',
+      'state': state,
+      'prompt': 'select_account',
+    }).toString();
+  }
+
+  /// #id_token=… (Google) ➔ هەژمارا ASP. null ➔ خەلەتی د [oauthError] دا
+  Future<Map<String, String>?> _googleToken(Map<String, String> q) async {
+    final n = (_p.getString('oauth_nonce') ?? '').split(' ');
+    await _p.remove('oauth_nonce');
+    if (n.length != 2 || q['state'] != n[0]) {
+      oauthError = 'چوونا ژوور تەمام نەبوو. جارەکا دی تاقی بکە.';
+      return null;
+    }
+    final link = n[0].startsWith('l') && userId != null;
+    try {
+      if (link) await _ensureToken();
+      final r = await http
+          .post(Uri.parse('$_base/auth/v1/token?grant_type=id_token'),
+              headers: link ? _h : {'apikey': AppConfig.supabaseAnonKey, 'Content-Type': 'application/json'},
+              body: jsonEncode({'provider': 'google', 'id_token': q['id_token'], 'nonce': n[1], if (link) 'link_identity': true}))
+          .timeout(const Duration(seconds: 15));
+      if (r.statusCode != 200) {
+        oauthError = link && r.body.contains('already')
+            ? 'ئەڤ هەژمارا Google ب هەژمارەکا دی یا ASP ڤە گرێدایە. «چوونا ژوور» ب کار بینە یان ئێکا دی هەلبژێرە.'
+            : authError(r.body);
+        return null;
+      }
+      final j = jsonDecode(r.body) as Map<String, dynamic>;
+      await _mintHand('id_token', {'provider': 'google', 'id_token': q['id_token'], 'nonce': n[1]});
+      return {'access_token': '${j['access_token']}', 'refresh_token': '${j['refresh_token']}', 'expires_in': '${j['expires_in'] ?? 3600}'};
+    } catch (_) {
+      oauthError = 'ئینتەرنێت لاوازە. جارەکا دی تاقی بکە.';
+      return null;
+    }
+  }
+
+  /// 📲 iPhone/Safari: چوونا ژوور یا دووێ یا جودا بۆ ئەپا سەر شاشێ ➔ ئەپ ب هەژمارێ ڤە ڤەدبیت (بێ Google، بێ بارێن Safari).
+  /// کۆد ئێک جار کار دکەت و پشتی ٢٤ دەمژمێران ناهێتە دان.
+  Future<void> _mintHand(String grant, Map<String, dynamic> body) async {
+    if (platformKind != 'ios' || isStandalone) return;
+    try {
+      final r = await http
+          .post(Uri.parse('$_base/auth/v1/token?grant_type=$grant'),
+              headers: {'apikey': AppConfig.supabaseAnonKey, 'Content-Type': 'application/json'}, body: jsonEncode(body))
+          .timeout(const Duration(seconds: 10));
+      final t = r.statusCode == 200 ? (jsonDecode(r.body) as Map<String, dynamic>)['refresh_token'] : null;
+      if (t is String && t.isNotEmpty) await _p.setString('sb_hand', '${DateTime.now().millisecondsSinceEpoch} $t');
+    } catch (_) {}
+  }
+
+  String? get _hand {
+    final h = (_p.getString('sb_hand') ?? '').split(' ');
+    if (h.length != 2) return null;
+    return DateTime.now().millisecondsSinceEpoch - (int.tryParse(h[0]) ?? 0) < 86400000 ? h[1] : null;
   }
 
   /// 🔐 دەستپێکرنا Google/Facebook. هەژمارا ب ناڤ تنێ ➔ گرێدان (پێشکەفتن دمینیت)
@@ -201,7 +284,9 @@ class Backend extends ChangeNotifier {
     try {
       String url;
       final link = !signInOnly && userId != null && !isAdmin && registered && !hasEmail;
-      if (link) {
+      if (provider == 'google' && (AppConfig.googleDirect || googleTest)) {
+        url = await _googleUrl(link: link);
+      } else if (link) {
         await _ensureToken();
         final r = await http.get(
             Uri.parse('$_base/auth/v1/user/identities/authorize?provider=$provider&redirect_to=$back&skip_http_redirect=true'),
@@ -388,9 +473,11 @@ class Backend extends ChangeNotifier {
   // ───────── 📲 دەربازکرنا هەژمارێ بۆ ئەپا سەر شاشێ (iPhone) ─────────
 
   /// کۆدەک بۆ لینکێ ئەپا سەر شاشێ. هەژمارێن ب ناڤ تنێ ئیمەیل/پاسۆردەکێ ڤەشارتی وەردگرن (ب خۆ).
-  Future<String?> handoffCode() async {
-    if (!enabled || !registered || isAdmin || userId == null) return null;
+  Future<String?> handoffCode({bool install = false}) async {
+    if (!enabled || isAdmin || userId == null) return null;
     String enc(String v) => base64Url.encode(utf8.encode(v)).replaceAll('=', '');
+    if (install && _hand != null) return 'r${enc('$_hand\n${provider ?? ''}\n${email ?? ''}')}';
+    if (!registered) return null;
     if (provider != null) return 'o${enc(provider!)}';
     if (hasEmail) return 'e${enc(email!)}';
     var em = _p.getString('sb_gem'), pw = _p.getString('sb_gpw');
@@ -424,6 +511,7 @@ class Backend extends ChangeNotifier {
       final body = dec(code.substring(1));
       if (code[0] == 'e') return 'email:$body';
       if (code[0] == 'o') return 'oauth:$body';
+      if (code[0] == 'r') return _handLogin(body.split('\n'));
       if (code[0] != 'g') return 'bad';
       final parts = body.split('\n');
       if (parts.length != 2) return 'bad';
@@ -447,6 +535,28 @@ class Backend extends ChangeNotifier {
     }
   }
 
+  Future<String?> _handLogin(List<String> x) async {
+    if (x.length != 3 || userId != null) return 'bad';
+    final r = await http.post(Uri.parse('$_base/auth/v1/token?grant_type=refresh_token'),
+        headers: {'apikey': AppConfig.supabaseAnonKey, 'Content-Type': 'application/json'}, body: jsonEncode({'refresh_token': x[0]}));
+    if (r.statusCode != 200) return x[1].isEmpty ? 'email:${x[2]}' : 'oauth:${x[1]}';
+    isAdmin = false;
+    await _p.setBool('sb_admin', false);
+    final j = jsonDecode(r.body) as Map<String, dynamic>;
+    _saveSession(j);
+    if (x[2].isNotEmpty) await _p.setString('sb_email', x[2]);
+    if (x[1].isNotEmpty) await _p.setString('sb_provider', x[1]);
+    final m = ((j['user'] as Map?)?['user_metadata'] as Map?) ?? const {};
+    final nm = m['full_name'] ?? m['name'];
+    if (nm is String) await _p.setString('sb_oname', nm);
+    await _loadProfile();
+    if (profile == null) return 'new'; // هێشتا ناڤ نەنڤیسییە ➔ RegisterScreen
+    unawaited(track(open: true));
+    unawaited(loadMessages());
+    notifyListeners();
+    return null;
+  }
+
   /// هەژمار هەیە، بەلێ ناڤ و زانیاریێن وێ هێشتا نەهاتینە نڤیسین (بۆ نموونە: کڕیارێ کتێبێ جارا ئێکێ) ➔ RegisterScreen
   static const noProfile = 'no_profile';
 
@@ -466,6 +576,7 @@ class Backend extends ChangeNotifier {
       await _p.setBool('sb_admin', false);
       _saveSession(jsonDecode(r.body) as Map<String, dynamic>);
       await _p.setString('sb_email', email.trim().toLowerCase());
+      await _mintHand('password', {'email': email.trim().toLowerCase(), 'password': password});
       for (final k in const ['sb_gem', 'sb_gpw', 'sb_provider', 'sb_oname', 'sb_profile']) {
         await _p.remove(k);
       }

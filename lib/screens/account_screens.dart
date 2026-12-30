@@ -7,6 +7,7 @@ import '../services/app_settings.dart' show Books;
 import '../services/backend.dart';
 import '../services/rewards_service.dart';
 import '../services/progress_service.dart';
+import 'install_gate.dart' show installGateNeeded;
 import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart';
 import '../royal.dart';
 import '../ui.dart';
@@ -428,7 +429,7 @@ class _NotifyCardState extends State<NotifyCard> {
                       await Backend.instance.savePushSubscription(sub);
                       msg = '✅ ڤەبوو!';
                     } else {
-                      msg = 'ل iPhone: ئێکەم ئەپی بکە سەر Home Screen، پاشی ژ وێرێ ڤەکە.';
+                      msg = pushHelp();
                     }
                   } catch (e) {
                     msg = 'سەرنەکەفت: $e';
@@ -440,6 +441,19 @@ class _NotifyCardState extends State<NotifyCard> {
       ]),
     );
   }
+}
+
+/// 🔔 دەستووری نەهات: ب گۆتنا ساناهی چ بکەت
+String pushHelp() {
+  final ios = platformKind == 'ios';
+  if (barsVisible) return 'ئەپێ ب تەمامی بگرە و ژ ئایکۆنا سەر شاشێ ڤەکە، پاشی ژ «پرۆفایل» ئاگەهداریان ڤەکە.';
+  if (ios && !isStandalone) return 'ل iPhone: ئێکەم ئەپی بکە سەر Home Screen، پاشی ژ وێرێ ڤەکە.';
+  if (pushPermission == 'denied') {
+    return ios
+        ? 'مۆبایلێ رێ نەدا. بچە: Settings ➔ Notifications ➔ ASP ➔ «Allow Notifications» ڤەکە.'
+        : 'مۆبایلێ رێ نەدا. د رێکخستنێن براوزەری دا ئاگەهداریێن asp-poya.com ڤەکە.';
+  }
+  return 'باشە، کێشە نینە. هەر دەمێ تە ڤیا، ژ «پرۆفایل» ڤەکە.';
 }
 
 // ───────────────────────── 📲🔔 ئامادەکرنا مۆبایلێ ─────────────────────────
@@ -454,8 +468,9 @@ class SetupScreen extends StatefulWidget {
   static bool needed() {
     final b = Backend.instance;
     if (!b.enabled || !b.registered || b.isAdmin) return false;
+    if (barsVisible) return false; // د ڤێ پەنجەرێ دا iPhone دەستووریێ نادەت ➔ جارا بهێت
     if (!pushSupported) return !isStandalone && platformKind != 'other' && !b.flag('asked_install');
-    return pushPermission == 'default' && (isStandalone || platformKind == 'android') && !b.flag('asked_push_${isStandalone ? 'app' : 'web'}');
+    return pushPermission == 'default' && (isStandalone || platformKind == 'android') && !b.flag('asked_push_${isStandalone ? 'app2' : 'web'}');
   }
 
   @override
@@ -475,7 +490,7 @@ class _SetupScreenState extends State<SetupScreen> {
     super.initState();
     // 📲 iPhone: دا ئەپا سەر شاشێ هەمان ئیمەیلێ بزانیت
     if (_ios && !isStandalone) {
-      unawaited(Backend.instance.handoffCode().then((c) {
+      unawaited(Backend.instance.handoffCode(install: true).then((c) {
         if (c != null) prepareHomeScreenHandoff(c);
       }).catchError((_) {}));
     }
@@ -492,7 +507,7 @@ class _SetupScreenState extends State<SetupScreen> {
 
   void _done() {
     Backend.instance.setFlag('asked_install');
-    Backend.instance.setFlag('asked_push_${isStandalone ? 'app' : 'web'}');
+    Backend.instance.setFlag('asked_push_${isStandalone ? 'app2' : 'web'}');
     Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => widget.next));
   }
 
@@ -518,7 +533,7 @@ class _SetupScreenState extends State<SetupScreen> {
         _afterPush();
         return;
       }
-      note = 'دەستووری نەهاتە دان. دشێی پاشی ژ پرۆفایلێ ڤەکەی.';
+      note = pushHelp();
     } catch (e) {
       note = 'سەرنەکەفت: $e';
     }
@@ -689,7 +704,7 @@ class _LoginScreenState extends State<LoginScreen> {
     if (err == null || err == Backend.noProfile) await Books.refresh(); // 🛒 کتێبێن کڕی
     if (err == Backend.noProfile) {
       if (!mounted) return;
-      Navigator.pushAndRemoveUntil(context, MaterialPageRoute(builder: (_) => RegisterScreen(next: widget.next)), (_) => false);
+      Navigator.pushAndRemoveUntil(context, MaterialPageRoute(builder: (_) => installGateNeeded ? widget.next : RegisterScreen(next: widget.next)), (_) => false);
       return;
     }
     if (err == null) {
@@ -706,7 +721,7 @@ class _LoginScreenState extends State<LoginScreen> {
     }
     Navigator.pushAndRemoveUntil(
       context,
-      MaterialPageRoute(builder: (_) => SetupScreen.needed() ? SetupScreen(next: widget.next) : widget.next),
+      MaterialPageRoute(builder: (_) => !installGateNeeded && SetupScreen.needed() ? SetupScreen(next: widget.next) : widget.next),
       (_) => false,
     );
   }
@@ -737,7 +752,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 MaterialPageRoute(
                     builder: (_) => !b.registered
                         ? RegisterScreen(next: widget.next)
-                        : (SetupScreen.needed() ? SetupScreen(next: widget.next) : widget.next)),
+                        : (!installGateNeeded && SetupScreen.needed() ? SetupScreen(next: widget.next) : widget.next)),
                 (_) => false,
               );
             },
@@ -1144,4 +1159,49 @@ bool fullNameOk(String s) => s.trim().isNotEmpty;
 String aspHandle(String fullName) {
   final first = fullName.trim().split(RegExp(r'\s+')).firstOrNull ?? '';
   return first.isEmpty ? 'ASP' : '$first ASP';
+}
+
+/// 🧪 asp-poya.com/?gd=1 — Google ب ناڤێ asp-poya.com (بەری کو بۆ هەمییان بهێتە ڤەکرن)
+class GoogleTestScreen extends StatefulWidget {
+  final bool done;
+  final String? error;
+  final Widget Function() next;
+  const GoogleTestScreen({super.key, required this.done, this.error, required this.next});
+  @override
+  State<GoogleTestScreen> createState() => _GoogleTestScreenState();
+}
+
+class _GoogleTestScreenState extends State<GoogleTestScreen> {
+  @override
+  void initState() {
+    super.initState();
+    Backend.instance.setGoogleTest(!widget.done && widget.error == null);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final d = widget.done, e = widget.error;
+    return Directionality(
+      textDirection: TextDirection.rtl,
+      child: Scaffold(
+        body: SafeArea(
+          child: ListView(padding: const EdgeInsets.all(24), children: [
+            const SizedBox(height: 40),
+            Center(child: EmojiPic(d ? '✅' : e != null ? '❌' : '🔐', size: 92)),
+            const SizedBox(height: 16),
+            Text(d ? 'کار دکەت!' : e != null ? 'کار نەکر' : 'تاقیکرنا Google',
+                textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Sarchia', fontSize: 28, fontWeight: FontWeight.bold)),
+            const SizedBox(height: 10),
+            Text(d ? 'تو ب Google چوویە ژوور.' : e ?? 'ل دوگمێ بدە. د لاپەڕێ Google دا دڤێت asp-poya.com دیار بیت.',
+                textAlign: TextAlign.center, style: TextStyle(fontSize: 17, height: 1.7, color: AppColors.fg70)),
+            const SizedBox(height: 28),
+            if (d || e != null)
+              BigButton(label: 'بەردەوام بە', onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => widget.next())))
+            else
+              const SocialButtons(signInOnly: true),
+          ]),
+        ),
+      ),
+    );
+  }
 }

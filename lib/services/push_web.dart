@@ -125,11 +125,49 @@ Future<bool> promptInstall() async {
 /// iPhone: ئەپا سەر شاشێ (Home Screen) جهێ خۆ یێ جودا هەیە (نە وەکی Safari).
 /// لەوما کۆدەکێ دانینە د لینکێ دا: دەمێ کەس «Add to Home Screen» دکەت، ئەپ ب ڤی لینکی ڤەدبیت و هەژمار بەردەوام دبیت.
 void prepareHomeScreenHandoff(String code) {
-  // بێی manifest، Safari لینکێ نوکە (دگەل کۆدی) بۆ ئەپێ ب کار دئینیت
-  web.document.querySelector('link[rel="manifest"]')?.remove();
   final path = web.window.location.pathname;
   final k = web.URL(web.window.location.href).searchParams.get('k'); // 📗 پێشکەفتنا پەرتووکێ
-  web.window.history.replaceState(null, '', '$path?h=$code${k == null ? '' : '&k=$k'}');
+  _setStart('$path?h=$code${k == null ? '' : '&k=$k'}');
+}
+
+/// «ئەز یێ نوومە» ل Safari هاتە هەلبژارتن ➔ د ئەپا سەر شاشێ دا دووبارە ناهێتە پرسیارکرن
+void prepareNewHome() {
+  final k = web.URL(web.window.location.href).searchParams.get('k');
+  _setStart('${web.window.location.pathname}?new=1${k == null ? '' : '&k=$k'}');
+}
+
+/// 📲 لینکێ دەستپێکێ یێ ئەپا سەر شاشێ (دگەل کۆدی).
+/// manifest دمینیت (ب start_url ـا نوو): بێی وێ iPhone نزانیت asp-poya.com ئەپە، و پشتی Google بارێن Safari دمینن.
+/// ئەگەر Safari ڤێ manifest نەخوینیت ➔ لینکێ نوکە ب کار دئینیت (وەکی بەرێ).
+void _setStart(String path) {
+  web.window.history.replaceState(null, '', path);
+  final o = web.window.location.origin;
+  final m = {
+    'id': '$o/',
+    'name': 'ASP',
+    'short_name': 'ASP',
+    'start_url': '$o$path',
+    'scope': '$o/',
+    'display': 'standalone',
+    'orientation': 'portrait',
+    'background_color': '#040C20',
+    'theme_color': '#040C20',
+    'icons': [
+      for (final s in const ['192', '512']) {'src': '$o/icons/Icon-$s.png?v=3', 'sizes': '${s}x$s', 'type': 'image/png'},
+    ],
+  };
+  web.document.querySelector('link[rel="manifest"]')?.remove();
+  final l = web.HTMLLinkElement()
+    ..rel = 'manifest'
+    ..href = 'data:application/manifest+json,${Uri.encodeComponent(jsonEncode(m))}';
+  web.document.head?.append(l);
+}
+
+/// 🧭 iPhone: ئەپ ژ سەر شاشێ هاتییە ڤەکرن، بەلێ بارێن Safari (ناڤونیشان و دوگمە) پشتی Google ماینە
+bool get barsVisible {
+  if (platformKind != 'ios' || !isStandalone) return false;
+  final w = web.window.innerWidth, h = web.window.innerHeight, sh = web.window.screen.height;
+  return h > w && sh > 600 && sh - h > 110;
 }
 
 
@@ -162,10 +200,9 @@ Future<String> scanBook(Map<String, String> labels) async {
 
 /// 📲 iPhone: پێشکەفتنا پەرتووکێ د لینکی دا (?k=…) ➔ دەمێ ASP ل سەر شاشێ دهێتە دانان، دگەل خۆ دبەت
 void carryToHomeScreen(String k) {
-  web.document.querySelector('link[rel="manifest"]')?.remove();
   final u = web.URL(web.window.location.href);
   final h = u.searchParams.get('h');
-  web.window.history.replaceState(null, '', '${web.window.location.pathname}?${h == null ? '' : 'h=$h&'}k=$k');
+  _setStart('${web.window.location.pathname}?${h == null ? '' : 'h=$h&'}k=$k');
 }
 
 /// ⬇️ داگرتنا فایلەکێ (iPhone: پەڕێ پێشبینینێ ب دوگمەیا «پارڤەکرن ➔ پاشەکەفتکرن د Files دا»)

@@ -134,7 +134,7 @@ Future<void> main() async {
   // 📲 iPhone: ئەپا سەر شاشێ ب کۆدێ لینکی هەمان هەژمار بەردەوام دکەت (نە ژ نوی)
   final handoff = Uri.base.queryParameters['h'];
   if (adminMode && !isAdminPage) prepareAdminHomeScreen();
-  if (!adminMode && handoff != null && Backend.instance.enabled && !Backend.instance.registered) {
+  if (!adminMode && handoff != null && Backend.instance.enabled && !Backend.instance.registered && (isStandalone || !handoff.startsWith('r'))) {
     try {
       final res = await Backend.instance.handoffLogin(handoff).timeout(const Duration(seconds: 12));
       if (res == null) {
@@ -243,6 +243,9 @@ class ZimanProApp extends StatelessWidget {
               future: Kurs.load(),
               builder: (_, s) => Kurs.lessons.isEmpty ? const SizedBox() : KursTeacherScreen(lesson: Kurs.find(r.$2)!, onQuiz: () {}));
         }(),
+      'welcome' => WelcomeScreen(next: () => const InstallGateScreen()),
+      'reopen' => ReopenScreen(next: () => const HomeScreen(), force: true),
+      'setup' => const SetupScreen(next: HomeScreen()),
       'exam40' => () {
           Kurs.book = Kurs.parse(Uri.base.queryParameters['n'] ?? '40')!.$1;
           return FutureBuilder<void>(
@@ -537,7 +540,18 @@ class ZimanProApp extends StatelessWidget {
     return kursPage(r.$2, exit: (_) => _start(), quiz: Kurs.wantsQuiz(Uri.base.queryParameters['b']));
   }
 
+  /// 🧪 تاقیکرنا رێکا نوو یا Google (?gd=1)، و ئەنجام پشتی زڤڕینێ
+  static Widget? _googleTest() {
+    final b = Backend.instance, back = b.googleTest && (b.oauthReturned || b.oauthError != null);
+    if (Uri.base.queryParameters['gd'] != '1' && !back) return null;
+    return GoogleTestScreen(done: back && b.oauthReturned, error: back ? b.oauthError : null, next: _start);
+  }
+
   static Widget _start() =>
+      // 🧭 iPhone: پشتی Google بارێن Safari ماینە ➔ جارەکێ بگرە و ژ ئایکۆنێ ڤەکە
+      (Backend.instance.oauthReturned && barsVisible ? ReopenScreen(next: _start) : null) ??
+      // 👋 نوو یان هەژمار هەیە؟
+      (WelcomeScreen.needed && handoffEmail == null && !ProgressService.instance.onboarded ? WelcomeScreen(next: _start) : null) ??
       // 📲 بەری هەر تشتەکی: ئەپ ل سەر شاشێ (Home Screen)
       // 🛒 کڕیارێ کتێبێ: ئەپ نە فەرە، د براوزەری دا ژی کتێبا خۆ دخوینیت
       (installGateNeeded ? (Backend.instance.registered && Books.any ? const KursScreen(home: true) : const InstallGateScreen()) : null) ??
@@ -561,7 +575,7 @@ class ZimanProApp extends StatelessWidget {
       navigatorObservers: [RouteCounter.instance],
       scrollBehavior: const AspScroll(),
       builder: (context, child) => WideShell(child: child ?? const SizedBox.shrink()), // 🖥️ شاشەیێن مەزن
-      home: (adminMode ? const AdminEntry() : null) ?? _demo() ?? _bookLink() ?? _start(),
+      home: (adminMode ? const AdminEntry() : null) ?? _demo() ?? _googleTest() ?? _bookLink() ?? _start(),
       ),
     );
   }
