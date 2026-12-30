@@ -1,6 +1,6 @@
 [
  [
-  "w1",
+  "k1",
   "demo=welcome&theme=dark&quiet=1",
   [
    [
@@ -14,7 +14,7 @@
    [
     "click",
     195,
-    565
+    580
    ],
    [
     "wait",
@@ -39,7 +39,7 @@
   ]
  ],
  [
-  "w2",
+  "k2",
   "demo=welcome&theme=light&quiet=1",
   [
    [
@@ -53,7 +53,7 @@
    [
     "click",
     195,
-    640
+    660
    ],
    [
     "wait",
@@ -66,16 +66,28 @@
   ]
  ],
  [
-  "w3",
-  "",
+  "k3",
+  "demo=gate&theme=dark&quiet=1",
   [
    [
     "wait",
-    5
+    3
    ],
    [
     "shot",
     "a"
+   ],
+   [
+    "wheel",
+    900
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
    ]
   ]
  ]
