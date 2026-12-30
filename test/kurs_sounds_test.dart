@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:flutter/services.dart' show MethodChannel;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zimanpro/data/kurs.dart';
@@ -8,7 +9,9 @@ import 'package:zimanpro/services/voice_service.dart';
 
 /// 📥 دەنگێن هەر وانەیەکا هەر کتێبەکێ: لیستا داگرتنێ تژی یە و هەر فایلەک ب راستی هەیە
 void main() {
-  TestWidgetsFlutterBinding.ensureInitialized();
+  final m = TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
+  // د تاقیکرنێ دا مایکرۆفۆن نینە
+  m.setMockMethodCallHandler(const MethodChannel('com.llfbandit.record/messages'), (_) async => null);
   test('هەمی وانە: لیستا دەنگان دروستە', () async {
     SharedPreferences.setMockInitialValues({});
     VoiceService.instance.loadIndex(File('assets/tts_index.bin').readAsBytesSync());
