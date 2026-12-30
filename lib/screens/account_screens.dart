@@ -37,6 +37,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
   String? gender; // 'm' / 'f'
   bool useEmail = true; // 📧 ب ئیمەیل یان 👤 تنێ ب ناڤ
   bool showPass = false;
+  late int step = oauthDone ? 1 : 0; // 0 = هەژمار، 1 = ناڤ و رەگەز
 
   /// زڤڕی ژ Google/Facebook و هێشتا پرۆفایل نینە ➔ تنێ ناڤ/جه/تەمەن
   bool get oauthDone => Backend.instance.userId != null && Backend.instance.hasEmail && !Backend.instance.registered;
@@ -66,13 +67,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
       setState(() => error = 'هیڤییە رەگەزێ خۆ هەلبژێرە: نێر یان مێ');
       return;
     }
-    if (useEmail && !oauthDone) {
-      final e = validateEmailPass(email.text, pass.text);
-      if (e != null) {
-        setState(() => error = e);
-        return;
-      }
-    }
     setState(() {
       busy = true;
       error = null;
@@ -92,6 +86,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
     if (err != null) {
       setState(() {
         busy = false;
+        // خەلەتیا ئیمەیل/پاسۆردێ ➔ بزڤڕە پێنگاڤا ئێکێ
+        if (useEmail && !oauthDone && !err.startsWith('db ') && !err.contains('Exception')) step = 0;
         error = err.contains(' ') && !err.contains('Exception') && !err.startsWith('db ') && !err.startsWith('auth ')
             ? err
             : 'پەیوەندی سەرنەکەفت. ئینتەرنێتێ پشکنە و دیسا تاقی بکە.\n($err)';
@@ -128,40 +124,15 @@ class _RegisterScreenState extends State<RegisterScreen> {
     );
   }
 
-  /// 📧 ب ئیمەیل (پاراستی) · 👤 تنێ ب ناڤ
-  Widget _modeSwitch() {
-    Widget opt(bool v, String emoji, String title, String sub) {
-      final sel = useEmail == v;
-      return Expanded(
-        child: GestureDetector(
-          onTap: () => setState(() {
-            useEmail = v;
-            error = null;
-          }),
-          child: AnimatedContainer(
-            duration: const Duration(milliseconds: 160),
-            padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 8),
-            decoration: BoxDecoration(
-              color: sel ? AppColors.green.withValues(alpha: 0.16) : AppColors.card,
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: sel ? AppColors.green : AppColors.fg24, width: sel ? 2.5 : 1.5),
-            ),
-            child: Column(children: [
-              EmojiPic(emoji, size: 31),
-              const SizedBox(height: 2),
-              Text(title, style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: sel ? AppColors.fg : AppColors.fg70)),
-              Text(sub, textAlign: TextAlign.center, style: TextStyle(fontSize: 12, color: AppColors.fg54)),
-            ]),
-          ),
-        ),
-      );
-    }
-
-    return Row(children: [
-      opt(true, '📧', 'ب ئیمەیل', 'پێشکەفتن هەردەم پاراستییە'),
-      const SizedBox(width: 10),
-      opt(false, '👤', 'تنێ ب ناڤ', 'تنێ ٣ رۆژان — پاشی دڤێت هەژمارێ بپارێزی'),
-    ]);
+  /// پێنگاڤا ١ ➔ ٢
+  void _toAbout({required bool withEmail}) {
+    final e = withEmail ? validateEmailPass(email.text, pass.text) : null;
+    FocusScope.of(context).unfocus();
+    setState(() {
+      useEmail = withEmail;
+      error = e;
+      if (e == null) step = 1;
+    });
   }
 
   InputDecoration _dec(String label, IconData icon) => InputDecoration(
@@ -181,115 +152,159 @@ class _RegisterScreenState extends State<RegisterScreen> {
           child: ListView(
             padding: const EdgeInsets.all(24),
             children: [
-              const SizedBox(height: 10),
-              Center(
-                child: ClipRRect(
-                  borderRadius: BorderRadius.circular(26),
-                  child: Image.asset('assets/brand/logo.png', width: 110, height: 110),
+              Row(children: [
+                SizedBox(
+                  width: 48,
+                  height: 48,
+                  child: step == 1 && !oauthDone && !busy
+                      ? IconButton(
+                          tooltip: 'زڤڕین',
+                          onPressed: () => setState(() {
+                                step = 0;
+                                error = null;
+                              }),
+                          icon: const Icon(Icons.arrow_back_rounded))
+                      : null,
                 ),
-              ),
-              const SizedBox(height: 18),
-              const Text('ب خێر بێی بۆ ASP! 👋',
-                  textAlign: TextAlign.center, style: TextStyle(fontFamily: 'Sarchia', fontSize: 26, fontWeight: FontWeight.bold)),
-              const SizedBox(height: 6),
-              Text('بەری دەستپێکرنێ، خۆ بدە ناسین', textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg60)),
-              const SizedBox(height: 26),
-              if (oauthDone)
-                Container(
-                  padding: const EdgeInsets.all(14),
-                  decoration: BoxDecoration(color: AppColors.green.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(16)),
-                  child: Text('✅ ${switch (Backend.instance.provider) { 'facebook' => 'Facebook', 'google' => 'Google', _ => 'ئیمەیل' }}: \u2066${Backend.instance.email}\u2069\nتنێ ڤان زانیاریان بنڤیسە و تەمام 👇',
-                      textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.bold, height: 1.6)),
-                )
-              else ...[
-                SocialButtons(onSignedIn: () => setState(() {
-                  if (oauthDone) name.text = Backend.instance.oauthName ?? name.text;
-                })),
-                const SizedBox(height: 14),
-                Row(children: [
-                  Expanded(child: Divider(color: AppColors.fg24)),
-                  Padding(padding: const EdgeInsets.symmetric(horizontal: 10), child: Text('یان', style: TextStyle(color: AppColors.fg54))),
-                  Expanded(child: Divider(color: AppColors.fg24)),
-                ]),
-                const SizedBox(height: 14),
-                _modeSwitch(),
-              ],
-              const SizedBox(height: 16),
-              if (useEmail && !oauthDone) ...[
-                TextField(
-                  controller: email,
-                  keyboardType: TextInputType.emailAddress,
-                  autocorrect: false,
-                  textDirection: TextDirection.ltr,
-                  textInputAction: TextInputAction.next,
-                  decoration: _dec('ئیمەیل', Icons.alternate_email_rounded),
-                ),
-                const SizedBox(height: 14),
-                TextField(
-                  controller: pass,
-                  obscureText: !showPass,
-                  autocorrect: false,
-                  textDirection: TextDirection.ltr,
-                  textInputAction: TextInputAction.next,
-                  decoration: _dec('پاسۆرد (ب کێمی ٦ پیت)', Icons.lock_rounded).copyWith(
-                    suffixIcon: IconButton(
-                      icon: Icon(showPass ? Icons.visibility_off_rounded : Icons.visibility_rounded),
-                      onPressed: () => setState(() => showPass = !showPass),
+                for (var k = 0; k < 2; k++)
+                  Expanded(
+                    child: Container(
+                      height: 7,
+                      margin: const EdgeInsets.symmetric(horizontal: 4),
+                      decoration: BoxDecoration(color: k <= step ? AppColors.green : AppColors.fg12, borderRadius: BorderRadius.circular(4)),
                     ),
                   ),
-                ),
-                const SizedBox(height: 14),
-              ],
-              TextField(
-                  controller: name,
-                  textInputAction: TextInputAction.next,
-                  textCapitalization: TextCapitalization.words,
-                  decoration: _dec('ناڤێ تە', Icons.person_rounded)),
-              const SizedBox(height: 14),
-              Row(children: [
-                _genderBtn('m', '👨', 'نێر'),
-                const SizedBox(width: 12),
-                _genderBtn('f', '👩', 'مێ'),
+                const SizedBox(width: 48),
               ]),
               const SizedBox(height: 14),
-              TextField(
-                controller: age,
-                keyboardType: TextInputType.number,
-                textInputAction: TextInputAction.next,
-                decoration: _dec('تەمەن', Icons.cake_rounded),
-              ),
+              Center(child: Image.asset('assets/brand/logo.png', width: 104, height: 104)),
               const SizedBox(height: 14),
-              TextField(
-                controller: city,
-                textInputAction: TextInputAction.done,
-                onSubmitted: (_) => _go(),
-                decoration: _dec('جهێ ئاکنجیبوونێ (باژێڕ)', Icons.location_on_rounded),
-              ),
-              if (error != null) ...[
-                const SizedBox(height: 14),
-                Text(error!, style: const TextStyle(color: AppColors.red)),
-                TextButton(
-                  onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => widget.next)),
-                  child: const Text('پاشی — بێ هەژمار بەردەوام بە'),
-                ),
-              ],
-              const SizedBox(height: 22),
-              busy
-                  ? const Center(child: CircularProgressIndicator())
-                  : BigButton(label: 'دەستپێبکە', icon: Icons.arrow_back_rounded, onPressed: _go),
-              const SizedBox(height: 14),
-              if (!oauthDone)
-              TextButton.icon(
-                onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => LoginScreen(next: widget.next))),
-                icon: const Icon(Icons.login_rounded),
-                label: const Text('هەژمارا من هەیە — چوونا ژوور', style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
-              ),
+              ...(step == 0 ? _account() : _about()),
             ],
           ),
         ),
       ),
     );
   }
+
+  Widget _title(String a, String b) => Padding(
+        padding: const EdgeInsets.only(bottom: 24),
+        child: Column(children: [
+          Text(a, textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Sarchia', fontSize: 27, fontWeight: FontWeight.bold)),
+          const SizedBox(height: 6),
+          Text(b, textAlign: TextAlign.center, style: TextStyle(color: AppColors.fg70, fontSize: 16, height: 1.6)),
+        ]),
+      );
+
+  Widget _error() => Padding(
+        padding: const EdgeInsets.only(top: 14),
+        child: Text(error!, textAlign: TextAlign.center, style: const TextStyle(color: AppColors.red, fontSize: 15.5, height: 1.6)),
+      );
+
+  /// پێنگاڤا ١: هەژمار
+  List<Widget> _account() => [
+        _title('هەژمارەکێ چێکە', 'دا پێشکەفتنا تە پاراستی بیت، ل سەر هەر مۆبایلەکێ.'),
+        SocialButtons(
+            big: true,
+            onSignedIn: () => setState(() {
+                  if (oauthDone) {
+                    name.text = Backend.instance.oauthName ?? name.text;
+                    step = 1;
+                  }
+                })),
+        const SizedBox(height: 18),
+        Row(children: [
+          Expanded(child: Divider(color: AppColors.fg24)),
+          Padding(padding: const EdgeInsets.symmetric(horizontal: 10), child: Text('یان ب ئیمەیلێ', style: TextStyle(color: AppColors.fg54))),
+          Expanded(child: Divider(color: AppColors.fg24)),
+        ]),
+        const SizedBox(height: 18),
+        TextField(
+          controller: email,
+          keyboardType: TextInputType.emailAddress,
+          autocorrect: false,
+          textDirection: TextDirection.ltr,
+          textInputAction: TextInputAction.next,
+          decoration: _dec('ئیمەیل', Icons.alternate_email_rounded),
+        ),
+        const SizedBox(height: 12),
+        TextField(
+          controller: pass,
+          obscureText: !showPass,
+          autocorrect: false,
+          textDirection: TextDirection.ltr,
+          textInputAction: TextInputAction.done,
+          onSubmitted: (_) => _toAbout(withEmail: true),
+          decoration: _dec('پاسۆردەکێ نوو (ب کێمی ٦ پیت)', Icons.lock_rounded).copyWith(
+            suffixIcon: IconButton(
+              icon: Icon(showPass ? Icons.visibility_off_rounded : Icons.visibility_rounded),
+              onPressed: () => setState(() => showPass = !showPass),
+            ),
+          ),
+        ),
+        if (error != null) _error(),
+        const SizedBox(height: 16),
+        BigButton(label: 'بەردەوام بە', color: AppColors.blue, onPressed: () => _toAbout(withEmail: true)),
+        const SizedBox(height: 14),
+        TextButton(
+          onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => LoginScreen(next: widget.next))),
+          child: const Text('هەژمارا من هەیە', style: TextStyle(fontSize: 16.5, fontWeight: FontWeight.bold)),
+        ),
+        TextButton(
+          onPressed: () => _toAbout(withEmail: false),
+          child: Text('بێ هەژمار تاقی بکە (٣ رۆژ)', style: TextStyle(fontSize: 15, color: AppColors.fg54)),
+        ),
+      ];
+
+  /// پێنگاڤا ٢: ناڤ و رەگەز (تەمەن و باژێڕ نە فەرن)
+  List<Widget> _about() => [
+        _title('ناڤێ تە چیە؟', oauthDone ? '✅ \u2066${Backend.instance.email}\u2069' : 'پێنگاڤا دووماهیێ یە'),
+        TextField(
+            controller: name,
+            textInputAction: TextInputAction.done,
+            textCapitalization: TextCapitalization.words,
+            decoration: _dec('ناڤێ تە', Icons.person_rounded)),
+        const SizedBox(height: 14),
+        Row(children: [
+          _genderBtn('m', '👨', 'نێر'),
+          const SizedBox(width: 12),
+          _genderBtn('f', '👩', 'مێ'),
+        ]),
+        const SizedBox(height: 22),
+        Text('ئەڤە نە فەرن:', style: TextStyle(fontSize: 14.5, color: AppColors.fg54)),
+        const SizedBox(height: 8),
+        Row(children: [
+          Expanded(
+            flex: 2,
+            child: TextField(
+              controller: age,
+              keyboardType: TextInputType.number,
+              textInputAction: TextInputAction.next,
+              decoration: _dec('تەمەن', Icons.cake_rounded),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            flex: 3,
+            child: TextField(
+              controller: city,
+              textInputAction: TextInputAction.done,
+              onSubmitted: (_) => _go(),
+              decoration: _dec('باژێڕ', Icons.location_on_rounded),
+            ),
+          ),
+        ]),
+        if (error != null) ...[
+          _error(),
+          if (error!.contains('پەیوەندی'))
+            TextButton(
+              onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => widget.next)),
+              child: const Text('پاشی، بێ هەژمار بەردەوام بە'),
+            ),
+        ],
+        const SizedBox(height: 22),
+        busy ? const Center(child: CircularProgressIndicator()) : BigButton(label: 'دەستپێبکە', icon: Icons.arrow_back_rounded, onPressed: _go),
+      ];
 }
 
 // ───────────────────────── 📬 نامە ─────────────────────────
@@ -675,7 +690,8 @@ InputDecoration authDec(String label, IconData icon) => InputDecoration(
 class LoginScreen extends StatefulWidget {
   final Widget next;
   final String? prefillEmail;
-  const LoginScreen({super.key, required this.next, this.prefillEmail});
+  final bool emailOnly; // Google ل شاشا بەرێ هاتییە نیشادان
+  const LoginScreen({super.key, required this.next, this.prefillEmail, this.emailOnly = false});
   @override
   State<LoginScreen> createState() => _LoginScreenState();
 }
@@ -738,10 +754,14 @@ class _LoginScreenState extends State<LoginScreen> {
                   ? 'ب خێر بێی بۆ ئەپا ASP ل سەر شاشێ! 📲 ل هەمان دوگمێ (Google یان Facebook) بدە دا هەمی پێشکەفتنا تە بهێت.'
                   : widget.prefillEmail != null
                   ? 'ب خێر بێی بۆ ئەپا ASP ل سەر شاشێ! 📲 پاسۆردێ خۆ بنڤیسە دا هەمی پێشکەفتنا تە ل ڤێرێ ژی بهێت.'
-                  : 'ب ئیمەیل و پاسۆردێ خۆ بچە ژوور. هەمی پێشکەفتنا تە (XP، ستریک، قۆناغ) دێ زڤڕیت.',
+                  : widget.emailOnly
+                      ? 'ئیمەیل و پاسۆردێ خۆ بنڤیسە. هەمی پێشکەفتنا تە دزڤڕیت.'
+                      : 'ب هەمان رێکا بەرێ بچە ژوور. هەمی پێشکەفتنا تە دزڤڕیت.',
               style: TextStyle(color: AppColors.fg70, fontSize: 15, height: 1.5)),
           const SizedBox(height: 16),
+          if (!widget.emailOnly) ...[
           SocialButtons(
+            big: true,
             signInOnly: true,
             onSignedIn: () async {
               final b = Backend.instance;
@@ -764,6 +784,7 @@ class _LoginScreenState extends State<LoginScreen> {
             Expanded(child: Divider(color: AppColors.fg24)),
           ]),
           const SizedBox(height: 14),
+          ],
           TextField(
             controller: email,
             keyboardType: TextInputType.emailAddress,
@@ -1017,7 +1038,8 @@ class SocialButtons extends StatefulWidget {
   final bool compact;
   final bool signInOnly; // ل «چوونا ژوور»: هەژمارا هەی ڤەکە
   final VoidCallback? onSignedIn;
-  const SocialButtons({super.key, this.compact = false, this.signInOnly = false, this.onSignedIn});
+  final bool big; // دوگمەیا سەرەکی یا شاشێ
+  const SocialButtons({super.key, this.big = false, this.compact = false, this.signInOnly = false, this.onSignedIn});
 
   @override
   State<SocialButtons> createState() => _SocialButtonsState();
@@ -1079,7 +1101,7 @@ class _SocialButtonsState extends State<SocialButtons> {
   }
 
   Widget _btn(String label, Widget icon, Color bg, Color fg, VoidCallback onTap) => SizedBox(
-        height: widget.compact ? 44 : 54,
+        height: widget.compact ? 44 : widget.big ? 66 : 54,
         child: FilledButton(
           style: FilledButton.styleFrom(
             backgroundColor: bg,
@@ -1090,7 +1112,7 @@ class _SocialButtonsState extends State<SocialButtons> {
           child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
             icon,
             const SizedBox(width: 10),
-            Flexible(child: Text(label, style: TextStyle(fontSize: widget.compact ? 14 : 17, fontWeight: FontWeight.bold))),
+            Flexible(child: Text(label, style: TextStyle(fontSize: widget.compact ? 14 : widget.big ? 20 : 17, fontWeight: FontWeight.bold))),
           ]),
         ),
       );
@@ -1099,7 +1121,7 @@ class _SocialButtonsState extends State<SocialButtons> {
   Widget build(BuildContext context) {
     final b = Backend.instance;
     if (!b.enabled) return const SizedBox.shrink();
-    final g = _btn(widget.compact ? 'Google' : 'ب Google بچە ژوور', const _GLogo(), Colors.white, Colors.black87, () => _go('google'));
+    final g = _btn(widget.compact ? 'Google' : widget.big ? 'بەردەوام بە ب Google' : 'ب Google بچە ژوور', const _GLogo(), Colors.white, Colors.black87, () => _go('google'));
     // 🔵 Facebook: هەتا ئەپا Meta «Live» نەبیت (Business verification) یا ڤەشارتییە
     const facebookLive = false;
     final f = !facebookLive
