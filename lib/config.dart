@@ -12,7 +12,7 @@ class AppConfig {
   static const googleClientId = '401706806126-bhlfbn7cgrrb49qm17q7s6gk4eoii19n.apps.googleusercontent.com';
 
   /// true ➔ هەمی کەس ب رێکا نوو (asp-poya.com دیار دبیت). false ➔ بتنێ لینکێ تاقیکرنێ ?gd=1
-  static const googleDirect = false;
+  static const googleDirect = true;
 
   static bool get backendEnabled => supabaseUrl.isNotEmpty && supabaseAnonKey.isNotEmpty;
 }

@@ -242,9 +242,12 @@ class Backend extends ChangeNotifier {
               body: jsonEncode({'provider': 'google', 'id_token': q['id_token'], 'nonce': n[1], if (link) 'link_identity': true}))
           .timeout(const Duration(seconds: 15));
       if (r.statusCode != 200) {
-        oauthError = link && r.body.contains('already')
+        final taken = link && r.body.contains('already');
+        // رێکا نوو سەرنەگرت ➔ جارا بهێت رێکا کەڤن دهێتە بکارئینان، دا کەس ل دەرڤە نەمینیت
+        if (!taken) await _p.setBool('google_old', true);
+        oauthError = taken
             ? 'ئەڤ هەژمارا Google ب هەژمارەکا دی یا ASP ڤە گرێدایە. «چوونا ژوور» ب کار بینە یان ئێکا دی هەلبژێرە.'
-            : authError(r.body);
+            : 'چوونا ژوور تەمام نەبوو. جارەکا دی تاقی بکە.';
         return null;
       }
       final j = jsonDecode(r.body) as Map<String, dynamic>;
@@ -284,7 +287,7 @@ class Backend extends ChangeNotifier {
     try {
       String url;
       final link = !signInOnly && userId != null && !isAdmin && registered && !hasEmail;
-      if (provider == 'google' && (AppConfig.googleDirect || googleTest)) {
+      if (provider == 'google' && (googleTest || (AppConfig.googleDirect && !(_p.getBool('google_old') ?? false)))) {
         url = await _googleUrl(link: link);
       } else if (link) {
         await _ensureToken();

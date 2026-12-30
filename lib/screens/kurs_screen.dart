@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/gestures.dart' show TapGestureRecognizer;
 import 'package:flutter/material.dart';
 
@@ -714,6 +715,7 @@ class _KursLessonScreenState extends State<KursLessonScreen> {
       if (l != null && rd == null && !l!.isFinal) rd = KursReader(readList(l!.blocks, title: l!.say ? l!.de : null))..addListener(_tick);
       failed = l == null;
     });
+    if (l != null && Books.free(Kurs.book.lock, widget.n)) unawaited(KursSounds.fetch(l!));
     if (widget.quiz && l != null && !_quizOpened && Books.free(Kurs.book.lock, widget.n)) {
       _quizOpened = true;
       WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? _quiz() : null);

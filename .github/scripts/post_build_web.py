@@ -58,15 +58,14 @@ for ic in man.get("icons", []):
 (adm / "manifest.json").write_text(json.dumps(man, ensure_ascii=False, indent=2), encoding="utf-8")
 print("admin page: /asp-d7k2/")
 
-# 🔊 وەشانا دەنگان د ناڤێ کاشی دا: دەنگێن نوو ➔ کاشێ کەڤن ل سەر هەمی مۆبایلان دهێتە ژێبرن
-import hashlib
-rev = hashlib.sha1("".join(f"{p.parent.name}:{p.read_text().strip()};" for p in sorted(Path("assets/tts").glob("*/.version"))).encode()).hexdigest()[:8]
+# 🔊 وەشانا دەنگێن هەر فۆلدەرەکی: دەنگێن نوو ➔ بتنێ ئەو فۆلدەر ل سەر مۆبایلان دهێتە نووکرن، یێن دی دمینن
+voices = {p.parent.name: p.read_text().strip() for p in sorted(Path("assets/tts").glob("*/.version"))}
 sw = web / "asp-sw.js"
 if sw.exists():
     t = sw.read_text(encoding="utf-8")
-    assert "'asp-media-v2'" in t, "asp-sw.js: MEDIA not found"
-    sw.write_text(t.replace("'asp-media-v2'", f"'asp-media-{rev}'"), encoding="utf-8")
-    print("voice cache:", f"asp-media-{rev}")
+    assert "const VOICES = {};" in t, "asp-sw.js: VOICES not found"
+    sw.write_text(t.replace("const VOICES = {};", f"const VOICES = {json.dumps(voices)};", 1), encoding="utf-8")
+    print("voice versions:", voices)
 
 # 🔊 دەنگ ب هەمان لینکی دمینن (assets/assets/tts/…) بەلێ نە د AssetManifest دا ➔ دەستپێکا زووتر
 import shutil

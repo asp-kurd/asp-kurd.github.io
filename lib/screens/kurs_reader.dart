@@ -113,6 +113,67 @@ List<_Say> readList(List<Map<String, dynamic>> blocks, {String? title, bool talk
   return out;
 }
 
+// ═════════════════════════ 📥 دەنگێن وانێ ب خۆ دهێنە داگرتن ═════════════════════════
+/// دەمێ وانەیەکا کتێبێ دهێتە ڤەکرن: دەنگێن وێ، پاشی یێن وانا بهێت، ل پشتێ دهێنە داگرتن.
+/// service worker وان ل سەر مۆبایلێ دپارێزیت ➔ جارا دووێ (و بێ ئینتەرنێت) ئێکسەر دلەیزن.
+class KursSounds {
+  KursSounds._();
+  static int _run = 0;
+  static final _kept = <String>{};
+
+  static Set<String> of(KursLesson l) {
+    final v = VoiceService.instance, lang = Kurs.book.lang, out = <String>{};
+    void say(String? t, [String? g]) {
+      if (t != null) out.addAll(v.filesOf(_plain(t), lang, g));
+    }
+
+    for (final s in readList(l.blocks, title: l.say ? l.de : null)) {
+      if (!s.ku) say(s.t, s.g);
+    }
+    for (final q in l.quiz) {
+      final a = q.answer;
+      say(q.audio);
+      say(q.say);
+      say(q.explain);
+      say(a is int && a >= 0 && a < q.options.length ? q.options[a] : a is String ? a : null);
+    }
+    // 🎙️ مامۆستا ب کوردی (بتنێ وانەیێن تەمام)
+    if (l.gram == 0 && l.n <= (_kuReady[Kurs.book.id] ?? 0) && _ui == AppLanguage.badini && v.kuOn) {
+      void ku(Object? x) {
+        final f = x is String ? v.kuFile(_plain(x)) : null;
+        if (f != null) out.add(f);
+        if (x is List) x.forEach(ku);
+        if (x is Map) x.values.forEach(ku);
+      }
+
+      [_kuTitle(l), l.goal, l.blocks].forEach(ku);
+    }
+    return out;
+  }
+
+  static Future<void> fetch(KursLesson l) async {
+    if (!kIsWeb) return; // د ئەپا ستۆری دا دەنگ د ناڤ ئەپی دا نە
+    final me = ++_run, v = VoiceService.instance, lock = Kurs.book.lock;
+    await v.init();
+    await Future.delayed(const Duration(milliseconds: 2500)); // پێشی لاپەڕ و دەنگێ ئێکێ
+    if (me != _run) return;
+    final next = l.gram > 0 ? null : Kurs.find(l.n + 1);
+    final files = {
+      ...of(l),
+      if (next != null && Books.free(lock, next.n)) ...of(next),
+    }.difference(_kept).toList();
+    var i = 0, bad = 0;
+    Future<void> worker() async {
+      while (me == _run && i < files.length && bad < 6) {
+        final f = files[i++];
+        await v.keep(f) ? _kept.add(f) : bad++;
+      }
+    }
+
+    await Future.wait([for (var k = 0; k < 3; k++) worker()]);
+  }
+}
+
 /// ل سەر تشتەکی هاتە کلیککرن: خواندنا بەردەوام رادوەستیت و ئەو بتنێ دهێتە خواندن
 Future<void> _tap(String t, {String? gender}) {
   KursReader.active?.pause();

@@ -92,6 +92,19 @@ class VoiceService {
 
   bool get isRecording => _recordingKey != null;
 
+  /// tts_index.bin ➔ کیژ دەنگ د کیژ فۆلدەری دا هەنە
+  void loadIndex(Uint8List b) {
+    final nl = b.indexOf(10);
+    final head = jsonDecode(utf8.decode(b.sublist(0, nl))) as Map<String, dynamic>;
+    final bd = ByteData.sublistView(b, nl + 1);
+    var o = 0;
+    for (final e in head.entries) {
+      final n = (e.value as num).toInt();
+      _ai[e.key] = {for (var i = 0; i < n; i++) bd.getUint32(o + i * 4)};
+      o += n * 4;
+    }
+  }
+
   Future<void> init() async {
     if (_ready) return;
     await Hive.initFlutter('zimanpro');
@@ -105,16 +118,7 @@ class VoiceService {
     }
     try {
       final d = await rootBundle.load('assets/tts_index.bin');
-      final b = d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes);
-      final nl = b.indexOf(10);
-      final head = jsonDecode(utf8.decode(b.sublist(0, nl))) as Map<String, dynamic>;
-      final bd = ByteData.sublistView(b, nl + 1);
-      var o = 0;
-      for (final e in head.entries) {
-        final n = (e.value as num).toInt();
-        _ai[e.key] = {for (var i = 0; i < n; i++) bd.getUint32(o + i * 4)};
-        o += n * 4;
-      }
+      loadIndex(d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes));
     } catch (_) {}
     for (final l in AppLanguage.values) {
       final b = await _box.get(referencePath(l));
@@ -631,6 +635,24 @@ class VoiceService {
 
   /// 📥 فایلێن دەنگی یێن ڤان تێکستان (تنێ یێن هەین)
   Set<String> filesFor(Iterable<String> texts, AppLanguage lang) => {for (final t in texts) if (hasAi(t, lang)) aiAsset(t, lang)};
+
+  /// 📥 هەمی فایلێن کو speakText بۆ ڤێ رستێ دلەیزیت: دەنگێ تەمام، یان پەیڤ ب پەیڤ ئەگەر دەنگێ تەمام نەبیت
+  Iterable<String> filesOf(String text, AppLanguage lang, [String? gender]) sync* {
+    final ps = listParts(text);
+    for (final t in ps.isEmpty ? [text] : ps) {
+      if (hasAi(t, lang)) {
+        yield aiAsset(t, lang, gender);
+        continue;
+      }
+      final g = (gender ?? aiGender)[0], folder = '${_baseGender[lang.code] == g ? lang.code : '${lang.code}_$g'}_w';
+      final ws = [for (final m in tokenRe.allMatches(t)) m.group(0)!];
+      if (ws.length < 2 || ws.any((w) => !_aiHas(folder, w))) continue;
+      yield* [for (final w in ws) 'assets/tts/$folder/${textKey(w)}.mp3'];
+    }
+  }
+
+  /// 🎙️ فایلێ دەنگێ مامۆستای بۆ ڤی دەقێ کوردی (null = نینە)
+  String? kuFile(String text) => _aiHas('ku_t', text) ? 'assets/tts/ku_t/${textKey(text)}.mp3' : null;
 
   /// 📥 دەنگەک ل سەر مۆبایلێ دهێتە دانان (service worker دپارێزیت)
   Future<bool> keep(String asset) async {
