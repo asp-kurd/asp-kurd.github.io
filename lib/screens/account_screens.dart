@@ -303,7 +303,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
             ),
         ],
         const SizedBox(height: 22),
-        busy ? const Center(child: CircularProgressIndicator()) : BigButton(label: 'دەستپێبکە', icon: Icons.arrow_back_rounded, onPressed: _go),
+        busy ? const Center(child: CircularProgressIndicator()) : BigButton(label: 'دەستپێبکە', icon: Icons.arrow_forward_rounded, onPressed: _go),
       ];
 }
 
