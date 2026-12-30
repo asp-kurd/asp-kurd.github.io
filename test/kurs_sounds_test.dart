@@ -10,8 +10,10 @@ import 'package:zimanpro/services/voice_service.dart';
 /// 📥 دەنگێن هەر وانەیەکا هەر کتێبەکێ: لیستا داگرتنێ تژی یە و هەر فایلەک ب راستی هەیە
 void main() {
   final m = TestWidgetsFlutterBinding.ensureInitialized().defaultBinaryMessenger;
-  // د تاقیکرنێ دا مایکرۆفۆن نینە
-  m.setMockMethodCallHandler(const MethodChannel('com.llfbandit.record/messages'), (_) async => null);
+  // د تاقیکرنێ دا مایکرۆفۆن و بلندگۆ نینن
+  for (final c in const ['com.llfbandit.record/messages', 'xyz.luan/audioplayers.global', 'xyz.luan/audioplayers', 'flutter_tts']) {
+    m.setMockMethodCallHandler(MethodChannel(c), (_) async => null);
+  }
   test('هەمی وانە: لیستا دەنگان دروستە', () async {
     SharedPreferences.setMockInitialValues({});
     VoiceService.instance.loadIndex(File('assets/tts_index.bin').readAsBytesSync());

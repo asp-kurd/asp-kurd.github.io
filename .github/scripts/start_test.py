@@ -53,5 +53,18 @@ with sync_playwright() as p:
             for i in range(3): pg.screenshot(path=f"{out}/piko_{name}_{i}.png", timeout=8000); time.sleep(.5)
             log.append(f"{name}_piko VideoDecoder={pg.evaluate('typeof VideoDecoder')} log={[x for x in lg if 'piko' in x][:2]}")
         except Exception as e: log.append(f"{name}_piko FAIL {str(e)[:120]}")
+        # 📥 وانەیا کتێبێ: دەنگێن وێ و یا بهێت ب خۆ دهێنە داگرتن، جارا دووێ و بێ ئینتەرنێت ژی ل سەر مۆبایلێ نە
+        N = "caches.keys().then(async ks=>{const k=ks.find(x=>x.startsWith('asp-media'));if(!k)return [];const c=await caches.open(k);return (await c.keys()).map(r=>r.url).filter(u=>u.includes('/tts/'))})"
+        try:
+            got = []
+            for q in ("?b=1", "?b=1"):
+                pg = cx.new_page(); pg.goto(U + q, timeout=60000); time.sleep(22); got.append(pg.evaluate(N)); pg.screenshot(path=f"{out}/lesson_{name}_{len(got)}.png", timeout=8000)
+                if len(got) == 2:
+                    cx.set_offline(True)
+                    ok = pg.evaluate("(async us=>{let n=0;for(const u of us){try{const r=await fetch(u);const b=await r.arrayBuffer();if(r.ok&&b.byteLength>500)n++}catch(e){}}return n})", got[1]) if got[1] else 0
+                    cx.set_offline(False)
+                pg.close()
+            log.append(f"{name}_lesson sounds first={len(got[0])} second={len(got[1])} offline_ok={ok} ku={sum('/ku_t/' in u for u in got[1])}")
+        except Exception as e: log.append(f"{name}_lesson FAIL {str(e)[:200]}")
         b.close()
 Path(out, "start.txt").write_text("\n".join(log)); print("\n".join(log))
