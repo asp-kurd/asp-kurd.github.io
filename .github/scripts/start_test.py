@@ -56,7 +56,7 @@ def handoff(b, dev):
             elif "/rest/v1/learners" in u and have: body = [{"id": uid, "name": "Test", "gender": "m", "email": "t@example.com", "xp": 0}]
             elif "/authorize" in u: calls.append(("AUTHORIZE", ""))
             r.fulfill(status=200, headers={**hd, "content-type": "application/json"}, body=json.dumps(body))
-        cx = b.new_context(**dev); cx.route(re.compile("supabase\\.co"), srv)
+        cx = b.new_context(**dev, service_workers="block"); cx.route(re.compile("supabase\\.co"), srv)
         cx.route(re.compile("accounts\\.google"), lambda r: (calls.append(("GOOGLE", "")), r.abort()))
         cx.add_init_script("if(location.hash.indexOf('id_token')>0)localStorage.setItem('flutter.oauth_nonce',JSON.stringify('sST NN'))")
         pg = cx.new_page(); pg.goto(U + "#id_token=IDT&state=sST", timeout=60000); pg.wait_for_timeout(14000)
@@ -64,7 +64,7 @@ def handoff(b, dev):
         if m.startswith("data:"): st = json.loads(unquote(m.split(",", 1)[1]))["start_url"]
         tag = "have" if have else "new"; pg.screenshot(path=f"{out}/hand_{tag}_safari.png"); safari = list(calls); calls.clear(); cx.close()
         # ئەپا سەر شاشێ: جهەکێ نوو یێ پاراستنێ (وەکی iPhone)
-        cx = b.new_context(**dev); cx.route(re.compile("supabase\\.co"), srv)
+        cx = b.new_context(**dev, service_workers="block"); cx.route(re.compile("supabase\\.co"), srv)
         cx.route(re.compile("accounts\\.google"), lambda r: (calls.append(("GOOGLE", "")), r.abort()))
         cx.add_init_script("Object.defineProperty(navigator,'standalone',{value:true})")
         pg = cx.new_page(); pg.goto(st or U, timeout=60000); pg.wait_for_timeout(14000); pg.screenshot(path=f"{out}/hand_{tag}_app.png")

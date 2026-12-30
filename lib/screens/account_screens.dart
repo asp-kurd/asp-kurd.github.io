@@ -751,7 +751,7 @@ class _LoginScreenState extends State<LoginScreen> {
         body: ListView(padding: const EdgeInsets.all(24), children: [
           Text(
               widget.prefillEmail == ''
-                  ? 'ب خێر بێی بۆ ئەپا ASP ل سەر شاشێ! 📲 ل هەمان دوگمێ (Google یان Facebook) بدە دا هەمی پێشکەفتنا تە بهێت.'
+                  ? 'ب خێر بێی بۆ ئەپا ASP ل سەر شاشێ! 📲 جارەکا دی ل Google بدە دا هەمی پێشکەفتنا تە بهێت.'
                   : widget.prefillEmail != null
                   ? 'ب خێر بێی بۆ ئەپا ASP ل سەر شاشێ! 📲 پاسۆردێ خۆ بنڤیسە دا هەمی پێشکەفتنا تە ل ڤێرێ ژی بهێت.'
                   : widget.emailOnly
