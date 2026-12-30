@@ -1121,7 +1121,7 @@ class _SocialButtonsState extends State<SocialButtons> {
   Widget build(BuildContext context) {
     final b = Backend.instance;
     if (!b.enabled) return const SizedBox.shrink();
-    final g = _btn(widget.compact ? 'Google' : widget.big ? 'بەردەوام بە ب Google' : 'ب Google بچە ژوور', const _GLogo(), Colors.white, Colors.black87, () => _go('google'));
+    final g = _btn(widget.compact ? 'Google' : widget.big ? 'ب Google بەردەوام بە' : 'ب Google بچە ژوور', const _GLogo(), Colors.white, Colors.black87, () => _go('google'));
     // 🔵 Facebook: هەتا ئەپا Meta «Live» نەبیت (Business verification) یا ڤەشارتییە
     const facebookLive = false;
     final f = !facebookLive
