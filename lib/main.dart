@@ -179,8 +179,9 @@ Future<void> main() async {
   }
   onBackOnline(ProgressService.instance.flushNow); // 📶 پێشکەفتنا نەهاتییە ناردن
   // Safari ل iPhone: لینکێ ئامادە بکە دا «Add to Home Screen» هەژمارێ دگەل خۆ ببەت
-  if (!adminMode && platformKind == 'ios' && !isStandalone && Backend.instance.registered && !Backend.instance.isAdmin) {
-    unawaited(Backend.instance.handoffCode().then((c) {
+  // (هەژمارا نوو یا Google ژی، بەری کو ناڤ هاتبیتە نڤیسین) ➔ ل هەر شاشەکێ بیت، ئەپا سەر شاشێ Google دووبارە ناپرسیت
+  if (!adminMode && platformKind == 'ios' && !isStandalone && Backend.instance.userId != null && !Backend.instance.isAdmin) {
+    unawaited(Backend.instance.handoffCode(install: true).then((c) {
       if (c != null) prepareHomeScreenHandoff(c);
     }).catchError((_) {}));
   }

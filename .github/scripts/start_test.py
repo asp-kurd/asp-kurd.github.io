@@ -37,6 +37,39 @@ def run(cx, tag, url=U, shots=False, offline=False):
     except Exception as e: log.append(f"{tag:22} FAIL {str(e)[:200]} err={errs[:3]}")
     if offline: cx.set_offline(False)
     pg.close()
+def handoff(b, dev):
+    # 📲 Google ل Safari ➔ ئەپا سەر شاشێ: دڤێت هەمان هەژمار بیت، بێ کو Google دووبارە بهێتە پرسین (سێرڤەر ل ڤێرێ یێ دەرەوین ە)
+    import base64, json, re
+    from urllib.parse import unquote
+    b64 = lambda o: base64.urlsafe_b64encode(json.dumps(o).encode()).decode().rstrip("=")
+    uid = "11111111-2222-3333-4444-555555555555"; jwt = b64({"alg": "none"}) + "." + b64({"sub": uid, "email": "t@example.com"}) + ".x"
+    for have in (False, True):  # هەژمارا نوو (بێ ناڤ) / هەژمارا هەی
+        calls = []; n = [0]
+        def srv(r):
+            q = r.request; u = q.url; hd = {"access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*"}
+            if q.method == "OPTIONS": return r.fulfill(status=200, headers=hd)
+            body = []
+            if "/auth/v1/token" in u:
+                n[0] += 1; g = u.split("grant_type=")[1]; d = json.loads(q.post_data or "{}"); calls.append((g, d.get("refresh_token", "")))
+                body = {"access_token": jwt, "refresh_token": f"tok{n[0]}", "expires_in": 3600, "user": {"id": uid, "email": "t@example.com", "user_metadata": {"full_name": "Test Kes"}}}
+            elif "/auth/v1/user" in u: body = {"id": uid, "email": "t@example.com", "identities": [{"provider": "google", "identity_data": {"email": "t@example.com", "full_name": "Test Kes"}}]}
+            elif "/rest/v1/learners" in u and have: body = [{"id": uid, "name": "Test", "gender": "m", "email": "t@example.com", "xp": 0}]
+            elif "/authorize" in u: calls.append(("AUTHORIZE", ""))
+            r.fulfill(status=200, headers={**hd, "content-type": "application/json"}, body=json.dumps(body))
+        cx = b.new_context(**dev); cx.route(re.compile("supabase\\.co"), srv)
+        cx.route(re.compile("accounts\\.google"), lambda r: (calls.append(("GOOGLE", "")), r.abort()))
+        cx.add_init_script("if(location.hash.indexOf('id_token')>0)localStorage.setItem('flutter.oauth_nonce',JSON.stringify('sST NN'))")
+        pg = cx.new_page(); pg.goto(U + "#id_token=IDT&state=sST", timeout=60000); time.sleep(12)
+        m = pg.evaluate("(document.querySelector('link[rel=manifest]')||{}).href||''"); st = ""
+        if m.startswith("data:"): st = json.loads(unquote(m.split(",", 1)[1]))["start_url"]
+        tag = "have" if have else "new"; pg.screenshot(path=f"{out}/hand_{tag}_safari.png"); safari = list(calls); calls.clear(); cx.close()
+        # ئەپا سەر شاشێ: جهەکێ نوو یێ پاراستنێ (وەکی iPhone)
+        cx = b.new_context(**dev); cx.route(re.compile("supabase\\.co"), srv)
+        cx.route(re.compile("accounts\\.google"), lambda r: (calls.append(("GOOGLE", "")), r.abort()))
+        cx.add_init_script("Object.defineProperty(navigator,'standalone',{value:true})")
+        pg = cx.new_page(); pg.goto(st or U, timeout=60000); time.sleep(12); pg.screenshot(path=f"{out}/hand_{tag}_app.png")
+        us = pg.evaluate("localStorage.getItem('flutter.sb_user')"); cx.close()
+        log.append(f"HANDOFF {tag}: start_code={'h=r' in st} safari={safari} app={calls} same_account={us == json.dumps(uid)}")
 with sync_playwright() as p:
     for eng, dev, name in ((p.webkit, "iPhone 13 Pro Max", "iphone"), (p.chromium, "Pixel 7", "android"), (p.chromium, None, "computer")):
         args = {} if eng is p.webkit else {"args": ["--use-gl=swiftshader", "--enable-unsafe-swiftshader"]}
@@ -66,5 +99,8 @@ with sync_playwright() as p:
                 pg.close()
             log.append(f"{name}_lesson sounds first={len(got[0])} second={len(got[1])} offline_ok={ok} ku={sum('/ku_t/' in u for u in got[1])}")
         except Exception as e: log.append(f"{name}_lesson FAIL {str(e)[:200]}")
+        if name == "iphone":
+            try: handoff(b, p.devices[dev])
+            except Exception as e: log.append(f"HANDOFF FAIL {str(e)[:300]}")
         b.close()
 Path(out, "start.txt").write_text("\n".join(log)); print("\n".join(log))
