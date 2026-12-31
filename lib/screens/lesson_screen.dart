@@ -77,6 +77,9 @@ class InteractiveLessonScreen extends StatefulWidget {
 
   /// 🗺️ ئارمانجا کۆرسێ (پەیڤ / گوهداری / رستە / ئاخفتن / نڤیسین / تێکەل)
   final CourseFocus focus;
+
+  /// ⤴️ تاقیکرنا بازدانێ: دل ناچن، ئاخفتن تێدا نینە، و خەلەتی دووبارە نابن
+  final bool jumpTest;
   const InteractiveLessonScreen({
     super.key,
     required this.unit,
@@ -92,6 +95,7 @@ class InteractiveLessonScreen extends StatefulWidget {
     this.resumeKey,
     this.resume = false,
     this.focus = CourseFocus.mix,
+    this.jumpTest = false,
   });
 
   @override
@@ -274,7 +278,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       ExerciseType.dictation => hear && _canWrite(c) && words <= 4,
       ExerciseType.article => target == AppLanguage.german && articleOf(c.text(target)) != null,
       ExerciseType.spell => spellWord(c.text(target)) != null,
-      ExerciseType.speak => !progress.speakPaused && c.letter == null,
+      ExerciseType.speak => !widget.jumpTest && !progress.speakPaused && c.letter == null,
       ExerciseType.cloze => _clozeFor(c) != null,
       ExerciseType.write => _canWrite(c),
       ExerciseType.wordBank => _sentenceFor(c) != null,
@@ -807,8 +811,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     answerXp += gained;
     if (gained > 0) showXpPop(context, gained, combo: progress.combo);
     // ❤️ هەر پرسیارەک ١ دل؛ ٣/٥/١٠/٢٠/٢٥ دروست ل دویف ئێک ➔ پیکۆ دیاریێ ددەت (Super: XP)
-    progress.spendHeart();
-    final gift = progress.heartAnswer(ok, heard: switch (ex.type) {
+    if (!widget.jumpTest) progress.spendHeart();
+    final gift = widget.jumpTest ? 0 : progress.heartAnswer(ok, heard: switch (ex.type) {
       ExerciseType.listen || ExerciseType.listenPic || ExerciseType.audioPick || ExerciseType.speak || ExerciseType.reply => true,
       ExerciseType.write || ExerciseType.spell || ExerciseType.wordBank => false,
       ExerciseType.dictation || ExerciseType.listenBank => progress.heartRun.isEven, // گوهداری و نڤیسین پێکڤە
@@ -846,7 +850,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       for (final id in matchMissed) {
         final c = ex.group.firstWhere((g) => g.id == id);
         await progress.recordMistake(id);
-        final room = widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2;
+        final room = !widget.jumpTest && (widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2);
         if (room && _requeued.add(id)) {
           queue.add(Exercise(c, _rng.nextBool() && _ok(c, ExerciseType.translate) ? ExerciseType.translate : ExerciseType.reverse));
           if (widget.maxQuestions <= 0 && _clozeFor(c) != null) queue.add(Exercise(c, ExerciseType.cloze));
@@ -861,7 +865,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     } else {
       await progress.recordMistake(ex.concept.id);
       // 🏅 زێڕ: پتر ژ ٢ پرسیارێن زێدە نا (دا هەژمار درێژ نەبیت)
-      final room = widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2;
+      final room = !widget.jumpTest && (widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2);
       if (room && !_requeued.contains(ex.concept.id)) {
         _requeued.add(ex.concept.id);
         // هەمان پەیڤ دزڤڕیت — ئارتیکل و دیالۆگ ب هەمان شێوە، یێن دی ب جۆرەکێ جودا
@@ -875,7 +879,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   }
 
   Future<void> _continue() async {
-    if (!Cfg.freeHearts && progress.hearts <= 0 && index + 1 < queue.length) {
+    if (!widget.jumpTest && !Cfg.freeHearts && progress.hearts <= 0 && index + 1 < queue.length) {
       _saveResume();
       await _outOfHearts();
       return;
@@ -938,7 +942,9 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
                       pronounTier: widget.pronounTier,
                       pronounCount: widget.pronounCount,
                       focus: widget.focus,
-                      onDone: widget.countUnit ? widget.onDone : null))),
+                      jumpTest: widget.jumpTest,
+                      maxQuestions: widget.jumpTest ? widget.maxQuestions : 0,
+                      onDone: widget.countUnit || widget.jumpTest ? widget.onDone : null))),
         ),
       ),
     );

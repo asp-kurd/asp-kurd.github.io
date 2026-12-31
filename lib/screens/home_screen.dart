@@ -21,6 +21,7 @@ import 'games/games_hub.dart';
 import 'jobs_screen.dart';
 import 'kurs_screen.dart';
 import 'lesson_screen.dart';
+import 'new_year.dart';
 import 'path_view.dart';
 import 'dart:math' show min;
 import '../data/path.dart';
@@ -174,6 +175,8 @@ class _LearnPathState extends State<_LearnPath> {
   final _scroll = ScrollController();
   final _curKey = GlobalKey();
   bool _showJump = false;
+  final _strip = ValueNotifier<PathStage?>(null); // 📌 قۆناغا ل سەرێ شاشێ
+  final _heads = <String, GlobalKey>{};
 
   @override
   void initState() {
@@ -204,10 +207,35 @@ class _LearnPathState extends State<_LearnPath> {
   void dispose() {
     SocialService.instance.removeListener(_onSocial);
     _scroll.dispose();
+    _strip.dispose();
     super.dispose();
   }
 
+  /// 📌 کیژ قۆناغ نوکە ل سەرێ شاشێ یە؟ (سەرێ وێ دەرکەفتییە، بەلێ وانەیێن وێ دیارن)
+  void _updateStrip() {
+    final me = context.findRenderObject() as RenderBox?;
+    if (me == null || !me.attached) return;
+    PathStage? out;
+    double? best;
+    var anyBelow = false;
+    for (final e in _heads.entries) {
+      final b = e.value.currentContext?.findRenderObject() as RenderBox?;
+      if (b == null || !b.attached || !b.hasSize) continue;
+      final y = me.globalToLocal(b.localToGlobal(Offset.zero)).dy + b.size.height;
+      if (y > 0) {
+        if (y < 70) anyBelow = true;
+        continue;
+      }
+      if (best == null || y > best) {
+        best = y;
+        out = pathStages.where((s) => s.id == e.key).firstOrNull;
+      }
+    }
+    _strip.value = anyBelow ? null : out;
+  }
+
   void _onScroll() {
+    _updateStrip();
     final ctx = _curKey.currentContext;
     var off = true;
     if (ctx != null) {
@@ -264,14 +292,26 @@ class _LearnPathState extends State<_LearnPath> {
     final n = p.nativeLang;
     final weak = p.weakConcepts;
     // 🏅 ئاهەنگا زێڕ / قۆناغ تەمام (پشتی زڤڕینێ ژ وانێ)
-    if (PathFx.pendingGold != null || PathFx.pendingStage != null || PathFx.goldFailed) {
+    if (PathFx.goCurrent && PathFx.pendingJump == null) {
+      PathFx.goCurrent = false;
+      Future.delayed(const Duration(milliseconds: 350), () {
+        if (mounted) _toCurrent(animate: true);
+      });
+    }
+    if (PathFx.pendingGold != null || PathFx.pendingStage != null || PathFx.goldFailed || PathFx.pendingJump != null) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted && (ModalRoute.of(context)?.isCurrent ?? false)) maybeCelebratePath(context);
+        if (mounted && (ModalRoute.of(context)?.isCurrent ?? false)) {
+          maybeCelebratePath(context).then((_) {
+            if (mounted && PathFx.goCurrent) setState(() {});
+          });
+        }
       });
     }
     return Stack(children: [
       ListView(
       controller: _scroll,
+      // سەرێ قۆناغێ ئاڤا دمینیت هەتا وانەیێن وێ دەرکەڤن
+      cacheExtent: 1100,
       padding: const EdgeInsets.fromLTRB(20, 8, 20, 90),
       children: [
         const AspHero(),
@@ -342,25 +382,21 @@ class _LearnPathState extends State<_LearnPath> {
               const EmojiPic('💌', size: 40),
             ]),
           ),
+        const NewYearCard(),
         const TeacherTaskCards(),
         _continueCard(context, p),
         // 📗 پەرتووک و سکانەر: ل جهەکی کو ئێکسەر دیار بیت
         if (n == AppLanguage.badini) const Padding(padding: EdgeInsets.only(bottom: 12), child: KursBanner()),
         _quickRow(context, p, weak),
         if (SocialService.instance.available == true) const FriendsTile(),
-        const SizedBox(height: 8),
-        // 🇩🇪 تاقیکرنا ئاستی و ئەزموونا A1 یێن ئەلمانینە
-        if (p.targetLang == AppLanguage.german) ...[
-          _examCards(context, p),
-          const SizedBox(height: 12),
-        ],
-        ...buildPathItems(context, currentKey: _curKey),
+        ...buildPathItems(context, currentKey: _curKey, heads: _heads),
         Padding(
           padding: const EdgeInsets.only(top: 18),
           child: Center(child: Text('asp 3', style: TextStyle(color: AppColors.fg30, fontSize: 12))),
         ),
       ],
     ),
+      Positioned(top: 0, left: 0, right: 0, child: ValueListenableBuilder<PathStage?>(valueListenable: _strip, builder: (_, s, __) => StageStrip(s))),
       if (_showJump && p.currentLesson != null)
         Positioned(
           bottom: 16,
@@ -375,46 +411,6 @@ class _LearnPathState extends State<_LearnPath> {
           ),
         ),
     ]);
-  }
-
-  /// 🎯 تاقیکرنا ئاستی + 🏆 ئەزموونا A1
-  Widget _examCards(BuildContext context, ProgressService p) {
-    final n = p.nativeLang;
-    final best = p.examBest('final');
-    Widget card(String emoji, String title, String sub, Color c, Color c2, VoidCallback onTap) => Expanded(
-          child: GlowCard(
-            onTap: onTap,
-            color: c,
-            color2: c2,
-            vivid: true,
-            radius: 22,
-            padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Center(child: EmojiPic(emoji, size: 74)),
-              const SizedBox(height: 8),
-              Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: Colors.white)),
-              const SizedBox(height: 2),
-              Row(children: [
-                Expanded(
-                  child: Text(sub,
-                      maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, color: Color(0xDDFFFFFF), fontWeight: FontWeight.w700)),
-                ),
-                const RoundArrow(),
-              ]),
-            ]),
-          ),
-        );
-    return IntrinsicHeight(
-      child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        card('🎯', tr(n, 'تاقیکرنا ئاستی', 'Einstufungstest', 'Placement test'),
-            p.placementDone ? tr(n, 'جارەکا دی تاقی بکە', 'Nochmal', 'Try again') : tr(n, 'تو چەند دزانی؟', 'Was kannst du?', 'What do you know?'),
-            const Color(0xFF1B8CFF), const Color(0xFF1149C9), () => openPlacement(context)),
-        const SizedBox(width: 12),
-        card('🏆', tr(n, 'ئەزموونا A1', 'Prüfung A1', 'A1 exam'),
-            best == null ? tr(n, 'وەکی Goethe و ÖSD', 'wie Goethe & ÖSD', 'Goethe & ÖSD style') : '${tr(n, 'باشترین', 'Beste', 'Best')}: $best%',
-            const Color(0xFFFFA51F), const Color(0xFFD96A00), () => openFinalExam(context)),
-      ]),
-    );
   }
 
   /// ▶️ ژ وێرێ یا تو لێ: وانەیا نوکە
@@ -481,6 +477,13 @@ class _LearnPathState extends State<_LearnPath> {
         _mini('💼', const Color(0xFF9A4DFF), tr(n, 'پەیڤێن کاری', 'Beruf', 'Work words'),
             tr(n, '١٥ کار · A1', '15 Berufe · A1', '15 jobs · A1'),
             () => Navigator.push(context, MaterialPageRoute(builder: (_) => const JobsScreen()))),
+      // 🇩🇪 تاقیکرنا ئاستی و ئەزموونا A1
+      if (p.targetLang == AppLanguage.german) ...[
+        _mini('🎯', const Color(0xFF1B8CFF), tr(n, 'تاقیکرنا ئاستی', 'Einstufung', 'Placement'),
+            p.placementDone ? tr(n, 'جارەکا دی', 'Nochmal', 'Try again') : tr(n, 'تو چەند دزانی؟', 'Was kannst du?', 'What do you know?'), () => openPlacement(context)),
+        _mini('🏆', const Color(0xFFE8891C), tr(n, 'ئەزموونا A1', 'Prüfung A1', 'A1 exam'),
+            p.examBest('final') == null ? tr(n, 'وەکی Goethe', 'wie Goethe', 'Goethe style') : '${tr(n, 'باشترین', 'Beste', 'Best')}: ${p.examBest('final')}%', () => openFinalExam(context)),
+      ],
     ];
     return Column(children: [
       for (var i = 0; i < tiles.length; i += 2)

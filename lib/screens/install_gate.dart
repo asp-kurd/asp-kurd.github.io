@@ -54,7 +54,7 @@ const _tx = <String, Map<String, String>>{
     'who': 'ئەپ دێ ب ڤێ هەژمارێ ڤەبیت:', 'whoAsk': 'پێشی جارەکێ ل Google بدە، دا ئەپ ب هەژمارا تە ڤەبیت و پاشی دووبارە نەخوازیت.', 'whoAlt': 'هەژمارەکا دی',
     'arrow': 'ل خوارێ ل {share} بدە',
     'coach': '٣ گاڤێن ب ساناهی 👇', 'close': 'دەست ل هەر جهەکی بدە دا بگری',
-    'a1': 'ل ⋮ بدە', 'a1sub': 'ل سەری ل لایێ ڕاستێ یێ Chrome', 'a2': '«Install app» یان «Add to Home screen»', 'a3': 'ئەپا ASP ژ سەر شاشێ ڤەکە', 'a3sub': 'و ژ وێرێ دەست پێ بکە',
+    'a1': 'ل ⋮ بدە', 'a1sub': 'ل سەری ل لایێ ڕاستێ یێ Chrome', 'a2': '\u2066«Install app»\u2069 یان \u2066«Add to Home screen»\u2069', 'a3': 'ئەپا ASP ژ سەر شاشێ ڤەکە', 'a3sub': 'و ژ وێرێ دەست پێ بکە',
     'abtn': '📲 ئەپێ دامەزرینە', 'done': '✅ ئەپ هاتە دامەزراندن! نوکە ئەپا ASP ژ سەر شاشێ ڤەکە.',
     'i1': 'ل ⋯ یان ⋮ بدە', 'i1sub': 'ل سەری یان ل خوارێ یێ ڤێ پەڕێ', 'i2sub': 'ئەپ دێ د براوزەری دا ڤەبیت', 'i3': 'پاشی ئەپێ ل سەر شاشێ دانە', 'i3sub': 'دێ ڕێنمایان ل وێرێ بینی',
     'copy': 'کۆپیکرنا لینکێ', 'copied': '✅ لینک هاتە کۆپیکرن، د Safari یان Chrome دا ڤەکە',
@@ -73,7 +73,7 @@ const _tx = <String, Map<String, String>>{
     'who': 'ئەپەکە بەم هەژمارە دەکرێتەوە:', 'whoAsk': 'سەرەتا جارێک Google دابگرە، بۆ ئەوەی ئەپەکە بە هەژمارەکەت بکرێتەوە و دواتر دووبارە داوای نەکات.', 'whoAlt': 'هەژمارێکی تر',
     'arrow': 'لە خوارەوە {share} دابگرە',
     'coach': '٣ هەنگاوی ئاسان 👇', 'close': 'هەر شوێنێک دابگرە بۆ داخستن',
-    'a1': '⋮ دابگرە', 'a1sub': 'لە سەرەوە لای ڕاستی Chrome', 'a2': '«Install app» یان «Add to Home screen»', 'a3': 'ئەپی ASP لە سەر شاشەکە بکەرەوە', 'a3sub': 'و لەوێوە دەست پێ بکە',
+    'a1': '⋮ دابگرە', 'a1sub': 'لە سەرەوە لای ڕاستی Chrome', 'a2': '\u2066«Install app»\u2069 یان \u2066«Add to Home screen»\u2069', 'a3': 'ئەپی ASP لە سەر شاشەکە بکەرەوە', 'a3sub': 'و لەوێوە دەست پێ بکە',
     'abtn': '📲 ئەپەکە دابمەزرێنە', 'done': '✅ ئەپەکە دامەزرا! ئێستا ئەپی ASP لە سەر شاشەکە بکەرەوە.',
     'i1': '⋯ یان ⋮ دابگرە', 'i1sub': 'لە سەرەوە یان خوارەوەی ئەم پەڕەیە', 'i2sub': 'ئەپەکە لە وێبگەڕدا دەکرێتەوە', 'i3': 'پاشان ئەپەکە بخەرە سەر شاشە', 'i3sub': 'ڕێنماییەکان لەوێ دەبینیت',
     'copy': 'کۆپیکردنی لینک', 'copied': '✅ لینکەکە کۆپی کرا، لە Safari یان Chrome بیکەرەوە',
@@ -92,7 +92,7 @@ const _tx = <String, Map<String, String>>{
     'who': 'Sepan dê bi vî hesabî vebe:', 'whoAsk': 'Pêşî carekê li Google bixe, da ku sepan bi hesabê te vebe û paşê dîsa nexwaze.', 'whoAlt': 'Hesabekî din',
     'arrow': 'Li jêr li {share} bixe',
     'coach': '3 gavên hêsan 👇', 'close': 'Li her derekê bixe da ku bigire',
-    'a1': 'Li ⋮ bixe', 'a1sub': 'Li jor aliyê rastê yê Chrome', 'a2': '«Install app» an «Add to Home screen»', 'a3': 'App a ASP ji ser ekranê veke', 'a3sub': 'û ji wir dest pê bike',
+    'a1': 'Li ⋮ bixe', 'a1sub': 'Li jor aliyê rastê yê Chrome', 'a2': '\u2066«Install app»\u2069 an \u2066«Add to Home screen»\u2069', 'a3': 'App a ASP ji ser ekranê veke', 'a3sub': 'û ji wir dest pê bike',
     'abtn': '📲 App saz bike', 'done': '✅ App hat sazkirin! Niha ASP ji ser ekranê veke.',
     'i1': 'Li ⋯ an ⋮ bixe', 'i1sub': 'Li jor an jêrê vê rûpelê', 'i2sub': 'App dê di gerokê de vebe', 'i3': 'Paşê app deyne ser ekranê', 'i3sub': 'Tu yê rêbernameyan li wir bibînî',
     'copy': 'Girêdanê kopî bike', 'copied': '✅ Girêdan hat kopîkirin, di Safari an Chrome de veke',
@@ -149,7 +149,7 @@ const _tx = <String, Map<String, String>>{
     'who': 'The app will open with this account:', 'whoAsk': 'Tap Google once first, so the app opens with your account and doesn\'t ask again.', 'whoAlt': 'Another account',
     'arrow': 'Tap {share} below',
     'coach': '3 easy steps 👇', 'close': 'Tap anywhere to close',
-    'a1': 'Tap ⋮', 'a1sub': 'Top right in Chrome', 'a2': '«Install app» or «Add to Home screen»', 'a3': 'Open ASP from your Home Screen', 'a3sub': 'and start from there',
+    'a1': 'Tap ⋮', 'a1sub': 'Top right in Chrome', 'a2': '\u2066«Install app»\u2069 or \u2066«Add to Home screen»\u2069', 'a3': 'Open ASP from your Home Screen', 'a3sub': 'and start from there',
     'abtn': '📲 Install the app', 'done': '✅ Installed! Now open ASP from your Home Screen.',
     'i1': 'Tap ⋯ or ⋮', 'i1sub': 'At the top or bottom of this page', 'i2sub': 'The app will open in the browser', 'i3': 'Then add ASP to your Home Screen', 'i3sub': "You'll see the steps there",
     'copy': 'Copy link', 'copied': '✅ Link copied – open it in Safari or Chrome',
@@ -273,6 +273,9 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
             ),
         ]),
       );
+
+  /// پێشی Google، پاشی دانانا سەر شاشێ (تیرا خوارێ هێشتا دیار نەبیت)
+  bool get _askGoogle => platformKind == 'ios' && Backend.instance.userId != null && Backend.instance.provider == 'google' && !(Backend.instance.handReady && !other);
 
   /// 👤 ئەپا سەر شاشێ دێ ب کیژ هەژمارێ ڤەبیت؟ ئەگەر چوونا ژوور کەڤن بیت ➔ نوکە جارەکێ Google (نە پشتی دانانا سەر شاشێ)
   List<Widget> _who() {
@@ -406,7 +409,7 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
                 ...(ios ? _iosSteps() : _androidSteps()),
             ]),
             // ⬇️ شریتا خوارێ: ل Safari جهێ دوگمێ ل دویف مۆبایلێ دهێتە گوهۆڕین (Share ل ناڤەڕاستێ یان ⋯ ل لایێ ڕاستێ)
-            if (ios && !inAppBrowser && !iosNonSafari && !coach)
+            if (ios && !inAppBrowser && !iosNonSafari && !coach && !_askGoogle)
               Positioned(left: 0, right: 0, bottom: 0, child: _Arrow(c: c, label: t('arrow'))),
             // 🧭 ڕێنمایا مەزن (پشتی لێدانا دوگمێ کەسک)
             if (coach)

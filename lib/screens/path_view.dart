@@ -176,8 +176,8 @@ class ShapePainter extends CustomPainter {
     final rect = Rect.fromCircle(center: c + Offset(0, dy), radius: r);
     switch (state) {
       case NodeState.locked:
-        lipC = AppColors.lockLip;
-        faceP = Paint()..color = AppColors.lockFace;
+        lipC = Color.lerp(AppColors.lockLip, color, 0.16)!;
+        faceP = Paint()..color = Color.lerp(AppColors.lockFace, color, 0.20)!;
       case NodeState.gold:
         lipC = _goldLip;
         faceP = Paint()
@@ -199,6 +199,21 @@ class ShapePainter extends CustomPainter {
     }
     canvas.drawPath(lip, Paint()..color = lipC);
     canvas.drawPath(face, faceP);
+
+    // 🏅 زێڕ: چارچۆڤەیێ زێڕی ل دۆر مینایا شین (وەکی ئایکۆنا ASP)
+    if (state == NodeState.gold) {
+      final cc = c + Offset(0, dy), inner = polyPath(sides, cc, r * 0.80);
+      canvas.drawPath(polyPath(sides, cc, r * 0.845), Paint()..color = const Color(0xFF9A6408));
+      canvas.drawPath(
+          inner,
+          Paint()..shader = ui.Gradient.radial(cc - Offset(0, r * .25), r * 1.05, const [Color(0xFF1D4FB8), Color(0xFF0C2560), Color(0xFF061230)], const [0, .6, 1]));
+      canvas.drawPath(
+          inner,
+          Paint()
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = r * 0.035
+            ..color = const Color(0xFFFFE9A0));
+    }
 
     // ── لایێن شێوەی: هەر کۆرسەکا تەمامکری لایەکێ رۆهن دکەت ──
     // ✅ وانە تەمام بوو ➔ هێلێن جودا دبنە ئێک هێلا گرێدای ل دەرڤەیێ شێوەی (شێوە د ناڤ دا)
@@ -308,7 +323,7 @@ class FxPainter extends CustomPainter {
         final band = Paint()
           ..shader = ui.Gradient.linear(Offset(x - r * 0.45, c.dy - r), Offset(x + r * 0.45, c.dy + r), [
             Colors.white.withValues(alpha: 0),
-            Colors.white.withValues(alpha: 0.85),
+            Colors.white.withValues(alpha: 0.55),
             Colors.white.withValues(alpha: 0),
           ], const [0.2, 0.5, 0.8]);
         canvas.drawRect(Rect.fromCircle(center: c, radius: r * 1.3), band);
@@ -453,8 +468,12 @@ class _PathNodeViewState extends State<PathNodeView> with SingleTickerProviderSt
       final dy = _down ? ShapePainter.lipH - 2 : 0.0;
       Widget center;
       if (w.state == NodeState.gold) {
-        // 🏅 لۆگۆ د ناڤ زێڕی دا هاتییە هەلکۆلین (نە وێنەیەکێ پێڤەکری)
-        center = Image.asset('assets/brand/logo_gold.webp', width: rr * (w.sides == 3 ? 1.05 : 1.3), height: rr * (w.sides == 3 ? 1.05 : 1.3));
+        // 🏅 لۆگۆیێ ASP ب رەنگێن خۆ، د ناڤ چارچۆڤەیێ زێڕی دا
+        final k = switch (w.sides) { 3 => 0.74, 4 => 1.06, 5 => 0.98, _ => 1.08 };
+        center = Transform.translate(
+          offset: Offset(0, w.sides == 3 ? rr * 0.05 : 0),
+          child: Image.asset('assets/brand/logo_emblem.webp', width: rr * k, height: rr * k, filterQuality: FilterQuality.medium),
+        );
       } else {
         center = Icon(
           w.state == NodeState.locked ? Icons.lock_rounded : (w.state == NodeState.done ? Icons.check_rounded : w.icon),
@@ -528,6 +547,8 @@ class PathFx {
   static String? pendingGold;
   static String? pendingStage;
   static bool goldFailed = false;
+  static (String, int)? pendingJump; // ⤴️ ئەنجامێ تاقیکرنا بازدانێ
+  static bool goCurrent = false; // رێک بچیتە سەر وانا نوکە
 }
 
 /// ⭐ قۆناغ بۆ کەسێ بێ Pro ڤەکرییە؟ (ئەلفوبێ هەردەم)
@@ -579,6 +600,8 @@ void openLessonSheet(BuildContext context, PathLesson l) {
                       ? tr(n, '🏅 زێڕ — دووبارەکرن: XP ١ بۆ هەر بەرسڤەکێ', '🏅 Gold – Wiederholen: 1 XP pro Antwort', '🏅 Gold – replay: 1 XP per answer')
                       : done
                           ? tr(n, '✅ تەمام — دووبارە بکە دا ببیتە زێڕ 🏅', '✅ Fertig – wiederhole für Gold 🏅', '✅ Done – replay for gold 🏅')
+                          : p.lessonSkipped(l)
+                          ? tr(n, '⏩ هێشتا نەخواندییە · ${kuNum(c)} ژ ${kuNum(l.courses)} کۆرسان', '⏩ Noch nicht gelernt · $c von ${l.courses} Kursen', '⏩ Not learned yet · $c of ${l.courses} courses')
                           : tr(n, 'کۆرس ${kuNum(c + 1)} ژ ${kuNum(l.courses)}${l.isAlphabet ? '' : ' · ${focusOf(l, c).title(n)}'}',
                               'Kurs ${c + 1} von ${l.courses}${l.isAlphabet ? '' : ' · ${focusOf(l, c).title(n)}'}',
                               'Course ${c + 1} of ${l.courses}${l.isAlphabet ? '' : ' · ${focusOf(l, c).title(n)}'}'),
@@ -794,8 +817,8 @@ void startPathLesson(BuildContext context, PathLesson l) {
 
 // ═══════════════════════ رێک ═══════════════════════
 /// هەمی رێک وەکی لیستا ویجێتان (د ناڤ ListView ـا سەرەکی دا)
-/// [only] = تنێ ئەڤ بەشە (بۆ بەشێن تەمامکری د پرۆفایلێ دا)؛ null = بەشێ نوکە
-List<Widget> buildPathItems(BuildContext context, {required GlobalKey currentKey, List<PathSection>? only}) {
+/// [heads] = جهێ سەرێ هەر قۆناغەکێ (بۆ شریتا سەری) · [only] = تنێ ئەڤ بەشە (بۆ بەشێن تەمامکری د پرۆفایلێ دا)؛ null = بەشێ نوکە
+List<Widget> buildPathItems(BuildContext context, {required GlobalKey currentKey, List<PathSection>? only, Map<String, GlobalKey>? heads}) {
   final p = ProgressService.instance;
   final boost = RewardsService.instance.boostActive && RewardsService.instance.xpMultiplier >= 2;
   final german = p.targetLang == AppLanguage.german;
@@ -815,7 +838,7 @@ List<Widget> buildPathItems(BuildContext context, {required GlobalKey currentKey
       final firstOfLek = si == 0 || sec.stages[si - 1].lektion != st.lektion;
       final lastOfLek = si == sec.stages.length - 1 || sec.stages[si + 1].lektion != st.lektion;
       if (german && lek != null && firstOfLek) out.add(_LektionHeader(lek));
-      out.add(_StageHeader(st));
+      out.add(heads == null ? _StageHeader(st) : KeyedSubtree(key: heads.putIfAbsent(st.id, GlobalKey.new), child: _StageHeader(st)));
       out.add(_StageGrid(st: st, currentKey: currentKey, boost: boost, lekTest: german && lastOfLek ? lek : null));
       // 🪙 پشتی ئەزموونا وانێ: پرسیارا دیاریێ
       if (german && lek != null && lastOfLek) out.add(ExamCoinNode(examId: 'lek_${lek.n}', section: lek.section));
@@ -876,7 +899,7 @@ class _NextSectionCard extends StatelessWidget {
     final p = ProgressService.instance;
     final n = p.nativeLang;
     final total = cur.stages.length;
-    final done = cur.stages.where(p.stageDone).length;
+    final done = cur.stages.where(p.stagePassed).length;
     final left = total - done;
     return Container(
       margin: const EdgeInsets.only(top: 10, bottom: 8),
@@ -1051,7 +1074,7 @@ class _StageGrid extends StatelessWidget {
     final cur = p.currentLesson;
     final items = _items();
     final unlocked = p.stageUnlocked(st);
-    final stageDone = p.stageDone(st);
+    final stageDone = p.stagePassed(st);
     final rtl = n.direction == TextDirection.rtl;
     return LayoutBuilder(builder: (ctx, cons) {
       final w = cons.maxWidth;
@@ -1120,7 +1143,7 @@ class _StageGrid extends StatelessWidget {
             height: ps,
             child: IgnorePointer(
               child: Opacity(
-                opacity: unlocked ? 0.95 : 0.30,
+                opacity: unlocked ? 0.95 : 0.45,
                 child: Transform.rotate(angle: i % 4 == 1 ? -0.10 : 0.10, child: ConceptPic(pics[pk++], size: ps)),
               ),
             ),
@@ -1140,6 +1163,8 @@ class _StageGrid extends StatelessWidget {
             final done = p.lessonDone(l);
             final gold = p.lessonGold(l);
             isCur = cur == l;
+            final skipped = p.lessonSkipped(l) && !isCur;
+            if (skipped) bubble = '\u2066${kuNum(p.coursesDone(l))}/${kuNum(l.courses)}\u2069'; // هێشتا نەخواندی
             if (isCur) bubble = p.coursesDone(l) == 0 ? tr(n, 'دەستپێبکە', 'START', 'START') : '${kuNum(p.coursesDone(l))}/${kuNum(l.courses)}';
             node = PathNodeView(
               sides: l.courses,
@@ -1150,11 +1175,11 @@ class _StageGrid extends StatelessWidget {
               boost: boost && lu && !gold,
               size: size,
               drawIn: PathFx.justDone == l.id,
-              icon: l.isAlphabet ? Icons.abc_rounded : Icons.star_rounded,
+              icon: skipped ? Icons.fast_forward_rounded : (l.isAlphabet ? Icons.abc_rounded : Icons.star_rounded),
               onTap: () => _tapLesson(context, l),
             );
           case _Kind.review:
-            final open = unlocked && p.lessonDone(st.lessons[(st.lessons.length / 2).ceil() - 1]);
+            final open = unlocked && p.lessonPassed(st.lessons[(st.lessons.length / 2).ceil() - 1]);
             final done = p.reviewDone(st);
             node = PathNodeView(
               sides: 0,
@@ -1207,7 +1232,17 @@ class _StageGrid extends StatelessWidget {
           ));
         }
       }
-      return SizedBox(height: h, child: Stack(clipBehavior: Clip.none, children: children));
+      return Container(
+        height: h,
+        // 🎨 رۆناهیەکا نەرم ب رەنگێ قۆناغێ
+        decoration: BoxDecoration(
+          gradient: RadialGradient(
+            radius: 0.95,
+            colors: [st.color.withValues(alpha: unlocked ? (AppColors.dark ? 0.20 : 0.16) : 0.07), st.color.withValues(alpha: 0)],
+          ),
+        ),
+        child: Stack(clipBehavior: Clip.none, children: children),
+      );
     });
   }
 
@@ -1218,7 +1253,7 @@ class _StageGrid extends StatelessWidget {
       };
 
   bool _done(_Item it, ProgressService p) => switch (it.kind) {
-        _Kind.lesson => p.lessonDone(it.lesson!),
+        _Kind.lesson => p.lessonPassed(it.lesson!),
         _Kind.review => p.reviewDone(st),
         _Kind.exam => (p.examBest(lekTest != null ? 'lek_${lekTest!.n}' : 'st_${st.id}') ?? 0) >= 60,
       };
@@ -1566,62 +1601,98 @@ void _openExam(BuildContext context, PathStage st, LektionInfo? lek) {
 void _tapLesson(BuildContext context, PathLesson l) {
   if (!proGate(context, stageFree(l.stage))) return;
   final p = ProgressService.instance;
-  final n = p.nativeLang;
   final st = l.stage;
-  if (!p.stageUnlocked(st)) {
-    final open = p.openStageExcept(st);
-    if (open != null) {
-      final left = open.lessons.where((x) => !p.lessonDone(x)).length;
-      showDialog(
-        context: context,
-        builder: (ctx) => Directionality(
-          textDirection: n.direction,
-          child: AlertDialog(
-            title: Text(tr(n, '🔒 پێشی قۆناغا خۆ تەمام بکە', '🔒 Erst die aktuelle Stufe beenden', '🔒 Finish your stage first')),
-            content: Text(tr(
-                n,
-                'تە دەست ب قۆناغا ${kuNum(open.no)} (${_secName(open.section, n)}) کرییە. ${kuNum(left)} وانە ماینە — پشتی تەمامکرنا وێ تو دشێی بازدەیە هەر قۆناغەکا تە بڤێت.',
-                'Du hast Stufe ${open.no} begonnen. Noch $left Lektion(en) – danach kannst du springen, wohin du willst.',
-                'You started stage ${open.no}. $left lesson(s) left – then you can jump anywhere.')),
-            actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('OK'))],
-          ),
-        ),
-      );
-      return;
-    }
-    showDialog(
-      context: context,
-      builder: (ctx) => Directionality(
-        textDirection: n.direction,
-        child: AlertDialog(
-          title: Text(tr(n, '⤴️ بازدان بۆ قۆناغا ${kuNum(st.no)}؟', '⤴️ Zu Stufe ${st.no} springen?', '⤴️ Jump to stage ${st.no}?')),
-          content: Text(tr(
-              n,
-              'ئەگەر تو ڤان بابەتان دزانی، دشێی ژ ڤێرێ دەستپێبکەی. بەلێ تێبینی: پشتی دەستپێکرنێ، دڤێت هەمی وانەیێن ڤێ قۆناغێ تەمام بکەی (هەتا ئەگەر ئێک ژی مابیت).',
-              'Wenn du das schon kannst, starte hier. Aber: Einmal begonnen, musst du alle Lektionen dieser Stufe abschließen.',
-              'If you already know this, start here. Once started, you must finish all lessons of this stage.')),
-          actions: [
-            TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr(n, 'نە', 'Nein', 'No'))),
-            FilledButton(
-              onPressed: () async {
-                Navigator.pop(ctx);
-                await p.jumpTo(st);
-                if (context.mounted) openLessonSheet(context, st.lessons.first);
-              },
-              child: Text(tr(n, 'بەلێ، بازدە', 'Ja, springen', 'Yes, jump')),
-            ),
-          ],
-        ),
-      ),
-    );
-    return;
-  }
-  if (!p.lessonUnlocked(l)) {
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-        content: Text(tr(n, 'پێشی وانەیا بەری ڤێ تەمام بکە 🔒', 'Schließe zuerst die vorherige Lektion ab 🔒', 'Finish the previous lesson first 🔒'))));
+  if (!p.stageUnlocked(st) || !p.lessonUnlocked(l)) {
+    openJump(context, l);
     return;
   }
   openLessonSheet(context, l);
+}
+
+/// ⤴️ بازدان: پێشی تاقیکرنەکا زەحمەت و جوراوجور؛ ٨٠٪+ ➔ وانەیێن د ناڤبەرێ دا ڤەدبن (ب نیشانا «نەخواندی») و ژ [to] بەردەوام دبیت.
+/// ئەگەر بتنێ کۆرسەک مابیت ➔ بازدان پێدڤی نینە.
+void openJump(BuildContext context, PathLesson to) {
+  if (!proGate(context, stageFree(to.stage))) return;
+  final p = ProgressService.instance;
+  final n = p.nativeLang;
+  final skip = p.jumpLessons(to);
+  if (skip.isEmpty) return openLessonSheet(context, to);
+  final left = skip.fold<int>(0, (a, l) => a + l.courses - p.coursesDone(l));
+  void info(String emoji, String title, String body, {required String go, required VoidCallback onGo}) => showDialog(
+        context: context,
+        builder: (ctx) => Directionality(
+          textDirection: n.direction,
+          child: Dialog(
+            backgroundColor: AppColors.card,
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(26), side: BorderSide(color: to.stage.color.withValues(alpha: .7), width: 2)),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(20, 22, 20, 16),
+              child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                Center(child: EmojiPic(emoji, size: 72)),
+                const SizedBox(height: 12),
+                Text(title, textAlign: TextAlign.center, style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900, color: AppColors.fg, height: 1.4)),
+                const SizedBox(height: 8),
+                Text(body, textAlign: TextAlign.center, style: TextStyle(fontSize: 16, height: 1.7, color: AppColors.fg70)),
+                const SizedBox(height: 18),
+                BigButton(
+                    label: go,
+                    color: AppColors.green,
+                    onPressed: () {
+                      Navigator.pop(ctx);
+                      onGo();
+                    }),
+                TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr(n, 'پاشی', 'Später', 'Later'), style: TextStyle(color: AppColors.fg54, fontSize: 15.5))),
+              ]),
+            ),
+          ),
+        ),
+      );
+  if (left <= 1) {
+    info(
+        '💪',
+        tr(n, 'بتنێ کۆرسەک ماینە!', 'Nur noch ein Kurs!', 'Only one course left!'),
+        tr(n, 'بازدان پێدڤی نینە. ڤێ کۆرسێ تەمام بکە، پاشی ئەڤ وانە ب خۆ ڤەدبیت.', 'Kein Sprung nötig: Beende diesen Kurs, dann öffnet sich die Lektion von selbst.',
+            'No need to jump. Finish this course and the lesson opens by itself.'),
+        go: tr(n, 'تەمام بکە', 'Beenden', 'Finish it'),
+        onGo: () => openLessonSheet(context, skip.first));
+    return;
+  }
+  // پەیڤێن هەمی وانەیێن بازدای: ژ هەر وانەیەکێ ب رێز، دا هەمی بابەت بهێنە پرسیارکرن
+  final lists = [for (final l in skip) [...l.concepts]..shuffle()];
+  final pool = <WordConcept>[];
+  for (var k = 0; pool.length < 24 && lists.any((x) => x.length > k); k++) {
+    for (final x in lists) {
+      if (k < x.length && pool.length < 24 && !pool.any((c) => c.id == x[k].id)) pool.add(x[k]);
+    }
+  }
+  final count = (12 + skip.length).clamp(15, 24);
+  info(
+      '🚀',
+      tr(n, 'بازدان بۆ قۆناغا ${kuNum(to.stage.no)}', 'Zu Stufe ${to.stage.no} springen', 'Jump to stage ${to.stage.no}'),
+      tr(
+          n,
+          'پێشی تاقیکرنەکا زەحمەت: نێزیکی ${kuNum(count)} پرسیارێن جوراوجور ژ وان ${kuNum(skip.length)} وانەیێن تو دێ ب سەر دا بازدەی.\n\nئەگەر تە ٨٠٪ یان پتر ئینا، ئەو وانە هەمی ڤەدبن و تو ژ ڤێرێ بەردەوام دبی. دل ناچن. ❤️',
+          'Zuerst ein schwerer Test: etwa $count gemischte Fragen aus den ${skip.length} Lektionen, die du überspringst.\n\nMit 80 % oder mehr öffnen sich alle, und du machst hier weiter. Es kostet keine Herzen. ❤️',
+          'First a hard test: about $count mixed questions from the ${skip.length} lessons you skip.\n\nWith 80% or more they all open and you continue from here. It costs no hearts. ❤️'),
+      go: tr(n, 'دەست ب تاقیکرنێ بکە', 'Test starten', 'Start the test'),
+      onGo: () => Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (_) => InteractiveLessonScreen(
+                unit: null,
+                concepts: pool.take(count).toList(),
+                countUnit: false,
+                hard: true,
+                redo: true,
+                jumpTest: true,
+                maxQuestions: count,
+                onDone: (pct) {
+                  if (pct >= 80) p.jumpPass(to);
+                  PathFx.pendingJump = (to.id, pct);
+                },
+              ),
+            ),
+          ));
 }
 
 String _secName(int s, AppLanguage n) => tr(n, 'بەشا ${kuNum(s)}', 'Teil $s', 'Section $s');
@@ -1833,10 +1904,14 @@ class _StageHeader extends StatelessWidget {
           if (!stageFree(st))
             const ProBadge(size: 15)
           else if (!unlocked && st.section > 0)
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
-              decoration: BoxDecoration(color: Colors.black26, borderRadius: BorderRadius.circular(12)),
-              child: Text(tr(n, '⤴️ بازدان', '⤴️ Springen', '⤴️ Jump'), style: const TextStyle(color: Colors.white, fontSize: 12)),
+            InkWell(
+              borderRadius: BorderRadius.circular(14),
+              onTap: () => openJump(context, st.lessons.first),
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
+                decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(14)),
+                child: Text(tr(n, '⤴️ بازدان', '⤴️ Springen', '⤴️ Jump'), style: TextStyle(color: _darken(st.color, .35), fontSize: 14, fontWeight: FontWeight.w900)),
+              ),
             )
           else if (g != null)
             InkWell(
@@ -1861,7 +1936,7 @@ class _StageHeader extends StatelessWidget {
         ]),
       );
     return Opacity(
-      opacity: unlocked ? 1 : 0.62,
+      opacity: unlocked ? 1 : 0.78,
       // 🏅 قۆناغا زێڕ: بریسکەک ب سەر دا دچیت و چرووسک
       child: gold ? _GoldShine(radius: 22, margin: const EdgeInsets.only(top: 10, bottom: 10), child: box) : box,
     );
@@ -2056,6 +2131,13 @@ Future<void> maybeCelebratePath(BuildContext context) async {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(
         content: Text(tr(n, 'بۆ زێڕێ ٧٠٪+ پێدڤییە — جارەکا دی تاقی بکە 💪', 'Für Gold brauchst du 70 %+ – nochmal! 💪', 'You need 70%+ for gold – try again! 💪'))));
   }
+  final jp = PathFx.pendingJump;
+  if (jp != null) {
+    PathFx.pendingJump = null;
+    final to = pathLessonById(jp.$1);
+    if (to != null) await _jumpResult(context, to, jp.$2);
+    return;
+  }
   final gid = PathFx.pendingGold;
   final sid = PathFx.pendingStage;
   PathFx.pendingGold = null;
@@ -2110,4 +2192,103 @@ Future<void> maybeCelebratePath(BuildContext context) async {
       ),
     ),
   );
+}
+
+/// ⤴️ ئەنجامێ تاقیکرنا بازدانێ
+Future<void> _jumpResult(BuildContext context, PathLesson to, int pct) async {
+  final n = ProgressService.instance.nativeLang;
+  final ok = pct >= 80;
+  if (ok) PathFx.goCurrent = true;
+  final again = await showDialog<bool>(
+    context: context,
+    builder: (ctx) => Directionality(
+      textDirection: n.direction,
+      child: Dialog(
+        backgroundColor: AppColors.card,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(26), side: BorderSide(color: ok ? AppColors.green : AppColors.orange, width: 2)),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(20, 24, 20, 16),
+          child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Center(child: EmojiPic(ok ? '🎉' : '💪', size: 78)),
+            const SizedBox(height: 10),
+            Text('\u2066${kuNum(pct)}٪\u2069', textAlign: TextAlign.center, style: TextStyle(fontSize: 34, fontWeight: FontWeight.w900, color: ok ? AppColors.green : AppColors.orange)),
+            const SizedBox(height: 6),
+            Text(
+              ok
+                  ? tr(n, 'دەستخۆش! قۆناغا ${kuNum(to.stage.no)} بۆ تە ڤەبوو', 'Super! Stufe ${to.stage.no} ist offen', 'Well done! Stage ${to.stage.no} is open')
+                  : tr(n, 'هێشتا نە! ٨٠٪ پێدڤییە', 'Noch nicht! Du brauchst 80 %', 'Not yet! You need 80%'),
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900, color: AppColors.fg, height: 1.4),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              ok
+                  ? tr(n, 'وانەیێن تو ب سەر دا بازدای ب نیشانا ⏩ ڤەکرینە. هەر دەمێ تە بڤێت، دشێی وان ژی بخوینی.',
+                      'Die übersprungenen Lektionen sind offen und mit ⏩ markiert. Du kannst sie jederzeit nachholen.',
+                      'The skipped lessons are open and marked ⏩. You can do them any time.')
+                  : tr(n, 'خەم نینە. چەند وانەیەکان بخوینە و دیسا تاقی بکە. چ ژ پێشکەفتنا تە نەچوویە.',
+                      'Kein Problem. Lerne ein paar Lektionen und versuch es noch einmal. Du hast nichts verloren.',
+                      'No problem. Do a few lessons and try again. You lost nothing.'),
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: 16, height: 1.7, color: AppColors.fg70),
+            ),
+            const SizedBox(height: 16),
+            BigButton(
+                label: ok ? tr(n, 'بەردەوام بە', 'Weiter', 'Continue') : tr(n, 'باشە', 'OK', 'OK'),
+                color: ok ? AppColors.green : AppColors.accent,
+                onPressed: () => Navigator.pop(ctx, false)),
+            if (!ok)
+              TextButton(
+                  onPressed: () => Navigator.pop(ctx, true),
+                  child: Text(tr(n, 'دیسا تاقی بکە', 'Nochmal versuchen', 'Try again'), style: const TextStyle(fontSize: 15.5))),
+          ]),
+        ),
+      ),
+    ),
+  );
+  if (again == true && context.mounted) openJump(context, to);
+}
+
+/// 📌 شریتا سەری: دەمێ سەرێ قۆناغێ ژ شاشێ دەردکەڤیت، ناڤ و پێشکەفتنا وێ دیار دمینیت
+class StageStrip extends StatelessWidget {
+  final PathStage? st;
+  const StageStrip(this.st, {super.key});
+  @override
+  Widget build(BuildContext context) {
+    final p = ProgressService.instance;
+    final n = p.nativeLang;
+    final s = st;
+    final nDone = s == null ? 0 : s.lessons.where(p.lessonDone).length;
+    return IgnorePointer(
+      child: AnimatedSwitcher(
+        duration: const Duration(milliseconds: 220),
+        transitionBuilder: (c, a) => FadeTransition(opacity: a, child: SlideTransition(position: Tween(begin: const Offset(0, -.5), end: Offset.zero).animate(a), child: c)),
+        child: s == null
+            ? const SizedBox.shrink()
+            : Container(
+                key: ValueKey(s.id),
+                margin: const EdgeInsets.fromLTRB(20, 4, 20, 0),
+                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 9),
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(colors: [_lighten(s.color, .06), _darken(s.color, .22)]),
+                  borderRadius: BorderRadius.circular(18),
+                  border: Border.all(color: Colors.white.withValues(alpha: .28), width: 1.3),
+                  boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: .35), blurRadius: 14, offset: const Offset(0, 5))],
+                ),
+                child: Row(children: [
+                  Expanded(
+                    child: Text(
+                      '${s.section == 0 ? tr(n, 'ئەلفوبێ', 'Alphabet', 'Alphabet') : tr(n, 'قۆناغا ${kuNum(s.no)}', 'Stufe ${s.no}', 'Stage ${s.no}')}  ·  ${s.title(n).split(' · ').first}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w900, height: 1.4),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Text('\u2066${kuNum(nDone)}/${kuNum(s.lessons.length)}\u2069', style: const TextStyle(color: Colors.white, fontSize: 14.5, fontWeight: FontWeight.w900)),
+                ]),
+              ),
+      ),
+    );
+  }
 }

@@ -52,6 +52,9 @@ class ProgressService extends ChangeNotifier {
 
   /// قۆناغێن فێرخواز بازدایە سەر (Jump)
   Set<String> pathJumped = {};
+
+  /// ⤴️ وانەیێن ب تاقیکرنا بازدانێ دەرباز بووین (هێشتا نەهاتینە خواندن، بەلێ ڤەکرینە)
+  Set<String> pathSkipped = {};
   int perfectLessons = 0;
   int bestStreak = 0;
 
@@ -271,6 +274,7 @@ class ProgressService extends ChangeNotifier {
     } catch (_) {}
     _migrateShapes();
     pathJumped = (_p.getStringList('pathj_$_pairKey') ?? []).toSet();
+    pathSkipped = (_p.getStringList('pathk_$_pairKey') ?? []).toSet();
   }
 
   // ───────── 🛤️ رێکا نوو: شێوە، زێڕ، بازدان ─────────
@@ -283,31 +287,28 @@ class ProgressService extends ChangeNotifier {
   bool stageDone(PathStage s) => s.lessons.every(lessonDone);
   bool stageGold(PathStage s) => s.lessons.every(lessonGold);
   bool stageStarted(PathStage s) => s.lessons.any((l) => lessonDone(l) || _pc(l) > 0);
-  bool stageOpen(PathStage s) => stageStarted(s) && !stageDone(s);
+  bool stageOpen(PathStage s) => stageStarted(s) && !stagePassed(s);
+
+  /// ⤴️ ب تاقیکرنێ دەرباز بووی (نە خواندی) · دەربازبوون = تەمام یان بازدای
+  bool lessonSkipped(PathLesson l) => !lessonDone(l) && pathSkipped.contains(l.id);
+  bool lessonPassed(PathLesson l) => lessonDone(l) || pathSkipped.contains(l.id);
+  bool stagePassed(PathStage s) => s.lessons.every(lessonPassed);
 
   bool stageUnlocked(PathStage s) {
     if (s.section == 0 || s.gIndex == 0) return true;
     if (pathJumped.contains(s.id) || stageStarted(s)) return true;
     final prev = pathStages[s.gIndex - 1];
     if (prev.section == 0) return true; // قۆناغا ئێکێ یا بەشا ١: ئەلفوبێ نە مەرجە
-    return stageDone(prev);
+    return stagePassed(prev);
   }
 
   bool lessonUnlocked(PathLesson l) =>
-      stageUnlocked(l.stage) && (l.index == 0 || lessonDone(l) || _pc(l) > 0 || lessonDone(l.stage.lessons[l.index - 1]));
-
-  /// قۆناغەکا دەستپێکری و تەمام نەکری (ژ بلی ئەلفوبێ) — دڤێت پێشی ئەو بهێتە تەمامکرن
-  PathStage? openStageExcept(PathStage s) {
-    for (final x in pathStages) {
-      if (x.section > 0 && x != s && _onPath(x) && stageOpen(x)) return x;
-    }
-    return null;
-  }
+      stageUnlocked(l.stage) && (l.index == 0 || lessonPassed(l) || _pc(l) > 0 || lessonPassed(l.stage.lessons[l.index - 1]));
 
   // ───────── 📚 بەش: تنێ بەشێ نوکە ل رێکێ دیارە ─────────
 
   /// بەش تەمام بوو؟ (هەمی قۆناغێن وی)
-  bool sectionDone(PathSection s) => s.stages.isNotEmpty && s.stages.every(stageDone);
+  bool sectionDone(PathSection s) => s.stages.isNotEmpty && s.stages.every(stagePassed);
 
   List<PathSection> get _realSections => pathSections.where((s) => s.n > 0 && !s.comingSoon && s.stages.isNotEmpty).toList();
 
@@ -354,10 +355,14 @@ class ProgressService extends ChangeNotifier {
     for (final st in pathStages) {
       if (st.section > 0 && vis.contains(st.section) && stageOpen(st)) {
         for (final l in st.lessons) {
-          if (!lessonDone(l)) return l;
+          if (!lessonPassed(l)) return l;
         }
       }
     }
+    for (final l in pathLessons) {
+      if (vis.contains(l.stage.section) && !lessonPassed(l) && lessonUnlocked(l)) return l;
+    }
+    // هەمی دەرباز بوون ➔ وانەیێن بازدای یێن هێشتا نەخواندی
     for (final l in pathLessons) {
       if (vis.contains(l.stage.section) && !lessonDone(l) && lessonUnlocked(l)) return l;
     }
@@ -372,8 +377,21 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future<void> jumpTo(PathStage s) async {
-    pathJumped.add(s.id);
+  /// ⤴️ وانەیێن د ناڤبەرا تە و [to] دا یێن هێشتا نەهاتینە تەمامکرن (ژ بلی ئەلفوبێ)
+  List<PathLesson> jumpLessons(PathLesson to) => [
+        for (final l in pathLessons)
+          if (l.stage.section > 0 &&
+              l.stage.section == to.stage.section &&
+              (l.stage.gIndex < to.stage.gIndex || (l.stage == to.stage && l.index < to.index)) &&
+              !lessonPassed(l))
+            l,
+      ];
+
+  /// تاقیکرنا بازدانێ سەرکەفت (٨٠٪+): وانەیێن بەری [to] ڤەدبن (ب نیشانا «نەخواندی»)، و [to] دبیتە وانا نوکە
+  Future<void> jumpPass(PathLesson to) async {
+    pathSkipped.addAll(jumpLessons(to).map((l) => l.id));
+    pathJumped.add(to.stage.id);
+    await _p.setStringList('pathk_$_pairKey', pathSkipped.toList());
     await _p.setStringList('pathj_$_pairKey', pathJumped.toList());
     notifyListeners();
   }

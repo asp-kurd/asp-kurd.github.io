@@ -38,6 +38,7 @@ if B.exists():
     for n in ("Icon-192.png", "Icon-512.png", "Icon-maskable-192.png", "Icon-maskable-512.png"):
         shutil.copy(B / n, Path("web/icons") / n)
     shutil.copy(B / "favicon.png", "web/favicon.png")
+    shutil.copy(B / "share.jpg", "web/share.jpg")  # 🔗 وێنەیێ لینکێ
     shutil.copy(B / "apple-touch-icon.png", "web/apple-touch-icon.png")
     if (B / "privacy.html").exists():
         shutil.copy(B / "privacy.html", "web/privacy.html")  # 🔒 بۆ Facebook/Google
@@ -141,3 +142,15 @@ if "asp-scan.js" not in s:
     s = s.replace("</body>", '  <script src="/asp-scan.js" defer></script>\n  <script src="/asp-book.js" defer></script>\n</body>', 1)
     i.write_text(s, encoding="utf-8")
     print("scanner added")
+
+# 🔗 دەمێ لینک د WhatsApp / Instagram / Telegram دا دهێتە نارتن: وێنە و ناڤونیشان
+s = i.read_text(encoding="utf-8")
+if "og:image" not in s:
+    T, D = "ASP · ئەلمانی و ئینگلیزی ب کوردی", "ب وانەیێن کورت، ب دەنگ و ب زمانێ خۆ فێر ببە. نوکە دەست پێ بکە!"
+    og = "".join(f'  <meta property="{k}" content="{v}">\n' for k, v in {
+        "og:type": "website", "og:site_name": "ASP", "og:title": T, "og:description": D, "og:url": "https://asp-poya.com/",
+        "og:image": "https://asp-poya.com/share.jpg", "og:image:type": "image/jpeg", "og:image:width": "1200", "og:image:height": "630"}.items())
+    og += f'  <meta name="twitter:card" content="summary_large_image">\n  <meta name="twitter:title" content="{T}">\n  <meta name="twitter:image" content="https://asp-poya.com/share.jpg">\n'
+    s = s.replace("</head>", og + "</head>", 1)
+    i.write_text(s, encoding="utf-8")
+    print("share preview added")

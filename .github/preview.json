@@ -1,7 +1,7 @@
 [
  [
   "k1",
-  "demo=newhome&theme=dark&quiet=1",
+  "demo=newhome&ny=1&theme=dark&quiet=1",
   [
    [
     "wait",
@@ -13,7 +13,7 @@
    ],
    [
     "wheel",
-    700
+    600
    ],
    [
     "wait",
@@ -25,7 +25,7 @@
    ],
    [
     "wheel",
-    700
+    600
    ],
    [
     "wait",
@@ -37,7 +37,7 @@
    ],
    [
     "wheel",
-    700
+    600
    ],
    [
     "wait",
@@ -58,6 +58,14 @@
     5
    ],
    [
+    "wheel",
+    1300
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
     "shot",
     "a"
    ],
@@ -75,7 +83,7 @@
    ],
    [
     "wheel",
-    700
+    500
    ],
    [
     "wait",
@@ -87,7 +95,7 @@
    ],
    [
     "wheel",
-    700
+    600
    ],
    [
     "wait",
@@ -99,7 +107,7 @@
    ],
    [
     "wheel",
-    700
+    600
    ],
    [
     "wait",
@@ -125,7 +133,7 @@
    ],
    [
     "wheel",
-    700
+    1700
    ],
    [
     "wait",
@@ -134,24 +142,12 @@
    [
     "shot",
     "b"
-   ],
-   [
-    "wheel",
-    700
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "shot",
-    "c"
    ]
   ]
  ],
  [
   "k4",
-  "demo=abc&t=wordBank&theme=dark&quiet=1",
+  "demo=jump&s=ask&theme=dark&quiet=1",
   [
    [
     "wait",
@@ -165,7 +161,7 @@
  ],
  [
   "k5",
-  "demo=abc&t=listenBank&theme=dark&quiet=1",
+  "demo=jump&s=test&theme=dark&quiet=1",
   [
    [
     "wait",
@@ -179,11 +175,11 @@
  ],
  [
   "k6",
-  "demo=abc&t=reverse&theme=dark&quiet=1",
+  "demo=jump&s=ok&theme=dark&quiet=1",
   [
    [
     "wait",
-    4
+    5
    ],
    [
     "shot",
@@ -193,11 +189,11 @@
  ],
  [
   "k7",
-  "demo=abc&t=intro&theme=dark&quiet=1",
+  "demo=jump&s=no&theme=dark&quiet=1",
   [
    [
     "wait",
-    4
+    5
    ],
    [
     "shot",
@@ -207,25 +203,11 @@
  ],
  [
   "k8",
-  "demo=abc&t=cloze&theme=light&quiet=1",
+  "demo=jump&theme=dark&quiet=1",
   [
    [
     "wait",
-    4
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "k9",
-  "demo=gate&gl=ku&theme=dark&quiet=1",
-  [
-   [
-    "wait",
-    4
+    7
    ],
    [
     "shot",
@@ -233,7 +215,79 @@
    ],
    [
     "wheel",
-    500
+    -600
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ],
+   [
+    "wheel",
+    -600
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "c"
+   ]
+  ]
+ ],
+ [
+  "k9",
+  "demo=pathgold&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    5
+   ],
+   [
+    "wheel",
+    1300
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    600
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
+   ]
+  ]
+ ],
+ [
+  "w1",
+  "demo=path&theme=dark&quiet=1",
+  [
+   [
+    "wait",
+    5
+   ],
+   [
+    "shot",
+    "a"
+   ],
+   [
+    "wheel",
+    900
    ],
    [
     "wait",
