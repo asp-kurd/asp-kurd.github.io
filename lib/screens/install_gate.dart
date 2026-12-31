@@ -51,6 +51,7 @@ const _tx = <String, Map<String, String>>{
     's3': 'ل «{add}» بدە', 's3sub': 'لیستێ بۆ خوارێ ببە. ئەگەر نەدیت، پێشی ل «{more}» بدە.',
     's4': 'ل «{ok}» بدە', 's4sub': 'ل سەری ل لایێ ڕاستێ. «{web}» ڤەکری بهێلە ✅',
     's5': 'ئەپا ASP ژ سەر شاشێ ڤەکە', 's5sub': 'و ژ وێرێ دەست پێ بکە، هەمی تشت ل وێرێ دمینیت',
+    'who': 'ئەپ دێ ب ڤێ هەژمارێ ڤەبیت:', 'whoAsk': 'پێشی جارەکێ ل Google بدە، دا ئەپ ب هەژمارا تە ڤەبیت و پاشی دووبارە نەخوازیت.', 'whoAlt': 'هەژمارەکا دی',
     'arrow': 'ل خوارێ ل {share} بدە',
     'coach': '٣ گاڤێن ب ساناهی 👇', 'close': 'دەست ل هەر جهەکی بدە دا بگری',
     'a1': 'ل ⋮ بدە', 'a1sub': 'ل سەری ل لایێ ڕاستێ یێ Chrome', 'a2': '«Install app» یان «Add to Home screen»', 'a3': 'ئەپا ASP ژ سەر شاشێ ڤەکە', 'a3sub': 'و ژ وێرێ دەست پێ بکە',
@@ -69,6 +70,7 @@ const _tx = <String, Map<String, String>>{
     's3': '«{add}» دابگرە', 's3sub': 'لیستەکە بۆ خوارەوە ببە. ئەگەر نەتبینی، سەرەتا «{more}» دابگرە.',
     's4': '«{ok}» دابگرە', 's4sub': 'لە سەرەوە لای ڕاست. «{web}» کراوە بهێڵەوە ✅',
     's5': 'ئەپی ASP لە سەر شاشەکە بکەرەوە', 's5sub': 'و لەوێوە دەست پێ بکە، هەموو شتێک لەوێ دەمێنێتەوە',
+    'who': 'ئەپەکە بەم هەژمارە دەکرێتەوە:', 'whoAsk': 'سەرەتا جارێک Google دابگرە، بۆ ئەوەی ئەپەکە بە هەژمارەکەت بکرێتەوە و دواتر دووبارە داوای نەکات.', 'whoAlt': 'هەژمارێکی تر',
     'arrow': 'لە خوارەوە {share} دابگرە',
     'coach': '٣ هەنگاوی ئاسان 👇', 'close': 'هەر شوێنێک دابگرە بۆ داخستن',
     'a1': '⋮ دابگرە', 'a1sub': 'لە سەرەوە لای ڕاستی Chrome', 'a2': '«Install app» یان «Add to Home screen»', 'a3': 'ئەپی ASP لە سەر شاشەکە بکەرەوە', 'a3sub': 'و لەوێوە دەست پێ بکە',
@@ -87,6 +89,7 @@ const _tx = <String, Map<String, String>>{
     's3': 'Li «{add}» bixe', 's3sub': 'Lîsteyê ber bi jêr ve bibe. Heke nedît, pêşî li «{more}» bixe.',
     's4': 'Li «{ok}» bixe', 's4sub': 'Li jor aliyê rastê. «{web}» vekirî bihêle ✅',
     's5': 'App a ASP ji ser ekranê veke', 's5sub': 'û ji wir dest pê bike, her tişt li wir dimîne',
+    'who': 'Sepan dê bi vî hesabî vebe:', 'whoAsk': 'Pêşî carekê li Google bixe, da ku sepan bi hesabê te vebe û paşê dîsa nexwaze.', 'whoAlt': 'Hesabekî din',
     'arrow': 'Li jêr li {share} bixe',
     'coach': '3 gavên hêsan 👇', 'close': 'Li her derekê bixe da ku bigire',
     'a1': 'Li ⋮ bixe', 'a1sub': 'Li jor aliyê rastê yê Chrome', 'a2': '«Install app» an «Add to Home screen»', 'a3': 'App a ASP ji ser ekranê veke', 'a3sub': 'û ji wir dest pê bike',
@@ -105,6 +108,7 @@ const _tx = <String, Map<String, String>>{
     's3': 'اضغط «{add}»', 's3sub': 'مرّر القائمة للأسفل. إذا لم تجده اضغط أولاً «{more}».',
     's4': 'اضغط «{ok}»', 's4sub': 'في الأعلى على اليمين. اترك «{web}» مفعّلاً ✅',
     's5': 'افتح تطبيق ASP من الشاشة الرئيسية', 's5sub': 'وابدأ من هناك، كل شيء يبقى محفوظاً',
+    'who': 'سيفتح التطبيق بهذا الحساب:', 'whoAsk': 'اضغط على Google مرة واحدة أولاً ليفتح التطبيق بحسابك ولا يطلبه مرة أخرى.', 'whoAlt': 'حساب آخر',
     'arrow': 'في الأسفل: {share}',
     'coach': '٣ خطوات سهلة 👇', 'close': 'اضغط في أي مكان للإغلاق',
     'a1': 'اضغط ⋮', 'a1sub': 'أعلى يمين Chrome', 'a2': '«تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»', 'a3': 'افتح تطبيق ASP من الشاشة الرئيسية', 'a3sub': 'وابدأ من هناك',
@@ -123,6 +127,7 @@ const _tx = <String, Map<String, String>>{
     's3': 'Tippe auf «{add}»', 's3sub': 'Nach unten scrollen. Nicht da? Zuerst «{more}» tippen.',
     's4': 'Tippe auf «{ok}»', 's4sub': 'Oben rechts. «{web}» eingeschaltet lassen ✅',
     's5': 'Öffne ASP vom Home-Bildschirm', 's5sub': 'und starte von dort – alles bleibt gespeichert',
+    'who': 'Die App öffnet sich mit diesem Konto:', 'whoAsk': 'Tippe zuerst einmal auf Google, damit die App mit deinem Konto startet und nicht noch einmal fragt.', 'whoAlt': 'Anderes Konto',
     'arrow': 'Unten auf {share} tippen',
     'coach': '3 einfache Schritte 👇', 'close': 'Irgendwo tippen zum Schließen',
     'a1': 'Tippe auf ⋮', 'a1sub': 'Oben rechts in Chrome', 'a2': '«App installieren» oder «Zum Startbildschirm»', 'a3': 'Öffne ASP vom Startbildschirm', 'a3sub': 'und starte von dort',
@@ -141,6 +146,7 @@ const _tx = <String, Map<String, String>>{
     's3': 'Tap «{add}»', 's3sub': "Scroll down. Can't find it? Tap «{more}» first.",
     's4': 'Tap «{ok}»', 's4sub': 'Top right. Keep «{web}» switched on ✅',
     's5': 'Open ASP from your Home Screen', 's5sub': 'and start from there – everything stays saved',
+    'who': 'The app will open with this account:', 'whoAsk': 'Tap Google once first, so the app opens with your account and doesn\'t ask again.', 'whoAlt': 'Another account',
     'arrow': 'Tap {share} below',
     'coach': '3 easy steps 👇', 'close': 'Tap anywhere to close',
     'a1': 'Tap ⋮', 'a1sub': 'Top right in Chrome', 'a2': '«Install app» or «Add to Home screen»', 'a3': 'Open ASP from your Home Screen', 'a3sub': 'and start from there',
@@ -154,6 +160,7 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
   bool coach = false; // 🧭 ڕێنمایا ل سەر هەمی شاشێ
   late final AnimationController c = AnimationController(vsync: this, duration: const Duration(milliseconds: 1400))..repeat();
   bool installed = false;
+  bool other = false; // هەژمارەکا دی هەلدبژێریت
 
   /// زمانێ ڕێنمایێ: ل دویف زمانێ مۆبایلێ (یان یێ هەلبژارتی)
   late String lang = () {
@@ -191,6 +198,10 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
   void initState() {
     super.initState();
     if (platformKind != 'ios' || isStandalone) return;
+    _prepare();
+  }
+
+  void _prepare() {
     // 📲 ئەپا سەر شاشێ دێ ب هەمان هەژمارێ ڤەبیت (یان: «ئەز یێ نوومە»)
     Backend.instance.handoffCode(install: true).then((x) {
       if (x != null) prepareHomeScreenHandoff(x);
@@ -263,7 +274,48 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
         ]),
       );
 
+  /// 👤 ئەپا سەر شاشێ دێ ب کیژ هەژمارێ ڤەبیت؟ ئەگەر چوونا ژوور کەڤن بیت ➔ نوکە جارەکێ Google (نە پشتی دانانا سەر شاشێ)
+  List<Widget> _who() {
+    final b = Backend.instance;
+    if (iosNonSafari || b.userId == null || b.isAdmin || b.provider != 'google') return const [];
+    final ready = b.handReady && !other;
+    return [
+      Container(
+        margin: const EdgeInsets.only(bottom: 18),
+        padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+        decoration: BoxDecoration(
+          color: ready ? AppColors.green.withValues(alpha: 0.13) : AppColors.card,
+          borderRadius: BorderRadius.circular(18),
+          border: Border.all(color: ready ? AppColors.green : AppColors.goldText, width: 1.5),
+        ),
+        child: ready
+            ? Row(children: [
+                const Icon(Icons.check_circle_rounded, color: AppColors.green, size: 28),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(t('who'), style: TextStyle(fontSize: 14, height: 1.5, color: AppColors.fg70)),
+                    Text('\u2066${b.email ?? ''}\u2069', style: const TextStyle(fontSize: 15.5, fontWeight: FontWeight.bold)),
+                  ]),
+                ),
+                TextButton(onPressed: () => setState(() => other = true), child: Text(t('whoAlt'), style: const TextStyle(fontSize: 13.5))),
+              ])
+            : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                Text(t('whoAsk'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 15.5, height: 1.6)),
+                const SizedBox(height: 12),
+                SocialButtons(
+                    signInOnly: true,
+                    onSignedIn: () => setState(() {
+                          other = false;
+                          _prepare();
+                        })),
+              ]),
+      ),
+    ];
+  }
+
   List<Widget> _iosSteps() => [
+        ..._who(),
         // 🎬 نیشاندانەکا کورت: چاوا ل سەر شاشێ دانی
         const Center(child: _IosDemo()),
         const SizedBox(height: 16),
