@@ -517,6 +517,13 @@ class ZimanProApp extends StatelessWidget {
           }
           return const HomeScreen();
         }(),
+      'newhome' => const HomeScreen(),
+      'abc' => () {
+          // 🔤 پیت: ?t=wordBank|listenBank|reverse|cloze|intro
+          final u = appCurriculum.firstWhere((u) => u.isAlphabet);
+          final ty = ExerciseType.values.asNameMap()[Uri.base.queryParameters['t'] ?? 'wordBank'] ?? ExerciseType.wordBank;
+          return InteractiveLessonScreen(unit: null, concepts: u.concepts.where((c) => c.letter != null).skip(1).take(4).toList(), onlyType: ty);
+        }(),
       'path' || 'pathboost' || 'pathcele' => () {
           final p = ProgressService.instance;
           final ls = pathLessons;

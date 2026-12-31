@@ -7,6 +7,7 @@ import '../services/app_settings.dart';
 import '../services/progress_service.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
+import 'widgets/letter_note.dart';
 import 'widgets/example_card.dart';
 import 'pro_screen.dart';
 import 'quiz_screen.dart';
@@ -556,11 +557,12 @@ class _LetterCardsScreenState extends State<LetterCardsScreen> {
             ),
             const SizedBox(height: 6),
             Text('${tr(_ui, 'خواندن', 'Aussprache', 'Say')}: ${l.read}', style: TextStyle(fontSize: 17, color: AppColors.fg70)),
-            Text('${tr(_ui, 'رامان', 'Bedeutung', 'Meaning')}: ${c.text(_ui).split('·').last.trim()}',
+            Text('${tr(_ui, 'رامان', 'Bedeutung', 'Meaning')}: ${c.text(_ui).split(RegExp('·| وەکی ')).last.trim()}',
                 style: TextStyle(fontSize: 16, color: AppColors.fg60)),
           ]),
         ),
         const SizedBox(height: 14),
+        if (_ui == AppLanguage.badini) ...[LetterNote(target), const SizedBox(height: 12)],
         Row(mainAxisAlignment: MainAxisAlignment.center, children: [
           FilledButton.icon(
             style: FilledButton.styleFrom(backgroundColor: AppColors.accent, padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 14)),
