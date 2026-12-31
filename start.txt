@@ -1,0 +1,26 @@
+iphone_1               splash=15 w=840@98 frame=1849 gone=2254 loads=[0.01, 1.66, 1.66, 1.66, 1.66, 1.66, 1.66, 1.66, 1.66, 1.66, 1.66] cached=10 sw=True url=http://localhost:8080/ err=[]
+iphone_2               splash=17 w=840@57 frame=776 gone=1096 loads=[0.01, 0.55, 0.55, 0.59, 0.59, 0.59, 0.59, 0.59, 0.59, 0.59, 0.59] cached=19 sw=True url=http://localhost:8080/ err=[]
+iphone_3               splash=9 w=840@51 frame=696 gone=1040 loads=[0.01, 0.52, 0.52, 0.56, 0.56, 0.56, 0.56, 0.56, 0.56, 0.56, 0.56] cached=19 sw=True url=http://localhost:8080/ err=[]
+iphone_offline         splash=12 w=840@47 frame=691 gone=1094 loads=[0.01, 0.5, 0.5, 0.53, 0.53, 0.53, 0.53, 0.53, 0.53, 0.54, 0.54] cached=19 sw=True url=http://localhost:8080/ err=[]
+iphone_newver          splash=128 w=840@241 frame=590 gone=1149 loads=[0.01, 0.53, 0.53, 0.55, 0.55, 0.55, 0.55, 0.55, 0.55, 0.55, 0.56, 0.66, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94] cached=18 sw=True url=http://localhost:8080/?v=newbuild123 err=[]
+iphone_after           splash=122 w=840@235 frame=612 gone=1143 loads=[0.01, 0.53, 0.53, 0.54, 0.54, 0.54, 0.54, 0.54, 0.54, 0.54, 0.54, 0.65, 0.91, 0.91, 0.91, 0.91, 0.91, 0.91, 0.91, 0.91, 0.91, 0.91] cached=18 sw=True url=http://localhost:8080/?v=newbuild123 err=[]
+iphone_piko VideoDecoder=function log=[]
+iphone_lesson sounds first=216 second=216 offline_ok=216 ku=90
+HANDOFF new: start_code=True safari=[('id_token', ''), ('id_token', '')] app=[('refresh_token', 'tok2')] same_account=True
+HANDOFF have: start_code=True safari=[('id_token', ''), ('id_token', '')] app=[('refresh_token', 'tok2')] same_account=True
+android_1              splash=15 w=919@54 w=920@404 frame=1318 gone=1638 loads=[0.01, 1.09, 1.11, 1.11, 1.11, 1.11] cached=10 sw=True url=http://localhost:8080/ err=[]
+android_2              splash=20 w=919@50 w=920@338 frame=609 gone=1049 loads=[0.02, 0.49, 0.49, 0.49, 0.49, 0.49] cached=18 sw=True url=http://localhost:8080/ err=[]
+android_3              splash=17 w=919@74 w=920@320 frame=587 gone=1039 loads=[0.01, 0.39, 0.41, 0.41, 0.41, 0.41] cached=18 sw=True url=http://localhost:8080/ err=[]
+android_offline        splash=15 w=919@71 w=920@182 frame=402 gone=1037 loads=[0.01, 0.26, 0.28, 0.28, 0.28, 0.28] cached=18 sw=True url=http://localhost:8080/ err=[]
+android_newver         splash=21 w=919@51 w=920@263 frame=472 gone=1046 loads=[0.01, 0.35, 0.67, 0.68, 0.68, 0.68, 0.69] cached=18 sw=True url=http://localhost:8080/?v=newbuild123 err=[]
+android_after          splash=18 w=919@48 w=920@260 frame=462 gone=1050 loads=[0.01, 0.45, 0.76, 0.76, 0.76, 0.76, 0.76] cached=18 sw=True url=http://localhost:8080/?v=newbuild123 err=[]
+android_piko VideoDecoder=function log=[]
+android_lesson sounds first=124 second=135 offline_ok=135 ku=44
+computer_1             splash=19 w=271@62 frame=1381 gone=1701 loads=[0.01, 1.07, 1.08, 1.08, 1.08, 1.08] cached=10 sw=True url=http://localhost:8080/ err=[]
+computer_2             splash=26 w=271@57 frame=688 gone=1081 loads=[0.03, 0.51, 0.51, 0.51, 0.51, 0.51] cached=18 sw=True url=http://localhost:8080/ err=[]
+computer_3             splash=13 w=271@67 frame=674 gone=1054 loads=[0.01, 0.49, 0.49, 0.49, 0.49, 0.49] cached=18 sw=True url=http://localhost:8080/ err=[]
+computer_offline       splash=15 w=271@65 frame=449 gone=1036 loads=[0.01, 0.24, 0.26, 0.26, 0.26, 0.26] cached=18 sw=True url=http://localhost:8080/ err=[]
+computer_newver        splash=20 w=271@50 frame=524 gone=1045 loads=[0.01, 0.47, 0.69, 0.7, 0.7, 0.7, 0.7] cached=18 sw=True url=http://localhost:8080/?v=newbuild123 err=[]
+computer_after         splash=24 w=271@64 frame=530 gone=1049 loads=[0.01, 0.37, 0.69, 0.7, 0.7, 0.7, 0.7] cached=18 sw=True url=http://localhost:8080/?v=newbuild123 err=[]
+computer_piko VideoDecoder=function log=[]
+computer_lesson sounds first=181 second=190 offline_ok=190 ku=64
