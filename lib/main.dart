@@ -44,7 +44,7 @@ import 'screens/shop_screen.dart';
 import 'screens/widgets/reward_fx.dart';
 import 'data/pics.dart';
 import 'data/path.dart';
-import 'screens/path_view.dart' show PathFx;
+import 'screens/path_view.dart' show PathFx, openJump;
 import 'screens/onboarding_screen.dart';
 import 'services/clone_service.dart';
 import 'services/progress_service.dart';
@@ -516,6 +516,38 @@ class ZimanProApp extends StatelessWidget {
             }
           }
           return const HomeScreen();
+        }(),
+      'newhome' => const HomeScreen(),
+      // ⤴️ بازدان: ?s=test تاقیکرن · ?s=ask پرسیار · ?s=ok|no ئەنجام · بێ s = رێک پشتی بازدانێ
+      'jump' => () {
+          final p = ProgressService.instance, s = Uri.base.queryParameters['s'];
+          final st = pathStages.where((x) => x.section == 1).toList();
+          for (var k = 0; k < 2; k++) {
+            p.pathProg[st[0].lessons[k].id] = [st[0].lessons[k].courses, k];
+          }
+          final to = st[2].lessons.first;
+          if (s == 'test') {
+            return InteractiveLessonScreen(
+                unit: null, concepts: [for (final l in p.jumpLessons(to)) ...l.concepts.take(2)].take(20).toList(), countUnit: false, hard: true, redo: true, jumpTest: true, maxQuestions: 20);
+          }
+          if (s == 'ask') return Builder(builder: (c) {
+            WidgetsBinding.instance.addPostFrameCallback((_) => openJump(c, to));
+            return const Scaffold();
+          });
+          if (s == 'no') {
+            PathFx.pendingJump = (to.id, 65);
+            return const HomeScreen();
+          }
+          p.pathSkipped.addAll(p.jumpLessons(to).map((l) => l.id));
+          p.pathJumped.add(to.stage.id);
+          s == 'ok' ? PathFx.pendingJump = (to.id, 90) : PathFx.goCurrent = true;
+          return const HomeScreen();
+        }(),
+      'abc' => () {
+          // 🔤 پیت: ?t=wordBank|listenBank|reverse|cloze|intro
+          final u = appCurriculum.firstWhere((u) => u.isAlphabet);
+          final ty = ExerciseType.values.asNameMap()[Uri.base.queryParameters['t'] ?? 'wordBank'] ?? ExerciseType.wordBank;
+          return InteractiveLessonScreen(unit: null, concepts: u.concepts.where((c) => c.letter != null).skip(1).take(4).toList(), onlyType: ty);
         }(),
       'path' || 'pathboost' || 'pathcele' => () {
           final p = ProgressService.instance;

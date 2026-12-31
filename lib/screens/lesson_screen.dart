@@ -21,6 +21,7 @@ import '../services/sfx.dart';
 import '../services/voice_service.dart';
 import '../ui.dart';
 import 'streak_screen.dart';
+import 'widgets/letter_note.dart';
 import 'widgets/combo.dart';
 import 'widgets/confetti.dart';
 import 'widgets/example_card.dart';
@@ -76,6 +77,9 @@ class InteractiveLessonScreen extends StatefulWidget {
 
   /// 🗺️ ئارمانجا کۆرسێ (پەیڤ / گوهداری / رستە / ئاخفتن / نڤیسین / تێکەل)
   final CourseFocus focus;
+
+  /// ⤴️ تاقیکرنا بازدانێ: دل ناچن، ئاخفتن تێدا نینە، و خەلەتی دووبارە نابن
+  final bool jumpTest;
   const InteractiveLessonScreen({
     super.key,
     required this.unit,
@@ -91,6 +95,7 @@ class InteractiveLessonScreen extends StatefulWidget {
     this.resumeKey,
     this.resume = false,
     this.focus = CourseFocus.mix,
+    this.jumpTest = false,
   });
 
   @override
@@ -273,7 +278,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       ExerciseType.dictation => hear && _canWrite(c) && words <= 4,
       ExerciseType.article => target == AppLanguage.german && articleOf(c.text(target)) != null,
       ExerciseType.spell => spellWord(c.text(target)) != null,
-      ExerciseType.speak => !progress.speakPaused && c.letter == null,
+      ExerciseType.speak => !widget.jumpTest && !progress.speakPaused && c.letter == null,
       ExerciseType.cloze => _clozeFor(c) != null,
       ExerciseType.write => _canWrite(c),
       ExerciseType.wordBank => _sentenceFor(c) != null,
@@ -463,7 +468,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     final cap = answer[0] == answer[0].toUpperCase();
     final pool = <String>{
       for (final o in [...widget.concepts, ...allConcepts])
-        if (o.id != c.id)
+        if (o.id != c.id && (c.letter == null || (o.letter != null && o.id.split('_').first == c.id.split('_').first)))
           for (final w in _words(o.text(target)).map(strip))
             if (w.length >= 3 && w != answer && !words.map(strip).contains(w) && (w[0] == w[0].toUpperCase()) == cap) w,
     }.toList();
@@ -806,8 +811,8 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     answerXp += gained;
     if (gained > 0) showXpPop(context, gained, combo: progress.combo);
     // ❤️ هەر پرسیارەک ١ دل؛ ٣/٥/١٠/٢٠/٢٥ دروست ل دویف ئێک ➔ پیکۆ دیاریێ ددەت (Super: XP)
-    progress.spendHeart();
-    final gift = progress.heartAnswer(ok, heard: switch (ex.type) {
+    if (!widget.jumpTest) progress.spendHeart();
+    final gift = widget.jumpTest ? 0 : progress.heartAnswer(ok, heard: switch (ex.type) {
       ExerciseType.listen || ExerciseType.listenPic || ExerciseType.audioPick || ExerciseType.speak || ExerciseType.reply => true,
       ExerciseType.write || ExerciseType.spell || ExerciseType.wordBank => false,
       ExerciseType.dictation || ExerciseType.listenBank => progress.heartRun.isEven, // گوهداری و نڤیسین پێکڤە
@@ -845,7 +850,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
       for (final id in matchMissed) {
         final c = ex.group.firstWhere((g) => g.id == id);
         await progress.recordMistake(id);
-        final room = widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2;
+        final room = !widget.jumpTest && (widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2);
         if (room && _requeued.add(id)) {
           queue.add(Exercise(c, _rng.nextBool() && _ok(c, ExerciseType.translate) ? ExerciseType.translate : ExerciseType.reverse));
           if (widget.maxQuestions <= 0 && _clozeFor(c) != null) queue.add(Exercise(c, ExerciseType.cloze));
@@ -860,7 +865,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
     } else {
       await progress.recordMistake(ex.concept.id);
       // 🏅 زێڕ: پتر ژ ٢ پرسیارێن زێدە نا (دا هەژمار درێژ نەبیت)
-      final room = widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2;
+      final room = !widget.jumpTest && (widget.maxQuestions <= 0 || queue.length < widget.maxQuestions + 2);
       if (room && !_requeued.contains(ex.concept.id)) {
         _requeued.add(ex.concept.id);
         // هەمان پەیڤ دزڤڕیت — ئارتیکل و دیالۆگ ب هەمان شێوە، یێن دی ب جۆرەکێ جودا
@@ -874,7 +879,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
   }
 
   Future<void> _continue() async {
-    if (!Cfg.freeHearts && progress.hearts <= 0 && index + 1 < queue.length) {
+    if (!widget.jumpTest && !Cfg.freeHearts && progress.hearts <= 0 && index + 1 < queue.length) {
       _saveResume();
       await _outOfHearts();
       return;
@@ -937,7 +942,9 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
                       pronounTier: widget.pronounTier,
                       pronounCount: widget.pronounCount,
                       focus: widget.focus,
-                      onDone: widget.countUnit ? widget.onDone : null))),
+                      jumpTest: widget.jumpTest,
+                      maxQuestions: widget.jumpTest ? widget.maxQuestions : 0,
+                      onDone: widget.countUnit || widget.jumpTest ? widget.onDone : null))),
         ),
       ),
     );
@@ -1034,6 +1041,11 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
                           Appear(child: _matchArea(ex))
                         else ...[
                           Appear(child: _promptCard(ex)),
+                          // 🔤 «wie» چیە؟
+                          if (ex.concept.letter != null && native == AppLanguage.badini) ...[
+                            const SizedBox(height: 10),
+                            LetterNote(target),
+                          ],
                           const SizedBox(height: 16),
                           if (ex.type == ExerciseType.speak) ...[
                             _speakArea(ex),
@@ -1096,7 +1108,9 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
           const EmojiPic('✨', size: 26),
           const SizedBox(width: 8),
           Text(
-              kindOf(c, target) == WordKind.sentence
+              kindOf(c, target) == WordKind.letter
+                  ? tr(native, 'پیتەکا نوو', 'Neuer Buchstabe', 'New letter')
+                  : kindOf(c, target) == WordKind.sentence
                   ? tr(native, 'رستەیەکا نوو', 'Neuer Satz', 'New sentence')
                   : tr(native, 'پەیڤەکا نوو', 'Neues Wort', 'New word'),
               style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900, color: col)),
@@ -1152,6 +1166,7 @@ class _InteractiveLessonScreenState extends State<InteractiveLessonScreen> {
               const SizedBox(width: 14),
               _turtle(() => voice.speak(c, target, rate: 0.7), 46),
             ]),
+            if (c.letter != null && native == AppLanguage.badini) ...[const SizedBox(height: 14), LetterNote(target)],
           ]),
         ),
       ),

@@ -56,7 +56,7 @@ def handoff(b, dev):
             elif "/rest/v1/learners" in u and have: body = [{"id": uid, "name": "Test", "gender": "m", "email": "t@example.com", "xp": 0}]
             elif "/authorize" in u: calls.append(("AUTHORIZE", ""))
             r.fulfill(status=200, headers={**hd, "content-type": "application/json"}, body=json.dumps(body))
-        cx = b.new_context(**dev, service_workers="block"); cx.route(re.compile("supabase\\.co"), srv)
+        cx = b.new_context(**dev, service_workers="block", timezone_id="Asia/Baghdad"); cx.route(re.compile("supabase\\.co"), srv)
         cx.route(re.compile("accounts\\.google"), lambda r: (calls.append(("GOOGLE", "")), r.abort()))
         cx.add_init_script("if(location.hash.indexOf('id_token')>0)localStorage.setItem('flutter.oauth_nonce',JSON.stringify('sST NN'))")
         pg = cx.new_page(); pg.goto(U + "#id_token=IDT&state=sST", timeout=60000); pg.wait_for_timeout(14000)
@@ -64,12 +64,18 @@ def handoff(b, dev):
         if m.startswith("data:"): st = json.loads(unquote(m.split(",", 1)[1]))["start_url"]
         tag = "have" if have else "new"; pg.screenshot(path=f"{out}/hand_{tag}_safari.png"); safari = list(calls); calls.clear(); cx.close()
         # ئەپا سەر شاشێ: جهەکێ نوو یێ پاراستنێ (وەکی iPhone)
-        cx = b.new_context(**dev, service_workers="block"); cx.route(re.compile("supabase\\.co"), srv)
+        cx = b.new_context(**dev, service_workers="block", timezone_id="Asia/Baghdad"); cx.route(re.compile("supabase\\.co"), srv)
         cx.route(re.compile("accounts\\.google"), lambda r: (calls.append(("GOOGLE", "")), r.abort()))
         cx.add_init_script("Object.defineProperty(navigator,'standalone',{value:true})")
         pg = cx.new_page(); pg.goto(st or U, timeout=60000); pg.wait_for_timeout(14000); pg.screenshot(path=f"{out}/hand_{tag}_app.png")
         us = pg.evaluate("localStorage.getItem('flutter.sb_user')"); cx.close()
         log.append(f"HANDOFF {tag}: start_code={'h=r' in st} safari={safari} app={calls} same_account={us == json.dumps(uid)}")
+    # هەژمارەکا کەڤن ل Safari (بێ کۆد) ➔ دڤێت Google بەری دانانا سەر شاشێ بهێتە پێشنیارکرن
+    pre = {"sb_user": uid, "sb_access": jwt, "sb_refresh": "R", "sb_exp": int(time.time() * 1000) + 3000000, "sb_provider": "google", "sb_email": "t@example.com",
+           "sb_profile": json.dumps({"id": uid, "name": "Test", "gender": "m"})}
+    cx = b.new_context(**dev, service_workers="block", timezone_id="Asia/Baghdad"); cx.route(re.compile("supabase\\.co"), srv)
+    cx.add_init_script("".join(f"localStorage.setItem('flutter.{k}',{json.dumps(json.dumps(v))});" for k, v in pre.items()))
+    pg = cx.new_page(); pg.goto(U, timeout=60000); pg.wait_for_timeout(12000); pg.screenshot(path=f"{out}/hand_old_safari.png"); cx.close()
 with sync_playwright() as p:
     for eng, dev, name in ((p.webkit, "iPhone 13 Pro Max", "iphone"), (p.chromium, "Pixel 7", "android"), (p.chromium, None, "computer")):
         args = {} if eng is p.webkit else {"args": ["--use-gl=swiftshader", "--enable-unsafe-swiftshader"]}

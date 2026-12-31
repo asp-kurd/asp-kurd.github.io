@@ -86,6 +86,17 @@ List<WordConcept> smartDistractors(WordConcept c, int n, AppLanguage target, App
 /// 🧩 پەیڤێن زێدە بۆ ئاڤاکرنا رستێ: ژ هەمان بابەتی، بێ خالبەندی و بێ پیتێن تاک
 List<String> bankDistractors(WordConcept c, Set<String> correct, int n, AppLanguage target, Random r) {
   final low = {for (final w in correct) w.toLowerCase()};
+  // 🔤 پیت: بتنێ پیتەکا دی و پەیڤەکا دی یا ئەلفوبێیێ (نە پەیڤێن گران یێن کو هێشتا نەهاتینە خواندن)
+  if (c.letter != null) {
+    final set = c.id.split('_').first;
+    final others = [for (final x in allConcepts) if (x.letter != null && x.id != c.id && x.id.split('_').first == set) x]..shuffle(r);
+    final out = <String>[];
+    for (var k = 0; k < others.length && out.length < n; k++) {
+      final w = k.isEven ? others[k].letter!.upper : others[k].letter!.word;
+      if (!low.contains(w.toLowerCase()) && !w.contains(' ')) out.add(w);
+    }
+    if (out.length == n) return out;
+  }
   final home = unitOfConcept(c.id);
   List<String> wordsOf(Iterable<WordConcept> cs) => {
         for (final x in cs)

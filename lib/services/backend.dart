@@ -279,6 +279,9 @@ class Backend extends ChangeNotifier {
     return DateTime.now().millisecondsSinceEpoch - (int.tryParse(h[0]) ?? 0) < 86400000 ? h[1] : null;
   }
 
+  /// ئەپا سەر شاشێ دێ بێ Google ب ڤێ هەژمارێ ڤەبیت؟
+  bool get handReady => enabled && _hand != null;
+
   /// 🔐 دەستپێکرنا Google/Facebook. هەژمارا ب ناڤ تنێ ➔ گرێدان (پێشکەفتن دمینیت)
   Future<String?> startOAuth(String provider, {bool signInOnly = false}) async {
     if (!enabled) return 'offline';
