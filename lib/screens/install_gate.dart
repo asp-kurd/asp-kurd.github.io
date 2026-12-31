@@ -47,13 +47,12 @@ const _tx = <String, Map<String, String>>{
     'note': 'Apple رێ نادەت مالپەڕ ب خۆ ڤێ بکەت، بەلێ ئەم گاڤ ب گاڤ نیشا تە ددەین 👇',
     'manual': 'گاڤ ب گاڤ:',
     'safari': 'ڤێ پەڕێ ب Safari ڤەکە', 'safariSub': 'لینکێ کۆپی بکە و د Safari دا ڤەکە',
-    's1': 'ل دوگمەیا «⋯» بدە', 's1sub': 'ل خوارێ شاشێ، ل لایێ ڕاستێ، ل ڕەخ ناڤنیشانا asp-poya.com (سێ خال). ئەگەر ئایکۆنا «Share» دیار بیت، ئێکسەر ل وێ بدە.',
-    's2': 'ل «{share}» بدە', 's2sub': 'د لیستا ڤەبووی دا',
+    's1': 'ل «{share}» بدە', 's1sub': 'ل خوارێ شاشێ (چوارگۆشە ب تیرەکێ). ئەگەر دیار نەبیت، پێشی ل سێ خالێن «⋯» بدە، پاشی ل «{share}».',
     's3': 'ل «{add}» بدە', 's3sub': 'لیستێ بۆ خوارێ ببە. ئەگەر نەدیت، پێشی ل «{more}» بدە.',
     's4': 'ل «{ok}» بدە', 's4sub': 'ل سەری ل لایێ ڕاستێ. «{web}» ڤەکری بهێلە ✅',
     's5': 'ئەپا ASP ژ سەر شاشێ ڤەکە', 's5sub': 'و ژ وێرێ دەست پێ بکە، هەمی تشت ل وێرێ دمینیت',
-    'arrow': 'ل ڤێرێ ⋯',
-    'coach': '٤ گاڤێن ب ساناهی 👇', 'close': 'دەست ل هەر جهەکی بدە دا بگری',
+    'arrow': 'ل خوارێ ل {share} بدە',
+    'coach': '٣ گاڤێن ب ساناهی 👇', 'close': 'دەست ل هەر جهەکی بدە دا بگری',
     'a1': 'ل ⋮ بدە', 'a1sub': 'ل سەری ل لایێ ڕاستێ یێ Chrome', 'a2': '«Install app» یان «Add to Home screen»', 'a3': 'ئەپا ASP ژ سەر شاشێ ڤەکە', 'a3sub': 'و ژ وێرێ دەست پێ بکە',
     'abtn': '📲 ئەپێ دامەزرینە', 'done': '✅ ئەپ هاتە دامەزراندن! نوکە ئەپا ASP ژ سەر شاشێ ڤەکە.',
     'i1': 'ل ⋯ یان ⋮ بدە', 'i1sub': 'ل سەری یان ل خوارێ یێ ڤێ پەڕێ', 'i2sub': 'ئەپ دێ د براوزەری دا ڤەبیت', 'i3': 'پاشی ئەپێ ل سەر شاشێ دانە', 'i3sub': 'دێ ڕێنمایان ل وێرێ بینی',
@@ -66,13 +65,12 @@ const _tx = <String, Map<String, String>>{
     'note': 'Apple ڕێگە نادات ماڵپەڕ خۆی ئەمە بکات، بەڵام هەنگاو بە هەنگاو پیشانت دەدەین 👇',
     'manual': 'هەنگاو بە هەنگاو:',
     'safari': 'ئەم پەڕەیە بە Safari بکەرەوە', 'safariSub': 'لینکەکە کۆپی بکە و لە Safari بیکەرەوە',
-    's1': 'دوگمەی «⋯» دابگرە', 's1sub': 'لە خوارەوەی شاشە، لای ڕاست، لە تەنیشت ناونیشانی asp-poya.com (سێ خاڵ). ئەگەر ئایکۆنی «Share» دیار بوو، ڕاستەوخۆ ئەوە دابگرە.',
-    's2': '«{share}» دابگرە', 's2sub': 'لە لیستەکەدا',
+    's1': '«{share}» دابگرە', 's1sub': 'لە خوارەوەی شاشە (چوارگۆشە لەگەڵ تیرێک). ئەگەر دیار نەبوو، سەرەتا سێ خاڵی «⋯» دابگرە، پاشان «{share}».',
     's3': '«{add}» دابگرە', 's3sub': 'لیستەکە بۆ خوارەوە ببە. ئەگەر نەتبینی، سەرەتا «{more}» دابگرە.',
     's4': '«{ok}» دابگرە', 's4sub': 'لە سەرەوە لای ڕاست. «{web}» کراوە بهێڵەوە ✅',
     's5': 'ئەپی ASP لە سەر شاشەکە بکەرەوە', 's5sub': 'و لەوێوە دەست پێ بکە، هەموو شتێک لەوێ دەمێنێتەوە',
-    'arrow': 'ئێرە ⋯',
-    'coach': '٤ هەنگاوی ئاسان 👇', 'close': 'هەر شوێنێک دابگرە بۆ داخستن',
+    'arrow': 'لە خوارەوە {share} دابگرە',
+    'coach': '٣ هەنگاوی ئاسان 👇', 'close': 'هەر شوێنێک دابگرە بۆ داخستن',
     'a1': '⋮ دابگرە', 'a1sub': 'لە سەرەوە لای ڕاستی Chrome', 'a2': '«Install app» یان «Add to Home screen»', 'a3': 'ئەپی ASP لە سەر شاشەکە بکەرەوە', 'a3sub': 'و لەوێوە دەست پێ بکە',
     'abtn': '📲 ئەپەکە دابمەزرێنە', 'done': '✅ ئەپەکە دامەزرا! ئێستا ئەپی ASP لە سەر شاشەکە بکەرەوە.',
     'i1': '⋯ یان ⋮ دابگرە', 'i1sub': 'لە سەرەوە یان خوارەوەی ئەم پەڕەیە', 'i2sub': 'ئەپەکە لە وێبگەڕدا دەکرێتەوە', 'i3': 'پاشان ئەپەکە بخەرە سەر شاشە', 'i3sub': 'ڕێنماییەکان لەوێ دەبینیت',
@@ -85,13 +83,12 @@ const _tx = <String, Map<String, String>>{
     'note': 'Apple destûrê nade ku malper bi xwe vê bike, lê em gav bi gav nîşanî te didin 👇',
     'manual': 'Gav bi gav:',
     'safari': 'Vê rûpelê bi Safari veke', 'safariSub': 'Girêdanê kopî bike û di Safari de veke',
-    's1': 'Li bişkoka «⋯» bixe', 's1sub': 'Li jêrê ekranê, aliyê rastê, li kêleka navnîşana asp-poya.com (sê xal). Heke îkona «Share» xuya bibe, rasterast li wê bixe.',
-    's2': 'Li «{share}» bixe', 's2sub': 'Di lîsteya vebûyî de',
+    's1': 'Li «{share}» bixe', 's1sub': 'Li jêrê ekranê (çargoşeyek bi tîrekê). Heke xuya nebe, pêşî li sê xalên «⋯» bixe, paşê li «{share}».',
     's3': 'Li «{add}» bixe', 's3sub': 'Lîsteyê ber bi jêr ve bibe. Heke nedît, pêşî li «{more}» bixe.',
     's4': 'Li «{ok}» bixe', 's4sub': 'Li jor aliyê rastê. «{web}» vekirî bihêle ✅',
     's5': 'App a ASP ji ser ekranê veke', 's5sub': 'û ji wir dest pê bike, her tişt li wir dimîne',
-    'arrow': 'Li vir ⋯',
-    'coach': '4 gavên hêsan 👇', 'close': 'Li her derekê bixe da ku bigire',
+    'arrow': 'Li jêr li {share} bixe',
+    'coach': '3 gavên hêsan 👇', 'close': 'Li her derekê bixe da ku bigire',
     'a1': 'Li ⋮ bixe', 'a1sub': 'Li jor aliyê rastê yê Chrome', 'a2': '«Install app» an «Add to Home screen»', 'a3': 'App a ASP ji ser ekranê veke', 'a3sub': 'û ji wir dest pê bike',
     'abtn': '📲 App saz bike', 'done': '✅ App hat sazkirin! Niha ASP ji ser ekranê veke.',
     'i1': 'Li ⋯ an ⋮ bixe', 'i1sub': 'Li jor an jêrê vê rûpelê', 'i2sub': 'App dê di gerokê de vebe', 'i3': 'Paşê app deyne ser ekranê', 'i3sub': 'Tu yê rêbernameyan li wir bibînî',
@@ -104,13 +101,12 @@ const _tx = <String, Map<String, String>>{
     'note': 'لا تسمح Apple للموقع بفعل ذلك تلقائياً، لكننا سنريك خطوة بخطوة 👇',
     'manual': 'خطوة بخطوة:',
     'safari': 'افتح هذه الصفحة في Safari', 'safariSub': 'انسخ الرابط وافتحه في Safari',
-    's1': 'اضغط على زر «⋯»', 's1sub': 'أسفل الشاشة على اليمين، بجانب عنوان asp-poya.com (ثلاث نقاط). إذا ظهر زر «المشاركة» اضغط عليه مباشرة.',
-    's2': 'اضغط «{share}»', 's2sub': 'في القائمة التي تظهر',
+    's1': 'اضغط «{share}»', 's1sub': 'أسفل الشاشة (مربع مع سهم). إذا لم يظهر، اضغط أولاً على النقاط الثلاث «⋯» ثم «{share}».',
     's3': 'اضغط «{add}»', 's3sub': 'مرّر القائمة للأسفل. إذا لم تجده اضغط أولاً «{more}».',
     's4': 'اضغط «{ok}»', 's4sub': 'في الأعلى على اليمين. اترك «{web}» مفعّلاً ✅',
     's5': 'افتح تطبيق ASP من الشاشة الرئيسية', 's5sub': 'وابدأ من هناك، كل شيء يبقى محفوظاً',
-    'arrow': 'هنا ⋯',
-    'coach': '٤ خطوات سهلة 👇', 'close': 'اضغط في أي مكان للإغلاق',
+    'arrow': 'في الأسفل: {share}',
+    'coach': '٣ خطوات سهلة 👇', 'close': 'اضغط في أي مكان للإغلاق',
     'a1': 'اضغط ⋮', 'a1sub': 'أعلى يمين Chrome', 'a2': '«تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»', 'a3': 'افتح تطبيق ASP من الشاشة الرئيسية', 'a3sub': 'وابدأ من هناك',
     'abtn': '📲 ثبّت التطبيق', 'done': '✅ تم التثبيت! افتح ASP الآن من الشاشة الرئيسية.',
     'i1': 'اضغط ⋯ أو ⋮', 'i1sub': 'أعلى أو أسفل هذه الصفحة', 'i2sub': 'سيفتح التطبيق في المتصفح', 'i3': 'ثم أضف التطبيق إلى الشاشة الرئيسية', 'i3sub': 'ستجد التعليمات هناك',
@@ -123,13 +119,12 @@ const _tx = <String, Map<String, String>>{
     'note': 'Apple erlaubt Webseiten das nicht automatisch – wir zeigen es dir Schritt für Schritt 👇',
     'manual': 'Schritt für Schritt:',
     'safari': 'Öffne diese Seite in Safari', 'safariSub': 'Kopiere den Link und öffne ihn in Safari',
-    's1': 'Tippe auf «⋯»', 's1sub': 'Unten rechts neben der Adresse asp-poya.com (drei Punkte). Wenn du das Teilen-Symbol siehst, tippe direkt darauf.',
-    's2': 'Tippe auf «{share}»', 's2sub': 'Im geöffneten Menü',
+    's1': 'Tippe auf «{share}»', 's1sub': 'Unten am Bildschirm (Quadrat mit Pfeil). Wenn du es nicht siehst, tippe zuerst auf die drei Punkte «⋯», dann auf «{share}».',
     's3': 'Tippe auf «{add}»', 's3sub': 'Nach unten scrollen. Nicht da? Zuerst «{more}» tippen.',
     's4': 'Tippe auf «{ok}»', 's4sub': 'Oben rechts. «{web}» eingeschaltet lassen ✅',
     's5': 'Öffne ASP vom Home-Bildschirm', 's5sub': 'und starte von dort – alles bleibt gespeichert',
-    'arrow': 'Hier ⋯',
-    'coach': '4 einfache Schritte 👇', 'close': 'Irgendwo tippen zum Schließen',
+    'arrow': 'Unten auf {share} tippen',
+    'coach': '3 einfache Schritte 👇', 'close': 'Irgendwo tippen zum Schließen',
     'a1': 'Tippe auf ⋮', 'a1sub': 'Oben rechts in Chrome', 'a2': '«App installieren» oder «Zum Startbildschirm»', 'a3': 'Öffne ASP vom Startbildschirm', 'a3sub': 'und starte von dort',
     'abtn': '📲 App installieren', 'done': '✅ Installiert! Öffne ASP jetzt vom Startbildschirm.',
     'i1': 'Tippe auf ⋯ oder ⋮', 'i1sub': 'Oben oder unten auf dieser Seite', 'i2sub': 'Die App öffnet sich im Browser', 'i3': 'Dann ASP auf den Home-Bildschirm legen', 'i3sub': 'Dort siehst du die Anleitung',
@@ -142,13 +137,12 @@ const _tx = <String, Map<String, String>>{
     'note': "Apple doesn't let websites do this automatically – we'll show you step by step 👇",
     'manual': 'Step by step:',
     'safari': 'Open this page in Safari', 'safariSub': 'Copy the link and open it in Safari',
-    's1': 'Tap the «⋯» button', 's1sub': 'At the bottom right, next to the address asp-poya.com (three dots). If you see the Share icon, tap it directly.',
-    's2': 'Tap «{share}»', 's2sub': 'In the menu that opens',
+    's1': 'Tap «{share}»', 's1sub': 'At the bottom of the screen (a square with an arrow). If you don\'t see it, tap the three dots «⋯» first, then «{share}».',
     's3': 'Tap «{add}»', 's3sub': "Scroll down. Can't find it? Tap «{more}» first.",
     's4': 'Tap «{ok}»', 's4sub': 'Top right. Keep «{web}» switched on ✅',
     's5': 'Open ASP from your Home Screen', 's5sub': 'and start from there – everything stays saved',
-    'arrow': 'Here ⋯',
-    'coach': '4 easy steps 👇', 'close': 'Tap anywhere to close',
+    'arrow': 'Tap {share} below',
+    'coach': '3 easy steps 👇', 'close': 'Tap anywhere to close',
     'a1': 'Tap ⋮', 'a1sub': 'Top right in Chrome', 'a2': '«Install app» or «Add to Home screen»', 'a3': 'Open ASP from your Home Screen', 'a3sub': 'and start from there',
     'abtn': '📲 Install the app', 'done': '✅ Installed! Now open ASP from your Home Screen.',
     'i1': 'Tap ⋯ or ⋮', 'i1sub': 'At the top or bottom of this page', 'i2sub': 'The app will open in the browser', 'i3': 'Then add ASP to your Home Screen', 'i3sub': "You'll see the steps there",
@@ -170,7 +164,8 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
     if (b.startsWith('de')) return 'de';
     if (b.startsWith('tr')) return 'kmr';
     if (b.startsWith('ckb')) return 'ckb';
-    if (b.startsWith('en') && !b.contains('iq')) return 'en';
+    // مۆبایلا ب ئینگلیزی ل Kurdistanێ (UTC+3) ➔ بادینی، وەکی شاشا ئێکێ
+    if (b.startsWith('en') && !b.contains('iq') && DateTime.now().timeZoneOffset.inMinutes != 180) return 'en';
     return 'ku';
   }();
 
@@ -281,11 +276,10 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
           const SizedBox(height: 8),
         ],
         if (iosNonSafari) _step(0, t('safari'), t('safariSub'), _chip('Safari', Icons.explore_rounded)),
-        _step(1, t('s1'), t('s1sub'), _chip('⋯', Icons.more_horiz_rounded)),
-        _step(2, t('s2'), t('s2sub'), _chip(_iosL['share']!, Icons.ios_share_rounded)),
-        _step(3, t('s3'), t('s3sub'), _chip(_iosL['add']!, Icons.add_box_outlined)),
-        _step(4, t('s4'), t('s4sub'), _chip(_iosL['ok']!, Icons.check_rounded)),
-        _step(5, t('s5'), t('s5sub'), ClipRRect(
+        _step(1, t('s1'), t('s1sub'), _chip(_iosL['share']!, Icons.ios_share_rounded)),
+        _step(2, t('s3'), t('s3sub'), _chip(_iosL['add']!, Icons.add_box_outlined)),
+        _step(3, t('s4'), t('s4sub'), _chip(_iosL['ok']!, Icons.check_rounded)),
+        _step(4, t('s5'), t('s5sub'), ClipRRect(
           borderRadius: BorderRadius.circular(8),
           child: Image.asset('assets/brand/logo.png', width: 34, height: 34),
         )),
@@ -359,9 +353,9 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
               else
                 ...(ios ? _iosSteps() : _androidSteps()),
             ]),
-            // ⬇️ تیرا ب لڤین بۆ «⋯» ل خوارێ Safari (لایێ ڕاستێ)
+            // ⬇️ شریتا خوارێ: ل Safari جهێ دوگمێ ل دویف مۆبایلێ دهێتە گوهۆڕین (Share ل ناڤەڕاستێ یان ⋯ ل لایێ ڕاستێ)
             if (ios && !inAppBrowser && !iosNonSafari && !coach)
-              Positioned(bottom: 6, right: 14, child: _Arrow(c: c, label: t('arrow'))),
+              Positioned(left: 0, right: 0, bottom: 0, child: _Arrow(c: c, label: t('arrow'))),
             // 🧭 ڕێنمایا مەزن (پشتی لێدانا دوگمێ کەسک)
             if (coach)
               Positioned.fill(
@@ -376,10 +370,9 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
                       const _IosDemo(),
                       const SizedBox(height: 12),
                       for (final (n, title, chip, icon) in [
-                        ('1', t('s1'), '⋯', Icons.more_horiz_rounded),
-                        ('2', t('s2'), _iosL['share']!, Icons.ios_share_rounded),
-                        ('3', t('s3'), _iosL['add']!, Icons.add_box_outlined),
-                        ('4', t('s4'), _iosL['ok']!, Icons.check_rounded),
+                        ('1', t('s1'), _iosL['share']!, Icons.ios_share_rounded),
+                        ('2', t('s3'), _iosL['add']!, Icons.add_box_outlined),
+                        ('3', t('s4'), _iosL['ok']!, Icons.check_rounded),
                       ])
                         Padding(
                           padding: const EdgeInsets.symmetric(vertical: 4),
@@ -396,8 +389,7 @@ class _InstallGateScreenState extends State<InstallGateScreen> with SingleTicker
                       const SizedBox(height: 6),
                       Text(t('close'), style: const TextStyle(color: Colors.white54, fontSize: 12)),
                       const Spacer(),
-                      Align(alignment: Alignment.bottomRight, child: _Arrow(c: c, label: t('arrow'))),
-                      const SizedBox(height: 6),
+                      _Arrow(c: c, label: t('arrow')),
                     ]),
                   ),
                 ),
@@ -799,25 +791,20 @@ class _Arrow extends StatelessWidget {
   final String label;
   const _Arrow({required this.c, required this.label});
   @override
-  Widget build(BuildContext context) => AnimatedBuilder(
-        animation: c,
-        builder: (_, __) => Transform.translate(
-          offset: Offset(0, 10 * sin(c.value * 2 * pi)),
-          child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.end, children: [
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-              decoration: BoxDecoration(color: AppColors.accent, borderRadius: BorderRadius.circular(14)),
-              child: Row(mainAxisSize: MainAxisSize.min, children: [
-                const Icon(Icons.more_horiz_rounded, color: Colors.white),
-                const SizedBox(width: 6),
-                Text(label, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
-              ]),
-            ),
-            const Padding(
-              padding: EdgeInsets.only(right: 10),
-              child: Icon(Icons.keyboard_double_arrow_down_rounded, size: 44, color: AppColors.blue),
-            ),
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
+        decoration: const BoxDecoration(color: Color(0xFF0B1D45), borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+            const Icon(Icons.ios_share_rounded, color: Colors.white, size: 26),
+            const SizedBox(width: 10),
+            Flexible(child: Text(label, textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontSize: 17, fontWeight: FontWeight.bold))),
           ]),
-        ),
+          AnimatedBuilder(
+            animation: c,
+            builder: (_, child) => Transform.translate(offset: Offset(0, 4 * sin(c.value * 2 * pi)), child: child),
+            child: const Icon(Icons.keyboard_double_arrow_down_rounded, size: 34, color: AppColors.blue),
+          ),
+        ]),
       );
 }

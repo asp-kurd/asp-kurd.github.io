@@ -1,25 +1,37 @@
 [
  [
   "k1",
-  "demo=welcome&theme=dark&quiet=1",
+  "demo=gate&gl=ku&theme=dark&quiet=1",
   [
    [
     "wait",
-    3
+    4
    ],
    [
     "shot",
     "a"
+   ],
+   [
+    "wheel",
+    500
+   ],
+   [
+    "wait",
+    1
+   ],
+   [
+    "shot",
+    "b"
    ]
   ]
  ],
  [
   "k2",
-  "demo=register&theme=dark&quiet=1",
+  "demo=gate&gl=en&theme=light&quiet=1",
   [
    [
     "wait",
-    3
+    4
    ],
    [
     "shot",
@@ -29,43 +41,11 @@
  ],
  [
   "k3",
-  "demo=register&theme=dark&quiet=1",
+  "demo=gate&gl=ar&theme=dark&quiet=1",
   [
    [
     "wait",
-    3
-   ],
-   [
-    "click",
-    195,
-    655
-   ],
-   [
-    "wait",
-    2
-   ],
-   [
-    "shot",
-    "a"
-   ]
-  ]
- ],
- [
-  "k4",
-  "demo=register&theme=light&quiet=1",
-  [
-   [
-    "wait",
-    3
-   ],
-   [
-    "click",
-    195,
-    655
-   ],
-   [
-    "wait",
-    2
+    4
    ],
    [
     "shot",
