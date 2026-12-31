@@ -10,37 +10,12 @@
    [
     "shot",
     "a"
-   ],
-   [
-    "click",
-    195,
-    580
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "b"
-   ],
-   [
-    "wheel",
-    500
-   ],
-   [
-    "wait",
-    1
-   ],
-   [
-    "shot",
-    "c"
    ]
   ]
  ],
  [
   "k2",
-  "demo=welcome&theme=light&quiet=1",
+  "demo=register&theme=dark&quiet=1",
   [
    [
     "wait",
@@ -49,45 +24,52 @@
    [
     "shot",
     "a"
-   ],
-   [
-    "click",
-    195,
-    660
-   ],
-   [
-    "wait",
-    3
-   ],
-   [
-    "shot",
-    "b"
    ]
   ]
  ],
  [
   "k3",
-  "demo=gate&theme=dark&quiet=1",
+  "demo=register&theme=dark&quiet=1",
   [
    [
     "wait",
     3
    ],
    [
-    "shot",
-    "a"
-   ],
-   [
-    "wheel",
-    900
+    "click",
+    195,
+    655
    ],
    [
     "wait",
-    1
+    2
    ],
    [
     "shot",
-    "b"
+    "a"
+   ]
+  ]
+ ],
+ [
+  "k4",
+  "demo=register&theme=light&quiet=1",
+  [
+   [
+    "wait",
+    3
+   ],
+   [
+    "click",
+    195,
+    655
+   ],
+   [
+    "wait",
+    2
+   ],
+   [
+    "shot",
+    "a"
    ]
   ]
  ]

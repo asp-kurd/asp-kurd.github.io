@@ -5,7 +5,8 @@ import 'package:flutter/material.dart';
 import '../services/push_stub.dart' if (dart.library.js_interop) '../services/push_web.dart';
 import '../services/backend.dart';
 import '../ui.dart';
-import 'account_screens.dart' show LoginScreen;
+import '../services/progress_service.dart';
+import 'account_screens.dart' show LoginScreen, SocialButtons;
 
 /// 📲 بەری هەر تشتەکی: ئەپ دڤێت ل سەر شاشێ (Home Screen) بیت.
 /// iPhone: Safari ➔ Share ➔ Add to Home Screen · Android: دامەزراندن
@@ -452,6 +453,11 @@ class WelcomeScreen extends StatelessWidget {
     Navigator.pushReplacement(c, MaterialPageRoute(builder: (_) => next()));
   }
 
+  Future<void> _signedIn(BuildContext c) async {
+    if (Backend.instance.registered) await ProgressService.instance.syncFromCloud(preferServer: true).catchError((_) => false);
+    if (c.mounted) _new(c);
+  }
+
   @override
   Widget build(BuildContext context) => Directionality(
         textDirection: TextDirection.rtl,
@@ -468,23 +474,32 @@ class WelcomeScreen extends StatelessWidget {
                   const SizedBox(height: 6),
                   Text('ئەلمانی و ئینگلیزی ب زمانێ خۆ فێر ببە',
                       textAlign: TextAlign.center, style: TextStyle(fontSize: 17, height: 1.6, color: AppColors.fg70)),
-                  const SizedBox(height: 44),
-                  BigButton(label: 'ئەز یێ نوومە', onPressed: () => _new(context)),
-                  const SizedBox(height: 14),
-                  BigButton(
-                    label: 'هەژمارا من هەیە',
-                    color: AppColors.blue,
+                  const SizedBox(height: 38),
+                  // 🟢 ئێک دوگمە بۆ هەردووان: نوو ➔ هەژمار چێدبیت؛ کەڤن ➔ پێشکەفتن دزڤڕیت
+                  SocialButtons(signInOnly: true, big: true, onSignedIn: () => _signedIn(context)),
+                  const SizedBox(height: 10),
+                  Text('نوو بی یان بەرێ هاتبی، ئەڤ دوگمە بەسە. پاسۆرد پێ ناڤێت.',
+                      textAlign: TextAlign.center, style: TextStyle(fontSize: 15, height: 1.6, color: AppColors.fg70)),
+                  const SizedBox(height: 30),
+                  OutlinedButton.icon(
+                    style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(54), foregroundColor: AppColors.fg),
                     onPressed: () => Navigator.push(
                         context,
                         MaterialPageRoute(
-                            builder: (_) => LoginScreen(next: Builder(builder: (_) {
+                            builder: (_) => LoginScreen(
+                                emailOnly: true,
+                                next: Builder(builder: (_) {
                                   passed = true;
                                   return next();
                                 })))),
+                    icon: const Icon(Icons.alternate_email_rounded),
+                    label: const Text('هەژمارا من ب ئیمەیلێ هەیە', style: TextStyle(fontSize: 16.5, fontWeight: FontWeight.bold)),
                   ),
-                  const SizedBox(height: 18),
-                  Text('ئەگەر تو بەرێ ب Google یان ئیمەیلێ هاتبی، ل «هەژمارا من هەیە» بدە. هەمی پێشکەفتنا تە دزڤڕیت.',
-                      textAlign: TextAlign.center, style: TextStyle(fontSize: 14.5, height: 1.7, color: AppColors.fg54)),
+                  const SizedBox(height: 8),
+                  TextButton(
+                    onPressed: () => _new(context),
+                    child: Text('ئەز یێ نوومە، بێ Google دەست پێ دکەم', style: TextStyle(fontSize: 15.5, color: AppColors.fg70)),
+                  ),
                 ]),
               ),
             ),
