@@ -223,7 +223,7 @@ class _LearnPathState extends State<_LearnPath> {
       if (b == null || !b.attached || !b.hasSize) continue;
       final y = me.globalToLocal(b.localToGlobal(Offset.zero)).dy + b.size.height;
       if (y > 0) {
-        if (y < 70) anyBelow = true;
+        if (y - b.size.height < 66) anyBelow = true; // سەرێ قۆناغەکێ ل بن شریتێ یە ➔ شریت ناهێتە نیشادان
         continue;
       }
       if (best == null || y > best) {
@@ -382,9 +382,9 @@ class _LearnPathState extends State<_LearnPath> {
               const EmojiPic('💌', size: 40),
             ]),
           ),
-        const NewYearCard(),
         const TeacherTaskCards(),
         _continueCard(context, p),
+        const NewYearCard(),
         // 📗 پەرتووک و سکانەر: ل جهەکی کو ئێکسەر دیار بیت
         if (n == AppLanguage.badini) const Padding(padding: EdgeInsets.only(bottom: 12), child: KursBanner()),
         _quickRow(context, p, weak),

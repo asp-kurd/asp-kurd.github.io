@@ -176,8 +176,8 @@ class ShapePainter extends CustomPainter {
     final rect = Rect.fromCircle(center: c + Offset(0, dy), radius: r);
     switch (state) {
       case NodeState.locked:
-        lipC = Color.lerp(AppColors.lockLip, color, 0.16)!;
-        faceP = Paint()..color = Color.lerp(AppColors.lockFace, color, 0.20)!;
+        lipC = AppColors.lockLip;
+        faceP = Paint()..color = AppColors.lockFace;
       case NodeState.gold:
         lipC = _goldLip;
         faceP = Paint()
@@ -469,9 +469,9 @@ class _PathNodeViewState extends State<PathNodeView> with SingleTickerProviderSt
       Widget center;
       if (w.state == NodeState.gold) {
         // 🏅 لۆگۆیێ ASP ب رەنگێن خۆ، د ناڤ چارچۆڤەیێ زێڕی دا
-        final k = switch (w.sides) { 3 => 0.74, 4 => 1.06, 5 => 0.98, _ => 1.08 };
+        final k = switch (w.sides) { 3 => 0.62, 4 => 1.02, 5 => 0.94, _ => 1.04 };
         center = Transform.translate(
-          offset: Offset(0, w.sides == 3 ? rr * 0.05 : 0),
+          offset: Offset(0, w.sides == 3 ? rr * 0.09 : 0),
           child: Image.asset('assets/brand/logo_emblem.webp', width: rr * k, height: rr * k, filterQuality: FilterQuality.medium),
         );
       } else {
@@ -1219,29 +1219,45 @@ class _StageGrid extends StatelessWidget {
           children.add(Positioned(
             left: left - 30,
             width: size + 60,
-            top: topY - (isCur ? 44 : 30) + (size - ns) / 2,
+            top: it.kind == _Kind.lesson && !isCur ? topY : topY - (isCur ? 44 : 30) + (size - ns) / 2,
             child: Center(
               child: isCur
                   ? _StartBubble(color: boost ? _maroon : st.color, label: bubble)
                   : Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                      decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(10)),
-                      child: Text(bubble, style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: AppColors.fg70)),
+                      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 2),
+                      decoration: BoxDecoration(color: AppColors.card, borderRadius: BorderRadius.circular(11), border: Border.all(color: st.color.withValues(alpha: .8), width: 1.3)),
+                      child: Text(bubble, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w900, color: AppColors.fg)),
                     ),
             ),
           ));
         }
       }
-      return Container(
+      // 🎨 رۆناهیێن نەرم ب رەنگێ قۆناغێ ل پشت رێکێ (بێ لێڤ)
+      final glows = max(1, (h / w).round());
+      return SizedBox(
         height: h,
-        // 🎨 رۆناهیەکا نەرم ب رەنگێ قۆناغێ
-        decoration: BoxDecoration(
-          gradient: RadialGradient(
-            radius: 0.95,
-            colors: [st.color.withValues(alpha: unlocked ? (AppColors.dark ? 0.20 : 0.16) : 0.07), st.color.withValues(alpha: 0)],
-          ),
-        ),
-        child: Stack(clipBehavior: Clip.none, children: children),
+        child: Stack(clipBehavior: Clip.none, children: [
+          for (var k = 0; k < glows; k++)
+            Positioned(
+              left: -w * .1,
+              width: w * 1.2,
+              top: h * (k + .5) / glows - w * .6,
+              height: w * 1.2,
+              child: IgnorePointer(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    gradient: RadialGradient(colors: [
+                      st.color.withValues(alpha: unlocked ? (AppColors.dark ? 0.24 : 0.18) : 0.09),
+                      st.color.withValues(alpha: unlocked ? (AppColors.dark ? 0.09 : 0.07) : 0.03),
+                      st.color.withValues(alpha: 0),
+                    ], stops: const [0, .55, 1]),
+                  ),
+                ),
+              ),
+            ),
+          ...children,
+        ]),
       );
     });
   }

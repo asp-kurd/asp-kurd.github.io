@@ -31,7 +31,6 @@ class _NewYearCardState extends State<NewYearCard> {
     final b = Backend.instance;
     if (y == null || b.flag('ny_$y')) return const SizedBox.shrink();
     final n = ProgressService.instance.nativeLang;
-    final ku = '$y'.split('').map((c) => '٠١٢٣٤٥٦٧٨٩'[int.parse(c)]).join();
     return Container(
       margin: const EdgeInsets.only(bottom: 12),
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
@@ -45,7 +44,7 @@ class _NewYearCardState extends State<NewYearCard> {
         Row(children: [
           const EmojiPic('🎆', size: 46),
           Expanded(
-            child: Text(n == AppLanguage.badini ? ku : '$y',
+            child: Text('$y',
                 textAlign: TextAlign.center,
                 style: const TextStyle(fontSize: 44, height: 1.25, fontWeight: FontWeight.w900, color: Color(0xFFFFD95A), shadows: [Shadow(color: Color(0x88000000), blurRadius: 8, offset: Offset(0, 3))])),
           ),
