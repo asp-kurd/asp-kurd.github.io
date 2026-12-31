@@ -353,7 +353,8 @@ class ProgressService extends ChangeNotifier {
   PathLesson? get currentLesson {
     final vis = visibleSections.map((s) => s.n).toSet();
     for (final st in pathStages) {
-      if (st.section > 0 && vis.contains(st.section) && stageOpen(st)) {
+      // قۆناغەکا دەستپێکری، یان یا فێرخواز بازدایە سەر (خۆ ئەگەر ئەلفوبێ نەخواندبیت)
+      if (st.section > 0 && vis.contains(st.section) && (stageOpen(st) || (pathJumped.contains(st.id) && !stagePassed(st)))) {
         for (final l in st.lessons) {
           if (!lessonPassed(l)) return l;
         }

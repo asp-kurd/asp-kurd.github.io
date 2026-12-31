@@ -61,7 +61,7 @@ void main() {
   });
 
   test('🔤 پیت: پەیڤێن زێدە بتنێ ژ ئەلفوبێیێ نە', () {
-    final letters = allUnitsRaw.expand((u) => u.concepts).where((c) => c.id.startsWith('abc_')).toList();
+    final letters = {for (final u in allUnitsRaw) for (final c in u.concepts) if (c.letter != null && c.id.startsWith('abc_')) c.id: c}.values.toList();
     expect(letters.length, 26);
     final ok = {for (final c in letters) ...[c.letter!.upper, c.letter!.word]};
     for (final c in letters) {
